@@ -292,3 +292,40 @@
 | 13 | Lugano (루가노) | 루가노 | 스위스 스튜디오·신탁 방문(합법 범위), 국경 너머 서류. | 국제 사법공조의 한계 |
 | 14 | Il ricorso (이의신청) | 로마 | 탈락 업체의 이의, 법원 절차에서 드러나는 사실. | 소송 기록 활용 |
 | 15 | L'architetto del Presidente (대통령의 건축가) | 로마 | Cantarini 신원과 «Presidente» 연결 가설, 7부 연결(Il Giardino Nero). | 가설 검증과 한계 |
+
+### 6부 1~15화 확정 사항
+- 1화(5/4 월): Testaccio 제과점→팔라초 분석실. 입찰 «Autostrada del Sole Basso»(SAAM, 공고 4/14): 로트1 평지구간 11.2억 + 로트2 터널·고架 7.8억 = 총 19억 유로, 응찰 5/29(금) 12:00. 협약안 12.3(p.9)·p.14 위임 서식(RTI 1+최대 6 mandanti)·p.22 Arch. Aurelio Cantarini(로마·루가노, 설계·감독·준공 3역). 익명 쪽지는 평범한 종이·펜·«갈고리 없는» 교차선+점 sigla(C 등급); RUP Ing. Roberto Mancini. 후크: 수요일 명부 개설, 14개 이름(Edilmare·Tirrena 포함).
+- 2화(5/5 화~5/6 수): 명부 14개 사→3 RTI. RTI-1 «Sole Basso» 대표사 Costruzioni Meridionali S.p.A.(Catanzaro, Ferdinando Laudadio 61세, 지분 58%, 매출 1.82억) + 6 mandanti(Tirrena Servizi S.p.A., Edilmare S.r.l., Gallerie del Pollino, Impianti Mediterranei, Cava San Biagio, Segnaletica Ionica); Tirrena·Edilmare 둘 다 revisore unico Dott. Enrico Falchi(A등급). RTI-2 Impresa Lucana Strade(Potenza, mandante 3, «Via del Sud»), RTI-3 Gruppo Appenninico Lavori(Campobasso, Terrazzamenti Sud)+5/6 추가 Sartorio Costruzioni(5부 «Marina con vele» 14.8만 유로 경매와 연결). 후크: 5/12 sopralluogo.
+- 3화(5/12 화, 칼라브리아 Alaco 계곡): 서명부·버스 2대(Titina 1호, 나머지 2호)·Calvi(Cantarini 스튜디오 조수)가 질문 대행, Cantarini 불참. Laudadio·Trimboli, Sartorio 기술책임자(베르가모)와 Pasquini(Gruppo Appenninico)의 귓속말. 루카 «Marini»·카밀라 «Serra»·Titina 가명. 후크: 주차장 Pasquini «Chi vince lo sanno già a Lugano».
+- 4화(5/14 목, EUR): 질의서 4개 10:26 포털 제출, 11:10 RUP Mancini 공개 접견(«공고 이후 접촉 제한·모든 응찰자에게 공개되는 답»), 12.3조는 «협약 표준안에서 왔다»고만 말함. SAAM 법무 과장 Dott.ssa Valentina Orsini가 12.3에 관해 «내부 노트» 작성(존재만 확인, C등급; 문서에서는 성을 쓰지 않고 «ufficio legale 내부 문서»). Carrera 9:30 별도 면담. 후크: 31조 변경 최대 30%, 단가표 없음 → 5/19.
+- 5화(5/19 화): 협약안 31조(변경 최대 30%)·Allegato T-3 보충 단가표, 19억의 20% = 3.8억 모형, 17개 «coordinamento/조정 서비스» 항목이 지역 가격보다 비쌈; 감독관=준공검사자 설계 충돌, Cantarini 3역 조항. 후크: 5/21 17개 항목 실행자 추적.
+- 6화(5/21 목, 칼라브리아·로마): 하도급 사슬 Costruzioni Meridionali→Tirrena Servizi→Noleggi Ionio S.r.l.(자본 최소·관리자 82세)→소유주들(Scalfo/Mimmo). Noleggi Ionio 송장 수신처는 전부 «Casella postale 3318, 6900 Lugano»(단일 출처). 후크: 루가노 사서함.
+- 7화(5/26 화, 마감 3일 전): 포털 공개 로그 5/25 23:47 파도 — Sole Basso에서 Segnaletica Ionica 탈퇴·Ausonia Impianti S.r.l.(5/20 지분을 루가노 Fidelago SA에 양도) 가입, 23:52:10 Sole Basso 입찰보증 Ceresio Garanzie SA(루가노·Como 대리점; 5/19 신청, 조건부 등재), Via del Sud 측 mandante 교체. 공증문서고 종이의 갈고리 «L»(non prova nulla). 17:59:21 «Studio Cantarini & Partners SA, Lugano» Sole Basso mandante 추가(Gallerie del Pollino 5/20 탈퇴 빈자리 → 다시 mandanti 6곳), 18:00 구성 동결.
+- 8화(5/29 금 12:00 마감·14:30 개찰, Sala Appia): 봉투 9개(마지막 4개가 11:48~11:59:31에 몰림), 의장 Ranieri·RUP Mancini 낭독·Orsini 출석 호명. 할인율: Tecnostrade 19.76, Vallesabbia 24.63, Adriatico Nord 26.47, Pianura 22.08, Lombarda 15.92, Appenninico 29.17(13.4577억), Via del Sud 29.18(13.4558억), Sole Basso 29.21(13.4501억), Alpina 17.44. Calvi가 Cantarini 대리·apostille. 후크: 6/1 임시 순위표 1위 29.21에 «verifica di congruità».
+- 9화(6/3 수): RUP Mancini가 6/1 congruità 서한(보완 6/9 마감), 같은 오타·엑셀 서식, 할인율 뭉침, «coordinamento» 17개 항목(323 해당가 이하·17 초과, p.56 마진 회수 문장). Orsini 이름은 공식 문서에 등장 → 접촉 금지. 후크: 17개 항목이 6/8~9 칼라브리아 현장 확인 대상.
+- 10화(6/8 월~6/9 화, Torrente Alaco 시범구간): 안내판 «impresa esecutrice Tirrena Servizi S.p.A.», «progettazione e DL: Cantarini & Partners SA», 22명 신고, Noleggi Ionio 장비; 반장 증언(월급 지연), 후크: 목요일마다 루가노에서 오는 기술자와 스위스 번호판(Gori).
+- 11화(6/15 월, 도서관 카페 Caffè del Gelso): Orsini 접근. 3월 초 12.3 검토 후 2.5쪽 노트, 등록번호 UL/2026/0118(전자본 «Atti preparatori — riservati», 종이본 지하 B 선반), 상급자가 «archiviala»; 아는 사람: 상급자·기록 담당·Mancini(4월부터). 루카의 세 가지 약속, 서면 조서. 후크: 일요일 밤 스위스 도메인 이메일, 노트 존재를 누가 알았나.
+- 12화(6/22 월): 설계·감독·준공 3역 겸임, Cantarini의 3/19 «이해충돌 부재 선언서»(prot. 0731), 3월에 떠나 4/1부터 루가노 «Lario Advisory SA»(2/9 설립) senior advisor가 된 검증부서장 Brambilla; 송부 서한에 1993년 등불+세 물결 워터마크(카밀라 A등급), 같은 워터마크가 Mancini 서명 내부 서류에도 있음(관찰 B). 후크: 6/29 루가노.
+- 13화(6/29 월, 루가노): 공개 상업등기부에서 via del Sasso Rosso 12번지에 Studio Cantarini & Partners SA(2층, 2011 등기, 자본 10만 CHF; Cantarini 이사회 의장), Fiduciaria Rondò SA(3층), Lario Advisory SA(4층); 변호사 Marco Bernasconi의 «정식 경로(공조)» 설명, 안 들어가고 안 찍음. 후크: 카페 «Caffè della Posta»의 초록 스카프·초록 책(Graziani «답은 다른 언어와 다른 도장으로 온다»).
+- 14화(7/6 월): 2위 RTI Via del Sud(Lucana)가 TAR에 임시 낙찰(Sole Basso, 6/24 통지) 취소 소송(이상 저가·대표사 요건·«coordinamento» 맞춤 의혹), 감정서 12번·단가표 7번; 법원이 21:12 결정으로 SAAM에 12.3 관련 내부 법률 노트(UL/2026/0118) 등 3개 문서를 7/10(금) 12:00까지 제출하라 명령. 후크: Orsini와의 22:15 통화·보호 문제.
+- 15화(7/10 금~7/12 일): 12.3 계보(14.3→부속서 C→12.3), 17개 항목 «임대료», Cantarini 3역·루가노·인사 이동 사슬, 가설표(녹/황/적). Monteforte 앞 최종 브리핑: AVA가 낙찰 정지, Orsini 보호조치(조서 접수, 이름 비공개, 월요일부터 검찰 연락선), «Presidente»는 열린 가설; 옥상 건배, 일요일 토디 점심(Teresa의 린넨 수첩 커버 «Scrivi quello che sai, lascia in bianco quello che non sai»). 7부 후크: 갈고리 «L» 서명 봉투(상아색 워터마크 종이, 로마 소인, 아벤티노 발신지) «Il Giardino apre in autunno. Il suo posto è già preparato.» — 루카의 «자리»를 누가 왜 미리 준비했나(→ 7부 «Il Giardino Nero»).
+
+## 7부 «Il Giardino Nero» (검은 정원) — 로마·토스카나·피렌체·시칠리아 — 15화 — La Casa의 사교·후원 네트워크 — 난이도 B1~B2(방언 장면 B2)
+후크: 6부 15화 말 봉투 «Il Giardino apre in autunno. Il suo posto è già preparato.»(갈고리 서명). «Il Giardino Nero»는 La Casa의 가상 사교 클럽/후원 네트워크(정원 별장에서 가을 시즌에 열리는 비공개 모임; 회원 추천제; 상징 식물: 검은 장미·사이프러스·«lanterna»). 모든 인물·장소 가상. Carrera 검사의 서면 승인 하에 Luca가 «후보 회원»으로 접근(합법적 수사 보조, 선동·함정 금지). 팀 고정. 방언 장면(토스카나·시칠리아) 일부는 표준어 병기. 새 인물(안): 후견인 Contessa GIULIANA BARDELLI(70대, 은퇴한 미술 후원가, 정원 별장 «Villa Cipressina» 소유, 겉은 다정하나 문지기 역), 총무 Dott. ORAZIO PELLEGATTA(60대, 초대장 담당), 정원사 CESARE(80대, 방언 쓰는 증인), 젊은 회원 후보 MATTEO RINALDI(30대, 야심가, 경쟁자), Don ALFREDO(은퇴 사제, 회원). 고정 시간표: 2026년 가을. ep1 9/7(월), ep2 9/10, ep3 9/15, ep4 9/22, ep5 9/29, ep6 10/6, ep7 10/13, ep8 10/17(토, 첫 모임), ep9 10/24, ep10 10/31(밤), ep11 11/7, ep12 11/14, ep13 11/21, ep14 11/28, ep15 12/5.
+| 화 | 제목 | 무대 | 줄거리 | 첩보 기술 |
+|---|---|---|---|---|
+| 1 | La lettera (편지) | 로마 | 초대장 분석, 승인 절차(Carrera·Graziani), 위험 평가. | 장기 침투의 합법 틀 |
+| 2 | Il padrino (후견인) | 로마 | 회원 추천 구조 이해, 후견인 후보 접근. | 신뢰 사슬 읽기 |
+| 3 | La leggenda (신원 설정) | 로마 | 장기 위장 신분 «Luca Ferrante» 구축, 서류·이력. | 장기 위장 신분 유지 |
+| 4 | Il colloquio (면접) | 로마 | 후견인과의 비공식 면접, 질문 방어. | 신원 질의 방어 |
+| 5 | La Cipressina (치프레시나) | 토스카나 | 정원 별장 방문, 정원·건물·인물 관찰. | 사교 공간 정찰 |
+| 6 | Il giardiniere (정원사) | 토스카나 | 정원사 Cesare와 대화(방언), 과거 증언. | 방언·구술 정보 수집 |
+| 7 | I nuovi soci (신입 회원) | 로마·피렌체 | 경쟁 후보 Matteo와 동선, 사회공학 시도 방어. | 사회공학 방어 |
+| 8 | La prima sera (첫 저녁) | 토스카나 | 첫 모임, 좌석·의례·언어 관찰. | 사교 모임 의례 읽기 |
+| 9 | Il codice dei fiori (꽃의 규약) | 토스카나 | 꽃 배치로 신호하는 방식 해독. | 은유적 신호 체계 해독 |
+| 10 | La notte di San Martino (성 마르티노의 밤) | 토스카나 | 만찬 중 사고(정전), 혼란 속 관찰. | 혼란 상황 관찰 |
+| 11 | Il don (사제) | 로마 | Don Alfredo 평가, 선의의 협조자. | 협조자의 압박 평가 |
+| 12 | L'asta silenziosa (침묵 경매) | 피렌체 | 자선 침묵경매의 장부, 회원 결속. | 결속 의례와 자금 흐름 |
+| 13 | Il sospetto (의혹) | 토스카나 | Luca의 위장이 의심받는 순간, 탈출 계획. | 위장 노출 대응 |
+| 14 | La contro-lista (역명부) | 로마 | 회원 명부(합법적 경로 확보 부분) 대조. | 명부 분석 |
+| 15 | Il giardino chiude (정원이 닫힌다) | 로마 | 브리핑, 회원 윤곽, 8부 «Il Libro dei Ricatti» 연결. | 구조 브리핑 |
