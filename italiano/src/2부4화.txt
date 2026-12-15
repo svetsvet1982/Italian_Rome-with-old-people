@@ -1,0 +1,360 @@
+# META
+part: 2
+ep: 4
+title_it: Il subappalto
+title_ko: 하청
+subtitle: 자금 흐름 추적 — 송장 읽기, 계좌이체 사슬, 급여 대 현금, 부가세 회전, 그리고 현금이 다시 돌아오는 문
+level: A2 일상 + B1 서사 + B2 전문(송장·대조·의심거래)
+setting: 토리노 (AISE 임시 사무실 → 파스티체리아 → 반냐 카우다 식당 → 장부 작업 → 밤 영상통화)
+technique: 자금 흐름 추적(follow the money) — 송장 해부(번호·날짜·부가세 번호·설명·금액·지급 계좌), 발주·진행확인·송장·이체의 대조(riconciliazione), 둥근 금액과 일련번호 이상 징후, 급여 대 현금 인출 비교, 부가세 회전(유령 공급자) 기초, 현금이 시스템으로 다시 들어오는 지점 찾기, 의심거래 보고와 검사 허가 하의 정식 자료 요청(해킹 금지)
+note: 사바우다 시멘티가 바카리의 하청 회사에, 하청 회사가 다시 작은 업체들에 일을 넘기는 «3단 하청»의 송장과 계좌 이체를 팀이 장부 위에서 따라간다. 자금 추적은 «얼마가 어디서 나와 어디로 가는가»를 대조하는 기술이며, AISE는 검사 안셀미의 허가를 받은 정식 요청으로 얻은 자료만 읽고 해킹은 하지 않는다. 모든 인물·기관·사건은 허구이다. 표현 초점: 장부와 송장을 읽는 표현, 숫자를 비교하고 의심하는 표현, 식당에서 음식을 권하고 가족과 화상통화로 안부를 묻는 표현.
+next: 2부 5화 «Tunisi, prima tappa»(튀니스 첫 기착): 루카는 제노바에서 야간 연락선을 타고 튀니지로 건너가 파트너 기관의 연락관 나빌 하므디를 처음 만난다. CS-14 상자가 라데스 항에 닿기 전에 서류와 항구의 길을 먼저 읽어야 한다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 장부보다 커피를 먼저 이해하는 사람
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 점심 자리에서만 진짜 지시를 내림
+DARIO | 다리오 피오레 — 분석관, 장부를 요리책처럼 읽음
+MARIA | 마리아 보르그 — 몰타 출신 증인 겸 분석가, 숫자에 강하고 긴장하면 농담을 함
+ANSELMI | 안셀미 검사 — 수사 허가를 내리는 검사, 전화로 등장
+ELENA | 엘레나 로타 — Nodo Quarzo 보안 책임자, 전화로 등장
+BANCONIERA | 파스티체리아 여주인 — 토리노 제과점 주인
+OSTE | 식당 주인 — 반냐 카우다 식당 «Il Fojot» 주인
+TERESA | 테레사 베네데티 — 루카의 어머니, 비테르보에서 영상통화로 등장
+ALDO | 알도 베네데티 — 루카의 아버지, 영상통화로 등장
+
+# SCENE 1 — LA LASAGNA A TRE PIANI
+VITTORIA: Buongiorno a tutti, e prima che qualcuno mi chieda dove sono i miei appunti: li ho lasciati a Roma, perché stamattina vi spiego il cantiere con una lasagna. Dario, mi serve un foglio bianco e qualcosa con cui scrivere, e Luca, per favore, siediti prima che il caffè si raffreddi nelle tue mani.
+> 모두 좋은 아침. 내 메모는 어디 있느냐고 묻기 전에 말해 둘게. 로마에 두고 왔어. 오늘 아침엔 공사장을 라자냐로 설명할 거야. 다리오, 백지 한 장과 쓸 것 좀 줘. 루카, 커피가 손에서 식기 전에 제발 앉아.
+DARIO: Eccole il foglio, e permetta che le dica che in tutta la mia carriera nessuno mi ha mai chiesto una lasagna di prima mattina. Non mi lamento, eh: se la tavola è apparecchiata con le parole giuste, io mangio qualunque cosa. Anche le fatture.
+> 여기 있어요. 그리고 말씀드리자면 제 경력을 통틀어 이른 아침에 라자냐를 청한 분은 처음이에요. 불평하는 건 아니에요. 식탁이 알맞은 말로 차려져 있으면 저는 뭐든 먹으니까요. 송장도요.
+VITTORIA: Allora segui. Il piano di sopra, la sfoglia pulita con la besciamella, è Sabauda Cementi: la torre di vetro, i bilanci certificati, il logo sul cartello del cantiere. Quando un giornalista fotografa il cantiere, fotografa questo piano, e non c'è niente di sbagliato in quello che si vede.
+> 그럼 따라와. 위층, 베샤멜을 얹은 깨끗한 면 층은 사바우다 시멘티야. 유리 타워, 인증받은 재무제표, 공사장 표지판의 로고. 기자가 공사장을 찍으면 이 층을 찍는 거고, 눈에 보이는 건 아무 문제도 없지.
+VITTORIA: Il piano di mezzo, il ragù che tiene tutto insieme, è Subalpina Appalti di Bruno Vaccari: ventisei operai registrati, un ufficio a Orbassano e la parola «appalto» scritta su ogni documento. Sabauda gli affida il lavoro, e Vaccari a sua volta lo divide con altri, ed è qui che comincia l'ultimo piano.
+> 중간층, 전체를 붙잡는 라구는 브루노 바카리의 수브알피나 아팔티야. 등록된 노동자 26명, 오르바사노의 사무실, 모든 서류에 적힌 «도급»이라는 단어. 사바우다가 일을 맡기면 바카리가 다시 다른 업체들과 나누고, 마지막 층은 거기서 시작돼.
+LUCA: E il piano di sotto è quello che si attacca alla teglia, immagino: la parte bruciata che nessuno vuole guardare ma che tiene la forma. Io preferisco il formaggio filante in mezzo, però capisco il disegno: più scendi, più i nomi sono piccoli, più le fatture sono vaghe e meno gente si sente responsabile.
+> 그리고 아래층은 팬에 눌어붙는 층이겠죠. 아무도 보고 싶어 하지 않지만 모양을 지탱하는 탄 부분. 나는 가운데 늘어나는 치즈가 더 좋지만 그림은 알겠어. 내려갈수록 이름은 작아지고 송장은 모호해지고 책임을 느끼는 사람은 줄어든다는 거지.
+MARIA: In Malta diciamo che l'ultimo piano è quello dove abitano i cugini del cugino. Scusate la battuta, è che quando mi dicono «tre livelli» io penso subito a sei persone che si passano un fascicolo senza leggerlo, e poi mi viene l'orticaria.
+> 몰타에서는 맨 아래층에 사촌의 사촌들이 산다고 해요. 농담해서 미안해요. «세 단계»라는 말을 들으면 바로 여섯 사람이 서류철을 읽지도 않고 돌리는 모습이 떠올라서요. 그러면 두드러기가 나요.
+VITTORIA: Brava, perché è esattamente questo il punto. Un subappalto in sé è legale e comune, come il ragù è legale e comune; il problema nasce quando a ogni passaggio il lavoro si fa più piccolo e la fattura più grande, finché in fondo restano ditte che hanno nome, partita IVA e conto in banca ma non hanno un solo operaio.
+> 잘했어, 바로 그게 요점이야. 하청 자체는 합법적이고 흔해. 라구가 합법적이고 흔한 것처럼. 문제는 단계마다 일은 작아지고 송장은 커져서, 맨 아래에 이름과 부가세 번호와 은행 계좌는 있는데 노동자는 한 명도 없는 업체들만 남는 경우야.
+DARIO: Cioè un ristorante che serve il menu degustazione senza avere la cucina, e fattura pure il vino. Posso scrivere questa frase sulla lavagna? La uso nella prossima riunione di condominio.
+> 그러니까 주방도 없이 시식 코스를 내고 와인값까지 청구하는 식당이네요. 이 문장을 칠판에 써도 돼요? 다음 아파트 관리 회의에서 쓸래요.
+LUCA: Aspetta, però: la domanda che mi interessa è un'altra. Abbiamo ventisei operai e un prelievo di 39.900 euro in contanti ogni giovedì, e nessuno di noi ha ancora messo le due cose una accanto all'altra. Come si fa a dire che qualcosa non torna, senza limitarsi a «mi sembra strano»?
+> 잠깐, 그래도 내가 관심 있는 질문은 다른 거야. 노동자 26명, 그리고 매주 목요일 현금 39,900유로 인출. 우리 중 아무도 두 가지를 아직 나란히 놓아 보지 않았어. «이상해 보인다»에서 그치지 않고 뭔가 맞지 않는다고 어떻게 말하지?
+VITTORIA: Con la tecnica di oggi, che ha un nome da banca e una sostanza da cucina: seguire il denaro. In inglese follow the money. L'idea è questa: i fatti, le persone e le bugie cambiano, ma i soldi lasciano una traccia in ogni passaggio, e una traccia si può contare, confrontare e rimettere in ordine.
+> 오늘의 기술로. 이름은 은행 같고 본질은 부엌 같은 기술이야. 돈을 따라가기. 영어로는 follow the money. 사실과 사람과 거짓말은 바뀌어도 돈은 매 단계에 흔적을 남기고, 흔적은 세고 비교하고 다시 정리할 수 있다는 생각이지.
+MARIA: Allora io faccio la parte noiosa: i numeri. Se Dario mi lascia le fatture, io le metto in colonna, e se una cifra è sporca la sento nelle dita, come il formaggio quando è andato a male.
+> 그럼 저는 지루한 부분, 숫자를 맡을게요. 다리오가 송장을 주면 제가 열로 정리하고 숫자가 더러우면 손가락으로 느껴요. 상한 치즈처럼요.
+DARIO: Piano, piano, che l'ordine delle cose lo decido io: le fatture sono ricette, e tra me e i numeri c'è una storia d'amore vecchia di anni. Però ti concedo la colonna degli importi, così a fine giornata vediamo chi ha letto meglio.
+> 천천히, 천천히요. 순서는 제가 정해요. 송장은 레시피고 저와 숫자 사이엔 몇 년 된 사랑 이야기가 있어요. 하지만 금액 열은 양보할게요. 그러면 하루가 끝날 때 누가 더 잘 읽었는지 알 수 있죠.
+VITTORIA: Ottimo, si fa a gara, ma con una regola: tutto quello che leggete viene da richieste formali e documenti consegnati con un'autorizzazione. Non entriamo in nessun sistema e non apriamo nessuna porta che non ci sia stata aperta; chi lo dimentica esce dalla squadra e dalla cucina.
+> 좋아, 경쟁은 해도 되지만 규칙이 하나 있어. 너희가 읽는 건 전부 정식 요청과 허가와 함께 전달된 문서에서 나온 거야. 어떤 시스템에도 들어가지 않고 열어 주지 않은 문은 열지 않아. 잊는 사람은 팀에서도 주방에서도 나가는 거야.
+LUCA: Messaggio ricevuto, capa. Ci vediamo alla lavagna, e se qualcuno ha bisogno di me sarò fuori a cercare un caffè che non sappia di bollitore.
+> 알겠습니다, 국장님. 칠판 앞에서 봐요. 나를 찾는 사람이 있으면 주전자 맛 안 나는 커피를 찾으러 나가 있을게요.
+
+# SCENE 2 — [일상] BICERIN E GIANDUIOTTI
+LUCA: Buongiorno, signora. Io vorrei tre bicerin, di quelli veri, con il cioccolato sotto e il caffè in mezzo e la panna in cima senza mescolare, perché a Torino mi hanno spiegato che chi mescola il bicerin non lo capisce.
+> 안녕하세요. 저는 비체린 세 잔을 주세요. 진짜 방식으로요. 아래에 초콜릿, 가운데 커피, 위에 크림을 섞지 않고요. 토리노에서 비체린을 섞는 사람은 이해하지 못한 거라고 배웠거든요.
+BANCONIERA: Ha ragione, e le dico di più: chi lo mescola paga lui, è la regola della casa da quarant'anni. Vi servo al tavolino in fondo, che c'è più luce e meno spifferi, e intanto assaggiate i gianduiotti che ho appena sfornato.
+> 맞는 말씀이에요. 더 말씀드리면 섞는 사람이 값을 내는 게 사십 년 된 이 집의 규칙이에요. 안쪽 작은 테이블로 갖다 드릴게요. 빛은 더 들고 바람은 덜 들어와요. 그동안 막 만든 잔두이오티를 맛보세요.
+MARIA: Posso dire che a Malta i cioccolatini non si mangiano, si respirano? Scusate, è l'effetto dei numeri: più passo ore su colonne di cifre, più la mia testa fa uscire frasi dolci che non servono a niente.
+> 몰타에서는 초콜릿을 먹는 게 아니라 들이마신다고 해도 될까요? 미안해요, 숫자 탓이에요. 숫자 열을 오래 볼수록 머리가 쓸데없는 달콤한 말을 내놓아요.
+DARIO: Prima che si ordini altro, devo fare una dichiarazione solenne: oggi io leggo le fatture e tu leggi i bonifici, perché le fatture sono un racconto e i bonifici sono una lista della spesa. Io non lascerò che una contabile maltese mi insegni a leggere una descrizione di lavori.
+> 뭔가 더 시키기 전에 엄숙한 선언을 해야겠어요. 오늘은 제가 송장을 읽고 마리아가 이체를 읽어요. 송장은 이야기고 이체는 장 보기 목록이니까요. 몰타 출신 회계 담당이 저한테 공사 내역 읽는 법을 가르치게 두지 않겠어요.
+MARIA: Io non sono una contabile maltese, sono un'analista che ha lavorato in uno studio notarile, e ti ricordo che il notaio Vella mi ha insegnato a diffidare di ogni fattura che dice «varie» o «lavori diversi». Se vuoi scommettere, scommetti: chi trova per primo una cifra sbagliata paga i prossimi tre bicerin.
+> 나는 몰타 출신 회계 담당이 아니라 공증인 사무소에서 일했던 분석가야. 그리고 벨라 공증인께서 «기타», «여러 작업»이라고 쓰인 모든 송장을 의심하라고 가르치셨다는 걸 기억해 둬. 내기하고 싶으면 해. 먼저 틀린 숫자를 찾은 사람이 다음 비체린 세 잔을 내는 거야.
+DARIO: Accettata, e ti avverto che io ho una squadra segreta di ricette e una memoria prodigiosa per le percentuali. Luca, tu fai da arbitro, con un'unica condizione: se hai sete, lo dici prima di bere, che non voglio bevande che compaiono nei verbali.
+> 받아들일게요. 경고하자면 저는 비밀 레시피 팀과 비율에 대한 놀라운 기억력이 있어요. 루카, 심판을 맡아. 조건은 하나, 목마르면 마시기 전에 말해요. 조서에 나오는 음료는 원하지 않으니까요.
+LUCA: Accetto l'incarico, ma da arbitro vi dico che il premio è già deciso: chi perde paga, e chi vince non deve fare il saputo per almeno una colazione. Signora, scusi, il bicerin era buono come dicono e il gianduiotto addirittura migliore, quanto le devo per tutti?
+> 심판 일을 받아들이죠. 하지만 심판으로서 말하는데 상은 이미 정해졌어요. 지면 값을 내고, 이기면 적어도 아침 한 번은 잘난 척하지 않는 거예요. 사장님, 실례합니다. 비체린은 소문대로 맛있었고 잔두이오토는 더 맛있었어요. 전부 얼마죠?
+BANCONIERA: Undici euro e cinquanta, e un consiglio gratis: se avete dei fogli da leggere con calma, qui accanto c'è il parco, e il parco non ha orecchie. Stiamo parlando di numeri, mi pare, perché ho sentito la signorina dire «percentuali»: se avete bisogno di un conto, io sono bravissima.
+> 11유로 50센트이고 공짜 조언 하나 드릴게요. 차분히 읽을 서류가 있으면 바로 옆에 공원이 있어요. 공원엔 귀가 없고요. 숫자 얘기를 하시는 것 같네요. 아가씨가 «비율»이라고 하는 걸 들었어요. 계산이 필요하면 저는 아주 잘해요.
+MARIA: Grazie mille, signora, ma il nostro è un conto da mensa di un'azienda: tante righe, molte volte la stessa. Io lo farò con una calcolatrice e molta pazienza, e se sbaglio, pagherò il caffè.
+> 정말 고맙습니다, 사장님. 하지만 저희 계산은 회사 구내식당 계산이에요. 줄이 많고 같은 게 여러 번 나오죠. 계산기와 인내로 할게요. 틀리면 커피값을 낼게요.
+DARIO: Lasciamo perdere che il bicerin sia pagato per sbaglio: in squadra la persona più precisa sarà sempre quella con meno ore di sonno. Andiamo, che le fatture non si leggono da sole.
+> 비체린값을 실수로 냈다는 얘긴 그만하죠. 팀에서 가장 정확한 사람은 늘 가장 잠을 덜 잔 사람이니까요. 가요, 송장은 혼자 읽히지 않아요.
+LUCA: Una cosa prima di uscire: se sento ancora un «io ho la memoria per le percentuali», vi faccio fare gli straordinari alla lavagna. Maria, dammi il cappotto, e tu, Dario, porta il sacchetto dei gianduiotti, che quello è un documento da conservare.
+> 나가기 전에 하나. «나는 비율 기억력이 있어»라는 말을 한 번 더 들으면 칠판 앞에서 야근시킬 거야. 마리아, 코트 줘. 다리오, 잔두이오티 봉지는 네가 들어. 그건 보존해야 할 문서니까.
+MARIA: Scherzi? Quel sacchetto lo porto io, che un'analista sa dove sono le prove. E Dario, a proposito della scommessa: se vinco, voglio che mi spieghi che cosa c'entra una lasagna con un'imposta.
+> 농담이야? 그 봉지는 내가 들 거야. 분석가는 증거가 어디 있는지 아니까. 다리오, 내기 얘기 말인데, 내가 이기면 라자냐가 세금이랑 무슨 상관인지 설명해 줘.
+DARIO: Con piacere, ma lo farò soltanto dopo che avrò letto la prima fattura. Siamo pronti: la colonna è tua, la descrizione è mia, e lasciamo a Luca la parte più nobile, cioè bere e dire «ovvio».
+> 기꺼이요. 하지만 첫 송장을 읽은 뒤에 할게요. 준비됐어요. 열은 네 거, 내역은 내 거. 가장 고귀한 부분인 마시고 «뻔하지»라고 말하는 건 루카에게 맡기고요.
+LUCA: Ho sentito, e mi è piaciuto il tono: «ovvio» lo dico solo quando ho ragione. Su, torniamo, che a quest'ora la signora di Aldo Benedetti direbbe che il lavoro non si fa con la tazzina in mano.
+> 들었어. 말투가 마음에 들었어. «뻔하지»는 내가 맞을 때만 말해. 자, 돌아가자. 이 시간이면 알도 베네데티의 부인이 일은 찻잔을 들고 하는 게 아니라고 하실 거야.
+
+# SCENE 3 — LEGGERE UNA FATTURA
+DARIO: Signori, a tavola. Davanti a voi, la fattura numero uno di una ditta che si chiama «Edilpiana Valle S.r.l.s.»: una società semplificata nata quattordici mesi fa, con un capitale sociale che non basterebbe a comprare un'impastatrice. Importo: quarantottomila euro tondi, più l'IVA al ventidue per cento, cioè cinquantottomilacinquecentosessanta.
+> 여러분, 식탁에 앉으세요. 앞에 놓인 건 «에딜피아나 발레 유한회사»라는 업체의 송장 1번입니다. 14개월 전에 생긴 간이 유한회사로 자본금은 반죽기 하나 살 수 없는 정도죠. 금액은 딱 4만 8천 유로에 부가세 22퍼센트를 더해 5만 8,560유로입니다.
+LUCA: Intanto mi fermo sul numero: «numero uno», dopo quattordici mesi di attività? Una ditta che lavora da più di un anno dovrebbe avere già numerato decine di fatture, e invece qui sono le prime. Oppure ha cominciato a lavorare adesso, oppure qualcuno la usa soltanto per questo.
+> 우선 번호에서 멈출게. «1번»? 14개월 영업한 업체라면 벌써 수십 장을 발행했어야 해. 그런데 여기가 첫 번째야. 이제 막 일을 시작했거나, 누군가 이 일에만 쓰고 있다는 거지.
+DARIO: Questo è il primo ingrediente della ricetta: il numero progressivo. Un ristorante che apre e dà il primo scontrino col numero ottocento sta barando, e uno che dà il numero uno dopo un anno vi sta raccontando una storia, che spesso non è quella vera. Secondo ingrediente: la data. Sabato quattordici, un giorno in cui in cantiere non si lavora.
+> 이게 레시피의 첫 재료, 일련번호예요. 문을 열자마자 첫 영수증에 800번을 찍는 식당은 속이는 거고, 1년 뒤에 1번을 찍는 식당은 이야기를 하는 건데 그건 대개 진짜 이야기가 아니죠. 두 번째 재료는 날짜. 14일 토요일이에요. 공사장에선 일하지 않는 날이죠.
+MARIA: E io aggiungo il terzo ingrediente: la descrizione. Cito: «Casseratura e armatura solai, piano nono, comprensiva di manodopera e noli». Nessun metro quadro, nessun prezzo unitario, nessun riferimento al contratto, e il nono piano nemmeno esiste ancora: la torre è arrivata al sesto.
+> 세 번째 재료는 제가 더할게요. 내역이에요. 인용하죠. «9층 슬래브 거푸집 및 철근 조립, 인건비와 장비 임대료 포함». 제곱미터도 단가도 계약 번호도 없고, 9층은 아직 존재하지도 않아요. 타워는 6층까지만 올라왔어요.
+LUCA: Aspetta, voglio essere sicuro di aver capito. Un lavoro che non può essere stato fatto, perché il piano non c'è, viene fatturato a una ditta con la stessa data di un sabato in cui nessuno lavora. Questo, per me, non è ancora una prova, è soltanto una puzza, e io ho il naso fino ma devo sapere come lo scrivo nel rapporto.
+> 잠깐, 제대로 이해했는지 확인하고 싶어. 층이 없으니 할 수 없는 작업이, 아무도 일하지 않는 토요일 날짜로 한 업체에 청구됐다. 내가 보기엔 이건 아직 증거가 아니라 냄새일 뿐이야. 나는 코가 좋지만 보고서에 어떻게 쓸지는 알아야 해.
+DARIO: Ecco il metodo, scritto come lo scriverebbe un cuoco: l'anatomia di una fattura ha sette pezzi. Il numero, la data, chi emette con partita IVA, chi riceve, la descrizione, l'importo con l'imposta, e per ultimo il pagamento: l'IBAN su cui è stato versato il denaro. Una fattura onesta ha tutti e sette i pezzi precisi; una falsa di solito ne ha uno solo preciso, l'importo.
+> 방법은 이거예요. 요리사가 쓰듯 쓸게요. 송장의 해부는 일곱 조각이에요. 번호, 날짜, 부가세 번호를 가진 발행자, 받는 사람, 내역, 세금 포함 금액, 마지막으로 지급, 즉 돈이 들어간 IBAN. 정직한 송장은 일곱 조각이 다 정확하고 가짜는 대개 하나만 정확해요. 금액이요.
+MARIA: Il pagamento, infatti, è la parte più bella. Questa fattura è stata saldata lo stesso giorno in cui è stata emessa, per bonifico dal conto di Subalpina Appalti, e mi chiedo: quale impresa seria incassa cinquantottomila euro il sabato, senza una bolla di consegna e senza uno stato di avanzamento dei lavori?
+> 지급이 가장 재미있는 부분이에요. 이 송장은 발행한 날 바로 바카리 회사 계좌에서 이체로 결제됐어요. 그런데 어떤 진지한 업체가 납품서도 공정 확인서도 없이 토요일에 5만 8천 유로를 받나요?
+LUCA: Chiariscimi una parola: stato di avanzamento dei lavori, o come si chiama. Io di cantieri capisco solo che fanno rumore alle otto di mattina.
+> 용어 하나만 설명해 줘. 공정 확인서였나, 뭐라고 부르는지. 나는 공사장에 대해 아침 8시에 시끄럽다는 것밖에 몰라.
+MARIA: Si abbrevia «SAL». È un foglio firmato dal direttore dei lavori in cui c'è scritto: fino a questa data, è stato fatto questo, per questo valore. Senza il SAL non si paga, come senza ricevuta di cottura non si porta fuori la torta: è la prova che le cose sono avvenute, non solo che qualcuno ha chiesto di essere pagato.
+> «SAL»이라고 줄여 불러요. 공사 감독이 서명한 서류로 «이 날짜까지 이것이 이 가치만큼 이루어졌다»고 적혀 있죠. SAL이 없으면 지급하지 않아요. 굽기 확인 없이는 케이크를 내가지 못하는 것처럼요. 일이 실제로 일어났다는 증거지, 누가 돈을 달라고 했다는 증거가 아니에요.
+DARIO: E qui si fa la riconciliazione, parola che a casa mia ha il profumo della domenica: quattro carte che devono coincidere. L'ordine di lavoro, il SAL, la fattura e il pagamento. Se tutte e quattro dicono la stessa cosa, il piatto è vero; se ne manca una, il piatto è finto; se ne mancano tre, qualcuno ha disegnato il menu senza cucinare.
+> 그리고 여기서 대조, 즉 리콘칠리아치오네를 해요. 우리 집에서는 일요일 냄새가 나는 단어죠. 일치해야 하는 서류 네 장이에요. 작업 지시서, SAL, 송장, 지급. 넷이 같은 말을 하면 진짜 요리고, 하나가 빠지면 가짜 요리고, 셋이 빠지면 누군가 요리하지 않고 메뉴만 그린 거예요.
+LUCA: E qui, di quelle quattro carte, Edilpiana ne ha quante?
+> 그런데 에딜피아나는 그 네 장 중에 몇 장을 갖고 있죠?
+MARIA: Una e mezza: la fattura e il pagamento. Gli altri due non esistono, perché li ho cercati nelle carte arrivate e non ci sono. Vi dico anche una cosa che mi ha fatto ridere di nervoso: la fattura dopo questa ha l'importo identico, quarantottomila, e quella dopo ancora uguale. Tre fatture da quarantottomila nella stessa settimana: non so voi, ma i miei lavori non costano mai una cifra così gentile.
+> 한 장 반이에요. 송장과 지급이요. 나머지 둘은 도착한 서류에서 찾아봤는데 없어요. 긴장해서 웃음이 난 것도 말씀드릴게요. 이 다음 송장도 금액이 똑같이 4만 8천이고 그다음도 같아요. 같은 주에 4만 8천짜리 송장 세 장이에요. 여러분은 모르겠지만 제 공사비는 한 번도 이렇게 친절한 숫자였던 적이 없어요.
+DARIO: Il numero tondo, esatto: mai fidarsi di un importo che finisce con tre zeri in un lavoro con materiali, manodopera e noli. La vita reale produce prezzi irregolari, come il formaggio produce buchi; i prezzi rotondi nascono a tavolino, quando qualcuno ha deciso prima la cifra e poi ha inventato il lavoro.
+> 둥근 숫자죠, 맞아요. 자재와 인건비와 장비가 들어가는 공사에서 동그라미 세 개로 끝나는 금액은 절대 믿으면 안 돼요. 현실은 치즈에 구멍이 나듯 불규칙한 가격을 만들어요. 둥근 가격은 책상에서 태어나요. 누군가 금액을 먼저 정하고 나서 일을 지어낸 거죠.
+LUCA: Segno sul mio quaderno: tre fatture uguali nella stessa settimana, numero progressivo basso, descrizione senza misure, pagamento immediato. Dario, tu sei un cuoco da fatture, ma ora voglio sapere se il mio sospetto regge davanti a una persona che il lavoro lo ha fatto davvero: quanto vale un solaio, al metro quadro?
+> 내 수첩에 적어 둘게. 같은 주에 똑같은 송장 세 장, 낮은 일련번호, 치수 없는 내역, 즉시 결제. 다리오, 너는 송장 요리사지만 이제 일을 실제로 해 본 사람 앞에서도 내 의심이 버티는지 알고 싶어. 슬래브는 제곱미터당 얼마지?
+MARIA: Ho una risposta da fonti aperte: il prezzo medio di casseratura e armatura è tra cinquanta e novanta euro al metro quadro. Con quarantottomila euro, Edilpiana dichiara di aver lavorato su quasi seicento metri quadri in una sola settimana, e il nono piano della torre ne ha circa quattrocento. Il conto non torna nemmeno a farlo male.
+> 공개 자료에서 얻은 답이 있어요. 거푸집과 철근 조립의 평균 가격은 제곱미터당 50~90유로예요. 4만 8천 유로면 에딜피아나는 일주일에 거의 600제곱미터를 작업했다고 주장하는 건데, 타워 9층은 약 400제곱미터예요. 대충 계산해도 안 맞아요.
+
+# SCENE 4 — LE RICHIESTE LECITE
+VITTORIA: Prima che qualcuno si entusiasmi, voglio chiarire come ci sono arrivate quelle carte, perché a questa squadra piace sentirsi geniale e non c'è niente di geniale nel sapere dove cercare. Le fatture di Subalpina e i movimenti dei suoi conti ci sono stati consegnati dalla dottoressa Anselmi, in base a un decreto che il magistrato ha firmato venerdì.
+> 누가 흥분하기 전에 그 서류들이 어떻게 우리에게 왔는지 분명히 해 둘게. 이 팀은 천재가 된 기분을 좋아하는데 어디를 봐야 할지 아는 건 전혀 천재적인 일이 아니야. 수브알피나의 송장과 계좌 거래 내역은 안셀미 검사님이 우리에게 넘겨주셨어. 검사님이 금요일에 서명한 결정문에 따라서야.
+DARIO: Posso chiedere una cosa da ignorante? Se avessi voluto, tecnicamente, avrei potuto guardare i conti dall'esterno con qualche programma. Lo dico per la scienza, non perché io voglia farlo.
+> 무식한 질문 하나 해도 돼요? 원하면 기술적으로는 어떤 프로그램으로 밖에서 계좌를 볼 수도 있었을 거예요. 과학을 위해 말하는 거지 제가 하고 싶어서 하는 건 아니에요.
+VITTORIA: E io rispondo per la scienza: tecnicamente anche una pentola può cadere dal quinto piano. La risposta è no, Dario, e non ammette sconti: un conto bancario si legge soltanto con un'autorizzazione scritta, e se lo leggi senza, ogni cifra che trovi vale meno di zero, perché non puoi usarla davanti a nessun giudice e perché hai tradito la tua parola.
+> 그럼 나도 과학을 위해 답할게. 기술적으로는 냄비도 5층에서 떨어질 수 있어. 답은 안 돼야, 다리오. 에누리 없어. 은행 계좌는 서면 허가로만 읽어. 허가 없이 읽으면 찾은 숫자는 전부 영보다 가치가 없어. 어느 판사 앞에도 쓸 수 없고 약속을 배반한 거니까.
+MARIA: A Malta il notaio mi diceva che un documento rubato è come un pesce preso con la bomba: lo mangi, ma poi hai il sapore dentro per giorni. Quindi, signora Corsini, che cosa possiamo chiedere in modo legittimo, esattamente?
+> 몰타에서 공증인께서 훔친 문서는 폭탄으로 잡은 생선 같다고 하셨어요. 먹을 수는 있지만 며칠 동안 맛이 입에 남는다고요. 그러니 코르시니 국장님, 정식으로는 정확히 무엇을 요청할 수 있나요?
+VITTORIA: La dottoressa Anselmi ci ha raccontato ieri sera, al telefono, tre cose che si possono fare. Primo, chiedere alle banche gli estratti conto delle società indicate nel decreto, per un periodo preciso. Secondo, chiedere l'archivio delle fatture elettroniche e delle dichiarazioni di quelle società. Terzo, leggere le segnalazioni di operazioni sospette, cioè gli avvisi che le banche stesse hanno già mandato all'ufficio antiriciclaggio.
+> 안셀미 검사님이 어젯밤 전화로 할 수 있는 세 가지를 말씀하셨어. 첫째, 결정문에 적힌 회사들의 계좌 거래 내역을 특정 기간에 대해 은행에 요청하는 것. 둘째, 그 회사들의 전자송장 기록과 신고서를 요청하는 것. 셋째, 의심거래 보고, 즉 은행들이 이미 자금세탁 방지 부서에 보낸 경고를 읽는 것.
+LUCA: Posso fare una domanda da profano? Che cos'è, in concreto, una «segnalazione di operazione sospetta»? A me suona come l'avviso di un cassiere che ha visto una signora versare un sacco di monetine.
+> 문외한 질문 하나 할게요. «의심거래 보고»가 구체적으로 뭐죠? 제겐 어떤 부인이 동전 한 자루를 입금하는 걸 본 출납원의 경고처럼 들려요.
+VITTORIA: Non sei lontano. Una banca ha l'obbligo di avvisare quando un movimento non somiglia alla vita normale del cliente: contanti troppo regolari, importi troppo uguali, un conto che incassa e svuota nello stesso giorno. L'avviso non accusa nessuno, dice soltanto «qui c'è qualcosa che non mi quadra», ed è un'ottima indicazione per noi, perché qualcuno ha già guardato dall'interno.
+> 멀지 않아. 은행은 어떤 거래가 고객의 평소 삶과 닮지 않을 때 알려야 할 의무가 있어. 지나치게 규칙적인 현금, 지나치게 똑같은 금액, 같은 날 들어오고 비워지는 계좌. 보고서는 누구도 고발하지 않고 «여기 뭔가 안 맞는다»고만 말해. 안에서 이미 누군가 봤다는 뜻이라 우리에겐 아주 좋은 단서야.
+DARIO: E io ho già due SOS sul tavolo, su tre società del terzo piano della lasagna. Una arriva da una filiale di Pinerolo, e dice, parola per parola: «versamenti ripetuti e importi uguali, incoerenti con l'attività dichiarata». L'altra arriva da Milano, e quella la tengo per dopo, come il dolce.
+> 그리고 저는 이미 책상에 의심거래 보고 두 건이 있어요. 라자냐 3층에 있는 회사 세 곳에 관한 거예요. 하나는 피네롤로 지점에서 왔고, 한 글자 한 글자 이렇게 적혀 있어요. «반복적인 입금과 동일한 금액, 신고된 활동과 불일치». 다른 하나는 밀라노에서 왔는데 그건 디저트처럼 나중에 둘게요.
+MARIA: Ma allora possiamo parlare con i funzionari delle banche? Io mi immagino subito una scena con una tazza di caffè e un bancario che confessa tutto.
+> 그럼 은행 직원들과 이야기할 수 있어요? 저는 바로 커피잔 앞에서 은행원이 전부 고백하는 장면이 떠올라요.
+VITTORIA: Questo no, non senza un mandato per la persona e uno scopo preciso: la banca parla con l'autorità giudiziaria, non con noi in veste di curiosi. Quello che arriva da loro è un fascicolo: estratti, causali, IBAN. Il nostro mestiere comincia dopo, quando si legge quel fascicolo come un romanzo a puntate.
+> 그건 안 돼. 사람에 대한 영장과 분명한 목적 없이는 안 돼. 은행은 사법당국과 이야기하지 호기심 많은 우리와 하지 않아. 그들에게서 오는 건 서류철이야. 내역서, 지급 사유, IBAN. 우리 일은 그 뒤에 시작돼. 그 서류철을 연재소설처럼 읽는 거지.
+ANSELMI: Buongiorno a tutti, scusate se mi intrometto nel vostro caffè. Sono la dottoressa Anselmi, e vi dico soltanto la cosa che più mi preme: il decreto copre i conti di Subalpina Appalti e di nove società collegate, nominate una per una, fino a ottobre dell'anno scorso. Se doveste trovare un conto non elencato, non mi chiamate per dirmi «forse», chiamatemi per chiedere una nuova autorizzazione.
+> 모두 좋은 아침입니다. 커피 시간에 끼어들어 죄송합니다. 안셀미 검사입니다. 가장 중요한 한 가지만 말씀드리죠. 결정문은 수브알피나 아팔티와 연결된 회사 아홉 곳의 계좌를 하나하나 이름으로 지정하고 있고, 기간은 작년 10월까지입니다. 목록에 없는 계좌를 발견하면 «아마도»라고 전화하지 마시고 새 허가를 요청하려고 전화하세요.
+VITTORIA: Capito, dottoressa, ed è ciò che stavo spiegando al gruppo. Le manderemo una nota ogni sera con la lista di quanto abbiamo letto e di quanto abbiamo scartato. Se serve, possiamo anche aggiungere una cartella con il registro di chi ha aperto ogni file.
+> 알겠습니다, 검사님. 방금 팀에 설명하던 내용입니다. 매일 저녁 읽은 것과 버린 것의 목록이 든 메모를 보내겠습니다. 필요하면 누가 어떤 파일을 열었는지 적은 기록부도 폴더에 넣겠습니다.
+ANSELMI: Ottima idea, e vi dico anche il motivo: tra qualche settimana qualcuno, in aula, chiederà «da dove vengono questi numeri?», e voglio poter rispondere con una data, una firma e un numero di protocollo, non con una pacca sulla spalla. Un'ultima cosa per Luca e Dario: se quel prelievo del giovedì ha una spiegazione innocente, dopo cena sono contenta di ascoltarla.
+> 좋은 생각입니다. 이유도 말씀드리죠. 몇 주 뒤 법정에서 누군가 «이 숫자는 어디서 왔습니까?»라고 물을 텐데 저는 어깨를 두드리는 대신 날짜와 서명과 접수 번호로 답하고 싶습니다. 루카와 다리오에게 마지막으로. 그 목요일 인출에 결백한 설명이 있다면 저녁 식사 후에 기꺼이 듣겠습니다.
+LUCA: La cercheremo con onestà, dottoressa, e se la troviamo gliela portiamo con un dolce. Quanto alla lasagna, sappia che il piano di sotto sta per cominciare a parlare.
+> 정직하게 찾겠습니다, 검사님. 찾으면 디저트와 함께 가져가겠습니다. 라자냐 얘기로는, 아래층이 이제 말을 하기 시작하려는 참이라는 것만 알아 두세요.
+
+# SCENE 5 — [일상] LA BAGNA CAUDA DEL FOJOT
+OSTE: Accomodatevi, accomodatevi, signori, e ditemi subito se avete portato lo stomaco di una persona che non ha paura dell'aglio. La bagna cauda, da noi, non si mangia con la fretta di chi ha un treno: si mangia con il fojot al centro del tavolo, la fiamma sotto e le verdure intorno, e chi ha un appuntamento d'amore deve rinunciare.
+> 앉으세요, 앉으세요, 여러분. 마늘을 무서워하지 않는 사람의 위장을 가져오셨는지 먼저 말씀해 주세요. 우리 집에서 바냐 카우다는 기차 시간 걱정하는 사람의 속도로 먹지 않아요. 식탁 한가운데 포요트를 놓고 아래에 불, 주위에 채소를 두고 먹죠. 연애 약속이 있는 분은 포기하셔야 해요.
+LUCA: Noi siamo qui per lavoro e per fame, non per amore, quindi possiamo ordinare senza paura. Per me la bagna cauda per quattro, con cardi, topinambur, peperoni e cavolo, e un bicchiere di barbera che mi aiuti a ricordare dove ho lasciato i fascicoli.
+> 저희는 일과 배고픔 때문에 왔지 사랑 때문에 온 게 아니니 겁 없이 주문할 수 있어요. 저는 네 명 몫의 바냐 카우다를 주세요. 카르도, 뚱딴지, 피망, 양배추를 곁들여서요. 그리고 서류철을 어디 두었는지 기억하게 도와줄 바르베라 한 잔도요.
+OSTE: Perfetto, e vi porto anche le uova da cuocere nella salsa quando è quasi finita, perché a Torino il finale della bagna cauda è l'uovo strapazzato dentro il fojot. Chi mangia l'ultima verdura offre il vino alla tavolata, ma è una vecchia usanza, non obbligatoria, e la signora con l'accento non ha l'aria di pagare.
+> 완벽해요. 소스가 거의 끝날 때 풀어 넣을 달걀도 가져올게요. 토리노에서 바냐 카우다의 마무리는 포요트에 넣은 스크램블에그니까요. 마지막 채소를 먹는 사람이 일행에게 와인을 사는 오래된 관습이 있는데 의무는 아니에요. 그리고 억양이 있는 아가씨는 낼 분 같진 않네요.
+MARIA: Io pago volentieri, signore, purché non mi diciate l'aglio che c'è: il mio naso si ricorda di tutto, anche delle cose di cui non voglio ricordarmi. Dario, tu che sei il nostro cuoco ufficiale, spiegami come si mangia questa meraviglia senza sporcare il quaderno.
+> 기꺼이 낼게요, 사장님. 마늘이 얼마나 들었는지만 말씀하지 마세요. 제 코는 기억하고 싶지 않은 것까지 다 기억해요. 다리오, 우리의 공식 요리사인 네가 이 경이로운 음식을 공책을 더럽히지 않고 먹는 법을 알려 줘.
+DARIO: Si prende una verdura dal piatto, la si immerge nel fojot e la si porta alla bocca tenendo sotto un pezzo di pane, perché la bagna cauda cade sempre sul quaderno più importante. Poi si fa una pausa di mezzo minuto per respirare e parlare del tempo, e solo dopo si comincia a dire cose intelligenti.
+> 접시에서 채소를 하나 집어 포요트에 담갔다가 아래에 빵 조각을 받치고 입으로 가져가요. 바냐 카우다는 항상 가장 중요한 공책에 떨어지거든요. 그다음 30초 쉬면서 숨을 쉬고 날씨 얘기를 하고, 그 뒤에야 똑똑한 말을 시작하죠.
+VITTORIA: Perfetto, e il tempo parlato oggi lo riempiamo con la regola del venerdì. Anche se è mercoledì, siamo a tavola, quindi vale: prima del primo piatto, di lavoro non si parla. Io pago, ma chi infrange la regola ordina un dolce.
+> 좋아. 오늘 쓰는 대화 시간은 금요일 규칙으로 채울게. 수요일이지만 식탁에 앉았으니 유효해. 첫 접시 전에는 일 얘기 금지. 내가 낼 건데 규칙을 어기는 사람은 디저트를 시켜.
+LUCA: Una regola così giusta che non ci credo che l'abbia inventata una persona sola. Il mio contributo alla conversazione è questo: mi piace il topinambur, perché è l'unica verdura che sa di carciofo ma non si offende se la chiami patata.
+> 너무 옳은 규칙이라 한 사람이 만들었다는 게 믿기지 않아요. 제 기여는 이거예요. 저는 뚱딴지가 좋아요. 아티초크 맛이 나면서 감자라고 불러도 기분 나빠하지 않는 유일한 채소니까요.
+MARIA: Allora io dico che mi manca il mare. Qui le montagne sono gentili, ma a Malta una cena senza pesce è una cena che chiede scusa. Ho assaggiato il peperone con la salsa e sono quasi commossa.
+> 그럼 저는 바다가 그립다고 말할게요. 여기 산은 친절하지만 몰타에서는 생선 없는 저녁이 사과하는 저녁이에요. 소스에 찍은 피망을 맛봤는데 거의 감동했어요.
+DARIO: Bravissima: questo piatto è un po' come la contabilità del cantiere, sappiatelo. Sembra un'unica salsa, ma dentro ci sono tre cose: l'aglio, l'olio e le acciughe. Se le separi, ognuna dice la sua verità, e se le guardi insieme sembrano un'unica cosa dolce.
+> 잘했어요. 이 음식은 공사장의 회계와 조금 닮았어요. 아시겠지만요. 하나의 소스처럼 보이지만 안에 세 가지가 있어요. 마늘, 기름, 안초비. 따로 떼어 보면 각각 자기 진실을 말하고 같이 보면 하나의 달콤한 것처럼 보여요.
+VITTORIA: Dario, l'hai detto con la bocca piena e con il consenso di tutti: siamo ancora nel primo piatto, e tu sei già nella lasagna. Come sanzione, il dessert lo ordini tu.
+> 다리오, 입에 음식을 물고 모두의 동의 아래 말했어. 우린 아직 첫 접시인데 넌 벌써 라자냐 안에 있어. 벌칙으로 디저트는 네가 시켜.
+DARIO: Accetto la punizione con dignità: ordino il bonet, anzi due, e un bicchierino di grappa per chi ha il coraggio. Maria, il bonet è l'unico dolce che non si può fatturare in nero, perché ha l'amaretto che lo tradisce.
+> 벌칙을 품위 있게 받아들일게요. 보넷을 주문할게요. 아니, 두 개요. 용기 있는 분들을 위한 그라파 한 잔도요. 마리아, 보넷은 검은돈으로 청구할 수 없는 유일한 디저트야. 아마레티가 들통내니까.
+OSTE: Il bonet lo faccio io, con il cacao amaro e i biscotti pestati a mano, e vi porto anche le uova nella salsa. Mangiate con calma, signori, che qui nessuno viene a chiedervi il conto prima del caffè.
+> 보넷은 제가 만들어요. 쓴 코코아와 손으로 빻은 비스킷으로요. 소스에 넣을 달걀도 가져다 드릴게요. 천천히 드세요. 여기선 커피 전에 계산서를 달라는 사람이 없어요.
+LUCA: La parola «conto», signore, la usiamo con prudenza: nel nostro mestiere ci porta guai. Però lo conservo come invito, e al prossimo giro vi dirò volentieri che la bagna cauda era buonissima, così fa anche il brindisi: alla salsa, alle acciughe e a chi non si lamenta della puzza d'aglio.
+> «계산서»라는 말은 조심해서 써요, 사장님. 우리 일에서는 골칫거리를 부르거든요. 하지만 초대로 간직할게요. 다음에 오면 바냐 카우다가 아주 맛있었다고 기꺼이 말씀드릴게요. 건배도 하죠. 소스와 안초비와 마늘 냄새에 불평하지 않는 사람들을 위해서요.
+
+# SCENE 6 — VENTISEI OPERAI E UN FIUME DI CONTANTI
+MARIA: Adesso che il primo piatto è passato, signora Corsini, posso parlare di numeri senza far sentire gli altri tavoli come in un'aula di tribunale? Ho fatto il conto dei prelievi di Subalpina, e per me è la prima cosa che si deve guardare quando si segue il denaro: quanto esce dal conto e in che forma.
+> 첫 접시가 지나갔으니 코르시니 국장님, 다른 테이블이 법정에 있는 기분이 들지 않게 숫자 얘기를 해도 될까요? 수브알피나의 인출 내역을 계산해 봤어요. 돈을 따라갈 때 가장 먼저 봐야 할 것이라고 생각해요. 계좌에서 얼마가 어떤 형태로 나가는지요.
+VITTORIA: Si può, ma con un tono da ragazza che parla di cucina. Dì pure, e Luca ascolti con la faccia da chi non ha capito: quella faccia a me serve per capire se spieghiamo bene.
+> 해도 돼. 다만 요리 얘기를 하는 아가씨의 말투로 해. 말해 봐. 그리고 루카는 이해하지 못한 사람의 얼굴로 들어. 우리가 잘 설명하고 있는지 판단하는 데 그 얼굴이 필요하거든.
+LUCA: Quella faccia mi viene benissimo da molti anni, e in questo caso non devo nemmeno fingere. Parti dal principio: i ventisei operai sono registrati, vengono pagati, e quindi i contanti potrebbero essere l'ultima parte della busta paga.
+> 그 얼굴은 수년 전부터 아주 잘 나와요. 이번엔 꾸며 낼 필요도 없고요. 처음부터 해 봐. 26명의 노동자는 등록돼 있고 급여를 받으니 현금은 월급봉투의 마지막 부분일 수도 있잖아.
+MARIA: Allora facciamo il conto come in cucina. Ventisei operai, con uno stipendio netto di circa millequattrocentocinquanta euro al mese, fanno trentasettemilasettecento euro. E questi soldi, nei registri, sono usciti con bonifico, uno per uno, il giorno dieci di ogni mese: li ho visti sull'estratto.
+> 그럼 부엌처럼 계산해 봐요. 노동자 26명, 실수령 월급 약 1,450유로면 3만 7,700유로예요. 그리고 이 돈은 장부에서 매달 10일에 한 명씩 이체로 나갔어요. 내역서에서 봤어요.
+DARIO: Ecco, questo è il punto che mi piace: lo stipendio è già stato pagato con bonifico, quindi i contanti del giovedì non sono lo stipendio. Quando una voce di spesa ha già un pagamento tracciato e poi ne compare un altro in contanti per la stessa cosa, la domanda da fare è: che cosa si sta pagando davvero?
+> 바로 이 부분이 제 마음에 들어요. 급여는 이미 이체로 지급됐으니 목요일 현금은 급여가 아니에요. 어떤 지출 항목에 이미 추적 가능한 지급이 있는데 같은 일에 현금이 또 나타나면 던져야 할 질문은 이거예요. 진짜로 무엇을 지급하고 있는가?
+LUCA: E quanto è questo fiume di contanti, in un mese?
+> 그럼 이 현금의 강은 한 달에 얼마지?
+MARIA: Trentanovemilanovecento euro per quattro giovedì fanno centocinquantanovemilaseicento euro. Dividi per il totale degli stipendi e ottieni quattro volte e un quarto, quasi. Se i ventisei operai ricevessero anche i contanti, ognuno prenderebbe seimila euro in più al mese, e nessun operaio edile guadagna seimila euro in nero, tranne che nei film.
+> 4번의 목요일 동안 39,900유로면 15만 9,600유로예요. 급여 총액으로 나누면 거의 4배 하고도 4분의 1이에요. 26명이 현금까지 받는다면 각자 한 달에 6천 유로를 더 받는 셈인데 영화 말고는 어떤 건설 노동자도 검은돈으로 6천 유로를 벌지 않아요.
+VITTORIA: Qui devo fare una precisazione, perché in una squadra seria si distingue sempre tra ciò che si vede e ciò che si pensa. Quei contanti possono servire per tante cose: stipendi in nero a persone non registrate, mazzette, acquisti senza fattura, regali. Non sappiamo ancora quale, e non dobbiamo dire una cosa che non sappiamo.
+> 여기서 구분해야 해. 진지한 팀은 항상 보이는 것과 생각하는 것을 구별하거든. 그 현금은 여러 가지에 쓰일 수 있어. 등록되지 않은 사람들의 검은 급여, 뇌물, 영수증 없는 구매, 선물. 아직 어느 것인지 모르고 모르는 걸 말해선 안 돼.
+DARIO: Mettiamolo in due colonne, allora: a sinistra «quello che sappiamo», a destra «quello che pensiamo». A sinistra: ventisei stipendi pagati per bonifico, prelievo settimanale fisso, importo rotondo quasi, trentanovemilanovecento, cioè un numero di cui nessuna persona normale si accontenta.
+> 그럼 두 열로 놓죠. 왼쪽은 «아는 것», 오른쪽은 «생각하는 것». 왼쪽에는 이체로 지급된 26명의 급여, 고정된 주간 인출, 거의 둥근 금액인 39,900. 보통 사람은 누구도 만족하지 않을 숫자죠.
+LUCA: Perché non quarantamila? Una bella cifra tonda, che qualunque capocantiere riconoscerebbe a occhi chiusi. Quei cento euro mancanti mi parlano.
+> 왜 4만이 아니죠? 어떤 현장 소장이라도 눈 감고 알아볼 예쁘고 둥근 금액인데요. 모자란 그 100유로가 저한테 말을 걸어요.
+MARIA: Hai ragione, e ho una teoria. Trentanovemilanovecento è quarantamila meno cento, e cento euro sono la commissione che trattiene chi porta i contanti, cioè lo sportello o il corriere. Se è la quota di qualcuno, se ne può cercare il destinatario; se è un caso, ho sprecato mezzo caffè.
+> 맞아요, 그리고 제게 가설이 있어요. 39,900은 4만에서 100을 뺀 금액이고, 100유로는 현금을 운반하는 사람, 즉 창구나 운반책이 떼는 수수료예요. 누군가의 몫이라면 수신인을 찾을 수 있어요. 우연이라면 제가 커피 반 잔을 허비한 거고요.
+VITTORIA: Segna come ipotesi, grado C, e andiamo avanti. Ricordate la scala: A è un fatto con due fonti indipendenti, B una fonte seria, C una voce. Io non voglio una teoria elegante che mi rovini la prima pagina, voglio la cosa banale che si può dimostrare.
+> 가설로, C등급으로 적어 두고 계속 가자. 척도를 기억해. A는 독립된 두 출처가 있는 사실, B는 진지한 출처 하나, C는 소문. 나는 첫 페이지를 망치는 우아한 이론이 아니라 증명할 수 있는 평범한 사실을 원해.
+DARIO: Allora io propongo un esperimento banale, da cuoco: prendiamo i prelievi, li mettiamo accanto ai giorni di lavoro dei ventisei operai, e vediamo se la quantità di contanti cambia quando cambia il numero di operai in cantiere. Se un cantiere con più gente non ha più contanti, i contanti non sono per gli operai.
+> 그럼 저는 요리사다운 평범한 실험을 제안해요. 인출 내역을 26명 노동자의 근무일 옆에 놓고, 현장에 있는 노동자 수가 바뀔 때 현금의 양도 바뀌는지 봅시다. 사람이 더 많은 현장에 현금이 더 많지 않다면 현금은 노동자를 위한 게 아니에요.
+MARIA: Fatto in mezz'ora. I primi tre mesi: gli operai in cantiere aumentano da sedici a ventisei, e il prelievo del giovedì resta fisso a trentanovemilanovecento. Nel quarto mese tre operai si ammalano per un'influenza e il prelievo resta fisso. La conclusione che si può mettere a verbale è: l'importo non dipende da chi lavora.
+> 30분 만에 끝났어요. 처음 석 달은 현장 노동자가 16명에서 26명으로 늘었는데 목요일 인출은 39,900으로 고정이에요. 넷째 달에는 노동자 세 명이 독감에 걸렸는데도 인출은 고정이고요. 조서에 넣을 수 있는 결론은 금액이 일하는 사람에 달려 있지 않다는 거예요.
+LUCA: Brava, e il modo di dirlo è prudente, e mi piace. Segno: il prelievo è una costante, l'impiego di manodopera è una variabile, e quindi il prelievo non è stipendio. Resta aperto dove vanno a finire quei soldi, e a chi serve, nella lasagna, avere ogni giovedì un sacchetto di biglietti.
+> 잘했어. 그리고 말하는 방식이 신중해서 마음에 들어. 적을게. 인출은 상수이고 노동력 투입은 변수다. 따라서 인출은 급여가 아니다. 그 돈이 어디로 가는지, 그리고 라자냐 속 누구에게 매주 목요일 지폐 봉투가 필요한지는 열려 있어.
+
+# SCENE 7 — IL CAROSELLO E I NUMERI TONDI
+DARIO: Ecco la mia parte preferita: il terzo piano. Ho messo in fila le tre società che incassano gli importi tondi, con una scheda per ciascuna. Edilpiana Valle, che conoscete; Tecnoposa Rivalta, fondata dodici mesi fa; Gamma Ferri di Pinerolo, con un amministratore che ha ventiquattro anni e nessun altro incarico.
+> 이제 제가 가장 좋아하는 부분, 3층이에요. 둥근 금액을 받는 회사 세 곳을 줄 세우고 각각 카드를 만들었어요. 아시는 에딜피아나 발레, 12개월 전에 세워진 테크노포자 리발타, 그리고 피네롤로의 감마 페르리요. 대표는 24살이고 다른 직책은 없어요.
+LUCA: Ventiquattro anni e amministratore di una ditta con fatture da cinquantamila euro? Mi sembra un ragazzo molto promettente, oppure un nome prestato a qualcuno che non vuole firmare di persona.
+> 스물네 살에 5만 유로짜리 송장을 내는 업체의 대표라고? 아주 장래가 밝은 청년이거나, 직접 서명하고 싶지 않은 누군가에게 이름을 빌려준 사람이겠네.
+MARIA: Chiamiamoli «teste di legno», se vogliamo essere gentili. Una testa di legno è una persona che firma i documenti e non decide niente, un po' come il maggiordomo in una commedia: il suo nome sta sulla visura, ma il vero padrone sta nel retro. Dario, per favore, spiega ai miei amici il giro della partita IVA, che io intanto controllo i tre conti in banca.
+> 친절하게 말하자면 «바지 사장»이라고 불러요. 서류에 서명만 하고 아무것도 결정하지 않는 사람이에요. 연극 속 집사처럼요. 이름은 등기부에 있지만 진짜 주인은 뒤에 있어요. 다리오, 내 친구들에게 부가세 회전을 설명해 줘. 나는 그동안 계좌 세 개를 확인할게.
+DARIO: Volentieri, e uso l'esempio di una teglia di biscotti. Immaginate che io, pasticciere, venda i biscotti a un negozio e metta nel prezzo l'IVA, il ventidue per cento: il negozio la paga a me. Io, per legge, dovrei portare quei soldi allo Stato. Se invece sparisco con la cassa, lo Stato non ha incassato niente.
+> 기꺼이요. 비스킷 한 판을 예로 들게요. 제가 제과사로서 가게에 비스킷을 팔고 가격에 부가세 22퍼센트를 넣으면 가게가 제게 그걸 내요. 저는 법에 따라 그 돈을 국가에 내야 해요. 그런데 제가 금고를 들고 사라지면 국가는 아무것도 받지 못해요.
+LUCA: E il negozio che ha pagato l'IVA a te, cosa fa?
+> 그러면 당신에게 부가세를 낸 가게는 뭘 하죠?
+DARIO: Qui nasce il capolavoro: il negozio, quando versa le sue imposte, detrae quell'IVA che ha pagato a me, perché sulla carta l'ha già pagata. Quindi lo Stato perde due volte: non ha avuto la mia IVA e restituisce al negozio quella che mai ha ricevuto. Il «carosello» è questo, quando la merce, o la fattura, gira in cerchio fra più società, e la società che incassa l'IVA, la cosiddetta cartiera, sparisce a metà del giro.
+> 여기서 걸작이 태어나요. 가게는 세금을 낼 때 저에게 낸 그 부가세를 공제받아요. 서류상으로는 이미 낸 거니까요. 그러면 국가는 두 번 손해를 봐요. 제 부가세를 못 받았는데 한 번도 받지 못한 부가세를 가게에 돌려주는 거죠. «회전»이 이거예요. 상품이나 송장이 여러 회사 사이를 원을 그리며 돌고, 부가세를 받는 회사, 이른바 유령 회사가 돌다가 중간에 사라지는 거요.
+MARIA: Faccio notare che Gamma Ferri ha chiuso la partita IVA otto mesi dopo l'apertura, con undici fatture a Subalpina e nessuna dichiarazione dell'IVA da versare. Ho il numero qui: l'IVA incassata e mai versata supera centoquarantamila euro. Per una ditta che non ha operai, è un'ottima carriera.
+> 감마 페르리는 개업 8개월 만에 부가세 번호를 폐쇄했고 수브알피나에 송장 11장을 발행했지만 납부할 부가세 신고는 하나도 없어요. 숫자는 여기 있어요. 받고 내지 않은 부가세가 14만 유로를 넘어요. 노동자 한 명 없는 업체치고는 훌륭한 경력이죠.
+LUCA: Quindi Subalpina riceve fatture con IVA, detrae l'IVA, e la fabbrica di fatture sparisce. Se capisco bene, a ogni anello della catena il piatto sembra legale, ma insieme formano una lasagna che nessuno ha davvero preparato.
+> 그러니까 수브알피나는 부가세가 붙은 송장을 받고 부가세를 공제받고, 송장 공장은 사라진다. 제대로 이해했다면 사슬의 각 고리에서는 접시가 합법적으로 보이지만 합치면 아무도 진짜로 만들지 않은 라자냐가 된다는 거네.
+VITTORIA: Hai capito più di quanto ti piaccia ammettere. Aggiungo una cosa sul carosello: non è la parte interessante per il nostro caso, perché l'IVA è soldi dello Stato e se ne occupa il magistrato dei reati fiscali. A noi serve la parte che resta dopo il carosello: l'importo netto, i quarantottomila euro, che Edilpiana incassa e non trattiene.
+> 네가 인정하고 싶은 것보다 더 이해했어. 회전에 관해 하나 더. 이건 우리 사건에서 흥미로운 부분이 아니야. 부가세는 국가의 돈이고 조세범죄 검사가 맡아. 우리에겐 회전 뒤에 남는 부분이 필요해. 에딜피아나가 받고도 갖지 않는 순수 금액, 4만 8천 유로.
+MARIA: Che infatti non resta: l'ho seguito sul conto di Edilpiana. Il bonifico di Subalpina arriva il sabato, e il lunedì mattina tre quarti dell'importo escono in due tranche. Una verso un conto a Milano, intestato a una società che si chiama «Meridiana Ospitalità»; l'altra in contanti, al bancomat, a sportelli diversi.
+> 실제로 남지 않아요. 에딜피아나 계좌에서 따라가 봤어요. 수브알피나의 이체가 토요일에 들어오고 월요일 아침에 금액의 4분의 3이 두 번에 나뉘어 나가요. 하나는 «메리디아나 오스피탈리타»라는 회사 명의의 밀라노 계좌로, 다른 하나는 여러 창구의 자동입출금기에서 현금으로요.
+DARIO: Il sistema delle fatture e dei bonifici è come la ricetta della maionese: se la separi e la monti piano ci mette poco a venire fuori l'olio, cioè il denaro vero. Questa è la fase detta «stratificazione», in cui i soldi passano da conto a conto per allontanarsi dall'origine.
+> 송장과 이체 체계는 마요네즈 레시피와 같아요. 분리해서 천천히 저으면 금방 기름, 즉 진짜 돈이 나와요. 이 단계를 «겹쌓기»라고 해요. 돈이 출처에서 멀어지려고 계좌에서 계좌로 옮겨 다니는 단계요.
+LUCA: E tre quarti di quarantottomila fa trentaseimila, mi sembra. Un numero che, prima o poi, deve finire da qualche parte in forma di contanti o di lavori. Se è contante, chi lo porta? E dove lo porta?
+> 4만 8천의 4분의 3이면 3만 6천이겠네. 언젠가 현금이든 공사든 어딘가에 도착해야 하는 숫자야. 현금이라면 누가 운반하지? 그리고 어디로 가져가지?
+MARIA: Qui ho una mezza risposta, e sono contenta, perché la cassa mi dice che il percorso più comune è questo: i contanti prelevati da Edilpiana, da Tecnoposa e da Gamma Ferri si ritrovano come versamenti sui conti di tre piccole società di Milano, che si occupano di «ospitalità», «immagine» ed «eventi». Le chiamerò le tre sorelle.
+> 여기서 절반의 답이 있어서 기뻐요. 현금 흐름이 말해 주는 가장 흔한 경로가 이거예요. 에딜피아나, 테크노포자, 감마 페르리가 인출한 현금이 «접대», «이미지», «행사»를 다루는 밀라노의 작은 회사 세 곳의 계좌에 입금으로 다시 나타나요. 세 자매라고 부를게요.
+DARIO: Non vorrei rovinare l'atmosfera, ma ho una notizia peggiore: avrai notato che i versamenti seguono il prelievo del giovedì, sempre con un ritardo di due o tre giorni. Il rapporto fra i due numeri, la parte che dal Piemonte va in Lombardia, mi sembra molto vicino al settanta per cento.
+> 분위기를 망치고 싶진 않지만 더 나쁜 소식이 있어요. 입금이 목요일 인출을 따라간다는 걸 눈치챘을 거예요. 항상 이틀이나 사흘 늦게요. 두 숫자의 비율, 그러니까 피에몬테에서 롬바르디아로 가는 몫은 70퍼센트에 매우 가까워 보여요.
+VITTORIA: Dario, il settanta per cento è un numero che a me piace molto poco, perché è abbastanza preciso da essere sospetto e abbastanza vago da non essere ancora una prova. Voglio vedere la matematica fatta due volte, su due fogli, da due persone che non si parlano.
+> 다리오, 70퍼센트는 내가 별로 좋아하지 않는 숫자야. 의심스러울 만큼 정확하고 아직 증거가 되지 못할 만큼 모호하거든. 수학을 두 번, 두 장의 종이에, 서로 이야기하지 않는 두 사람이 해 놓은 걸 보고 싶어.
+
+# SCENE 8 — IL RITORNO DEL CONTANTE
+MARIA: Allora faccio una cosa teatrale: spengo il telefono, chiudo i fogli di Dario, e rifaccio tutto da sola nel mio quaderno, con la matita come mi ha insegnato lo zio Carmelo. Quando ho finito, vi dico il numero senza guardarvi in faccia, e voi mi dite se corrisponde.
+> 그럼 연극적인 걸 할게요. 전화기를 끄고 다리오의 서류를 덮고 카르멜로 삼촌이 가르쳐 주신 대로 연필로 내 공책에 처음부터 혼자 다시 할게요. 끝나면 얼굴을 보지 않고 숫자를 말할 테니 맞는지 알려 주세요.
+DARIO: Faccio la stessa cosa, con la penna rossa e un taccuino di Pinerolo. Se i nostri numeri sono diversi, la responsabilità è della matematica, non nostra, e il bicerin del perdente resta una questione d'onore.
+> 저도 똑같이 할게요. 빨간 펜과 피네롤로에서 산 수첩으로요. 우리 숫자가 다르면 책임은 수학에 있지 우리에게 있지 않고, 진 사람의 비체린은 명예의 문제로 남아요.
+LUCA: Io nel frattempo vi leggo un'idea, mentre aspetto che i numeri tornino. La parola chiave, in questa parte, è «reimmissione». Il contante è un animale difficile: se lo tieni in tasca, non serve a chi lo ha prodotto, e se lo depositi in banca, la banca fa domande. Per questo il contante deve rientrare nel sistema con una storia che lo spieghi.
+> 나는 그동안 숫자가 맞기를 기다리며 생각 하나를 읽어 줄게. 이 부분의 핵심어는 «재투입»이야. 현금은 다루기 힘든 동물이야. 주머니에 넣어 두면 만든 사람에게 쓸모가 없고 은행에 입금하면 은행이 질문을 해. 그래서 현금은 설명하는 이야기를 달고 시스템으로 다시 들어와야 해.
+VITTORIA: Giusto, e questo punto lo chiamiamo «collocamento»: il momento in cui il contante, per forza, deve passare da un cassetto a un conto. Un cassiere di banca lo vede subito se arrivano ventimila euro in banconote da venti, e per questo di solito il contante si spezza e si fa passare per incassi di attività che di contanti ne maneggiano davvero: un bar, un ristorante, un centro estetico, un'agenzia di eventi.
+> 맞아, 우리는 이 지점을 «배치»라고 불러. 현금이 어쩔 수 없이 서랍에서 계좌로 넘어가야 하는 순간. 2만 유로를 20유로 지폐로 입금하면 은행 출납원이 바로 알아봐. 그래서 보통 현금은 쪼개고 실제로 현금을 만지는 업종의 매출로 둔갑시켜. 카페, 식당, 미용실, 행사 대행사 같은.
+MARIA: Ho finito, ed è un po' emozionante. Nella mia versione, in otto settimane, i prelievi di Subalpina sono stati trecentodiciannovemiladuecento euro; i versamenti sui conti delle tre sorelle di Milano sono stati duecentoventitremilaquattrocentoquaranta. Se divido, esce zero virgola sette, cioè settanta per cento.
+> 끝났어요. 조금 설레네요. 제 버전에서는 8주 동안 수브알피나 인출이 31만 9,200유로였고 밀라노 세 자매 계좌 입금이 22만 3,440유로였어요. 나누면 0.7, 즉 70퍼센트예요.
+DARIO: Il mio numero, con la penna rossa, è identico fino all'ultimo euro, quindi la scommessa finisce in pareggio, dato che nessuno ha sbagliato. Offro io i prossimi due bicerin, purché Maria ammetta che le colonne senza le descrizioni non avrebbero detto niente.
+> 제 숫자도 빨간 펜으로 1유로까지 똑같아요. 아무도 틀리지 않았으니 내기는 무승부예요. 다음 비체린 두 잔은 제가 살게요. 설명 없이 열만 있었다면 아무 말도 하지 못했을 거라고 마리아가 인정하면요.
+MARIA: Lo ammetto con tutto il cuore: una colonna senza descrizione è una canzone senza parole. Però tu devi ammettere che, senza i bonifici, la tua descrizione di «solai al nono piano» sarebbe rimasta una bella barzelletta.
+> 진심으로 인정해요. 설명 없는 열은 가사 없는 노래예요. 하지만 너도 인정해야 해. 이체가 없었다면 «9층 슬래브»라는 네 설명은 멋진 농담으로 남았을 거야.
+LUCA: Bene, ora che il duello è finito in pace, facciamo il percorso intero con un dito sul foglio. Ogni giovedì Subalpina preleva quasi quarantamila euro. Ventisettemilanovecento, in media, il settanta per cento, finiscono pochi giorni dopo sui conti di Meridiana Ospitalità, di Brera Immagine e di Casa Navigli Eventi, in versamenti spezzati.
+> 좋아, 이제 결투가 평화롭게 끝났으니 손가락을 종이에 대고 전체 경로를 따라가자. 매주 목요일 수브알피나는 거의 4만 유로를 인출해. 평균 27,900유로, 즉 70퍼센트가 며칠 뒤 메리디아나 오스피탈리타, 브레라 임마지네, 카사 나빌리 에벤티의 계좌에 쪼개진 입금으로 들어가.
+DARIO: E poi, per chiudere il cerchio, le tre sorelle emettono fatture alla società che mi ha fatto prendere un colpo di sedia: «Agenzia Lumière S.r.l.». Causale su ogni fattura, parola per parola: «servizi di ospitalità e immagine». Stesse parole, stessa grafia, e importi così simili che sembra copiato.
+> 그리고 고리를 닫기 위해 세 자매는 제가 의자에서 굴러떨어질 뻔하게 만든 회사 앞으로 송장을 발행해요. «아젠치아 뤼미에르 유한회사». 모든 송장의 사유는 한 글자도 다르지 않게 «접대 및 이미지 서비스»예요. 같은 단어, 같은 표기, 그리고 베낀 듯 비슷한 금액이요.
+MARIA: E da qui entra in scena la segnalazione di Milano che Dario teneva da parte, come il dolce. L'ha mandata una banca per i conti di Lumière: entrate da piccole società, uscite quasi identiche, con una voce di spesa che compare ogni settimana. Cito: «compensi per modelle», pagate in parte in contanti.
+> 여기서 다리오가 디저트처럼 아껴 두었던 밀라노의 보고서가 등장해요. 한 은행이 뤼미에르 계좌에 대해 보낸 거예요. 작은 회사들에서 들어오는 입금, 거의 같은 지출, 매주 나타나는 지출 항목. 인용할게요. «모델 보수». 일부는 현금으로 지급돼요.
+LUCA: Il cerchio, quindi, funziona così: contante a Torino che nasce da fatture inventate, contante che viaggia a Milano, depositi spezzati in tre bar-agenzie, fatture di servizi che nessuno ha visto, bonifici all'agenzia, e infine contanti di nuovo, pagati come compensi. È un giro in cui ogni passaggio è legale se lo guardi da solo.
+> 그러니 고리는 이렇게 작동해. 지어낸 송장에서 태어난 토리노의 현금, 밀라노로 이동하는 현금, 세 카페형 에이전시에 쪼개 넣은 입금, 아무도 본 적 없는 서비스의 송장, 에이전시로의 이체, 그리고 마침내 보수로 지급되는 현금. 각 단계를 따로 보면 합법인 순환이야.
+VITTORIA: Fermati un momento, che l'entusiasmo non diventi una sentenza. Quello che abbiamo con certezza è l'importo, la data, le causali: grado A, fonti indipendenti. La parte «compensi per modelle» è una riga di una segnalazione di banca: grado B. Chi sono le persone pagate, e se quei contanti arrivino a loro oppure a un'altra tasca, è tutto da dimostrare.
+> 잠깐 멈춰, 열의가 판결이 되지 않게. 우리가 확실히 가진 건 금액, 날짜, 사유야. A등급, 독립된 출처. «모델 보수» 부분은 은행 보고서의 한 줄이야. B등급. 돈을 받는 사람이 누구인지, 그 현금이 그들에게 가는지 다른 주머니로 가는지는 전부 증명해야 해.
+MARIA: Giusto, e io mi sento di aggiungere una frase da persona che ha vissuto con un notaio. I soldi non hanno odore, ma hanno abitudini: tornano sempre sugli stessi tavoli. Se questo è un lavaggio, tornerà al piano di sopra, cioè a chi lo ha messo in moto.
+> 맞아요, 공증인과 살았던 사람으로서 한 문장 덧붙이고 싶어요. 돈에는 냄새가 없지만 습관이 있어요. 늘 같은 식탁으로 돌아와요. 이게 세탁이라면 위층, 그러니까 그것을 움직인 사람에게로 돌아갈 거예요.
+ELENA: Buonasera, signor Benedetti, spero di non disturbare l'ora dei numeri. Sono Elena Rota, e le telefono dal parcheggio di Nodo Quarzo: ho mezz'ora prima di andare a prendere i miei gemelli, che hanno deciso che questa settimana non sopportano più l'inglese.
+> 안녕하세요, 베네데티 씨. 숫자 시간에 방해가 되지 않았길 바랍니다. 엘레나 로타예요. 노도 콰르초 주차장에서 전화드려요. 쌍둥이를 데리러 가기 전에 30분이 있어요. 아이들이 이번 주엔 영어를 더는 못 참겠다고 정했거든요.
+LUCA: Buonasera, dottoressa Rota, anzi, mi dica pure: la sua mezz'ora è la benvenuta. Le posso dire che il nostro lavoro avanza e che un nome è comparso più volte nei documenti, ma al momento non posso fare di più: le farò avere un riassunto scritto appena la procura mi consente di condividerlo.
+> 안녕하세요, 로타 박사님. 아니, 편히 말씀하세요. 30분은 환영입니다. 작업은 진행되고 있고 한 이름이 서류에 여러 번 나왔다고 말씀드릴 수 있지만 지금은 그 이상은 못 합니다. 검찰이 공유를 허락하는 대로 서면 요약을 드리겠습니다.
+ELENA: Capisco, e la ringrazio per la prudenza. Le dico soltanto una cosa che mi ha detto la direzione amministrativa stamattina: nel bilancio della festa dei dirigenti di dicembre c'è una voce di «servizi di immagine» pagata a una società di Milano, e la sera di quella festa il signor P. ha presentato il suo amico che gestisce un'agenzia di modelle. Non sono sicura del nome, e preferisco non dirne uno a caso.
+> 이해합니다. 신중해 주셔서 감사해요. 오늘 아침 행정 담당 부서가 말한 것 하나만 전할게요. 12월 임원 행사 결산에 밀라노의 한 회사에 지급한 «이미지 서비스» 항목이 있고, 그날 저녁 P 씨가 모델 에이전시를 운영하는 친구를 소개했어요. 이름은 확실하지 않고 아무렇게나 말하고 싶지는 않아요.
+LUCA: È una prudenza che le fa onore, e ci aiuta più di un nome sbagliato. Mi tenga la fattura da parte, senza fotografarla e senza mostrarla a nessuno: appena possibile, la dottoressa Anselmi le chiederà una copia per via ufficiale.
+> 명예로운 신중함이고 틀린 이름보다 훨씬 도움이 됩니다. 송장은 따로 보관해 주세요. 사진 찍지도 누구에게 보여 주지도 마시고요. 가능한 한 빨리 안셀미 검사님이 정식 경로로 사본을 요청할 겁니다.
+ELENA: Va bene, la tengo in un cassetto con la chiave nel portafoglio. E auguro un buon proseguimento a tutta la squadra, in particolare a chi sta facendo i conti: chi li fa con la mente lucida, in questa storia, è la persona più importante.
+> 알겠습니다. 열쇠를 지갑에 넣고 서랍에 보관할게요. 팀 전체, 특히 계산하는 분에게 좋은 진행을 빕니다. 이번 일에서는 머리가 맑은 채로 계산하는 사람이 가장 중요한 사람이에요.
+
+# SCENE 9 — [일상] LA VIDEOCHIAMATA DA VITERBO
+TERESA: Luca, Luca, ci vedi? Aldo, tieni il telefono dritto, che sono tutta la fronte e un pezzo di gallina. Eccoci, ci siamo: tu hai una faccia stanca, ma buona, e hai l'aria di uno che mangia ma non si siede.
+> 루카, 루카, 우리 보이니? 알도, 휴대폰 똑바로 들어요. 내가 이마하고 암탉 한 조각만 나오잖아요. 자, 됐네. 네 얼굴이 피곤해 보이지만 괜찮아 보여. 먹기는 하는데 앉아서 먹지는 않는 사람 같아.
+LUCA: Ti vedo benissimo, mamma, e vedo anche la gallina, che mi sembra più felice di me. Ho mangiato oggi la bagna cauda, e vi saluto con una puzza d'aglio che si sente anche dal telefono, quindi mettetevi a distanza di sicurezza.
+> 엄마 아주 잘 보여요. 암탉도 보이는데 나보다 더 행복해 보여요. 오늘 바냐 카우다를 먹었고 휴대폰으로도 느껴질 만한 마늘 냄새와 함께 인사하니까 안전거리를 두세요.
+ALDO: Luca, figlio mio, quello che sento non è aglio, è teatro! Come disse il poeta, l'aglio è la cipria dei forti! Dimmi, quanto hai mangiato, e soprattutto: com'è il pubblico? Perché io, qui, tra le galline e i grilli, ho un pubblico che apprezza solo i monologhi brevi.
+> 루카, 내 아들아. 내게 들리는 건 마늘이 아니라 연극이야! 시인이 말했지, 마늘은 강한 이들의 분이라고! 말해 보렴. 얼마나 먹었니, 그리고 무엇보다 관객은 어때? 나는 여기서 암탉과 귀뚜라미 사이에서 짧은 독백만 좋아하는 관객을 갖고 있거든.
+LUCA: Papà, il mio pubblico qui è composto da una ragazza maltese che è bravissima con i numeri, da un cuoco che fa i conti come se facesse la panna cotta, e da una capa che dà le istruzioni soltanto a tavola. Direi che sono in buone mani, e stasera in particolare ho una buona notizia: mi hanno dato un letto con una finestra.
+> 아빠, 내 관객은 숫자에 아주 강한 몰타 출신 아가씨, 판나코타를 만들듯 계산하는 요리사, 식탁에서만 지시하는 상관으로 이루어져 있어요. 좋은 손에 있다고 해야겠죠. 그리고 오늘 저녁엔 좋은 소식도 있어요. 창문 있는 침대를 받았어요.
+TERESA: Una finestra! Sia lodato il cielo: finora, lo sapevo, dormivi su un divano con un gatto sopra. Ti ho preparato qui accanto a me le melanzane alla parmigiana, e le tengo per quando verrai. Marta mi ha scritto che la pasticceria ha avuto una settimana d'oro, e che il panettone è già quasi finito.
+> 창문이라니! 하늘께 감사해라. 지금까지 넌 고양이가 올라앉은 소파에서 잤다고 알고 있었는데. 네가 올 때를 위해 옆에 파르미자나 가지 요리를 마련해 뒀어. 마르타가 쓰길 제과점이 황금 같은 한 주를 보냈고 파네토네는 벌써 거의 다 나갔대.
+ALDO: E ricordati di una cosa: chi lavora coi numeri, come tu lavori coi numeri, non deve dimenticare le persone dietro le cifre. Io ho fatto per trent'anni il suggeritore, e posso dirti che nessuna battuta è una cifra: dietro ogni battuta c'è una persona che ha paura di sbagliare.
+> 그리고 하나 기억해라. 숫자로 일하는 사람은, 네가 숫자로 일하는 것처럼, 숫자 뒤의 사람들을 잊으면 안 돼. 나는 서른 해 동안 프롬프터였지만 말해 줄 수 있어. 어떤 대사도 숫자가 아니야. 모든 대사 뒤에는 틀릴까 봐 두려운 사람이 있단다.
+LUCA: Hai ragione, papà, e ti dico che stasera, in quella lista di cifre, c'è una riga che mi sta già dando fastidio: dietro la voce «compensi per modelle» ci sono delle persone, probabilmente giovani, e non voglio dimenticarlo. Per ora sono soltanto numeri, ma tra qualche giorno diventeranno nomi.
+> 맞아요, 아빠. 그리고 오늘 저녁 그 숫자 목록에 벌써 신경 쓰이는 줄이 하나 있어요. «모델 보수»라는 항목 뒤에는 아마 젊은 사람들이 있어요. 그걸 잊고 싶지 않아요. 지금은 숫자일 뿐이지만 며칠 뒤엔 이름이 될 거예요.
+TERESA: Bravo, e a quelle persone, se le incontri, offri sempre un caffè prima di fare domande. Tuo padre, quando ha incontrato me, mi ha offerto un caffè e poi ha recitato tre atti dell'Amleto: io ho detto di sì soltanto per far finire la scena.
+> 잘했다. 그 사람들을 만나면 질문하기 전에 항상 커피부터 대접해라. 네 아버지는 나를 만났을 때 커피를 사 주고 나서 햄릿 3막을 낭독했어. 나는 장면을 끝내려고 그냥 좋다고 한 거란다.
+ALDO: Falso, falsissimo! Hai detto sì perché al terzo atto ho perfino pianto, e tu hai detto che nessun uomo con un cuore così può essere pericoloso. Una frase che ho conservato per cinquant'anni come una battuta indimenticabile.
+> 거짓, 새빨간 거짓이야! 당신이 좋다고 한 건 3막에서 내가 울기까지 했기 때문이고, 그런 마음을 가진 남자는 위험할 수 없다고 말했잖소. 오십 년 동안 잊지 못할 대사로 간직한 말이오.
+LUCA: Vi lascio finire la scena, che io devo tornare ai fogli. Mamma, papà, un abbraccio da Torino. La finestra si affaccia su un cortile con una signora che stende le lenzuola, e vi dico che è la prova migliore che il mondo funziona.
+> 장면은 두 분이 끝내세요. 저는 서류로 돌아가야 해서요. 엄마, 아빠, 토리노에서 포옹을 보내요. 창문은 시트를 너는 아주머니가 있는 안뜰을 향해 있는데, 세상이 돌아간다는 가장 좋은 증거예요.
+TERESA: Allora basta che tu non ti metta a guardare le lenzuola degli altri. Mi raccomando, mangia verdura e non bere troppo caffè, che a te viene sempre il mal di stomaco quando hai una pratica che ti pesa.
+> 그럼 남의 시트를 쳐다보지만 않으면 돼. 부탁인데 채소를 먹고 커피는 너무 마시지 마라. 부담스러운 사건이 있을 때마다 속이 아프잖니.
+ALDO: E ricorda, figlio mio, che il denaro è il peggiore degli attori: recita sempre la parte dell'onesto, ma si tradisce alla seconda battuta. Seguilo con attenzione, e se lo vedi inciampare, non applaudire, che il sipario cala da solo.
+> 그리고 기억해라, 아들아. 돈은 가장 못된 배우야. 늘 정직한 역을 연기하지만 두 번째 대사에서 들통이 나지. 주의 깊게 따라가고, 비틀거리는 걸 보더라도 박수는 치지 마라. 막은 저절로 내려오니까.
+LUCA: Terrò a mente questa battuta, papà, e la metto in cima ai miei appunti. Buonanotte a tutti e due, e un saluto speciale alla gallina svenuta, che ho visto sullo schermo e mi è sembrata in forma.
+> 그 대사를 기억해 둘게요, 아빠. 메모 맨 위에 쓸게요. 두 분 모두 안녕히 주무세요. 쓰러졌던 암탉에게도 특별한 안부를요. 화면에서 봤는데 건강해 보였어요.
+
+# SCENE 10 — LA NAVE PER TUNISI
+VITTORIA: Luca, ti ho fatto salire qui in sala riunioni prima che i cuochi comincino a lavare i piatti, perché quello che ti dico adesso non è una battuta e non è una ricetta. Siediti, e non toccare il telefono: se vibra, è Dario che vuole sapere se ha vinto qualcosa.
+> 루카, 요리사들이 설거지를 시작하기 전에 회의실로 올라오게 했어. 지금 하는 말은 농담도 레시피도 아니니까. 앉아서 휴대폰은 만지지 마. 진동이 울리면 다리오가 뭔가 이겼는지 알고 싶어서 그런 거야.
+LUCA: Sono seduto e disarmato, capa. Se la cena si è trasformata in una riunione, sappi che l'ho capito dal tuo modo di stare in piedi: hai l'aria di chi ha già comprato i biglietti.
+> 앉아 있고 비무장 상태예요, 국장님. 저녁이 회의로 변했다면 서 있는 모습으로 알았어요. 이미 표를 산 사람의 모습이에요.
+VITTORIA: Ho comprato i biglietti, e te lo dico con ordine. Ti ricordi il carico che parte da Voltri giovedì alle undici di sera con quattro casse gialle, le CS-14? Dai numeri di Maria e dai documenti arrivati stasera so che il carico, con il suo cemento, arriverà a Radès tra cinque giorni, di lunedì all'alba.
+> 표를 샀어. 순서대로 말할게. 목요일 밤 11시에 볼트리에서 출발하는, 노란 상자 네 개가 실린 CS-14 화물을 기억하지? 마리아의 숫자와 오늘 저녁 도착한 서류로 알아냈는데 화물은 시멘트와 함께 닷새 뒤 월요일 새벽에 라데스에 도착할 거야.
+LUCA: Cinque giorni, quindi, e la domanda ovvia è: perché non rimango a Torino a seguire il cemento fino alla nave, e poi ci rimetto la testa dentro i fogli?
+> 닷새라. 그럼 당연한 질문은 이거예요. 왜 토리노에 남아 배에 오를 때까지 시멘트를 따라가고 다시 서류에 머리를 넣지 않죠?
+VITTORIA: Perché i soldi che abbiamo seguito oggi finiscono a Milano, ma le casse gialle finiscono a Tunisi, e le due strade sono parenti. Una fattura di Sabauda a Salammbô Béton, che Maria ha letto oggi, riporta cemento speciale a quarantuno euro la tonnellata: un prezzo quasi regalato, quasi un quarto di quello normale. Un'azienda non regala, se non si compra qualcos'altro in cambio.
+> 오늘 우리가 따라간 돈은 밀라노에서 끝나지만 노란 상자는 튀니스에서 끝나고, 두 길은 친척이기 때문이야. 마리아가 오늘 읽은 사바우다에서 살람보 베통으로 가는 송장에는 특수 시멘트가 톤당 41유로야. 거의 선물에 가까운, 보통 가격의 4분의 1 정도지. 기업은 대가로 다른 것을 사지 않는다면 선물하지 않아.
+MARIA: Posso rivelare una cosa che sapevo e che non sapevo come dire? Il prezzo basso mi fa pensare che il cemento sia soltanto il camion che porta le casse. Io, con il notaio, ho visto molte volte la stessa cosa: l'oggetto più economico è la valigia, e dentro c'è l'oggetto più costoso.
+> 알고 있었지만 어떻게 말할지 몰랐던 걸 말해도 될까요? 낮은 가격을 보면 시멘트는 상자를 싣고 가는 트럭일 뿐이라는 생각이 들어요. 공증인과 일할 때 같은 걸 여러 번 봤어요. 가장 싼 물건이 여행 가방이고 그 안에 가장 비싼 물건이 들어 있는 경우요.
+LUCA: E questa valigia ha un indirizzo tunisino: la società Salammbô Béton Import, rue du Lac Turkana. Capisco. Vuoi che mi metta in coda a una dogana per guardare quattro casse gialle?
+> 그리고 이 가방엔 튀니지 주소가 있어요. 살람보 베통 임포트, 뤼 뒤 락 투르카나. 알겠어요. 노란 상자 네 개를 보려고 세관에서 줄을 서라는 건가요?
+VITTORIA: No: ti mando a farti presentare, perché in un Paese straniero l'unica cosa che conta è chi ti apre la porta. Il servizio partner tunisino ha accettato la nostra richiesta di collaborazione, scritta e firmata a Roma, con l'autorizzazione della dottoressa Anselmi per la parte che ci riguarda. Un loro funzionario, Nabil Hamdi, ti aspetterà.
+> 아니, 소개받으러 보내는 거야. 외국에서는 누가 문을 열어 주느냐가 유일하게 중요한 일이니까. 튀니지 파트너 기관이 우리의 협력 요청을 받아들였어. 로마에서 쓰고 서명한 요청이고, 우리와 관련된 부분은 안셀미 검사님의 허가를 받았어. 그쪽 담당자 나빌 하므디가 너를 기다릴 거야.
+LUCA: Nabil Hamdi. Mi ricordo il nome da un appunto di Dario: quarantasei anni, un uomo che si dice parli italiano meglio di me, e che non si fida di nessuno prima del secondo caffè. Dove ci vediamo, e con quali regole?
+> 나빌 하므디. 다리오의 메모에서 이름을 기억해요. 46세, 나보다 이탈리아어를 잘한다는 소문이고 두 번째 커피 전에는 아무도 믿지 않는 남자죠. 어디서 만나고 규칙은 뭐죠?
+VITTORIA: Prendi la nave di Genova sabato pomeriggio, quella che parte alle quindici e arriva a Tunisi domenica verso sera, con una cabina sul ponte e un passaporto a tuo nome. Il ritorno è un volo da Tunisi a Roma mercoledì, che ho prenotato anch'esso, per non farti rischiare di rimanere là.
+> 토요일 오후 제노바에서 배를 타. 15시에 출발해서 일요일 저녁 무렵 튀니스에 도착하는 배야. 갑판 쪽 객실과 네 이름의 여권이야. 돌아오는 건 수요일 튀니스–로마 항공편이고 그것도 예약해 놨어. 네가 거기 남게 되는 일이 없도록.
+LUCA: Una nave, invece di un aereo. Ho il sospetto che tu l'abbia fatto perché io vedessi lo stesso mare delle casse, e perché vuoi che, come un buon pasticcere, io osservi il lievito prima del forno.
+> 비행기 대신 배군요. 내가 상자와 같은 바다를 보게 하려고, 그리고 좋은 제과사처럼 오븐 전에 효모를 보게 하려고 그렇게 한 것 같아요.
+VITTORIA: Il tuo sospetto è corretto e un po' poetico. Aggiungo una ragione molto più pratica: sulle navi non ci sono telefoni che squillano ogni quindici minuti, e quando le casse arriveranno, tu avrai già dormito, ti sarai già abituato alla città e conoscerai un uomo che sa dove stare in piedi nel porto di Radès.
+> 네 의심은 맞고 조금 시적이야. 훨씬 실용적인 이유도 더할게. 배에는 15분마다 울리는 전화가 없고, 상자가 도착할 때 너는 이미 잠을 자서 도시에 익숙해져 있을 거고 라데스 항에서 어디에 서야 하는지 아는 사람을 알고 있을 거야.
+DARIO: Scusate l'interruzione, ma ho sentito la parola «nave» dall'altra stanza, e ho portato a Luca due cose importanti. Primo, un sacchetto di grissini torinesi per il viaggio, che a bordo costano un occhio. Secondo, un foglio con le prime tre domande da fare ai Tunisini, in ordine di educazione.
+> 중단해서 죄송해요. 옆방에서 «배»라는 단어를 듣고 루카에게 중요한 두 가지를 가져왔어요. 첫째 여행용 토리노 그리시니 봉지예요. 배에서는 값이 엄청나거든요. 둘째 튀니지 사람들에게 할 첫 세 질문이 적힌 종이예요. 예의 순서대로요.
+LUCA: Ti ringrazio, Dario, e per le domande ti dico già che la prima sarà «come si chiama il suo caffè preferito», perché è l'unica domanda che i Tunisini hanno il diritto di non farmi ripetere. Per i grissini, invece, accetto con commozione.
+> 고마워, 다리오. 질문 중 첫 번째는 «가장 좋아하는 커피가 뭡니까»일 거야. 튀니지 사람들이 내게 다시 하라고 하지 않을 권리가 있는 유일한 질문이니까. 그리시니는 감동하며 받을게.
+MARIA: E io ti lascio una cosa scritta a mano: l'elenco delle tre società di Milano con i nomi degli amministratori, e il numero totale che porteremo a Roma. Non sono una brava consigliera, ma so che chi viaggia con i numeri in tasca si sente meno solo.
+> 그리고 저는 손으로 쓴 걸 하나 남길게요. 밀라노 회사 세 곳의 대표 이름 목록과 우리가 로마로 가져갈 총합 숫자예요. 훌륭한 조언자는 아니지만 숫자를 주머니에 넣고 여행하는 사람은 덜 외롭다는 건 알아요.
+VITTORIA: Così è deciso. Sabato alle quindici sei a Genova, e dopodomani passi qui da me, da solo, per l'ultima raccomandazione: a Tunisi, dove i dolci hanno il miele e le persone hanno il tempo, la tua fretta è il tuo unico difetto. E adesso andate, che la cena è finita e la lavagna, stasera, ha ancora una riga da scrivere.
+> 그렇게 결정됐어. 토요일 15시에 제노바에서 승선하고, 모레 혼자 내게 들러서 마지막 당부를 들어. 단 것에 꿀이 들어가고 사람들에게 시간이 있는 튀니스에서는 네 조급함이 유일한 흠이야. 이제 가. 저녁은 끝났고 칠판엔 오늘 밤 쓸 줄이 하나 남아 있어.
+LUCA: Va bene, capa, ci vediamo dopodomani con il caffè. Spegno le luci della sala e porto con me due cose: il numero settanta per cento e la parola «Radès», che non so ancora pronunciare come si deve.
+> 알겠어요, 국장님. 모레 커피와 함께 봬요. 회의실 불을 끄고 두 가지를 가져갈게요. 70퍼센트라는 숫자와 아직 제대로 발음할 줄 모르는 «라데스»라는 단어요.
+
+# EXPRESSIONS
+seguire il denaro | 돈을 따라가다 | 자금 추적의 핵심 표현
+Il conto non torna. | 계산이 맞지 않는다. | 숫자 불일치
+la riconciliazione | 대조(조정) | 발주·공정확인서·송장·지급을 맞추는 일
+un numero tondo | 둥근 숫자 | 둥근 금액은 의심 신호
+una testa di legno | 바지 사장 | 이름만 빌려 주는 대표
+una segnalazione di operazione sospetta | 의심거래 보고 | 은행이 하는 경고
+Non fidarsi di un importo che finisce con tre zeri. | 동그라미 세 개로 끝나는 금액은 믿지 않는다. | 송장 읽기 감각
+Posso fare una domanda da profano? | 문외한 질문 하나 해도 돼요? | 정중한 질문 시작
+Accomodatevi, accomodatevi. | 앉으세요, 앉으세요. | 식당 환대
+Chi lo mescola paga lui. | 섞는 사람이 값을 낸다. | 비체린 유머 규칙
+Il prelievo è una costante, la manodopera è una variabile. | 인출은 상수이고 노동력은 변수다. | 비교 논리
+Come in cucina, facciamo il conto. | 부엌처럼 계산해 보자. | 비유적 설명
+Non dobbiamo dire una cosa che non sappiamo. | 모르는 것은 말하지 않는다. | 가설과 사실 구분
+Segna come ipotesi, grado C. | 가설로, C등급으로 적어. | 출처 등급 표기
+I soldi non hanno odore, ma hanno abitudini. | 돈에는 냄새가 없지만 습관이 있다. | 마리아의 격언
+il contante deve rientrare nel sistema | 현금은 시스템으로 다시 들어와야 한다 | 재투입·배치 개념
+un decreto firmato dal magistrato | 검사가 서명한 결정문 | 정식 허가 문서
+Non entriamo in nessun sistema senza autorizzazione. | 허가 없이는 어떤 시스템에도 들어가지 않는다. | 해킹 금지 선
+tra cinque giorni, di lunedì all'alba | 닷새 뒤 월요일 새벽에 | 일정 말하기
