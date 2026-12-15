@@ -1,0 +1,267 @@
+# META
+part: 4
+ep: 11
+title_it: Oltretevere
+title_ko: 성 밖
+subtitle: 가상의 «오트레테베레 자선사업 재단»을 공개 서류(정관·이사 명단·연차 보고서·기부자 명부)로 먼저 읽고, 정식 기부 문의 방문으로 사무실(기부 벽·게시판·서류함)을 눈으로 읽는 자선·재단 자금 흐름 읽기 — 보조금 대 «서비스», «기금(fondo)» 계정, 특수관계자 주석, 보증이 기금에 들어가 재활용되는 방식, 운영비 대 실제 사업, 1993년 산 마르티노 자선경매 감정가
+level: A2 일상 + B1 서사 + B2 전문(재단 회계·정관 독해·미술품 평가)
+setting: 로마 월요일 12월 14일 — 프라티 구역 바의 아침 식사 → 걸어가며 그라치아니의 규칙과 공개 서류 복습 → 연차 보고서 숫자 읽기 → 보르고의 재단 사무실 입구와 비서 → 기부 벽·게시판·서류함 → «기금» 개설 문의와 기부자 명부 → 소장 미술품 방과 1993년 경매 도록 → 프라티 트라토리아 점심 → 오후 분석 전화 → 롱기 몬시뇰의 짧은 인사와 초대 → 토디와의 저녁 통화 → 밤의 정리
+technique: 자선·재단 자금 흐름 읽기 — 방문 전에 공개 서류를 정해진 순서로 읽는다. ① 정관(목적, «fondi» 조항, 기부자 익명성, 이해충돌), ② 이사·감사 명단, ③ 연차 보고서의 수입·지출(보조금 «erogazioni» 대 «servizi»·컨설팅·운영비), ④ 기금 계정과 «conti d'ordine»(받은 보증·준 보증), ⑤ 특수관계자 주석, ⑥ 기부자 명단과 날짜. 방문은 공개적으로 하고, 기부 벽·게시판·서류함 라벨·기부자 명부처럼 눈앞에 열려 있는 것만 읽는다. 숫자는 «지표»일 뿐 결론이 아니다.
+note: 루카는 폰타나 신분(피에트라 비바 재단 이사)으로 «두 예배당 복원 지원을 위한 기금 개설 문의»라는 진짜 형식의 방문 약속을 잡고, 카밀라는 기술 자문으로 소장 미술품을 공개적으로 살펴봅니다. 팀은 방문 전에 정관·이사 명단·연차 보고서의 숫자를 읽고, 방문에서는 기부 벽·게시판·서류함 라벨·기부자 명부를 눈으로 읽습니다. 모든 인물·재단·기관은 허구이며, 숫자는 결론이 아니라 지표일 뿐이라는 원칙을 지킵니다. 표현 초점: 재단·회계 어휘(erogazioni liberali, fondo vincolato, parti correlate, conti d'ordine), 방문 대화 표현(vorrei informarmi su…, a che condizioni…), 로마 바·트라토리아 표현(un cornetto vuoto, il conto, il coperto)
+next: 4부 12화 «Il monsignore»: 화요일 12월 15일 오후 4시, 만찬 두 시간 전. 롱기 몬시뇰은 루카를 정원 회랑으로 불러 차를 권하고 «선의로 일하는 사람»이 누구의 도구가 되는지에 관해 부드럽게 이야기합니다. 어디까지가 선의이고 어디부터가 이용인지, 그리고 18시의 «열두 번째 자리»에 갈지 말지가 한 잔의 차 앞에서 갈립니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번 방문에서는 «루카 폰타나, 피에트라 비바 복원 재단 이사»(거북딱지 안경·회색 재킷)
+CAMILLA | 카밀라 데 안젤리스 — 감정사, 재단의 기술 자문 자격으로 동행
+PIA | 피아 페라레세 — 재단 사무국 비서(60세 안팎), 자부심 강한 정리의 달인
+LONGHI | 페데리코 롱기 몬시뇰 — 재단 사무총장 사제(60대), 부드러운 말투, 물만 마시는 신중한 사람
+BASSANELLI | 엘레나 바사넬리 교수 — 재단 이사, 미술사가, 복도에서 잠깐 등장
+RINO | 리노 — 프라티 구역 바의 바리스타
+ADRIANA | 아드리아나 — 프라티 트라토리아 «Da Peppina»의 안주인
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 규칙의 수호자(루카와 서로 Lei)
+MARIA | 마리아 보르그 — 분석가, 공개 서류 담당
+DARIO | 다리오 피오레 — 분석관, 표와 음식 비유
+TERESA | 테레사 베네데티 — 69세, 루카의 어머니, 토디에서 전화하는 사람
+ALDO | 알도 베네데티 — 72세, 루카의 아버지, 은퇴한 극장 프롬프터
+
+# SCENE 1 — [일상] COLAZIONE AL BAR DEL CAVALLETTO
+RINO: Buongiorno, signori! Cornetti caldi appena usciti, e se me lo chiedete subito vi dico che il vuoto è il più onesto, quello alla crema è il più romano, e quello al miele si offende se lo ignorate. Che vi preparo, due cappuccini?
+> 안녕하세요, 손님들! 방금 나온 따끈한 크루아상이에요. 먼저 말씀드리면 속이 빈 건 가장 정직하고 크림 든 건 가장 로마다운 맛이며 꿀 든 건 무시하면 서운해해요. 뭘로 드릴까요, 카푸치노 두 잔요?
+LUCA: Per me un caffè ristretto e un cornetto vuoto, grazie, ma il caffè lo voglio bollente e senza fretta: ho fatto un viaggio lungo, e l'ultima cosa che il mio stomaco ha incontrato in Belgio era una cioccolata. Camilla, tu che cosa prendi?
+> 저는 리스트레토 한 잔과 속 빈 크루아상으로 할게요. 커피는 뜨겁게, 서두르지 말고요. 긴 여행을 했고 제 위장이 벨기에에서 마지막으로 만난 건 초콜릿 음료였거든요. 카밀라, 당신은 뭐 먹을래요?
+CAMILLA: Un cappuccio con la schiuma, poca, e un cornetto alla crema: oggi mi concedo un lusso, perché alle dieci mi aspetta un palazzo dove, immagino, i dolci sono tutti spirituali. Rino, mi scusi, ma qui si paga prima alla cassa, vero?
+> 거품 적은 카푸치노 한 잔과 크림 크루아상 하나요. 오늘은 사치를 부리려고요. 열 시에 가야 할 건물에는 아마 디저트가 전부 영적인 것뿐일 테니까요. 리노 씨, 실례지만 여기는 계산대에서 먼저 계산하죠?
+RINO: Esatto, signora, prima lo scontrino alla cassa e poi me lo mostra sul banco: è il rito romano, lo conoscono anche i turisti che fanno finta di non conoscerlo. Per Lei un ristretto, dottore? Lo vedo dal modo in cui guarda la macchina che è un intenditore severo.
+> 맞아요, 손님. 먼저 계산대에서 영수증을 끊고 그걸 카운터에서 보여 주세요. 로마의 의식이라 모르는 척하는 관광객도 다 알아요. 선생님은 리스트레토시죠? 기계를 바라보는 눈빛에서 엄격한 감정가라는 걸 알겠어요.
+LUCA: Severo ma giusto, Rino. Se il caffè arriva alla temperatura giusta, la pace regna fino a pranzo; se arriva tiepido, io ricordo la tazzina per una settimana. Mi dica una cosa: lei che sta qui da trent'anni, la gente di Borgo come fa colazione?
+> 엄격하지만 공정해요, 리노 씨. 커피가 알맞은 온도로 나오면 점심때까지 평화가 이어지고 미지근하게 나오면 저는 그 잔을 일주일 동안 기억해요. 하나 물어볼게요. 여기서 삼십 년 일하셨으니 보르고 사람들은 아침을 어떻게 먹나요?
+RINO: Veloci e in piedi, dottore: i preti con il caffè lungo, le suore con il tè e un biscotto, i vigili con il maritozzo, gli impiegati dei ministeri con tre giornali sotto il braccio che nessuno legge. La gente del palazzo dietro l'angolo, quello della fondazione, viene sempre alle otto e un quarto, prende un cappuccino e non lascia mai il resto.
+> 빠르게 서서요, 선생님. 신부님들은 룽고 커피, 수녀님들은 차와 비스킷, 교통경찰은 마리토초, 부처 직원들은 아무도 안 읽는 신문 세 부를 끼고 와요. 모퉁이 건물, 그 재단 사람들은 늘 여덟 시 십오 분에 와서 카푸치노를 마시고 거스름돈은 절대 안 남겨요.
+CAMILLA: Questa è una frase preziosa, ma io la metto nella colonna dei fatti piccoli: «non lascia il resto» non è una prova, è un profumo. Luca, ora ti spiego perché oggi mi sono messa le scarpe comode: se mi mostreranno dei quadri, voglio avere la schiena di una donna che sta in piedi tre ore.
+> 귀한 말이지만 저는 이걸 작은 사실 칸에 넣어 둘게요. «거스름돈을 안 남긴다»는 증거가 아니라 향기예요. 루카, 오늘 내가 편한 신발을 신은 이유를 설명할게요. 그림을 보여 준다면 세 시간 서 있을 수 있는 허리를 갖고 싶거든요.
+LUCA: Giusto, e io ho portato la cartella con il biglietto da visita di Fontana, la lettera di Pietra Viva e un taccuino a righe, senza sorprese: oggi non fingo niente che non sia già vero sulla carta. Rino, la ringrazio, e il resto lo lascio io, ma in forma di sorriso.
+> 맞아요. 그리고 저는 폰타나의 명함과 피에트라 비바의 서신, 줄 쳐진 수첩을 가방에 넣어 왔어요. 오늘은 서류에 이미 사실로 적힌 것 말고는 아무것도 꾸미지 않아요. 리노 씨, 감사합니다. 거스름돈은 제가 남기는데 미소 형태로요.
+RINO: Allora ci vediamo domani, dottore, che il sorriso è sempre gradito ma non scalda la macchina. Buona visita, e se vi offrono un caffè lassù, ricordatevi che quello del convento è fatto con l'acqua della benedizione: non è un insulto, è un avvertimento.
+> 그럼 내일 또 오세요, 선생님. 미소는 언제나 환영이지만 기계를 데워 주지는 않거든요. 방문 잘 하시고 그 위에서 커피를 권하면 기억하세요. 수도원 커피는 축복의 물로 내린 거예요. 모욕이 아니라 경고예요.
+CAMILLA: Il cornetto vuoto è onesto, quello alla crema è romano: io mi tengo la mia ambiguità. Sai che cosa mi piace di questi bar? Che il banco è un tribunale sempre aperto dove tutti dicono la verità sul caffè e nessuno sul resto.
+> 속 빈 건 정직하고 크림 든 건 로마답다니, 저는 제 모호함을 지킬래요. 이런 바에서 뭐가 좋은지 알아요? 카운터가 늘 열려 있는 법정이라서 모두가 커피에 대해서는 진실을 말하고 나머지에 대해서는 아무 말도 안 해요.
+LUCA: E noi, stamattina, ci presentiamo come due persone che hanno sentito parlare di cappelle e di promesse. Prima di entrare ripassiamo la lezione: non cerchiamo il segreto, leggiamo ciò che un ente decide di mostrare, e poi guardiamo se il racconto e le carte si somigliano.
+> 그리고 우리는 오늘 아침 예배당과 약속에 관해 들은 두 사람으로 소개돼요. 들어가기 전에 수업을 복습하죠. 비밀을 찾는 게 아니라 기관이 보여 주기로 한 것을 읽고, 그 이야기와 서류가 닮았는지 보는 거예요.
+CAMILLA: E se fossero molto simili, io mi preoccuperei di più, perché un racconto perfetto è raro come un affresco senza lacune. Andiamo, che il caffè è finito e il Tevere ci aspetta.
+> 아주 닮았다면 오히려 더 걱정될 거예요. 완벽한 이야기는 결손 없는 프레스코화만큼 드무니까요. 가요, 커피도 끝났고 테베레가 기다려요.
+LUCA: Lo attraversiamo a piedi, così riascoltiamo Graziani e i ragazzi mentre camminiamo, e arriviamo con la testa fresca. Un piede dopo l'altro, come dicono i miei genitori quando non vogliono dire altro.
+> 걸어서 건너요. 걸으면서 그라치아니와 친구들 얘기를 다시 듣고 머리가 맑은 채로 도착하죠. 부모님이 더 말하고 싶지 않을 때 하는 말처럼, 한 발 한 발이요.
+
+# SCENE 2 — LE REGOLE DI GRAZIANI E LO STATUTO
+GRAZIANI: Buongiorno, dottor Benedetti, e buongiorno alla dottoressa De Angelis: vi chiamo dal Palazzo con la penna rossa nel taschino, ma oggi spero di non estrarla. La mia nota ha quattro righe: dite solo cose vere, chiedete solo ciò che un donatore può chiedere, portate via solo ciò che vi viene dato, e se qualcuno vi domanda per chi lavorate davvero, vi fermate.
+> 안녕하세요, 베네데티 박사님, 데 안젤리스 박사님도요. 팔라초에서 빨간 펜을 윗주머니에 꽂고 전화드립니다만 오늘은 꺼내지 않길 바랍니다. 제 메모는 네 줄이에요. 진실만 말할 것, 기부자가 물을 수 있는 것만 물을 것, 건네받은 것만 가져올 것, 누군가 정말 누굴 위해 일하느냐고 물으면 멈출 것.
+LUCA: Capito, avvocato, e ripeto la formula come un chierichetto: «Sono il direttore della Fondazione Pietra Viva, e ci stiamo informando sulle condizioni per sostenere due cappelle del Viterbese». È tutto vero, compreso il fascicolo che Maria ha preparato venerdì con le fotografie delle due cappelle.
+> 알겠습니다, 변호사님. 복사처럼 문구를 외우겠습니다. «저는 피에트라 비바 재단 이사이고, 비테르보 지역의 예배당 두 곳을 지원할 조건을 알아보고 있습니다.» 전부 사실이에요, 금요일에 마리아가 두 예배당 사진과 함께 만든 서류 포함해서요.
+MARIA: Il fascicolo è vero fino all'ultima virgola: la Cappella di San Rocco a Poggio Alloro ha il tetto che lascia entrare la pioggia, e la Cappella della Pietà a Valcerreto ha un affresco con una macchia di umidità grande come una pizza. Pietra Viva li segue davvero da due anni, e le lettere dei parroci sono vere e firmate.
+> 서류는 마지막 쉼표까지 사실이에요. 포지오 알로로의 산 로코 예배당은 지붕으로 빗물이 새고 발체레토의 피에타 예배당에는 피자만 한 습기 얼룩이 번진 프레스코가 있어요. 피에트라 비바가 정말 이 년째 보고 있고 본당 신부님들의 편지도 진짜이고 서명도 있어요.
+GRAZIANI: Bene, e aggiungo la regola dell'offerta: voi non promettete denaro, perché il vostro consiglio non ha deliberato nulla, e quindi dite «valutiamo, decide il consiglio». Se vi chiedono un'impressione, la dite; se vi chiedono un impegno, la rinviate per iscritto.
+> 좋습니다. 기부 약속에 관한 규칙을 더하겠습니다. 여러분은 돈을 약속하지 않습니다. 재단 이사회가 아무것도 의결하지 않았으니까요. «검토하겠고 이사회가 결정합니다»라고 말하세요. 인상을 물으면 말하고 약정을 요구하면 서면으로 미루세요.
+DARIO: Intanto io ho preparato la tabella in tre colonne, e ve la leggo mentre attraversate il ponte: nella prima i documenti pubblici, nella seconda che cosa ci dicono, nella terza che cosa non ci dicono. Perché un documento è un menù, e un menù mostra i piatti, non la cucina.
+> 그동안 저는 세 칸짜리 표를 만들었고 다리를 건너는 동안 읽어 드릴게요. 첫 칸은 공개 서류, 둘째 칸은 서류가 말해 주는 것, 셋째 칸은 말해 주지 않는 것이에요. 서류는 메뉴판이라 요리는 보여 줘도 주방은 안 보여 주니까요.
+LUCA: Comincia dallo statuto, Dario, che è la carta d'identità di un ente: dimmi che cosa dichiara di essere, e che cosa si riserva di fare senza dirlo. Camilla, ascolta anche tu, perché ci tocca fare i conti con le parole prima che con i soldi.
+> 정관부터 시작해, 다리오. 기관의 신분증이니까. 스스로 무엇이라고 선언하는지, 말하지 않고 해도 되도록 남겨 둔 게 뭔지 알려 줘. 카밀라, 당신도 들어요. 돈보다 먼저 말부터 계산해야 하니까요.
+DARIO: L'articolo tre dice che la Fondazione «promuove opere di carità, assistenza e restauro di edifici di culto», parole nobili e molto larghe. L'articolo nove prevede i «fondi»: nominativi, vincolati e di garanzia, e l'articolo undici garantisce che «l'identità del donatore resta riservata se così richiesto».
+> 3조는 재단이 «자선·구호 사업과 예배 건물의 복원을 촉진한다»고 말해요. 고상하고 매우 넓은 표현이죠. 9조는 «기금»을 규정해요. 기명 기금, 용도 지정 기금, 보증 기금이요. 11조는 «요청 시 기부자의 신원은 비공개로 한다»고 보장해요.
+MARIA: Io ho letto anche l'articolo quattordici, quello dei conflitti di interesse, e dice che l'amministratore «si astiene» se ha un interesse nell'operazione. Ma non dice chi controlla che si astenga, né dove la cosa viene scritta: è una regola con la porta aperta e senza il portinaio.
+> 저는 이해충돌 조항인 14조도 읽었어요. 이사가 거래에 이해관계가 있으면 «기권한다»고 되어 있어요. 하지만 기권했는지 누가 확인하는지, 어디에 기록하는지는 없어요. 문은 열려 있고 문지기는 없는 규칙이에요.
+CAMILLA: Una domanda da profana: un fondo di garanzia non dovrebbe essere una cosa un po' triste, come un salvadanaio per i giorni di pioggia? Che cosa ci fa dentro un ente di carità, accanto a una zuppa per i poveri?
+> 문외한의 질문인데요, 보증 기금은 비 오는 날을 위한 저금통처럼 좀 슬픈 거 아닌가요? 가난한 사람들을 위한 수프 옆에서 자선 기관이 그걸 왜 가지고 있죠?
+DARIO: Domanda perfetta, dottoressa: in una parrocchia, per ristrutturare un tetto o una mensa serve un mutuo, e la banca vuole una garanzia. La Fondazione, mettendo una somma in un fondo, può dire alla banca «se la parrocchia non paga, pago io», e così il cantiere parte, il che è una cosa buona, ma è anche il punto dove le somme cambiano ruolo.
+> 아주 좋은 질문이에요, 박사님. 본당이 지붕이나 급식소를 고치려면 대출이 필요하고 은행은 보증을 요구해요. 재단이 기금에 돈을 넣어 두면 은행에 «본당이 안 갚으면 제가 갚겠다»고 말할 수 있고 그래서 공사가 시작돼요. 좋은 일이지만 동시에 금액의 역할이 바뀌는 지점이기도 해요.
+LUCA: Dobbiamo dunque guardare non che il fondo esista, ma quanto è grande rispetto alle garanzie che sostiene, e chi lo riempie. Maria, il consiglio: tu mi hai detto Bassanelli, Vanni, Falchi e Longhi, ma chi sta davvero scritto come amministratore?
+> 그러니 기금이 있느냐가 아니라 기금이 떠받치는 보증에 비해 얼마나 큰지, 누가 채우는지를 봐야 해요. 마리아, 이사회 말인데 바사넬리, 반니, 팔키, 롱기라고 했는데 실제로 이사로 기재된 사람은 누구예요?
+MARIA: Dal registro delle persone giuridiche risultano tre amministratori, Bassanelli presidente, Vanni consigliere e Longhi segretario generale con poteri di firma; Falchi è «sindaco unico», cioè il revisore che controlla anche i conti. Il sindaco unico che ha sul documento sulle garanzie il campo «FALCHI» resta colonna C, ma tenete a mente che chi controlla i conti è anche chi, forse, conosce meglio le regole.
+> 법인 등기부에는 이사가 세 명으로 나와요. 바사넬리가 이사장, 반니가 이사, 롱기가 서명 권한을 가진 사무총장이에요. 팔키는 «단독 감사», 즉 회계를 통제하는 검토자예요. 보증 문서에 «FALCHI» 필드가 있는 건 계속 C열이지만, 회계를 통제하는 사람이 어쩌면 규칙도 가장 잘 안다는 점은 기억해 두세요.
+GRAZIANI: Ricordate che la sola nota di colore è un'ipotesi e non un fatto: noi leggiamo l'ente come un cittadino leggerebbe una società con le carte aperte. Nessuna nostra frase, qui o in sala, userà la parola «sospetto»: useremo «coerente con» e «da verificare».
+> 색깔을 입힌 메모는 사실이 아니라 가설이라는 점을 기억하세요. 우리는 열린 서류로 시민이 회사를 읽듯이 기관을 읽습니다. 여기서도 방 안에서도 우리 문장에 «의혹»이라는 단어는 쓰지 않습니다. «~와 부합한다», «확인 필요»라고 씁니다.
+LUCA: Perfetto, avvocato: coerente con, da verificare, e se il caffè non è buono, lo scrivo senza aggettivi. Dario, passiamo al bilancio, che il Tevere è largo ma il tempo è stretto.
+> 완벽해요, 변호사님. «~와 부합한다», «확인 필요», 커피가 맛없으면 형용사 없이 적을게요. 다리오, 이제 결산서로 넘어가자. 테베레는 넓지만 시간은 좁아.
+
+# SCENE 3 — IL BILANCIO SULL'ARGINE
+DARIO: Ecco il bilancio dell'anno scorso, pagina quattro: proventi totali 6,4 milioni di euro, di cui oblazioni e donazioni 5,1 e contributi da enti 1,3. A destra le uscite, e qui il piatto diventa interessante, perché la Fondazione le divide in quattro voci: erogazioni per le opere, servizi, costi di struttura e accantonamenti ai fondi.
+> 작년 결산서 4쪽이에요. 총수입 640만 유로, 이 가운데 헌금·기부 510만, 기관 지원 130만이에요. 오른쪽이 지출인데 여기서 요리가 흥미로워져요. 재단이 네 항목으로 나누거든요. 사업 지원금, 서비스, 운영비, 기금 적립이에요.
+MARIA: Le cifre, una per una: erogazioni per le opere 2,1 milioni, servizi 2,6 milioni, struttura 0,9 milioni, accantonamenti 0,8 milioni. Se le mettiamo sulla scala di cento euro, trentatré vanno direttamente alle opere, quarantuno ai servizi, quattordici alla struttura e dodici ai fondi.
+> 하나씩 보면 사업 지원금 210만, 서비스 260만, 운영비 90만, 적립 80만이에요. 백 유로로 환산하면 서른셋이 사업에 직접 가고 마흔하나가 서비스, 열넷이 운영, 열둘이 기금으로 가요.
+CAMILLA: E nel mio brochure, quello bellissimo con il tetto della cappella in copertina, c'è scritto «Per ogni cento euro, settantaquattro vanno alle opere e ai servizi per le opere». Hanno sommato trentatré e quarantuno, e la cifra suona così bene che mi vien voglia di firmare un assegno anche prima del bilancio.
+> 제 팸플릿, 예배당 지붕이 표지에 실린 그 아름다운 책자에는 «백 유로당 일흔네 유로는 사업과 사업을 위한 서비스에 쓰입니다»라고 적혀 있어요. 서른셋과 마흔하나를 더한 거예요. 숫자가 너무 좋게 들려서 결산서를 보기 전에 수표를 쓰고 싶어질 정도예요.
+LUCA: Questo è il primo trucco di lettura, e non è un trucco, è una scelta di parole: «servizi per le opere» non è una bugia, ma è una scatola. Dentro ci sono un impianto elettrico e una consulenza di relazioni istituzionali, e il lettore, se ha fame, le mette sullo stesso piatto.
+> 이게 첫 번째 읽기 요령이에요. 속임수가 아니라 단어의 선택이죠. «사업을 위한 서비스»는 거짓말이 아니라 상자예요. 그 안에는 전기 설비와 대관 컨설팅이 같이 들어 있고 배고픈 독자는 그 둘을 같은 접시에 올려요.
+DARIO: Infatti la nota integrativa apre la scatola, ma a metà pagina, in corpo otto: «servizi» comprende 1,1 milioni di manutenzioni e lavori per le mense, 0,6 milioni di eventi e comunicazione, e 0,9 milioni di «consulenze e attività di coordinamento istituzionale». Tre fette di torta con un solo nome.
+> 사실 주석은 그 상자를 열어요. 다만 쪽 중간에 8포인트 글자로요. «서비스»에는 급식소 유지·공사 110만, 행사·홍보 60만, «컨설팅 및 제도 조정 활동» 90만이 들어 있어요. 이름 하나에 케이크 세 조각이에요.
+MARIA: E qui entra la nota sulle parti correlate, pagina trentuno: la Fondazione dichiara 310.000 euro pagati a «Verbruggen & Partner Italia S.r.l.» per «relazioni istituzionali», e dichiara l'affitto della sede di via Crescenzio a una società terza. La società terza ha lo stesso indirizzo della società di consulenza, ed è il motivo per cui il livello dell'informazione è «C, da verificare».
+> 여기서 31쪽 특수관계자 주석이 들어와요. 재단은 «Verbruggen & Partner Italia S.r.l.»에 «대관 업무» 명목으로 31만 유로를 지급했고, 크레셴치오 가 사무실 임대료를 제3의 회사에 지급했다고 밝혀요. 그 제3자 회사의 주소가 컨설팅 회사와 같아요. 그래서 이 정보는 «C, 확인 필요» 수준이에요.
+LUCA: Segno che la nota, con questa onestà minuscola, ci sta dicendo: non ho nulla da nascondere, ma ho messo le cose dove solo chi legge fino in fondo le trova. Ora la parte che mi interessa di più: i fondi. Dario, dimmi i numeri senza ornamenti.
+> 이 작은 정직함으로 주석이 말하고 있는 셈이에요. 숨길 건 없지만 끝까지 읽는 사람만 찾을 수 있는 곳에 놓아 두었다고요. 이제 내가 가장 궁금한 부분이에요, 기금. 다리오, 장식 없이 숫자만 알려 줘.
+DARIO: Allora, i «fondi vincolati» a stato patrimoniale erano 2,1 milioni due anni fa e sono 4,2 milioni oggi: raddoppiati. Dentro ci sono il «Fondo del Buon Samaritano», per le mense, e un «Fondo garanzie e solidarietà» che nel prospetto non è suddiviso, cosa che io noto soltanto, senza interpretare.
+> 좋아요, 대차대조표의 «용도 지정 기금»은 이 년 전 210만 유로였고 지금은 420만 유로예요. 두 배죠. 그 안에는 급식소를 위한 «착한 사마리아인 기금»과 «보증·연대 기금»이 있는데, 후자는 명세서에서 세분되지 않았어요. 저는 이걸 해석하지 않고 적어 둘 뿐이에요.
+MARIA: E poi i «conti d'ordine», che sono la parte che la gente non legge: sono voci fuori dal patrimonio, che dicono quali garanzie l'ente ha ricevuto e quali ha prestato. Le garanzie ricevute da terzi sono 9,5 milioni, le garanzie prestate a favore di terzi 6,4 milioni, e il fondo di garanzia che le dovrebbe sostenere è 4,2.
+> 그리고 사람들이 안 읽는 «질서 계정(conti d'ordine)»이 있어요. 재산 밖의 항목으로, 기관이 받은 보증과 제공한 보증을 알려 줘요. 제3자에게서 받은 보증은 950만, 제3자를 위해 제공한 보증은 640만이고 이를 떠받쳐야 할 보증 기금은 420만이에요.
+CAMILLA: Se capisco bene la geometria: l'ente ha prestato garanzie per 6,4 e ha in cassa, per sostenerle, 4,2, cioè un euro nel fondo sostiene un euro e mezzo di impegni. Non è un reato, è una leva: in una bottega la chiameremmo «avere più cambiali che soldi».
+> 기하학을 제대로 이해했다면 재단이 640만의 보증을 제공했는데 이를 뒷받침할 돈은 420만이니까 기금의 1유로가 1.5유로의 약속을 떠받치는 셈이에요. 범죄가 아니라 지렛대예요. 가게로 치면 «돈보다 어음이 많은 상태»라고 부르겠죠.
+LUCA: E il rischio sta in come si riempie quel fondo: se un donatore deposita una garanzia, per esempio un milione, e la Fondazione la «rilancia» a una banca per coprire un'altra operazione, la stessa somma lavora due volte. Se poi, alla scadenza, la parte non escussa torna indietro come «donazione», sulla carta sembra generosità, e nei fatti è un giro.
+> 위험은 그 기금을 어떻게 채우는가에 있어요. 기부자가 예컨대 백만 유로를 보증으로 맡기고 재단이 그것을 은행에 다시 내밀어 다른 거래를 뒷받침하면 같은 돈이 두 번 일해요. 만기에 행사되지 않은 부분이 «기부»로 돌아오면 서류상은 관대함처럼 보이지만 실제로는 한 바퀴 돈 거예요.
+MARIA: Ma lo scrivo come ipotesi, non come fatto: «la struttura dei conti è coerente con un uso rotativo delle garanzie; per saperlo servono contratti di fondo e lettere di impegno». Nessuno dei due si trova su un sito pubblico, e infatti oggi non li chiederemo come spie, ma come donatori.
+> 하지만 사실이 아니라 가설로 적을게요. «계정 구조는 보증의 순환적 사용과 부합한다. 알려면 기금 계약과 이행 확약서가 필요하다.» 둘 다 공개 사이트에서는 찾을 수 없어요. 그래서 오늘은 스파이가 아니라 기부자로서 묻게 될 거예요.
+DARIO: E io, per chiudere la scheda, aggiungo la riga della domanda onesta: «A quali condizioni si apre un fondo, e che cosa succede alla somma quando l'iniziativa finisce?». È la stessa che farebbe un notaio, e la risposta, qualunque sia, è un dato.
+> 저는 카드를 닫기 위해 정직한 질문을 한 줄 더할게요. «기금은 어떤 조건으로 개설되며, 사업이 끝나면 그 돈은 어떻게 되나요?» 공증인이 할 법한 질문이고 대답이 무엇이든 그것은 하나의 데이터예요.
+
+# SCENE 4 — L'INGRESSO E LA SEGRETARIA
+PIA: Dottor Fontana? Benvenuto, io sono Pia Ferrarese, la segreteria della Fondazione, e le chiedo scusa se il portone sembra una fortezza: a Borgo i palazzi dei preti hanno l'aspetto di cassaforti, ma dentro, glielo giuro, c'è soltanto un giardino e una macchina del caffè che io difendo come un confine.
+> 폰타나 박사님이세요? 어서 오세요, 저는 재단 사무국의 피아 페라레세예요. 성문이 요새처럼 보여서 죄송해요. 보르고의 사제관 건물은 금고처럼 생겼지만 안에는 정원과, 제가 국경처럼 지키는 커피 머신뿐이에요, 맹세해요.
+LUCA: Piacere, signora Ferrarese, e grazie per averci ricevuti con così poco preavviso: la mia collega, la dottoressa De Angelis, è la nostra consulente tecnica per i restauri, e vorrebbe guardare qualche opera, se Lei lo permette e senza toccare niente.
+> 반갑습니다, 페라레세 씨. 급한 연락에도 받아 주셔서 감사합니다. 제 동료 데 안젤리스 박사는 우리 복원 기술 자문인데 허락해 주신다면 아무것도 만지지 않고 작품 몇 점을 보고 싶어 합니다.
+PIA: Ma certo, si figuri, qui si guarda, e si guarda con gli occhi. Il monsignore, purtroppo, è in udienza fino a mezzogiorno e mezzo, ma ha lasciato detto di accompagnarli nella sala grande, di offrire loro un caffè, e di non dimenticarmi di far firmare il registro dei visitatori.
+> 물론이죠, 별말씀을요. 여기서는 눈으로 봅니다. 몬시뇰께서는 안타깝게도 열두 시 반까지 알현 중이시지만 큰 홀로 모시고 커피를 대접하라고, 방문자 명부에 서명받는 걸 잊지 말라고 이르셨어요.
+CAMILLA: Il registro lo firmo volentieri, e le dico che amo i registri: in un museo dicono chi è venuto, in una chiesa dicono chi si è pentito, in una banca chi ha pagato. Qual è la sua categoria preferita, signora Pia?
+> 명부에는 기꺼이 서명할게요. 저는 명부를 좋아하거든요. 박물관에서는 누가 왔는지, 성당에서는 누가 뉘우쳤는지, 은행에서는 누가 냈는지 말해 주죠. 피아 씨는 어떤 종류를 제일 좋아하세요?
+PIA: Quello dei benefattori, dottoressa, perché è l'unico registro dove le persone scrivono con la penna buona. Venite, venite, qui a sinistra c'è l'atrio, e a destra la scala per gli uffici del primo piano, ma la visita la facciamo nel salone, che è più fresco d'estate e più caldo d'inverno.
+> 후원자 명부요, 박사님. 사람들이 좋은 펜으로 쓰는 유일한 명부거든요. 이쪽으로 오세요. 왼쪽이 현관홀이고 오른쪽 계단은 이층 사무실로 가는데, 방문은 큰 홀에서 해요. 여름에는 더 시원하고 겨울에는 더 따뜻해요.
+LUCA: Signora, Le dico subito che mi piace l'ordine di questo palazzo: i corridoi sono lucidi, i cartelli ai piani sono scritti a mano con una calligrafia regolare, e sento odore di cera, non di fretta. È una cosa che dice molto di chi ci lavora.
+> 피아 씨, 이 건물의 질서가 마음에 든다고 먼저 말씀드릴게요. 복도는 윤이 나고 층마다 붙은 안내문은 일정한 글씨로 손수 쓰여 있고 서두르는 냄새가 아니라 왁스 냄새가 나요. 일하는 사람들에 대해 많은 걸 말해 주죠.
+PIA: Grazie, dottore, questa è la parola più bella della settimana! Le dico che il monsignore dice sempre «l'ordine è una forma di carità», e io lo traduco con «se non trovi un foglio, nessuno mangia». Si accomodi, che le porto il caffè, ristretto, mi pare?
+> 고맙습니다, 박사님. 이번 주에 들은 가장 아름다운 말이에요! 몬시뇰께서는 늘 «질서는 자선의 한 형태다»라고 하시는데, 저는 «서류를 못 찾으면 아무도 못 먹는다»로 번역해요. 앉으세요, 커피 가져올게요. 리스트레토 맞죠?
+LUCA: Ho l'impressione che sia un posto dove ogni dettaglio è già stato notato da qualcuno prima di me. Come fa a sapere che bevo il ristretto, signora Ferrarese?
+> 제가 오기 전에 모든 디테일을 이미 누군가가 눈여겨본 곳 같은 느낌이에요. 제가 리스트레토를 마신다는 건 어떻게 아세요, 페라레세 씨?
+PIA: L'ha detto il barista del Cavalletto al mio cognato, che passa di là, e il mio cognato l'ha detto a me: a Borgo le notizie viaggiano più dei turisti. Non si preoccupi, non c'è niente di male nel sapere come uno beve il caffè, a meno che lo si ordini al telefono.
+> 카발레토 바 바리스타가 거기 지나가는 제 매제에게 말했고 매제가 제게 알려 줬어요. 보르고에서는 소식이 관광객보다 더 많이 돌아다녀요. 걱정 마세요, 누가 커피를 어떻게 마시는지 아는 건 나쁘지 않아요, 전화로 주문하는 게 아니라면요.
+CAMILLA: Questo mi conforta, perché io non ordino mai nulla al telefono, nemmeno il medico. Mi dica, la sala grande: quanti metri quadrati sono, e chi decide la disposizione dei quadri e delle targhe sui muri?
+> 위로가 되네요. 저는 전화로는 아무것도 주문하지 않거든요, 의사도요. 큰 홀은 몇 제곱미터고 그림과 명판의 배치는 누가 정하나요?
+PIA: Il salone è sessanta metri quadrati, e la disposizione la decido io, con il parere del monsignore e della professoressa Bassanelli, che ha l'occhio più severo del palazzo. I quadri più grandi sono in alto per rispetto, e le targhe dei benefattori sono a livello degli occhi, perché la gratitudine va guardata dritta.
+> 홀은 육십 제곱미터이고 배치는 몬시뇰과 이 건물에서 눈이 가장 엄격한 바사넬리 교수님의 의견을 들어 제가 정해요. 큰 그림은 존경의 뜻으로 위에 걸고 후원자 명판은 눈높이에 둬요. 감사는 똑바로 바라봐야 하니까요.
+LUCA: La gratitudine a livello degli occhi: una bella frase, e anche una buona regola di lettura. Signora, mentre il caffè prepara, Le dispiace se facciamo un giro lungo la parete?
+> 눈높이의 감사라니, 멋진 문장이고 좋은 읽기 규칙이기도 해요. 피아 씨, 커피가 준비되는 동안 벽을 따라 한 바퀴 돌아봐도 될까요?
+PIA: Ma faccia pure, e non abbia fretta: l'unica cosa che le chiedo è di non appoggiarsi alle cornici, perché alcune sono più vecchie del mio cognato, e lui ha settantasei anni.
+> 그러세요, 서두르지 마시고요. 한 가지만 부탁드리는데 액자에는 기대지 마세요. 일부는 제 매제보다 오래됐고 그분이 일흔여섯이에요.
+
+# SCENE 5 — LA PARETE DEI BENEFATTORI
+LUCA: Camilla, guarda questa parete: ci sono quarantadue targhe di ottone, in colonne di sei, e ognuna dice «In memoria di» oppure «Ex voto di» oppure «Per grazia ricevuta». Nessuna targa, però, porta un importo, soltanto un nome o una famiglia, e due su sei sono vuote, con la sola parola «Anonimo».
+> 카밀라, 이 벽을 봐요. 놋쇠 명판이 마흔두 개, 여섯 개씩 열을 이루고 각각 «추모하며», «서원으로», «받은 은총에 감사하며»라고 적혀 있어요. 하지만 금액이 적힌 건 하나도 없고 이름이나 가족만 있어요. 그리고 여섯 개 중 두 개는 «익명»이라는 단어만 있어요.
+CAMILLA: E la gerarchia è chiara: le targhe grandi in alto, dorate, con lo stemma, e quelle semplici in basso, a livello degli occhi, come ha detto la signora Pia. Se la parete fosse un menù, le targhe piccole sarebbero i piatti di casa, e le grandi i piatti che fanno bella figura nelle foto.
+> 위계가 분명해요. 큰 명판은 위에 있고 금박에 문장이 새겨져 있고, 단순한 건 피아 씨 말처럼 눈높이 아래에 있어요. 벽이 메뉴판이라면 작은 명판은 집밥이고 큰 명판은 사진에 근사하게 나오는 요리인 셈이에요.
+LUCA: Prima regola della parete: contiamo, perché i numeri ci proteggono dall'impressione. Nell'ultima fila, a destra, vedo tre targhe con lo stesso carattere tipografico e la stessa ottonatura, incise nello stesso anno, e il nome, in tutti e tre i casi, è un nome di fondo: «Fondo Santa Barbara», «Fondo Buon Pastore» e «Fondo San Cristoforo».
+> 벽의 첫 규칙은 세는 거예요. 숫자가 인상으로부터 우리를 지켜 주니까요. 마지막 줄 오른쪽에는 같은 활자와 같은 놋쇠 마감, 같은 해에 새긴 명판 세 개가 보이고 세 경우 모두 이름이 기금 이름이에요. «산타 바르바라 기금», «착한 목자 기금», «산 크리스토포로 기금».
+CAMILLA: Santa Barbara è la patrona di chi lavora con il fuoco e con i minerali, e San Cristoforo è il patrono di chi porta pesi a un'altra riva. Una scelta di santi che sembra scritta da un poeta oppure da un contabile con il senso dell'ironia.
+> 산타 바르바라는 불과 광물을 다루는 사람들의 수호성인이고 산 크리스토포로는 무거운 짐을 다른 강가로 옮기는 이들의 수호성인이에요. 시인이 골랐거나 아이러니 감각이 있는 회계사가 골랐을 것 같은 성인 선택이네요.
+LUCA: Lo annoto nella colonna delle ipotesi, e con la matita, visto che qui, davanti a tutti, non faccio altro che il mio mestiere di donatore curioso. Spostiamoci alla bacheca, quella accanto alla porta che dà sul corridoio: i fogli appuntati dicono più di un annuale.
+> 가설 칸에 연필로 적어 둘게요. 모두가 보는 앞에서 저는 그저 호기심 많은 기부자로서 일하고 있으니까요. 복도로 난 문 옆의 게시판으로 가 보죠. 핀으로 꽂은 종이가 연보보다 더 많은 걸 말해요.
+CAMILLA: Io leggo da sinistra: l'orario della mensa «Il Pane di Borgo», dal lunedì al sabato, dodici e trenta, con la lista dei volontari scritta a mano e, accanto, un foglietto con un numero di telefono per i pacchi alimentari. Mi piace che sia scritta con una penna che sbava: è la carta di chi lavora davvero.
+> 저는 왼쪽부터 읽을게요. 급식소 «보르고의 빵» 운영 시간표, 월요일부터 토요일까지 12시 30분이고 손으로 쓴 자원봉사자 명단과 그 옆에 식료품 꾸러미 문의 전화번호가 적힌 쪽지가 있어요. 번지는 펜으로 쓴 게 마음에 들어요. 진짜로 일하는 사람의 종이거든요.
+LUCA: Al centro c'è una locandina stampata bene: «Concerto di Natale, domenica venti dicembre, a favore dei fondi della Fondazione», e sotto, in piccolo, i patrocini: due banche, una società di consulenza e, in carattere più grande, la voce «Con il sostegno di donatori che desiderano restare anonimi». La riga più lunga, in un manifesto, è spesso la più importante.
+> 가운데에는 잘 인쇄된 포스터가 있어요. «성탄 음악회, 12월 20일 일요일, 재단 기금을 위하여». 아래 작은 글씨로 후원자가 나와요. 은행 두 곳과 컨설팅 회사, 그리고 더 큰 글자로 «익명을 원하시는 기부자들의 후원으로». 포스터에서 가장 긴 줄은 흔히 가장 중요한 줄이에요.
+CAMILLA: In basso a destra, un avviso con il bordo nero: «Martedì 15 dicembre la sede chiude al pubblico alle ore 15.00 per riunione di Comitato». Quindici dicembre, le tre del pomeriggio, e il vostro tavolo alle sei: non è una prova, ma sarebbe sciocco fingere di non aver letto.
+> 오른쪽 아래에 검은 테두리 공고가 있어요. «12월 15일 화요일 15시부터 위원회 회의로 사무실은 일반인에게 닫습니다.» 12월 15일 오후 3시고 당신들의 테이블은 6시예요. 증거는 아니지만 못 읽은 척하는 건 어리석은 일이겠죠.
+LUCA: Lo scrivo senza commento: data, ora, testo esatto, e «riunione di Comitato», con la maiuscola. Se tra qualche ora qualcuno mi dirà che la riunione è soltanto la pulizia dei lampadari, io sorriderò, ma intanto la tengo in colonna C.
+> 해석 없이 적어 둬요. 날짜, 시각, 정확한 문구, 그리고 대문자로 쓴 «위원회 회의». 몇 시간 뒤 누가 그 회의가 샹들리에 청소일 뿐이라고 하면 저는 웃겠지만, 지금은 C열에 두겠어요.
+BASSANELLI: Dottor Fontana, che sorpresa piacevole! Ci siamo visti da lontano a Bruxelles, dietro a un'orchidea e a una cravatta molto lunga, e ora la ritrovo davanti alla bacheca, che è il luogo più sincero del palazzo. E questa signora è la dottoressa De Angelis, immagino, quella con l'occhio da radiografia?
+> 폰타나 박사님, 반가운 놀라움이네요! 브뤼셀에서 난초와 아주 긴 넥타이 너머로 멀리서 뵈었는데 이제 건물에서 가장 솔직한 장소인 게시판 앞에서 다시 만났네요. 이분이 데 안젤리스 박사님이시군요, 엑스레이 같은 눈을 가졌다는요?
+CAMILLA: Professoressa, io ho soltanto un occhio da lente d'ingrandimento, la radiografia la lascio agli ospedali. Mi dica, ci stiamo muovendo bene nella sala, o è meglio che non appoggiamo nemmeno lo sguardo alle cornici più antiche?
+> 교수님, 저는 그저 돋보기 눈일 뿐이고 엑스레이는 병원에 맡겨요. 말씀해 주세요, 홀을 잘 둘러보고 있나요, 아니면 오래된 액자에는 시선도 닿지 않는 게 좋을까요?
+BASSANELLI: Lo sguardo è l'unica cosa che qui non si tiene sotto chiave, dottoressa: guardi quanto vuole, e se ci sono domande sulle opere, la signora Pia ha le schede. Io purtroppo scappo a una commissione, ma ricordo ancora la lanterna di Bruxelles, e le dico che una piccola luce, se è onesta, illumina anche un corridoio di marmo.
+> 시선은 여기서 자물쇠를 채우지 않는 유일한 것이에요, 박사님. 마음껏 보세요. 작품에 대한 질문이 있으면 피아 씨가 카드를 갖고 있어요. 저는 아쉽게도 위원회 때문에 서둘러야 하지만 브뤼셀의 랜턴을 아직 기억하고 있고, 작은 빛도 정직하다면 대리석 복도까지 밝힌다고 말씀드려요.
+LUCA: Grazie, professoressa, e non ci permetteremmo di tenerla in ritardo: la lanterna, a Bruxelles, la tenevamo tutti sul tavolo come un segnaposto. Buon lavoro e buon pomeriggio.
+> 감사합니다, 교수님. 지체하시게 하면 안 되죠. 브뤼셀에서는 우리 모두 랜턴을 자리 카드처럼 식탁 위에 올려 두었잖아요. 일 잘 보시고 좋은 오후 보내세요.
+
+# SCENE 6 — COME SI APRE UN FONDO
+PIA: Ed eccomi con i caffè, il ristretto per il dottore e il macchiato per la dottoressa, e sul vassoio anche due biscotti di suor Teresina, che li fa con l'anice e con una severità che sa quasi di preghiera. Mi dica, dottor Fontana, che cosa posso fare per lei e per le sue cappelle?
+> 커피를 가져왔어요. 박사님은 리스트레토, 박사님 동료분은 마키아토이고 쟁반에는 수녀 테레지나가 아니스와 거의 기도에 가까운 엄격함으로 만든 비스킷 두 개도 있어요. 말씀해 보세요, 폰타나 박사님, 박사님과 예배당들을 위해 제가 뭘 해 드릴까요?
+LUCA: La mia Fondazione ha due cappelle del Viterbese che aspettano un tetto e un affresco, e abbiamo un lascito che non basta a coprire tutto ma è abbastanza per fare un primo passo. Vorrei capire come si apre presso di voi un fondo, a che condizioni, e quali garanzie ha un donatore che non vuole fare il protagonista.
+> 우리 재단에는 지붕과 프레스코를 기다리는 비테르보 지역 예배당이 둘 있고 전부 감당하기엔 부족하지만 첫걸음에는 충분한 유증이 있어요. 여기서는 기금을 어떻게 개설하는지, 어떤 조건인지, 주인공이 되고 싶지 않은 기부자에게 어떤 보장이 있는지 알고 싶습니다.
+PIA: Allora, io le spiego come lo spiego a tutti, e Lei mi ferma se serve. Esistono tre tipi di fondo: il fondo nominativo, che porta il nome del donatore o del suo santo, con un minimo di cinquantamila euro; il fondo vincolato, destinato a un'opera precisa; e il fondo di garanzia, che parte da duecentocinquantamila.
+> 그럼 모든 분께 설명하는 대로 설명할게요. 필요하면 끊어 주세요. 기금은 세 종류예요. 기부자나 그 성인의 이름을 붙이는 기명 기금은 최소 오만 유로, 특정 사업에 쓰는 용도 지정 기금, 그리고 이십오만 유로부터 시작하는 보증 기금이에요.
+LUCA: Mi interessa soprattutto il terzo, signora, perché la banca di cui ci serviamo per i lavori ha chiesto una garanzia per anticipare il cantiere. Come funziona, in parole semplici, un fondo di garanzia, e che cosa ne è della somma quando il cantiere finisce?
+> 특히 세 번째가 궁금해요. 우리가 공사에 쓰는 은행이 공사를 앞당기려고 보증을 요구했거든요. 쉬운 말로 보증 기금은 어떻게 작동하고, 공사가 끝나면 그 돈은 어떻게 되나요?
+PIA: Il donatore versa la somma, la Fondazione la vincola in un conto separato e firma una lettera alla banca: «se l'opera non paga, interviene il fondo». Quando l'opera finisce, il donatore sceglie: o ritira la parte non utilizzata, o la lascia come liberalità, e noi gli rilasciamo la ricevuta per la detrazione.
+> 기부자가 금액을 입금하면 재단이 별도 계좌에 묶어 두고 은행에 편지를 보내요. «사업이 지불하지 못하면 기금이 개입합니다.» 사업이 끝나면 기부자가 선택해요. 쓰지 않은 부분을 돌려받거나 기부로 남겨 두면 저희가 공제용 영수증을 발급해요.
+CAMILLA: Una curiosità da persona pratica, signora: se uno stesso fondo sostiene due opere in due luoghi diversi, la banca lo sa, oppure ciascuna lettera conta come se la somma fosse libera?
+> 현실적인 사람으로서 궁금한 게 있어요. 같은 기금이 서로 다른 장소의 두 사업을 떠받치면 은행은 그걸 아나요, 아니면 편지마다 그 금액이 자유로운 것처럼 간주되나요?
+PIA: Questa è una domanda da contabile, dottoressa, e io sono una segretaria: la materia è del monsignore, del consiglio e del dottor Falchi, che ogni anno rivede i conti con una pazienza da certosino. Io le posso dare lo schema di convenzione, in bianco, che è pubblico, e il regolamento dei fondi, che è nel sito.
+> 회계사 같은 질문이네요, 박사님. 저는 비서예요. 그 분야는 몬시뇰과 이사회, 매년 수도사 같은 인내로 결산을 검토하는 팔키 박사님의 몫이에요. 제가 드릴 수 있는 건 공개된 기금 계약서 빈 양식과 사이트에 있는 기금 규정이에요.
+LUCA: Sarebbe perfetto, signora: la convenzione in bianco ci permette di far studiare le clausole al nostro avvocato, senza impegno. E mi dica, il sistema dei fondi è trasparente per il donatore, intendo, riceve un resoconto annuale con l'uso delle somme?
+> 완벽하네요, 피아 씨. 빈 계약서가 있으면 약속 없이 우리 변호사가 조항을 검토할 수 있어요. 그리고 기금 제도는 기부자에게 투명한가요? 말하자면 금액 사용에 대한 연례 보고서를 받나요?
+PIA: Riceve una lettera con le cifre, firmata dal monsignore, e chi lo desidera è invitato al pranzo dei benefattori, quello di Santa Lucia, che è tredici dicembre, ma quest'anno lo abbiamo anticipato. E poi c'è il nostro orgoglio: il Libro d'oro, che tengo io, sul leggio, in fondo al salone.
+> 몬시뇰이 서명하고 숫자가 적힌 편지를 받고 원하는 분은 성녀 루치아 후원자 오찬에 초대돼요. 원래 12월 13일인데 올해는 앞당겼어요. 그리고 저희의 자랑이 있어요. 홀 끝 독서대 위에 제가 관리하는 «황금 명부»요.
+LUCA: Posso vederlo, o è un oggetto che si guarda soltanto con i guanti e con il fiato sospeso?
+> 볼 수 있을까요, 아니면 장갑을 끼고 숨죽이고만 봐야 하는 물건인가요?
+PIA: Si guarda con gli occhi e con la pazienza, dottore: le giro io le pagine, perché sono di carta spessa e hanno più anni di me. Ecco, ogni riga porta la data, il nome del donatore, la causale e, per chi accetta, l'importo scritto in lettere, perché il monsignore dice che le cifre in lettere sono più oneste di quelle in numeri.
+> 눈과 인내로 봐요, 박사님. 종이가 두껍고 저보다 나이가 많아서 제가 넘길게요. 보세요, 각 줄에는 날짜, 기부자 이름, 명목, 그리고 원하는 분은 금액이 문자로 적혀 있어요. 몬시뇰께서는 문자로 쓴 액수가 숫자로 쓴 것보다 정직하다고 하세요.
+LUCA: Ha ragione, il monsignore, perché una cifra in lettere si legge ad alta voce, e una cifra letta ad alta voce si ricorda. Mi permette di prendere qualche appunto sul mio taccuino, signora? Un donatore curioso scrive sempre due cose: ciò che gli piace e ciò che vuole ricordare.
+> 몬시뇰의 말이 맞아요. 문자로 쓴 액수는 소리 내어 읽을 수 있고 소리 내어 읽은 액수는 기억에 남으니까요. 수첩에 메모해도 될까요? 호기심 많은 기부자는 늘 두 가지를 적어요. 마음에 드는 것과 기억하고 싶은 것을요.
+PIA: Prenda, prenda, il Libro è pubblico per chi viene a vederlo: la sola regola è che non si fotografano le firme. Guardi, pagina quattordici: l'«Impresa Colombi», la «Banca Tiberina», la «famiglia Rinaldi» in memoria della nonna, e poi, qui, una riga che ogni tanto torna: «Fondo San Cristoforo», senza firma, solo con il timbro.
+> 적으세요, 적으세요. 보러 오는 분께 명부는 공개돼요. 규칙은 서명을 촬영하지 않는 것뿐이에요. 보세요, 14쪽에 «콜롬비 건설», «티베리나 은행», 할머니를 추모하는 «리날디 가족», 그리고 여기, 가끔 돌아오는 한 줄이 있어요. «산 크리스토포로 기금», 서명 없이 도장만요.
+LUCA: Un donatore costante, dunque: «Fondo San Cristoforo», anonimo, cifre in lettere. Se mi concede, vorrei copiare le date e le somme di queste righe, perché mi fa pensare ai donatori della mia Fondazione, che sono pochi e fedeli.
+> 꾸준한 기부자로군요. «산 크리스토포로 기금», 익명, 액수는 문자로요. 허락해 주신다면 이 줄들의 날짜와 금액을 베껴 적고 싶어요. 우리 재단의 소수지만 충실한 기부자들이 떠올라서요.
+PIA: Faccia pure, dottore, anzi, le giro le pagine all'indietro, che il monsignore li chiama «i traghettatori» e non si arrabbia se qualcuno li ammira. Sono sette righe in sei anni, e da quando ci sono, il tetto della mensa non ha mai avuto bisogno di una secchiata.
+> 그러세요, 박사님. 오히려 페이지를 거꾸로 넘겨 드릴게요. 몬시뇰께서는 그들을 «뱃사공들»이라고 부르시고 누가 감탄해도 화내지 않으세요. 육 년에 일곱 줄인데 이들이 생긴 뒤로는 급식소 지붕에 양동이를 받칠 일이 한 번도 없었어요.
+LUCA: Sette righe: ventiquattro novembre di cinque anni fa, quarantamila euro; quindici giugno, quarantacinquemila; dieci febbraio, trentottomila; diciotto maggio, quarantaduemila; sette marzo, quarantamila; tre aprile, quarantaquattromila; nove ottobre, trentaseimila. Totale duecentottantacinquemila, se ho sommato bene, ed è un conto che il mio taccuino non dimenticherà.
+> 일곱 줄이에요. 오 년 전 11월 24일 사만 유로, 6월 15일 사만오천, 2월 10일 삼만팔천, 5월 18일 사만이천, 3월 7일 사만, 4월 3일 사만사천, 10월 9일 삼만육천. 제대로 더했다면 합계 이십팔만오천이고 제 수첩은 이 계산을 잊지 않을 거예요.
+CAMILLA: Una cosa sola, per quel che vale: sono tutte cifre vicine ma non uguali, e le date cadono in stagioni diverse. Non c'è un ritmo di Natale o di Pasqua, come per i benefattori classici, e non ci sono neppure importi tondi: chi dà così, dà per ragioni sue, e non per devozione al calendario.
+> 값어치는 모르겠지만 한 가지만요. 금액은 비슷하지만 같지 않고 날짜는 서로 다른 계절에 떨어져요. 전통적인 후원자처럼 성탄이나 부활절의 리듬도 없고 딱 떨어지는 액수도 아니에요. 이렇게 주는 사람은 달력에 대한 신앙이 아니라 자기만의 이유로 주는 거예요.
+PIA: Io non so nulla di ragioni, dottoressa, io so di timbri: il timbro è sempre lo stesso, un San Cristoforo con il bastone e il bambino sulle spalle, e le somme arrivano con bonifico dalla stessa banca. Questo lo so perché io archivio le ricevute.
+> 저는 이유는 몰라요, 박사님. 도장은 알죠. 도장은 늘 같아요. 지팡이를 짚고 아이를 어깨에 얹은 산 크리스토포로이고 금액은 같은 은행에서 이체로 들어와요. 제가 영수증을 철해서 알아요.
+
+# SCENE 7 — LE OPERE DONATE E IL CATALOGO DEL 1993
+PIA: Eccoci nella sala delle opere, che è la sala dei doni: le sei pareti hanno tredici tele, due sculture e quattro piccoli tabernacoli, e ogni opera ha la sua scheda con il donatore, l'anno e il valore dichiarato. La dottoressa può guardare con la lente, purché io resti accanto, e nessuna fotografia, per volontà dei benefattori.
+> 여기가 작품실이고 선물의 방이에요. 여섯 벽에 그림 열세 점, 조각 두 점, 작은 감실 네 점이 있고 작품마다 기부자, 연도, 신고 가치가 적힌 카드가 있어요. 박사님은 돋보기로 보셔도 돼요, 제가 옆에 있는 조건으로요. 후원자들의 뜻에 따라 사진은 안 됩니다.
+CAMILLA: Va benissimo, e le prometto che l'unico flash sarà la mia gioia. Dunque comincio dal numero cinque, quello al centro: «Paesaggio con pastori e rovine, ambito romano, secolo diciottesimo, olio su tela, sessantadue per ottantaquattro, dono anonimo, due mila diciannove, valore dichiarato centoquarantamila euro».
+> 아주 좋아요, 그리고 약속하는데 유일한 플래시는 제 기쁨일 거예요. 그럼 가운데 5번부터 볼게요. «목동과 폐허가 있는 풍경, 로마 화파, 18세기, 캔버스에 유채, 62×84, 익명 기증, 2019년, 신고 가치 14만 유로».
+LUCA: Dimmi che cosa vedi, Camilla, ma parla piano, come in una visita al museo, e dimmi come lo diresti a un cliente che non sa nulla di quadri.
+> 뭐가 보이는지 말해 줘요, 카밀라. 박물관 관람처럼 낮은 목소리로 그림을 전혀 모르는 손님에게 말하듯이요.
+CAMILLA: Vedo una tela di buona mano, ma di bottega: le figure sono corrette e un po' stanche, il cielo ha un azzurro uniforme, l'architettura è tirata a squadra, e la cornice, bellissima, ha un angolo con una conchiglia intagliata che vale quasi quanto la pittura. A occhio, e dico a occhio, il quadro potrebbe valere tra i sei e i nove mila euro.
+> 솜씨 좋은 손이지만 공방 작품이에요. 인물은 정확하지만 약간 지쳐 있고 하늘은 균일한 푸른색이며 건축물은 자로 그은 듯하고, 아름다운 액자는 모서리에 조개 문양을 새겨서 그림만큼 값나가요. 눈대중으로, 정말 눈대중으로, 이 그림은 육천에서 구천 유로 정도일 수 있어요.
+PIA: Mi dispiace per il confronto, dottoressa, ma la perizia è del professor Brancato, firmata nel diciannove, ed è la stessa della signora Rinaldi: abbiamo sempre affidato a lui le stime dei doni, perché è il nostro perito di fiducia dai tempi del vecchio presidente.
+> 비교가 되어 죄송하지만 박사님, 감정서는 2019년에 서명한 브란카토 교수의 것이고 리날디 부인의 것과 같아요. 선물의 평가는 늘 그분께 맡겼어요. 옛 이사장 시절부터 저희의 신뢰하는 감정가이거든요.
+CAMILLA: Io non discuto una perizia, signora, io descrivo ciò che si vede: una valutazione a vista e una perizia con indagini sono due strumenti diversi, e la mia a vista è un'ipotesi. Ma ho una domanda: la scheda dice «già parte della raccolta della vendita di San Martino, anno millenovecentonovantatré». Esiste il catalogo di quella vendita?
+> 저는 감정서를 반박하지 않아요. 보이는 것을 묘사할 뿐이에요. 눈으로 하는 평가와 조사를 거친 감정서는 다른 도구이고 제 것은 가설이에요. 그런데 질문이 있어요. 카드에 «1993년 산 마르티노 경매 소장품 중 하나»라고 적혀 있네요. 그 경매 도록이 남아 있나요?
+PIA: Altro che esiste, dottoressa: l'abbiamo stampato in copia anastatica per i trent'anni, e lo tengo qui nella teca, aperto alla pagina nove. Se vuole, lo guardi, e sul tavolino accanto ho una fotocopia per ogni visitatore, che è pubblica: la porti pure con sé, e mi faccia contenta.
+> 있고말고요, 박사님. 삼십 주년에 복제본으로 인쇄했고 여기 유리장에 아홉 쪽을 펼쳐 놓았어요. 보시고 싶으면 보세요. 옆 탁자에 방문객마다 한 부씩 복사본이 있고 공개 자료예요. 가져가셔서 저를 기쁘게 해 주세요.
+CAMILLA: Pagina nove, lotto nove: «Paesaggio con pastori e rovine, ambito romano, olio su tela, cm 62 per 84, cornice coeva con conchiglia, stima: lire tre milioni, quattro milioni. Perizia: Prof. E. Brancato». Luca, guarda anche le misure e la conchiglia: sono le stesse della scheda del cinque.
+> 9쪽, 9번 로트입니다. «목동과 폐허가 있는 풍경, 로마 화파, 캔버스에 유채, 62×84cm, 당대 액자와 조개 문양, 추정가 300만~400만 리라. 감정: E. 브란카토 교수». 루카, 치수와 조개도 봐요. 5번 카드와 같아요.
+LUCA: Quattro milioni di lire sono circa duemila euro, e centoquarantamila sono sessantotto volte tanto. Anche se aggiungo la rivalutazione di trent'anni e un cantiere di restauro, si arriva a poche migliaia: la distanza è da misurare con prudenza, e io non voglio che la frase finisca con «quindi». Vorrei soltanto avere sulla scheda la domanda giusta.
+> 사백만 리라는 약 이천 유로이고 14만 유로는 그 예순여덟 배예요. 삼십 년의 가치 상승과 복원 공사를 더해도 몇 천 유로쯤이에요. 이 격차는 신중하게 재야 하고 저는 이 문장이 «따라서»로 끝나기를 원치 않아요. 카드에 올바른 질문만 적고 싶어요.
+CAMILLA: La domanda giusta è: lo stesso dipinto, riconosciuto dalle misure e dalla cornice, è passato da una stima d'asta di circa duemila euro a un valore dichiarato di centoquarantamila. Può darsi che qualcuno abbia ritrovato un nome, o scoperto una firma sotto la vernice: se è così, ci sarà un dossier di indagini, e l'ente lo avrà archiviato.
+> 올바른 질문은 이거예요. 치수와 액자로 알아본 같은 그림이 약 이천 유로의 경매 추정가에서 14만 유로의 신고 가치로 올랐다. 누군가 이름을 새로 찾았거나 니스 아래 서명을 발견했을 수도 있어요. 그렇다면 조사 서류가 있고 기관이 보관하고 있을 거예요.
+PIA: Il dossier c'è sempre, dottoressa, e il dottor Falchi lo controlla. Non le saprei dire che cosa dice, perché io tengo gli scatoloni e non le pagine, ma le dico che la scheda del cinque è tra quelle che le visite scolastiche amano di più, per il paesaggio e per la conchiglia.
+> 서류는 늘 있어요, 박사님. 팔키 박사님이 확인하시고요. 내용은 말씀드릴 수 없어요. 저는 쪽이 아니라 상자를 관리하니까요. 다만 5번 카드는 풍경과 조개 때문에 학교 견학에서 가장 사랑받는 것 중 하나라고는 말씀드려요.
+CAMILLA: Guardo anche il lotto diciassette del catalogo, signora, perché sulla parete c'è un tabernacolo con una «Madonna col Bambino, bottega». Catalogo: «Madonna con il Bambino, bottega, stima lire due milioni, tre milioni, perizia Prof. E. Brancato»; scheda in sala: «dono, duemilasedici, valore dichiarato novantamila euro». Stesso schema, stessa mano di perizia.
+> 카탈로그 17번 로트도 볼게요. 벽에 «성모자, 공방» 감실이 있어서요. 도록에는 «성모자, 공방, 추정가 200만~300만 리라, 감정 E. 브란카토 교수». 홀의 카드에는 «기증, 2016년, 신고 가치 9만 유로». 같은 구도, 같은 감정서 필체예요.
+LUCA: E nel catalogo tutti e trentaquattro i lotti portano «Perizia: Prof. E. Brancato», me lo conferma la pagina finale dell'indice. Lo scrivo come fatto: una sola mano ha stimato tutta la vendita di San Martino, e la stessa mano ha stimato i doni successivi. Come lo leggo, non lo scrivo ancora.
+> 그리고 도록에는 서른네 개 로트 전부에 «감정: E. 브란카토 교수»가 적혀 있고 색인 마지막 쪽이 확인해 줘요. 사실로 적을게요. 한 사람의 손이 산 마르티노 경매 전체를 평가했고 같은 손이 이후의 선물들을 평가했어요. 이걸 어떻게 읽을지는 아직 쓰지 않겠어요.
+CAMILLA: E io metto accanto la nota: una stessa mano non è un reato, è un'abitudine, e le abitudini si studiano. Signora Pia, posso portare via la fotocopia delle pagine nove e diciassette? La uso soltanto per studio, e se vuole le firmo una ricevuta.
+> 저는 옆에 주석을 달 거예요. 같은 손이라는 건 범죄가 아니라 습관이고 습관은 연구하는 거예요. 피아 씨, 9쪽과 17쪽 복사본을 가져가도 될까요? 공부용으로만 쓸 거고 원하시면 영수증에 서명할게요.
+PIA: Ma si figuri, dottoressa, sono fotocopie che regaliamo a chi visita il salone: il nostro orgoglio è che il catalogo sia di tutti. Le metto nella cartellina azzurra con lo statuto e il regolamento dei fondi, e le porto anche il biglietto da visita del monsignore.
+> 별말씀을요, 박사님. 홀을 방문하는 분께 선물로 드리는 복사본이에요. 도록이 모두의 것이라는 게 저희의 자랑이니까요. 정관과 기금 규정과 함께 하늘색 폴더에 넣고 몬시뇰의 명함도 드릴게요.
+
+# SCENE 8 — [일상] PRANZO DA PEPPINA
+ADRIANA: Benvenuti da Peppina, accomodatevi al tavolo vicino alla finestra, che l'altro ha la sedia che balla e la mia nipotina dice che porta sfortuna. Oggi abbiamo i tonnarelli cacio e pepe, le puntarelle con la salsa d'acciuga, i saltimbocca e, per chi ha coraggio, la coda alla vaccinara.
+> 페피나에 어서 오세요. 창가 테이블에 앉으세요, 다른 자리는 의자가 흔들리는데 제 손녀가 불운을 부른다고 해요. 오늘은 토나렐리 카초 에 페페, 앤초비 소스 푼타렐레, 살팀보카, 용기 있는 분께는 코다 알라 바치나라가 있어요.
+LUCA: Per me i tonnarelli cacio e pepe e poi i saltimbocca, signora, e per cominciare le puntarelle, con l'acciuga forte, perché oggi ho bisogno di sapori che parlino chiaro. Camilla, tu che cosa prendi?
+> 저는 토나렐리 카초 에 페페, 그다음 살팀보카요. 시작으로 푼타렐레는 앤초비를 진하게 해 주세요. 오늘은 분명하게 말하는 맛이 필요해서요. 카밀라, 당신은 뭐 먹어요?
+CAMILLA: La coda alla vaccinara, perché dopo tre ore in piedi davanti ai quadri ho diritto a un piatto che ha bisogno di tre ore di cottura. E un quarto di vino rosso della casa, signora, e l'acqua naturale, che con il coperto mi è già simpatica.
+> 코다 알라 바치나라요. 그림 앞에서 세 시간 서 있었으니 세 시간 푹 끓인 요리를 먹을 자격이 있어요. 그리고 하우스 레드와인 사분의 일 리터와 탄산 없는 물요. 자릿세가 붙으니 이미 정이 가네요.
+ADRIANA: Perfetto! Il coperto è due euro, e vi porto subito il pane caldo con l'olio nuovo. E se avete bisogno di un consiglio, io dico sempre che chi lavora a Borgo e non mangia bene, ai conti arriva sempre stanco.
+> 완벽해요! 자릿세는 이 유로이고 따끈한 빵과 햇올리브유를 바로 가져올게요. 조언이 필요하시면 제가 늘 하는 말이 있어요. 보르고에서 일하면서 잘 안 먹는 사람은 결산할 때 늘 지쳐 있다고요.
+LUCA: Una frase da mettere nel verbale, signora. Camilla, mentre aspettiamo vorrei ripassare le tre cose che oggi mi hanno colpito, e le dico in ordine, come i piatti: la parete, il libro e il quadro.
+> 조서에 넣을 만한 말이에요, 부인. 카밀라, 기다리는 동안 오늘 인상적이었던 세 가지를 복습하고 싶어요. 접시처럼 순서대로 말할게요. 벽, 명부, 그림이에요.
+CAMILLA: Comincia dal libro, perché è un piatto freddo e preciso: sette righe, sei anni, importi diversi ma vicini, mai tondi. In fondo ho notato anche che le somme sono scritte con lo stesso inchiostro scuro, benché in anni lontani, e questo mi interessa, ma è un'osservazione da restauratrice e non da giudice.
+> 명부부터 시작해요. 차갑고 정확한 접시니까요. 일곱 줄, 육 년, 금액은 달라도 비슷하고 딱 떨어지지 않아요. 멀리 떨어진 해들인데도 금액이 같은 짙은 잉크로 쓰여 있는 것도 눈에 들어왔어요. 흥미롭지만 판사가 아니라 복원가의 관찰이에요.
+LUCA: Una pagina ricopiata dopo? Oppure una stilografica che piace a una sola persona: a un registro con venti anni di stesse mani, nulla di strano. La metto come curiosità, e passo alla parete: quel «Fondo San Cristoforo» e il suo timbro, con il santo e il bambino sulle spalle.
+> 나중에 옮겨 쓴 페이지일까요? 아니면 한 사람만 좋아하는 만년필일까요? 이십 년 동안 같은 손이 쓴 명부라면 이상할 게 없어요. 호기심으로 적어 두고 벽으로 넘어갈게요. «산 크리스토포로 기금»과 성인이 아이를 어깨에 얹은 도장이요.
+CAMILLA: Qui arrivano i tonnarelli, e vi giuro che anche la pasta ha il suo sapore di fatti: pepe forte, pecorino sciolto, niente panna. Luca, mangia prima di parlare, che la regola del venerdì vale anche il lunedì quando c'è la cacio e pepe.
+> 토나렐리가 나왔어요. 파스타에도 사실의 맛이 있다고 맹세할 수 있어요. 강한 후추, 녹은 페코리노, 생크림 없음. 루카, 말하기 전에 먹어요. 금요일의 규칙은 카초 에 페페가 있으면 월요일에도 유효해요.
+LUCA: Sacrosanto: primo piatto prima, riunione dopo. Ah, questa cacio e pepe è una piccola lezione di trasparenza: pochi ingredienti, nessun trucco, e lo sai subito se qualcuno ha barato con la panna.
+> 지당하죠. 첫 코스가 먼저고 회의는 나중이에요. 아, 이 카초 에 페페는 투명성의 작은 수업이에요. 재료는 적고 속임수는 없고 누가 생크림으로 속였는지 바로 알 수 있죠.
+CAMILLA: Una cacio e pepe che dice la verità, una fondazione che la dice a metà. Dopo il pranzo ti dico il mio pensiero su Brancato, ma ora lasciami godere la coda, che sta arrivando in una pentola da nonna.
+> 진실을 말하는 카초 에 페페와 반만 말하는 재단이네요. 식사 후에 브란카토에 대한 제 생각을 말해 줄게요. 지금은 코다를 즐기게 해 주세요. 할머니 냄비에 담겨 오고 있거든요.
+ADRIANA: Ecco la coda, signora, con il sedano e l'uvetta e il cioccolato amaro, come vuole la tradizione, e per il dottore i saltimbocca, con la salvia e il prosciutto di una bottega che non vi dico dove sta. Buon appetito, e se vi serve il caffè, lo faccio io, dopo le due.
+> 코다 나왔어요, 손님. 전통대로 셀러리, 건포도, 쓴 초콜릿이 들어갔고 선생님께는 살팀보카예요. 세이지와 햄은 어디 가게인지는 말 안 하는 곳에서 가져왔어요. 맛있게 드세요. 커피가 필요하시면 두 시 이후에 제가 내릴게요.
+LUCA: Grazie, signora Adriana, e mi permetta una confessione: dopo una mattina così, un piatto senza parole è un regalo. Camilla, brindiamo con il vino della casa a una giornata in cui nessuno ci ha mentito, e in cui noi non abbiamo mentito a nessuno.
+> 고맙습니다, 아드리아나 부인. 고백 하나 하자면 이런 아침을 보낸 뒤에는 말 없는 한 접시가 선물이에요. 카밀라, 하우스 와인으로 건배해요. 아무도 우리에게 거짓말하지 않았고 우리도 아무에게도 거짓말하지 않은 하루를 위해서요.
+CAMILLA: Alla salute, allora, e anche a un bilancio che si legge meglio con la pasta in bocca. Sono sincera: so che oggi abbiamo visto un'organizzazione che lavora davvero, con una mensa vera e dei volontari veri, e questo non lo dimentico mentre cerchiamo il resto.
+> 건강을 위하여, 그리고 입에 파스타를 물고 읽으면 더 잘 읽히는 결산서를 위해서요. 솔직히 오늘 우리는 진짜 급식소와 진짜 자원봉사자가 있는, 실제로 일하는 조직을 봤어요. 나머지를 찾는 동안에도 이걸 잊지 않을 거예요.
+LUCA: Anch'io, e lo scrivo in cima alla pagina: «Le opere esistono». Il resto, i fondi, le garanzie e le consulenze, si guarda con la stessa gentilezza, e la stessa precisione.
+> 저도요. 페이지 맨 위에 적을게요. «사업은 실재한다.» 나머지, 기금과 보증과 컨설팅은 같은 친절과 같은 정밀함으로 살펴보죠.
