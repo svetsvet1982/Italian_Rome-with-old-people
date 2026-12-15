@@ -1,0 +1,355 @@
+# META
+part: 7
+ep: 12
+title_it: L'asta silenziosa
+title_ko: 침묵 경매
+subtitle: 11월 14일 토요일 피렌체 — «장미 정원» 언덕의 아침 커피, 침묵 경매의 구조와 돈의 흐름을 읽는 다섯 질문(누가·무엇에·얼마로·어떻게 내나·누가 보나), 점심과 어머니의 전화, 팔라초의 입장과 서약 카드, 감정 코드 «S-» 패턴이 붙은 세 개의 로트, 장미 로트 7번을 둘러싼 입찰과 마테오의 «일부러» 높인 입찰, 소액 익명 기부와 현물 입찰, 결속의 건배, 그리고 수혜 재단의 계좌 주소
+level: A2 일상 + B1 서사 + B2 전문(결속 의례와 자금 흐름)
+setting: 11월 14일(토) 08:40 피렌체 «Giardino delle Rose» 언덕 키오스크 → 10:30 벤치에서 통화 → 13:00 Trattoria da Vanna 점심 → 14:40 어머니와 통화 → 16:30 Palazzo Vettori 입장 → 17:00 로트 관람 → 18:15 입찰 마감 전 30분 → 19:30 마감 종과 낙찰 발표, 건배 → 22:10 귀로 차량에서 통화
+technique: 결속 의례와 자금 흐름 — ① 누가 내는가(카드 번호·이름·대리인), ② 무엇에 내는가(로트의 종류와 상징), ③ 얼마를 내는가(추정가·시작가·기부가치의 거리), ④ 어떻게 내는가(현금·계좌·후불 서약·현물), ⑤ 누가 그것을 보는가(입찰의 연극적 기능). 대의가 진짜여도 그 곁의 흐름은 따로 읽는다
+note: 11월 14일, 피렌체 한 팔라초에서 «역사 정원 복원»을 위한 자선 침묵 경매가 열립니다. 침묵 경매는 서약 카드에 번호와 금액을 적어 내는 방식이라, 누가 무엇에 얼마를 내고 누가 그 장면을 보는지가 모임의 결속과 돈의 길을 함께 보여 줍니다. 모든 인물과 장소와 재단은 허구이며, 루카는 검사의 서면 승인 아래 공개된 판과 눈으로 볼 수 있는 것만 관찰합니다. 표현 초점: 경매와 기부 표현(rilanciare, offerta, stima, aggiudicare), 값·지불 방식을 말하는 표현, 짧은 일상 주문.
+next: 7부 «Il Giardino Nero» 13화 «Il sospetto»(의혹): 11월 21일, 토스카나. 경매 이후 처음 열리는 저녁, 누군가 루카에게 «당신 이력의 한 줄이 이상하다»고 말합니다. 위장이 의심받는 순간, 침착하게 말하고 안전하게 빠져나오는 방법은 무엇일까요.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, «Luca Ferrante»로 경매에 참석하는 후보 회원
+CAMILLA | 카밀라 데 안젤리스 — 감정사·복원가, 오늘은 «친구 복원가»로 동행
+NANDO | 난도 에스포지토 — 운전·현장 지원, 미신이 많고 말이 많음
+DARIO | 다리오 피오레 — 분석관, 음식 비유 중독, 전화로 지원
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 관찰의 한계선을 긋는 사람
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 밤 통화에 등장
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 점심을 준비하는 사람
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터
+FOSCA | 포스카 — «장미 정원» 언덕 키오스크 주인 (이번 화 한정)
+VANNA | 반나 — 피렌체 트라토리아 «Da Vanna»의 여주인 (이번 화 한정)
+CONTESSA | 줄리아나 바르델리 백작부인 — 70대, 다정하지만 문지기 역
+PELLEGATTA | 오라치오 펠레가타 박사 — 60대, 백작부인의 총무, 서약 카드 담당
+MATTEO | 마테오 리날디 — 30대, 야심 찬 경쟁 후보 회원
+ADRIANA | 아드리아나 — 경매 진행 담당 (이번 화 한정)
+
+# SCENE 1 — IL CHIOSCO DELLE ROSE [일상]
+FOSCA: Buongiorno, buongiorno, e che bella mattina fredda! Siete i primi, e io i primi li tratto bene: il cappuccino è appena montato, il cornetto alla crema l'ha portato mio nipote alle sei e mezza, e se vi sedete su quella panca vedete tutta Firenze con la nebbia sotto i piedi, come una zuppa che si raffredda.
+> 안녕하세요, 안녕하세요, 춥지만 참 좋은 아침이네요! 첫 손님이시니 잘 대접해야죠. 카푸치노는 방금 거품을 냈고, 크림 코르네토는 우리 손주가 여섯 시 반에 가져왔어요. 저 벤치에 앉으면 안개를 발밑에 깔고 식어 가는 수프처럼 보이는 피렌체 전체가 보여요.
+LUCA: Allora due cappuccini e un caffè lungo, signora, ma il lungo lo voglio vero, non acqua sporca con un'idea di caffè. E mi dica, questo giardino a terrazze: la pergola in fondo è originale, o l'hanno rifatta dopo la guerra?
+> 그럼 카푸치노 둘과 룽고 하나 주세요, 사장님, 그런데 룽고는 진짜 커피로 주세요, 커피 흉내만 낸 구정물 말고요. 그리고 말씀해 주세요, 이 계단식 정원의 안쪽 퍼걸라는 원래 것인가요, 아니면 전쟁 뒤에 다시 만든 건가요?
+FOSCA: Il ferro è dell'Ottocento, ma i pilastri di pietra li hanno rifatti negli anni Cinquanta, e un bel disastro: il cemento sotto la calce, lo vede? È il lavoro di quelli che avevano fretta. Lei è del mestiere, mi pare, dalle mani; i signori di città di solito non guardano i pilastri, guardano la vista.
+> 철은 19세기 것인데 돌기둥은 1950년대에 다시 세웠고, 정말 엉망이었어요. 석회 밑에 시멘트가 보이시죠? 서두른 사람들의 작업이에요. 손을 보니 이쪽 일을 하시는 분 같네요. 도시 신사들은 보통 기둥은 안 보고 경치만 보거든요.
+CAMILLA: Il cemento sotto la calce è il peccato originale di mezza Toscana, signora, e glielo dice una che ha passato vent'anni a toglierlo con lo scalpello. Però questa mattina Luca non guarda i pilastri per mestiere: li guarda perché stasera deve parlare di giardini davanti a cento persone e vuole arrivare con una frase vera in tasca.
+> 석회 밑의 시멘트는 토스카나 절반의 원죄예요, 사장님, 그걸 스무 해 동안 정으로 떼어 낸 사람이 말씀드리는 거예요. 하지만 오늘 아침 루카가 기둥을 보는 건 직업 때문만이 아니에요. 오늘 저녁 백 명 앞에서 정원 이야기를 해야 해서 진짜 문장 하나를 주머니에 넣고 가고 싶은 거예요.
+NANDO: Io, signora, di frasi in tasca ho solo il cornetto rosso, ma sono qui con un'idea: dalla macchina fino a questa panca ho contato quattordici gradini, e quattordici non mi piace, perché è il giorno dell'asta, e al massimo posso fidarmi dei tredici. Mi dia un secondo cornetto, per compensare i gradini.
+> 저는요, 사장님, 주머니에 든 문장이라곤 빨간 뿔 부적뿐이에요. 하지만 생각이 하나 있어요. 차에서 이 벤치까지 계단이 열네 개였는데 열넷은 마음에 안 들거든요, 경매 날이니까요, 믿을 수 있는 건 기껏해야 열셋이에요. 계단 값을 메우게 코르네토 하나 더 주세요.
+FOSCA: Ecco, il secondo, e glielo metto in conto come un'offerta libera: qui, al Giardino delle Rose, ogni cornetto in più finisce nella cassetta delle aiuole, e la cassetta la apre il Comune davanti a due testimoni. Sono tre anni che il rosaio grande si salva a colpi di cornetti, e ne vado fiera.
+> 여기 둘째예요, 자유 기부로 계산해 둘게요. 이곳 장미 정원에서는 코르네토 하나 더 먹을 때마다 화단 모금함에 들어가고, 모금함은 시청이 증인 두 명 앞에서 열어요. 큰 장미 덤불이 코르네토 덕에 삼 년째 버티고 있어서 저는 자랑스러워요.
+LUCA: Una cassetta aperta davanti a due testimoni: questa è la forma più semplice di fiducia, e me la segno per la serata. Signora, quanto costa il biglietto per sedersi in questo giardino e leggere il giornale fino a mezzogiorno? Perché ho l'impressione che finirò per restare.
+> 증인 두 명 앞에서 여는 모금함, 이것이 가장 단순한 형태의 신뢰이니 오늘 저녁을 위해 적어 두겠어요. 사장님, 이 정원에 앉아 정오까지 신문을 읽으려면 입장료가 얼마인가요? 아무래도 눌러앉게 될 것 같아서요.
+FOSCA: Per leggere il giornale non paga nessuno, ma se Lei lo legge ad alta voce alle rose, il cornetto glielo offro io. Sono dodici euro e quaranta con tutto, e siccome lei è gentile, il quaranta lo lascio in cassetta per il rosaio.
+> 신문을 읽는 데는 아무도 돈을 안 내지만 장미한테 소리 내어 읽어 주시면 코르네토는 제가 대접할게요. 다 해서 12유로 40센트인데 친절하시니 40센트는 장미 덤불 모금함에 넣어 둘게요.
+CAMILLA: Il bello è che la signora ha appena fatto in cinque minuti quello che stasera vedremo in tre ore: una causa vera, una cassetta, due testimoni e una piccola vanità, perché ognuno di noi si sente un po' più buono con il cornetto in più. Io voglio che ti ricordi questa scena, Luca, quando tra poco mi dirai che la beneficenza è sospetta.
+> 재미있는 건 사장님이 방금 오 분 만에, 우리가 오늘 저녁 세 시간 동안 보게 될 일을 해 보였다는 거야. 진짜 대의, 모금함 하나, 증인 둘, 그리고 작은 허영. 코르네토 하나 더 먹으면 누구든 조금 더 착해진 기분이 들잖아. 조금 있다가 자선이 수상하다고 말하려거든 이 장면을 기억해 줘, 루카.
+LUCA: Non lo dirò, perché non è sospetta: la causa è vera, il rosaio esiste, e la signora Fosca ha il bilancio più onesto di Firenze, scritto con le briciole. Quello che osserverò stasera non è se il giardino merita di essere salvato: è chi paga, come paga, chi sta a guardare mentre paga, e chi ci guadagna una sedia più vicina al fuoco.
+> 말하지 않을 거야, 수상하지 않으니까. 대의는 진짜고, 장미 덤불은 실재하고, 포스카 사장님의 장부는 부스러기로 쓴 피렌체에서 가장 정직한 장부일 거야. 내가 오늘 저녁 관찰할 건 정원이 구할 가치가 있는지가 아니라 누가 내고, 어떻게 내고, 낼 때 누가 지켜보고, 그로써 누가 불 곁의 더 가까운 의자를 얻느냐야.
+NANDO: Un momento, un momento: «più vicina al fuoco» lo scrivo, perché è una frase da biglietto di auguri, o da minaccia, non ho ancora deciso. E comunque a me hanno dato il compito di stare in macchina con la termos in via dei Serragli, e se qualcuno mi chiede che cosa faccio, dico che aspetto mia zia, che ha l'artrite e i nervi.
+> 잠깐만요, 잠깐만, «불 곁의 더 가까운 의자»는 적어 둘래요, 축하 카드 문구 같기도 하고 협박 같기도 한데 아직 못 정했어요. 아무튼 저는 세르라이 거리에서 보온병이랑 차 안에 있으라는 임무를 받았고 누가 뭐 하냐고 물으면 관절염에 신경이 예민하신 이모를 기다린다고 말할 거예요.
+FOSCA: Se aspetta la zia, signor Nando, la faccia venire quassù: da noi, per i parenti con i nervi, c'è la camomilla con il miele, e il miele lo fa un apicoltore di Fiesole che ha due alveari in questo giardino e li chiama Dante e Beatrice.
+> 이모를 기다리신다면 난도 씨, 이리 모시고 올라오세요. 이곳엔 신경 예민한 친척을 위한 꿀 탄 캐모마일이 있고, 그 꿀은 이 정원에 벌통 두 개를 둔 피에솔레 양봉가가 따는데 벌통 이름이 단테와 베아트리체예요.
+LUCA: Dante e Beatrice, perfetto: adesso questa giornata ha anche il suo poema. Signora, grazie per la panca e per la pergola; porto con me il cemento sotto la calce e il rosaio dei cornetti, e vedrò stasera se questa mattina mi insegna qualcosa.
+> 단테와 베아트리체라니 완벽하네요, 이제 오늘 하루에 서사시까지 생겼어요. 사장님, 벤치와 퍼걸라 고맙습니다. 석회 밑의 시멘트와 코르네토 장미 덤불을 가지고 가겠어요, 오늘 아침이 저녁에 무언가 가르쳐 줄지 지켜볼게요.
+
+# SCENE 2 — LE CINQUE DOMANDE DEL FOGLIO
+DARIO: Buongiorno a tutti dalla mia scrivania, dove il caffè è un bicchiere di plastica e la nostalgia è tutta per il vostro cappuccino! Vi sento bene, e vi spiego l'asta silenziosa come se fosse una cucina: ogni scheda di offerta è un piatto che passa dal bancone, e noi non dobbiamo assaggiare il piatto, dobbiamo leggere la comanda.
+> 여러분 좋은 아침이에요, 커피는 플라스틱 컵이고 그리움은 전부 여러분의 카푸치노를 향해 있는 제 책상에서 전화드려요! 소리 잘 들려요. 침묵 경매를 주방에 빗대어 설명할게요. 입찰 카드 하나하나는 카운터를 지나가는 접시이고, 우리가 할 일은 접시를 맛보는 게 아니라 주문서를 읽는 거예요.
+LUCA: Dario, la comanda prima della cucina: spiegami come funziona esattamente. Perché «silenziosa» a me suona come una cena in cui nessuno parla, e io ne ho già avute due questo mese.
+> 다리오, 주방보다 먼저 주문서부터 설명해 줘. 정확히 어떻게 진행되는 거야? «침묵»이라고 하니 아무도 말을 안 하는 저녁 같은데 나는 이번 달에 벌써 두 번 겪었거든.
+DARIO: È più semplice: davanti a ogni lotto c'è un foglio con il titolo, la stima e il prezzo di partenza. Chi vuole offrire scrive il proprio numero di scheda e la cifra, nessuna voce e nessun martelletto, e chi arriva dopo deve scrivere una cifra più alta. A un'ora fissata suona una campana, i fogli si chiudono, e l'ultima riga rimasta vince: nessuno alza la mano, ma tutti si guardano mentre scrivono.
+> 더 간단해요. 로트마다 앞에 제목, 추정가, 시작가가 적힌 종이가 있어요. 입찰하려는 사람은 자기 카드 번호와 금액을 적고, 목소리도 망치도 없고, 나중에 온 사람은 더 높은 금액을 적어야 해요. 정해진 시각에 종이 울리면 종이들이 닫히고 마지막 줄이 이겨요. 아무도 손을 들지 않지만 쓰는 동안 모두가 서로를 쳐다봐요.
+GRAZIANI: Dottor Benedetti, qui entro io con una frase prima che andiate oltre: stasera Lei è un ospite pagante, non un ispettore. Può leggere il foglio che è esposto a tutti, può guardare il tabellone pubblico delle offerte, e può scrivere la sua offerta come qualunque invitato; il registro di Pellegatta, il retro delle schede, le borse e le tasche sono fuori da questo decreto, e non ci sono eccezioni «per solo un attimo».
+> 베네데티 박사님, 더 나아가기 전에 제가 한 문장만 끼어들겠습니다. 오늘 저녁 당신은 돈을 내는 손님이지 조사관이 아닙니다. 모두에게 공개된 종이를 읽을 수 있고, 공개 입찰 현황판을 볼 수 있고, 다른 초대 손님처럼 자기 입찰을 쓸 수 있습니다. 펠레가타의 장부, 카드 뒷면, 가방과 주머니는 이 결정문 밖이고, «잠깐만 보는 것»이라는 예외도 없습니다.
+LUCA: Chiaro, avvocato, e la sua frase la porto nel portafoglio vicino alla carta d'identità di Ferrante. Un'ultima cosa che mi serve: se un'offerta mi sembra anomala, io posso soltanto guardarla, ma non posso né ostacolarla né spingere nessuno a farla, giusto? Perché io non voglio essere né il pubblico né il regista.
+> 알겠습니다, 변호사님, 그 문장을 페란테의 신분증 옆 지갑에 넣고 다니겠습니다. 한 가지만 더 필요합니다. 이상한 입찰이 보이면 저는 눈으로 보기만 할 뿐 막을 수도, 누군가에게 하게 만들 수도 없는 거지요? 저는 관객도 연출가도 되고 싶지 않으니까요.
+GRAZIANI: Esattamente, e la distinzione è la sua assicurazione: osservare non è indurre, e un'offerta che nasce perché Lei ha incoraggiato qualcuno è un'offerta che non possiamo più usare. Lei può fare la sua piccola offerta da cliente, perché un ospite che non offre niente è una domanda vivente, ma non deve mai cercare di far salire o scendere quella di un altro.
+> 정확합니다, 그 구분이 당신의 보험입니다. 관찰하는 것은 유도하는 것이 아니고, 당신이 누군가를 부추겨서 나온 입찰은 우리가 더는 쓸 수 없는 입찰이 됩니다. 손님으로서 작은 입찰은 해도 됩니다. 아무것도 내놓지 않는 손님은 살아 있는 질문이니까요. 하지만 다른 사람의 입찰을 올리거나 내리려 해서는 절대 안 됩니다.
+CAMILLA: Allora la domanda è come si legge un foglio, e io ne ho una versione da perito. Prima: la stima e il prezzo di partenza, cioè quanto la casa pensa che valga il pezzo. Seconda: la riga dopo la partenza, perché i primi due o tre numeri dicono più delle ultime cifre. Terza: la distanza tra la stima e la cifra finale, che in una vendita onesta è piccola, ed è grande solo quando c'è un pubblico da impressionare.
+> 그럼 질문은 종이를 어떻게 읽느냐인데, 제게는 감정사식 판본이 있어. 첫째, 추정가와 시작가, 즉 주최 측이 그 물건이 얼마라고 생각하는가. 둘째, 시작가 다음 줄, 처음 두세 개 숫자가 마지막 숫자보다 더 많은 걸 말해 줘. 셋째, 추정가와 최종 금액의 거리. 정직한 판매에서는 작고, 감동시킬 관객이 있을 때만 커져.
+DARIO: E io metto sopra la griglia di Maria, che ho copiato su un foglio e appeso allo schermo: chi offre, su che cosa, quanto rispetto al valore, come paga, e chi sta guardando. Le prime quattro sono un registro, la quinta è teatro, e secondo me la quinta è la più importante di tutte, perché in questo mondo si paga per essere visti molto più che per essere ringraziati.
+> 그리고 저는 마리아의 표를 맨 위에 덧붙일게요, 종이에 베껴서 화면에 붙여 놨어요. 누가 내는가, 무엇에, 가치에 비해 얼마, 어떻게 내는가, 누가 보고 있는가. 앞의 네 가지는 장부이고 다섯째는 연극이에요. 제 생각엔 다섯째가 가장 중요해요. 이 세계에서는 감사받으려고 내는 것보다 눈에 띄려고 내는 경우가 훨씬 많으니까요.
+LUCA: Ci aggiungo due frasi che mi hanno insegnato le cassette del rosaio: la causa può restare vera anche se accanto a lei passa un'altra cosa, e un piccolo donatore anonimo non è un indizio, ma cento piccoli donatori che scrivono la stessa cifra nello stesso minuto lo sono. Io non decido nessuna delle due cose, le annoto come «fatto visto» o «ipotesi», e le consegno a voi.
+> 두 문장을 더하겠어. 장미 덤불 모금함이 가르쳐 준 거야. 대의는 그 곁으로 다른 것이 지나가도 진짜로 남을 수 있고, 소액 익명 기부자 한 명은 단서가 아니지만 같은 분에 같은 금액을 쓰는 소액 기부자 백 명은 단서야. 나는 둘 중 어느 것도 판정하지 않고 «본 사실»이나 «가설»로 적어서 너희에게 넘길 거야.
+DARIO: Poi c'è il quarto punto, «come paga», che è il mio preferito: contanti, bonifico, promessa di pagamento, oppure un'offerta in natura, per esempio «una settimana di lavoro» o «una cena per dodici». Quelle in natura non hanno una cifra scritta, e quindi sono perfette per chi vuole partecipare senza far apparire un numero, e anche per chi vuole far apparire solo il numero comodo.
+> 그다음 넷째 항목 «어떻게 내는가»가 제 최애예요. 현금, 계좌 이체, 지불 약속, 아니면 현물 입찰, 예를 들면 «일주일의 노동»이나 «열두 명을 위한 저녁». 현물에는 적힌 금액이 없어서, 숫자를 드러내지 않고 참여하고 싶은 사람에게도, 편한 숫자만 드러내고 싶은 사람에게도 딱 맞아요.
+GRAZIANI: E su questo punto vi do una regola di scrittura: se un'offerta è in natura, non scrivete mai «valeva tanto». Scrivete «offerta in natura, valore non indicato», perché la stima è un'opinione, e Lei, dottor Benedetti, non è chiamato a stimare niente. Annoti il numero della scheda, l'ora, la descrizione, e fermi lì la frase.
+> 그 점에 대해 기록 규칙을 하나 드리겠습니다. 현물 입찰이면 «그만큼의 가치였다»고 절대 쓰지 마십시오. «현물 입찰, 가치 미기재»라고 쓰십시오. 추정은 의견이고, 베네데티 박사님은 아무것도 추정하도록 요청받은 사람이 아닙니다. 카드 번호, 시각, 설명을 적고 거기서 문장을 멈추십시오.
+LUCA: Perfetto, e io sono stato un pessimo studente per quarant'anni, ma questa regola di fermare la frase me la ricordo perché ha il pregio della brevità. Camilla, tu stasera dì al mondo di essere una restauratrice di Roma, un'amica che ho invitato per l'occhio; Pellegatta ha già approvato la tua presenza?
+> 완벽합니다, 저는 사십 년 동안 형편없는 학생이었지만 문장을 멈추라는 규칙은 짧아서 기억하겠습니다. 카밀라, 너는 오늘 저녁 세상에 로마의 복원가로, 내가 눈 때문에 초대한 친구라고 말해. 펠레가타가 네 참석을 이미 승인했지?
+CAMILLA: Ieri sera, per telefono, con la voce più cortese di tutta la Toscana: «La signora è la benvenuta, Ferrante, un occhio in più per i nostri lotti non fa che bene». Mi chiamo Camilla e basta, e lo dirò con calma, senza il cognome, perché in una sala piena di nomi, un nome corto è un nome che si dimentica meglio.
+> 어제 저녁에 전화로, 토스카나 전체에서 가장 공손한 목소리로 승인했어. «부인은 환영합니다, 페란테 씨, 우리 로트에 눈 하나 더 있으면 좋지요.» 나는 그냥 카밀라라고만 하고 성 없이 침착하게 말할 거야, 이름으로 가득한 홀에서는 짧은 이름이 더 잘 잊히니까.
+DARIO: Ultima cosa pratica, e poi vi lascio al sole: i fogli mi servono il giorno dopo, quindi niente foto alle schede, a nessun retro, e a nessuna persona; fate una nota a voce con il numero del lotto, l'ora e quello che avete visto, e io la trasformo in una tabella. La mia tabella è bella come una pasta fatta in casa: a mano, e senza trucchi.
+> 마지막 실무 사항을 말하고 햇볕을 돌려드릴게요. 종이는 다음 날 필요하니 카드 어디에도, 뒷면에도, 사람에게도 사진은 찍지 마세요. 로트 번호, 시각, 본 것을 음성으로 메모해 주면 제가 표로 만들게요. 제 표는 수제 파스타처럼 아름다워요, 손으로, 속임수 없이요.
+
+# SCENE 3 — IL PRANZO DA VANNA [일상]
+VANNA: Eccoli, i tre forestieri con l'aria di chi ha camminato in un giardino! Sedetevi lì, vicino alla finestra, che oggi c'è il sole e il sole a Firenze vale dieci euro a tavolo. La pappa al pomodoro è fatta stamattina con il pane di ieri, la trippa alla fiorentina l'ha cucinata mia sorella, e per chi non ha fame c'è il minestrone, ma io chi non ha fame non lo servo.
+> 여기들 오셨네요, 정원을 걷고 온 얼굴을 한 세 이방인! 창가 쪽에 앉으세요, 오늘은 해가 났고 피렌체에서는 햇볕이 테이블당 십 유로 값이거든요. 파파 알 포모도로는 어제 빵으로 오늘 아침에 만들었고, 피렌체식 트리파는 제 언니가 끓였어요. 배고프지 않은 분께는 미네스트로네가 있지만 저는 배고프지 않은 사람은 손님으로 안 받아요.
+NANDO: Signora Vanna, io prendo la pappa e la trippa, ma la trippa solo se la cucchiaia sta a sinistra: è un accorgimento che ho imparato in Campania da una vecchia zia. Mi dica anche, per favore, se il pane è sciocco: in Toscana il pane è senza sale, e io, ogni volta, mi fido e mi pento.
+> 반나 사장님, 저는 파파와 트리파를 먹을게요, 단 트리파는 숟가락이 왼쪽에 놓일 때만요, 캄파니아의 늙은 이모한테 배운 요령이에요. 그리고 빵이 싱거운지도 말해 주세요, 토스카나 빵은 소금이 없잖아요, 저는 매번 믿고 매번 후회해요.
+VANNA: Il pane è sciocco, signor Nando, ed è l'unico pane che sa stare in pace con la pappa e con il prosciutto salato: lei lo mangia con la trippa e non ha più nessuna ragione di pentirsi. La signora cosa prende? E il signore, con quell'aria da uomo che stasera deve fare bella figura?
+> 빵은 싱거워요, 난도 씨, 그리고 파파와 짠 프로슈토와 평화롭게 지낼 줄 아는 유일한 빵이에요. 트리파랑 같이 드시면 후회할 이유가 사라져요. 부인은 뭘 드실래요? 그리고 오늘 저녁 멋지게 보여야 하는 사람 같은 표정의 신사분은요?
+CAMILLA: Io prendo i crostini di fegatini, e poi un tagliere di formaggi toscani, un po' di pecorino fresco con il miele e uno stagionato con le noci. E un bicchiere di Vernaccia, ma piccolo: stasera devo tenere gli occhi aperti, e la Vernaccia a mezzogiorno è una promessa, a mezzanotte è una minaccia.
+> 저는 간 크로스티니를 먹고 그다음에 토스카나 치즈 모둠을 먹을게요, 꿀을 곁들인 신선한 페코리노와 호두를 곁들인 숙성 치즈로요. 그리고 베르나차 한 잔을 주세요, 작은 걸로요. 오늘 저녁엔 눈을 뜨고 있어야 하는데 베르나차는 낮에는 약속이고 자정에는 협박이니까요.
+LUCA: Per me una ribollita leggera e poi un bistecchino: voglio mangiare poco ma bene, perché davanti a una scheda d'offerta non conviene avere la testa già piena. E un caffè, anzi no, un caffè lo prendo alla fine, perché alla fine conviene sapere che cosa vale il pranzo.
+> 저는 가볍게 리볼리타를 먹고 작은 비스테카를 먹겠어요. 적게 먹어도 잘 먹고 싶어요, 입찰 카드 앞에서는 머리가 이미 가득 차 있으면 안 되거든요. 그리고 커피는, 아니, 커피는 마지막에 마실게요, 마지막에야 점심이 어떤 값어치인지 알 수 있으니까요.
+VANNA: Bravo, signore, il caffè alla fine è il giudizio della cucina. Dimmi, tu che hai l'aria da persona seria: stasera è la serata dell'asta a Palazzo Vettori, vero? La mia cugina lavora lì in cucina, e dice che hanno ordinato mille tartine, e io le ho detto che con mille tartine si aggiusta un giardino intero.
+> 좋아요, 신사분, 마지막 커피가 주방의 판결이죠. 말해 봐요, 진지해 보이는 당신, 오늘 저녁이 베토리 궁전 경매 날이죠? 제 사촌이 거기 주방에서 일하는데 카나페를 천 개 주문했다더군요, 저는 천 개 카나페면 정원 하나를 통째로 고치겠다고 말했어요.
+LUCA: Sì, andiamo anche noi, io come invitato e lei come amica che guarda con occhio professionale. A proposito di tartine: quante persone ci sono di solito, signora, a queste aste di beneficenza? Per curiosità, perché a casa mia l'unica asta che ricordo era quella del mercatino di quartiere.
+> 네, 우리도 가요, 저는 초대 손님으로, 이분은 전문가의 눈으로 보는 친구로요. 카나페 얘기가 나왔으니, 사장님, 이런 자선 경매에는 보통 몇 명이 오나요? 호기심에서요, 우리 집에서 기억하는 경매는 동네 벼룩시장 경매뿐이거든요.
+VANNA: Cento, centoventi, una gran bella gente: signore con le collane grosse, signori con il fazzoletto e pochi giovani, che ci vanno per il buffet. L'anno scorso la mia cugina ha visto un notaio piangere per un vaso di limoni, e un architetto che ha offerto un centesimo in più di un altro solo per guardarlo in faccia: l'asta silenziosa è un duello senza spade.
+> 백 명, 백이십 명, 아주 멋진 사람들이에요. 굵은 목걸이를 한 부인들, 손수건을 꽂은 신사들, 뷔페를 보러 가는 젊은 몇 사람. 작년에 제 사촌은 공증인이 레몬 화분 하나 때문에 우는 걸 봤고, 건축가 한 사람이 다른 사람 얼굴을 쳐다보려고 일 센트 더 높게 부르는 것도 봤대요. 침묵 경매는 칼 없는 결투예요.
+CAMILLA: Un duello senza spade: lo scrivo, Vanna, e lo regalo a Luca, che di duelli sta imparando molto. Però adesso passiamo ai crostini, perché io ho lo stomaco che parla più forte del cervello, e voglio sentire il tuo fegatino prima di aprire il catalogo.
+> 칼 없는 결투, 적어 둘게요, 반나, 그리고 결투를 많이 배우고 있는 루카에게 선물할게요. 이제 크로스티니로 넘어가요, 제 배는 머리보다 목소리가 커서 카탈로그를 열기 전에 사장님의 간 크로스티니를 맛보고 싶어요.
+NANDO: Catalogo, catalogo: Camilla, mi dici almeno in italiano semplice che cosa guarderai nel catalogo? Io lo so che tu vedi i quadri come io vedo il traffico, con un'intuizione, ma stavolta vorrei capire, perché la signora Vanna ci chiede se siamo parenti dei ricchi e io non so se rispondere sì.
+> 카탈로그, 카탈로그라니, 카밀라, 쉬운 이탈리아어로 카탈로그에서 뭘 볼지 최소한 말해 줄래요? 당신이 그림을 보는 건 제가 교통을 보는 것처럼 직감으로 보는 거라는 건 알지만 이번엔 이해하고 싶어요. 반나 사장님이 우리가 부자들의 친척이냐고 묻는데 그렇다고 대답해야 할지 모르겠거든요.
+CAMILLA: Lo dico semplice: guardo le schede di descrizione dei lotti, quelle stampate sul catalogo che Pellegatta ha mandato giovedì ai soci. Se un oggetto ha una descrizione precisa, una provenienza e una stima ragionevole, passo oltre. Se ha una cifra molto lontana dal mercato e un codice di perizia con una S seguita da numeri, mi fermo, perché ne ho già vista una famiglia a Milano.
+> 쉽게 말할게요. 로트 설명 카드를 봐요, 펠레가타가 목요일에 회원들에게 보낸 카탈로그에 인쇄된 거요. 설명이 정확하고 출처와 합리적인 추정가가 있으면 넘어가요. 값이 시장에서 아주 멀고 S 뒤에 숫자가 붙은 감정 코드가 있으면 멈춰요, 밀라노에서 그런 일가를 이미 봤으니까요.
+VANNA: Questo l'ho capito pochissimo, ma ho capito che siete persone che fanno attenzione, e a me piacciono. Mangiate, adesso, e se alla fine mi chiedete il conto, vi dico che il caffè lo offre la casa, perché chi viene a salvare un giardino ha diritto almeno a un buon caffè.
+> 이건 거의 못 알아들었지만 주의를 기울이는 사람들이라는 건 알았고 저는 그런 사람들이 좋아요. 이제 드세요, 계산서를 달라고 하시면 커피는 가게에서 낸다고 말할 거예요, 정원을 구하러 가는 사람에게는 최소한 좋은 커피 한 잔의 권리가 있으니까요.
+LUCA: Signora Vanna, il caffè lo accetto, ma la mancia la lascio in cassetta del Giardino delle Rose, che stamattina mi ha insegnato la lezione più economica del mese. E ora mangiamo, perché una cosa mi sembra chiara: una buona pappa al pomodoro, a mezzogiorno, vale più di una stima fatta in fretta.
+> 사장님, 커피는 받겠지만 팁은 장미 정원 모금함에 넣겠습니다, 오늘 아침 그곳이 이번 달 가장 싼 값으로 가장 좋은 교훈을 주었거든요. 이제 먹읍시다, 한 가지는 분명해 보이네요. 낮에 먹는 좋은 파파 알 포모도로는 서둘러 매긴 추정가보다 값지다는 것요.
+
+# SCENE 4 — LA TELEFONATA CON TERESA [일상]
+TERESA: Luca, tesoro, sono Teresa, la tua madre vera, non una cugina del Giardino Nero: ho appena tolto dal forno la torta di mele e noci, e tuo padre sta già fingendo di non sentire il profumo, che è un teatro che recita da cinquant'anni. Ti telefono perché è sabato pomeriggio e tu hai quella voce da uomo che ha mangiato poco o troppo.
+> 루카, 우리 아들, 나 테레사야, 정원 네로의 사촌이 아니라 진짜 네 엄마야. 방금 오븐에서 사과호두 케이크를 꺼냈는데 네 아버지는 벌써 냄새를 못 맡는 척하고 있어, 오십 년째 공연 중인 연극이지. 토요일 오후라서, 그리고 네가 적게 먹었거나 너무 많이 먹은 사람 목소리여서 전화했단다.
+LUCA: Mamma, ho mangiato una ribollita e un bistecchino, quindi il tuo istinto è buono ma i dati sono falsi: sono a posto. Stasera vado a un'asta di beneficenza a Firenze, un'asta silenziosa, e io mi sono già fatto una promessa: offrirò poco, e solo per qualcosa che potrei portare a casa e mettere in giardino.
+> 엄마, 리볼리타와 작은 비스테카를 먹었어요, 그러니 엄마의 직감은 좋은데 자료가 틀렸어요, 저는 괜찮아요. 오늘 저녁 피렌체의 자선 경매에 가요, 침묵 경매요, 그리고 저는 이미 스스로 약속했어요. 조금만 내고, 집에 가져가 정원에 둘 수 있는 것에만 내겠다고요.
+TERESA: Un'asta silenziosa, che bella invenzione: a Todi, quando c'era la festa di San Fortunato, la vecchia signora Annunziata vendeva le sue marmellate e ognuno scriveva il prezzo su un bigliettino. La più cara era quella di fichi, e la comprava sempre il parroco, che ne portava un vasetto a chi non poteva pagare.
+> 침묵 경매라니 멋진 발명이구나, 토디에서 성 포르투나토 축제 때 늙은 안눈치아타 부인이 잼을 팔았는데 모두가 쪽지에 가격을 적었어. 가장 비싼 건 무화과 잼이었고 늘 본당 신부님이 사셨는데, 돈을 못 내는 사람에게 한 병씩 가져다주셨단다.
+ALDO: Dammi il telefono, Teresa, che il figlio lo voglio sentire io e non soltanto per interposta persona! Luca, figliolo, ricorda la regola di ogni palcoscenico: quando tutti guardano un gesto grande, bisogna guardare le mani piccole. Alla sera di un'asta le mani piccole sono quelle che scrivono e non si fanno vedere.
+> 전화 줘 봐, 테레사, 아들 목소리는 중간 사람 거치지 않고 내가 직접 듣고 싶어! 루카, 아들아, 모든 무대의 규칙을 기억해라. 모두가 큰 몸짓을 볼 때는 작은 손들을 봐야 해. 경매의 밤에는 작은 손이란 글씨를 쓰고 눈에 띄지 않는 손들이란다.
+LUCA: Papà, me lo dici con una citazione che somiglia a un consiglio da suggeritore, e io la prendo per tale. Ma non è un teatro dove io posso vedere il copione: stasera devo solo restare sulla mia linea, scrivere la mia piccola offerta, e ricordare chi sta in piedi vicino alla signora che apre la serata.
+> 아빠, 프롬프터의 조언 같은 인용으로 말씀하시니 그런 걸로 받아들일게요. 하지만 제가 대본을 볼 수 있는 극장이 아니에요. 오늘 저녁은 제 선에 머물고, 작은 입찰을 쓰고, 저녁을 여는 부인 곁에 누가 서 있는지 기억하기만 하면 돼요.
+TERESA: E tu mangia qualcosa di dolce prima, anche una sola fetta di quella torta che ti ho messo in valigia quando sei partito, che ti serve per la testa. E non dire a nessuno che hai una madre che ti chiama il sabato: non è un segreto, ma è un tesoro, e i tesori non si mettono sulle schede.
+> 그리고 먼저 단 걸 좀 먹어, 네가 떠날 때 가방에 넣어 준 그 케이크 한 조각이라도, 머리에 필요하단다. 그리고 토요일마다 전화하는 엄마가 있다고는 아무에게도 말하지 마, 비밀은 아니지만 보물이고, 보물은 입찰 카드에 올리는 게 아니니까.
+ALDO: Ascolta il consiglio dell'unica persona che in questa famiglia ha ragione sempre, e non sono io, per quanto mi costi dirlo. Ci vediamo domenica a Todi, a pranzo? Tua madre prepara il brodo con i tortellini, e io preparo un brindisi che non ho ancora scritto, ma che sarà bello come un sipario che si chiude bene.
+> 이 집에서 항상 옳은 유일한 사람의 조언을 들어라, 그리고 그건 내가 아니야, 말하기 힘들지만. 일요일 토디에서 점심 먹을 거지? 네 엄마가 토르텔리니를 넣은 브로도를 준비하고 나는 아직 쓰지 않았지만 막이 잘 내려오듯 아름다울 건배사를 준비하마.
+LUCA: Domenica non so, papà: l'asta finisce tardi, e poi c'è il viaggio di ritorno con Nando e i suoi santi. Ma la settimana prossima ho un altro appuntamento in Toscana, e se ci riesco passo da Todi con un pezzo di pecorino, non dimenticatevi di tenermi un posto a tavola.
+> 일요일은 모르겠어요, 아빠, 경매가 늦게 끝나고 난도와 그의 성인들을 데리고 돌아오는 길도 있으니까요. 하지만 다음 주에 토스카나에서 또 약속이 있으니 가능하면 페코리노 한 조각을 들고 토디에 들를게요, 식탁에 제 자리를 남겨 두는 걸 잊지 마세요.
+TERESA: Il posto, Luca, ti sta sempre preparato da prima che nascessi: non lo dire a nessuno, ma è l'unico invito che non ha né lanterne né rose. Ora vai, e quando torni stasera mandami il tuo solito messaggio con la «P», perché io non dormo se non l'ho letto.
+> 자리는, 루카, 네가 태어나기 전부터 언제나 준비되어 있단다. 아무에게도 말하지 마, 등불도 장미도 없는 유일한 초대장이니까. 이제 가라, 그리고 오늘 밤 돌아오면 늘 하던 «P» 문자를 보내 줘, 그걸 읽기 전에는 잠이 안 오니까.
+LUCA: Te lo mando, mamma, anche se tornerò a mezzanotte e voi starete già dormendo, o fingerete di dormire con la luce accesa. Buona torta a tutti e due, e dite a papà che il brindisi lo voglio vecchio stile, con le mani, non con le parole.
+> 보낼게요, 엄마, 자정에 돌아와서 두 분이 벌써 주무시거나 불을 켜 놓고 자는 척하시더라도요. 두 분 다 케이크 맛있게 드시고, 아빠께는 건배는 말 말고 손으로 하는 옛 방식으로 하고 싶다고 전해 주세요.
+
+# SCENE 5 — IL PORTONE DI PALAZZO VETTORI
+PELLEGATTA: Signor Ferrante, benvenuto, e benvenuta anche alla sua amica: la signora Camilla, se ricordo bene, restauratrice di Roma. Il portone è aperto da dieci minuti e il cortile è già pieno di fiori di carta, perché a novembre i fiori veri costano come i quadri. Questa è la sua scheda d'offerta, con il numero quarantuno: lo scriva sempre con la penna nera che trova sui tavoli.
+> 페란테 씨, 어서 오세요, 친구분도 환영합니다. 카밀라 부인이시죠, 제 기억이 맞다면 로마의 복원가. 대문은 십 분 전에 열렸고 안뜰은 벌써 종이꽃으로 가득합니다, 십일월에는 생화가 그림만큼 비싸서요. 이것이 41번 입찰 카드입니다, 늘 테이블에 놓인 검은 펜으로 쓰세요.
+LUCA: Grazie, dottor Pellegatta: quarantuno è un bel numero, e sono contento che qualcuno si ricordi di una persona che a Firenze è appena arrivata. Posso chiederle una cosa pratica? La scheda si ritira al tavolo, oppure si consegna soltanto alla fine, in una busta?
+> 고맙습니다, 펠레가타 박사님, 41은 좋은 숫자고 피렌체에 막 도착한 사람을 누군가 기억해 줘서 기쁩니다. 실무적인 걸 하나 여쭤도 될까요? 카드는 테이블에서 회수하나요, 아니면 마지막에 봉투에 넣어 내기만 하나요?
+PELLEGATTA: La scheda resta a Lei, e solo la riga d'offerta si scrive sul foglio del lotto, con il suo numero e la sua cifra, davanti a tutti. Alla fine, i vincitori compilano la parte inferiore con nome, indirizzo e modalità di pagamento, e la consegnano a me: sopra i cinquecento euro, il regolamento della fondazione chiede nome e codice fiscale, sotto i cinquecento non serve, e per chi vuole, restiamo anonimi.
+> 카드는 손님이 가지고, 로트 종이에는 번호와 금액만 모두가 보는 앞에서 씁니다. 끝에 낙찰자들이 아래쪽에 이름, 주소, 지불 방식을 적어 제게 제출합니다. 오백 유로를 넘으면 재단 규정상 이름과 납세번호가 필요하고 그 밑이면 필요 없으며, 원하시는 분은 익명으로 남습니다.
+CAMILLA: Una regola chiara, dottore: e la fondazione, chi è esattamente? Io sono venuta come amica, ma mi piace sapere dove va a finire un euro prima di firmare un'offerta, per vecchia abitudine di chi paga i colori a un fornitore e li vuole di qualità.
+> 명확한 규칙이네요, 박사님, 그런데 재단은 정확히 누구죠? 저는 친구로 왔지만 입찰에 서명하기 전에 한 푼이 어디로 가는지 알고 싶어요, 물감 값을 공급업자에게 내고 질 좋은 물감을 원하는 사람의 오랜 습관이에요.
+PELLEGATTA: Giustissima domanda, signora: la «Fondazione Giardini d'Arno», nata per il restauro dei giardini storici della Toscana, con un consiglio di cinque persone e un conto dedicato. La Contessa ne è la presidente onoraria, io tengo la segreteria, e il bilancio è consultabile al desk d'ingresso. Il tabellone pubblico, laggiù, mostra in tempo reale ogni offerta con il numero di scheda, ma non i nomi.
+> 아주 정당한 질문입니다, 부인. «Fondazione Giardini d'Arno», 토스카나 역사 정원 복원을 위해 생긴 재단이고 이사 다섯 명과 전용 계좌가 있습니다. 백작부인이 명예 이사장이고 저는 사무국을 맡고, 결산서는 입구 데스크에서 열람할 수 있습니다. 저기 공개 현황판이 모든 입찰을 카드 번호와 함께 실시간으로 보여 주지만 이름은 없습니다.
+LUCA: Un tabellone con i numeri ma senza nomi: mi piace, è una gentilezza verso chi vuole donare in pace. Io, dottore, stasera sono qui con il mio cognome e una promessa: offrirò una cifra modesta, per qualcosa che sia nelle mie mani, il giardino, la calce o lo stucco.
+> 번호는 있고 이름은 없는 현황판, 마음에 듭니다, 평화롭게 기부하려는 사람에 대한 배려예요. 박사님, 저는 오늘 저녁 제 성과 약속 하나를 가지고 왔습니다. 정원이나 석회나 스투코처럼 제 손에 있는 일에 걸맞은 소박한 금액만 내겠습니다.
+PELLEGATTA: Le mani, certo: lei ha le mani da lavoro, e la signora Contessa lo ha notato dal primo giorno. Ecco, infatti, che arriva, e io non Le dico che cosa sta per dirLe, perché di Lei, signor Ferrante, la Contessa ha sempre parlato con un sorriso.
+> 손, 그렇지요, 일하는 손을 가지셨고 백작부인께서는 첫날부터 알아보셨습니다. 보세요, 마침 오시는군요, 무슨 말씀을 하실지는 제가 말하지 않겠습니다, 페란테 씨 이야기를 할 때 백작부인은 늘 미소를 지으셨으니까요.
+CONTESSA: Ferrante, caro, che gioia: ha portato il freddo di Roma e il cappotto di Firenze, e la signora che L'accompagna ha l'aria di una che conosce il difetto di ogni capitello. Voglio dire due parole a tutti, ma prima voglio dire a Lei che una parola, in una serata di asta, vale più di dieci offerte, e Lei, che è un uomo di poche parole, ne ha una a casa che ha dimenticato.
+> 페란테, 반가워요, 로마의 추위와 피렌체의 외투를 함께 가져오셨네요, 동행하신 부인은 모든 주두의 흠을 아는 사람 같은 모습이고요. 모두에게 몇 마디 하려는데 그 전에 말해 두죠, 경매의 밤에는 한마디가 열 번의 입찰보다 값지고, 말수 적은 당신은 집에 잊고 온 한마디가 있어요.
+LUCA: Contessa, la ringrazio, e se ho dimenticato una parola la ritrovo davanti a un buon lotto. Le presento Camilla, restauratrice romana, che mi ha portato qui perché ha un occhio che io non ho, e per un pomeriggio mi concede il suo parere a gratis, che è la forma più rara di beneficenza.
+> 백작부인, 고맙습니다, 말 하나를 잊었다면 좋은 로트 앞에서 되찾겠습니다. 로마의 복원가 카밀라를 소개해 드립니다, 제게 없는 눈을 가져서 저를 이곳에 데려왔고, 오늘 오후 자기 의견을 공짜로 주는데 이것이 가장 드문 형태의 자선입니다.
+CAMILLA: Contessa, piacere: un palazzo così, con gli stucchi del soffitto ancora in colore originale, io lo giro con la bocca aperta, e ho promesso a Luca di richiuderla soltanto davanti ai lotti più brutti. Mi hanno detto che stasera si compra anche una rosa nera: è vero, o è una leggenda di Firenze?
+> 백작부인, 반갑습니다, 천장 스투코가 아직 원래 색을 지닌 이런 궁전은 입을 벌린 채 돌아보게 되고, 가장 못생긴 로트 앞에서만 다시 다물겠다고 루카에게 약속했어요. 오늘 저녁에는 검은 장미도 산다고 들었는데, 사실인가요, 아니면 피렌체의 전설인가요?
+CONTESSA: È verissimo, signora, il lotto sette, dodici piante di rosa nera, dal vivaio Poggiolini: le ho scelte io, perché la rosa nera, a dire il vero, non esiste in natura, ma la si ottiene con tanta pazienza e un buon terreno. Chi le porta a casa, ha una piccola magia nel giardino, e anche, mi creda, una responsabilità.
+> 정말이에요, 부인, 7번 로트, 포졸리니 묘목장의 검은 장미 열두 그루예요. 제가 직접 골랐어요, 사실 검은 장미는 자연에 없고, 많은 인내와 좋은 흙으로 얻는 것이니까요. 집에 가져가는 사람은 정원에 작은 마법을 얻고, 믿어 주세요, 책임도 얻어요.
+PELLEGATTA: E con questo, Contessa, io chiedo scusa: il tavolo d'ingresso mi chiama, e due signori della Fondazione Arno hanno una domanda sulle ricevute. Signor Ferrante, signora Camilla, la sala dei lotti è al piano nobile; le offerte si chiudono alle diciannove e trenta, al suono della campana.
+> 그럼 백작부인, 실례하겠습니다, 입구 테이블이 부르고 아르노 재단의 두 분이 영수증에 대해 질문이 있으십니다. 페란테 씨, 카밀라 부인, 로트 홀은 주층에 있고, 입찰은 열아홉 시 삼십 분 종소리와 함께 마감됩니다.
+LUCA: Una campana alle diciannove e trenta, e un tabellone sempre acceso: grazie, dottore. Camilla, saliamo, e mi raccomando, ricordati la nostra regola del pomeriggio: l'occhio indica, il registro conferma, e noi, stasera, non mettiamo le mani in nessun registro.
+> 열아홉 시 삼십 분의 종과 늘 켜진 현황판, 고맙습니다, 박사님. 카밀라, 올라가자, 그리고 오후의 우리 규칙을 기억해. 눈은 가리키고, 장부는 확인하고, 우리는 오늘 저녁 어떤 장부에도 손을 대지 않아.
+CAMILLA: Tranquillo, ho le mani in tasca e il taccuino nella testa. E nota una cosa mentre saliamo: nessuno, qui sotto, ha mostrato il telefono. Cento persone con il telefono in tasca, in una serata di beneficenza, è un'altra forma di buona educazione, o di regola dell'ospite.
+> 걱정 마, 손은 주머니에 있고 수첩은 머릿속에 있어. 올라가면서 하나 보렴, 아래층에서 아무도 전화기를 꺼내지 않았어. 자선의 밤에 백 명이 전화기를 주머니에 넣고 있는 건 또 다른 예의, 혹은 초대자의 규칙이야.
+
+# SCENE 6 — IL GIRO DEI LOTTI
+CAMILLA: Eccoci nella sala, e ti dico come lavoro: faccio il giro in senso orario, un lotto ogni trenta secondi, e non mi fermo mai davanti a quello che mi piace, ma davanti a quello che mi sorprende. Lotto uno, una cesoia da potatura dell'Ottocento con il manico di olivo; lotto due, una copia in stucco di una testa di leone; lotto tre, un buono per un pranzo di dodici persone in una villa di Fiesole. Fin qui, una normale serata di beneficenza.
+> 홀에 왔어, 내 방식을 말해 줄게. 시계 방향으로 돌고, 로트당 삼십 초씩, 마음에 드는 것 앞이 아니라 놀라운 것 앞에서 멈춰. 1번 로트는 올리브 손잡이의 19세기 전정 가위, 2번은 사자 머리 스투코 복제, 3번은 피에솔레 별장에서 열두 명을 위한 점심 이용권. 여기까지는 평범한 자선의 밤이야.
+LUCA: Lotto quattro, una cassetta di semi antichi, e cinque, un acquerello di un giardino con un cipresso. Lotto sei, un abbonamento ai giardini; poi, ecco il sette: dodici rose nere in vasi di terracotta. Il foglio dice: stima trecento, partenza duecento, e c'è già una riga scritta con la penna nera, alle quattro e un quarto, per quattrocento euro.
+> 4번 로트는 오래된 씨앗 상자, 5번은 사이프러스가 있는 정원 수채화, 6번은 정원 연간 이용권. 그리고 여기 7번, 테라코타 화분에 담긴 검은 장미 열두 그루. 종이에는 추정가 삼백, 시작가 이백이라고 적혀 있고, 이미 네 시 십오 분에 검은 펜으로 적힌 한 줄이 있어, 사백 유로야.
+CAMILLA: E di chi è la riga? Leggila senza avvicinarti troppo, e senza toccare il foglio, e dimmi che numero è.
+> 그 줄은 누구 것이야? 너무 가까이 가지 말고, 종이는 만지지 말고 읽어서 몇 번인지 말해 줘.
+LUCA: Scheda ottantotto, quattrocento euro, e accanto, nella colonna delle note, il tabellone pubblico mostra la sigla «per conto di terzi, fiduciaria». Non c'è un nome, e il regolamento non lo chiede, perché sotto i cinquecento si resta in pace. Però io, stasera, non scrivo la parola «sospetto»: scrivo «offerta di una fiduciaria per conto di terzi, sul lotto sette, quattrocento euro, ore sedici e quindici, numero ottantotto».
+> 88번 카드, 사백 유로, 그리고 옆 비고란에 공개 현황판이 «수탁 회사, 제삼자 대리»라는 표시를 보여 줘. 이름은 없고 규정도 요구하지 않아, 오백 아래에서는 평화롭게 남을 수 있으니까. 하지만 나는 오늘 «수상하다»는 단어를 쓰지 않아. «로트 7에 대한 수탁 회사의 제삼자 대리 입찰, 사백 유로, 16시 15분, 88번»이라고 써.
+CAMILLA: Benissimo: quattrocento euro per dodici rose che valgono trecento, cioè uno scarto del trentatré per cento. Non è un abisso, e in una gara di cuore nessuno è colpevole di farsi prendere da una rosa. Però è la stessa fiduciaria che abbiamo visto nel registro pubblico due settimane fa, quella che compare accanto ai nomi di tre società agricole della Maremma.
+> 아주 좋아, 삼백 유로짜리 장미 열두 그루에 사백 유로, 즉 삼분의 일 가격 차이야. 심연은 아니고, 마음으로 하는 경쟁에서 장미에 사로잡혔다고 유죄가 되지는 않아. 하지만 이 수탁 회사는 이 주 전 공개 등기에서 마렘마 농업 회사 세 곳의 이름 곁에 나왔던 그 회사야.
+LUCA: Lo segno così: «possibile coincidenza con la fiduciaria vista nel registro pubblico, da verificare, non confermata». Camilla, ora tocca a te: vai avanti con i lotti, perché sento che la tua faccia sta cambiando, e quando cambia vuol dire che tra poco avrai una frase in latino.
+> 이렇게 적어 둘게: «공개 등기에서 본 수탁 회사와 일치 가능성, 확인 필요, 미확정». 카밀라, 이제 네 차례야. 로트를 계속 봐, 네 얼굴이 바뀌고 있다고 느껴지거든, 얼굴이 바뀔 때는 곧 라틴어 문장이 나온다는 뜻이야.
+CAMILLA: Lotto nove: un'urna in pietra serena, «fine Settecento, da un giardino privato», valore di donazione quattromilanovecento euro, e in basso, nella scheda tecnica, «perizia S-0431/A». Quattromilanovecento euro per un'urna che nel catalogo di un buon antiquario vale al massimo due, tremila. Ricordi il formato? Una S, un trattino, quattro cifre, una lettera in fondo.
+> 9번 로트, 피에트라 세레나 석재 항아리, «18세기 말, 개인 정원 출신», 기부 가치 사천구백 유로, 아래 기술 카드에 «감정 S-0431/A». 좋은 골동품상 카탈로그에서 기껏해야 이삼천 하는 항아리에 사천구백 유로. 형식이 기억나? S, 하이픈, 숫자 네 자리, 끝에 글자 하나.
+LUCA: Me lo ricordo molto bene, e rispondo con la formula che hai insegnato a tutti: «pattern simile, da confrontare», non «la stessa mano». Continua: ne vedi altre?
+> 아주 잘 기억해, 그리고 네가 모두에게 가르친 공식으로 답할게. «유사 패턴, 대조 필요», «같은 손»이 아니야. 계속해 봐, 다른 것도 보여?
+CAMILLA: Lotto diciotto, una panchina in ferro battuto, «Firenze, fine Ottocento, già in comodato presso sede istituzionale, ora donata»: valore dichiarato quattromilacentoventi, perizia S-0431/B. Lotto ventisei, una stampa botanica incorniciata, «già in collezione privata», valore quattromilacinquecento, perizia S-0432/A. Tre lotti, due numeri vicini, tre lettere, e tre valori sotto la soglia di cinquemila.
+> 18번 로트, 연철 벤치, «피렌체, 19세기 말, 기관 사무실에 대여 중이었으며 이제 기부됨», 선언 가치 사천백이십 유로, 감정 S-0431/B. 26번 로트, 액자에 든 식물 판화, «개인 소장품이었음», 가치 사천오백, 감정 S-0432/A. 로트 세 개, 가까운 번호 둘, 글자 셋, 그리고 오천 아래 가치 셋이야.
+LUCA: Ripetiamo i fatti, e senza aggettivi: tre lotti, nove, diciotto e ventisei; codici S-0431/A, S-0431/B e S-0432/A; valori dichiarati tra quattromilacento e quattromilanovecento; e la parola «comodato» sul diciotto. Mi dici adesso che cosa NON possiamo dire?
+> 사실을 형용사 없이 반복하자. 로트 셋, 9번, 18번, 26번. 코드 S-0431/A, S-0431/B, S-0432/A. 선언 가치는 사천백에서 사천구백 사이. 그리고 18번의 «comodato(대여)»라는 단어. 이제 우리가 말하면 안 되는 게 무엇인지 말해 줄래?
+CAMILLA: Che sono falsi, che sono sopravvalutati, che li ha stimati la stessa persona del Nord, che la fondazione sa qualcosa o che Pellegatta mente. La fondazione ha un bilancio pubblico e una causa vera, e la perizia di un lotto è competenza di un perito iscritto all'albo che ha visto l'oggetto: io, stasera, ho visto un'urna e due cornici, e posso dire soltanto che il formato del codice mi ricorda un altro.
+> 가짜라고, 과대평가라고, 북부의 같은 사람이 감정했다고, 재단이 뭔가 안다고, 펠레가타가 거짓말한다고 말할 수 없어. 재단은 공개 결산서와 진짜 대의가 있고, 로트의 감정은 물건을 본 등록 감정인의 몫이야. 나는 오늘 저녁 항아리 하나와 액자 둘을 봤고, 코드 형식이 다른 것을 떠올리게 한다고만 말할 수 있어.
+LUCA: Esatto, e questa è la riga che porto a Dario: «formato simile all'altro, da confrontare in sede istituzionale, non da affermare». C'è un altro dettaglio che devo notare: sul tabellone ci sono già due offerte sul lotto diciotto, di quattromilacentoventi esatti. Cioè qualcuno ha scritto il valore dichiarato come offerta.
+> 맞아, 그 줄을 다리오에게 가져갈게. «다른 것과 유사한 형식, 기관 차원에서 대조 필요, 단정 불가». 눈여겨볼 세부 사항이 하나 더 있어. 현황판에서 18번 로트에 이미 입찰이 둘 있는데 정확히 사천백이십이야. 즉 누군가 선언 가치를 그대로 입찰가로 썼다는 뜻이야.
+CAMILLA: Quindi qualcuno, a quel prezzo, si prende un pezzo che sa essere sopravvalutato, e la fondazione incassa quattromilacentoventi per una panchina che al mercato farebbe forse ottocento. A ognuno il suo mestiere: noi guardiamo, e la signora Contessa saluta gli ospiti. A te, adesso, restano tre cose: fare la tua offerta, guardare il lotto sette, e guardare Matteo.
+> 그러니 누군가 그 가격에, 과대평가됐다는 걸 아는 물건을 가져가고, 재단은 시장에서 아마 팔백쯤 할 벤치에 사천백이십을 받는 거야. 각자 자기 일이 있어. 우리는 보고, 백작부인은 손님들께 인사하지. 너에게 남은 건 이제 세 가지야. 네 입찰을 쓰고, 7번 로트를 보고, 마테오를 봐.
+LUCA: Prima scrivo la mia: lotto dodici, un frammento di stucco da un ninfeo, stima cento, partenza sessanta. Metto centoventi, con la penna nera, numero quarantuno, davanti a tutti. Ecco: la mia offerta più piccola è anche la più vera, perché è l'unica per un oggetto che saprei prendere in mano e riportare alla calce.
+> 먼저 내 것을 쓸게. 12번 로트, 님페움에서 나온 스투코 파편, 추정가 백, 시작가 육십. 검은 펜으로 백이십을 쓰고 41번, 모두 앞에서. 자, 내 가장 작은 입찰이 가장 진짜인 입찰이야, 손에 들고 석회로 되돌릴 수 있는 물건에 내는 유일한 입찰이니까.
+
+# SCENE 7 — LA ROSA NERA
+MATTEO: Ferrante! Sapevo che l'avrei trovata davanti a un lotto con un cipresso, o con una rosa: i nostri nomi, in questa casa, hanno la stessa stagione. Che cosa sta guardando con quell'aria da uomo che calcola la lunghezza di una pergola? Io, per onestà, sono qui da un'ora e ho già pensato di offrire per tutto.
+> 페란테 씨! 사이프러스나 장미가 있는 로트 앞에서 뵐 줄 알았어요, 이 집에서는 우리 이름이 같은 계절을 갖거든요. 퍼걸라 길이를 재는 사람 같은 표정으로 뭘 보고 계세요? 저는 솔직히 한 시간째 여기 있고 벌써 전부 다 사 볼까 생각했어요.
+LUCA: Buonasera, Rinaldi: guardo il sette, le rose nere, e il lotto dodici, dove ho appena scritto la mia offerta da operaio onesto. Lei, che ha un orecchio per le serate, mi dica: è usanza qui rilanciare subito sul foglio di un altro, o si aspetta di avere un motivo?
+> 안녕하세요, 리날디 씨. 7번 장미를 보고 있고, 방금 정직한 노동자의 입찰을 적은 12번도 보고 있어요. 저녁 분위기에 귀가 밝으신 분이니 말씀해 보세요, 이곳 관례로는 남의 종이에 바로 올려 쓰나요, 아니면 이유가 생길 때까지 기다리나요?
+MATTEO: Dipende da che cosa si vuole dire con la cifra, e questa è la parte divertente. Un'offerta, in una sala come questa, non è mai solo un numero: è una frase, e la Contessa le sa leggere tutte. Io, per esempio, quando una rosa piace alla padrona di casa, la prendo con una frase più lunga di quella degli altri.
+> 금액으로 무엇을 말하고 싶은지에 달렸고, 그게 재미있는 부분이죠. 이런 홀에서 입찰은 결코 숫자만이 아니에요, 한 문장이고 백작부인은 모든 문장을 읽을 줄 알아요. 예를 들어 저는 여주인이 장미를 마음에 들어 하면 다른 사람들보다 더 긴 문장으로 가져가요.
+LUCA: Una frase più lunga: bella definizione, e prima di arrivare all'ultima riga voglio mettere una prima, piccola: lotto sette, scheda quarantuno, quattrocentocinquanta. Un uomo con le mani da stucco non ha giardini così grandi da piantarci dodici rose nere, ma ha un piccolo cortile, e la signora Contessa mi ha detto che le rose vogliono una responsabilità.
+> 더 긴 문장이라, 멋진 정의군요. 마지막 줄에 이르기 전에 작은 첫 줄을 쓰겠어요. 7번 로트, 카드 41번, 사백오십. 스투코 손을 가진 사람에게는 검은 장미 열두 그루를 심을 만큼 큰 정원이 없지만 작은 안뜰은 있고, 백작부인께서 장미에는 책임이 필요하다고 하셨으니까요.
+MATTEO: Quattrocentocinquanta, e che cifra elegante: sopra l'ottantotto e sotto i cinquecento, in modo che resti tra amici. Ma permetta una franchezza da collega, Ferrante: io, davanti a lei, scrivo seicento, adesso, e voglio che la Contessa mi veda scriverlo, perché nel nostro mondo si paga per essere visti.
+> 사백오십, 우아한 금액이네요, 88번 위이고 오백 아래라서 친구들끼리 남는 금액이에요. 하지만 동료로서 솔직하게 말할게요, 페란테 씨. 저는 당신 앞에서 지금 육백을 쓰겠고 백작부인이 쓰는 걸 보시길 원해요, 우리 세계에서는 눈에 띄려고 돈을 내니까요.
+LUCA: Lo scrive e lo fa vedere: una confessione e un'offerta nello stesso gesto, mi sembra un buon equilibrio. Io non rilancio, Rinaldi: la mia cifra, per questo lotto, finisce dove l'ho messa, e la sua frase è più lunga della mia, quindi è giusto che sia lei a finirla.
+> 쓰면서 보여 주시네요, 같은 몸짓 안에 고백과 입찰이 함께 있으니 균형이 좋은 것 같아요. 저는 올리지 않겠어요, 리날디 씨, 이 로트에 대한 제 금액은 제가 둔 곳에서 끝나고 당신의 문장이 제 것보다 길어서 당신이 끝내는 게 맞으니까요.
+MATTEO: Non rilancia, e io mi sento un po' in colpa, a dire il vero: è difficile vincere un duello con un uomo che si ritira con il sorriso. Va bene, scrivo seicento davanti a lei, e resto qui due minuti, perché la signora Contessa sta guardando proprio verso il sette, e io voglio che mi veda mentre non guardo lei.
+> 올리지 않으시니 솔직히 약간 죄책감이 드네요, 웃으며 물러나는 사람과의 결투는 이기기 어렵거든요. 좋아요, 당신 앞에서 육백을 쓰고 이 분쯤 여기 있겠어요, 백작부인이 바로 7번 쪽을 보고 계시고 저는 그분을 쳐다보지 않는 모습을 보여 드리고 싶으니까요.
+CAMILLA: Signor Rinaldi, mi permette una domanda da profana? Le sue rose, se le vince, dove le pianterà? Io faccio la restauratrice e vedo spesso persone che comprano le rose più belle per un cortile con tre metri di terra, e poi le rose muoiono, e la bellezza resta soltanto nella ricevuta.
+> 리날디 씨, 문외한의 질문 하나 허락해 주시겠어요? 이기시면 장미를 어디에 심으실 건가요? 저는 복원가라서, 흙이 삼 미터뿐인 안뜰에 가장 아름다운 장미를 사 가는 사람들을 자주 보는데 장미는 죽고 아름다움은 영수증에만 남거든요.
+MATTEO: Domanda bellissima, signora, e le rispondo con la verità: li pianterò nel giardino di mia madre a Pistoia, che non vede una rosa dal 1998. E in ogni caso, nessuno, in questa sala, compra una rosa per la rosa: la comprano per la Contessa, per la serata, per il prossimo invito, e per il posto a tavola, accanto al camino.
+> 아주 멋진 질문이에요, 부인, 진실로 답하겠어요. 1998년 이후 장미를 본 적 없는 피스토이아의 어머니 정원에 심을 거예요. 어쨌든 이 홀에서는 아무도 장미를 장미 때문에 사지 않아요, 백작부인을 위해, 저녁을 위해, 다음 초대를 위해, 그리고 벽난로 곁의 식탁 자리를 위해 사죠.
+LUCA: Lo dice con una franchezza che mi piace, e per questo la ringrazio, Rinaldi: in una sala di cento persone, uno che dice perché compra è già una piccola luce. Io vado a prendere un bicchiere d'acqua, e lascio a lei la sua frase lunga.
+> 호감이 가는 솔직함으로 말씀하시니 감사합니다, 리날디 씨. 백 명이 있는 홀에서 왜 사는지 말하는 사람은 이미 작은 불빛이에요. 저는 물 한 잔 가지러 가고 당신의 긴 문장은 당신께 맡기겠습니다.
+PELLEGATTA: Signori, una piccola comunicazione di servizio: il lotto sette, rose nere, ha ora quattro righe sul foglio. Ottantotto, quattrocento; quarantuno, quattrocentocinquanta; duecentodiciassette, cinquecentocinquanta; e Rinaldi, seicento. Mancano ancora cinquanta minuti alla campana, e io non faccio previsioni: la rosa nera, di solito, chiede più pazienza dei giocatori.
+> 여러분, 짧은 운영 공지입니다. 장미 7번 로트의 종이에 이제 네 줄이 있습니다. 88번 사백, 41번 사백오십, 217번 오백오십, 그리고 리날디 씨 육백. 종소리까지 아직 오십 분이 남았고 저는 예측하지 않습니다, 검은 장미는 보통 입찰자보다 더 많은 인내를 요구하니까요.
+LUCA: Camilla, hai sentito: una nuova scheda, la duecentodiciassette, tra me e Rinaldi. Scrivo: «ore diciassette e quaranta, scheda 217, 550». Non conosco il numero e non lo cerco: se la signora è una socia, il suo nome starà in una bacheca che non sono autorizzato a leggere.
+> 카밀라, 들었지, 새 카드 217번이 나와 리날디 사이에 들어왔어. 적을게: «17시 40분, 카드 217, 550». 번호를 모르고 찾지도 않아, 그 부인이 회원이라면 이름은 내가 읽을 권한이 없는 게시판에 있을 테니까.
+CAMILLA: E nota che è la prima volta, stasera, che il foglio cresce per tre mani diverse in quaranta minuti: l'altro sette, il sette di una fiduciaria, ha fatto da primo gradino, e gli altri tre ci sono saliti sopra. Non è una prova, ma è una scala, e le scale servono sempre a salire verso qualcosa.
+> 그리고 알아봐, 오늘 저녁 사십 분 안에 종이가 서로 다른 세 손에 의해 올라간 건 처음이야. 수탁 회사의 7번이 첫 계단이 되고 나머지 셋이 그 위로 올라갔어. 증거는 아니지만 계단이고, 계단은 언제나 무언가를 향해 오르는 데 쓰이지.
+LUCA: Ci rifletterò dopo, davanti a un panino con Nando: adesso devo andare dalla signora Contessa e dire una frase che sia vera. Se mi chiede perché non ho rilanciato, rispondo che un giardiniere non gareggia con un uomo che vuole la sedia vicino al fuoco.
+> 나중에 난도와 샌드위치를 앞에 두고 생각해 볼게. 지금은 백작부인께 가서 진짜인 한 문장을 말해야 해. 왜 올리지 않았느냐고 물으시면 정원사는 불 곁의 의자를 원하는 사람과 겨루지 않는다고 대답할 거야.
+CONTESSA: Ferrante, ho visto che Rinaldi ha scritto sul mio lotto sette con una cifra generosa, e che Lei ha scelto di fermarsi: è un gesto molto raro, e un po' ostinato. A me piacciono le persone che sanno dire: «Qui il mio posto non è sulla scheda, è sul terreno».
+> 페란테, 리날디가 제 7번 로트에 후한 금액을 쓰는 것과 당신이 멈추기로 하는 것을 봤어요. 아주 드문 몸짓이고 조금 고집스럽기도 하죠. 저는 «여기서 내 자리는 카드 위가 아니라 땅 위다»라고 말할 줄 아는 사람이 좋아요.
+LUCA: Contessa, il mio posto, per ora, è sulla calce e sullo stucco, e un lotto da centoventi euro, il dodici, mi basta per sentirmi in casa. Le rose nere meritano una mano più paziente e più larga della mia: se Rinaldi le vince, le curerà con lo stesso entusiasmo con cui ha scritto la cifra.
+> 백작부인, 지금 제 자리는 석회와 스투코 위이고, 백이십 유로짜리 12번 로트 하나면 집에 있는 기분을 느끼기에 충분합니다. 검은 장미는 저보다 더 인내심 있고 더 넓은 손이 어울립니다, 리날디가 이기면 그 금액을 쓴 열정으로 가꾸겠지요.
+CONTESSA: Centoventi euro, e li dice come se fossero venti centesimi: la sua ironia è una forma di cortesia, Ferrante. Mi ha detto una cosa vera, e io, in cambio, le dico due cose vere: la rosa nera si vince, ma si merita soltanto con tre inverni; e Matteo è un ragazzo che ha fretta di meritarla in uno.
+> 백이십 유로를 이십 센트처럼 말하는군요, 당신의 아이러니는 일종의 예의군요, 페란테. 진짜 이야기를 하나 해 주셨으니 저도 진짜 이야기 둘로 답하죠. 검은 장미는 이길 수는 있지만 세 번의 겨울을 지나야 자격이 생기고, 마테오는 그것을 한 번의 겨울에 얻고 싶어 서두르는 청년이에요.
+
+# SCENE 8 — PICCOLE SCHEDE, GRANDI GESTI
+NANDO: Pronto, pronto, mi sentite? Sono in macchina in via dei Serragli con la termos, e vi chiamo con la scusa che mia zia ha chiesto di sapere com'è la luce nella sala. Io ho scritto sul quaderno tredici cose, ma una sola mi preoccupa: in mezz'ora sono entrate quattro persone con una busta bianca e sono uscite senza il cappotto, e a me i cappotti in novembre sembrano una promessa di ritorno.
+> 여보세요, 여보세요, 들려요? 저는 세르라이 거리 차 안에서 보온병이랑 있고, 이모가 홀의 조명이 어떤지 알고 싶어 한다는 핑계로 전화해요. 공책에 열세 가지를 적었는데 걱정되는 건 하나뿐이에요. 삼십 분 동안 흰 봉투를 든 사람 넷이 들어갔다가 외투 없이 나왔는데, 십일월의 외투는 돌아오겠다는 약속처럼 보이거든요.
+CAMILLA: Nando, quei quattro hanno lasciato il cappotto al guardaroba, perché la sala è calda, e le buste bianche sono le offerte libere per la cassetta d'ingresso. Ti confermo però un fatto che mi interessa: l'ho visto anch'io, quella cassetta ha una fessura piccola, e tre signore ci hanno infilato una busta ciascuna, senza scrivere niente sopra.
+> 난도, 그 넷은 홀이 더워서 외투를 보관소에 맡긴 거고 흰 봉투는 입구 모금함에 넣는 자유 기부야. 하지만 내가 관심 있는 사실 하나는 확인해 줄게. 나도 봤어, 그 모금함은 틈이 작고, 부인 셋이 각각 봉투 하나를 아무것도 쓰지 않은 채 넣었어.
+LUCA: Una cassetta d'ingresso con le buste anonime è una forma di generosità antica e bellissima, e non va guardata con occhio malizioso. Ma io, dal mio angolo, ho contato quanti piccoli biglietti alla pari sono apparsi sul tabellone nell'ultima ora: una decina di offerte da quattrocentonovanta e quattrocentonovantacinque, poco sotto la soglia dei cinquecento.
+> 익명 봉투가 든 입구 모금함은 오래되고 아름다운 관대함의 형태이고 악의의 눈으로 볼 일이 아니야. 하지만 내 구석에서 지난 한 시간 동안 현황판에 같은 수준의 작은 입찰이 얼마나 나왔는지 세어 봤어. 사백구십, 사백구십오짜리 입찰이 열 개쯤, 오백 문턱 바로 아래야.
+CAMILLA: Fermati, e dilla in modo che Dario non la possa mettere in tabella con un titolo drammatico: tra le sedici e le diciotto e trenta, dieci righe sul tabellone, tra quattrocentoottanta e quattrocentonovantacinque, sotto la soglia del nome. Può essere puro caso, può essere una sala che sa il regolamento e lo rispetta: una famiglia generosa e discreta ha tutto il diritto di non volere il proprio nome sul giornale.
+> 잠깐, 다리오가 극적인 제목으로 표에 넣지 못하게 말해 줘. 열여섯 시와 열여덟 시 삼십 분 사이 현황판에 열 줄, 사백팔십에서 사백구십오, 이름 문턱 아래. 단순한 우연일 수도 있고 규정을 알고 지키는 홀일 수도 있어. 관대하고 신중한 집안이 자기 이름을 신문에 내기 싫어할 권리는 충분히 있어.
+LUCA: Lo scrivo così: «fatto visto, dieci righe tra quattrocentottanta e quattrocentonovantacinque tra le sedici e le diciotto e trenta; ipotesi A, rispetto della soglia per riservatezza; ipotesi B, offerte spezzate per non dare il nome; non distinguibili da qui». La differenza tra A e B la sa dire solo un registro che io non posso aprire.
+> 이렇게 적을게: «본 사실, 열여섯 시와 열여덟 시 삼십 분 사이 사백팔십에서 사백구십오 사이의 열 줄. 가설 A, 비공개를 위해 문턱을 지킴. 가설 B, 이름을 안 주려고 입찰을 쪼갬. 여기서는 구별 불가.» A와 B의 차이는 내가 열 수 없는 장부만이 말해 줄 수 있어.
+NANDO: A me tutto questo suona come i biglietti per le mance a un matrimonio napoletano: tutti mettono sotto il piatto una cifra «decente» così nessuno vede quanto ha messo il vicino. Poi però la sposa sa tutto, e la suocera sa il doppio. Scusate, Luca, e il panino? Hai mangiato?
+> 이건 제게 나폴리 결혼식의 축의금 봉투처럼 들려요, 모두가 접시 밑에 «적당한» 금액을 넣어서 옆 사람이 얼마 넣었는지 아무도 못 보게 하죠. 그런데 신부는 다 알고 시어머니는 두 배로 알아요. 미안해요, 루카, 샌드위치는요? 먹었어요?
+LUCA: Ho mangiato una pappa e un bicchiere di acqua, e stasera mi basta il buffet. Nando, restami in linea ancora due minuti, perché adesso succede una cosa interessante: Pellegatta ha preso il microfono, e dice che a questo punto si apre la sezione delle offerte in natura.
+> 파파 하나와 물 한 잔을 먹었고 오늘 저녁은 뷔페로 충분해. 난도, 이 분만 더 연결을 유지해 줘, 이제 흥미로운 일이 생기거든. 펠레가타가 마이크를 잡았고 이쯤에서 현물 입찰 부문을 연다고 말하고 있어.
+PELLEGATTA: Gentili ospiti, un'ultima sezione prima della campana: le offerte in natura. Ogni socio può proporre un contributo di tempo, di lavoro o di ospitalità, scrivendo il proprio numero di scheda e una descrizione sul foglio bianco, e la Fondazione le valuterà con serenità. Per esempio, una settimana di potatura in un giardino privato, o una cena per dodici, o la cura di un vecchio muro a secco: nessuna cifra, soltanto una promessa.
+> 귀빈 여러분, 종소리 전 마지막 부문, 현물 입찰입니다. 회원은 누구나 시간, 노동, 환대의 기부를 제안할 수 있고, 흰 종이에 자기 카드 번호와 설명을 쓰면 재단이 차분히 평가합니다. 예를 들어 사적 정원에서 일주일 전정, 열두 명을 위한 저녁, 오래된 건식 석벽 보수가 있고, 금액은 없이 약속만 있습니다.
+CAMILLA: Fermi tutti: nessuna cifra, soltanto una promessa. Ti confesso che questa è la parte di una serata d'asta che mi fa più paura, perché in un lotto con la cifra io posso mettere un dubbio, e in una promessa senza cifra non c'è nulla da dubitare, e quindi nulla da controllare. Chi promette «tre giorni di lavoro» a chi, e per quale uso, non lo dice nessun foglio.
+> 모두 멈춰, 금액은 없고 약속만 있다고. 솔직히 경매의 밤에서 가장 겁나는 부분이야, 금액이 있는 로트에는 의심을 둘 수 있지만 금액 없는 약속에는 의심할 것도 확인할 것도 없으니까. 누가 누구에게, 무슨 용도로 «사흘의 노동»을 약속하는지는 어떤 종이도 말해 주지 않아.
+LUCA: Chiaro: quella è la zona dove il favore diventa moneta, e dove una cena per dodici ha un prezzo che sanno solo i dodici. Per me, però, è anche la zona più umana della serata: quando una vedova promette un pranzo, o un ex insegnante promette lezioni di latino, non sta nascondendo niente. Vediamo come si comportano i fogli.
+> 맞아, 호의가 화폐가 되는 구역이고 열두 명을 위한 저녁의 값은 그 열두 명만 아는 곳이야. 하지만 내게는 오늘 저녁에서 가장 인간적인 구역이기도 해. 과부가 점심을 약속하거나 전직 교사가 라틴어 수업을 약속할 때 아무것도 숨기는 게 아니니까. 종이들이 어떻게 움직이는지 보자.
+PELLEGATTA: Il primo foglio, signori: «una giornata di potatura delle rose, a cura del signor Rinaldi, a favore dei giardini della Fondazione», scheda duecentotrentadue. Ringraziamo il signor Rinaldi, che oggi è il nostro nuovo socio più generoso, e che ha voluto aggiungere anche «una cena per dodici nella sua casa di Pistoia».
+> 첫 번째 종이입니다, 여러분. «재단 정원을 위한 장미 전정 하루, 리날디 씨 담당», 카드 232번. 오늘 가장 후한 신입 회원 리날디 씨께 감사드리며, 그분은 «피스토이아 자택에서 열두 명을 위한 저녁»도 더하셨습니다.
+LUCA: Scrivo: «ore diciotto e quaranta, scheda 232, due offerte in natura, una giornata di potatura e una cena per dodici, valore non indicato». E annoto una cosa che non è un sospetto, ma una scena: Rinaldi si è alzato in piedi per fare un cenno di saluto, e sul suo volto c'è la soddisfazione di chi ha letto bene il regolamento del teatro.
+> 적을게: «18시 40분, 카드 232, 현물 입찰 둘, 전정 하루와 열두 명 저녁, 가치 미기재». 그리고 의심이 아니라 장면을 하나 적어 둬. 리날디는 인사하려고 일어섰고, 그의 얼굴에는 극장 규칙을 제대로 읽은 사람의 만족이 있어.
+CAMILLA: E chi non si è alzato? Il signore con il papillon in prima fila e la signora dal cappello blu, che hanno scritto la scheda cinque minuti dopo, hanno guardato Rinaldi e poi la Contessa, prima di scrivere. In un'asta silenziosa il silenzio è rumorosissimo, Luca: sono i fogli che si guardano a vicenda.
+> 그럼 안 일어난 사람은? 앞줄의 나비넥타이 신사와 파란 모자 부인은 오 분 뒤에 카드를 썼고, 쓰기 전에 리날디를 보고 그다음 백작부인을 봤어. 침묵 경매에서는 침묵이 아주 시끄러워, 루카. 종이들이 서로를 쳐다보는 거야.
+
+NANDO: Scusate se insisto, ma io alle schede ci credo poco e ai fogli bianchi ancora meno: se sul foglio bianco c'è scritto «una cena per dodici», chi controlla che la cena si faccia, e chi controlla che i dodici siano proprio dodici? Mia zia, in questo, è severissima: quando promette una cena, la conta anche con le sedie.
+> 우겨서 미안하지만 저는 카드도 잘 안 믿고 빈 종이는 더 안 믿어요. 빈 종이에 «열두 명을 위한 저녁»이라고 적혀 있으면 저녁이 실제로 열리는지, 그 열둘이 정말 열둘인지는 누가 확인하나요? 제 이모는 이 점에서 아주 엄격해서, 저녁을 약속하면 의자까지 세어 봐요.
+LUCA: È la domanda giusta, Nando, e per questo non è una domanda per stasera: nessun foglio, da solo, controlla una promessa. La si controlla dopo, con la ricevuta, il luogo, la data e la lista degli invitati, e a farlo è la fondazione o chi ne ha il compito, non uno che sta in sala con una scheda e un ramo di cipresso.
+> 좋은 질문이야, 난도, 그래서 오늘 저녁의 질문은 아니야. 어떤 종이도 혼자서는 약속을 확인하지 못해. 약속은 나중에 영수증, 장소, 날짜, 초대자 명단으로 확인하는 것이고, 그건 재단이나 그 임무를 가진 사람이 할 일이지 카드 한 장과 사이프러스 가지를 든 채 홀에 서 있는 사람이 할 일이 아니야.
+CAMILLA: E nota la differenza tra due parole che sembrano gemelle: «generoso» e «visibile». Un gesto generoso resta vero anche se nessuno lo guarda; un gesto visibile ha bisogno del pubblico per esistere, e stasera i due sono mescolati come il pepe e il sale. Non sta a noi separarli, ma a noi tocca scriverli con due matite diverse.
+> 그리고 쌍둥이처럼 보이는 두 단어의 차이를 알아봐, «관대한»과 «눈에 띄는». 관대한 몸짓은 아무도 보지 않아도 진짜로 남고, 눈에 띄는 몸짓은 존재하려면 관객이 필요해. 오늘 저녁 둘은 후추와 소금처럼 섞여 있어. 가르는 건 우리 몫이 아니지만 서로 다른 두 연필로 적는 건 우리 몫이야.
+
+# SCENE 9 — LA CAMPANA E IL BRINDISI
+ADRIANA: Signore e signori, mancano due minuti alla campana. Ricordo che dopo il suono nessuna riga potrà più essere scritta, e che i vincitori sono pregati di recarsi al tavolo di segreteria con la parte inferiore della scheda. Per chi non ha vinto, c'è sempre l'offerta libera nella cassetta all'ingresso, e un brindisi con la Contessa alle sette e quaranta.
+> 신사 숙녀 여러분, 종소리까지 이 분 남았습니다. 소리가 난 뒤에는 어떤 줄도 더 쓸 수 없고, 낙찰자는 카드 아래쪽을 들고 사무국 테이블로 와 주시기 바랍니다. 낙찰받지 못한 분들께는 입구 모금함의 자유 기부와 열아홉 시 사십 분 백작부인과의 건배가 항상 있습니다.
+LUCA: Camilla, ultimo giro rapido: lotto sette, è arrivato a settecento, e prima della campana qualcuno potrebbe ancora aggiungere. Guardo il tabellone, e mi metto accanto al muro per non essere in mezzo: se qualcuno scrive all'ultimo secondo, voglio vedere quale mano e non chi la guarda.
+> 카밀라, 마지막으로 빠르게 한 바퀴. 7번 로트는 칠백까지 올라왔고 종 전에 누군가 더 쓸 수도 있어. 현황판을 보고 한가운데에 있지 않도록 벽 옆에 서 있을게, 누가 마지막 순간에 쓴다면 그 사람이 아니라 어느 손인지 보고 싶거든.
+CAMILLA: Occhio al sette: scheda ottantotto, la fiduciaria, ha appena aggiunto la sua riga. Ore diciannove e ventotto, ottocento euro, scritta a stampatello, non con la mano di prima: una penna nera, di quelle del tavolo, una mano piccola e veloce. E poi, la campana.
+> 7번 로트를 봐. 88번, 수탁 회사가 방금 자기 줄을 더했어. 열아홉 시 이십팔 분, 팔백 유로, 앞서와 다른 손으로 대문자 필기, 테이블에 있는 검은 펜, 작고 빠른 손. 그리고 종이 울려.
+LUCA: Ottocento, e l'ho visto: è un'assistente con la giacca del servizio, non un invitato; ha scritto e si è allontanata verso il tavolo della segreteria senza guardare nessuno. Non la seguo, e non faccio domande: «ore 19:28, scheda 88, ottocento, mano di una persona del servizio, direzione tavolo segreteria». Fine della frase.
+> 팔백, 그리고 내가 봤어. 초대 손님이 아니라 서비스 재킷을 입은 보조 직원이야, 쓰고 아무도 쳐다보지 않은 채 사무국 테이블 쪽으로 멀어졌어. 따라가지 않고 질문도 하지 않아. «19시 28분, 카드 88, 팔백, 서비스 직원의 손, 사무국 테이블 방향». 문장 끝.
+ADRIANA: E adesso, signori, la campana! Tre, due, uno: suona e chiude. Il lotto sette, dodici rose nere, va al signor Matteo Rinaldi, scheda duecentotrentadue, con un'offerta di novecento euro. Tutti abbiamo visto: il signor Rinaldi ha scritto la sua riga a diciannove e ventinove e cinquantotto, un secondo prima della campana, e la Fondazione lo ringrazia.
+> 이제 신사 숙녀 여러분, 종입니다! 셋, 둘, 하나, 울리고 닫힙니다. 7번 로트, 검은 장미 열두 그루는 마테오 리날디 씨, 카드 232번, 구백 유로 입찰로 낙찰됩니다. 모두 보셨듯 리날디 씨는 열아홉 시 이십구 분 오십팔 초, 종소리 일 초 전에 자기 줄을 썼고, 재단이 감사드립니다.
+MATTEO: Che emozione, che emozione: ho scritto il numero con la mano tremante, e se la Contessa mi permette, dedico la rosa nera a tutti i soci che hanno ancora una scheda inutilizzata. Ferrante, questa è per Lei: ho voluto la rosa perché so che Lei non l'ha voluta contro di me; io, le garantisco, non l'ho voluta contro di Lei.
+> 얼마나 감동적인지, 떨리는 손으로 숫자를 썼어요, 백작부인께서 허락하시면 이 검은 장미를 아직 카드를 쓰지 않은 모든 회원에게 바치겠어요. 페란테 씨, 이건 당신께 드리는 거예요, 제가 장미를 원한 건 당신이 저에게 맞서 원하지 않았다는 걸 알기 때문이에요, 장담하건대 저도 당신에게 맞서 원한 게 아니에요.
+LUCA: Grazie, Rinaldi, e le rispondo con la franchezza che Lei ha usato prima: mi sono fermato perché la rosa era sua, non perché fosse meno bella. La sua frase lunga ha vinto, e io, che lavoro con le frasi brevi, applaudo.
+> 고맙습니다, 리날디 씨, 앞서 쓰신 솔직함으로 답하겠습니다. 장미가 당신 것이었기 때문에 멈춘 것이지 덜 아름다워서가 아닙니다. 당신의 긴 문장이 이겼고, 짧은 문장으로 일하는 저는 박수를 칩니다.
+CONTESSA: Cari amici, grazie. Chi dona a un giardino non dona soltanto alle piante: dona a chi lo ha curato prima di noi e a chi lo curerà dopo. Per questo, a ogni vincitore, e a ogni altro che ha messo una riga, oggi, sul foglio, regalo un piccolo ramo di cipresso, e chiedo a ciascuno di tenerlo con sé fino alla prossima sera, come promessa che il giardino si ricorderà di noi.
+> 사랑하는 친구 여러분, 고맙습니다. 정원에 기부하는 사람은 식물에만 기부하는 것이 아니라, 우리 이전에 정원을 돌본 사람과 이후에 돌볼 사람에게도 기부하는 것입니다. 그래서 모든 낙찰자와 오늘 종이에 한 줄을 쓴 모든 분께 작은 사이프러스 가지 하나를 드리며, 다음 저녁까지 지니고 계시기를 청합니다, 정원이 우리를 기억하리라는 약속으로요.
+PELLEGATTA: I rametti sono nel cestino qui accanto: uno per ogni scheda, e uno anche per chi ha lasciato una busta nella cassetta, perché il cipresso non chiede il nome, come ha detto la signora Contessa. Prego, signor Ferrante, il suo: lo tenga nel taschino, così, e al prossimo incontro lo porti con lei, anche asciutto.
+> 가지는 옆 바구니에 있습니다, 카드마다 하나씩, 그리고 모금함에 봉투를 넣은 분께도 하나씩, 사이프러스는 이름을 묻지 않는다고 백작부인께서 말씀하셨으니까요. 페란테 씨, 이것이 당신 것입니다. 이렇게 가슴 주머니에 꽂고 다음 모임에 마른 채로도 가져오세요.
+CAMILLA: Questo è il momento che mi interessa più di ogni foglio: tutti con un ramo in mano, tutti in piedi, tutti guardano la Contessa. Un rametto di cipresso costa niente e vale tutto, perché chi lo tiene ha una cosa in comune con gli altri novantanove, e la prossima volta si riconosceranno anche da lontano.
+> 이 순간이 어떤 종이보다 나를 더 사로잡아. 모두 가지를 손에 들고, 모두 서서, 모두 백작부인을 보고 있어. 사이프러스 가지는 값이 없지만 모든 값을 가져, 가진 사람은 나머지 아흔아홉 명과 공통점이 생기고 다음에는 멀리서도 서로를 알아볼 테니까.
+CONTESSA: Un brindisi, allora, e lo faccio con il piccolo bicchiere che tengo in mano, perché il vino, stasera, è per i giardini e non per le giacche. «Al Giardino, che ci aspetta, e a chi ci aspetta nel Giardino.» Ferrante, lo dica con noi, a mezza voce: è una frase che si impara meglio con la bocca.
+> 그럼 건배를 하죠, 손에 든 작은 잔으로요, 오늘 저녁 포도주는 재킷이 아니라 정원을 위한 것이니까요. «우리를 기다리는 정원을 위해, 정원에서 우리를 기다리는 이를 위해.» 페란테, 당신도 작은 목소리로 같이 말하세요, 입으로 해야 더 잘 익히는 문장이에요.
+LUCA: Al Giardino, Contessa, e a chi lo cura in silenzio. Lo dico a mezza voce, perché ho capito che stasera in questa sala le parole forti sono quelle dei ringraziamenti, e quelle sommesse sono quelle che restano.
+> 정원을 위해, 백작부인, 그리고 말없이 정원을 돌보는 이를 위해. 작은 목소리로 말합니다, 오늘 저녁 이 홀에서는 큰 말은 감사의 말이고 오래 남는 말은 낮은 말이라는 걸 알았으니까요.
+
+# SCENE 10 — L'INDIRIZZO FAMILIARE
+NANDO: Salite, salite, che fuori fa un freddo che mi mette i santi in disordine! Ho la coperta sul sedile dietro, la termos con il tè al limone, e due panini al lampredotto che la signora Vanna mi ha fatto passare con una scusa dalla porta della cucina. Camilla, ho tenuto il cornetto rosso sul volante tutto il tempo: se stasera il mondo ha retto, è merito suo.
+> 타세요, 타세요, 밖이 너무 추워서 성인들이 어수선해질 지경이에요! 뒷좌석에 담요가 있고 보온병에 레몬차가 있고, 반나 사장님이 핑계를 대고 주방 문으로 건네 준 람프레도토 샌드위치도 둘 있어요. 카밀라, 저는 내내 핸들에 빨간 뿔 부적을 두었어요, 오늘 저녁 세상이 버텼다면 그 덕분이에요.
+LUCA: Nando, il mondo ha retto, e il lampredotto è la medaglia che ti meriti. Prima di partire, un minuto: Camilla, leggimi il quaderno a voce, e scriviamo i fatti prima che il sonno li trasformi in racconti. Dario è in linea, e anche Vittoria ha detto che aspetta alle dieci.
+> 난도, 세상은 버텼고 람프레도토는 네가 받을 만한 훈장이야. 출발 전에 일 분만, 카밀라, 수첩을 소리 내어 읽어 줘, 졸음이 사실을 이야기로 바꾸기 전에 사실을 적자. 다리오가 연결돼 있고 비토리아도 열 시에 기다린다고 했어.
+CAMILLA: Primo: i lotti nove, diciotto e ventisei, con perizia S-0431/A, S-0431/B e S-0432/A, valori tra quattromilacento e quattromilanovecento; «pattern simile, da confrontare». Secondo: lotto sette, rose nere, la fiduciaria con la scheda ottantotto, quattrocento alle sedici e quindici e ottocento alle diciannove e ventotto con una mano diversa. Terzo: dieci righe tra quattrocentottanta e quattrocentonovantacinque. Quarto: le offerte in natura, otto fogli, valore non indicato.
+> 첫째, 9번, 18번, 26번 로트, 감정 S-0431/A, S-0431/B, S-0432/A, 가치 사천백에서 사천구백, «유사 패턴, 대조 필요». 둘째, 7번 로트 검은 장미, 수탁 회사 카드 88번, 열여섯 시 십오 분에 사백, 열아홉 시 이십팔 분에 다른 손으로 팔백. 셋째, 사백팔십에서 사백구십오 사이 열 줄. 넷째, 현물 입찰 종이 여덟 장, 가치 미기재.
+LUCA: Quinto: Rinaldi ha vinto il sette a novecento, scrivendo a un secondo dalla campana, e prima, davanti a me, ha detto che si paga per essere visti. Sesto: il rametto di cipresso, uno per scheda, e uno per chi ha lasciato una busta. Settimo: nessuna foto, nessun registro, nessuna domanda a Pellegatta. Questa è la mia pagina, firmata e senza aggettivi.
+> 다섯째, 리날디가 7번을 구백에 낙찰, 종 일 초 전에 쓴 것이고, 그 전에 내 앞에서 눈에 띄려고 돈을 낸다고 말했어. 여섯째, 사이프러스 가지, 카드마다 하나, 봉투를 넣은 사람에게도 하나. 일곱째, 사진 없음, 장부 없음, 펠레가타에게 질문 없음. 이것이 서명되고 형용사 없는 내 페이지야.
+DARIO: Vi sento, vi sento, e posso dirvi che la mia tabella è già una torta con tre strati. Ma devo anche darvi una notizia dal registro pubblico, e non è una notizia da aperitivo: ho cercato la Fondazione Giardini d'Arno nelle visure aperte a tutti, e il suo bilancio è presente, con la firma di un revisore di Firenze e un conto presso una banca di Arezzo, tutto in regola e pubblicato.
+> 들려요, 들려요, 제 표는 벌써 세 층짜리 케이크가 됐다고 말씀드릴 수 있어요. 그런데 공개 등기 소식도 있고 아페리티보용 소식은 아니에요. 누구에게나 열린 열람 자료에서 «Fondazione Giardini d'Arno»를 찾았는데 결산서가 있고, 피렌체 감사인의 서명과 아레초 은행 계좌가 있고, 전부 규정에 맞게 공시돼 있어요.
+VITTORIA: Dario, vai al punto, che è tardi e Luca ha ancora una strada davanti: una frase per la fondazione, una frase per la riga che non quadra. Non voglio sentire la parola «ma» in apertura.
+> 다리오, 요점으로 가요, 늦었고 루카 앞에 아직 길이 남아 있어요. 재단에 한 문장, 맞지 않는 줄에 한 문장. 시작에 «하지만»이라는 단어는 듣고 싶지 않아요.
+DARIO: Va bene, direttrice, con la frase giusta: la fondazione è vera, il suo scopo è dichiarato, e le entrate degli ultimi tre anni sono ordinarie. Poi la riga che non quadra: l'indirizzo della sede legale. Nel registro e sulla parte stampata di tutte le schede di stasera c'è scritto «via dei Lecci Neri 9, Roma», e il conto per i bonifici è intestato presso «segreteria e tesoreria, via dei Lecci Neri 9, interno 3».
+> 알겠습니다, 국장님, 맞는 문장으로요. 재단은 실재하고 목적은 공시되어 있고 최근 삼 년의 수입은 평범해요. 그다음 맞지 않는 줄은 법적 소재지 주소예요. 등기부와 오늘 저녁 모든 카드의 인쇄된 면에는 «로마 리체 네리 거리 9번지»라고 적혀 있고, 이체용 계좌는 «사무국·출납, 리체 네리 거리 9번지 3호»에 두고 있어요.
+LUCA: Via dei Lecci Neri, a Roma, civico nove: Dario, ripetilo piano. Una fondazione fiorentina, un palazzo fiorentino, una Contessa di Poggiodoro, e una tesoreria a Roma. Non è un reato avere una segreteria in un'altra città, ma è la prima volta, in questa stagione, che il nome di una strada romana entra in una serata toscana.
+> 로마 리체 네리 거리 9번지, 다리오, 천천히 다시 말해 줘. 피렌체의 재단, 피렌체의 궁전, 포조도로의 백작부인, 그리고 로마의 출납 사무국. 다른 도시에 사무국을 두는 것은 범죄가 아니지만, 이번 시즌에서 로마의 거리 이름이 토스카나의 저녁에 들어온 건 처음이야.
+CAMILLA: E io ho un'altra memoria: la busta di luglio, quella con il timbro di Roma, portava come mittente un indirizzo dell'Aventino che non siamo riusciti a trovare negli elenchi, e Dario l'aveva fotografato con la luce radente. Il nome della strada non lo ricordo, ma ricordo la forma: «via dei L.» e un civico a una cifra.
+> 그리고 내게 다른 기억이 있어. 7월의 로마 소인이 찍힌 봉투에는 발신지로 아벤티노의 주소가 적혀 있었는데 우리는 목록에서 찾지 못했고, 다리오가 사광 조명으로 찍어 두었어. 거리 이름은 기억나지 않지만 모양은 기억나, «via dei L.»와 한 자리 번지.
+VITTORIA: Dario, apri subito la fotografia della busta di luglio, quella con il mittente, e confrontala con il registro della fondazione. Quando avrai due immagini davanti, voglio una sola riga: «stessa strada, stesso civico, oppure no». E tutto, in modo ordinato, senza una parola in più fino a lunedì.
+> 다리오, 지금 발신지가 보이는 7월 봉투 사진을 열어서 재단 등기와 대조하세요. 두 이미지가 앞에 놓이면 한 줄만 원해요. «같은 거리, 같은 번지, 또는 아님.» 그리고 모든 걸 정리된 방식으로, 월요일까지 한 마디도 더 하지 마세요.
+DARIO: Sto aprendo, direttrice, sto aprendo: ecco la busta di luglio, il timbro di Roma, la riga del mittente che si legge appena. Leggo: «via dei Lecci Neri» e un numero che sembra un nove, e dopo la virgola un «int. 3». Giuro che mi sono messo la mano sulla bocca per non gridare, perché a me, quando due cose combaciano, viene sempre fame.
+> 열고 있어요, 국장님, 열고 있어요. 7월 봉투, 로마 소인, 간신히 읽히는 발신지 줄. 읽을게요, «via dei Lecci Neri»와 구처럼 보이는 숫자, 쉼표 뒤에 «int. 3». 소리 지르지 않으려고 입을 손으로 막았어요, 두 가지가 맞아떨어지면 늘 배가 고파지거든요.
+LUCA: Fermiamoci un secondo, e dico la cosa in modo semplice: due carte, due mani, due occasioni diverse portano lo stesso indirizzo di Roma. Non so ancora chi abita lì, chi paga l'affitto, chi tiene la chiave o chi apre la posta, e non so se il numero sia un nome o soltanto una porta. Vittoria, quel che so è che la causa di stasera, i giardini veri, e la lettera di luglio, il posto già preparato, hanno una sola porta d'ingresso.
+> 잠깐 멈추고 간단히 말할게. 서로 다른 두 기회의 두 종이, 두 손이 같은 로마 주소를 갖고 있어. 거기 누가 사는지, 누가 임대료를 내는지, 누가 열쇠를 갖고 누가 우편을 여는지, 그 번호가 이름인지 문일 뿐인지 아직 몰라. 비토리아, 내가 아는 건 오늘 저녁의 대의, 진짜 정원, 그리고 7월의 편지, 이미 준비된 자리가 입구 문 하나를 공유한다는 거야.
+VITTORIA: Una porta, Luca, non una chiave: scrivi così. La porta può essere un indirizzo condiviso, un ufficio di rappresentanza, uno studio di commercialisti, e solo un decreto del procuratore Carrera potrà dirci chi sta dietro. Lunedì mattina, ore nove, l'avvocato Graziani porta la richiesta formale, con due fotografie, un registro, e nessuna ipotesi di nomi.
+> 열쇠가 아니라 문이야, 루카, 그렇게 써. 문은 공동 주소일 수도, 대표 사무실일 수도, 회계사 사무실일 수도 있고, 그 뒤에 누가 있는지는 카레라 검사의 결정문만 말해 줄 수 있어요. 월요일 오전 아홉 시에 그라치아니 박사가 사진 두 장, 등기부 하나, 이름에 대한 가설 없이 공식 요청서를 들고 가요.
+GRAZIANI: Confermo, direttrice: lunedì alle nove sarò in procura con il fascicolo, e la richiesta sarà strettamente formale. Dottor Benedetti, per stanotte Le chiedo soltanto di tornare a casa in sicurezza, di tenere il ramo di cipresso dove l'ha messo, e di non cercare, di non telefonare e di non passare da quella strada a Roma, neppure per curiosità di cittadino.
+> 확인합니다, 국장님, 월요일 아홉 시에 서류철을 들고 검찰청에 있을 것이고 요청은 철저히 공식적일 것입니다. 베네데티 박사님, 오늘 밤은 안전하게 귀가하시고, 사이프러스 가지는 꽂아 둔 곳에 그대로 두시고, 찾지도, 전화하지도, 로마의 그 거리를 시민의 호기심으로라도 지나가지도 마십시오.
+LUCA: Avvocato, la strada è nel mio elenco di cose da non toccare, tra il registro di Pellegatta e le tasche degli ospiti. Nando, partiamo: prendimi un lampredotto, e Camilla, dammi la mano, che sei più fredda di una statua dell'Ammannati. Vittoria, un'ultima cosa: la settimana prossima, sabato ventuno, il Giardino riapre, e voglio andarci con una testa leggera.
+> 변호사님, 그 거리는 펠레가타의 장부와 손님들의 주머니 사이, 건드리면 안 되는 것의 목록에 있습니다. 난도, 출발하자, 람프레도토 하나 줘, 카밀라, 손을 줘, 너는 암만나티의 조각상보다 차가워. 비토리아, 마지막으로 하나, 다음 주 토요일 21일에 정원이 다시 열리고, 가벼운 머리로 가고 싶습니다.
+VITTORIA: La testa leggera, Luca, si ottiene con una cena e con il sonno, non con le frasi eleganti: stasera mangia il panino, domani dormi fino alle nove, domenica lascia il telefono acceso per Todi. E scrivi a tua madre il messaggio della «P», prima che lo domandi a me.
+> 가벼운 머리는 우아한 문장이 아니라 저녁 식사와 잠으로 얻어, 오늘 밤은 샌드위치를 먹고, 내일은 아홉 시까지 자고, 일요일에는 토디를 위해 전화를 켜 둬. 그리고 어머니께 «P» 문자를 보내, 어머니가 내게 묻기 전에.
+LUCA: Lo scrivo adesso, direttrice, nel finestrino: «P. Asta finita, rose perse, giardino vivo. Torno stanotte». E aggiungo una frase che non ho il coraggio di dire in voce: stasera tutti i fogli erano veri, tutte le cifre erano vere, e la strada di Roma, sulla busta di luglio, era vera anche lei. È questa la cosa che mi fa freddo, più della sera di novembre.
+> 지금 차창에서 쓸게요, 국장님. «P. 경매 끝, 장미는 놓쳤고 정원은 살아 있어요. 오늘 밤 돌아가요.» 그리고 소리 내어 말할 용기가 없는 문장 하나를 더합니다. 오늘 저녁 모든 종이가 진짜였고 모든 금액이 진짜였고, 7월 봉투의 로마 거리도 진짜였습니다. 십일월 저녁보다 저를 더 춥게 하는 건 그거예요.
+CAMILLA: Luca, i fogli veri sono i più difficili da leggere: i falsi si tradiscono da soli. Domani, con la luce di Roma, ricostruiamo le tre schede nove, diciotto e ventisei con il mio microscopio, e scopriamo se il «pattern simile» sia soltanto una somiglianza o un altro punto sulla stessa mappa. Per stanotte, un'unica cosa: guarda il cipresso nel taschino.
+> 루카, 진짜 종이들이 읽기 가장 어려워, 가짜는 스스로 정체를 드러내니까. 내일 로마의 빛 아래서 내 현미경으로 9번, 18번, 26번 세 장을 복원해서 «유사 패턴»이 단순한 닮음인지 같은 지도 위의 또 다른 점인지 알아보자. 오늘 밤은 한 가지만, 가슴 주머니의 사이프러스를 봐.
+NANDO: Io lo guardo, e non dico niente: il cipresso nel taschino mi sembra una piccola lanterna verde, e le lanterne non mi piacciono. Però il lampredotto sì, e la strada di notte è mia: allacciate le cinture, che si parte, e se qualcuno parla di Roma prima di Firenze Sud, lo faccio scendere.
+> 저는 보고도 아무 말 안 할래요, 가슴 주머니의 사이프러스가 작은 초록 등불처럼 보이는데 등불은 마음에 안 들거든요. 하지만 람프레도토는 마음에 들고 밤길은 제 거예요, 안전벨트 매세요, 출발하고, 피렌체 남쪽 전에 누가 로마 얘기를 꺼내면 내리게 할 거예요.
+
+# EXPRESSIONS
+asta silenziosa | 침묵 경매 | 입찰 카드에 쓰고 종이 울리면 마감되는 방식
+scheda d'offerta | 입찰 카드 | 번호와 금액을 적는 종이
+rilanciare | (입찰가를) 올리다 | 남의 금액 위에 더 높게 쓰는 것
+stima / prezzo di partenza | 추정가 / 시작가 | 로트 종이의 첫 두 숫자
+aggiudicare / aggiudicato a | 낙찰하다 / ~에게 낙찰되다 | 경매인의 선언
+offerta in natura | 현물 입찰 | 노동·시간·식사 등 금액이 적히지 않는 약속
+valore non indicato | 가치 미기재 | 현물 입찰을 기록할 때의 안전한 문장
+per conto di terzi | 제3자를 대리하여 | 수탁 회사 입찰의 표시
+sotto la soglia dei cinquecento euro | 오백 유로 문턱 아래 | 이름을 적지 않아도 되는 경계
+pattern simile, da confrontare | 유사 패턴, 대조 필요 | «같은 손»이라고 단정하지 않는 표현
+fatto visto / ipotesi | 본 사실 / 가설 | 기록할 때 쓰는 구분
+la causa è vera | 대의는 진짜다 | 대의가 진짜여도 곁의 흐름은 따로 읽는다는 뜻
+si paga per essere visti | 눈에 띄려고 돈을 낸다 | 입찰의 연극적 기능
+una frase più lunga | 더 긴 문장(더 큰 금액) | 마테오의 비유: 입찰은 문장이다
+l'occhio indica, il registro conferma | 눈은 가리키고 장부가 확인한다 | 5부에서 온 규칙
+una porta, non una chiave | 열쇠가 아니라 문 | 공유 주소가 곧 소유자를 뜻하지는 않는다
+Al Giardino, che ci aspetta | 우리를 기다리는 정원을 위해 | 백작부인의 건배 문구
+un ramo di cipresso | 사이프러스 가지 | 결속을 위한 작은 선물
+sede legale / tesoreria | 법적 소재지 / 출납 | 재단 서류 용어
+Sono dodici euro e quaranta | 12유로 40센트예요 | 키오스크에서 값 묻고 답하기
+Mi dia un secondo cornetto | 코르네토 하나 더 주세요 | 일상 주문
