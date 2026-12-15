@@ -1,0 +1,346 @@
+# META
+part: 3
+ep: 10
+title_it: Il Caspio
+title_ko: 카스피
+subtitle: 물류·선박 추적 — AIS 기초(MMSI·IMO·목적지 칸), 입항 일정, 선하증권, 용선 사슬, 기국과 소유 층위, 껍데기 선사, 파이프라인 신청량 대 실제 유량, 신고와 관찰 비교, 위성 없는 인내(항구 산책·도선사·대리점), 물류 지도 그리기
+level: A2 일상 + B1 서사 + B2 전문(해운 물류·용선 계약·수수료 구조)
+setting: 바쿠 남쪽 항구 옛 부두 → 은퇴 도선사 파리드와 차 → 유조선의 일생 → 항구 식당 점심 → 방파제에서 테레사와 전화 → 입항 게시판과 신청량 대 실제 유량 → 용선 사슬 추적 → 저녁 바자르의 단 과자 → 호텔 옥상 물류 지도 → 14일과 15일의 날짜
+technique: 물류·선박 추적 — 공개 자료만으로 배의 일생을 읽는다. AIS는 배의 목소리이지 진실이 아니므로 IMO 번호로 선체를 확인하고, 입항 일정과 도선 기록, 선하증권의 칸들을 맞춰 보며, 기국·등록 선주·관리사·용선자·수하인이라는 층위를 하나씩 벗긴다. 신고된 물량과 눈으로 본 것을 비교하고, 위성 사진 없이 항구를 걷고 도선사와 대리점의 이야기를 들으며, 마지막에는 종이 한 장에 물류 지도를 그린다.
+note: 루카와 카밀라는 바쿠 남쪽 항구의 관광객이 되어 은퇴한 도선사 파리드에게서 유조선이 항구에 들어와 짐을 싣고 떠나는 과정을 배우고, 로마의 다리오와 마리아는 공개 자료로 용선 사슬을 따라 몰타 껍데기 선사까지 추적한다. 물류 추적의 핵심은 배의 이름이 아니라 선체 번호와 날짜, 신고된 양과 실제로 본 양의 차이이며, 위성 없이도 인내와 대화로 충분히 지도를 그릴 수 있다는 것이다. 이 이야기는 전부 허구이며 등장하는 항구·선박·회사·인물은 실제와 무관하고, 바쿠의 항구 문화는 존중하는 마음으로 그렸다. 표현 초점: 순서를 묻는 질문(Chi paga, chi noleggia, chi possiede?), 신고와 관찰의 비교(Dichiarato contro osservato), 확인 전의 신중한 표현(Mi riservo di verificare, potrebbe essere una coincidenza).
+next: 3부 11화 «La clausola»: 로마로 돌아온 팀은 팔라초의 긴 테이블 위에 계약서 9조의 가격 공식을 펼친다. 하한 22, 상한 48, 여섯 달 지연된 지수 사이에서 «누가 언제 이기도록 설계됐는가»를 다리오가 숫자와 파스타 면발로 풀어내고, 마리아는 유조선의 도착일을 공식의 달력 위에 겹쳐 놓는다. 루카는 한 줄의 단어가 한 해의 이익을 옮긴다는 사실에 오래 말이 없다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번에는 바쿠를 구경하는 관광객
+CAMILLA | 카밀라 데 안젤리스 — 44세, 복원·감정 전문가, 관광객 사진가 역할
+FARID | 파리드 — 70세, 바쿠 항구의 은퇴한 도선사, 차를 사랑하고 제노바 선원들에게 이탈리아어를 배웠다
+NARGIZ | 나르기즈 — 항구 식당 «쉬는 갈매기»의 주인, 파리드의 오랜 이웃
+DARIO | 다리오 피오레 — 로마의 분석관, 음식 비유 중독
+MARIA | 마리아 보르그 — 팔라초 분석가, 몰타 공증인 사무소 출신
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 전화로 합류
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디의 집에서 전화
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 극장 프롬프터
+HASAN | 하산 — 저녁 바자르의 과자 상인, 손님마다 한 개씩 맛보게 한다
+
+# SCENE 1 — ARRIVO AL PORTO SUD
+CAMILLA: Eccoci al porto a sud, Luca, e devo ammettere che il Caspio, visto da qui, sembra un mare che si è dimenticato di esserlo. È il lago più grande del mondo, ma oggi ha il colore di un cappotto bagnato, il vento ti entra nel colletto e le gru arrugginite sembrano giraffe che aspettano l'autobus.
+> 남쪽 항구에 왔네요, 루카. 솔직히 여기서 본 카스피는 자기가 바다라는 걸 잊어버린 바다 같아요. 세상에서 가장 큰 호수인데 오늘은 젖은 외투 색이고 바람이 옷깃으로 들어오고, 녹슨 크레인은 버스를 기다리는 기린 같아요.
+LUCA: Io sento soprattutto il gasolio, il sale e un odore di pane fritto che viene da qualche parte dietro i container, e questo mi consola, perché un porto che profuma di colazione è un porto dove qualcuno lavora con calma. Ricordati la parte che ci ha dato Vittoria: siamo due turisti italiani, tu fai le foto e io porto le borse.
+> 저는 무엇보다 경유와 소금, 그리고 컨테이너 뒤 어딘가에서 오는 튀긴 빵 냄새가 느껴져요. 아침 냄새가 나는 항구는 누군가 차분히 일하는 항구라서 위로가 돼요. 비토리아가 준 역할을 기억해요. 우리는 이탈리아 관광객 둘이고 당신은 사진을 찍고 저는 가방을 들어요.
+DARIO: Buongiorno, voi due, qui è Roma, sono le sette del mattino e io ho già mangiato un cornetto vuoto, quindi capite il mio stato d'animo. Vi sento benissimo nelle cuffie da podcast, e vi ricordo la regola di oggi: niente trucchi, niente satelliti, niente droni, solo gambe, orecchie e una buona quantità di tè.
+> 안녕하세요 두 분, 여기는 로마고 아침 7시인데 저는 벌써 속이 빈 크루아상을 먹었으니 제 심정을 아시겠죠. 팟캐스트 이어폰으로 아주 잘 들려요. 오늘의 규칙을 상기시킬게요. 속임수도 위성도 드론도 없이 다리와 귀, 그리고 넉넉한 차뿐입니다.
+LUCA: Una cosa non mi è chiara, Dario: con un satellite vedremmo tutto il porto in un colpo solo, e invece Vittoria ci manda a guardare i moli con un taccuino. Non è un modo molto elegante di perdere tempo?
+> 한 가지가 분명치 않아, 다리오. 위성이면 항구 전체가 한눈에 보일 텐데 비토리아는 수첩 하나 들려서 부두를 보라고 보내잖아. 시간을 낭비하는 꽤 우아하지 않은 방법 아냐?
+DARIO: Eleganza a parte, un'immagine dall'alto ti dice dove sta una nave, ma non ti dice chi la aspetta, chi paga la sosta e perché è arrivata proprio martedì. È come il tuo tiramisù, Luca: dall'alto vedi il cacao, ma per sapere chi ha messo il mascarpone devi entrare in cucina e parlare con la nonna.
+> 우아함은 접어 두고, 위에서 찍은 사진은 배가 어디 있는지는 알려 주지만 누가 기다리는지, 누가 정박료를 내는지, 왜 하필 화요일에 왔는지는 알려 주지 않아요. 네 티라미수와 같아, 루카. 위에서는 코코아만 보이고 마스카르포네를 누가 넣었는지는 부엌에 들어가 할머니와 얘기해야 알지.
+CAMILLA: Da restauratrice posso confermare: la foto zenitale di un quadro mostra la composizione, ma la mano dell'artista la vedi solo con la luce radente e a trenta centimetri dalla tela. Qui la luce radente è il vento, e la tela è la banchina.
+> 복원가로서 확인해 드릴 수 있어요. 그림을 위에서 찍은 사진은 구도를 보여 주지만 화가의 손은 빗겨 드는 빛과 캔버스 30센티 앞에서만 보여요. 여기서는 바람이 빗겨 드는 빛이고 부두가 캔버스네요.
+DARIO: Brava, e allora vi do le tre domande del porto da tenere in tasca: che nave è, per conto di chi si muove e quando torna. Ogni risposta apre una porta, e se tornate con una sola porta aperta a me basta, ma se ne aprite tre vi offro una pizza a Roma.
+> 좋아요. 그럼 항구의 세 가지 질문을 주머니에 넣고 다니세요. 어떤 배인지, 누구를 위해 움직이는지, 언제 돌아오는지요. 답마다 문이 하나씩 열리는데 한 개만 열어도 저는 만족하고, 세 개를 열면 로마에서 피자를 쏠게요.
+LUCA: Quella di ieri sera mi sembrava un'altra porta, ma aperta a metà: Altan ha detto «la nave del sud» come se parlasse di un parente che arriva sempre in ritardo. Se Vittoria ha ragione, il parente si ferma qui, a pochi metri da dove stiamo passeggiando.
+> 어제 저녁 것은 반쯤 열린 다른 문 같았어. 알탄이 «남쪽의 배»라고 말했는데 항상 늦게 오는 친척 얘기처럼 했거든. 비토리아 말이 맞다면 그 친척은 지금 우리가 산책하는 곳에서 몇 미터 떨어진 여기 정박하는 거야.
+CAMILLA: Guarda là in fondo, sull'ultimo molo di legno: un signore con una sciarpa grigia, un termos, due bicchierini a forma di pera e un binocolo appeso al collo. Ogni tanto scrive qualcosa su un quaderno nero, e chi scrive su un quaderno in un porto è un poeta oppure un pilota.
+> 저기 끝, 마지막 나무 부두를 봐요. 회색 목도리에 보온병, 배 모양 작은 잔 두 개, 목에 쌍안경을 건 신사가 있어요. 가끔 검은 수첩에 뭔가 쓰는데 항구에서 수첩에 쓰는 사람은 시인이거나 도선사예요.
+DARIO: Un quaderno vale dieci terminali, perché i computer sono veloci ma i quaderni si ricordano le facce. Tenete il tè in mano, sorridete e non tirate fuori niente che somigli a un distintivo, a un microfono o a una domanda troppo precisa.
+> 수첩 하나가 터미널 열 개의 가치가 있어요. 컴퓨터는 빠르지만 수첩은 얼굴을 기억하니까요. 차를 손에 들고 웃으시고, 배지나 마이크나 너무 정확한 질문처럼 보이는 건 꺼내지 마세요.
+LUCA: Ho solo una macchina fotografica da turista e una sciarpa che mi ha prestato Tina, quindi la mia identità più pericolosa è quella di uomo con il naso rosso. Ricordiamoci anche i cartelli: niente foto al molo con la bandiera, la guardia ci guarda già da un quarto d'ora.
+> 제게 있는 건 관광객용 카메라와 티나가 빌려준 목도리뿐이니 가장 위험한 신분은 코가 빨간 남자예요. 표지판도 기억해 둬요. 깃발이 있는 부두는 촬영 금지고, 경비는 벌써 십오 분째 우릴 보고 있어요.
+CAMILLA: Allora vado io per prima, perché le signore che chiedono dove si compra un buon tè fanno meno paura degli uomini silenziosi con il taccuino. Tu resta due passi dietro e guarda il mare come se stessi pensando a un poema.
+> 그럼 제가 먼저 갈게요. 좋은 차를 어디서 사냐고 묻는 여자는 수첩을 든 말 없는 남자들보다 덜 무서우니까요. 당신은 두 걸음 뒤에서 시라도 생각하는 듯 바다를 보고 있어요.
+LUCA: Sono già un poeta, il problema è che il mio poema non rima con «Caspian Link». Andiamo, e se mi vedi toccare l'orecchio sinistro, significa che ho sentito troppo vento e voglio un tè caldo, non una fuga.
+> 저는 이미 시인이에요. 문제는 제 시가 «카스피언 링크»와 운이 안 맞는다는 것뿐이죠. 가요. 제가 왼쪽 귀를 만지면 바람을 너무 맞아서 따뜻한 차가 필요하다는 뜻이지 도망이 아니에요.
+DARIO: Segnato, orecchio uguale tè, e per qualsiasi emergenza il nostro codice resta «il pane è fresco». Buona passeggiata, e per favore, non cadete in acqua: il Caspio non è salato come il Mediterraneo, ma gli assicuratori non fanno differenza.
+> 적었어요. 귀는 차와 같고, 비상시 코드는 여전히 «빵이 신선하다»예요. 즐거운 산책 되세요. 그리고 제발 물에는 빠지지 마세요. 카스피는 지중해만큼 짜지 않지만 보험사는 차이를 두지 않아요.
+
+# SCENE 2 — IL TÈ DI FARID
+CAMILLA: Buongiorno, scusi il disturbo: siamo italiani e cerchiamo un posto dove ci diano un tè come quello che state bevendo, perché il nostro albergo lo serve in bustina e sinceramente ci sentiamo offesi nell'anima.
+> 안녕하세요, 방해해서 죄송해요. 저희는 이탈리아 사람인데 지금 드시는 것 같은 차를 어디서 파는지 찾고 있어요. 호텔은 티백으로 주는데 솔직히 마음이 상했거든요.
+FARID: Italiani! Lo capivo dalle scarpe e dalla faccia di chi ha fatto una brutta colazione, e vi rispondo in italiano perché ho navigato dieci anni con equipaggi di Genova e ho imparato la lingua più dai marinai che dai libri. Sedetevi sulla panchina, che il tè qui non si vende ai passanti, si regala ai curiosi.
+> 이탈리아 분들이군요! 신발과 나쁜 아침 식사를 한 사람 얼굴에서 알았지요. 제노바 선원들과 십 년을 항해해서 책보다 선원들에게서 이탈리아어를 배웠기에 이탈리아어로 답합니다. 벤치에 앉으세요. 여기서 차는 지나가는 사람에게 파는 게 아니라 호기심 있는 사람에게 선물하는 겁니다.
+LUCA: Lei è molto gentile, e il suo italiano è migliore di quello di certi miei colleghi di Roma. Mi chiamo Luca e questa è Camilla, e confesso che da tre minuti guardiamo il suo binocolo con una invidia che non è del tutto turistica.
+> 정말 친절하시네요. 로마의 제 동료 몇 명보다 이탈리아어가 더 좋으세요. 저는 루카고 이쪽은 카밀라입니다. 솔직히 삼 분 전부터 쌍안경을 순수한 관광객의 것만은 아닌 부러움으로 보고 있었어요.
+FARID: Farid, per servirla, e il binocolo è un regalo di un capitano di Savona del millenovecentottantanove, una vecchia cosa russa con una lente che vede meglio dell'altra come certi miei parenti. Sono stato pilota di porto per trentotto anni, e adesso mi pagano in tè e in biscotti per sedermi qui e dire che il mare non è più quello di una volta.
+> 파리드입니다, 잘 부탁드려요. 쌍안경은 1989년 사보나 선장이 준 선물인데 한쪽 렌즈가 다른 쪽보다 더 잘 보이는 낡은 러시아 물건이라 제 친척 몇몇과 닮았지요. 저는 삼십팔 년간 항구 도선사였고 지금은 여기 앉아 바다가 옛날 같지 않다고 말해 주는 대가로 차와 과자를 받습니다.
+CAMILLA: Un pilota! Allora lei è una persona che sale su una nave con una scala di corda in mezzo alle onde, e io mi sento vicinissima a lei, perché nel mio lavoro salgo su ponteggi di legno con una spatola in mano e una tremenda paura dell'altezza.
+> 도선사라니요! 그럼 파도 속에서 줄사다리로 배에 오르는 분이시군요. 저는 나무 비계에 주걱을 들고 올라가면서 높이를 엄청 무서워하는 일을 하니까 아주 가깝게 느껴져요.
+FARID: La scala di corda è la parte più onesta del mestiere, signora, perché lì nessuno ti racconta bugie: o i pioli sono sani o non lo sono. Il resto, i documenti, le firme, i nomi sulle fiancate, è tutta carta, e la carta, nei porti, a volte è molto creativa.
+> 줄사다리는 이 직업에서 가장 정직한 부분이에요, 부인. 거기선 아무도 거짓말을 안 하죠. 가로대가 튼튼하거나 아니거나니까요. 나머지, 그러니까 서류와 서명과 뱃전의 이름은 전부 종이고, 항구에서 종이는 가끔 아주 창의적입니다.
+LUCA: Proprio di questo vorremmo imparare qualcosa, se non la disturbiamo troppo: io sono un impiegato che scrive di logistica per un giornale culturale e voglio capire come vive una grande nave, dal momento in cui entra nella baia a quando se ne va con il suo carico. Ci racconterebbe come funziona, in pratica?
+> 바로 그걸 조금 배우고 싶어요, 너무 폐가 안 된다면요. 저는 문화 잡지에 물류 글을 쓰는 직장인인데 큰 배가 만에 들어올 때부터 짐을 싣고 떠날 때까지 어떻게 사는지 알고 싶어요. 실제로 어떻게 돌아가는지 말씀해 주시겠어요?
+FARID: Con piacere, ma prima il tè, perché le storie di mare vanno bevute calde. Questo è un tè nero con lo zucchero a parte: si mette il cubetto fra i denti oppure si guarda e basta, come faccio io dopo il medico, e la marmellata di ciliegie è per quando la storia diventa lunga.
+> 기꺼이요, 하지만 먼저 차를 드세요. 바다 이야기는 따뜻할 때 마셔야 하니까요. 이건 설탕이 따로 나오는 홍차예요. 각설탕을 이 사이에 물거나, 저처럼 병원 다녀온 뒤엔 그냥 바라만 보시고, 체리잼은 이야기가 길어질 때 먹는 겁니다.
+CAMILLA: Il bicchiere a pera è bellissimo, e il tè ha un profumo di bergamotto e di legno bagnato che mi ricorda un laboratorio dopo la pioggia. Mi dica, signor Farid, come si chiama quella nave grigia all'ancora, con la prua alta e il fumo bianco in poppa?
+> 배 모양 잔이 정말 예쁘고 차에서 베르가못과 젖은 나무 향이 나서 비 온 뒤의 실험실이 떠올라요. 파리드 씨, 닻을 내린 저 회색 배, 뱃머리가 높고 선미에서 하얀 연기가 나는 배는 이름이 뭐예요?
+FARID: Quella è una piccola cisterna per i prodotti raffinati, sta aspettando un posto da tre giorni e il suo comandante, che conosco, ha cominciato a fare il cruciverba al contrario per la noia. Ma non guardi solo il nome sulla fiancata, signora: il nome è un vestito, e un vestito si cambia in una notte con un secchio di vernice.
+> 저건 정제 제품용 소형 유조선인데 세 일째 자리를 기다리고 있고, 제가 아는 선장은 지루해서 십자말풀이를 거꾸로 풀기 시작했어요. 하지만 뱃전의 이름만 보지 마세요, 부인. 이름은 옷이라서 페인트 한 통이면 하룻밤에 갈아입습니다.
+LUCA: Quindi un nome non basta per riconoscere una nave, e questo mi ricorda i quadri falsi che cambiano cornice. Che cosa resta uguale, allora, quando il vestito cambia?
+> 그러니까 이름만으로는 배를 알아볼 수 없군요. 액자를 바꾸는 위작이 생각나네요. 옷이 바뀌어도 변하지 않는 건 무엇인가요?
+FARID: Il numero, signor Luca, il numero dell'Organizzazione Marittima Internazionale, sette cifre incise nello scafo, come il codice fiscale di un cristiano: lo si saldava dentro, su una paratia, e se la nave cambia nome, bandiera o padrone, il numero la segue fino al cantiere di demolizione.
+> 번호입니다, 루카 씨. 국제해사기구 번호요. 선체에 새긴 일곱 자리 숫자인데 사람의 납세번호 같은 거지요. 격벽 안쪽에 용접해 두고, 배가 이름이나 깃발이나 주인을 바꿔도 번호는 해체 조선소까지 따라갑니다.
+CAMILLA: Sette cifre incise nello scafo: me lo segno. E se io volessi arrivare a quel numero senza salire a bordo, per esempio dalla riva con la mia macchina fotografica, dove lo cerco?
+> 선체에 새긴 일곱 자리 숫자라, 적어 둘게요. 배에 오르지 않고, 예를 들어 해안에서 카메라로 그 번호를 찾으려면 어디를 봐야 해요?
+FARID: Lo troverà dipinto in grande sulle strutture, a poppa o sulla sovrastruttura, e poi lo confronterà con quello che la nave dice di sé alla radio, perché le navi parlano, signora, parlano continuamente a tutti, e a volte raccontano la verità anche quando non vogliono. Adesso siede comoda e le spiego come.
+> 구조물에 크게 칠해져 있어요, 선미나 상부 구조에요. 그런 다음 배가 무선으로 자신에 대해 말하는 것과 대조하세요. 배는 말을 하거든요, 부인, 모두에게 끊임없이요. 그리고 가끔은 원치 않아도 진실을 말하죠. 편안히 앉으세요, 방법을 설명할게요.
+DARIO: Luca, scusa se interrompo, ma nelle cuffie sento che il signor Farid sta per spiegarvi l'AIS: tenete aperto il vostro telefono sul sito pubblico dei movimenti navali, e prendete appunti per conto vostro, ciascuno sul suo quaderno.
+> 루카, 끼어들어서 미안한데 이어폰으로 들으니 파리드 씨가 AIS를 설명하려는 것 같아요. 공개 선박 이동 사이트를 폰에 열어 두고 각자 자기 수첩에 따로 메모하세요.
+
+# SCENE 3 — LA VITA DI UNA PETROLIERA
+FARID: Allora cominciamo dalla voce della nave, che chiamiamo AIS: è una piccola radio sullo scafo che dice, ogni pochi secondi se la nave corre e ogni pochi minuti se sta ferma, chi sono, dove sono, che direzione ho e a che velocità. Le grandi navi sono obbligate ad accenderla, e i ricevitori a terra, anche quelli dei ragazzi appassionati, la trasformano in un puntino su una mappa.
+> 그럼 배의 목소리부터 시작하죠. 우리는 AIS라고 불러요. 선체에 달린 작은 무선기인데 달릴 때는 몇 초마다, 멈춰 있으면 몇 분마다 내가 누구고 어디 있고 어느 방향으로 얼마나 빨리 가는지 알려요. 큰 배는 켜야 할 의무가 있고, 해안의 수신기, 열성 아마추어 청년들의 것까지 그걸 지도의 점으로 바꿔요.
+LUCA: E io, sul telefono, vedo un puntino con un nome e una striscia di numeri che mi sembrano la targa di un'automobile. Quale numero devo guardare per primo, signor Farid, senza perdermi nella nebbia dei dati?
+> 제 폰에는 이름이 붙은 점과 자동차 번호판 같은 숫자 줄이 보여요. 데이터 안개 속에서 길을 잃지 않으려면 어떤 숫자를 먼저 봐야 하나요, 파리드 씨?
+FARID: Prima il numero a nove cifre, l'MMSI, che somiglia al numero di telefono della nave e che nelle prime tre cifre porta il paese di bandiera. Ma il numero a nove cifre si cambia quando si cambia bandiera, quindi il vero guardiano è sempre quello a sette cifre, l'IMO: lei lo cerchi nella scheda del puntino e lo confronti con la vernice sullo scafo.
+> 먼저 아홉 자리 번호, MMSI예요. 배의 전화번호 같은 것인데 앞 세 자리에 깃발의 나라가 들어 있죠. 하지만 깃발을 바꾸면 아홉 자리는 바뀌니까 진짜 파수꾼은 늘 일곱 자리 IMO예요. 점의 정보 카드에서 찾아서 선체의 페인트와 대조하세요.
+CAMILLA: Nome come vestito, IMO come codice fiscale, MMSI come numero di telefono: finalmente una gerarchia che capisco. E gli altri campi, la velocità, la destinazione, quella parola «draft» che vedo accanto al puntino?
+> 이름은 옷, IMO는 납세번호, MMSI는 전화번호라니, 드디어 이해되는 위계예요. 다른 칸들은요? 속도, 목적지, 점 옆에 보이는 «draft»라는 단어는요?
+FARID: «Draft» è il pescaggio, signora, cioè quanto la nave è immersa, e per noi è la domanda più importante: una cisterna che entra vuota galleggia alta, con i fianchi rossi fuori dall'acqua, e quando esce carica affonda di alcuni metri. Lo scrive l'equipaggio a mano, quindi si può sbagliare, ma se il pescaggio resta uguale mentre dichiarano di aver caricato diecimila tonnellate, io alzo le sopracciglia.
+> «Draft»는 흘수예요, 부인. 배가 물에 얼마나 잠겼나인데 우리에게 가장 중요한 질문이죠. 빈 채로 들어오는 유조선은 높이 떠서 붉은 뱃전이 물 밖에 나오고, 짐을 싣고 나갈 땐 몇 미터 가라앉아요. 선원이 손으로 쓰니 틀릴 수는 있지만 만 톤을 실었다는데 흘수가 그대로면 저는 눈썹을 치켜올립니다.
+LUCA: Quindi qui entriamo nella prima differenza fra «dichiarato» e «osservato»: la nave dice una cosa e il mare ne mostra un'altra. E la «destinazione», invece, chi la scrive?
+> 그러니까 여기서 «신고된 것»과 «관찰된 것»의 첫 번째 차이가 나오는군요. 배가 한 말과 바다가 보여 주는 게 다르다는 거죠. 그럼 «목적지»는 누가 적나요?
+FARID: Un ufficiale di coperta con un dito stanco e un caffè freddo, quindi il campo è pieno di sigle, di errori e di abitudini: «BAKU», «BKU OPL», «FOR ORDERS», che vuol dire «mi dirà qualcuno dove andare». Non ci creda mai troppo, ma non lo butti via, perché quello che un equipaggio scrive per pigrizia è spesso più sincero di una lettera dell'ufficio.
+> 피곤한 손가락과 식은 커피를 든 항해사요. 그래서 칸에는 약어와 오타와 습관이 가득해요. «BAKU», «BKU OPL», «FOR ORDERS», 그러니까 «누가 어디로 가라고 알려 주겠지»라는 뜻이죠. 너무 믿지는 말되 버리지도 마세요. 선원들이 게을러서 쓴 것은 사무실의 편지보다 더 솔직할 때가 많으니까요.
+DARIO: Ho sullo schermo la tabella e confermo: il campo «destinazione» di molte navi in zona dice solo «CASPIAN», senza porto, senza data, e per me è la versione marittima di «ci vediamo da qualche parte, ti scrivo». Chiedete al signor Farid dei buchi nel segnale, perché abbiamo notato che alcune navi spariscono per ore.
+> 화면에 표가 있는데 확인해요. 이 해역 많은 배의 «목적지» 칸에는 그냥 «CASPIAN»만 있고 항구도 날짜도 없어요. 제겐 «어디서 만나자, 문자할게»의 해운 버전이에요. 파리드 씨께 신호의 구멍에 대해 물어봐요. 몇몇 배가 몇 시간씩 사라지는 걸 발견했거든요.
+LUCA: Dario nota che alcune navi spariscono dal segnale per qualche ora, e mi viene da chiederle, senza malizia, se è un fatto normale oppure è una forma di timidezza.
+> 다리오가 몇몇 배가 몇 시간씩 신호에서 사라진다는 걸 발견했는데, 악의 없이 여쭤볼게요. 이게 정상인가요, 아니면 일종의 수줍음인가요?
+FARID: Può essere tutto, signor Luca, ed è per questo che il mestiere è bello. Un ricevitore sulla costa prende i segnali solo entro quaranta chilometri, il mare in tempesta li disturba, una tempesta di sabbia li uccide, e a volte, lo dico con prudenza, qualcuno spegne la radio perché non vuole che si veda dove carica. Un buco nel segnale non è una prova: è una domanda con una forma.
+> 모든 것일 수 있어요, 루카 씨, 그래서 이 일이 아름답지요. 해안 수신기는 사십 킬로미터 안의 신호만 잡고, 폭풍은 방해하고, 모래 폭풍은 죽이고, 가끔은, 조심스레 말씀드리면, 어디서 싣는지 보이기 싫어서 누가 무선기를 끄기도 합니다. 신호의 구멍은 증거가 아니라 모양을 가진 질문입니다.
+CAMILLA: «Una domanda con una forma» mi piace, la userei per i quadri con un angolo ridipinto. E dopo il segnale radio, che cosa succede quando una nave arriva davvero davanti alla baia?
+> «모양을 가진 질문»이 마음에 들어요. 한 모서리를 덧칠한 그림에 쓰고 싶어요. 무선 신호 다음으로, 배가 정말로 만 앞에 도착하면 어떻게 되나요?
+FARID: Arriva e si ferma all'ancora, e il comandante, tramite l'agente, manda un messaggio che si chiama «avviso di prontezza»: dice «sono qui, pronto a caricare», e da quel momento il tempo comincia a costare. Poi la capitaneria assegna l'ormeggio, io salgo con il rimorchiatore dietro, la nave entra come una balena anziana e si ferma contro i parabordi, che sono gomme grandi come case.
+> 도착해서 닻을 내리고, 선장이 대리점을 통해 «준비 완료 통지»라는 메시지를 보냅니다. «여기 있고 실을 준비가 됐다»는 말인데 그 순간부터 시간이 돈이 되죠. 그다음 항만청이 계류 자리를 배정하고, 제가 예인선을 뒤에 달고 올라가면 배는 늙은 고래처럼 들어와 집만 한 고무 방현재에 대고 멈춰요.
+LUCA: E chi è questo agente? Mi sembra che in ogni storia di porto ci sia una persona con il telefono sempre all'orecchio e una cartellina sotto il braccio.
+> 그 대리점이란 누구예요? 항구 이야기마다 늘 귀에 전화기를 대고 팔 밑에 서류철을 낀 사람이 하나 있는 것 같아서요.
+FARID: L'agente marittimo è l'uomo che sta in mezzo: fa le carte con la dogana, prenota l'ormeggio, porta il medico, l'acqua, il cibo, i soldi in contanti per l'equipaggio e le fatture a chi deve pagarle. Se una nave è un viaggiatore, l'agente è il portiere dell'albergo, e il portiere sa sempre chi arriva, chi parte e chi paga il conto.
+> 해운 대리점은 가운데 서 있는 사람입니다. 세관 서류를 처리하고, 계류 자리를 예약하고, 의사와 물과 음식, 선원들의 현금, 그리고 청구서를 낼 사람에게 보내죠. 배가 여행객이면 대리점은 호텔 포터인데, 포터는 누가 오고 가고 누가 계산하는지 늘 압니다.
+CAMILLA: «Il portiere sa chi paga il conto»: lo scriverei sul muro del nostro laboratorio. E il pilota, cioè lei, dove si colloca in questa famiglia di personaggi?
+> «포터는 누가 계산하는지 안다», 우리 실험실 벽에 써 놓고 싶어요. 그럼 도선사, 즉 선생님은 이 인물들의 가족 중 어디에 있나요?
+FARID: Io sono lo zio che sa la strada. Il comandante conosce la sua nave, io conosco i fondali, le correnti e i capricci del vento di nord, e negli ultimi dieci minuti prima dell'ormeggio sono io a dire «un po' a dritta, adesso». Per questo il pilota scrive tutto: ora di imbarco, ora di sbarco, pescaggio letto con gli occhi, e il nome del rimorchiatore.
+> 저는 길을 아는 삼촌이에요. 선장은 자기 배를 알고 저는 해저와 해류와 북풍의 변덕을 알아서 계류 직전 십 분은 제가 «지금 조금 오른쪽으로»라고 말합니다. 그래서 도선사는 전부 기록해요. 승선 시각, 하선 시각, 눈으로 읽은 흘수, 그리고 예인선 이름까지요.
+LUCA: Quindi il suo quaderno nero è un registro che nessun computer può cancellare dal bordo di una scrivania. Lei lo tiene ancora, signor Farid?
+> 그럼 그 검은 수첩은 어느 컴퓨터도 책상 모서리에서 지울 수 없는 기록이군요. 아직도 쓰시나요, 파리드 씨?
+FARID: Dal giorno in cui mi hanno dato la pensione, scrivo soltanto quello che vedo dalla panchina: chi entra, chi esce, che colore ha il fumo e quanto tempo sta ferma ogni nave. Non per spiare, signor Luca, ma perché un uomo di settant'anni che non scrive diventa un uomo che si ripete, e io mi ripeto già abbastanza con mia moglie.
+> 연금을 받은 날부터는 벤치에서 보이는 것만 써요. 누가 들어오고 나가는지, 연기가 무슨 색인지, 배마다 얼마나 오래 서 있는지요. 첩보 때문이 아니라, 루카 씨, 글을 안 쓰는 일흔 살 남자는 같은 말을 반복하는 남자가 되는데 저는 아내에게 이미 충분히 반복하니까요.
+
+# SCENE 4 — [일상] PRANZO AL CAFFÈ DEL PORTO
+NARGIZ: Farid, hai portato due italiani, finalmente, e hai la faccia di chi ha parlato per due ore senza respirare. Io sono Nargiz, e questo posto si chiama «Il Gabbiano che riposa» perché mio marito, buonanima, diceva che nessun gabbiano di questo molo lavora prima di mezzogiorno.
+> 파리드, 드디어 이탈리아 사람 둘을 데려왔네요. 숨도 안 쉬고 두 시간 말한 사람 얼굴이에요. 저는 나르기즈고 이 집 이름은 «쉬는 갈매기»예요. 돌아가신 남편이 이 부두의 갈매기는 정오 전엔 일하지 않는다고 했거든요.
+CAMILLA: Piacere, Nargiz, il suo locale ha un profumo che ci ha tirato dentro come una calamita. Che cosa ci consiglia, visto che siamo due italiani affamati e un po' congelati?
+> 반가워요, 나르기즈. 가게에서 나는 냄새가 자석처럼 우릴 끌어당겼어요. 배고프고 약간 얼어붙은 이탈리아 사람 둘에게 뭘 추천하시겠어요?
+NARGIZ: Per cominciare le dolme di foglia di vite con la menta, poi i kutab, che sono sottilissime piadine con l'erba e un po' di carne, e infine il pesce del Caspio alla griglia con il limone, che mio nipote pesca solo quando si ricorda di svegliarsi. E il riso con zafferano e frutta secca lo porto comunque, perché nessuno lascia il mio tavolo con la pancia vuota.
+> 먼저 박하 넣은 포도잎 돌마, 그다음 풀과 약간의 고기를 넣은 아주 얇은 피자 같은 쿠탑, 마지막으로 레몬을 곁들인 카스피 생선 구이를 드세요. 조카가 일어나는 걸 기억할 때만 잡아 오지만요. 사프란과 말린 과일 넣은 밥도 어쨌든 가져올 거예요. 제 식탁에서 배를 비운 채 일어나는 사람은 없으니까요.
+LUCA: Accettiamo tutto, e confesso che le dolme mi ricordano l'involtino di mia madre, con la differenza che qui nessuno ti ordina di finirlo prima che sia freddo. Signor Farid, lei si siede con noi, naturalmente, e questo pranzo lo offro io in cambio delle sue lezioni.
+> 전부 받아들일게요. 돌마는 어머니의 롤을 떠올리게 하는데, 차이는 여기선 식기 전에 다 먹으라고 명령하는 사람이 없다는 거예요. 파리드 씨, 당연히 같이 앉으세요. 이 점심은 수업에 대한 대가로 제가 낼게요.
+FARID: Accetto, ma a una condizione, signor Luca: il tè lo pago io, perché un pilota che non offre il tè è un pilota che ha perso la bussola. E adesso, dopo le dolme, vi racconto la cosa più importante dei porti, cioè perché nessuna nave carica mai con il nome vero del padrone scritto sulla fiancata.
+> 받겠습니다. 단, 한 가지 조건이 있어요, 루카 씨. 차는 제가 사지요. 차를 안 사는 도선사는 나침반을 잃은 도선사니까요. 그리고 돌마 다음에 항구에서 가장 중요한 이야기를 해 드릴게요. 어떤 배도 뱃전에 진짜 주인 이름을 쓰고 짐을 싣지 않는 이유입니다.
+CAMILLA: Il pesce è una meraviglia, e il limone ha quel tocco amaro che ti tiene sveglia. Signor Farid, mi dica allora dei «padroni»: se la nave è una e il nome è un vestito, di quanti livelli di proprietà stiamo parlando?
+> 생선이 기가 막혀요. 레몬이 졸음을 쫓는 쌉싸름함이 있어요. 파리드 씨, 그럼 «주인»들 이야기를 해 주세요. 배는 하나고 이름이 옷이라면 소유권은 몇 겹이나 되나요?
+FARID: Pensi a una cipolla, signora, e conti gli strati dall'esterno: c'è la bandiera, cioè il paese dove la nave è iscritta, e molte hanno bandiere lontanissime dal mare dove lavorano; poi c'è il proprietario registrato, quasi sempre una società con una sola nave; poi il gestore tecnico, che paga l'equipaggio; poi chi la noleggia e chi usa il carico. L'ultimo strato, il vero beneficiario, è quello che si trova con più fatica.
+> 양파를 떠올리세요, 부인. 바깥에서부터 세 보세요. 깃발이 있어요, 배가 등록된 나라인데 일하는 바다와 아주 먼 깃발도 많죠. 다음은 등록 선주인데 거의 배 한 척만 가진 회사입니다. 그다음은 선원 급여를 내는 기술 관리사, 배를 빌리는 사람과 화물을 쓰는 사람이에요. 마지막 층인 진짜 수익자는 가장 힘들게 찾게 됩니다.
+LUCA: Una nave con una sola società, quindi, è come un quadro con una sola cornice per ogni proprietario: chi la compra non compra il passato, compra la cornice. E noi dobbiamo guardare dietro la cornice, come Camilla fa sempre con il retro delle tele.
+> 배 한 척에 회사 하나, 그러니까 소유자마다 액자 하나인 그림 같군요. 사는 사람은 과거가 아니라 액자를 사는 거예요. 그리고 우리는 카밀라가 캔버스 뒷면을 늘 보듯 액자 뒤를 봐야 하고요.
+FARID: Giusto, e per questo dobbiamo guardare anche la carta più antica di tutte: la polizza di carico, che i commercianti chiamano con un nome inglese, «bill of lading». È un foglio che dice tre cose insieme: «ho ricevuto la merce», «ti porto la merce» e «chi ha in mano questo foglio può ritirarla». Se qualcuno falsifica il foglio, può cambiare il destino di un carico.
+> 맞아요, 그래서 가장 오래된 종이도 봐야 합니다. 상인들이 영어로 «bill of lading»이라고 부르는 선하증권이에요. 세 가지를 한꺼번에 말하는 종이죠. «화물을 받았다», «화물을 운송한다», «이 종이를 쥔 사람이 화물을 찾을 수 있다». 누가 이 종이를 위조하면 화물의 운명을 바꿀 수 있어요.
+CAMILLA: E quali caselle di quel foglio le interessano di più, signor Farid, se un giorno dovesse vedere solo la fotocopia di una copia?
+> 그럼 언젠가 사본의 사본만 보게 된다면 그 종이에서 어떤 칸이 가장 눈길을 끄나요, 파리드 씨?
+FARID: Cinque, signora, solo cinque: chi spedisce, a chi è destinata la merce, chi deve essere avvisato quando arriva, quanta merce c'è scritta e la data in cui è stata caricata a bordo. E se il nome di chi deve essere avvisato è un'agenzia che non conosco, o un indirizzo in un paese dove non c'è né il mare né il carico, allora mi vien voglia di ordinare un altro tè.
+> 다섯 개예요, 부인, 딱 다섯 개. 누가 보냈는지, 화물이 누구 앞인지, 도착하면 누구에게 알려야 하는지, 적힌 화물이 얼마인지, 선적 날짜요. 알릴 사람이 제가 모르는 대리점이거나 바다도 화물도 없는 나라의 주소라면 차를 한 잔 더 시키고 싶어집니다.
+LUCA: Cinque caselle: spedizioniere, destinatario, chi riceve l'avviso, quantità e data. Un pranzo di mare che si trasforma in una lezione di notariato: Camilla, quando torniamo a Roma, il primo che dice «semplice» paga il caffè a tutta la squadra.
+> 다섯 칸. 발송인, 수하인, 통지처, 수량, 날짜. 바다 점심이 공증 수업이 되는군요. 카밀라, 로마에 돌아가면 «간단하다»고 먼저 말하는 사람이 팀 전체에 커피를 사는 거예요.
+NARGIZ: Ecco il riso, e basta con le lezioni a tavola: in casa mia si parla di navi solo dopo il dolce, e il dolce è la nostra pakhlava con le noci, che dovete assaggiare con il tè al limone. Farid, tu ne mangi solo un pezzetto, che il medico è come tua moglie, non perdona.
+> 밥 나왔어요. 식탁에서의 수업은 그만하세요. 우리 집에서는 배 얘기를 디저트 뒤에만 합니다. 디저트는 호두 넣은 파흘라바고 레몬차와 함께 드셔야 해요. 파리드, 당신은 한 조각만 드세요. 의사는 당신 아내처럼 용서가 없으니까요.
+FARID: Una pakhlava intera sarebbe un omicidio, ma un pezzetto grande come un francobollo è una medicina. Signora Camilla, assaggi il bordo, dove lo sciroppo ha formato la crosta, e dica la verità: non è la parte che ogni restauratore vorrebbe poter incollare sulla tela?
+> 파흘라바 한 판은 살인이지만 우표만 한 조각은 약입니다. 카밀라 부인, 시럽이 껍질을 만든 가장자리를 드셔 보고 솔직히 말해 줘요. 복원가라면 누구나 캔버스에 붙이고 싶은 부분 아닌가요?
+CAMILLA: Lo confesso, è croccante come uno strato di gesso fresco e dolce come una confessione ben fatta. Per me questo pranzo vale già il viaggio, anche se Luca fra poco comincerà a guardare l'orologio perché sta pensando a Dario e alle sue tabelle.
+> 고백하는데, 갓 바른 석고층처럼 바삭하고 잘된 고백처럼 달아요. 제게는 이 점심만으로도 여행값을 하는데, 루카는 다리오와 그의 표를 생각하느라 곧 시계를 보기 시작할 거예요.
+LUCA: Non lo guardo, lo ascolto: mi basta sapere che il pilota ha ragione e che il dolce, come il quaderno, si ricorda sempre dove sei stato. Signor Farid, posso farle una domanda sulle navi che portano il gas di cui si parla in città, quelle delle società come Caspian Link?
+> 보는 게 아니라 듣고 있어요. 도선사님 말씀이 옳고 디저트도 수첩처럼 어디 있었는지 늘 기억한다는 걸 아는 것으로 충분해요. 파리드 씨, 시내에서 말하는 가스를 나르는 배, 카스피언 링크 같은 회사의 배에 대해 한 가지 여쭤봐도 될까요?
+FARID: Può chiedere, signor Luca, ma le dico subito che il gas viaggia soprattutto nei tubi sotto terra e sotto il mare, e le navi portano le cose che non stanno nei tubi: il condensato, i prodotti raffinati, il petrolio. Se qualcuno le dice «la nave del gas», probabilmente la nave porta il cugino del gas, e quel cugino, qui, ha un nome da santa.
+> 물어보세요, 루카 씨. 다만 먼저 말하면 가스는 주로 땅과 바다 밑 관으로 가고, 배는 관에 안 들어가는 것을 싣습니다. 응축유, 정제 제품, 석유요. 누가 «가스 배»라고 하면 아마 가스의 사촌을 싣는 배인데, 그 사촌은 여기서 성녀의 이름을 갖고 있어요.
+
+# SCENE 5 — [일상] TERESA AL TELEFONO
+TERESA: Luca, finalmente! Sono tre ore che guardo il telefono come una gallina guarda il cielo prima di un temporale. Ho fatto una ricetta nuova, la zuppa di cipolle con il pane raffermo, e non sai che soddisfazione sentire tuo padre dire «che miracolo» con la bocca piena.
+> 루카, 드디어! 세 시간째 폭풍우 오기 전 암탉이 하늘을 보듯 전화기만 보고 있었어. 새 요리를 했단다, 마른 빵을 넣은 양파 수프. 네 아버지가 입에 가득 물고 «이런 기적이!»라고 하는 걸 들으면 얼마나 뿌듯한지 몰라.
+LUCA: Ciao, mamma, scusa il ritardo: sono sul molo di un porto, ho il vento in faccia e sto mangiando il dolce più zuccherato del Caucaso. Qui c'è un signore molto anziano che mi ha offerto il tè, e ogni cinque minuti mi chiede se ho mangiato abbastanza, quindi mi sembra di essere a casa.
+> 안녕, 엄마. 늦어서 미안해요. 항구 부두에 있는데 바람이 얼굴을 치고 코카서스에서 제일 단 디저트를 먹고 있어요. 아주 연세 많은 분이 차를 사 주셨고 오 분마다 충분히 먹었냐고 물으셔서 집에 있는 기분이에요.
+TERESA: Allora quel signore ha la mia benedizione, e mi raccomando, non mangiare solo dolci, che poi la sera ti viene il mal di stomaco e io sono lontana. Hai preso la sciarpa grigia? Questa sera là fa freddo, me l'ha detto la signora Lucia che guarda i bollettini del mondo.
+> 그럼 그분은 내 축복을 받은 거야. 부디 단 것만 먹지 말아라, 저녁에 속이 아프면 내가 멀리 있으니까. 회색 목도리는 했니? 오늘 저녁 거기 춥다더라. 세상의 일기예보를 보는 루치아 부인이 말해 줬어.
+LUCA: Ho la sciarpa grigia, quella che mi ha prestato Tina, e anche due strati di maglia, come mi hai insegnato quando ero piccolo. Dimmi come state voi, e soprattutto come sta il gallo del vicino, perché la settimana scorsa mi dicevi che ti svegliava alle quattro.
+> 회색 목도리 했어요, 티나가 빌려준 거요. 어릴 때 가르쳐 주신 대로 스웨터도 두 겹 입었고요. 두 분은 어때요? 특히 이웃집 수탉은요? 지난주에 새벽 네 시에 깨운다고 하셨잖아요.
+TERESA: Il gallo adesso ha un'amica, una gallina marrone, e da quando c'è lei canta alle cinque e mezza, quindi abbiamo guadagnato un'ora e mezza di sonno e un pettegolezzo da condividere con la portinaia. Tuo padre invece fa le prove di una poesia sul mare per te, dice che ti darà coraggio.
+> 수탉에게 이제 여자 친구가 생겼어. 갈색 암탉인데 그 뒤로 다섯 시 반에 울어서 한 시간 반 더 자고 문지기 아주머니와 나눌 소문도 생겼지. 네 아버지는 너를 위한 바다 시를 연습하고 계셔, 용기를 줄 거라고.
+ALDO: Luca, figlio mio, ascolta, e ascolta bene! «Navigare necesse est, vivere non est necesse», e te lo dico con la voce di un suggeritore che ha visto morire cento Amleti dalla sua buca! Se un giorno ti trovi su una nave nel mare più strano del mondo, ricordati che non è il mare a perderti, ma l'uomo che dice «passo io».
+> 루카, 내 아들아, 잘 들어라! «항해는 필요하고 사는 것은 필요하지 않다», 프롬프터 부스에서 햄릿 백 명이 죽는 걸 본 목소리로 말한다! 언젠가 세상에서 가장 이상한 바다의 배 위에 있게 되면 기억해라. 너를 잃게 하는 건 바다가 아니라 «내가 지나갈게»라고 말하는 사람이다.
+LUCA: Papà, è una frase magnifica e non so se l'hai appena inventata, ma ti prometto che la scrivo sul quaderno accanto all'indirizzo di un molo. Ricordatevi voi due di fare la passeggiata dopo pranzo, e non aprite a nessuno che non conosca la parola «sipario».
+> 아빠, 정말 멋진 문장이에요. 방금 지어내셨는지 모르겠지만 부두 주소 옆 수첩에 적어 둘게요. 두 분은 점심 먹고 산책하는 거 잊지 마세요. 그리고 «막»이라는 말을 모르는 사람에겐 문을 열어 주지 마세요.
+TERESA: Qui non viene nessuno, ti pare che due vecchi in una casetta di campagna aprano a qualcuno? Solo Paola e Renato, i nostri «nipoti», che ci portano il pane e fingono di giocare a carte con tuo padre. Tu pensa a mangiare e a tornare presto, e di' alla tua amica Camilla che le mando un bacio e la ricetta.
+> 여기는 아무도 안 와, 시골 작은 집의 노인 둘에게 누가 문을 열어 달라고 하겠니? 우리의 «손주»인 파올라와 레나토만 빵을 가져오고 네 아버지와 카드 치는 척하지. 너는 먹는 것과 일찍 돌아오는 것만 생각하고, 네 친구 카밀라에게 입맞춤과 레시피를 보낸다고 전해 줘.
+CAMILLA: Teresa, sono io, vi ho sentiti dall'altra parte del tavolo e ricambio il bacio con tutto il cuore. Quando torniamo, la ricetta della zuppa me la scrive su un foglio, e io le porto una spatola vera da restauratrice, in cambio.
+> 테레사, 저예요. 식탁 건너편에서 들렸어요. 진심으로 입맞춤을 돌려드려요. 돌아가면 수프 레시피를 종이에 써 주세요. 저는 대신 진짜 복원가용 주걱을 가져다 드릴게요.
+TERESA: Affare fatto, cara, ma in cambio voglio che mi riporti mio figlio con due chili in più, perché ultimamente sembra un filo teso fra due pali. Ora vi lascio, che il pane sta per cuocersi, e ricordatevi: il dolce dopo, mai prima del sale.
+> 거래 성사야, 얘야. 대신 내 아들을 이 킬로 더 찌워서 돌려보내 주렴. 요즘은 말뚝 두 개 사이에 팽팽히 건 줄 같거든. 이제 끊을게, 빵이 구워질 시간이야. 기억하렴, 단 것은 나중에, 짠 것 앞에서는 절대 안 돼.
+
+# SCENE 6 — IL TABELLONE E I NUMERI
+FARID: Venite con me sul lato della capitaneria, signor Luca, perché c'è una cosa che a Roma probabilmente non vedete: il tabellone degli arrivi, scritto a mano con il gesso e poi copiato in un file. Guardate, nella prima colonna c'è la nave, poi l'ora prevista di arrivo, l'ormeggio assegnato, l'agente e il tipo di carico.
+> 저와 함께 항만청 쪽으로 가세요, 루카 씨. 로마에선 아마 못 보실 것이 있어요. 분필로 손으로 쓰고 파일로 옮기는 입항 게시판이죠. 보세요, 첫 열에 배, 다음에 도착 예정 시각, 배정된 계류 자리, 대리점, 화물 종류가 있어요.
+CAMILLA: Il gessetto ha una grafia curiosa, tutta con le code sulle «g», e io non posso resistere: scatto una foto alla lavagna da turista, tanto è un luogo pubblico e c'è perfino un cartello che dice «welcome». Luca, stai guardando la riga in basso, quella sulla banchina sette?
+> 분필 글씨가 g에 꼬리가 달려서 신기해요. 참을 수 없어서 관광객처럼 칠판을 찍을게요. 공공장소고 «welcome»이라고 적힌 표지판까지 있잖아요. 루카, 아래 줄 보고 있죠, 칠 번 부두 줄이요?
+LUCA: La vedo, «Santa Barbara dei Naviganti», prevista tra quattro giorni, banchina sette, agente «Khazar Marine Services», carico «condensato, circa seimila tonnellate». Farid, mi scusi la curiosità, ma questo nome le dice qualcosa?
+> 보여요. «산타 바르바라 데이 나비간티», 나흘 뒤 입항 예정, 칠 번 부두, 대리점 «하자르 마린 서비시스», 화물 «응축유 약 육천 톤». 파리드 씨, 호기심을 용서하세요. 이 이름이 짚이는 게 있나요?
+FARID: Santa Barbara, certo, la protettrice dei marinai contro i fulmini, e nei porti si dice che chi la invoca in una tempesta non finisce mai male. È una cisterna di taglia media, grigia con il fumaiolo bianco e una striscia verde, e viene qui da due anni quasi sempre nello stesso giorno: il quattordici, o il quindici, del mese.
+> 산타 바르바라, 물론이죠. 번개로부터 선원을 지키는 수호성인이고, 항구에서는 폭풍 속에서 그녀를 부르는 사람은 결코 나쁘게 끝나지 않는다고 해요. 중형 유조선이고 회색에 하얀 굴뚝과 초록 띠가 있는데 이 년 전부터 거의 같은 날 와요. 매달 십사 일 아니면 십오 일이에요.
+CAMILLA: Il quattordici o il quindici del mese, un po' come una fattura regolare. Scusi, signor Farid, ma c'è una ragione marinara per cui una nave ritorna sempre alla stessa data, come se avesse un appuntamento dal dentista?
+> 매달 십사 일이나 십오 일이라니, 정기 청구서 같네요. 파리드 씨, 배가 치과 예약이라도 있는 듯 늘 같은 날짜로 돌아오는 항해상의 이유가 있나요?
+FARID: Di solito no, signora, perché i venti e le code in porto non conoscono il calendario. Se una nave arriva sempre il quattordici, vuol dire che qualcuno ha deciso la data prima della nave, e quando il calendario comanda il mare, normalmente il calendario è quello di un contratto, non quello del cielo.
+> 보통은 없어요, 부인. 바람과 항구 대기 줄은 달력을 모르니까요. 배가 늘 십사 일에 온다면 배보다 먼저 누군가 날짜를 정했다는 뜻이고, 달력이 바다를 지휘할 때 그 달력은 보통 하늘의 것이 아니라 계약의 것이지요.
+LUCA: Un calendario di contratto: lo segno. Dario, hai sentito il nome e la banchina, e se puoi, apri la tabella del movimento di questa nave: mi interessa soprattutto la differenza fra la data dichiarata e quella osservata.
+> 계약의 달력이라, 적어 둘게요. 다리오, 이름과 부두 들었지? 가능하면 이 배의 이동 표를 열어 줘. 특히 신고된 날짜와 관찰된 날짜의 차이가 궁금해.
+DARIO: Sono già dentro, ragazzi, e apro una finestra anche per Maria, che ha portato un tè alla menta e un faldone che pesa quanto un gatto. Il sito pubblico mi dà ventisei passaggi in quattordici mesi, e in ventiquattro casi la nave è all'ormeggio proprio fra il quattordici e il quindici.
+> 벌써 들어왔어요, 여러분. 마리아도 불러 왔는데 박하차와 고양이만큼 무거운 서류철을 가져왔어요. 공개 사이트에는 십사 개월간 스물여섯 번 지나간 기록이 있고 그중 스물네 번이 정확히 십사 일에서 십오 일 사이에 계류 중이에요.
+MARIA: Buongiorno a tutti, con me c'è anche il registro dei movimenti pubblicati dal gestore del gasdotto. Vi dico la differenza che mi preme: ogni mese il mercato dichiara in anticipo quanto gas, o quanto condensato, deve passare, e questo numero si chiama «nomina». Poi, a fine giornata, un altro numero dice quanto è passato davvero, ed è la «allocazione».
+> 모두 안녕하세요. 저와 함께 가스관 운영사가 공개한 이동 기록부도 있어요. 제가 신경 쓰는 차이를 말할게요. 매달 시장은 가스, 혹은 응축유가 얼마나 지나가야 하는지 미리 신고하는데 이 숫자가 «신청량»이고, 하루가 끝나면 실제로 지나간 양을 알려 주는 다른 숫자가 «확정 배분량»이에요.
+DARIO: In cucina diciamo che la nomina è ordinare tre pizze e l'allocazione è quante ne hai mangiate. Il problema comincia quando il conto si paga sul numero delle pizze ordinate, non su quelle che hai realmente masticato, e secondo me in questo contratto il fee del due e mezzo guarda il piatto ordinato.
+> 부엌 말로는 신청량은 피자 세 판을 주문하는 것이고 배분량은 실제로 먹은 판 수예요. 문제는 값을 씹은 판 수가 아니라 주문한 판 수로 치를 때 시작되는데, 제 생각에 이 계약의 2.5퍼센트 수수료는 주문한 접시를 봐요.
+LUCA: Aspetta, Dario, questa è un'ipotesi, non una prova: nel testo che abbiamo letto a Palermo la base di calcolo del Fee for Services non era chiara. Mettiamolo sulla lavagna in grigio, e scriviamo accanto «da verificare con la clausola», perché sarà Roma a decidere nei prossimi giorni.
+> 잠깐, 다리오. 그건 가설이지 증거가 아니야. 팔레르모에서 읽은 문서에서는 서비스 수수료의 계산 기준이 분명하지 않았어. 칠판에 회색으로 적고 옆에 «조항으로 확인»이라고 쓰자. 앞으로 며칠 안에 로마가 결정할 일이니까.
+MARIA: D'accordo, lo chiamo «ipotesi B» e metto un punto interrogativo. Intanto vi do un dato osservabile: negli ultimi quattordici mesi la nomina media è stata del cento per cento della capacità, e l'allocazione media del novantatré, quindi un sette per cento di gas «dichiarato ma non passato». Se fosse una coincidenza, sarebbe un'ottima coincidenza.
+> 알겠어요, «가설 B»라고 부르고 물음표를 붙일게요. 그사이 관찰 가능한 숫자를 드리면, 지난 십사 개월 평균 신청량은 용량의 100퍼센트, 평균 배분량은 93퍼센트라서 7퍼센트가 «신고됐지만 지나가지 않은 가스»예요. 우연이라면 아주 훌륭한 우연이죠.
+CAMILLA: Il sette per cento che manca mi ricorda il tre per cento di Tripoli, quello della taratura. Luca, ti sembra la stessa famiglia di numeri, o sono cugini lontani?
+> 모자라는 7퍼센트가 트리폴리의 3퍼센트, 그 보정계수가 떠올라요. 루카, 같은 가족의 숫자처럼 보여요, 아니면 먼 사촌이에요?
+LUCA: Cugini, per ora, e non fratelli: a Tripoli il numero scendeva sul contatore, qui sale sulla carta. Ma entrambi dicono che chi paga il fee non paga per il gas che passa, paga per il gas che qualcuno è riuscito a far dichiarare.
+> 지금은 형제가 아니라 사촌이에요. 트리폴리에서는 계량기에서 숫자가 내려갔고 여기서는 종이에서 올라가요. 하지만 둘 다 수수료를 내는 사람이 지나간 가스가 아니라 누군가 신고하게 한 가스에 대해 낸다고 말해요.
+FARID: Mi scusi, signor Luca, non capisco tutto il vostro linguaggio, ma ho capito una cosa: voi non siete due turisti. Non mi arrabbio, perché in quarant'anni di mare ho imparato a distinguere chi guarda una nave da chi guarda un registro, e voi due guardate il registro con molto amore.
+> 실례합니다, 루카 씨. 두 분 말씀을 다 알아듣지는 못하지만 한 가지는 알겠어요. 두 분은 관광객이 아니에요. 화내지는 않아요. 사십 년 바다 생활에서 배를 보는 사람과 장부를 보는 사람을 구분하게 됐는데, 두 분은 장부를 아주 사랑스럽게 보시거든요.
+LUCA: Ha ragione lei, signor Farid, e non voglio prenderla in giro: facciamo un lavoro che riguarda i contratti e i soldi dei porti, e non intendiamo danneggiare nessun marinaio o nessuna nave. Le chiedo solo di dirci quello che si vede alla luce del giorno, e di fermarci se oltrepassiamo una soglia.
+> 맞아요, 파리드 씨. 놀리고 싶지는 않아요. 저희는 항구의 계약과 돈에 관한 일을 하고 어떤 선원이나 배에도 해를 끼칠 생각이 없어요. 대낮에 보이는 것만 말씀해 달라고 부탁드리고, 선을 넘으면 저희를 멈춰 주세요.
+FARID: Una soglia ce l'ho sempre in tasca, signor Luca, ed è questa: parlo di quello che si vede dal molo e di quello che ogni marinaio sa, ma non faccio nomi di persone che hanno una famiglia da mantenere. Un pilota che pettegola è un pilota che dopo sei mesi non ha più amici.
+> 문턱은 늘 주머니에 있어요, 루카 씨. 부두에서 보이는 것과 모든 선원이 아는 것만 말하고, 먹여 살릴 가족이 있는 사람들의 이름은 대지 않습니다. 험담하는 도선사는 여섯 달 뒤 친구가 없는 도선사가 되니까요.
+
+# SCENE 7 — LA CATENA DEL NOLEGGIO
+DARIO: Allora, signori, adesso vi mostro il tiramisù: la catena dei contratti sopra la nave «Santa Barbara dei Naviganti», che ho messo in strati, dal basso verso l'alto. Il primo strato, il savoiardo, è il proprietario registrato: «Barbara Maritime Holdings Limited», con ufficio a La Valletta e una sola nave in bilancio.
+> 자, 여러분, 이제 티라미수를 보여 드릴게요. «산타 바르바라 데이 나비간티» 위에 얹힌 계약 사슬을 아래에서 위로 층층이 쌓아 놓았어요. 첫 층, 사보이아르디는 등록 선주예요. 발레타에 사무실이 있고 장부에는 배 한 척뿐인 «바르바라 마리타임 홀딩스 리미티드»죠.
+MARIA: E questo è il punto che mi ha fatto alzare dalla sedia con la tazza in mano: l'indirizzo registrato di «Barbara Maritime Holdings» è «Strada Mercanti, La Valletta, presso Deposito numero quattordici». Non è un ufficio, è un'etichetta: nello studio di mio zio, il Deposito quattordici era uno scaffale con le carte che lo studio custodiva per conto di clienti.
+> 그리고 이게 찻잔을 든 채 의자에서 벌떡 일어나게 만든 부분이에요. «바르바라 마리타임 홀딩스»의 등록 주소는 «스트라다 메르칸티, 라 발레타, 14번 예치함 앞»이에요. 사무실이 아니라 라벨이에요. 삼촌 사무소에서 14번 예치함은 의뢰인을 위해 서류를 맡아 두는 선반이었거든요.
+LUCA: Il quattordici di Palermo, quello dell'etichetta sul retro del quadro, «Studio Notarile Vella – Deposito n. 14». Maria, hai già potuto controllare nel registro di tuo zio?
+> 팔레르모 그 14번, 그림 뒷면 라벨에 있던 «공증인 벨라 사무소 – 14번 예치함»이잖아. 마리아, 삼촌의 장부를 벌써 확인했어?
+MARIA: Ho passato la notte con il registro di mio zio e con il suo inchiostro di quindici anni fa, e alla pagina quattordici c'è una riga a matita: «Deposito 14: certificati di quote, consegnati dal fiduciario Tre Ancore, custodia a tempo indeterminato». Non c'è il nome di nessun cliente, c'è solo una sigla, un piccolo leone a margine e una data, il quattordici di dicembre.
+> 밤새 삼촌의 장부와 십오 년 전 잉크를 봤는데 14쪽에 연필로 쓴 줄이 있어요. «14번 예치함: 지분증서, 수탁자 트레 안코레가 인도, 무기한 보관». 의뢰인 이름은 없고 약호 하나와 가장자리의 작은 사자, 그리고 날짜, 12월 14일만 있어요.
+CAMILLA: Il quattordici di dicembre, e fra quattro giorni sarà di nuovo il quattordici. Se io fossi superstiziosa, a questo punto mi toccherei il collo come fa Nando con la madonnina di plastica.
+> 12월 14일이고 나흘 뒤면 다시 14일이에요. 제가 미신을 믿는다면 지금쯤 나노가 플라스틱 마돈니나에 하듯 목을 만졌을 거예요.
+DARIO: Teniamo la superstizione in tasca e passiamo al secondo strato, il mascarpone: il gestore tecnico, «Levante Ship Management», con sede a Dubai e un indirizzo che sembra il tavolino di un caffè. Poi viene il noleggiatore a tempo, «Adria Chartering Limited», a Cipro, che prende la nave per mesi e la ri-noleggia viaggio per viaggio.
+> 미신은 주머니에 넣고 두 번째 층, 마스카르포네로 가요. 기술 관리사 «레반테 십 매니지먼트»는 두바이에 있고 주소가 카페 탁자처럼 보여요. 그다음은 기한 용선자 «아드리아 차터링 리미티드»인데 키프로스에 있고, 배를 몇 달 빌려 항해 단위로 다시 빌려주죠.
+MARIA: E il terzo strato, il cacao, è il noleggiatore a viaggio, «Caspian Link Marine Services», che usa la nave per portare il condensato da Baku a Palermo. Vi faccio notare che fra la prima e l'ultima società ci sono quattro firme e tre paesi, e che nessuna di queste persone ha mai preso un caffè con un'altra.
+> 세 번째 층, 코코아는 항해 용선자 «카스피언 링크 마린 서비시스»인데 바쿠에서 팔레르모까지 응축유를 나르는 데 이 배를 써요. 첫 회사와 마지막 회사 사이에 서명 네 개와 나라 세 곳이 있고, 이 사람들 중 누구도 서로 커피 한 잔 마신 적이 없다는 점을 알려 드려요.
+LUCA: Questa catena mi ricorda la regola che il signor Farid ci ha dato: chi paga, chi noleggia, chi possiede. Dimmi, Maria, chi paga cosa a chi? Perché una catena che si allunga senza costi è una catena che si allunga per nascondere qualcosa.
+> 이 사슬을 보니 파리드 씨가 알려 주신 규칙이 떠올라요. 누가 지불하고, 누가 빌리고, 누가 소유하는가. 말해 줘, 마리아. 누가 누구에게 무엇을 내나? 비용 없이 길어지는 사슬은 뭔가를 숨기려고 길어지는 사슬이니까.
+MARIA: Qui arrivano le commissioni. Nei contratti di noleggio esistono due voci tradizionali: la «commissione di intermediazione» per il broker, di solito l'uno e venticinque per cento, e la «commissione d'indirizzo», che il proprietario riconosce a chi noleggia la nave. Nel nostro caso entrambe, a quanto vedo, viaggiano ogni trimestre verso il primo strato, verso Barbara Maritime Holdings.
+> 여기서 수수료가 나와요. 용선 계약에는 전통적인 항목이 둘 있어요. 중개인에게 보통 1.25퍼센트를 주는 «중개 수수료», 그리고 선주가 배를 빌리는 사람에게 인정하는 «주소 수수료»예요. 우리 경우 둘 다 분기마다 첫 층, 바르바라 마리타임 홀딩스 쪽으로 흐르는 것으로 보여요.
+CAMILLA: Aspettate, c'è qualcosa di curioso: di solito la commissione d'indirizzo scende dal proprietario al noleggiatore, non sale dal noleggiatore al proprietario. Se la strada va in direzione contraria, la domanda è: chi sta pagando che cosa travestito da che cosa?
+> 잠깐요, 이상한 게 있어요. 보통 주소 수수료는 선주에서 용선자로 내려가지 용선자에서 선주로 올라가지 않아요. 길이 반대 방향이라면 질문은 이거예요. 누가 무엇을 무엇으로 변장시켜 내고 있나?
+DARIO: Brava Camilla, questo è esattamente il passaggio che mi ha fatto perdere il pranzo. Le fatture, che nel sito pubblico dell'autorità societaria di Malta compaiono solo come importi nei bilanci semplificati, portano la dicitura «agency and address commissions» per una cifra che è quasi uguale, mese dopo mese, al due e mezzo per cento di un volume nominato.
+> 브라바, 카밀라. 정확히 그 대목에서 점심을 걸렀어요. 몰타 공공 기업 당국 사이트에 간이 결산 금액으로만 나오는 송장에는 «agency and address commissions»라는 문구와 금액이 있는데, 그 금액이 매달 신청량의 2.5퍼센트에 거의 같아요.
+MARIA: Quasi uguale, non uguale: la differenza è nel decimale, ed è proprio quel decimale a convincermi che ci sia un metodo. Una coincidenza ha il decimale casuale, un piano ha il decimale pulito. Per ora la grado come «B meno», perché ho solo bilanci semplificati e nessuna fattura originale.
+> 거의 같지 똑같지는 않아요. 차이는 소수점에 있는데 바로 그 소수점이 방법이 있다고 믿게 해요. 우연은 소수점이 무작위고 계획은 소수점이 깨끗하죠. 지금은 간이 결산뿐이고 원본 송장이 없으니 «B 마이너스»로 매길게요.
+VITTORIA: Scusate l'ingresso, ho ascoltato gli ultimi minuti dal telefono mentre aspettavo il caffè, e confermo che un'ipotesi con il decimale pulito va custodita con cura. Dario, l'ombrello è già entrato nella mappa? Voglio vedere dove il fee del due e mezzo esce da una porta e rientra da un'altra.
+> 끼어들어서 미안해요. 커피를 기다리며 전화로 마지막 몇 분을 들었는데, 소수점이 깨끗한 가설은 조심스레 간직해야 한다는 걸 확인합니다. 다리오, 우산은 벌써 지도에 들어갔나요? 2.5퍼센트 수수료가 한 문으로 나갔다가 다른 문으로 들어오는 곳을 보고 싶어요.
+DARIO: L'ombrello, come lo chiamiamo noi, è un fee che si apre sopra una società, e sotto l'ombrello restano asciutte tutte le altre. Per ora vedo due fori: dal contratto principale parte il due e mezzo per «consulenti vari», e dalla nave arriva lo stesso importo, travestito da commissione d'agenzia.
+> 우리가 부르는 우산이란, 한 회사 위에 펼쳐지는 수수료이고 그 아래 다른 모든 회사는 마른 채로 있어요. 지금은 구멍이 둘 보여요. 주 계약에서 «각종 컨설턴트» 명목의 2.5퍼센트가 나가고, 배에서 같은 금액이 대리점 수수료로 변장해 들어와요.
+VITTORIA: Perfetto, allora scriviamo i due fori in rosso e il resto in grigio. Luca, Camilla, nel pomeriggio fate il giro della banchina sette con il signor Farid, e a ognuno di voi chiedo una cosa sola: contate quante navi arrivano e quante persone le aspettano, non quanti documenti avete nella tasca.
+> 좋아요, 그럼 구멍 둘은 빨강으로, 나머지는 회색으로 적읍시다. 루카, 카밀라, 오후에는 파리드 씨와 칠 번 부두를 돌아보세요. 각자에게 하나만 부탁합니다. 주머니에 든 서류 수가 아니라 배가 몇 척 오고 몇 사람이 기다리는지 세어 오세요.
+LUCA: Ricevuto, Vittoria: se mi guardo intorno, vedo già una persona che aspetta. È un uomo con un impermeabile verde chiaro, vicino al bar, e da dieci minuti guarda il tabellone con un telefono in mano senza scrivere niente. Camilla, non voltarti.
+> 알겠습니다, 비토리아. 둘러보니 벌써 기다리는 사람이 하나 보여요. 연한 초록 방수복을 입은 남자가 술집 옆에서 십 분째 전화기를 들고 아무것도 쓰지 않은 채 게시판을 보고 있어요. 카밀라, 돌아보지 마요.
+
+# SCENE 8 — [일상] IL BAZAR DELLA SERA
+HASAN: Venga, venga, signora, assaggi, assaggi! Questa è la pakhlava di mia nonna, questa la shekerbura a forma di mezzaluna con le mandorle, e questa la halva che si scioglie come una promessa. Un assaggio non costa niente, ma se dopo non compra nulla, io piango per tutto il bazar.
+> 오세요, 오세요, 부인, 맛보세요, 맛보세요! 이건 우리 할머니의 파흘라바, 이건 아몬드가 든 반달 모양 셰케르부라, 이건 약속처럼 녹는 할바예요. 맛보는 건 공짜지만 맛보고 아무것도 안 사면 저는 온 바자르에 대고 울 겁니다.
+CAMILLA: Allora mi tocca comprare per non vederla piangere. Mi dia la shekerbura, un pacchetto di albicocche secche e quelle noci candite che brillano come gioielli, e ne dia un assaggio anche al mio amico, che ha la faccia di uno che pensa ancora alle banchine.
+> 그럼 우시는 걸 안 보려면 사야겠네요. 셰케르부라, 말린 살구 한 봉지, 보석처럼 반짝이는 설탕 입힌 호두를 주시고, 아직도 부두를 생각하는 얼굴인 제 친구에게도 맛을 보여 주세요.
+LUCA: Ho assaggiato, e confesso che questo bazar è il primo posto di Baku dove non ho paura di ricevere un conto troppo lungo. Camilla, ti sei accorta che, mentre compri, il signor Hasan ti chiama «principessa» e a me «ingegnere»? Credo che il mercato abbia già deciso i nostri ruoli.
+> 먹어 봤는데 고백하자면, 이 바자르는 바쿠에서 너무 긴 계산서를 받을까 겁나지 않는 첫 장소예요. 카밀라, 하산 씨가 당신은 «공주님», 저는 «기술자님»이라 부르는 거 알아챘어요? 시장이 벌써 우리 역할을 정한 것 같아요.
+HASAN: Perché lei ha l'aria di un uomo che conta i bulloni, ingegnere! E adesso per la mamma italiana le metto in un sacchetto la pakhlava, la qurabiya con la marmellata e un pezzo di halva: se la mamma ride, io ho fatto il mio lavoro, e se la mamma non ride, torni da me e ti sconto il prossimo.
+> 나사를 세는 사람 같은 모습이니까요, 기술자님! 이제 이탈리아 어머님께는 파흘라바와 잼 든 쿠라비야, 할바 한 조각을 봉지에 넣어 드릴게요. 어머님이 웃으시면 제 일은 한 거고, 안 웃으시면 다시 오세요, 다음 번엔 깎아 드립니다.
+CAMILLA: Non ho detto che sia per mia madre, ma l'idea mi piace: porto un po' di dolce anche a Teresa, a Tina e a Maria, che da ieri sera lavora con una tazza di tè nera come l'inchiostro. Mi dica, Hasan, qui in bazar sentite anche voi le navi, quando arrivano al porto?
+> 어머니께 드린다고는 안 했지만 아이디어는 좋아요. 테레사, 티나, 어젯밤부터 잉크처럼 시커먼 찻잔과 일하는 마리아에게도 단 것을 가져다줄게요. 하산 씨, 여기 바자르에서도 배가 항구에 올 때 느끼나요?
+HASAN: Certo, signora, perché quando arriva una nave grande arrivano i marinai con la paga e le tasche piene, e in due giorni vendo più pistacchi che in un mese di inverno. L'ultima volta, a metà mese, ne sono arrivati venti insieme, tutti con una busta e tutti con la stessa sciarpa verde, e mi hanno comprato la halva per tutta la nave.
+> 물론이죠, 부인. 큰 배가 오면 월급과 두둑한 주머니를 가진 선원들이 와서 이틀에 겨울 한 달보다 피스타치오를 더 팔거든요. 지난번 달 중순에는 스무 명이 함께 와서 모두 봉투를 들고 모두 같은 초록 목도리를 하고 배 전체 몫으로 할바를 사 갔어요.
+LUCA: Venti uomini con la stessa sciarpa verde a metà mese: sono i marinai della Santa Barbara, o quelli di qualche altra nave? Se per caso se lo ricorda, la sciarpa aveva un disegno sopra, come un'ancora o una scritta?
+> 달 중순에 같은 초록 목도리를 한 스무 명이라, 산타 바르바라 선원인가요, 아니면 다른 배인가요? 혹시 기억하신다면 목도리에 닻이나 글자 같은 무늬가 있었나요?
+HASAN: Tre ancore piccole, ingegnere, ricamate bianche sul bordo, e io le ricordo perché mia sorella cuce le stesse e le mette sui cappelli dei bambini quando va al mare. Non so di che nave fossero, ma so che il loro capo mi ha pagato in contanti, con banconote nuove, e ha preso un biglietto da visita di mio cugino per «ordinare ancora a dicembre».
+> 작은 닻 세 개요, 기술자님. 가장자리에 흰 실로 수놓았는데 제 누이가 바닷가에 갈 때 아이 모자에 같은 걸 달아 줘서 기억해요. 어느 배인지는 모르지만 그 우두머리가 새 지폐 현금으로 계산했고 «12월에 또 주문하겠다»며 제 사촌의 명함을 가져갔어요.
+CAMILLA: Tre ancore bianche sul bordo di una sciarpa verde: questa è una di quelle frasi che a Roma Dario trasformerebbe subito in una riga di colore. Grazie, Hasan, il suo racconto vale più di un chilo di pistacchi, e il chilo ce lo mette comunque in un sacchetto, per favore.
+> 초록 목도리 가장자리의 흰 닻 세 개, 로마의 다리오가 당장 색깔 한 줄로 바꿀 문장이에요. 고마워요, 하산 씨. 이야기가 피스타치오 일 킬로보다 값지지만 그래도 일 킬로는 봉지에 넣어 주세요.
+HASAN: Per voi anche due chili, che da quando sono nato nessuno mi ha chiesto dei marinai con tanta gentilezza. Tornate a trovarmi prima di partire, e se dite alla mamma italiana che il dolce l'ha scelto Hasan, mi fate un gran regalo di fine anno.
+> 두 분께는 이 킬로도 드립니다. 태어난 뒤로 이렇게 다정하게 선원 이야기를 물어본 사람이 없었어요. 떠나기 전에 또 오시고, 이탈리아 어머님께 이 과자는 하산이 골랐다고 해 주시면 올해 최고의 선물이에요.
+LUCA: Glielo prometto: Hasan ha scelto il dolce, e non sarà una bugia. Camilla, il pacco è più pesante di tutta la mia valigia, ma ti garantisco che stasera lo difenderò meglio di qualsiasi documento.
+> 약속할게요. 과자는 하산이 골랐다고, 거짓말이 아닐 거예요. 카밀라, 이 꾸러미가 제 가방 전체보다 무겁지만 오늘 밤 어떤 서류보다도 잘 지킬게요.
+
+# SCENE 9 — LA MAPPA LOGISTICA
+CAMILLA: Eccoci sul tetto dell'albergo, con il vento che gioca con i fogli e la città che brilla come un mosaico di vetro rotto. Ho portato un foglio grande e tre pennarelli, e Dario ha promesso che Maria ci aiuterà dalla videochiamata a non perdere i pezzi.
+> 호텔 옥상에 왔어요. 바람이 종이를 가지고 놀고 도시는 깨진 유리 모자이크처럼 반짝여요. 큰 종이 한 장과 펜 세 자루를 가져왔고, 다리오는 마리아가 화상 통화로 조각을 놓치지 않게 도와줄 거라고 약속했어요.
+LUCA: Prima di cominciare, una regola mia, da uomo che ha fatto il restauratore per finta e il poeta per caso: nella mappa scriviamo solo quello che abbiamo visto, quello che ci hanno detto e quello che abbiamo letto in carte pubbliche, e a ogni riga mettiamo la sua lettera, A, B o C, come ha insegnato il vecchio pilota.
+> 시작하기 전에 제 규칙을 하나 말할게요. 가짜 복원가에 우연한 시인으로 살았던 사람의 규칙인데, 지도에는 우리가 본 것, 들은 것, 공개 문서에서 읽은 것만 쓰고 줄마다 A, B, C 등급을 붙여요. 늙은 도선사가 가르쳐 준 대로요.
+MARIA: Perfetto, e io propongo un ordine di lettura per la mappa: da sinistra a destra, come si legge un contratto. A sinistra il carico, in mezzo la nave, a destra le persone, e sopra tutto, con un tratto tratteggiato, la parola «Casa», perché finché non la vediamo firmare resta un'ipotesi.
+> 완벽해요. 저는 지도 읽는 순서를 제안할게요. 계약서처럼 왼쪽에서 오른쪽으로요. 왼쪽에 화물, 가운데 배, 오른쪽에 사람들, 그리고 모든 것 위에 점선으로 «카사»라는 단어를 적어요. 서명하는 걸 보기 전까지는 가설이니까요.
+CAMILLA: Comincio dal carico: a Baku, sul pontile sette, «condensato, seimila tonnellate», con la polizza di carico che indica come destinatario una società di Palermo e come «parte da avvisare» una fiduciaria. L'osservato è il pescaggio, che per ora vedremo solo il quattordici, e lo scrivo con la matita, in attesa.
+> 화물부터 시작할게요. 바쿠 칠 번 부두의 «응축유 육천 톤», 선하증권에는 수하인이 팔레르모의 회사, «통지처»가 수탁 회사로 되어 있어요. 관찰된 것은 흘수인데 십사 일에야 볼 수 있으니 일단 연필로 기다림 표시를 해 둘게요.
+LUCA: Aggiungo la nave: «Santa Barbara dei Naviganti», bandiera di Panama, numero IMO che Dario ha già verificato con la fiancata e con la scheda del puntino, venti anni di vita, un cambio di nome sei anni fa. Verde, perché l'ho visto io con il binocolo del signor Farid.
+> 배를 추가할게요. «산타 바르바라 데이 나비간티», 파나마 깃발, 다리오가 뱃전과 점 정보 카드로 이미 확인한 IMO 번호, 선령 이십 년, 육 년 전 이름 변경이 있어요. 초록색으로요. 파리드 씨의 쌍안경으로 제가 직접 봤으니까요.
+MARIA: Il cambio di nome, aggiungo io, è curioso: prima si chiamava «Marina Elisa» e apparteneva a un armatore genovese, poi è passata a un altro, poi a una società maltese, e in ogni passaggio è sparito un indirizzo. In quattro anni la nave ha avuto tre proprietari e un solo equipaggio, il che è come cambiare tre volte la proprietà di una casa lasciando in cucina la stessa nonna.
+> 이름 변경에 대해 제가 덧붙이면 흥미로워요. 이전 이름은 «마리나 엘리사»였고 제노바 선주 소유였다가 다른 사람, 그다음 몰타 회사로 넘어갔는데 이전할 때마다 주소 하나씩 사라졌어요. 사 년간 배는 주인이 셋이었는데 선원은 한 팀이에요. 부엌에 같은 할머니를 둔 채 집 주인만 세 번 바꾼 격이죠.
+LUCA: E adesso le persone: il pilota Farid, che è un testimone onesto e non vuole nomi; l'agente «Khazar Marine Services», che prenota il molo e porta i pagamenti all'equipaggio; il signore con l'impermeabile verde che guardava il tabellone senza scrivere. Questo ultimo lo metto con un punto interrogativo.
+> 이제 사람들이에요. 정직한 증인이고 이름을 원치 않는 도선사 파리드, 부두를 예약하고 선원에게 지불금을 가져다주는 대리점 «하자르 마린 서비시스», 쓰지 않고 게시판을 보던 초록 방수복 남자. 마지막은 물음표를 붙여 둘게요.
+CAMILLA: E poi i soldi, in blu, perché a Palermo il blu era il colore dei contanti: i marinai che pagano in contanti con banconote nuove e le tre ancore bianche sulla sciarpa verde, tutto da Hasan. Scrivo «testimone commerciale, B», e a margine «tre ancore = Tre Ancore?», perché la coincidenza mi fa prudere le mani.
+> 그리고 돈은 파랑으로요. 팔레르모에서 파랑이 현금 색이었으니까요. 새 지폐로 현금 계산하는 선원들과 초록 목도리의 흰 닻 세 개, 전부 하산에게서 들은 거예요. «상인 증언, B»라고 쓰고 여백에 «닻 세 개 = 트레 안코레?»라고 적을게요. 우연이 손을 근질거리게 해요.
+MARIA: Collego la freccia dalla nave alla società di Valletta, poi all'agenzia, poi a «Tre Ancore», e le metto una linea tratteggiata perché non ho ancora un documento che dica «proprietà». Vittoria, vuole aggiungere qualcosa prima che chiudiamo il primo livello della mappa?
+> 배에서 발레타 회사로, 그다음 대리점으로, 트레 안코레로 화살표를 이을게요. «소유»라고 적힌 문서가 아직 없으니 점선으로 그어요. 비토리아, 첫 번째 층을 닫기 전에 덧붙이실 게 있나요?
+VITTORIA: Una cosa sola, e la dico con la mia voce da pranzo, quando la verità esce insieme al pane: una mappa logistica non serve a dire «chi è colpevole», serve a dire «dove si può guardare ancora». Dalle quattro cose che avete davanti, scegliete la più economica da verificare, e quella verificatela per prima.
+> 하나만요. 식사 때의 목소리로, 진실이 빵과 함께 나오는 시간처럼 말할게요. 물류 지도는 «누가 유죄인가»를 말하려는 게 아니라 «어디를 더 볼 수 있는가»를 말하려는 거예요. 눈앞의 네 가지 중 확인 비용이 가장 싼 것을 골라 먼저 검증하세요.
+DARIO: La più economica è la data, Vittoria, perché il quattordici è già sul calendario e la nave arriverà sotto gli occhi di chiunque. Basta stare sulla banchina sette con una macchina fotografica da turista e un tè, e vedere se il pescaggio, i tubi e le persone raccontano la stessa storia.
+> 가장 싼 건 날짜예요, 비토리아. 14일은 이미 달력에 있고 배는 누구의 눈앞에도 도착할 테니까요. 관광객 카메라와 차를 들고 칠 번 부두에 서서 흘수와 호스와 사람들이 같은 이야기를 하는지 보면 돼요.
+VITTORIA: Così si fa. Nessuno sale a bordo, nessuno chiede documenti, nessuno fotografa i volti dell'equipaggio: si guarda dalla riva e si conta. E a Roma, intanto, io preparo il tavolo con la clausola nove, perché l'ombrello da solo non spiega perché la nave porti sempre la stessa data.
+> 그렇게 하는 거예요. 아무도 배에 오르지 않고, 서류를 요구하지 않고, 선원 얼굴을 찍지 않아요. 강가에서 보고 세는 겁니다. 그사이 로마에서는 제가 9조 테이블을 준비하죠. 우산만으로는 배가 왜 늘 같은 날짜를 가져오는지 설명이 안 되니까요.
+LUCA: Ho una sensazione che il quaderno del signor Farid mi abbia attaccato come un dolce troppo buono: tra quattro giorni sarò lì, con le mani in tasca e la sciarpa di Tina. Chiudo la mappa con una frase: «dichiarato contro osservato», e sotto, tre righe vuote per quello che non sappiamo ancora.
+> 파리드 씨의 수첩이 너무 맛있는 과자처럼 제게 붙은 느낌이에요. 나흘 뒤 저는 주머니에 손을 넣고 티나의 목도리를 두른 채 거기 있겠죠. 지도는 한 문장으로 닫을게요. «신고 대 관찰», 그 아래 아직 모르는 것을 위한 빈 줄 세 개를 두고요.
+
+# SCENE 10 — IL QUATTORDICI
+MARIA: Vi lascio con un ultimo dato, e non dormo da quando l'ho visto: ho confrontato le date dei passaggi della «Santa Barbara» con le date dei pagamenti trimestrali delle commissioni d'agenzia. Nei quattro trimestri che vedo, la fattura porta sempre il quindici del mese di chiusura, cioè il giorno dopo l'arrivo della nave.
+> 마지막 자료를 하나 드릴게요. 보고 나서 잠을 못 잤어요. «산타 바르바라»의 통과 날짜를 대리점 수수료의 분기 지급 날짜와 대조했어요. 제가 보는 네 분기에서 송장은 늘 결산 달 15일이에요. 즉 배가 도착한 다음 날이죠.
+LUCA: Quindi il giorno in cui il porto è pieno di sacchi, di tubi e di marinai è anche il giorno in cui un foglio scrive «pagato». E Tripoli, Maria, ti ricordi cosa avevano appeso nel capannone accanto al contatore?
+> 그러니까 항구가 자루와 호스와 선원으로 가득한 날이 종이에 «지급 완료»가 적히는 날이기도 하군요. 그리고 트리폴리는, 마리아, 계량기 옆 창고에 뭐가 걸려 있었는지 기억나?
+MARIA: Lo ricordo benissimo: un calendario con il quattordici cerchiato in rosso e due parole a mano, «la festa del contratto». Marwan, l'ingegnere, ci aveva detto che quel giorno la squadra non lavorava e che le firme sul registro si cambiavano più volte del solito, e io all'epoca pensavo fosse una frase poetica.
+> 아주 잘 기억해요. 14일에 빨간 동그라미가 쳐진 달력과 손으로 쓴 두 단어, «계약의 축제». 엔지니어 마르완이 그날은 팀이 일하지 않고 장부의 서명이 평소보다 더 자주 바뀐다고 했는데, 저는 그때 시적인 표현인 줄 알았어요.
+CAMILLA: Una festa che comincia a Tripoli con un calendario, passa da una nave a Baku con una scritta in gesso e finisce in una fattura maltese è una festa con tre sedi e un solo cuoco. Chi sia il cuoco, adesso, è l'unica domanda che mi toglie il sonno.
+> 트리폴리 달력에서 시작해 바쿠 분필 글씨의 배를 거쳐 몰타 송장에서 끝나는 축제는 장소 셋에 요리사 하나의 축제예요. 그 요리사가 누구냐가 지금 제 잠을 앗아 가는 유일한 질문이에요.
+DARIO: E io ho un altro dettaglio, ragazzi, che non volevo dire per scaramanzia: il campo «destinazione» del segnale della Santa Barbara, da stamattina alle nove, non dice più «BAKU» ma «BKU 14 DEC». Una nave che scrive la data nel campo della destinazione è una nave a cui hanno detto di scrivere la data.
+> 그리고 여러분, 징크스 때문에 말하지 않으려던 세부 사항이 하나 더 있어요. «산타 바르바라» 신호의 «목적지» 칸이 오늘 아침 아홉 시부터 더 이상 «BAKU»가 아니라 «BKU 14 DEC»예요. 목적지 칸에 날짜를 쓰는 배는 날짜를 쓰라는 말을 들은 배죠.
+LUCA: Non lo scrivo come prova, lo scrivo come «una luce»: il quattordici, e Dicembre, l'ultimo mese della firma. Se i tre numeri non coincidono per caso, allora a Baku, a Tripoli e a Valletta qualcuno sta suonando lo stesso spartito, e a noi tocca scoprire chi tiene il tempo.
+> 증거로 적는 게 아니라 «등불»로 적을게요. 14일, 그리고 12월, 서명의 마지막 달. 세 숫자가 우연히 맞는 게 아니라면 바쿠, 트리폴리, 발레타의 누군가가 같은 악보를 연주하고 있고, 우리는 누가 박자를 맞추는지 찾아야 해요.
+VITTORIA: Domani mattina partite con il primo volo, e Dario, Maria e io vi aspettiamo a Roma con la tabella del prezzo. Luca, non so se ti è venuto in mente, ma il fee, la nave e il calendario sono tre fili, e io voglio vedere dove un filo si annoda con la clausola nove.
+> 내일 아침 첫 비행기로 출발하세요. 다리오, 마리아, 저는 가격표를 가지고 로마에서 기다릴게요. 루카, 떠올렸는지 모르겠지만 수수료와 배와 달력은 실 세 가닥이고, 저는 한 가닥이 9조와 매듭지어지는 곳을 보고 싶어요.
+LUCA: Tre fili e un nodo, Vittoria, e mi viene da dire che il nodo si chiama «clausola». Aspettavo da giorni il momento di dire a Camilla che il pilota ha ragione: le navi non sbagliano mai le date, ma i contratti, qualche volta, le comprano.
+> 세 가닥과 매듭, 비토리아. 매듭의 이름은 «조항»이라고 말하고 싶어요. 며칠 전부터 카밀라에게 도선사의 말이 옳다고 말할 순간을 기다렸어요. 배는 날짜를 절대 틀리지 않지만 계약은 가끔 날짜를 삽니다.
+CAMILLA: E io, prima di partire, vado a portare a Farid un sacchetto di pakhlava e un tè nero di Roma che ho nel bagaglio. Gli devo molto: ci ha insegnato che una nave porta il suo nome come un vestito, ma il numero lo porta nel ferro, e la verità, di solito, sta nel ferro.
+> 저는 떠나기 전에 파리드 씨에게 파흘라바 한 봉지와 짐에 넣어 둔 로마의 홍차를 가져다드리러 갈게요. 신세를 많이 졌어요. 배가 이름은 옷처럼 입고 번호는 쇠에 지니고 있으며, 진실은 보통 쇠에 있다고 가르쳐 주셨으니까요.
+LUCA: Digli che il quattordici ci vediamo di nuovo, ma da lontano, come due turisti che non hanno capito niente. Poi mettiamo il telefono in modalità aereo e andiamo a dormire: domani Roma ci aspetta con una pagina bianca e con la parola più noiosa e più pericolosa del mondo, cioè «clausola».
+> 14일에 다시 만나자고 전해 줘요. 다만 멀리서, 아무것도 이해하지 못한 두 관광객처럼요. 그런 다음 폰을 비행기 모드로 두고 자러 가요. 내일 로마가 빈 종이와 세상에서 가장 지루하고 가장 위험한 단어, «조항»과 함께 기다리니까요.
+
+# EXPRESSIONS
+Chi paga, chi noleggia, chi possiede? | 누가 내고, 누가 빌리고, 누가 소유하는가? | 항구의 세 질문 정리
+Il nome è un vestito | 이름은 옷이다 | 선체 번호(IMO)는 바뀌지 않는다는 뜻
+Il numero la segue fino al cantiere di demolizione. | 번호는 해체 조선소까지 배를 따라간다. | 선체 식별 번호의 성격
+Una domanda con una forma | 모양을 가진 질문 | 신호 공백은 증거가 아니라 질문
+Dichiarato contro osservato | 신고 대 관찰 | 장부와 눈으로 본 것의 비교
+Ordinare tre pizze e mangiarne due | 피자 세 판을 주문하고 두 판만 먹다 | 신청량 대 배분량의 비유
+Un'ipotesi, non una prova. | 가설이지 증거가 아니다. | 판단을 미루는 표현
+Da verificare con la clausola | 조항으로 확인할 것 | 가설 표시 메모
+Il portiere sa chi paga il conto. | 포터는 누가 계산하는지 안다. | 대리점의 역할 비유
+Un pilota che pettegola è un pilota che dopo sei mesi non ha più amici. | 험담하는 도선사는 친구를 잃는다. | 증언자의 선
+Normalmente il calendario è quello di un contratto, non quello del cielo. | 그 달력은 하늘이 아니라 계약의 것이다. | 날짜 패턴을 읽는 법
+Mi riservo di verificare. | 확인할 권리를 남겨 둡니다. | 루카의 입버릇, 신중한 표현
+Una luce, non una prova. | 증거가 아니라 등불이다. | 약한 단서를 과장하지 않기
+Mi scusi la curiosità, ma questo nome le dice qualcosa? | 호기심을 용서하세요, 이 이름이 짚이는 게 있나요? | 정중하게 던지는 확인 질문
+Se fosse una coincidenza, sarebbe un'ottima coincidenza. | 우연이라면 아주 훌륭한 우연이다. | 의심을 담은 위트
+La commissione d'indirizzo | 주소 수수료 | 용선 계약의 전통 항목
+Cugini, per ora, e non fratelli. | 지금은 사촌이지 형제가 아니다. | 두 패턴의 관계를 조심스럽게 분류
+Una nave a cui hanno detto di scrivere la data | 날짜를 쓰라는 말을 들은 배 | 목적지 칸의 이상 징후
+Tre fili e un nodo | 실 세 가닥과 매듭 | 단서들이 한 조항에서 만난다는 뜻
