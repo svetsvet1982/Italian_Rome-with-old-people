@@ -131,3 +131,28 @@
 - 16화(월 밤~화 04:00): Procura 사회복지사 dott.ssa Elisa Marchesi(11년, 첫 24시간 «porta unica»). 위험 점수: 위협 4.5×취약성 5, 시간 «rosso». 탈출: via Savona 공동 숙소, Sergio(파란 재킷)가 문 감시 → Ginevra가 Francesca를 약국에 데려가고 «물집→택시→응급실» 연기(Sergio는 병원에 있다고 믿음) → 약사가 안쪽 방에서 통화 → 안뜰 문 via Vigevano. 신호 «tè». 안전가옥 via Solari(나빌리 인근, 2층, 안에서 잠김; 아는 사람: Anselmi·Marchesi·마리아·비토리아·«signora dei biscotti»). 계획 C: Malpensa 04:30 반인신매매 운영자+사복 경찰. Carla는 07:00까지 안전가옥. 테레사의 양파빵 수프(Todi에서 보냄). Francesca: 조모(루마니아), 답 없는 남동생, 떠난 동료 Tania(실명·장소 기록 없음). 여권은 법적 경로로 후에 회수. 끝: «Il signor Alberto non è il capo. Il capo si chiama il Presidente.» → 루카가 1부 «Presidente» 편지 기억, 손에 «Presidente: dove l'ho già sentito?»; 다리오·마리아 «coincidenza / eco» 두 열.
 - 17화(화요일): 루카(Bernardi)는 NDA를 금요일로 연기(Silvia: «ogni riga» 읽으라고 조언). 09:40 Paschi 통화(루카 참여자 녹음): «dove potrebbe essere andata», 변호사 Avv. Massimo Bertacchi가 «molta carta»(명예훼손 diffida)를 Procura 접수처에 직접 전달; Sergio가 검은 차로 Procura 맞은편 대기(다리오가 번호판 촬영). 진술: 21:12~00:51 Procura 영상녹음; 참석 Anselmi·Marchesi·국선 변호사 Avv. Gaia Lombardi·마리아(지원인, 무언); AISE 없음; Francesca는 이탈리아어 선택. 내용: 2년 전 3월 입국(어머니 독감을 이유로), 월세 선지급·«spese iniziali» 1,800·계속 늘어나는 빚; 옛 여권은 «per il visto»(영수증 «custodia temporanea»); «L'ospitalità è una mia scelta» 암송 강요; 12.12 파티 후 빚 +1,200; 휴대폰 압수·23:00 통금·어머니와 통화 시 항상 옆에 사람; Silvia가 사무실 금고에 여권·서류 보관, Sergio 실행, Alberto 발언. «non ricordo» 항목: 서명·날짜, 영수증 서명자, 봉투 색, 쪽지 줄 수. 진술은 수요일 오후 계속. Anselmi가 Silvia·여권 유도질문 철회; Lombardi 요청 2분 휴정(23:41–23:43). 야간 데스크 단서: 23:40 베이지 코트에 스카프 쓴 여성이 Agente Bruni에게 «per la dottoressa Anselmi, da chi ha tenuto il calendario» USB 봉투 전달(Silvia와 일치 B; 수요일 아침 기술자 입회 개봉). Ginevra: Francesca가 안전한지만 물음, 증언 준비됨(오늘 밤은 아님). 끝: Anselmi가 증인 안전상 이유로만 알림: Francesca가 «il Presidente»(매년 9월 파란 잉크 두 줄; 신입에게 «Il Presidente non perdona i debiti»)를 증언; 루카가 1부 «two lines» 모티프를 알아봄; Anselmi «Il fascicolo di Francesca è mio, dottore, e lo tengo pulito.»; 비토리아가 1분 허용·회의록에 이름 없음.
 - 18화(2부 피날레): 등록부 «Calcestruzzo» CL-0417 = Bruno Vaccari, 6년 전 3월 14일 카드, 등록자 Dott. Corrado Ranieri(3년 전 퇴직, 생존·해변에서 폰 꺼짐, 처리는 검찰 판단). 봉인 봉투; 보고·지급·부서명 없음, 튀니스 «missione di contatto» 출장 승인 11건(Ranieri 단독 서명); 시스템 입력일이 카드보다 2년 늦음; CL-0417이 416·418 사이. Graziani가 11:14 봉투 개봉(조서), 마리아는 모든 서류에서 제외(슈퍼마켓 동료 위장 호위). 유출 경로: Ranieri의 «collegamento esterno» 프로필(비활성화 안 됨)이 6개월간 Vaccari 카드를 3회 열람, Bernardi/Benedetti 연결 노출(누가 썼는지는 미정). 세 건 유출 판단: 비테르보 닭 사진=가정 내 유출(Todi는 안전), 마리넬리의 «Paschi» 말실수=미설명, 마리넬리–Vaccari 연결은 Sabauda 언급뿐(점선). 카나리아 트랩: 회의 시각·방만 다른 3개 버전, C만 «sala quattro, nel pomeriggio» 반응, Bosio(Vaccari 회계사)가 41초 통화에서 반복(Anselmi 결정문). 개혁: 구 연락 프로필 일요일 21:04 폐쇄(증인 2명); 등록 시 서명 2개, 2년 무보고 휴면 검토, 분기 점검; 표어 «Verifichiamo prima di giudicare, e proteggiamo prima di verificare». Vaccari 면담: 토 16:00 밀라노 재무경찰 사무실(Anselmi·변호사): «amico dello Stato», 튀니스 상자는 «un servizio», «numero di collegamento»를 먼저 말함, Paschi·여성 모름, 석방; 등록은 정지(삭제 아님, 보호 효력 없음). 월요일 새벽: Ginevra 05:40 Procura 출두(Paola 통화, 마리아 우측, Anselmi 수령; 루카 «Bentornata»); 06:12 Donati가 가운 차림 Paschi 체포 보고; «세 자매» 압수수색; Sergio 도주(«irreperibile»). Silvia가 06:31 황동 열쇠 «C-2» 자진 제출 → 서랍: 빨간 가죽 «Gentilezze»(공무원 이름·금액), 손글씨 송장 48장, 외장디스크 3, 날짜 테이프 상자; Donati 봉인. EPO가 Cartago Silicon의 Q-Mem 특허 출원을 정지(Elena 보고; 쌍둥이 그림 «il ladro restituisce il giocattolo»). 부모는 Todi에 1주 더, 알도 «Il resto è silenzio»; Marta 파네토네 10시 완판. 시즌 후크: 마리넬리의 초록 천 시집 «Per Luca, con affetto»(1993 등불 종이 필체) → 비토리아가 봉인해 Anselmi에게; 루카 «Non ho paura dei libri». 비토리아가 «Il gas del Mediterraneo»(트리폴리–시칠리아–바쿠) 파일 전달: 팔레르모 San Gaetano dei Naviganti 제단 복원가로 위장, 10일 뒤 출발; Lo Bue «il cannolo lo offro io».
+
+## 시리즈 규칙 추가 (사용자 요청)
+- 밀라노가 배경인 화는 브레라(Brera) 지구를 무대 전면에 내세운다: 자갈길(via Fiori Chiari·via Madonnina·via Solferino·via Brera), 피나코테카·아카데미아 인근, 식물원(Orto Botanico), 화랑·골동품점, 아페리티보 바, 동네 일상·소리를 장면과 대사에 엮는다. 상호·인물은 허구. (2부 7·8화는 이미 브레라 중심; 2부의 다른 밀라노 장면은 소급 보강 가능. 이후 5부(밀라노 포함) 등에 적용.)
+- «La Casa»: 시리즈 전체를 관통하는 상위 조직 이름(기획서 1부 후크 «라 카사의 첫 흔적»). 1부의 «Confraternita della Lanterna»와 마에스트로/«Presidente»는 La Casa의 가장 오래된 핵심으로 해석한다. 3부에서 처음 «La Casa»라는 이름이 계약서와 장부에 등장.
+
+## 3부 «Il gas del Mediterraneo» (지중해 가스) — 트리폴리·시칠리아·바쿠 — 15화 — 복원가 3부작(실) 1부 — 난이도 B1~B2
+후크: 지중해 가스 중개인과 거점 성당. 루카가 복원가로 위장해 팔레르모 San Gaetano dei Naviganti 제단화 복원 의뢰로 중개인 저택에 진입. 안료·균열 감정이 첩보 기술과 겹침. 시즌말: 계약서의 가격 조항이 «La Casa»의 이익으로 설계됨.
+팀(3~5부): 감정사 CAMILLA DE ANGELIS(44, 복원·감정 전문가, 실험실 로마), 운전 NANDO ESPOSITO(50, 나폴리 출신, 전직 랠리 드라이버, 말 많음), 변장 TINA CAPUANO(52, 극장 의상 담당, 알도의 오랜 친구), 분석 DARIO FIORE + MARIA BORG, 작전국장 VITTORIA CORSINI, 팔레르모 LO BUE. 신규 인물: COMMENDATORE ACHILLE SANFILIPPO(66, 가스 중개인, 성당 후원자, 팔레르모 저택), DON PINO ARENA(68, 성당 주임신부), 허구 회사 «Mediterranea Gas Italia»(MGI), «Nuova Sirte Energia»(리비아 측), «Caspian Link»(아제르바이잔 측). 모든 기관 허구.
+| 화 | 제목 | 무대 | 줄거리 | 첩보 기술 |
+|---|---|---|---|---|
+| 1 | L'altare di San Gaetano (산 가에타노 제단) | 팔레르모 | 루카가 복원가 «Luca Messina»로 성당 입성. 카밀라 합류. | 위장 직업 숙달 |
+| 2 | Il mediatore (중개인) | 팔레르모 | 산필리포 저택 방문, 소장품 평가. | 목표 평가 |
+| 3 | Pigmenti e crepe (안료와 균열) | 팔레르모 | 그림 속 안료·균열로 위작·가치 이전 구조 발견. | 미술품 감정(진위 판별) |
+| 4 | Il contratto (계약서) | 팔레르모·로마 | MGI 장기 공급 계약 정독. | 계약서 정독과 숨은 조항 |
+| 5 | Tripoli | 트리폴리 | 입국·현지 파트너 만남. | 적대 환경 운영 |
+| 6 | Il terminale (터미널) | 트리폴리 | 가스 터미널 공식 방문 정찰. | 현장 정찰 |
+| 7 | La guida (운전) | 시칠리아 | 나노의 추격 회피 훈련과 실전. | 차량 감시 회피 |
+| 8 | Il travestimento (변장) | 시칠리아 | 티나의 변장으로 다른 신분 진입. | 변장과 신원 변경 |
+| 9 | Baku | 바쿠 | 외교 리셉션 정보 수집. | 접대 자리 정보 수집 |
+| 10 | Il Caspio (카스피) | 바쿠 | 유조선·가스 물류 추적. | 물류·선박 추적 |
+| 11 | La clausola (조항) | 로마 | 가격 조항 역설계. | 가격 공식 역설계 |
+| 12 | Il messaggio nascosto (숨은 메시지) | 팔레르모 | 비밀 통신 방식 해독. | 은닉 통신 |
+| 13 | Il disertore (변절자) | 바쿠 | 변절 의사를 보이는 내부자 평가. | 변절자·내부 제보자 평가 |
+| 14 | La messa in scena (연출) | 팔레르모 | 알도·티나의 극장식 기만 작전. | 기만 작전 |
+| 15 | La pala d'altare (제단화) | 팔레르모·로마 | 증거 정리, 계약서의 가격 조항이 La Casa의 이익으로 설계됐음이 드러남. | 증거 브리핑 |

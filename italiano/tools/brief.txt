@@ -7,3 +7,4 @@ QUALITY RULES: ≥140 turns total (aim 140–160); turns may be long (2–4 sent
 When done, run `python3 -I tools/validate.py src/<file>` and fix every ERR until it passes. Do not build docx, do not touch other files (only your own src file), do not commit. Report back in ≤8 lines: stats, final hook, and new continuity facts (names, objects, places, dates, who-knows-what) later episodes must respect.
 
 YOUR EPISODE:
+(SERIES RULE from the user: whenever an episode has scenes set in Milan, make the BRERA district a foregrounded stage — its cobbled lanes (via Fiori Chiari, via Madonnina, via Solferino, via Brera), the Pinacoteca/Accademia area, the Orto Botanico, galleries, antiquarian shops, bars with aperitivo, the Brera neighbourhood's daily life and sounds — woven into scenes and dialogue, not just a name. Keep invented venues fictional; no real businesses or real people.)
