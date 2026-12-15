@@ -1,0 +1,371 @@
+# META
+part: 1
+ep: 2
+title_it: La pagina strappata
+title_ko: 찢긴 페이지
+subtitle: L'elenco del porto · 로마
+level: A2 일상 + B1 서사 + B2 전문 장면
+setting: 몰타–로마 비행기, 피우미치노 공항, 팔라초, 분석실, 테스타초와 일요일 가족 식탁
+technique: 미행 탐지·역감시 (surveillance detection)
+note: 루카는 명단 첫 장의 복사본만 들고 몰타에서 로마로 돌아오지만, 공항에서부터 누군가 따라붙는 느낌을 지울 수 없다. 미행 탐지란 '같은 사람·같은 물건을 서로 다른 장소와 시간에서 세 번 보면 우연이 아니다'라는 원칙에 따라 일부러 길을 꺾고 멈추고 유리창에 비춰 보며 뒤를 확인하는 기술이고, 역감시는 그 사실을 들키지 않은 채 쫓는 쪽의 정체를 거꾸로 파악하는 것이다. 모든 인물·기관·사건은 허구이며 실제 인물이나 단체와 무관하다. 표현 초점: 약속과 확인(Non è un caso / Mi sembra che...), 음식 주문과 식탁 대화, 의심과 추측의 표현.
+next: 3화에서 루카는 팔레르모로 날아가 '보험 감정사'라는 가짜 신분으로 항만 기록보관소에 들어간다. 다리오와 전화로 연습한 직업 용어가 과연 통할까? 그리고 1998년 입찰 파일은 왜 대출 기록만 남기고 사라졌을까.
+
+# CAST
+LUCA | 루카 베네데티(41), AISE 요원. 말수 적고 비꼬는 유머, 커피에 까다로움
+VITTORIA | 비토리아 코르시니(58), 작전국장. 식사 자리에서만 진짜 지시를 내림
+DARIO | 다리오 피오레(29), 분석관. 수다쟁이에 음식 비유 중독
+ALDO | 알도 베네데티(72), 루카의 아버지. 은퇴한 극장 프롬프터
+TERESA | 테레사 베네데티(69), 루카의 어머니. 요리와 잔소리의 달인
+MARTA | 마르타 베네데티(37), 루카의 여동생. 테스타초 제과점 주인
+MARIA | 마리아 보르그(34), 몰타 공증인 사무소 사무장, 고인의 조카
+INES | 이네스 부인, 비행기 옆자리의 수다스러운 로마 노부인
+
+# SCENE 1 — IN VOLO SOPRA IL MARE
+INES: Mi scusi, giovanotto, lei per caso ha l'aria di uno che non ama parlare in aereo. Io invece parlo sempre, soprattutto quando ho paura. Dopo il decollo mi passa, lo prometto.
+> 실례해요, 젊은이. 혹시 비행기에서 말하는 걸 싫어하는 얼굴인가요? 나는 반대로 무서울 때일수록 늘 말을 해요. 이륙하고 나면 괜찮아져요, 약속해요.
+LUCA: Non si preoccupi, signora, parli pure. Ho avuto una settimana molto silenziosa, e un po' di rumore umano mi farà bene. Mi chiamo Luca, comunque.
+> 걱정 마세요, 부인, 얼마든지 말씀하세요. 지난 한 주가 아주 조용했거든요. 사람 소리가 좀 나면 오히려 좋을 겁니다. 아무튼 제 이름은 루카입니다.
+INES: Io sono Ines, di Monteverde, e torno da una vacanza con mia sorella. Lei dice che il mare di Malta è il più bello del mondo, io le ho risposto che quello di Anzio non è affatto da meno.
+> 저는 몬테베르데에 사는 이네스예요. 언니와 휴가를 다녀오는 길이고요. 언니는 몰타 바다가 세상에서 제일 예쁘다는데, 저는 안치오 바다도 전혀 뒤지지 않는다고 대꾸했죠.
+LUCA: Sua sorella ha ragione sul colore dell'acqua, ma lei ha ragione sul pesce. A Malta ho mangiato un coniglio in umido che ancora mi sta guardando negli occhi.
+> 언니분은 물 색깔에 대해서는 맞고, 부인은 생선에 대해서는 맞습니다. 몰타에서 토끼 스튜를 먹었는데, 아직도 그 토끼가 제 눈을 쳐다보는 것 같아요.
+INES: Ah, il coniglio! Anche mio marito lo faceva con le olive, buonanima. Lei è qui per lavoro o per piacere, se non sono indiscreta?
+> 아, 토끼 요리! 돌아가신 제 남편도 올리브를 넣어서 만들곤 했어요. 일 때문이세요, 아니면 놀러 오셨어요? 제가 주제넘지 않다면요.
+LUCA: Diciamo che ero lì per una questione di famiglia degli altri. Un vecchio amico è morto e ho dovuto sistemare alcune carte, niente di più allegro di così.
+> 남의 집안일 때문에 갔다고 해 두죠. 오랜 친구분이 돌아가셔서 서류 몇 가지를 정리해야 했습니다. 이보다 더 즐거운 이야기는 없네요.
+INES: Mi dispiace tanto, davvero. Però guardi che gentile quel signore dietro di noi, mi ha cambiato il posto per farmi stare vicino al finestrino, e adesso lui è seduto in fondo accanto al corridoio.
+> 정말 마음이 아프네요. 그런데 우리 뒤에 앉은 저 신사분 좀 보세요, 제가 창가에 앉을 수 있게 자리를 바꿔 줬어요. 지금은 자기가 복도 쪽 맨 뒤에 앉아 있네요.
+LUCA: Davvero? Che cortesia rara, di questi tempi. Com'è fatto, questo benefattore, se non è scortese chiederlo?
+> 정말요? 요즘 보기 드문 친절이군요. 그 은인은 어떻게 생겼습니까, 물어봐도 실례가 아니라면요?
+INES: Giacca beige, quaranta o cinquant'anni, occhiali sottili e un giornale che non gira mai pagina. Io lo noto perché mio marito leggeva lo stesso giornale e girava le pagine ogni due minuti.
+> 베이지색 재킷에 마흔이나 쉰쯤이고, 가는 안경을 썼고, 절대 페이지를 넘기지 않는 신문을 들고 있어요. 제가 눈여겨본 건 남편이 같은 신문을 읽을 때는 2분마다 넘겼기 때문이에요.
+LUCA: Lei ha un occhio migliore di quello di molti professionisti, signora Ines. Lo dico sul serio, e le chiedo il favore di non voltarsi a guardarlo adesso.
+> 부인은 웬만한 전문가보다 눈이 좋으십니다, 이네스 부인. 진심이에요. 부탁인데 지금은 뒤돌아보지 말아 주세요.
+INES: Oddio, è un ladro? Mi sono sempre chiesta come sarebbe trovarsi dentro un film, ma nei film almeno servono il caffè.
+> 어머나, 도둑인가요? 영화 속에 들어가면 어떤 기분일까 늘 궁금했는데, 영화에서는 적어도 커피는 주잖아요.
+LUCA: Nessun ladro, stia tranquilla, è probabile che sia soltanto un uomo stanco con un giornale noioso. Ma ho imparato a non credere alle coincidenze prima di averle contate.
+> 걱정 마세요, 도둑이 아닙니다. 아마 따분한 신문을 든 피곤한 남자일 뿐이겠죠. 그래도 저는 우연을 세어 보기 전에는 믿지 않는 법을 배웠습니다.
+
+# SCENE 2 — ARRIVI A FIUMICINO
+LUCA: Signora Ines, mi permetta di portarle la valigia fino al nastro, così io faccio il cavaliere e lei mi fa da copertura senza saperlo. È uno scambio onesto.
+> 이네스 부인, 수하물 벨트까지 가방을 들어 드릴게요. 저는 기사 노릇을 하고, 부인은 모르는 사이에 제 엄호가 되어 주시는 거죠. 공정한 거래입니다.
+INES: Che bel modo di rubare un'anziana signora, mi piace! Mia nipote mi aspetta fuori con la macchina, se vuole le faccio conoscere una ragazza seria.
+> 노부인에게서 참 멋지게 훔치시네요, 마음에 들어요! 손녀가 밖에서 차를 갖고 기다리는데, 원하시면 착실한 아가씨를 소개해 드릴게요.
+LUCA: La ringrazio, ma la mia famiglia ha già una lista di candidate più lunga della fila ai controlli. Buon rientro a casa, e saluti sua sorella.
+> 감사하지만 저희 집에는 이미 후보자 명단이 보안검색 줄보다 더 깁니다. 무사히 귀가하시고, 언니분께 안부 전해 주세요.
+DARIO: Luca, ti sento da dentro l'orecchino, hai la voce di chi ha dormito poco e mangiato peggio. Dimmi che hai almeno il cartoncino di quel dolce con le mandorle che avevi promesso.
+> 루카, 이어피스로 들려요. 잠도 못 자고 제대로 못 먹은 사람 목소리네요. 약속했던 아몬드 과자 상자는 가져왔다고 말해 줘요.
+LUCA: Il dolce c'è, ma non parlarmi ora, sto camminando verso l'uscita. Se ho ragione, tra poco avrò bisogno di te con la bocca chiusa e gli occhi aperti.
+> 과자는 있어. 하지만 지금은 말 걸지 마, 출구로 걸어가는 중이야. 내 생각이 맞다면 곧 네가 입은 다물고 눈만 뜨고 있어야 해.
+DARIO: Ricevuto, la bocca è chiusa come un barattolo di capperi sotto sale. Io sono qui al terminal, nel bar davanti ai nastri, con una spremuta e la telecamera del telefono che finge di leggere.
+> 알겠어요, 입은 소금에 절인 케이퍼 병처럼 닫아 둘게요. 저는 터미널 수하물 벨트 앞 바에 오렌지 주스를 시켜 놓고, 책 읽는 척하는 휴대폰 카메라를 들고 있어요.
+LUCA: Bene. L'uomo con la giacca beige è due file dietro di me, e per la terza volta in venti minuti ha il telefono in mano senza guardarlo. Dimmi se lo vedi anche tu.
+> 좋아. 베이지 재킷 남자가 내 뒤 두 줄에 있는데, 20분 사이 세 번째로 화면은 안 보면서 전화기를 들고 있어. 너도 보이는지 말해 줘.
+DARIO: Visto, lo vedo benissimo: cammina come uno che ha l'appuntamento con la pasta al forno della nonna, cioè senza alcuna fretta ma con una direzione precisa. Aspetta, adesso ha davanti anche una donna con l'impermeabile verde.
+> 보여요, 아주 잘 보여요. 할머니표 오븐 파스타와 약속이 있는 사람처럼, 서두르지는 않는데 방향은 정확하게 걷네요. 잠깐, 이제 그 앞에 녹색 레인코트를 입은 여자도 있어요.
+LUCA: L'impermeabile verde era sul volo, l'ho vista imbarcarsi dopo di me e non ha mai preso il bagaglio. Chi non ritira la valigia in un aeroporto sta già lavorando.
+> 녹색 레인코트는 비행기에도 있었어. 나보다 늦게 탑승했는데 짐을 한 번도 찾지 않았지. 공항에서 짐을 찾지 않는 사람은 이미 일하는 중이야.
+DARIO: Due persone, quindi, e due modi diversi di fingere. Che faccio, avverto la direttrice o aspettiamo di cucinare il sospetto a fuoco lento?
+> 그럼 두 사람이고, 가장하는 방식도 서로 다르네요. 국장님께 알릴까요, 아니면 의심을 약한 불에 천천히 끓여 볼까요?
+LUCA: Né l'una né l'altra cosa, per ora. Prendo il treno per Termini come un turista qualunque, e tu mi dici se qualcuno sale nella mia carrozza o in quelle vicine.
+> 지금은 어느 쪽도 아니야. 평범한 관광객처럼 테르미니행 기차를 탈 테니까, 내가 탄 칸이나 옆 칸에 누가 타는지 네가 알려 줘.
+DARIO: E il tuo dolce con le mandorle? Se ti inseguono per quello, Luca, ti avverto che io sono già dalla loro parte.
+> 그리고 아몬드 과자는요? 그것 때문에 쫓아오는 거라면, 미리 말해 두는데 저는 이미 그쪽 편이에요.
+
+# SCENE 3 — AL PALAZZO: IL RAPPORTO
+VITTORIA: Sei in ritardo di quaranta minuti, Luca, e hai la faccia di chi ha fatto tre volte il giro dell'isolato. Siediti, il caffè è sulla scrivania e per una volta non l'ha fatto la macchinetta.
+> 40분 늦었어, 루카. 그리고 동네를 세 바퀴쯤 돈 사람 얼굴이야. 앉아. 커피는 책상 위에 있어, 이번에는 자판기가 만든 게 아니야.
+LUCA: Ho preferito arrivare in modo noioso: treno, metropolitana, un cambio inutile, poi un taxi preso dalla fila sbagliata. Ti racconto tutto, ma prima assaggio questo caffè perché mi insospettisce.
+> 일부러 지루하게 왔어. 기차, 지하철, 쓸데없는 환승, 그다음엔 일부러 잘못 선 줄에서 택시. 다 말해 줄게, 그 전에 이 커피부터 맛볼게. 수상하거든.
+VITTORIA: Insospettirti è il tuo mestiere, e infatti ti pago per questo. Allora, dall'inizio: il notaio, la nipote, la cassetta di sicurezza, e che cosa hai portato a casa.
+> 의심하는 게 네 직업이고, 그래서 월급을 주는 거야. 자, 처음부터. 공증인, 조카, 대여금고, 그리고 네가 무엇을 가져왔는지.
+LUCA: Il notaio Vella è morto d'infarto, almeno così dice il certificato, e la nipote Maria Borg gestisce lo studio con un sangue freddo che farebbe invidia a un chirurgo. Mi ha dato una chiave e una lettera scritta con la calligrafia di un uomo che sapeva di non avere tempo.
+> 벨라 공증인은 심근경색으로 사망했어, 적어도 진단서에는 그렇게 되어 있어. 조카 마리아 보르그가 사무소를 운영하는데, 외과 의사도 부러워할 침착함이야. 나에게 열쇠 하나와 편지를 줬는데, 시간이 없다는 걸 아는 사람의 필체였어.
+VITTORIA: E nella cassetta c'era l'elenco del porto, o almeno quello che resta. Dimmi come l'hai trovato, senza adornarlo come fa tuo padre con le sue storie.
+> 그리고 금고에는 항구 명단이 있었다지, 정확히는 남은 부분이. 어떻게 발견했는지 말해, 네 아버지가 이야기에 장식 붙이듯 꾸미지 말고.
+LUCA: C'era una sola pagina, la prima, dentro una busta di carta pesante. Il resto era stato strappato con precisione, lungo la rilegatura, da una mano che non aveva fretta. Ho fatto una fotocopia in banca e ho lasciato l'originale dove l'ho trovato.
+> 한 장뿐이었어, 첫 장. 두꺼운 종이 봉투 안에 있었고. 나머지는 제본선을 따라 정확하게, 서두르지 않는 손으로 뜯겨 있었어. 은행에서 복사해 왔고 원본은 있던 자리에 두었어.
+VITTORIA: Hai lasciato l'originale? Spiegami perché, perché la prudenza mi dice di tenerlo in cassaforte e la tua faccia mi dice che hai un motivo migliore.
+> 원본을 두고 왔다고? 이유를 설명해. 신중하게 보면 금고에 보관해야 하는데, 네 표정은 더 나은 이유가 있다고 말하고 있어.
+LUCA: Se l'originale sparisce, chi ha strappato le altre pagine capisce subito che qualcuno è arrivato prima di lui. Se resta dov'è, crede ancora di avere il vantaggio, e un uomo che si sente in vantaggio sbaglia con più calma.
+> 원본이 사라지면 나머지를 뜯어 간 쪽은 누군가 자기보다 먼저 왔다는 걸 바로 알아. 그대로 두면 아직 자기가 유리하다고 믿고, 유리하다고 믿는 사람은 더 여유롭게 실수하지.
+VITTORIA: Ragionamento da scacchista, mi piace e non mi tranquillizza. Che cosa c'è scritto su questa pagina, o meglio, che cosa ti ha colpito?
+> 체스 두는 사람의 논리군. 마음에 들지만 안심은 안 돼. 이 페이지에 뭐라고 쓰여 있어? 아니, 무엇이 네 눈에 띄었지?
+LUCA: Una colonna di nomi di santi, San Rocco, Sant'Elmo, San Nicola, e accanto a ciascuno una sigla e un numero scritto a matita. Nessun nome di persona e nessuna ditta, soltanto la processione più strana che io abbia mai visto in un documento d'affari.
+> 성인 이름이 줄지어 있어. 산 로코, 산텔모, 산 니콜라, 그리고 각각 옆에 약어와 연필로 쓴 숫자가 있어. 사람 이름도 회사 이름도 없고, 내가 업무 문서에서 본 가장 이상한 행렬이야.
+VITTORIA: Santi come nomi in codice: antico, elegante e pericoloso, perché un santo lo conoscono tutti ma nessuno sa a chi appartenga. Ne parleremo a tavola, venerdì, non in questo ufficio con le orecchie nei muri.
+> 암호명이 성인이라니. 고풍스럽고 세련됐고 위험해. 성인은 모두가 알지만 누구 것인지는 아무도 모르니까. 이 얘기는 금요일 식탁에서 하자, 벽에 귀가 달린 이 사무실 말고.
+LUCA: C'è un'altra cosa che non ti ho ancora detto: all'aeroporto ero seguito, almeno da due persone. Un uomo con la giacca beige e una donna con l'impermeabile verde.
+> 아직 말하지 않은 게 하나 더 있어. 공항에서 최소 두 명이 나를 따라붙었어. 베이지 재킷 남자와 녹색 레인코트 여자.
+VITTORIA: Lo so, Dario mi ha scritto mentre eri sul treno e io ho fatto finta di non preoccuparmi, perché la mia faccia in ascensore deve restare un'opera d'arte. Non sono nostri, e nemmeno dei colleghi dell'AISI.
+> 알아, 네가 기차에 있을 때 다리오가 메시지를 보냈고, 나는 걱정 안 하는 척했어. 엘리베이터 안의 내 얼굴은 예술 작품으로 남아야 하니까. 우리 쪽 사람도 아니고, 다른 부처 동료들도 아니야.
+LUCA: E allora chi si interessa a un foglio di santi con dei numeri a matita, a meno di ventiquattro ore dal ritrovamento?
+> 그럼 발견한 지 24시간도 안 돼서 연필 숫자가 달린 성인 목록에 관심을 가질 사람이 누구지?
+VITTORIA: Qualcuno che sapeva dove sarebbe andata la chiave, o qualcuno che ha aspettato anni che la chiave si muovesse. Per ora scendi da Dario e fagli vedere la pagina, poi uscirai a fare quella passeggiata che hai già in mente.
+> 열쇠가 어디로 갈지 알고 있던 사람이거나, 열쇠가 움직이길 몇 년이나 기다린 사람이야. 일단 다리오에게 내려가서 그 페이지를 보여 줘. 그다음엔 이미 마음먹고 있는 그 산책을 나가고.
+
+# SCENE 4 — LA STANZA DI DARIO
+DARIO: Benvenuto nella mia cucina, Luca, dove le informazioni si tagliano, si soffriggono e si servono con il contorno giusto. Quella è la fotocopia? Fammela vedere, la voglio guardare come un sommelier guarda una bottiglia.
+> 내 주방에 온 걸 환영해요, 루카. 여기서는 정보를 썰고 볶고 알맞은 곁들임과 함께 내놓죠. 그게 복사본이에요? 소믈리에가 병을 보듯 한번 볼게요.
+LUCA: Eccola, ventuno righe, ventuno santi, e una sigla di due lettere accanto a ciascuno. Il numero a matita sembra una correzione, come se qualcuno l'avesse cambiato più volte negli anni.
+> 여기 있어. 스물한 줄, 성인 스물한 명, 그리고 각각 옆에 두 글자짜리 약어. 연필 숫자는 수정한 것 같아. 누군가 해마다 여러 번 바꿨다는 듯이.
+DARIO: Sì, vedo la gomma sotto la matita, e vedo anche che la carta è leggermente più chiara ai bordi. Questo foglio non è nato in un ufficio: è stato conservato in un posto buio e asciutto, probabilmente una cassaforte vera.
+> 맞아요, 연필 밑에 지우개 자국이 보이고, 가장자리 종이도 살짝 더 밝아요. 이 종이는 사무실에서 만들어진 게 아니라 어둡고 건조한 곳에 보관됐어요. 아마 진짜 금고였겠죠.
+LUCA: Finché non abbiamo le altre pagine, tutto quello che vediamo è una crosta di pane senza il pane. Che cosa riesci a ricavarne, a parte metafore gastronomiche?
+> 나머지 페이지가 없는 한 우리가 가진 건 빵 없는 빵 껍질이야. 음식 비유 말고, 여기서 뭘 끌어낼 수 있어?
+DARIO: La crosta, Luca, è la parte che resta in bocca. Intanto la prima colonna ha ventuno santi, e gli anni dell'elenco sono trenta, dal novantaquattro al duemilaventiquattro: ventuno non può essere un caso, è troppo poco per un santo all'anno.
+> 껍질은 입에 오래 남는 부분이에요, 루카. 일단 첫 열에 성인이 스물한 명인데 명단의 기간은 94년부터 2024년까지 30년이에요. 21은 우연일 수 없어요, 1년에 성인 하나라기엔 너무 적거든요.
+LUCA: Quindi qualcuno ha ripetuto o riciclato i nomi. Un santo può nascondere più di un appalto, e un appalto può avere più di un santo, come in una ricetta di famiglia.
+> 그러니까 누군가 이름을 반복하거나 재활용했다는 말이군. 성인 하나가 입찰 여러 건을 숨길 수도 있고, 한 입찰에 성인이 여럿일 수도 있어, 집안 레시피처럼.
+DARIO: Esatto, e adesso la parte divertente, cioè la parte che non possiamo ancora mangiare: la sigla di due lettere. A. M., G. T., E. M., e così via, ma per ora sono soltanto lettere e non prove.
+> 맞아요, 이제 재미있는 부분인데 아직 먹을 수 없는 부분이죠. 두 글자 약어요. A.M., G.T., E.M. 이런 식인데 지금은 그저 글자일 뿐 증거가 아니에요.
+LUCA: Guarda la terza riga con attenzione e poi dimmi se mi sbaglio: la sigla è scritta con un inchiostro diverso dalle altre, più scuro, quasi nero.
+> 세 번째 줄을 잘 봐. 그리고 내가 틀렸는지 말해 줘. 약어가 다른 줄과 다른 잉크로 쓰였어, 더 어둡고 거의 검정이야.
+DARIO: Hai ragione, e questo mi fa venire voglia di una scansione ad alta risoluzione, ma l'originale è a La Valletta. Dobbiamo fidarci della fotocopia come ci si fida del pane del giorno prima: va bene per la zuppa, non per il panino.
+> 맞아요. 고해상도로 스캔하고 싶어지는데 원본은 발레타에 있죠. 어제 빵을 믿듯 복사본을 믿어야 해요. 수프에는 괜찮지만 샌드위치에는 안 되죠.
+LUCA: Intanto una domanda pratica prima che io esca: quanto è difficile, secondo te, farsi seguire e capire chi ti sta seguendo senza che lo sappia?
+> 나가기 전에 실질적인 질문이 하나 있어. 쫓아오는 사람에게 들키지 않고 누가 쫓아오는지 알아내는 게 얼마나 어렵다고 생각해?
+DARIO: È come accorgersi che qualcuno ti sta assaggiando la zuppa mentre la mescoli: sembra impossibile, ma se hai l'abitudine di guardare il cucchiaio, lo vedi. Hai mai sentito parlare della regola del tre?
+> 휘젓고 있는 수프를 누가 몰래 맛보는 걸 알아채는 것과 비슷해요. 불가능해 보이지만 숟가락을 보는 습관이 있으면 보이죠. 3의 법칙이라고 들어 봤어요?
+LUCA: L'ho studiata alla scuola di formazione, ma racconta tu, perché quando spieghi gli esempi ti ricordo meglio.
+> 교육원에서 배웠지만 네가 얘기해 봐. 네가 예시를 들며 설명하면 더 잘 기억나거든.
+DARIO: Una volta può essere un caso, due volte è una coincidenza, tre volte è una squadra. La stessa persona in tre luoghi diversi, o a tre orari diversi, ha un'unica spiegazione, cioè che non ci sta passando per caso.
+> 한 번은 우연, 두 번은 겹침, 세 번은 팀이에요. 같은 사람이 세 곳의 다른 장소, 혹은 세 번의 다른 시각에 보이면 설명은 하나예요. 지나가다 만난 게 아니라는 거죠.
+LUCA: E per contare bene devo guardare non soltanto le facce, perché una faccia si cambia con una sciarpa o un cappello. Vale anche per le scarpe, per lo zaino, per il modo di camminare.
+> 그리고 제대로 세려면 얼굴만 보면 안 돼. 얼굴은 목도리나 모자로 바뀌니까. 신발, 배낭, 걷는 방식도 봐야 해.
+DARIO: Esatto, io guardo sempre le scarpe, perché nessuno pensa a cambiarle in mezz'ora. Poi c'è la cosa più importante: se vuoi capire se ti seguono, devi fare qualcosa che a un normale passante non servirebbe mai.
+> 맞아요, 저는 늘 신발을 봐요. 30분 안에 신발을 갈아 신을 생각은 아무도 안 하니까요. 그리고 제일 중요한 게 있어요. 미행당하는지 알고 싶으면 평범한 행인에겐 전혀 필요 없는 행동을 해야 해요.
+LUCA: Come fermarmi di colpo, tornare indietro o entrare in un negozio senza comprare niente. Chi mi segue è obbligato a decidere se fermarsi anche lui, e quella decisione lo tradisce.
+> 갑자기 멈추거나, 되돌아가거나, 아무것도 안 사고 가게에 들어가는 거지. 따라오는 사람은 자기도 멈출지 정해야 하고, 그 결정이 그를 들키게 해.
+DARIO: Perfetto, ti mando un messaggio con tre percorsi possibili e tu scegli quello più noioso. Più è noioso, più è facile capire chi sta fingendo di annoiarsi.
+> 완벽해요. 가능한 길 세 가지를 문자로 보낼 테니 가장 지루한 길을 골라요. 길이 지루할수록 지루한 척하는 사람이 누군지 알아내기 쉬워요.
+LUCA: E io ti chiedo di sederti a un tavolino con il tuo caffè e di tenere l'occhio sulla strada. Un estraneo che ti guarda è meglio di due telecamere che non guardano nessuno.
+> 그리고 너는 커피 한 잔 들고 테이블에 앉아서 거리를 지켜봐 줘. 지켜보는 외부인이 아무도 안 보는 카메라 두 대보다 낫거든.
+
+# SCENE 5 — IL PRANZO DEL VENERDÌ
+VITTORIA: Regola numero uno del venerdì: non si parla di lavoro finché non è arrivato il primo. Regola numero due: Dario non ordina per tutti, e soprattutto non ordina il fritto misto per me.
+> 금요일 규칙 제1조, 첫 접시가 나오기 전에는 일 얘기를 하지 않는다. 제2조, 다리오는 모두를 대신해서 주문하지 않는다. 특히 나한테 모둠 튀김을 시키지 않는다.
+DARIO: Direttrice, la prego, il fritto misto non è una scelta ma una dichiarazione d'amore. Però posso rinunciare, se lei mi lascia ordinare per il tavolo i carciofi alla giudia, che sono la poesia di questa stagione.
+> 국장님, 부탁인데요, 모둠 튀김은 선택이 아니라 사랑 고백이에요. 그래도 포기할 수 있어요, 이 계절의 시 같은 유대식 아티초크 튀김을 시키게 해 주시면요.
+LUCA: Io prendo i rigatoni alla gricia, e chiedo al cameriere di portarmi il pecorino da parte. Se mi tocca ancora una volta il pecorino già mescolato, vi giuro che mi converto al riso in bianco.
+> 나는 그리치아 리가토니로 할게. 웨이터한테 페코리노는 따로 달라고 하겠어. 또 이미 섞인 페코리노가 나오면 흰쌀밥으로 개종한다고 맹세해.
+VITTORIA: Bene, adesso che il cameriere se n'è andato, parliamo. Dario, dimmi l'ipotesi più ragionevole sulla pagina, quella che puoi sostenere davanti a un capo che non ti farà sconti.
+> 좋아, 웨이터가 가고 났으니 이야기하자. 다리오, 그 페이지에 대한 가장 합리적인 가설을 말해. 봐주지 않을 상관 앞에서 방어할 수 있는 것으로.
+DARIO: Allora, la mia ipotesi principale è che i santi siano i nomi in codice dei vincitori delle gare d'appalto, e le sigle le loro iniziali. Il numero a matita potrebbe essere un anno, un lotto o un importo, ma non riesco ancora a decidere.
+> 그럼 제 주된 가설은 성인이 입찰 낙찰자들의 암호명이고 약어는 그들의 이니셜이라는 거예요. 연필 숫자는 연도일 수도, 구획일 수도, 금액일 수도 있는데 아직 결정을 못 하겠어요.
+VITTORIA: Un'ipotesi è un antipasto, non è un pasto. Luca, tu che hai guardato la carta con i tuoi occhi, che cosa ti dice l'istinto sul tipo di persona che ha scritto quei nomi?
+> 가설은 전채지 식사가 아니야. 루카, 종이를 직접 본 네 눈으로, 그 이름을 쓴 사람이 어떤 사람인지 본능적으로 뭐라고 해?
+LUCA: Uno che ama le cose in ordine, ma ordine da cattolico praticante: i santi hanno un calendario e qualcuno li ha messi in fila seguendo una logica che per noi è ancora invisibile. Non è una lista casuale.
+> 정돈된 걸 좋아하는 사람이야, 그것도 독실한 신자 식의 정돈이야. 성인에게는 달력이 있고, 누군가 우리에겐 아직 보이지 않는 논리로 줄을 세웠어. 무작위 목록이 아니야.
+VITTORIA: E la persona che ti ha fatto pedinare ama le cose in ordine quanto lui, perché due agenti non mettono a rischio un fascicolo senza una regia. Dimmi la verità, sei sicuro di averli visti davvero e non soltanto sentiti addosso?
+> 그리고 널 미행시킨 사람도 그 못지않게 정돈을 좋아해. 요원 둘을 연출 없이 서류 한 건에 투입하진 않으니까. 솔직히 말해, 정말 본 거야, 아니면 그저 느낌이 든 거야?
+LUCA: Li ho visti e li ho contati: giacca beige in aereo, nell'atrio e sul treno per Termini, impermeabile verde all'imbarco e al bar dell'aeroporto. È una ripetizione che non ho voglia di chiamare coincidenza.
+> 봤고 세어 봤어. 베이지 재킷은 비행기, 홀, 테르미니행 기차에서, 녹색 레인코트는 탑승구와 공항 바에서. 우연이라고 부르고 싶지 않은 반복이야.
+DARIO: Ho un ricordo anche del suo orologio, un modello sportivo che non ha niente a che fare con la giacca beige. La gente che si veste per non farsi notare sbaglia sempre una cosa, e quasi sempre sono le scarpe o l'orologio.
+> 저는 그 사람 시계도 기억해요. 베이지 재킷과 전혀 안 어울리는 스포츠 모델이었어요. 눈에 띄지 않으려고 옷을 입는 사람은 항상 하나를 틀리는데, 대개 신발이나 시계예요.
+VITTORIA: Ecco i rigatoni, e per favore nessuno parli finché non ha assaggiato. Dopo il primo boccone ti dico che cosa voglio, Luca: stasera e domani non cambi niente della tua vita, vai a casa, vai da tua madre, e lasci che ti guardino.
+> 리가토니가 왔네, 맛보기 전에는 아무도 말하지 마. 첫 입 먹고 나서 원하는 걸 말해 줄게, 루카. 오늘 저녁과 내일은 네 생활에서 아무것도 바꾸지 마. 집에 가고, 어머니께 가고, 그들이 널 보게 둬.
+LUCA: Vuoi usare la mia vita normale come esca, e non mi piace molto che la mia famiglia sia vicina a un'esca. Mia madre è un'esca spettacolare, ma resta mia madre.
+> 내 평범한 일상을 미끼로 쓰겠다는 거네. 내 가족이 미끼 가까이에 있는 건 별로 마음에 안 들어. 어머니는 아주 훌륭한 미끼지만 그래도 내 어머니야.
+VITTORIA: Hai ragione e ci metto una condizione: la tua famiglia non deve sapere nulla, e noi non facciamo mai entrare un estraneo in casa. Se vedo una sola scarpa sospetta sotto la tua finestra, ritiro tutto e ti metto in una stanza sicura con una dispensa.
+> 네 말이 맞아. 조건을 하나 붙이지. 네 가족은 아무것도 알아선 안 되고, 우리는 외부인을 집 안에 절대 들이지 않아. 네 창문 아래 수상한 신발이 하나라도 보이면 전부 철수하고 식료품 창고 딸린 안전가옥에 넣어 버릴 거야.
+DARIO: Una stanza sicura con una dispensa mi sembra il paradiso, e se c'è anche un forno chiedo di essere messo in protezione al posto di Luca.
+> 식료품 창고가 딸린 안전가옥이라니 천국 같네요. 오븐까지 있으면 루카 대신 제가 보호받겠다고 신청할게요.
+VITTORIA: Tu intanto lavora sull'inchiostro scuro della terza riga e su tutto ciò che lega un santo a una banchina, a una gru o a un cantiere. Il porto non è una metafora, Dario, è un posto con i moli.
+> 너는 그동안 세 번째 줄의 짙은 잉크와, 성인을 부두나 크레인이나 공사 현장에 연결해 주는 모든 걸 조사해. 항구는 비유가 아니야, 다리오. 부두가 있는 장소야.
+
+# SCENE 6 — LA PASSEGGIATA CHE NON PORTA DA NESSUNA PARTE
+DARIO: Luca, ti vedo al semaforo di Largo Argentina, hai l'aria di un uomo che passeggia, bravo. Il signore con la giacca beige è dall'altra parte, sul marciapiede opposto, e finge di guardare un cartello dell'autobus.
+> 루카, 라르고 아르젠티나 신호등에 있는 게 보여요. 산책하는 사람 같아서 좋아요. 베이지 재킷 남자는 맞은편 인도에서 버스 안내판을 보는 척하고 있어요.
+LUCA: Lo so, l'ho visto nella vetrina della libreria quattro metri fa. Adesso lascio passare il verde, guardo l'orologio come se fossi in ritardo, e poi giro a destra senza motivo.
+> 알아, 4미터 전에 서점 진열창에 비친 걸 봤어. 이제 녹색불을 그냥 보내고, 늦은 사람처럼 시계를 본 다음 이유 없이 오른쪽으로 꺾을 거야.
+DARIO: Mi sembra che lui abbia esitato un secondo prima di attraversare, e un secondo, in questo mestiere, è una confessione. Io lo sto filmando da un tavolino, e per fortuna il cameriere pensa che io sia un poeta innamorato.
+> 그 사람이 건너기 전에 1초 주저한 것 같아요. 이 직업에서 1초는 자백이에요. 저는 테이블에서 촬영 중인데, 웨이터가 저를 사랑에 빠진 시인이라고 생각해 줘서 다행이에요.
+LUCA: Entro in questa pasticceria e prendo un caffè in piedi al banco, perché il cappuccino a quest'ora è un reato. Se lui entra a sua volta, avrà cambiato una scelta soltanto per me.
+> 이 제과점에 들어가 바에 서서 커피 한 잔 마실 거야, 이 시간의 카푸치노는 범죄니까. 그 사람이 따라 들어오면 오직 나 때문에 선택을 바꾼 게 되지.
+DARIO: Non entra, ma dopo trenta secondi ha comprato un giornale all'edicola davanti, quella che non vendeva giornali venti minuti fa. Luca, quell'edicola è chiusa da sempre, ci passo davanti ogni giorno.
+> 안 들어가요, 그런데 30초 뒤에 맞은편 가판대에서 신문을 샀어요. 20분 전엔 신문을 안 팔던 가판대예요. 루카, 그 가판대 늘 닫혀 있는데요, 저는 매일 지나다녀요.
+LUCA: Allora non è un'edicola, è un posto di osservazione travestito. Paga il giornale, esce, e ora lo vedo girarsi verso la donna con l'impermeabile verde, che aspetta alla fermata dell'otto.
+> 그럼 가판대가 아니라 위장된 관측 지점이네. 신문값을 내고 나와서 이제 8번 트램 정류장에 있는 녹색 레인코트 여자 쪽으로 몸을 돌리고 있어.
+DARIO: Eccola! L'impermeabile verde, e questa volta ha anche un ombrello rosso, che è la cosa meno discreta che si possa portare quando non piove. Due su due, direi, anzi tre su tre se contiamo l'aeroporto.
+> 저기요! 녹색 레인코트, 이번엔 빨간 우산까지 들었어요. 비도 안 오는데 가장 눈에 띄는 걸 들었네요. 둘 다 확인됐어요. 공항까지 치면 세 번째 확인이죠.
+LUCA: Adesso faccio la parte più antipatica: attraverso Ponte Garibaldi a passo svelto, poi mi fermo a metà, mi appoggio al parapetto e fingo di ammirare il fiume. Chi mi segue non può restare dietro di me senza fermarsi.
+> 이제 가장 얄미운 부분이야. 가리발디 다리를 빠른 걸음으로 건너다가 중간에 멈춰서 난간에 기대고 강을 감상하는 척할 거야. 쫓는 쪽은 멈추지 않고는 내 뒤에 있을 수 없어.
+DARIO: Lui si ferma sul lato opposto del ponte e controlla il telefono, e lei sale sul tram sbagliato per restare dietro di te. Questo si chiama costringerli a recitare male, e a me fa tanta tenerezza.
+> 그는 다리 반대편에 서서 전화기를 확인하고, 그녀는 당신 뒤에 남으려고 일부러 틀린 트램을 타요. 이걸 서투르게 연기하게 만든다고 하는데, 저는 참 애틋해요.
+LUCA: Ecco il punto in cui ci divertiamo: da Trastevere, invece di tornare indietro, passo dentro il portone della vecchia farmacia, esco dal cortile sul retro e riemergo in via della Lungaretta. Il tragitto lo conosco da bambino.
+> 이제 재미있는 대목이야. 트라스테베레에서 되돌아가는 대신 옛 약국 대문으로 들어가 뒷마당으로 나와서 룽가레타 거리로 다시 나타나는 거지. 어릴 때부터 아는 길이거든.
+DARIO: Luca, c'è un terzo uomo adesso, camicia a quadri e cuffie bianche, e sta venendo verso di te con l'andatura di chi ha già visto la tua faccia nelle foto. Non è nei nostri conti.
+> 루카, 이제 세 번째 남자가 있어요. 체크무늬 셔츠에 흰 이어폰, 이미 당신 얼굴을 사진으로 본 사람의 걸음으로 다가오고 있어요. 우리 계산에는 없던 사람이에요.
+LUCA: Ho paura che tu abbia ragione, perché mi sta davanti e non dietro, ed è il segno del cambio di squadra: ci sono due livelli. Quello che sta davanti è il vero coordinatore, quello dietro ha il compito di farsi vedere.
+> 네 말이 맞는 것 같아. 내 뒤가 아니라 앞에 있다는 건 팀을 바꿨다는 신호야, 층위가 둘이라는 뜻이지. 앞에 있는 쪽이 진짜 조정자고 뒤에 있는 쪽은 눈에 띄는 역할이야.
+DARIO: Vuol dire che i primi due sono stati mandati apposta per essere scoperti, per spaventarti o per farti correre. Io direi di non correre e di fare il contrario, cioè qualcosa di assolutamente prevedibile.
+> 앞의 두 사람은 일부러 들키려고 보낸 거란 얘기네요. 겁을 주거나 달리게 하려고요. 저는 달리지 말고 반대로 하라고 하겠어요. 완전히 뻔한 일을요.
+LUCA: Compro una teglia di maritozzi per mia madre e vado a prendere il tram per Testaccio, come ogni venerdì sera. A quel punto il terzo deve scegliere se salire anche lui, e io avrò il suo volto in una foto chiara.
+> 어머니께 드릴 마리토초 한 판을 사고, 매주 금요일 저녁처럼 테스타초행 트램을 탈 거야. 그러면 세 번째 남자는 자기도 탈지 정해야 하고, 나는 그의 얼굴을 선명한 사진으로 얻게 되지.
+DARIO: Questa è la famosa inversione di ruoli: tu non scappi dal cacciatore, lo costringi a farsi fotografare. Io ho già l'inquadratura, tu pensa soltanto a sorridere come uno che porta un dolce alla mamma.
+> 이게 바로 그 유명한 역할 반전이에요. 사냥꾼에게서 도망치는 게 아니라 그가 사진에 찍히게 만드는 거죠. 구도는 제가 잡았으니 당신은 엄마에게 과자를 가져가는 사람처럼 웃기만 해요.
+LUCA: A casa, ricordati, nessuno dei miei sa niente. Per mia madre io lavoro nel settore dei beni culturali e ho molta pazienza con i quadri, perché i quadri non rispondono.
+> 집에서는 명심해, 우리 식구 누구도 아무것도 몰라. 어머니에게 나는 문화재 분야에서 일하고 그림 앞에서 인내심이 대단한 사람이야, 그림은 대꾸하지 않으니까.
+
+# SCENE 7 — [일상] DOMENICA A CASA BENEDETTI
+TERESA: Luca, sono le dodici e quaranta e la pasta è nell'acqua, quindi se sei il figlio che dico io, lavati le mani e porta il pane. Ti vedo magro, ti vedo pallido, e ti vedo con le occhiaie di chi mangia in piedi.
+> 루카, 12시 40분이고 파스타는 물에 들어갔다. 내가 아는 내 아들이라면 손을 씻고 빵을 가져와라. 말랐고 창백하고, 서서 먹는 사람의 다크서클이 보여.
+LUCA: Mamma, sono stato una settimana a Malta e ho mangiato conigli, pesci e dolci con tanto zucchero. Ma se mi dici che sono magro, io ti credo e mi siedo.
+> 엄마, 일주일 동안 몰타에서 토끼, 생선, 설탕 가득한 과자를 먹었어요. 하지만 엄마가 말랐다고 하시면 믿고 앉을게요.
+ALDO: «Essere o non essere, questo è il problema», diceva il vecchio principe, ma qui il problema è un altro: essere in tavola prima che la pasta scuocia! Ben tornato, figliolo, che cosa ci porti da quell'isola di cavalieri e di pietra bianca?
+> «존재하느냐 마느냐, 그것이 문제로다.» 늙은 왕자는 그렇게 말했지만 여기서의 문제는 다르지. 파스타가 퍼지기 전에 식탁에 앉는 것! 어서 오너라, 아들아. 기사들과 흰 돌의 섬에서 뭘 가져왔니?
+LUCA: Ti porto soltanto una scatola di dolci alle mandorle e una storia noiosa di documenti da sistemare. Papà, non cominciare a recitare prima dell'antipasto, ti prego.
+> 아몬드 과자 한 상자랑 정리해야 할 서류에 관한 지루한 이야기만 가져왔어요. 아버지, 전채 먹기 전에 연기부터 시작하지 마세요.
+MARTA: Se papà non recita, io non ho più motivo di venire la domenica. Comunque ho portato la crostata di visciole, e ti avviso che l'ho fatta con la ricetta di nonna, quindi se non ti piace sei un traditore.
+> 아빠가 연기 안 하시면 내가 일요일마다 올 이유가 없잖아. 아무튼 비시올레 크로스타타를 가져왔는데 할머니 레시피로 만든 거니까 맛없다고 하면 배신자야.
+TERESA: Marta, la crostata dopo il caffè, non prima, e non nasconderla in cucina come se fosse un segreto di Stato. Luca, siediti lì e dimmi come sta il tuo amico notaio, che mi hai detto che era anziano.
+> 마르타, 크로스타타는 커피 뒤에 먹는 거야, 먼저가 아니라. 그리고 국가 기밀처럼 부엌에 숨기지 마라. 루카, 거기 앉아서 네 공증인 친구는 어떠신지 말해 봐. 연세가 많다고 했잖니.
+LUCA: Purtroppo è morto, mamma, per questo sono partito in fretta. Non lo conoscevo da molto, ma era una persona precisa e gentile, di quelle che lasciano le cose in ordine anche quando se ne vanno.
+> 안타깝게도 돌아가셨어요, 엄마. 그래서 급히 떠났어요. 알게 된 지 오래되진 않았지만 꼼꼼하고 친절한 분이었어요. 떠날 때도 모든 걸 정돈해 두는 사람이요.
+ALDO: «Il resto è silenzio», sospirò Amleto morendo, e il suggeritore, cioè io, in buca, si ricordò di non aver mai fatto suonare quel silenzio abbastanza forte. Condoglianze al tuo amico, figliolo, e al suo ordine.
+> «나머지는 침묵.» 햄릿은 죽어 가며 한숨을 쉬었고, 객석 아래 프롬프터 박스의 나, 그 침묵을 한 번도 충분히 크게 울리게 하지 못했다는 걸 떠올렸지. 네 친구분과 그분의 질서에 조의를 표한다, 아들아.
+TERESA: Aldo, a tavola non si muore, a tavola si mangia. Ecco i rigatoni al ragù, quello della domenica, e ognuno prenda la sua parte senza lamentarsi del sale, che l'ho messo giusto.
+> 알도, 식탁에서는 죽는 게 아니라 먹는 거예요. 일요일 라구 리가토니 나왔으니 각자 자기 몫을 가져가고 간에 대해 불평하지 마요, 딱 맞게 했으니까.
+MARTA: Mamma, il ragù è perfetto come sempre, ma papà lo sta già versando sul tovagliolo. Papà, il pane serve per la scarpetta, non per decorare la tavola come un dipinto.
+> 엄마, 라구는 늘 그렇듯 완벽해요. 그런데 아빠가 벌써 냅킨에 쏟고 계세요. 아빠, 빵은 소스를 닦아 먹는 용이지 식탁을 그림처럼 꾸미는 용이 아니에요.
+ALDO: La scarpetta è un'arte nobile, Marta, e io la pratico da sessantasei anni. Piuttosto, Luca, ho notato che ti sei seduto con le spalle al muro, di fronte alla finestra. Una volta ti sedevi sempre a capotavola, vicino alla cucina.
+> 스카르페타는 고귀한 예술이란다, 마르타. 나는 66년째 실천 중이야. 그런데 루카, 네가 벽을 등지고 창문을 마주 보고 앉은 걸 봤다. 예전엔 늘 부엌 쪽 상석에 앉았잖니.
+LUCA: Il sole mi dà fastidio agli occhi, papà, e poi da questa sedia vedo meglio tutta la tavola. Non c'è niente di misterioso, sono soltanto stanco e voglio guardarvi mentre mangiate.
+> 해가 눈이 부셔서요, 아버지. 그리고 이 의자에서는 식탁 전체가 더 잘 보이거든요. 신비로운 건 없어요. 그냥 피곤하고 드시는 모습을 보고 싶을 뿐이에요.
+ALDO: Un uomo che sceglie il posto da cui vede la porta, la finestra e tutti i personaggi ha fatto teatro, oppure ha fatto una vita che gli somiglia. Io in questo ho occhio, figliolo, perché per trent'anni ho guardato gli attori che si sedevano nei camerini.
+> 문과 창문과 모든 인물이 보이는 자리를 고르는 사람은 연극을 했거나, 연극을 닮은 삶을 산 사람이야. 이 방면에선 내가 눈이 있단다, 아들아. 30년 동안 분장실에 앉는 배우들을 봤으니까.
+TERESA: Smettila di interrogare tuo figlio, Aldo, non è un provino. Luca, assaggia il ragù e dimmi la verità, con il cuore, non con la cortesia.
+> 아들을 심문하지 마요, 알도. 오디션이 아니에요. 루카, 라구 맛보고 사실대로 말해라. 예의 말고 진심으로.
+LUCA: È il migliore del mondo, mamma, e lo dico dopo aver mangiato in tre ristoranti diversi a Malta. Ha quel sapore di carne cotta lentamente che non si può comprare, e lo sai benissimo.
+> 세상에서 제일 맛있어요, 엄마. 몰타의 식당 세 곳에서 먹어 보고 하는 말이에요. 사 먹을 수 없는, 천천히 익힌 고기의 맛이 나요. 엄마도 아시잖아요.
+MARTA: Okay, ora che mamma è soddisfatta posso fare la domanda che mi brucia dalle undici di stamattina: chi era quel signore con le cuffie bianche che stava fermo davanti alla pasticceria quando sono arrivata?
+> 좋아요, 엄마가 만족하셨으니 오늘 아침 11시부터 속에서 타던 질문을 할게. 내가 도착했을 때 제과점 앞에 서 있던 흰 이어폰 낀 남자는 누구였어?
+LUCA: Quale signore, Marta? Descrivimelo, perché a me sembra che davanti alla tua pasticceria ci sia sempre qualcuno che aspetta il maritozzo.
+> 어떤 남자? 설명해 줘, 마르타. 내가 보기에 네 제과점 앞에는 늘 마리토초를 기다리는 누군가가 있거든.
+MARTA: Camicia a quadri, trent'anni circa, e guardava dentro la vetrina senza guardare i dolci. Il fatto è che ha preso un caffè al bar di fronte, l'ha bevuto in piedi in cinque minuti e non ha pagato niente. Io me ne accorgo, queste cose.
+> 체크무늬 셔츠, 서른 살쯤인데 진열창 안을 봤지만 과자는 안 봤어. 문제는 맞은편 바에서 커피를 사서 5분 만에 서서 마시고 돈을 안 냈다는 거야. 나는 이런 걸 알아채.
+LUCA: Magari era un cliente distratto che ha pagato prima, oppure uno che conosce il barista. Non guardare troppo, mi raccomando, e non parlare con nessuno che ti fa domande strane sul negozio.
+> 아마 먼저 계산한 산만한 손님이거나 바리스타를 아는 사람이겠지. 너무 쳐다보지 마, 부탁이야. 그리고 가게에 대해 이상한 질문을 하는 사람이랑은 얘기하지 마.
+MARTA: Strane in che senso? Luca, tu hai quella voce da fratello maggiore che mi dice di non preoccuparmi quando c'è qualcosa di cui preoccuparsi. L'avevi anche quando mi sono rotta il braccio in bicicletta.
+> 이상한 질문이라니 무슨 뜻이야? 루카, 걱정할 일이 있을 때 걱정하지 말라고 하는 큰오빠 목소리야. 내가 자전거 타다 팔을 부러뜨렸을 때도 그랬어.
+TERESA: Basta con queste storie da giallo, a tavola si parla del tempo e del condominio. Aldo, ti ricordo che la signora Pina del terzo piano ha di nuovo lasciato le scarpe fuori dalla porta.
+> 추리소설 같은 이야기는 그만, 식탁에서는 날씨와 아파트 얘기를 하는 거야. 알도, 3층 피나 부인이 또 신발을 문밖에 내놓았다는 걸 알려 둔다.
+ALDO: «Quanto è triste, mia cara, la sorte di chi non sa dove mettere i piedi!». Lo diceva Goldoni a una servetta, o forse lo dicevo io a un'attrice che non entrava mai in scena in tempo.
+> «자기 발 둘 곳도 모르는 사람의 운명이 얼마나 슬픈가, 사랑하는 이여!» 골도니가 하녀에게 했던 말이지. 아니면 제때 무대에 안 들어오던 여배우에게 내가 한 말이었을지도 몰라.
+TERESA: Adesso il secondo: abbacchio al forno con le patate, e guai a chi dice che è troppo, perché i figli che tornano da un viaggio devono mangiare per due settimane. Luca, il secondo ti spetta doppio.
+> 이제 두 번째 요리, 감자를 곁들인 오븐 양고기야. 많다고 하는 사람은 혼날 줄 알아. 여행에서 돌아온 자식은 2주 치를 먹어야 하니까. 루카, 두 번째는 두 배로 줄게.
+LUCA: Mamma, io ho già mangiato abbastanza per due, per tre, per quattro persone. Però l'abbacchio mi sembra una minaccia, e io ho imparato a obbedire alle minacce quando sono fatte di rosmarino.
+> 엄마, 저는 이미 둘이, 셋이, 넷이 먹을 만큼 먹었어요. 하지만 양고기는 협박처럼 보이네요. 로즈메리로 만든 협박에는 복종하는 법을 배웠어요.
+MARTA: Allora ti dico io la mia proposta onesta: se mi giuri che quello con le cuffie non è un problema per la mia pasticceria, io smetto di fare domande. Se non me lo giuri, domani chiudo il negozio e vengo a vivere qui.
+> 그럼 내가 솔직한 제안을 할게. 흰 이어폰 남자가 내 제과점에 문제가 아니라고 맹세하면 질문을 그만할게. 맹세 안 하면 내일 가게 문을 닫고 여기 와서 살 거야.
+LUCA: Te lo giuro, Marta, nessuno farà del male alla tua pasticceria e a nessuno di voi, e questa è una promessa che prendo molto sul serio. Ora puoi servirmi due fette di crostata anche prima del caffè, per festeggiare.
+> 맹세해, 마르타. 아무도 네 제과점과 우리 가족 누구에게도 해를 끼치지 못할 거야. 이 약속은 아주 진지하게 하는 거야. 이제 축하하는 뜻으로 커피 전에라도 크로스타타 두 조각을 줘.
+TERESA: Mai nella mia casa! La crostata dopo il caffè, ho detto, e il caffè lo faccio io con la moka da tre, quella che tuo padre dice che sa di cattedrale.
+> 우리 집에서는 절대 안 돼! 크로스타타는 커피 뒤라고 했다. 그리고 커피는 내가 3인용 모카 포트로 끓일 거야, 네 아버지가 성당 맛이 난다는 그거.
+
+# SCENE 8 — SUL BALCONE, DOPO IL CAFFÈ
+ALDO: Luca, vieni un momento sul balcone, che gli uomini di questa famiglia hanno il vizio di dire le cose importanti accanto ai gerani. Tua madre dice che non ti sei mai seduto così vicino alla finestra, e io dico che hai gli occhi di un attore in scena.
+> 루카, 잠깐 발코니로 와라. 이 집 남자들은 제라늄 옆에서 중요한 이야기를 하는 버릇이 있거든. 네 어머니는 네가 창가에 이렇게 가까이 앉은 적이 없다고 하고, 나는 네 눈이 무대 위 배우의 눈이라고 한다.
+LUCA: Papà, non c'è niente da dire, sono soltanto stanco. Non mi piace quando mi fai quella faccia, quella dell'ultimo atto in cui scopri chi è l'assassino.
+> 아버지, 할 말 없어요. 그냥 피곤할 뿐이에요. 마지막 막에서 범인이 누군지 알아냈을 때 짓는 그 표정으로 저를 보지 마세요.
+ALDO: Non ti chiedo niente, figliolo, perché un suggeritore sa che il suo compito non è parlare ma essere pronto. Se un giorno ti dimenticherai una battuta, io sono qui, con il copione in mano, e non faccio domande.
+> 아무것도 묻지 않으마, 아들아. 프롬프터는 말하는 게 아니라 준비되어 있는 게 일이란 걸 아니까. 언젠가 네가 대사를 잊으면 나는 대본을 들고 여기 있을 것이고, 묻지 않으마.
+LUCA: Sai che cosa ho sempre pensato, papà? Che tutta la vita da fuori sembra un teatro, ma il suggeritore è l'unico che sa davvero a che punto è la storia. Grazie, anche se non ti dico perché.
+> 제가 늘 어떻게 생각했는지 아세요, 아버지? 삶은 밖에서 보면 전부 극장 같지만, 이야기가 어디까지 왔는지 진짜 아는 건 프롬프터뿐이라고요. 이유는 말씀 못 드리지만 고맙습니다.
+ALDO: Ora guarda giù, con discrezione, verso la fermata dell'autobus. C'è un uomo con la giacca beige che legge un giornale da mezz'ora e non l'ha girato una volta. Io non faccio domande, ma ho gli occhi.
+> 이제 눈에 띄지 않게 버스 정류장 쪽을 내려다봐라. 베이지 재킷의 남자가 반 시간째 신문을 읽는데 한 번도 넘기지 않았다. 나는 묻지 않지만 눈은 있단다.
+LUCA: Papà, non avvicinarti alla ringhiera e non fargli segno con la mano. Rientriamo ridendo, come due uomini che hanno appena detto una battuta, e tu vai a chiedere a mamma se c'è ancora del caffè.
+> 아버지, 난간에 다가가지 말고 손짓하지도 마세요. 방금 농담을 한 두 남자처럼 웃으면서 들어가요. 그리고 아버지는 어머니께 커피가 더 있는지 물어보세요.
+ALDO: Sono quarant'anni che entro in scena con il sorriso quando il teatro prende fuoco, figliolo. Dimmi solo una cosa, e poi sarò muto come una maschera: devo avere paura?
+> 40년 동안 극장에 불이 났을 때도 웃으며 무대에 들어갔다, 아들아. 하나만 말해 다오, 그러면 가면처럼 입을 다물마. 내가 무서워해야 하니?
+LUCA: No, papà, devi soltanto fare come sempre: mangiare il dolce, sbagliare una citazione e ridere di te stesso. Se qualcosa cambia, ti chiamo io e ti dico una frase in codice, e la frase sarà «Sipario».
+> 아니에요, 아버지. 늘 하던 대로만 하세요. 디저트 드시고, 인용구 하나 틀리고, 스스로를 보고 웃으세요. 뭔가 달라지면 제가 전화해서 암호를 말씀드릴게요. 그 암호는 «막이 내린다»예요.
+
+# SCENE 9 — IL RIFLESSO NELLO SPECCHIO
+DARIO: Luca, ho le foto della finestra: il signore con la giacca beige, la donna con l'ombrello rosso e quello con le cuffie bianche, tutti e tre nella stessa inquadratura alle quattro e un quarto. Sembra un presepe, solo con meno pastori e più telefoni.
+> 루카, 창문에서 찍은 사진이 있어요. 베이지 재킷 남자, 빨간 우산 여자, 흰 이어폰 남자가 오후 4시 15분에 한 화면에 다 있어요. 구유 장면 같은데 목동은 적고 전화기는 많네요.
+LUCA: Hai già controllato i volti con la banca dati? Se hanno un nome, mi basta una sola parola per capire se sono professionisti o gente pagata a giornata.
+> 얼굴을 데이터베이스로 벌써 조회했어? 이름이 있으면 한마디로 전문가인지 일당으로 쓰는 사람인지 알 수 있어.
+DARIO: Due su tre non hanno un precedente in Italia, e il terzo, quello con le cuffie, è un ex vigilante privato, licenziato due anni fa da una società di sicurezza di Genova. Questa società ha tra i suoi clienti un'impresa di logistica che si chiama Ligure Terminal.
+> 세 명 중 둘은 이탈리아 전과가 없고, 셋째 이어폰 남자는 2년 전에 제노바의 경비 회사에서 해고된 전직 민간 경비원이에요. 그 회사의 고객 중에 리구레 터미널이라는 물류 업체가 있어요.
+LUCA: Quindi sono pagati da qualcuno che lavora con i porti, e non sanno nemmeno fare il loro mestiere con eleganza. Questo mi dice che non sono i professionisti dell'organizzazione, ma i cani da guardia che chiamano quando serve rumore.
+> 그러니까 항만 일을 하는 누군가가 돈을 줬고, 이들은 자기 일을 우아하게 할 줄도 모르는 거네. 조직의 전문가가 아니라 소란이 필요할 때 부르는 경비견이라는 뜻이야.
+DARIO: Giusto, e adesso la parte delicata: i cani da guardia sono sotto casa tua, non sotto quella di tua madre. Credo che abbiano capito che sei partito da Malta con qualcosa, ma non sanno ancora dove stai tenendo la tua famiglia.
+> 맞아요. 그리고 이제 민감한 부분인데, 경비견들은 어머니 댁이 아니라 당신 집 아래에 있어요. 당신이 몰타에서 뭔가 들고 왔다는 건 알아도 가족을 어디에 두고 있는지는 아직 모르는 것 같아요.
+LUCA: Non lo sanno, ma lo stanno scoprendo. Il tram per Testaccio e i maritozzi per mia madre erano la mia esca, e adesso devo farla marcire prima che qualcuno si faccia male. Domani spedisco i miei in campagna da zio Gino per una settimana.
+> 모르지만 알아내는 중이야. 테스타초행 트램과 어머니께 드린 마리토초는 내 미끼였는데, 이제 누가 다치기 전에 이 미끼를 치워야 해. 내일 부모님을 하루이틀이 아니라 일주일 동안 지노 삼촌네 시골로 보내겠어.
+DARIO: E come la fai accettare a tua madre, che non lascia la cucina nemmeno per i funerali? Io le direi che c'è una promozione di olio nuovo, ma a questo punto temo che lei mi chiederebbe anche l'annata.
+> 부엌을 장례식 때도 떠나지 않으시는 어머니를 어떻게 설득해요? 저라면 햇올리브유 행사가 있다고 하겠지만, 그러면 어머니는 수확 연도까지 물으실 것 같아요.
+LUCA: Le dirò che zio Gino ha la schiena a pezzi e ha bisogno di qualcuno che gli faccia la minestra. Mia madre non ha mai resistito a una schiena a pezzi.
+> 지노 삼촌이 허리가 아파서 수프를 끓여 줄 사람이 필요하다고 말씀드릴 거야. 어머니는 허리 아픈 사람은 절대 못 지나치시거든.
+DARIO: Buonissima, una bugia con la minestra dentro è una bugia che nessuno vuole smascherare. Dimmi ora la cosa più importante: che cosa si fa a un sorvegliante quando lo si è scoperto?
+> 아주 좋아요, 수프가 들어간 거짓말은 아무도 들춰내고 싶어 하지 않죠. 이제 가장 중요한 걸 말해 줘요. 감시자를 들켰다면 어떻게 해야 하죠?
+LUCA: Primo, non lo si fa capire mai. Secondo, si studia la sua routine: dove mangia, a che ora cambia turno, chi gli porta il caffè. Terzo, si trova la persona a cui lui scrive quando perde il bersaglio.
+> 첫째, 절대 들켰다는 티를 내지 않는다. 둘째, 그의 루틴을 연구한다. 어디서 먹고, 몇 시에 교대하고, 누가 커피를 가져다주는지. 셋째, 표적을 놓쳤을 때 그가 연락하는 사람을 찾아낸다.
+DARIO: Questa è la controsorveglianza vera: non cacciare chi ti segue, ma seguire il filo che parte da lui. Se lui scrive a un certo numero ogni volta che esci di casa, quel numero vale più di mille foto.
+> 이게 진짜 역감시예요. 쫓아오는 사람을 사냥하는 게 아니라 그에게서 뻗은 실을 따라가는 거죠. 당신이 집을 나설 때마다 같은 번호로 문자를 보낸다면 그 번호는 사진 천 장보다 값져요.
+LUCA: E per questo ti chiedo di mettere un occhio sul telefono dell'uomo con la giacca beige, nei limiti di ciò che è consentito dai nostri protocolli. Non voglio un'intercettazione, voglio soltanto il nome di chi lo paga.
+> 그래서 베이지 재킷 남자의 전화에 눈을 하나 달아 달라고 부탁하는 거야, 우리 규정이 허용하는 범위 안에서. 도청을 원하는 게 아니라 그에게 돈을 주는 사람의 이름만 원해.
+DARIO: Chiederò alla direttrice un'autorizzazione tra il dolce e il caffè di domani, perché quella è l'ora in cui sorride. Intanto ti mando la mappa delle uscite della tua palazzina, così che tu possa usare le scale di servizio.
+> 내일 디저트와 커피 사이에 국장님께 허가를 요청할게요. 그때가 웃으시는 시간이거든요. 그동안 당신 건물의 출구 지도를 보낼 테니 비상계단을 이용하세요.
+
+# SCENE 10 — LA TELEFONATA DELLA SERA
+MARIA: Luca, sono io, Maria, e scusa se chiamo a quest'ora, ma qui a La Valletta c'è un silenzio che non mi piace. Ieri sera ho visto un'auto grigia ferma davanti allo studio, con un uomo dentro che non beveva e non fumava e non guardava il telefono.
+> 루카, 저 마리아예요. 이런 시간에 전화해서 미안해요. 여기 발레타에는 마음에 안 드는 침묵이 있어요. 어제저녁에 사무소 앞에 회색 차가 서 있었는데, 안의 남자는 마시지도 피우지도 전화기를 보지도 않았어요.
+LUCA: Maria, ascoltami bene: non uscire da sola, non aprire la porta a chi dice di essere un cliente senza un appuntamento, e ripeti ad alta voce quello che facciamo se ti segue qualcuno.
+> 마리아, 잘 들어요. 혼자 나가지 말고, 약속 없이 손님이라고 하는 사람에게 문을 열어 주지 말고, 누가 따라오면 우리가 뭘 하기로 했는지 소리 내어 말해 봐요.
+MARIA: Cambio strada due volte, entro in un posto pieno di gente e chiamo il tuo numero. Ho anche pensato di spostare la copia della chiave dal cassetto, perché mio zio diceva sempre che un cassetto è il posto più ovvio del mondo.
+> 길을 두 번 바꾸고, 사람 많은 곳에 들어가서 당신 번호로 전화해요. 열쇠 복사본을 서랍에서 옮길까도 생각했어요. 삼촌이 늘 서랍은 세상에서 제일 뻔한 장소라고 하셨거든요.
+LUCA: Hai pensato bene, spostala domani mattina, ma non portarla addosso: mettila in un posto che non ha niente a che fare con te. Non mi dire dove, nemmeno al telefono.
+> 잘 생각했어요. 내일 아침에 옮겨요. 하지만 몸에 지니지 말고 당신과 아무 관련 없는 곳에 두세요. 어디인지는 전화로도 말하지 말아요.
+MARIA: Capito. Mi manca già il rumore delle tue domande, sai? Qui nessuno chiede se il caffè è troppo lungo o se il pasticcio di maccheroni è stato fatto con la besciamella o con l'ostinazione.
+> 알겠어요. 벌써 당신의 질문 소리가 그리워요. 여기선 아무도 커피가 너무 길지 않은지, 마카로니 파이를 베샤멜로 만들었는지 고집으로 만들었는지 묻지 않거든요.
+LUCA: Quando tornerò a La Valletta ti porterò un vero espresso, fatto come si deve, e tu mi spiegherai perché il vostro pane ha quel buco in mezzo. Fino ad allora tieni gli occhi aperti e il telefono vicino.
+> 발레타에 다시 가면 제대로 만든 진짜 에스프레소를 사 올게요. 그러면 당신은 그쪽 빵 가운데에 왜 구멍이 있는지 설명해 줘요. 그때까지 눈은 뜨고 전화기는 가까이 두세요.
+MARIA: Promesso, e a Roma salutami la tua famiglia, quella che mi hai raccontato con tanta ironia che sembrava quasi un'altra lingua. Buonanotte, Luca, e che i tuoi santi ti proteggano, qualunque cosa siano.
+> 약속해요. 그리고 로마에 있는 가족에게 안부 전해 줘요. 당신이 너무 유머러스하게 얘기해서 다른 언어처럼 들릴 정도였던 그 가족이요. 잘 자요, 루카. 그리고 성인들이 당신을 지켜 주길, 그들이 무엇이든 간에요.
+
+# SCENE 11 — I SANTI HANNO UN INDIRIZZO
+DARIO: Luca, scusa l'ora, ma non posso aspettare domani: ho visto una cosa e se non te la dico mi si brucia il sugo. Hai tempo? Sono nella mia stanza, ho la tua fotocopia, una cartina del porto di Palermo e una tazza di camomilla che raffredda.
+> 루카, 늦은 시간에 미안하지만 내일까지 기다릴 수 없어요. 뭘 하나 봤는데 말 안 하면 소스가 타요. 시간 있어요? 저는 방에서 당신 복사본, 팔레르모 항 지도, 식어 가는 캐모마일 차 한 잔과 있어요.
+LUCA: Dimmi pure, sono sul divano e sto guardando il soffitto come un uomo che ha troppe domande e un solo cuscino.
+> 말해 봐, 소파에 누워 질문은 많은데 베개는 하나뿐인 사람처럼 천장을 보고 있어.
+DARIO: Ho cercato il calendario dei santi, come aveva suggerito la direttrice parlando di ordine cattolico. Ho messo le ventuno righe in fila secondo la data di festa, e per un attimo sembrava che non avessero alcun senso.
+> 국장님이 신자 식의 정돈이라고 하신 대로 성인 달력을 찾아봤어요. 스물한 줄을 축일 날짜순으로 세워 놓으니까 한동안은 아무 의미도 없어 보였어요.
+LUCA: E poi è successo qualcosa, perché tu non mi telefoni a mezzanotte per dirmi che non hai trovato niente.
+> 그리고 무슨 일이 생겼겠지. 아무것도 못 찾았다고 말하려고 자정에 전화할 네가 아니니까.
+DARIO: Poi ho guardato i numeri a matita accanto ai santi: sono tutti compresi tra uno e ventidue, e non sono né anni, né lotti, né importi. Allora ho aperto la pianta delle banchine, e ho contato le banchine del porto commerciale, da nord a sud.
+> 그다음에 성인 옆의 연필 숫자를 봤어요. 전부 1에서 22 사이고, 연도도 구획도 금액도 아니에요. 그래서 부두 도면을 열어 상업 항구의 부두를 북쪽에서 남쪽으로 세어 봤어요.
+LUCA: Ventidue banchine, e un numero a matita per ciascuna. Vuoi dirmi che i santi non sono nomi di persone, ma posti letto per le navi?
+> 부두가 스물둘이고 각각에 연필 숫자가 있다. 성인이 사람 이름이 아니라 배의 침대 자리라는 말이야?
+DARIO: Esattamente: San Rocco è la banchina quattro, Sant'Elmo la nove, e San Nicola, il protettore dei marinai, la quattordici, dove oggi attraccano i traghetti. Il santo non è la persona, Luca: il santo è il posto dove approda il denaro.
+> 정확히 그래요. 산 로코는 4번 부두, 산텔모는 9번, 선원의 수호성인 산 니콜라는 14번이에요, 오늘날 여객선이 접안하는 곳이죠. 성인은 사람이 아니에요, 루카. 성인은 돈이 들어와 닿는 자리예요.
+LUCA: Allora le sigle di due lettere sono chi controlla ogni banchina, e l'inchiostro più scuro della terza riga è un nome che qualcuno ha voluto riscrivere dopo. Ora capisco perché hanno strappato tutto il resto.
+> 그럼 두 글자 약어는 각 부두를 통제하는 사람이고, 세 번째 줄의 더 짙은 잉크는 누군가 나중에 다시 쓰고 싶었던 이름이네. 이제 왜 나머지를 전부 뜯어 갔는지 알겠어.
+DARIO: E la prima banchina che si lega a un nome, nei registri portuali che ho potuto consultare, è la numero sei, e sai come si chiama il santo in quella riga? Santa Rosalia, la patrona di Palermo.
+> 그리고 제가 열람할 수 있었던 항만 등록부에서 이름과 연결되는 첫 부두는 6번이에요. 그 줄의 성인이 누군지 알아요? 팔레르모의 수호성인, 산타 로잘리아예요.
+LUCA: Quindi la strada passa da Palermo, e io sono già in ritardo per un volo che non ho ancora prenotato. Dario, prepara per me un nome falso, un biglietto di sola andata e una storia credibile.
+> 그러니까 길은 팔레르모로 통하고, 나는 아직 예약도 안 한 비행기에 벌써 늦었군. 다리오, 나한테 가짜 이름 하나, 편도 항공권 하나, 그럴듯한 이야기 하나를 준비해 줘.
+DARIO: La storia è già nel forno: ti farò perito assicurativo, uno di quelli noiosi che portano cartelline e domande lunghissime. Nessuno sospetta di un uomo che si offre di farti compilare un modulo.
+> 이야기는 이미 오븐에 들어갔어요. 서류철과 끝없는 질문을 들고 다니는 지루한 보험 감정사로 만들어 줄게요. 양식을 채워 주겠다는 남자를 의심하는 사람은 없어요.
+
+# EXPRESSIONS
+Non è un caso | 우연이 아니다 | 의심과 확신의 표현
+non credere alle coincidenze | 우연을 믿지 않다 | 첩보 직업의 신조
+Una volta è un caso, due una coincidenza, tre una squadra | 한 번은 우연, 두 번은 겹침, 세 번은 팀 | 3의 법칙
+mi sembra che + congiuntivo | ~인 것 같다 | Mi sembra che abbia esitato
+avere l'occhio per qualcosa | ~에 안목이 있다 | Io in questo ho occhio
+fingere di + infinito | ~하는 척하다 | fingere di leggere
+mi insospettisce | 의심이 든다 | insospettire, 의심하게 만들다
+farsi seguire | 미행당하다 | 사동·수동 구문
+costringere qualcuno a + infinito | ~하도록 강요하다 | costringerli a recitare male
+a tavola non si parla di lavoro | 식탁에서는 일 얘기를 하지 않는다 | 식사 의례
+la scarpetta | 빵으로 소스 닦아 먹기 | 이탈리아 식탁 문화
+non fare domande | 묻지 않다 | 아버지의 대사
+il filo che parte da lui | 그에게서 뻗은 실 | 역감시 비유
+mi brucia il sugo | 소스가 타다(조급하다) | 다리오의 음식 비유
+guai a chi + congiuntivo/indicativo | ~하는 사람은 혼난다 | 엄한 경고
+tenere gli occhi aperti | 경계하다 | 마리아와의 통화
+in ritardo per un volo | 비행기에 늦다 | 마지막 대사
+mettere un occhio su | ~를 주시하다 | 감시 지시
