@@ -1,0 +1,79 @@
+# META
+part: 10
+ep: 1
+title_it: La linea rossa
+title_ko: 빨간 선
+subtitle: 6월 7일 월요일 로마 — 06시 12분 당직 단말에 도착한 «빨간 선» 메시지, 열 수 있는 사람과 통지의 사슬, 세 겹의 인증(채널·내용·외부 확인), 동맹 기관 리스본과의 암호어 회신 통화, 한 줄 한 줄 읽는 본문, «이름과 날짜. 이유는 아니다», 바 «Tarallo»의 아침과 점심, 기록보관소의 «Meridian» 검색, 토디의 «P» 통화, 그리고 밤에 내려진 판정
+level: A2 일상 + B1 서사 + B2 전문(긴급 동맹 채널 인증)
+setting: 6월 7일(월) 06:12 로마 팔라초 당직실 → 06:50 바 «Tarallo» → 08:00 14호실 → 09:00(리스본 08:00) 국장실 통화 → 11:30 국장실 → 13:10 팔라초 구내식당 → 16:40 기록보관소 → 19:30 로마의 집, 토디와 통화 → 22:05 국장실
+technique: 긴급 동맹 채널 인증 — ① 누가 «빨간 선»을 열 수 있는가: 국장과 봉인된 당직 절차 ② 통지의 사슬: 당직 → 국장 → 최소 인원 ③ 세 겹 인증: 채널 무결성, 내용 점검, 외부 경로 확인 ④ 회신 통화: 메시지에 적힌 번호가 아니라 등록부의 번호로 건다 ⑤ 암호어: 요일별 응답어와 «강요 신호» ⑥ 인증은 «사실의 확인»이지 «내용의 증명»이 아니다
+note: 6월 7일 월요일 새벽, 동맹 기관 리스본에서 «빨간 선»으로 온 메시지가 팔라초 당직 단말에 도착합니다. 진짜 동맹이 보낸 것인지 가려내는 인증 기술, 곧 채널 점검·내용 점검·등록 번호로 거는 회신 통화와 사전에 약속한 암호어를 대화로 익히고, 사이사이 바의 아침, 구내식당 점심, 토디와의 저녁 통화가 이어집니다. 모든 인물·기관·사건은 허구이며 실제 조직과 무관하고, 폭력은 대화와 심리로만 다룹니다. 표현 초점: 인증·확인 표현(accertare, riscontro, conferma incrociata), 절차 표현(a norma di protocollo, a catena, per via ordinaria), 신중한 단언 표현(allo stato, per quanto ci risulta, non è provato che).
+next: 10부 2화 «Il nome sul foglio»(종이 위의 이름): 메시지가 진짜라는 판정이 났습니다. 이제 «왜 국장의 이름인가»를 묻기 전에, 팀은 금요일에 도착한 사전 통지와 월요일의 본문을 한 줄씩 대조하고, 몬테포르테는 자기 자신에 관한 정보를 어떻게 다뤄야 하는지, 곧 이해충돌과 회피의 규칙을 팀 앞에서 먼저 꺼냅니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번 시즌 본명으로 일함
+VITTORIA | 비토리아 코르시니 — 작전국장, 루카의 상관, 건조한 위트
+MONTEFORTE | 클렐리아 몬테포르테 박사 — AISE 국장
+FOSSATI | 마르타 포사티 대위 — 내부 보안 담당, «규정 부인»
+GRAZIANI | 그라치아니 변호사 — AISE 법률 자문
+TESTA | 자코모 테스타 — IT 담당(35), 천재적이고 신경질적
+EVA | 에바 란차 — 기록보관소 직원(60세, 근속 30년)
+DARIO | 다리오 피오레 — 분석관, 음식 비유 중독
+MARIA | 마리아 보르그 — 분석가
+CAMILLA | 카밀라 데 안젤리스 — 감정사·복원가
+NANDO | 난도 에스포지토 — 운전 담당, 미신이 많음
+GINO | 지노 — 바 «Tarallo»의 바리스타
+HALLORAN | 마거릿 할로란 — 동맹 기관 «ALD»(리스본) 연락 책임자(54), 건조하고 정확함, 이탈리아어를 잘함
+TOMAS | 토마스 레구 — 할로란의 분석관(38), 따뜻한 포르투갈인
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터
+
+# SCENE 1 — IL TERMINALE DI GUARDIA: ALBA DI LUNEDÌ
+FOSSATI: Direttrice, sono Fossati, le chiedo scusa per l'ora: sono le sei e diciassette e le telefono dalla sala di guardia, perché alle sei e dodici è suonato il terminale che non suona mai. Per protocollo non l'ho aperto, non l'ho letto e non ho toccato niente, e ho chiamato lei prima di chiamare chiunque altro, anche l'ufficiale di turno, che ora mi guarda come se avessi acceso un fuoco d'artificio in chiesa.
+> 국장님, 포사티입니다. 이른 시간에 죄송합니다. 6시 17분이고 당직실에서 전화드립니다. 6시 12분에 절대 울리지 않는 단말이 울렸습니다. 규정대로 열지도 읽지도 건드리지도 않았고, 다른 누구보다 먼저 국장님께 전화했습니다. 당직 장교가 지금 제가 성당에서 폭죽을 터뜨리기라도 한 듯 쳐다보고 있어요.
+MONTEFORTE: Hai fatto esattamente quello che doveva fare chi non ha mai fatto un esercizio vero, Marta, e te lo dico con ammirazione. Resta dove sei, non sedere davanti allo schermo e non lasciare la stanza: arrivo tra venticinque minuti con la chiave del plico, perché quel terminale lo può aprire soltanto il capo del servizio, e nessuno dei due vuole che la prima volta ci sia un testimone con la curiosità in faccia.
+> 진짜 훈련을 한 번도 해본 적 없는 사람이 해야 했던 걸 정확히 했어요, 마르타. 감탄하며 하는 말이에요. 그 자리에 있고, 화면 앞에 앉지 말고, 방을 떠나지도 말아요. 25분 뒤에 봉인 봉투의 열쇠를 들고 갈게요. 그 단말은 기관장만 열 수 있고, 우리 둘 다 첫 번째 때 호기심 가득한 얼굴의 증인이 있기를 바라지 않으니까요.
+FOSSATI: Ricevuto, direttrice, e aggiungo due dati per il verbale: il segnale è arrivato sul canale numero tre, quello che abbiamo provato l'ultima volta nel duemilaventuno, e la spia è rossa fissa, non lampeggiante. Il manuale dice che rossa fissa significa «messaggio completo, in attesa di apertura», e lampeggiante significherebbe «trasmissione interrotta», quindi almeno sappiamo che non è un errore di linea.
+> 알겠습니다, 국장님. 조서용으로 두 가지를 더 말씀드립니다. 신호는 2021년에 마지막으로 시험했던 3번 채널로 들어왔고, 표시등은 깜빡이지 않고 붉게 고정입니다. 매뉴얼에 따르면 붉은 고정은 «메시지 완전, 개봉 대기», 깜빡임은 «전송 중단»이라서 적어도 회선 오류는 아니라는 걸 압니다.
+MONTEFORTE: Bene, mettilo per iscritto con l'ora esatta, e scrivi anche che non hai chiamato nessuno oltre a me, perché la catena di notifica si rispetta così: prima chi apre, poi chi decide, poi il numero minimo di persone che devono sapere. Io chiamo Vittoria e Luca dalla macchina, e alle otto vorrei qui anche Testa, perché nella sala di guardia di una tecnologia che non conosco bene mi serve qualcuno che la conosca male come me ma abbia il coraggio di dirlo.
+> 좋아요, 정확한 시각과 함께 문서로 남기고, 나 말고는 아무에게도 전화하지 않았다는 것도 적어요. 통지의 사슬은 그렇게 지키는 거예요. 먼저 여는 사람, 다음 결정하는 사람, 그다음 반드시 알아야 하는 최소한의 사람. 비토리아와 루카에게는 차에서 전화할게요. 8시에는 테스타도 여기 있으면 좋겠고요. 잘 모르는 기술 앞에서 나만큼 모르더라도 모른다고 말할 용기가 있는 사람이 필요하니까요.
+TESTA: Sono già qui, direttrice, ero in portineria con il mio panino e la mia ansia, e Marta mi ha visto dalla vetrata e ha alzato un dito come un vigile urbano. Non ho toccato il terminale, l'ho soltanto guardato da due metri, e posso dirle che il led rosso fisso è compatibile con un messaggio integro, ma la parola «compatibile» in informatica è quella che usiamo quando vogliamo avere ragione e non vogliamo ancora dirlo.
+> 벌써 와 있습니다, 국장님. 수위실에서 샌드위치와 불안을 들고 있었는데 마르타가 유리창으로 저를 보더니 교통경찰처럼 손가락 하나를 들었어요. 단말은 건드리지 않고 2미터 거리에서 보기만 했는데, 붉은 고정등은 메시지가 온전하다는 것과 «양립 가능»하다고 말할 수 있어요. 하지만 전산에서 «양립 가능»은 옳기를 바라면서 아직 그렇게 말하고 싶지 않을 때 쓰는 단어죠.
+MONTEFORTE: Giacomo, ti ringrazio per il panino e per l'ansia, tutte e due utili a quest'ora. Non voglio che tu faccia niente per ora, tranne una cosa sola: stacca dal pannello la copia di sicurezza del canale tre e mettila in una busta, senza leggerla. Se un giorno qualcuno ci chiederà come abbiamo trattato questo messaggio, la prima risposta sarà una busta con un'ora scritta sopra.
+> 자코모, 샌드위치와 불안 둘 다 이 시간에는 쓸모 있으니 고마워요. 지금은 한 가지 말고는 아무것도 하지 말았으면 해요. 3번 채널의 보안 복사본을 패널에서 떼어 읽지 말고 봉투에 넣어요. 훗날 누가 이 메시지를 어떻게 다뤘느냐고 물으면 첫 대답은 시각이 적힌 봉투 하나가 될 테니까요.
+TESTA: Lo faccio subito, e scrivo anche il numero di serie del supporto e l'ora in cui lo sigillo, con la penna nera, perché per una volta voglio che la burocrazia sia più veloce della mia paura. Le chiedo una cosa sola, direttrice: se lei apre il terminale, io devo uscire dalla stanza o posso restare dietro la porta con le orecchie coperte dalle mani?
+> 바로 하겠습니다. 매체의 일련번호와 봉인한 시각도 검은 펜으로 적을게요. 이번만큼은 관료주의가 제 두려움보다 빨랐으면 해서요. 하나만 여쭙겠습니다, 국장님. 국장님이 단말을 여시면 저는 방을 나가야 합니까, 아니면 문 뒤에서 손으로 귀를 막고 있어도 됩니까?
+MONTEFORTE: Fuori, Giacomo, ma non troppo lontano: dietro la porta con le mani sulle orecchie va benissimo, a patto che le mani siano davvero sulle orecchie. Fossati, tu entri con me soltanto come garante della procedura: io leggo, tu guardi le mie mani e non lo schermo, e alla fine firmi che l'apertura è avvenuta a norma di protocollo.
+> 나가요, 자코모. 하지만 너무 멀리는 말고요. 문 뒤에서 손으로 귀를 막고 있는 건 괜찮아요, 손이 정말 귀 위에 있다는 조건으로. 포사티, 당신은 절차의 보증인으로만 나와 함께 들어와요. 나는 읽고 당신은 화면이 아니라 내 손을 보고, 끝나면 개봉이 규정대로 이루어졌다고 서명하세요.
+FOSSATI: Perfetto, direttrice, e mi permetta una confessione: leggo il protocollo della linea rossa da giorni, da quando l'abbiamo vista nominata nel rapporto, e ho un po' di vergogna a dire che conosco a memoria l'articolo sull'apertura e non so ancora che faccia abbia una lettera che arriva da un alleato. Spero che sia una faccia semplice.
+> 완벽합니다, 국장님. 고백을 하나 하겠습니다. 보고서에 이름이 올라간 뒤로 며칠 동안 빨간 선 절차서를 읽어서 개봉 조항은 외우고 있는데, 동맹에게서 온 편지가 어떤 얼굴을 하고 있는지는 아직 모릅니다. 부끄럽지만요. 단순한 얼굴이면 좋겠습니다.
+MONTEFORTE: Nessuna lettera ha una faccia semplice, Marta, ma questa ha un vantaggio: è la seconda volta in una settimana che la leggo, e la prima mi ha insegnato quello che non devo fare, cioè credere subito. Alle sei e quarantacinque sono nella sala di guardia, e fino ad allora nessuno tocca niente: si fa colazione, si ripete il protocollo e si respira.
+> 어떤 편지도 단순한 얼굴을 하고 있지 않아요, 마르타. 하지만 이번 편지에는 이점이 있어요. 일주일 사이에 읽는 두 번째라서, 첫 번째가 하지 말아야 할 것, 곧 바로 믿는 일을 가르쳐 줬어요. 6시 45분에 당직실에 있을 테니 그때까지는 아무도 아무것도 건드리지 않아요. 아침을 먹고 절차를 되새기고 숨을 쉬어요.
+FOSSATI: Allora faccio una cosa utile, direttrice: preparo il modulo di apertura con la data, l'ora, il numero del plico e le due firme, e lascio in bianco soltanto la riga che dice «contenuto». Quella la scriverà lei, perché a norma di protocollo il primo a descrivere un messaggio della linea rossa deve essere il capo del servizio, con parole sue e senza aggettivi.
+> 그럼 쓸모 있는 일을 하나 하겠습니다, 국장님. 날짜, 시각, 봉투 번호, 두 개의 서명이 들어간 개봉 양식을 준비하고 «내용» 줄만 비워 둘게요. 그건 국장님이 쓰실 겁니다. 절차상 빨간 선 메시지를 처음 기술하는 사람은 기관장이어야 하고, 자기 말로, 형용사 없이 써야 하니까요.
+MONTEFORTE: Senza aggettivi, esatto, è la parte che amo di più del protocollo: un servizio che si lascia scrivere con i nomi e con i numeri, e non con gli stati d'animo. A tra poco, Marta, e se nel frattempo il led comincia a lampeggiare, non telefonarmi: chiamami con il telefono di servizio, quello che ha la suoneria che odiamo tutti.
+> 형용사 없이, 맞아요. 절차에서 제일 좋아하는 부분이에요. 기분이 아니라 이름과 숫자로 쓰는 기관이니까요. 곧 봐요, 마르타. 그 사이에 표시등이 깜빡이기 시작하면 개인 번호가 아니라 업무용 전화로 불러 줘요. 우리 모두 싫어하는 벨소리가 나는 그 전화로요.
+
+# SCENE 2 — IL CAFFÈ DEL LUNEDÌ [일상]
+GINO: Buongiorno, dottor Benedetti, buongiorno, dottoressa Corsini, due caffè alle sette meno dieci: è un orario da lutto o da miracolo? Il bar è aperto da venti minuti e voi siete i primi clienti, a parte un signore che mi ha chiesto l'ora e se la brioche con la crema fosse «onesta», che è una parola che non avevo mai sentito riferita a un dolce.
+> 좋은 아침입니다, 베네데티 박사님, 코르시니 박사님. 7시 10분 전에 커피 두 잔이라니, 상중입니까 기적입니까? 바는 20분 전에 열었고 두 분이 첫 손님이에요. 한 신사분이 시간을 묻고 크림 브리오슈가 «정직한지» 물어본 것만 빼고요. 과자에 쓰는 말로는 처음 들어 봤어요.
+VITTORIA: Gino, è un orario da «due caffè e nessuna domanda», e ti prego di tenere la brioche onesta per Luca, che stamattina ha un viso da giorno di esame. Una cosa: io lo voglio lungo, ristretto per lui, e dentro il mio metti una goccia di latte freddo, non caldo, perché il latte caldo mi sembra una confessione, e il freddo soltanto un'informazione.
+> 지노, «커피 두 잔과 질문 없음»의 시간이야. 정직한 브리오슈는 루카에게 남겨 줘, 오늘 아침 시험날 얼굴이니까. 한 가지, 내 건 길게, 루카는 리스트레토로 하고 내 잔에는 차가운 우유를 한 방울만 넣어 줘. 뜨거운 우유는 고백 같고 차가운 우유는 정보일 뿐이니까.
+LUCA: Io ho il viso da giorno di esame perché ieri sera ho dormito a pezzi, come i mobili di una casa di traslochi, e alle cinque e mezzo mi ha svegliato la telefonata della direttrice con una voce che usa soltanto per dire che qualcosa è successo e che lei lo sa già. Gino, al mio ristretto, per favore, tolga lo zucchero: stamattina voglio sentire il sapore vero delle cose, anche di quelle amare.
+> 제가 시험날 얼굴인 건 어젯밤 이삿짐 가구처럼 토막토막 잤기 때문이고, 5시 반에 국장님 전화가 깨웠어요. 무슨 일이 생겼고 이미 알고 있을 때만 쓰는 목소리로요. 지노, 제 리스트레토에서는 설탕을 빼 주세요. 오늘 아침은 쓴 것까지 포함해 사물의 진짜 맛을 느끼고 싶어요.
+GINO: Ristretto amaro per il dottore e lungo con latte freddo per la dottoressa, eccoli qui, e vi metto vicino anche un bicchiere d'acqua, perché da trent'anni dico che chi beve l'acqua dopo il caffè ascolta meglio, e nessuno mi ha mai contraddetto, a parte mia moglie. Fuori c'è ancora l'umidità del Tevere, ma alle nove si alza il sole e a Roma tutto sembra più semplice.
+> 박사님께는 설탕 없는 리스트레토, 박사님께는 찬 우유 넣은 긴 커피입니다. 물도 한 잔 옆에 놓을게요. 30년째 커피 뒤에 물을 마시는 사람이 더 잘 듣는다고 말해 왔는데 아내 말고는 아무도 반박한 적이 없어요. 밖은 아직 테베레강의 습기가 남아 있지만 9시에 해가 오르면 로마는 모든 게 단순해 보여요.
+VITTORIA: Hai ragione, Gino, e ti prometto che se a mezzogiorno Roma mi sembra ancora semplice, ti porto una bottiglia di un vino che non ti dico. Luca, siediti accanto a me e mangia: la direttrice ci ha dato una regola per stamattina, e la prima parte della regola è che non si lavora a stomaco vuoto, perché le decisioni prese con la fame hanno il sapore del panico.
+> 맞아, 지노. 정오에도 로마가 단순해 보이면 말하지 않을 포도주 한 병을 가져올게. 루카, 내 옆에 앉아서 먹어. 국장님이 오늘 아침 규칙을 하나 줬는데 첫 부분이 빈속으로 일하지 말라는 거야. 배고플 때 내린 결정에서는 공포의 맛이 나니까.
+LUCA: Ho già addentato la brioche, Vittoria, e ti confermo che è onesta: la crema è fredda, la sfoglia fa rumore e non pretende di essere altro. Posso farti una domanda da collega, senza dirti niente di quello che non devo dire? Quando la direttrice ci ha chiamato, aveva la voce di una che è già in piedi da ore, o di una che è appena caduta dal letto?
+> 이미 브리오슈를 베어 물었는데 정직하다고 확인해 줄 수 있어요, 비토리아. 크림은 차갑고 반죽은 소리가 나고 다른 것인 척하지 않아요. 동료로서 질문 하나 해도 될까요, 말하면 안 되는 건 하나도 말하지 않고요? 국장님이 전화했을 때 이미 몇 시간 전부터 일어나 있던 사람의 목소리였나요, 방금 침대에서 떨어진 사람의 목소리였나요?
+VITTORIA: Era la voce di una che era in piedi da prima delle sei e che ha fatto una cosa che non fa mai: ha detto «per favore» due volte in una frase. Conosco Clelia da trentuno anni, e quando dice «per favore» due volte non sta chiedendo, sta dicendo che vuole che le cose avvengano nell'ordine giusto, e l'ordine giusto stamattina è che ci presentiamo calmi.
+> 6시 전부터 일어나 있던 사람의 목소리였고, 절대 하지 않는 일을 했어. 한 문장에서 «부탁해요»를 두 번 말했어. 나는 클렐리아를 31년 알았는데 «부탁해요»를 두 번 말할 때는 부탁하는 게 아니라 일이 올바른 순서로 일어나기를 바란다는 뜻이야. 오늘 아침 올바른 순서는 우리가 침착하게 나타나는 거고.
+GINO: Se posso dirlo da barista, e non da consigliere, calmi si arriva mangiando qualcosa di caldo: vi preparo due cornetti con la marmellata di albicocche, quella che faccio venire da un amico di Viterbo, e li pagate quando volete. Qui vi chiamo «i signori del palazzo» e non so niente, e questa è la mia scuola di discrezione, che comincia dal caffè e finisce con il resto.
+> 바리스타로서 말해도 된다면, 조언자가 아니라요, 침착하게 도착하려면 따뜻한 걸 먹으면 돼요. 비테르보 친구에게 받아 오는 살구잼 크루아상 두 개를 준비할게요. 값은 언제든 내시고요. 저는 두 분을 «궁전의 신사분들»이라고 부르고 아무것도 몰라요. 그게 커피로 시작해서 거스름돈으로 끝나는 제 신중함의 학교입니다.
+LUCA: Gino, la sua discrezione vale più di un'intera sala operativa, e glielo dico senza ironia, per quanto io sia capace di farne a quest'ora. Ci metta anche due bicchieri d'acqua e il resto del conto, e se oggi non torniamo per pranzo non ci cerchi: significa che abbiamo mangiato in mensa, con tutta la tristezza che una mensa porta con sé.
+> 지노, 당신의 신중함은 작전실 전체보다 값어치가 있어요. 이 시간에 제가 할 수 있는 한 아이러니 없이 하는 말입니다. 물 두 잔과 계산서도 부탁해요. 오늘 점심에 우리가 안 돌아와도 찾지 마세요. 구내식당에서 먹었다는 뜻이고, 구내식당이 가져오는 모든 슬픔과 함께일 테니까요.
+VITTORIA: Prima di salire, un'ultima cosa, e ti prego di non rispondere con una battuta. Stamattina potrebbe arrivarti una richiesta che sembra fatta per metterti sotto pressione, e io ti chiedo di non cedere, nemmeno se la fanno in nome mio: se qualcuno mi chiama «Vittoria» e ti chiede una cosa strana, tu mi richiami con il numero che hai sempre avuto, e mai con quello che ti lascia lui.
+> 올라가기 전에 마지막으로 하나, 농담으로 대답하지 말아 줘. 오늘 아침 네게 압박을 주려고 만든 듯한 요청이 올 수 있어. 내 이름으로 해도 양보하지 마. 누가 «비토리아»라고 부르며 이상한 걸 요구하면 그가 남긴 번호가 아니라 항상 알던 번호로 내게 다시 전화해.
+LUCA: Me lo dici proprio a me che richiamo sempre, anche i call center? Ho già capito la lezione, Vittoria, e te la ripeto con parole mie: ogni richiesta strana si verifica dal lato che conosco, non dal lato che mi viene offerto. È la regola più semplice del nostro mestiere, e per questo la dimentichiamo più spesso delle regole complicate.
+> 콜센터에까지 항상 다시 전화하는 저한테 그런 말을 하세요? 교훈은 이미 알아들었고 제 말로 되풀이할게요. 이상한 요청은 제안받은 쪽이 아니라 내가 아는 쪽에서 확인한다. 우리 직업에서 가장 단순한 규칙이라서 복잡한 규칙보다 더 자주 잊어버리는 거죠.
