@@ -100,8 +100,8 @@ LUCA: Il take-or-pay lo ricordo bene: la quantità annua contrattuale divisa per
 > take-or-pay는 잘 기억해요. 연간 계약 물량을 넷으로 나누면 분기당 140만 MWh이고 최소 지불분은 85%, 곧 약 119만이에요. 다리오, 괜찮다면 120만으로 반올림해요. 실제 분기의 데이터가 얘기를 바꾸지 않으니까요.
 DARIO: Arrotondo e lo scrivo nella nota con la scritta «semplificazione dichiarata», che è il mio modo di dire «lo so che non è perfetto e non lo nascondo». Ora clicco su Invio e il foglio ci dirà la prima verità: ma prima Maria, tu che sei scaramantica, lo vuoi fare tu?
 > 반올림하고 «단순화 명시»라는 문구를 달아 메모에 적어요. «완벽하지 않은 걸 알고 숨기지 않는다»는 제 방식의 말이에요. 이제 엔터를 누르면 시트가 첫 진실을 알려 줄 거예요. 하지만 마리아, 미신을 믿는 당신이 눌러 볼래요?
-MARIA: Lo faccio, ma tocco prima la lavagna, perché il Cielo non deve pensare che io abbia fretta. Ecco: il foglio ha calcolato dieci prezzi e li ha messi accanto ai dieci pagati, e vedo già che qualche coppia di numeri ha lo stesso aspetto, mentre altre sembrano parenti che non si parlano.
-> 제가 눌러요. 하지만 먼저 칠판을 만질게요. 하늘이 제가 서두른다고 생각하면 안 되니까요. 자, 시트가 가격 열 개를 계산해서 지급된 열 개 옆에 놓았어요. 어떤 쌍은 모양이 이미 같고 어떤 쌍은 서로 말을 안 하는 친척 같아요.
+MARIA: Lo faccio, ma tocco prima la lavagna, perché il Cielo non deve pensare che io abbia fretta. Ecco: il foglio ha calcolato otto prezzi e li ha messi accanto agli otto pagati, e vedo già che qualche coppia di numeri ha lo stesso aspetto, mentre altre sembrano parenti che non si parlano.
+> 제가 눌러요. 하지만 먼저 칠판을 만질게요. 하늘이 제가 서두른다고 생각하면 안 되니까요. 자, 시트가 가격 여덟 개를 계산해서 지급된 여덟 개 옆에 놓았어요. 어떤 쌍은 모양이 이미 같고 어떤 쌍은 서로 말을 안 하는 친척 같아요.
 
 # SCENE 4 — LA PROVA SUI MESI PASSATI
 DARIO: Adesso facciamo girare il modello sui mesi passati, che in gergo si chiama back-test, e io lo chiamo «assaggio alla cieca». Provo quattro ipotesi di lag, zero, uno, due e tre trimestri, e per ciascuna guardo la media degli errori assoluti sugli otto trimestri in cui il prospetto ci dà il prezzo. Chi vince, vince.
@@ -337,19 +337,19 @@ DARIO: L'ora prevista di ormeggio è le diciassette e quarantacinque, con cinque
 Facciamo girare il modello sui mesi passati. | 모델을 지난 달들에 돌려 봅시다. | 백테스트를 일상 말로
 Il resto ha la forma del tetto. | 잔차가 상한의 모양을 하고 있다. | 데이터에서 규칙성 읽기
 Entra qualcosa, esce qualcosa, e dobbiamo indovinare che cosa c'è in mezzo. | 무언가 들어가고 나오는데 그 사이를 알아맞혀야 한다. | 역설계의 시작
-Il prezzo è il minimo tra il cap e il massimo tra il floor e la formula. | 가격은 상한과 «하한과 공식 중 큰 값» 중 작은 값이다. | MIN/MAX 구조
-Ho tenuto da parte gli ultimi tre come campione di verifica. | 검증 표본으로 따로 빼 둡니다. | 과적합 방지
-Livello A, B o C: nessuna lettera più grande di quella che si merita. | A·B·C 등급, 자격보다 큰 글자는 없다. | 확신의 정도 표시
+Il prezzo del trimestre è il minimo tra il cap e il massimo tra il floor e il coefficiente per l'indice di due trimestri prima più il differenziale. | 분기 가격은 상한과, 하한과 «계수×두 분기 전 지수+차액» 중 큰 값 가운데 작은 값이다. | MIN/MAX 구조
+e ho tenuto da parte gli ultimi tre, che il foglio non aveva mai visto, come «campione di verifica». | 마지막 세 분기는 시트가 본 적 없는 «검증 표본»으로 따로 빼 두었습니다. | 과적합 방지
+Nessuna lettera più grande di quella che si merita. | A·B·C 등급, 자격보다 큰 글자는 없다. | 확신의 정도 표시
 Questa è un'osservazione, non una conclusione. | 이것은 관찰이지 결론이 아니다. | 불확실성 전달의 문장
 Che cosa mi farebbe cambiare idea? | 무엇이 내 생각을 바꾸게 할까? | 출구 질문
 Compatibile con, non «dimostra». | «증명한다»가 아니라 «~와 양립한다». | 기록 문장의 문법
-Descriva la differenza, non il movente. | 동기가 아니라 차이를 서술하세요. | 벤투리 대위의 조언
-Un numero con un intervallo sa di non essere un dio. | 범위가 있는 숫자는 자기가 신이 아님을 안다. | 민감도 분석의 태도
-Sposto un parametro alla volta e tengo fermi gli altri. | 매개변수를 하나씩 움직이고 나머지는 고정한다. | 민감도 분석
-Il premio non è calcolato sul martello ma sulla stima alta. | 프리미엄은 망치 가격이 아니라 높은 추정가에 계산된다. | 경매 비유
+Descriva la differenza, dottor Benedetti, e non il movente. | 베네데티 박사님, 동기가 아니라 차이를 서술하세요. | 벤투리 대위의 조언
+Un numero con un intervallo è un numero che sa di non essere un dio. | 범위가 있는 숫자는 자기가 신이 아님을 안다. | 민감도 분석의 태도
+Sposto un parametro alla volta, tengo fermi gli altri. | 매개변수를 하나씩 움직이고 나머지는 고정한다. | 민감도 분석
+Immagina che il premio non sia calcolato sul martello ma sulla stima alta. | 프리미엄은 망치 가격이 아니라 높은 추정가에 계산된다. | 경매 비유
 La clausola è un orologio che va avanti quando piove. | 조항은 비가 올 때 앞서 가는 시계다. | 이번 화의 핵심 문장
 Prima del primo niente lavoro. | 첫 코스 전에는 일 얘기 없다. | 금요일 점심 규칙
 È una prova di carattere, Dario. | 성격 시험이에요, 다리오. | 팀 농담
-Un orologio che sbaglia di proposito, di solito, si perdona. | 일부러 틀리는 시계는 보통 용서된다. | 테레사의 말
+Un orologio che sbaglia di proposito, Luca, di solito si perdona. | 일부러 틀리는 시계는 보통 용서된다. | 테레사의 말
 Il tempo è fuori dai cardini. | 시간이 경첩에서 빠졌다. | 알도가 인용한 «햄릿»
 Un numero nascosto in una formula è un cadavere in un armadio. | 공식 속에 숨은 숫자는 옷장 속 시체다. | 스프레드시트 정리 규칙

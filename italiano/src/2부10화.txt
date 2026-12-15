@@ -5,13 +5,13 @@ title_it: Il lavaggio
 title_ko: 세탁
 subtitle: 세탁 유형 분석 — 예치·분산·통합 세 단계, 쪼개기 입금(소트 소글리아), 대포통장(뮬), 과대송장, 가짜 서비스, 현금 집약 업종, 무역 기반 세탁(시멘트라는 «트럭»), 껍데기 회사, 사원 대여금 순환, 모델 출연료라는 좋은 덮개, 현금의 출구, 흐름도 읽기
 level: A2 일상 + B1 서사 + B2 전문(자금세탁 유형·흐름도)
-setting: 밀라노 (AISE 별관 벽의 흐름도 → 튀김 가게 점심 → 검사와 재무경찰 연락관의 회의 → 전화 → 참고인 면담 → 저녁 통화와 새벽 06:30 바)
+setting: 밀라노 (브레라 via Madonnina 튀김 가게 점심 → via Fiori Chiari 자갈길 산책 → AISE 별관 벽의 흐름도 → 검사와 재무경찰 연락관의 회의 → 전화 → 참고인 면담 → 저녁 통화와 새벽 06:30 바)
 technique: 세탁 유형 분석 — 현금이 시스템에 들어가는 예치, 서류와 이체로 흔적을 겹겹이 만드는 분산, 깨끗한 돈으로 돌아오는 통합. 소액 쪼개기와 대포통장, 부풀린 송장과 존재하지 않는 서비스, 현금이 많은 업종과 변동이 큰 출연료, 시멘트와 상자를 이용한 무역 기반 세탁, 껍데기 회사와 사원 대여금 순환, 튀니스 가마르트의 현금 출구, 그리고 흐름도에서 가장 약한 칸을 찾는 법
-note: 밀라노 별관 벽에서 마리아가 손으로 그린 흐름도를 두고 팀은 토리노의 현금이 밀라노의 «세 자매»와 에이전시 루미에르, 튀니스의 카르타고 실리콘을 거쳐 시멘트 «특별 주문»으로 돌아오는 고리를 읽는다. 세탁은 하나의 마법이 아니라 현금을 넣고(예치), 서류로 겹겹이 덮고(분산), 깨끗한 얼굴로 돌려받는(통합) 반복이며, 각 칸은 «정황과 일치하는 지표»일 뿐 유죄 판단이 아니다. 모든 인물·기관·사건은 허구이며 실제 수사는 법과 상급자의 승인 안에서만 이루어진다. 표현 초점: 설명·비교 표현(«Il risotto che non si ferma mai», «coerente con», «sotto soglia»)과 점심·가족 통화 일상 표현.
+note: 밀라노 별관 벽에서 마리아가 손으로 그린 흐름도를 두고 팀은 토리노의 현금이 밀라노의 «세 자매»와 에이전시 뤼미에르, 튀니스의 카르타고 실리콘을 거쳐 시멘트 «특별 주문»으로 돌아오는 고리를 읽는다. 세탁은 하나의 마법이 아니라 현금을 넣고(예치), 서류로 겹겹이 덮고(분산), 깨끗한 얼굴로 돌려받는(통합) 반복이며, 각 칸은 «정황과 일치하는 지표»일 뿐 유죄 판단이 아니다. 모든 인물·기관·사건은 허구이며 실제 수사는 법과 상급자의 승인 안에서만 이루어진다. 표현 초점: 설명·비교 표현(«Il risotto che non si ferma mai», «coerente con», «sotto soglia»)과 점심·가족 통화 일상 표현.
 next: 2부 11화 «Il tavolo dei funzionari»: 출연료 송장과 도시계획 인허가의 날짜가 겹친다는 사실을 마리아가 도식에서 찾아냈다. 파티의 «공무원 식탁»이 접대인지 매수인지, 그 약점을 어떻게 흔들리지 않는 증거로 보존하는지 — 연속성의 사슬 — 이 시작된다.
 
 # CAST
-LUCA | 루카 베네데티 — AISE 요원, 지네브라에게는 «커뮤니케이션 컨설턴트», 루미에르에서는 «루카 베르나르디»로 통함
+LUCA | 루카 베네데티 — AISE 요원, 지네브라에게는 «커뮤니케이션 컨설턴트», 뤼미에르에서는 «루카 베르나르디»로 통함
 DARIO | 다리오 피오레 — 분석관, 음식 비유 중독, 마리아와 은근한 라이벌
 MARIA | 마리아 보르그 — 분석가·통역, 별관 벽에 흐름도를 손으로 그리는 사람
 VITTORIA | 비토리아 코르시니 — AISE 작전국장
@@ -24,14 +24,14 @@ OSVALDO | 오스발도 — 나빌리 운하 바의 바리스타
 CIRO | 치로 — 튀김 가게 주인, 나폴리 출신
 
 # SCENE 1 — [일상] PANZEROTTI E UNA SCOMMESSA
-CIRO: Ragazzi, i panzerotti sono usciti adesso dalla friggitrice e vi avviso: il primo scotta, il secondo scotta meno, il terzo lo mangiate quando ormai sarete diventati filosofi. Pomodoro e mozzarella per tutti, o c'è qualcuno che tradisce la tradizione con il prosciutto?
-> 얘들아, 판제로티가 방금 튀김기에서 나왔어. 첫 번째는 뜨겁고 두 번째는 덜 뜨겁고 세 번째는 이미 철학자가 된 뒤에 먹게 될 거라고 미리 말해 둘게. 모두 토마토와 모차렐라로 줄까, 아니면 햄으로 전통을 배신할 사람 있어?
+CIRO: Ragazzi, benvenuti nella mia friggitoria di via Madonnina, dove i sampietrini tremano ogni volta che passa un furgone delle gallerie. I panzerotti sono usciti adesso dalla friggitrice e vi avviso: il primo scotta, il secondo scotta meno, il terzo lo mangiate quando ormai sarete diventati filosofi. Pomodoro e mozzarella per tutti, o c'è qualcuno che tradisce la tradizione con il prosciutto?
+> 얘들아, 브레라 via Madonnina에 있는 내 튀김 가게에 온 걸 환영해. 갤러리 배달 밴이 지나갈 때마다 자갈이 덜덜 떨리는 곳이지. 판제로티가 방금 튀김기에서 나왔어. 첫 번째는 뜨겁고 두 번째는 덜 뜨겁고 세 번째는 이미 철학자가 된 뒤에 먹게 될 거라고 미리 말해 둘게. 모두 토마토와 모차렐라로 줄까, 아니면 햄으로 전통을 배신할 사람 있어?
 DARIO: Per me pomodoro e mozzarella, e un secondo tondo con la ricotta, che dentro il mio cervello viene catalogato come «dolce di emergenza». Luca, non fare quella faccia: la regola del venerdì dice che prima del primo morso non si parla di lavoro, e questo è un mercoledì in cui applico la regola per estensione.
 > 나는 토마토 모차렐라, 그리고 둥근 걸로 리코타 하나 더. 내 머릿속에서는 «비상용 디저트»로 분류돼. 루카, 그런 표정 짓지 마. 금요일 규칙은 첫 입 전에 일 얘기를 하지 않는 거고, 오늘은 수요일이지만 확대 적용하는 거야.
 LUCA: Un mercoledì applicato per estensione è una furbizia che avrebbe fatto sorridere anche Vittoria, e infatti sto sorridendo. Per me uno con pomodoro e basilico, e se Ciro ha ancora quel peperoncino napoletano che mette di nascosto, lo lasci pure sul banco.
 > 수요일을 확대 적용하다니 비토리아도 웃었을 만한 꾀야. 실제로 나도 웃고 있어. 나는 토마토와 바질로 하나. 치로가 몰래 넣는 그 나폴리 고추가 아직 있다면 카운터에 그냥 두세요.
-MARIA: Io ne prendo uno solo, perché a casa mia a Malta lo chiamiamo pastizz e non lo friggiamo, lo cuociamo al forno, con la ricotta o i piselli. Questo è un pastizz con un'identità in crisi, e l'ho notato appena ho visto la bolla di olio che si alza.
-> 나는 하나만. 우리 집 몰타에서는 파스티츠라고 부르고 튀기지 않고 오븐에 구워, 리코타나 완두콩으로. 이건 정체성 위기를 겪는 파스티츠야. 기름 거품이 올라오는 걸 보자마자 알아챘어.
+MARIA: Io ne prendo uno solo, e lo mangio sulla soglia, dove sento le campane della Pinacoteca e il rumore dei trolley sui ciottoli. A casa mia a Malta lo chiamiamo pastizz e non lo friggiamo, lo cuociamo al forno, con la ricotta o i piselli. Questo è un pastizz con un'identità in crisi, e l'ho notato appena ho visto la bolla di olio che si alza.
+> 나는 하나만, 문턱에 서서 먹을게. 피나코테카의 종소리와 자갈길 위 트롤리 가방 소리가 들려. 우리 집 몰타에서는 파스티츠라고 부르고 튀기지 않고 오븐에 구워, 리코타나 완두콩으로. 이건 정체성 위기를 겪는 파스티츠야. 기름 거품이 올라오는 걸 보자마자 알아챘어.
 CIRO: Signorina, me lo dica con la bocca piena e lo prendo come una sfida: questo è un panzerotto di Napoli passato per Milano, e ha più passaporti di quanti ne abbia lei. Eccoli qui, caldi, e fate attenzione al vapore, che il lavoro lo mettete sul tavolo dopo.
 > 아가씨, 입에 음식을 가득 물고 말해 보세요. 도전으로 받아들일게요. 이건 나폴리에서 밀라노를 거쳐 온 판제로토고 아가씨보다 여권이 더 많아요. 자, 뜨거운 걸로 드세요. 증기를 조심하고 일은 그다음에 탁자 위에 올리세요.
 DARIO: Maria, ti propongo una scommessa seria: chi dei due trova per primo la cosa debole nel disegno che hai appeso al muro paga i panzerotti per un mese. Io ho già un candidato, che si chiama Navigli, e lo dico adesso così nessuno può accusarmi di aver cambiato idea dopo.
@@ -48,14 +48,18 @@ CIRO: Ecco un uomo saggio, e lo dico perché è l'unico che ha chiesto il tovagl
 > 현명한 분이네요. 셔츠를 버리기 전에 냅킨부터 달라고 한 유일한 분이라서 하는 말이에요. 내일 또 오시면 칼초네 프리토를 해 드릴게요. 학위와 안정된 직장이 있는 판제로토죠.
 DARIO: Luca, un'ultima cosa prima che il vapore ci uccida: dopo pranzo ti spiego il lavaggio con il risotto, e ti avviso che mi servono dieci minuti e una pentola immaginaria. Non ridere, perché ogni volta che uso il cibo per spiegare una cosa, tu la ricordi il doppio.
 > 루카, 증기에 죽기 전에 마지막 하나. 점심 뒤에 리소토로 세탁을 설명해 줄게. 10분과 상상 속 냄비 하나가 필요해. 웃지 마, 내가 음식으로 뭔가 설명하면 넌 두 배로 기억하니까.
-LUCA: Lo ammetto: il cacio e pepe di mio padre me lo ricordo meglio della mia patente. Facciamo una cosa: finiamo i panzerotti, torniamo all'annesso e lì ci mettiamo davanti al muro, tutti e tre, con una sola regola, cioè nessuna sentenza prima delle prove.
-> 인정해. 아버지의 카초 에 페페는 운전면허증보다 더 잘 기억해. 이렇게 하자. 판제로티를 다 먹고 별관으로 돌아가서 셋이 벽 앞에 서자. 규칙은 하나, 증거 전에 판결 없음.
+LUCA: Lo ammetto: il cacio e pepe di mio padre me lo ricordo meglio della mia patente. Facciamo una cosa: finiamo i panzerotti, torniamo all'annesso a piedi, passando per via Fiori Chiari, e lì ci mettiamo davanti al muro, tutti e tre, con una sola regola, cioè nessuna sentenza prima delle prove.
+> 인정해. 아버지의 카초 에 페페는 운전면허증보다 더 잘 기억해. 이렇게 하자. 판제로티를 다 먹고 via Fiori Chiari를 지나 걸어서 별관으로 돌아가 셋이 벽 앞에 서자. 규칙은 하나, 증거 전에 판결 없음.
+DARIO: Passando per via Fiori Chiari ti mostro il bar dove fanno l'aperitivo con le olive fritte: a quest'ora ha ancora le sedie impilate, ma la profumeria di sapone di Marsiglia accanto lo tradisce già. E se la scommessa la perdo io, i panzerotti di Ciro li pago volentieri, purché resti un cantuccio di Brera dove nessuno chiede un documento.
+> via Fiori Chiari를 지나면서 올리브 튀김을 곁들인 아페리티보를 하는 바를 보여 줄게. 이 시간엔 아직 의자를 쌓아 두었지만 옆 마르세유 비누 가게 냄새가 벌써 들통내지. 내기에 지면 치로의 판제로티는 기꺼이 낼게, 아무도 신분증을 묻지 않는 브레라의 구석 하나만 남아 있다면.
+MARIA: Io guarderò le vetrine delle gallerie e dei vecchi antiquari: là ogni cornice ha un prezzo scritto a mano, e il prezzo, ricordalo, è una conversazione. Se il cancello dell'Orto Botanico è aperto, passiamo di lì per cinque minuti, perché un muro pieno di frecce si legge meglio dopo un po' di verde.
+> 나는 갤러리와 오래된 골동품 가게 진열창을 볼래. 거기 액자마다 손으로 쓴 가격표가 있는데 가격은 대화라는 걸 기억해. 식물원 문이 열려 있으면 5분만 들르자. 화살표 가득한 벽은 초록을 조금 보고 나서 읽는 게 더 잘 읽혀.
 
 # SCENE 2 — IL MURO DI MARIA E IL RISOTTO CHE NON SI FERMA MAI
 MARIA: Questa è la pianta del quartiere dei soldi: ho tirato un filo rosso da una scatola all'altra e ho scritto sopra le date, perché un disegno di soldi senza date è come una ricetta senza tempi di cottura. Prima di entrare nei dettagli, Luca, ti chiedo di leggere il muro da sinistra a destra, senza fidarti delle mie frecce.
 > 이건 돈의 동네 지도야. 상자에서 상자로 빨간 실을 당기고 날짜를 적었어. 날짜 없는 돈 그림은 조리 시간 없는 요리법이니까. 세부에 들어가기 전에 루카, 내 화살표를 믿지 말고 왼쪽에서 오른쪽으로 벽을 읽어 줘.
 LUCA: Leggo come leggevo i fascicoli di restauro: a sinistra c'è Subalpina Appalti con il contante del giovedì, cioè trentanovemilanovecento euro alla settimana. Al centro vedo le tre sorelle e Lumière, e a destra due scatole molto distanti, una con scritto Tunisi e una con Sabauda, e in mezzo una freccia che torna indietro.
-> 복원 서류를 읽던 방식으로 읽을게. 왼쪽에는 매주 목요일 현금 39,900유로의 Subalpina Appalti. 가운데에는 세 자매와 루미에르. 오른쪽에는 아주 먼 상자 둘, 튀니스와 사브아다, 그리고 그 사이에 되돌아오는 화살표.
+> 복원 서류를 읽던 방식으로 읽을게. 왼쪽에는 매주 목요일 현금 39,900유로의 Subalpina Appalti. 가운데에는 세 자매와 뤼미에르. 오른쪽에는 아주 먼 상자 둘, 튀니스와 사바우다, 그리고 그 사이에 되돌아오는 화살표.
 DARIO: Eccola, la freccia che torna indietro: il lavaggio è un risotto che non si ferma mai. Ti spiego: il riso lo tostate in una padella asciutta, e questo è il contante che entra nel sistema, che chiamiamo collocamento o, in inglese, placement.
 > 바로 그 되돌아오는 화살표야. 세탁은 멈추지 않는 리소토야. 설명할게. 쌀은 마른 팬에서 볶지. 그게 시스템에 들어가는 현금이고 우리는 그걸 예치라고, 영어로는 플레이스먼트라고 불러.
 MARIA: Non interrompermi con il riso mentre faccio la parte seria: il collocamento è il momento più rischioso, perché il contante è sporco di storia e la banca deve accettarlo. Un uomo con un sacco di banconote in banca si fa notare, e allora il primo problema di chi ricicla è far sembrare piccola una cosa grande.
@@ -82,7 +86,7 @@ DARIO: Il settanta per cento esatto, e la cosa strana è che i numeri tondi non 
 > 정확히 70퍼센트야. 이상한 건 진짜 세상에서는 딱 떨어지는 숫자가 없다는 점이야. 정확한 70이 보이면 어딘가에 쓰인 규칙이 있다는 거고, 쓰인 규칙은 앞치마의 소스 얼룩처럼 자국을 남겨.
 
 DARIO: Faccio il mio esercizio di lettura sul tuo muro, e vedo un imbuto evidente: le tre sorelle sono tre scatole che a monte hanno tante frecce blu e a valle una sola rossa verso Lumière. Se l'agenzia è il collo della bottiglia, chi controlla l'agenzia controlla tutto.
-> 네 벽으로 독해 연습을 해 볼게. 눈에 띄는 깔때기가 보여. 세 자매는 위쪽에 파란 화살표가 많고 아래쪽에는 루미에르로 가는 빨간 화살표 하나뿐인 세 상자야. 에이전시가 병목이라면 에이전시를 통제하는 사람이 전부를 통제해.
+> 네 벽으로 독해 연습을 해 볼게. 눈에 띄는 깔때기가 보여. 세 자매는 위쪽에 파란 화살표가 많고 아래쪽에는 뤼미에르로 가는 빨간 화살표 하나뿐인 세 상자야. 에이전시가 병목이라면 에이전시를 통제하는 사람이 전부를 통제해.
 MARIA: Bravo, e il collo della bottiglia ha un nome, che ancora non vogliamo dire ad alta voce. Per ora scriviamolo come «Paschi o chi sta sopra Paschi», perché un uomo che parla di famiglia e di amicizia raramente è l'architetto di un impianto così ordinato.
 > 잘했어. 병목에는 이름이 있지만 아직 소리 내어 말하고 싶지 않아. 일단 «파스키 혹은 파스키 위의 누군가»라고 적자. 가족과 우정을 말하는 남자가 이렇게 정돈된 장치의 설계자인 경우는 드물거든.
 
@@ -102,7 +106,7 @@ DARIO: Nella nostra mappa i muli sono questi quadratini grigi con il punto inter
 LUCA: Dario, in questa stanza dico una cosa che dirò anche ad Anselmi: «area vicina alla residenza» non vuol dire «lei ha versato». Lo scriviamo come indizio, categoria B o C, e se qualcuno ha una spiegazione innocente la cerchiamo con la stessa fatica con cui cerchiamo quella colpevole.
 > 다리오, 이 방에서 한 말을 안셀미에게도 하겠어. «거주지에서 가까운 지역»은 «그녀가 입금했다»는 뜻이 아니야. 지표로, B나 C 등급으로 적고, 무고한 설명이 있다면 유죄 설명을 찾는 것과 같은 노력으로 찾아.
 MARIA: Perfetto, e ti aggiungo il secondo meccanismo: i conti delle tre sorelle ricevono il contante e lo mandano quasi subito a Lumière con una fattura. Qui vedi il nome «servizi di ospitalità e immagine», che è una scatola enorme: dentro ci può entrare una cena, una modella, un tendaggio, un fiore, e nessuno ti chiede di pesarli.
-> 완벽해. 두 번째 장치를 더할게. 세 자매의 계좌는 현금을 받자마자 송장과 함께 거의 즉시 루미에르로 보내. 여기 «서비스 접객과 이미지»라는 이름이 보이지, 아주 큰 상자야. 저녁 식사, 모델, 커튼, 꽃이 다 들어가도 아무도 무게를 달자고 하지 않아.
+> 완벽해. 두 번째 장치를 더할게. 세 자매의 계좌는 현금을 받자마자 송장과 함께 거의 즉시 뤼미에르로 보내. 여기 «서비스 접객과 이미지»라는 이름이 보이지, 아주 큰 상자야. 저녁 식사, 모델, 커튼, 꽃이 다 들어가도 아무도 무게를 달자고 하지 않아.
 DARIO: La parola magica è «servizi»: un bene lo pesi, lo conti, lo fotografi, e dopo puoi dire se vale venti o duemila. Un servizio non lo pesi, e se l'hanno reso a una cena di cui non esistono le foto, la parola «servizio» si regge da sola, come un tavolo senza una gamba che nessuno ha il coraggio di ribaltare.
 > 마법의 단어는 «서비스»야. 물건은 무게를 재고 세고 사진을 찍어서 20유로인지 2,000유로인지 말할 수 있어. 서비스는 무게를 달 수 없고, 사진이 없는 저녁에 제공됐다면 «서비스»라는 말은 다리 하나 없는 식탁처럼 혼자 서 있고 아무도 뒤엎을 용기가 없지.
 LUCA: Quello che non mi quadra è la logica: perché un criminale dovrebbe pagare imposte su una fattura falsa? Mi sembra una spesa inutile.
@@ -118,7 +122,7 @@ MARIA: Questo ci porta alla parte che mi fa arrabbiare. Il dodici dicembre, dodi
 LUCA: Si chiama sovrafatturazione: la fattura dice un prezzo più alto del valore reale, e la differenza è il denaro che si sposta. Se a pagare è Nodo Quarzo, cioè la vittima del furto, il pagamento diventa quasi elegante, perché il denaro pulito dell'azienda va dove serve e torna come ricavo.
 > 과대송장이라고 해. 송장이 실제 가치보다 높은 가격을 말하고 차액이 이동하는 돈이야. 낸 쪽이 도난 피해자인 Nodo Quarzo라면 거의 우아해져. 회사의 깨끗한 돈이 필요한 곳으로 가서 수익으로 돌아오니까.
 DARIO: Un attimo: il trentaseimila lo ha pagato Nodo Quarzo a Lumière? Allora l'azienda derubata sta anche pagando la festa dei suoi ladri, e la nostra Elena sarà felicissima di saperlo, soprattutto se il signor P. ha firmato lo stesso giorno in cui il suo capo veniva a cena da Vaccari.
-> 잠깐, 36,000유로를 Nodo Quarzo가 루미에르에 냈다고? 그럼 털린 회사가 도둑들의 파티 비용까지 내는 거네. 엘레나가 알면 아주 기뻐하겠다. 특히 «P. 씨»가 사장이 바카리 집으로 저녁 먹으러 가던 날 서명했다면.
+> 잠깐, 36,000유로를 Nodo Quarzo가 뤼미에르에 냈다고? 그럼 털린 회사가 도둑들의 파티 비용까지 내는 거네. 엘레나가 알면 아주 기뻐하겠다. 특히 «P. 씨»가 사장이 바카리 집으로 저녁 먹으러 가던 날 서명했다면.
 MARIA: Aspetta, non correre: sto dicendo che esiste la fattura, che il pagamento risulta come «servizi di ospitalità e immagine», e che i dati vengono dall'accesso che ci ha dato Anselmi. Quello che non so è se il signor P. abbia scelto da solo o se qualcuno gli abbia messo la penna in mano, e tra le due cose c'è un oceano.
 > 잠깐, 서두르지 마. 내가 말하는 건 송장이 있고 결제가 «서비스 접객과 이미지»로 나와 있으며 자료는 안셀미가 준 접근 권한에서 나왔다는 거야. P. 씨가 혼자 골랐는지 누가 손에 펜을 쥐여 줬는지는 몰라. 둘 사이에는 대양이 있어.
 LUCA: Bene, perché la presunzione di innocenza vale anche per me, soprattutto quando mi dà fastidio. Torniamo ai tremila: dove finiscono?
@@ -142,11 +146,11 @@ DARIO: Ho già un contatto: una vecchia agente di moda in pensione, a Lecco, che
 
 # SCENE 5 — IL CAMION DI CEMENTO E IL CONTANTE DI GAMMARTH
 MARIA: Passiamo alla parte a destra, dove c'è la scatola «Tunisi». Il contante che esce dalle tre sorelle e da Lumière non resta tutto in Italia: una parte paga le ragazze, una parte paga i debiti dei debiti, e una parte, che a noi interessa di più, paga gli ordini di CS-14.
-> 오른쪽 부분으로 넘어가자. «튀니스»라는 상자가 있는 곳. 세 자매와 루미에르에서 나온 현금이 전부 이탈리아에 남지는 않아. 일부는 아가씨들에게, 일부는 빚의 빚에, 그리고 우리에게 가장 중요한 일부는 CS-14 주문에 쓰여.
+> 오른쪽 부분으로 넘어가자. «튀니스»라는 상자가 있는 곳. 세 자매와 뤼미에르에서 나온 현금이 전부 이탈리아에 남지는 않아. 일부는 아가씨들에게, 일부는 빚의 빚에, 그리고 우리에게 가장 중요한 일부는 CS-14 주문에 쓰여.
 LUCA: Le casse gialle, le CS-14: quattro al mese per la signora con il cappotto cammello, più i colli bianchi con il coperchio verde che Samia vede passare ogni settimana. Samia ci ha detto che arrivano in un camion di cemento, e che a Gammarth una van bianca le ritira ogni martedì.
 > 노란 상자들, CS-14. 낙타색 코트의 여인을 위해 매달 네 개, 거기에 사미아가 매주 보는 초록 뚜껑의 흰 상자도 있고. 사미아는 시멘트 트럭에 실려 오고 가마르트에서 매주 화요일 흰 밴이 가져간다고 했어.
 DARIO: Ed è qui che il cemento diventa un camion, nel senso letterale e nel senso metaforico. Il cemento di Sabauda va a Salammbô Béton a quarantuno euro la tonnellata, cioè un quarto del prezzo normale, che dovrebbe stare intorno ai centosessantaquattro.
-> 여기서 시멘트가 트럭이 돼. 문자 그대로이자 은유로. 사브아다의 시멘트는 톤당 41유로에 살람보 베통으로 가는데, 정상가의 4분의 1이야. 정상가는 164 근처여야 하고.
+> 여기서 시멘트가 트럭이 돼. 문자 그대로이자 은유로. 사바우다의 시멘트는 톤당 41유로에 살람보 베통으로 가는데, 정상가의 4분의 1이야. 정상가는 164 근처여야 하고.
 MARIA: Ecco la tecnica che chiamano trade-based laundering, riciclaggio attraverso il commercio. Se vendo una merce a un prezzo molto più basso del valore, regalo valore al compratore senza muovere un euro di contante: ogni mille tonnellate sono centoventitremila euro di valore trasferito, perché centosessantaquattro meno quarantuno fa centoventitre.
 > 이게 무역 기반 세탁이라는 기법이야. 가치보다 훨씬 싼 값에 물건을 팔면 현금 한 푼 안 옮기고 구매자에게 가치를 선물하는 셈이야. 1,000톤마다 123,000유로의 가치가 이전되지. 164 빼기 41이 123이니까.
 LUCA: E l'altro lato della stessa tecnica è la sovrafatturazione, che funziona al contrario: pagare troppo una merce che vale poco, e il venditore riceve più del dovuto. Il commercio internazionale è il paradiso dei riciclatori perché ogni fattura ha un container, una dogana, un porto, e a tutti sembra normale.
@@ -158,7 +162,7 @@ MARIA: E a Tunisi il sistema si chiude con una scena che Samia ci ha raccontato:
 LUCA: Il punto che non voglio dimenticare è che il contante, a un certo punto, deve uscire dalla storia. Se resta in Italia lo trovano; se esce in valigia lo fermano; se esce come merce e torna come utile, è diventato un'altra cosa. Questo è il genio e la debolezza del metodo: ogni uscita deve avere un ritorno.
 > 잊고 싶지 않은 건 현금이 어느 시점엔 이야기에서 나가야 한다는 점이야. 이탈리아에 남으면 찾아내고, 가방에 넣어 나가면 막아. 상품으로 나갔다가 이익으로 돌아오면 다른 것이 되지. 이게 이 방식의 천재성이자 약점이야. 모든 출구에는 귀환이 있어야 해.
 DARIO: E il ritorno ha un nome sulla nostra mappa: Cartago Silicon, l'azienda di Walid Khemiri, con il quaranta per cento in mano a Navigli Servizi Digitali e il sessanta a Lumière. Lì entrano i disegni rubati a Nodo Quarzo, e la mia ipotesi è che i disegni siano il valore che ripaga il debito.
-> 그리고 귀환에는 우리 지도에서 이름이 있어. 발리드 크미리의 Cartago Silicon, 지분 40퍼센트는 Navigli Servizi Digitali, 60퍼센트는 루미에르가 가지고 있어. 거기로 Nodo Quarzo에서 훔친 설계가 들어가고, 내 가설은 설계가 빚을 갚는 가치라는 거야.
+> 그리고 귀환에는 우리 지도에서 이름이 있어. 발리드 크미리의 Cartago Silicon, 지분 40퍼센트는 Navigli Servizi Digitali, 60퍼센트는 뤼미에르가 가지고 있어. 거기로 Nodo Quarzo에서 훔친 설계가 들어가고, 내 가설은 설계가 빚을 갚는 가치라는 거야.
 MARIA: Qui metto una linea tratteggiata, perché è un'ipotesi coerente con i fatti ma non provata: «disegni rubati» diventano «brevetti e progetti» in Tunisia, e una parte di essi viene venduta, o concessa in licenza, a clienti che non conosciamo. Il flusso del ritorno è un canone che Cartago paga a Navigli.
 > 여기에는 점선을 그을게. 사실과 일치하지만 입증되지 않은 가설이니까. «훔친 설계»가 튀니지에서 «특허와 설계»가 되고 일부는 우리가 모르는 고객에게 팔리거나 라이선스돼. 귀환의 흐름은 Cartago가 Navigli에 내는 사용료야.
 LUCA: Un canone per «servizi digitali», quindi: una parola larga come «ospitalità e immagine», con un nome diverso. Mi sembra che questa gente abbia l'abitudine di scegliere parole che contengono tutto, come una borsa di sartoria dove ci sta una camicia e una pistola.
@@ -181,7 +185,7 @@ LUCA: Maggiore, le diamo i numeri che abbiamo: le segnalazioni di operazioni sos
 DONATI: Lo capisco, ed è esattamente la distinzione che preferisco: voi mi indicate dove guardare, io guardo per le vie ufficiali. Con l'autorizzazione del dottor Anselmi posso richiedere i movimenti dei conti delle tre società, i bilanci, e i rapporti tra soci, che sono la parte che di solito dice più delle fatture.
 > 이해합니다. 정확히 제가 선호하는 구분입니다. 여러분이 어디를 볼지 알려 주면 저는 공식 경로로 봅니다. 안셀미 검사님의 허가로 세 회사 계좌의 거래 내역, 재무제표, 사원들 간 관계를 요구할 수 있고 이건 보통 송장보다 더 많은 걸 말해 줍니다.
 ANSELMI: Questo è il punto che volevo ribadire: prima di muovere qualunque richiesta, vorrei una gerarchia delle priorità. Voglio evitare che Lumière sappia di essere osservata, perché una verifica fiscale visibile ora sarebbe un campanello, e le ragazze sono più al sicuro finché l'agenzia crede di non essere vista.
-> 바로 그 점을 강조하고 싶었습니다. 어떤 요청이든 하기 전에 우선순위를 정하고 싶어요. 루미에르가 관찰당한다는 걸 모르게 하고 싶습니다. 눈에 띄는 세무 조사는 지금 경종이 될 것이고, 에이전시가 자신들이 안 보인다고 믿는 동안 아가씨들이 더 안전하니까요.
+> 바로 그 점을 강조하고 싶었습니다. 어떤 요청이든 하기 전에 우선순위를 정하고 싶어요. 뤼미에르가 관찰당한다는 걸 모르게 하고 싶습니다. 눈에 띄는 세무 조사는 지금 경종이 될 것이고, 에이전시가 자신들이 안 보인다고 믿는 동안 아가씨들이 더 안전하니까요.
 DONATI: Concordo, e propongo tre cose in ordine: primo, richiedere gli estratti conto delle sole tre sorelle, che sono società minori e meno sorvegliate; secondo, un'analisi delle comunicazioni alla banca per capire chi abbia fatto i versamenti sotto soglia; terzo, un'attività sulla società Navigli, che mi sembra la più fragile dal punto di vista formale.
 > 동의합니다. 순서대로 세 가지를 제안합니다. 첫째, 규모가 작고 감시가 덜한 세 자매 회사만의 계좌 내역 요청. 둘째, 문턱 아래 입금을 누가 했는지 알기 위한 은행 통신 분석. 셋째, 형식적으로 가장 취약해 보이는 나빌리 회사에 대한 활동.
 DARIO: Posso dire una cosa a titolo di cuoco di cifre? Navigli Servizi Digitali ha una caratteristica che mi inquieta: due anni, un capitale piccolo, un amministratore che è una commercialista di studio e non un imprenditore, e una voce di bilancio, «finanziamenti da soci», di circa centomila euro. Ho notato che nessuno di quei soci compare nelle visure degli ultimi cinque anni.
@@ -253,13 +257,13 @@ MARIA: Con la frase della dottoressa Terzi possiamo chiudere il cerchio sul muro
 DARIO: Primo passaggio: ogni giovedì a Torino Subalpina Appalti ritira circa trentanovemilanovecento euro in contanti, per un numero di operai che non corrisponde ai cantieri. È la padella asciutta, il riso che tosta, il contante che nasce da paghe finte.
 > 첫 번째 단계. 매주 목요일 토리노에서 Subalpina Appalti는 약 39,900유로를 현금으로 인출하는데 공사장과 맞지 않는 노동자 수 때문이야. 마른 팬, 볶이는 쌀, 가짜 급여에서 나오는 현금이지.
 LUCA: Secondo passaggio: il contante viaggia a Milano e viene versato in piccole parti, sotto soglia, sui conti delle tre sorelle: Meridiana Ospitalità, Brera Immagine e Casa Navigli Eventi. Terzo: le tre sorelle emettono fatture a Lumière per «servizi di ospitalità e immagine», cioè compensi per modelle e per feste.
-> 두 번째 단계. 현금이 밀라노로 이동해 문턱 아래의 작은 금액으로 세 자매의 계좌에 입금돼. 메리디아나 오스피탈리타, 브레라 이마지네, 카사 나빌리 에벤티. 세 번째. 세 자매가 루미에르에 «접객과 이미지 서비스», 즉 모델과 파티를 위한 보수 송장을 발행해.
+> 두 번째 단계. 현금이 밀라노로 이동해 문턱 아래의 작은 금액으로 세 자매의 계좌에 입금돼. 메리디아나 오스피탈리타, 브레라 이마지네, 카사 나빌리 에벤티. 세 번째. 세 자매가 뤼미에르에 «접객과 이미지 서비스», 즉 모델과 파티를 위한 보수 송장을 발행해.
 MARIA: Quarto: Lumière usa il denaro in due modi, e i due modi sono i rami del disegno. Una parte va in contanti alle modelle e a ripagare i loro «debiti», e una parte, che i registri chiamano «scouting a Tunisi», finanzia gli ordini di CS-14 che partono con il camion di cemento.
-> 네 번째. 루미에르는 돈을 두 가지로 써. 이 두 가지가 그림의 가지야. 일부는 현금으로 모델들에게 가거나 그들의 «빚»을 갚는 데 쓰이고, 일부는 장부에 «튀니스 스카우팅»으로 적혀 시멘트 트럭과 함께 떠나는 CS-14 주문의 자금이 돼.
+> 네 번째. 뤼미에르는 돈을 두 가지로 써. 이 두 가지가 그림의 가지야. 일부는 현금으로 모델들에게 가거나 그들의 «빚»을 갚는 데 쓰이고, 일부는 장부에 «튀니스 스카우팅»으로 적혀 시멘트 트럭과 함께 떠나는 CS-14 주문의 자금이 돼.
 DARIO: Quinto: a Tunisi le casse arrivano a Salammbô Béton, e il contante esce dall'hotel di Gammarth. Sesto: Cartago Silicon, con i suoi soci italiani, riceve i progetti rubati a Nodo Quarzo e li trasforma in brevetti, licenze, valore.
 > 다섯 번째. 튀니스에서 상자가 살람보 베통에 도착하고 현금은 가마르트 호텔에서 나가. 여섯 번째. Cartago Silicon은 이탈리아 사원들과 함께 Nodo Quarzo에서 훔친 설계를 받아 특허, 라이선스, 가치로 바꿔.
 LUCA: Settimo, che è il passaggio che chiude il cerchio: Cartago paga canoni e utili a Navigli Servizi Digitali, che li registra come «finanziamenti» e «crediti verso soci». Ottavo: Navigli finanzia i «progetti speciali» di Sabauda, cioè gli ordini di cemento a prezzo basso verso Tunisi, e il camion parte di nuovo pieno.
-> 일곱 번째, 고리를 닫는 단계. Cartago가 Navigli Servizi Digitali에 사용료와 이익을 내고 Navigli는 그걸 «대여금»과 «사원에 대한 채권»으로 기록해. 여덟 번째. Navigli가 사브아다의 «특별 프로젝트», 즉 튀니스행 낮은 가격의 시멘트 주문에 자금을 대고 트럭은 다시 가득 차서 떠나.
+> 일곱 번째, 고리를 닫는 단계. Cartago가 Navigli Servizi Digitali에 사용료와 이익을 내고 Navigli는 그걸 «대여금»과 «사원에 대한 채권»으로 기록해. 여덟 번째. Navigli가 사바우다의 «특별 프로젝트», 즉 튀니스행 낮은 가격의 시멘트 주문에 자금을 대고 트럭은 다시 가득 차서 떠나.
 MARIA: Questo è il risotto che non si ferma mai, e adesso lo vedi sul muro con le frecce. Non dimenticare che sono ipotesi e indicatori: sette passaggi hanno una documentazione, uno solo, quello di Cartago verso Navigli, ha una freccia tratteggiata, perché non abbiamo ancora il bonifico.
 > 이게 멈추지 않는 리소토고, 이제 벽의 화살표로 보여. 가설과 지표라는 걸 잊지 마. 일곱 단계는 문서가 있고, 단 하나 Cartago에서 Navigli로 가는 건 점선이야. 아직 이체 내역이 없으니까.
 DARIO: E io che sono il cuoco dico che quel pezzo tratteggiato è il mio candidato, il punto debole: tutto il resto è visibile, ma se non abbiamo il flusso di ritorno non possiamo dimostrare che il cerchio sia un cerchio. Maria, apri il tovagliolo.
@@ -309,15 +313,15 @@ MARIA: Esattamente, e ti consiglio di non cambiare niente stasera, perché cambi
 MARIA: Ti avevo detto che avrei mostrato una cosa che ho trovato stanotte, e il momento è questo, perché è l'unica notizia della giornata che mi ha fatto alzare dal letto. Dario, vieni qui, e tu, Luca, appoggia la zuppa: voglio che guardi la riga di sotto, quella dei numeri piccoli.
 > 간밤에 찾은 걸 보여 주겠다고 했는데 지금이 그때야. 하루의 유일한 소식이라 침대에서 일어나게 만들었거든. 다리오, 이리 와. 루카, 수프는 내려놔. 아래 줄, 작은 숫자 줄을 봐 줘.
 DARIO: Vedo le date delle feste di Lumière sulla riga alta, e sulla riga bassa vedo date che non mi dicono niente: tre ottobre, quindici novembre, tredici dicembre. Sono in blu, quindi sono contanti, o in rosso, quindi sono fatture, o in viola, che non mi hai mai spiegato?
-> 윗줄에 루미에르 파티 날짜가 보이고 아랫줄에는 아무 의미 없는 날짜가 보여. 10월 3일, 11월 15일, 12월 13일. 파랑이면 현금이고 빨강이면 송장인데 보라색은 설명한 적 없잖아?
+> 윗줄에 뤼미에르 파티 날짜가 보이고 아랫줄에는 아무 의미 없는 날짜가 보여. 10월 3일, 11월 15일, 12월 13일. 파랑이면 현금이고 빨강이면 송장인데 보라색은 설명한 적 없잖아?
 MARIA: Il viola l'ho inventato stanotte: sono provvedimenti pubblici. Il tre ottobre è la data di un parere favorevole sul traffico per la Torre Sabauda di Milano, firmato dall'architetto Colombo; il quindici novembre è un permesso di costruire parziale, sempre Colombo; il tredici dicembre è una delibera di giunta, assessore Mantegazza.
-> 보라색은 간밤에 만든 거야. 공공 처분이야. 10월 3일은 밀라노 사브아다 타워에 대한 교통 우호 의견의 날짜로 콜롬보 건축가가 서명했고, 11월 15일은 부분 건축 허가이고 역시 콜롬보, 12월 13일은 시 집행부 결의로 만테가차 위원이야.
+> 보라색은 간밤에 만든 거야. 공공 처분이야. 10월 3일은 밀라노 사바우다 타워에 대한 교통 우호 의견의 날짜로 콜롬보 건축가가 서명했고, 11월 15일은 부분 건축 허가이고 역시 콜롬보, 12월 13일은 시 집행부 결의로 만테가차 위원이야.
 LUCA: E le feste, nella riga alta, sono il due ottobre, il quattordici novembre e il dodici dicembre: ogni festa cade esattamente il giorno prima di un atto pubblico firmato da una delle due persone che abbiamo visto a Brera. Maria, dimmi che hai controllato le date due volte.
 > 그리고 윗줄의 파티는 10월 2일, 11월 14일, 12월 12일이야. 모든 파티가 브레라에서 본 두 사람 중 한 명이 서명한 공공 문서 바로 전날이야. 마리아, 날짜를 두 번 확인했다고 말해 줘.
 MARIA: Le ho controllate tre volte, e la terza con il registro dell'albo pretorio telematico. Dentro la fattura di dodici dicembre di Meridiana Ospitalità c'è una riga che non avevo letto bene: «ospitalità tavolo funzionari, coperti sei». Ed è la prima volta che il tavolo ha un nome.
 > 세 번 확인했어, 세 번째는 전자 공고 대장으로. 12월 12일 메리디아나 오스피탈리타의 송장 안에 제대로 읽지 못한 줄이 있었어. «공무원 식탁 접객, 6인». 식탁에 이름이 붙은 건 처음이야.
 DARIO: Il tavolo dei funzionari: sei coperti, e lo dico io che sono capace di dire «coperto» con la stessa serietà con cui dico «sentenza». Se la festa paga l'ospitalità di un tavolo, e il giorno dopo il tavolo firma un atto che vale milioni per Sabauda, allora il lavaggio non è soltanto un lavaggio di denaro.
-> 공무원 식탁이라, 6인분. «판결»이라고 말할 때만큼 진지하게 «자리»라고 말할 수 있는 내가 말해. 파티가 식탁의 접객 비용을 내고 다음 날 그 식탁이 사브아다에 수백만 유로 가치의 문서에 서명한다면 세탁은 돈의 세탁만이 아니야.
+> 공무원 식탁이라, 6인분. «판결»이라고 말할 때만큼 진지하게 «자리»라고 말할 수 있는 내가 말해. 파티가 식탁의 접객 비용을 내고 다음 날 그 식탁이 사바우다에 수백만 유로 가치의 문서에 서명한다면 세탁은 돈의 세탁만이 아니야.
 LUCA: Non lo dica ancora, signor Fiore, perché il verbale chiede prudenza: tre date coincidenti sono un indicatore forte, non una prova, e «ospitalità» è una parola che potrebbe coprire una cena vera. Ma noi lo sappiamo come lo sa chi ha tagliato il pane: se paghi il tavolo, compri la sedia accanto a quella firma.
 > 아직 말하지 마요, 피오레 씨. 조서는 신중함을 요구하니까. 세 날짜의 일치는 강한 지표지 증거는 아니고 «접객»은 진짜 저녁을 가릴 수도 있는 말이야. 하지만 우리는 빵을 썰어 본 사람처럼 알아. 식탁값을 내면 그 서명 옆 의자를 사는 거야.
 MARIA: Per questo ho usato il viola: è il colore del dubbio che non deve diventare certezza prima del tempo. E se la festa del dodici dicembre è stata pagata da Nodo Quarzo, come ci ha detto Elena, allora una parte del tavolo dei funzionari è stata pagata da chi era appena stato derubato.
@@ -326,15 +330,15 @@ VITTORIA: Mi dicono che qui si sta consumando una serata di spiegazioni con il r
 > 여기서 리소토와 보라색으로 설명의 밤이 이어진다고 들었는데 방금 안셀미 검사의 전화를 받았어. 내일 아홉 시에 첫 파란 화살표부터 마지막 보라 줄까지 전부 탁자에 올려 줘. 의자를 산 사람의 이름도 원해.
 LUCA: Vittoria, a proposito: ho un problema con due nomi e con una persona che domattina potrebbe non essere al tavolino del bar. Posso parlartene a colazione, prima della riunione, senza rispettare la regola dei dieci minuti?
 > 비토리아, 그런데 이름 두 개 문제가 있고 내일 아침 바 테이블에 없을지도 모를 사람이 있어. 회의 전 아침 식사 때 10분 규칙 없이 얘기해도 될까?
-VITTORIA: La regola dei dieci minuti vale per Marinelli, non per le persone vive e in difficoltà: parliamo alle otto, e porta i panzerotti avanzati, perché il mio appetito si risveglia con i problemi. Dario, prepara un nuovo foglio con una sola colonna: «chi era seduto a quel tavolo», e riempilo con prudenza.
-> 10분 규칙은 마리넬리에게 적용되는 것이지 살아 있고 어려움에 처한 사람들에게는 아니야. 여덟 시에 얘기하자. 남은 판제로티도 가져와, 내 식욕은 문제와 함께 깨어나니까. 다리오, 한 칸짜리 새 종이를 준비해. «그 식탁에 누가 앉았는가». 신중하게 채워.
+VITTORIA: La regola dei dieci minuti vale per Marinelli, non per le persone vive e in difficoltà: parliamo alle otto, al banco del caffè all'angolo di via Fiori Chiari, tra i sampietrini ancora umidi e il rumore delle serrande dei galleristi che aprono, e porta i panzerotti avanzati, perché il mio appetito si risveglia con i problemi. Dario, prepara un nuovo foglio con una sola colonna: «chi era seduto a quel tavolo», e riempilo con prudenza.
+> 10분 규칙은 마리넬리에게 적용되는 것이지 살아 있고 어려움에 처한 사람들에게는 아니야. 여덟 시에 via Fiori Chiari 모퉁이 커피 바에서 얘기하자. 아직 젖은 자갈과 화랑 주인들이 셔터를 올리는 소리 속에서. 남은 판제로티도 가져와, 내 식욕은 문제와 함께 깨어나니까. 다리오, 한 칸짜리 새 종이를 준비해. «그 식탁에 누가 앉았는가». 신중하게 채워.
 
 # EXPRESSIONS
 Il risotto che non si ferma mai. | 멈추지 않는 리소토 | 다리오의 세탁 비유
 sotto soglia | 문턱 아래(한도 아래) | 쪼개기 입금
 Un servizio non lo pesi. | 서비스는 무게를 달 수 없다. | 서비스는 검증이 어려움
 La fattura è il certificato di nascita del denaro. | 송장은 돈의 출생증명서다. | 세탁에서 송장의 역할
-indicatori coerenti con... | …와 일치하는 지표 | 단정하지 않는 보고 표현
+un'ipotesi coerente con i fatti ma non provata | 사실과 맞아떨어지지만 입증되지 않은 가설 | 단정하지 않는 보고 표현
 Non le prometto niente che non sia in mio potere. | 제 힘 밖의 일은 아무것도 약속하지 않습니다. | 약속의 한계
 Una linea tratteggiata che sembra piena. | 실선처럼 보이는 점선 | 가설과 사실의 구별
 crediti verso soci | 사원에 대한 채권 | 사원 대여금 순환
