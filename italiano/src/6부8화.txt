@@ -1,0 +1,392 @@
+# META
+part: 6
+ep: 8
+title_it: L'apertura delle buste
+title_ko: 개찰
+subtitle: 5월 29일 금요일 12시 마감과 14시 30분 공개 개찰 — 테스타초의 아침, 개찰 참관의 규칙, 응찰 접수 순서대로 읽히는 아홉 개의 가격, 29.17·29.18·29.21의 «세 형제», 방청석의 얼굴과 위원회 구성, 티라미수의 빚, 어머니의 전화, 그리고 6월 1일 월요일 임시 순위표에 붙은 한 줄 «verifica di congruità»
+level: A2 일상 + B1 서사 + B2 전문(개찰 참관과 가격 편차 읽기)
+setting: 5월 29일(금) 07:30 테스타초 마르타의 제과점 → 08:40 로마 팔라초 분석실 → 13:00 EUR «Bar Travertino» 점심 → 14:10 SAAM 본사 방청 등록 → 14:30 SAAM 본사 «Sala Appia» 공개 개찰 → 14:55 팔라초 분석실의 생중계 시청(카밀라·다리오·마리아) → 15:10~15:50 아홉 개 가격 낭독 → 17:20 EUR 호수 산책 → 19:00 팔라초 분석실의 티라미수 → 5월 30일(토) 20:30 테레사의 전화 → 6월 1일(월) 09:10 팔라초 분석실
+technique: 개찰 참관과 가격 편차 읽기 — ① 개찰은 접수 순서(프로토콜 번호)대로 읽히므로 순서 자체가 정보다, ② 방청석에서는 누가 오고 누가 오지 않았는지, 어떤 위임장과 서류를 내미는지를 적는다, ③ 위원회 구성(의장·위원·서기)과 이해충돌 부존재 선언문을 확인한다, ④ 아홉 개의 할인율을 수직선 위에 놓고 «흩어진 것»과 «뭉친 것»을 가르며 간격을 유로로 환산한다, ⑤ 소수점 아래 숫자의 패턴(동일한 자릿수, 근접한 값)을 보되 «아무것도 입증하지 않음» 열에 넣는다, ⑥ 가격 점수의 공식으로 가격 차이가 실제로 순위를 가르는지 계산한다.
+note: 응찰이 마감된 5월 29일, 팀은 SAAM 본사의 공개 개찰에 방청객으로 들어가 접수 순서대로 읽히는 아홉 개의 할인율을 받아 적습니다. 개찰 참관과 가격 편차 읽기는 «누가 앉았고 무엇을 내밀었는가»를 적고, 가격을 수직선에 놓아 흩어진 값과 뭉친 값을 구분하되, 뭉침이 곧 담합의 증거가 아니라 확인할 질문이라는 점을 지키는 기술입니다. 모든 인물·기관·기업·사건은 허구이며 실제와 무관하고, 특정 정당이나 후보를 지지하거나 반대하지 않습니다. 표현 초점: 가격과 편차를 말하는 표현(ribasso, scarto, a pochi centesimi, in ordine di protocollo)과 판단을 유보하는 표현(non prova nulla, è compatibile con, da verificare).
+next: 6부 «Appalti d'oro» 9화: 6월 3일 수요일, 임시 순위표 맨 위의 오퍼에 «verifica di congruità»가 붙었습니다. 29.21퍼센트라는 가격은 정말 지탱될 수 있는 가격일까요, 아니면 처음부터 지탱할 생각이 없는 가격일까요. 팀은 정당화 서류가 오기 전에 «가격이 말하지 않는 것»을 읽는 법을 배웁니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 방청석에서 «마리니 루카, 시민»으로 서명하고 수첩에 받아 적는 사람
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 점심 식탁에서 진짜 지시를 내리고 방청석 다른 줄에 앉는 사람
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 방청객의 권리와 한계를 설명하는 사람
+DARIO | 다리오 피오레 — 분석관, 가격을 음식 값에 비유하고 티라미수 빚을 갚는 사람
+MARIA | 마리아 보르그 — 분석가, 수직선과 점수 계산을 맡은 사람
+CAMILLA | 카밀라 데 안젤리스 — 감정사·복원가, 생중계 화면으로 위원회 구성원을 관찰하는 사람
+MARTA | 마르타 베네데티 — 루카의 여동생, 테스타초 제과점 주인
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 전화로 케이크 이야기를 하는 사람
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터
+FEDELI | 페델리 여사 — SAAM 본사 접수대 직원(4화에서 등장)
+SANDRO | 산드로 — EUR의 «Bar Travertino» 바리스타(4화에서 등장)
+RANIERI | 실비아 라니에리 기사 — 개찰 위원회 의장, 건조하고 정확한 사람(이번 화에만 등장)
+BRUSAFERRI | 에마누엘레 브루사페리 교수 — 위원회 위원, 구조 교수이며 22쪽 질문을 던진 사람(이번 화에만 등장)
+ORSINI | 발렌티나 오르시니 박사 — SAAM 법무 과장, 개찰 서기를 맡은 사람
+MANCINI | 로베르토 만치니 기사 — SAAM의 RUP, 방청석 앞줄 옆에 서 있는 사람
+LAUDADIO | 페르디난도 라우다디오 — «코스트루치오니 메리디오날리» 대표, RTI 솔레 바소의 대표사
+CALVI | 이레네 칼비 박사 — 칸타리니 설계 스튜디오의 조수, 위임장을 들고 온 사람
+PASQUINI | 엘리오 파스퀴니 기사 — «그루포 아펜니니코 라보리»의 기술자
+SPINELLI | 스피넬리 변호사 — 다른 응찰 그룹을 돕는 변호사
+
+# SCENE 1 — IL MARITOZZO DEL VENERDÌ, ORE 07:30 [일상]
+MARTA: Eccovi, i miei due clienti con la faccia di chi va a un matrimonio e sa già che il discorso dello sposo sarà lungo. Ho tenuto il tavolino vicino al forno, e ho fatto due maritozzi con la panna montata di stamattina, perché un venerdì di scadenze non si affronta a digiuno né con la panna triste.
+> 왔네, 결혼식에 가는데 신랑 연설이 길 거라는 걸 이미 아는 얼굴의 내 손님 둘. 오븐 옆 테이블을 맡아 뒀고 오늘 아침 휘핑크림을 얹은 마리토초 두 개를 만들었어. 마감 있는 금요일은 빈속으로도, 맥 빠진 크림으로도 맞이하는 게 아니니까.
+LUCA: Marta, io i maritozzi li mangio con la stessa devozione con cui mio padre ascolta il terzo atto, ma oggi ti chiedo un favore piccolo: il cappuccino senza cacao sopra. Nei giorni in cui devo restare seduto per tre ore a guardare numeri, preferisco che la schiuma sia l'unica cosa bianca e innocente intorno a me.
+> 마르타, 나는 아빠가 3막을 듣는 것만큼 경건하게 마리토초를 먹지만 오늘은 작은 부탁이 하나 있어. 카푸치노 위에 코코아는 빼 줘. 세 시간 동안 앉아서 숫자를 봐야 하는 날에는 거품이 내 주변에서 유일하게 하얗고 순수한 것이었으면 해.
+CAMILLA: Per me un caffè doppio, perché stamattina ho sognato che la commissione apriva le buste e dentro c'erano solo ricette di cucina, tutte uguali, con la stessa macchia di olio nello stesso angolo. Mi sono svegliata più stanca di quando mi sono addormentata, il che per una restauratrice è un brutto segno.
+> 저는 에스프레소 더블이요. 오늘 아침 꿈에 위원회가 봉투를 열었는데 안에 요리 레시피만 들어 있었고, 전부 똑같고 같은 구석에 같은 기름 얼룩이 있었어요. 잠들 때보다 더 지쳐서 깼는데, 복원가에게 그건 나쁜 징조예요.
+MARTA: Non è un sogno, è un presagio di pasticceria: tre torte uguali nella stessa vetrina vengono sempre dalla stessa ricetta, e io lo so perché una volta due mie clienti hanno ordinato una crostata e la signora Gemma ha giurato di non aver copiato dalla signora Elvira. Hanno scritto tutte e due «mandorle» con la stessa sbavatura.
+> 꿈이 아니라 제과점의 예감이야. 같은 진열장에 똑같은 케이크 세 개가 있으면 항상 같은 레시피에서 나온 거야. 내가 알지, 예전에 손님 두 분이 크로스타타를 주문했는데 젬마 부인이 엘비라 부인한테서 베끼지 않았다고 맹세했거든. 둘 다 «아몬드»를 같은 번짐으로 썼더라.
+LUCA: Mi tengo la tua storia come esempio, ma non la scrivo sul quaderno, perché abbiamo una regola nuova che ci siamo dati lunedì: una somiglianza non è una sentenza. Oggi sono andato a letto con due frasi in testa, una di Vittoria e una di papà, e non so ancora quale sia la più utile.
+> 네 이야기는 예로 간직하지만 수첩에는 안 적을게. 월요일에 우리끼리 정한 새 규칙이 있거든. 닮음은 판결이 아니라는 것. 어젯밤에는 머릿속에 비토리아의 문장 하나와 아빠의 문장 하나를 넣고 잤는데 어느 쪽이 더 쓸모 있는지 아직 모르겠어.
+MARTA: Dimmele, che io le metto sul bigliettino dello zucchero. Il bigliettino dello zucchero lo leggono tutti, perché nessuno sa dove guardare mentre aspetta il resto, e quindi è il posto dove una frase giusta arriva a più gente di un manifesto.
+> 말해 봐, 설탕 쪽지에 써 놓을게. 설탕 쪽지는 다들 읽거든. 거스름돈을 기다리는 동안 어디를 봐야 할지 모르니까, 맞는 문장이 포스터보다 더 많은 사람에게 닿는 자리야.
+LUCA: Quella di Vittoria è «oggi si guarda, non si tocca»; quella di papà è che il suggeritore non urla mai «hai sbagliato», sussurra la battuta giusta. Se le metti insieme, hai un buon regolamento per chi va a guardare un'apertura di buste con un taccuino e una faccia da cittadino curioso.
+> 비토리아의 문장은 «오늘은 보기만 하고 만지지 않는다», 아빠의 문장은 프롬프터는 절대 «틀렸어»라고 소리치지 않고 맞는 대사를 속삭인다는 거야. 둘을 합치면 수첩 하나와 호기심 많은 시민의 얼굴로 개찰을 보러 가는 사람에게 좋은 규칙이 돼.
+CAMILLA: E io, che non ho la faccia da cittadino curioso, resto in sala analisi a guardare la diretta, con le matite temperate e la stessa pazienza con cui si aspetta che un solvente faccia il suo lavoro. Il mio compito, oggi, è guardare le persone sedute dietro il tavolo, non i numeri.
+> 호기심 많은 시민의 얼굴이 아닌 저는 분석실에 남아 연필을 깎아 놓고, 용제가 제 일을 하길 기다리는 인내심으로 생중계를 볼게요. 오늘 제 임무는 숫자가 아니라 탁자 뒤에 앉은 사람들을 보는 거예요.
+MARTA: Voi parlate di persone e di numeri come se fossero due cose diverse, ma nel mio negozio il numero è sempre una persona che ha paura del resto. Ah, dimenticavo: Dario mi ha ordinato un tiramisù intero, di quelli da teglia grande, con tanto di biglietto «debito saldato con onore».
+> 너희는 사람과 숫자를 다른 것처럼 말하지만 우리 가게에서 숫자는 늘 거스름돈을 두려워하는 사람이야. 아, 깜빡했다. 다리오가 티라미수를 통째로, 큰 팬째로 주문했어. «명예롭게 갚은 빚»이라는 카드까지 붙여서.
+LUCA: Quel tiramisù è una scommessa persa alle diciassette e cinquantanove di martedì, e la cosa bella è che nessuno di noi ha scommesso niente. Dario è l'unico uomo che riesce a perdere una scommessa che gli altri non hanno fatto, e a pagarla con interessi.
+> 그 티라미수는 화요일 17시 59분에 진 내기인데, 멋진 건 우리 중 아무도 내기를 하지 않았다는 거야. 다리오는 남들이 걸지 않은 내기에서 지고 이자까지 붙여 갚는 유일한 사람이지.
+MARTA: Lo porto stasera in Palazzo con il motorino di Nando, che mi ha promesso di non fare le curve come un matto. Adesso andate, prima che il portale vi chiuda la mattina, e tu, Luca, mangia il maritozzo piano: la panna non ha nessuna scadenza, a differenza di voi.
+> 오늘 저녁에 난도의 스쿠터로 팔라초에 가져갈게. 미친 듯이 커브를 돌지 않겠다고 약속했어. 이제 가, 포털이 아침을 닫아 버리기 전에. 그리고 루카, 마리토초는 천천히 먹어. 크림에는 마감이 없잖아, 너희와 달리.
+LUCA: Hai ragione, e infatti ti lascio il resto della mancia con la ricevuta, per principio. Vado a guardare nove buste, e se qualcuno mi chiede perché ho preso appunti su una panna montata, gli rispondo che è la mia ultima consolazione prima del prezzo.
+> 맞아, 그래서 원칙대로 영수증과 함께 거스름돈 팁은 놓고 갈게. 나는 봉투 아홉 개를 보러 가는데, 누가 휘핑크림에 대해 왜 메모를 했냐고 묻거든 가격 전의 마지막 위안이라고 답할게.
+
+# SCENE 2 — LE REGOLE DELLA SALA, ORE 08:40
+VITTORIA: Sedetevi e mettete i telefoni a faccia in giù, che qui oggi si lavora con gli occhi. Prima regola di ogni apertura di buste: nessuno parla di un numero finché non è stato letto ad alta voce da chi ha il compito di leggerlo. Secondo, la sala è pubblica, e questo vuol dire che anche noi siamo una riga del verbale.
+> 앉고 전화기는 엎어 놔. 오늘은 눈으로 일해. 개찰의 첫 규칙은 읽을 임무를 가진 사람이 소리 내어 읽기 전에는 아무도 숫자 이야기를 하지 않는다는 거야. 둘째, 홀은 공개이고 그건 우리도 회의록의 한 줄이라는 뜻이야.
+GRAZIANI: Preciso i diritti e i limiti, perché in una sala pubblica sono due facce di una stessa carta. Chiunque, a un'apertura pubblica, può entrare dopo essersi registrato con un documento, sedersi, ascoltare e prendere appunti a mano. Non può registrare l'audio, non può fare domande al tavolo e non può interrompere. Le domande, se ci sono, si mettono per iscritto dopo.
+> 권리와 한계를 정확히 말씀드리죠. 공개 홀에서 둘은 같은 카드의 양면입니다. 공개 개찰에는 누구든 신분증으로 등록한 뒤 들어와 앉아서 듣고 손으로 메모할 수 있습니다. 음성 녹음은 안 되고, 탁자에 질문하거나 끼어들 수도 없습니다. 질문이 있으면 나중에 서면으로 합니다.
+LUCA: Io mi registro come «Marini, Luca, cittadino», che è esatto e non ha bisogno di una storia lunga. Mi siedo in quinta o sesta fila, con il taccuino sul ginocchio e la matita temperata, perché a una seduta pubblica i taccuini sono come le sedie: nessuno li nota, finché non mancano.
+> 저는 «마리니, 루카, 시민»으로 등록합니다. 정확하고 긴 사연이 필요 없는 이름이에요. 5~6열에 수첩을 무릎에 놓고 깎은 연필로 앉겠습니다. 공개 회의에서는 수첩이 의자 같아서 아무도 신경 쓰지 않다가 없을 때만 눈에 띄니까요.
+VITTORIA: Io mi siedo dall'altra parte della sala, in terza fila, vicino al corridoio: se vedo qualcuno che esce, lo vedo uscire. Graziani sta con me per i riferimenti, ma ci sediamo a tre sedie di distanza, come due persone che si sono incontrate per caso e non si sono ancora simpatiche.
+> 나는 홀 반대편 3열 통로 쪽에 앉을게. 누가 나가면 나가는 걸 보게. 그라치아니는 조항 확인을 위해 나와 함께지만 의자 세 개 간격을 두고 앉아. 우연히 만났고 아직 호감이 생기지 않은 두 사람처럼.
+DARIO: E io in sala analisi, collegato alla diretta con il cuore in mano e il piatto in fondo allo stomaco. Voglio dire una cosa pratica: nelle aperture elettroniche si legge un numero alla volta, e il numero arriva a voce con una pausa di tre secondi, quindi tenete la matita pronta perché la pausa non si recupera.
+> 저는 분석실에서 마음을 졸이고 접시를 위장 깊이 얹은 채 생중계에 접속하겠습니다. 실용적인 말씀 하나요. 전자 개찰에서는 숫자를 한 번에 하나씩 읽고, 읽은 뒤 3초 쉬어요. 연필을 준비해 두세요, 그 쉼은 되돌릴 수 없으니까요.
+MARIA: Ho preparato un foglio con la base: un miliardo e novecento milioni di euro, e le mie tre righe di conversione. Un punto percentuale di ribasso vale diciannove milioni di euro. Un decimo di punto vale un milione e novecentomila. Un centesimo di punto, cioè la seconda cifra dopo la virgola, vale centonovantamila euro.
+> 기준 금액이 적힌 종이를 준비했어요. 19억 유로이고 환산 세 줄이 있어요. 할인율 1퍼센트포인트는 1,900만 유로예요. 10분의 1포인트는 190만 유로. 100분의 1포인트, 곧 소수점 아래 둘째 자리는 19만 유로예요.
+LUCA: Brava, e questa è la prima regola della lettura dei prezzi: prima si traduce la percentuale in euro, perché una percentuale è una parola e un euro è un fatto. «Ventinove virgola ventuno» suona come una cosa tecnica, mentre cinquecentocinquantaquattro milioni di sconto suonano come una cosa che qualcuno dovrà pagare.
+> 잘했어. 가격 읽기의 첫 규칙은 먼저 퍼센트를 유로로 바꾸는 거야. 퍼센트는 단어이고 유로는 사실이니까. «29.21»은 기술적인 말처럼 들리지만 5억 5,400만 유로의 할인은 누군가가 치러야 할 일처럼 들리지.
+DARIO: Io la traduco in cucina: un ribasso è uno sconto sul conto al ristorante, e il conto è un miliardo e novecento. Se in una cena con nove tavoli otto tavoli chiedono sconti diversi, uno del quindici, uno del diciassette, uno del venti, e tre tavoli chiedono tutti e tre lo stesso sconto, il cameriere non pensa «che coincidenza», pensa «questi tre si sono parlati in bagno».
+> 저는 부엌 말로 번역할게요. 할인은 식당 계산서에 붙는 할인이고 계산서는 19억이에요. 아홉 테이블이 있는 저녁 식사에서 어떤 테이블은 15퍼센트, 어떤 테이블은 17퍼센트, 어떤 테이블은 20퍼센트를 요구하는데 세 테이블이 똑같은 할인을 요구하면 웨이터는 «우연이네»가 아니라 «저 셋이 화장실에서 이야기했구나»라고 생각해요.
+GRAZIANI: Cameriere prudente, ma io, da giurista, riscrivo la frase in questo modo: «tre tavoli hanno chiesto sconti molto vicini, e la vicinanza è compatibile sia con un accordo sia con un listino comune». Un'ipotesi lecita non diventa colpa soltanto perché è elegante.
+> 신중한 웨이터군요. 하지만 법률가로서 그 문장을 이렇게 고쳐 씁니다. «세 테이블이 매우 가까운 할인을 요구했고 그 근접은 합의와도 공통 가격표와도 양립한다.» 합법적인 가설이 우아하다고 해서 죄가 되지는 않습니다.
+MARIA: E allora mi serve una regola per distinguere. Primo: la distanza tra i prezzi non deve essere spiegata da un unico listino pubblico, e il bando indica un prezzario regionale comune, quindi le basi di costo sono simili per tutti. Secondo: le offerte vicine devono avere anche altre somiglianze, non soltanto il numero.
+> 그럼 구분하는 규칙이 필요해요. 첫째, 가격 간격이 하나의 공공 가격표로 설명되면 안 되는데 공고는 공통 지역 단가표를 가리키니 원가 기준은 모두 비슷해요. 둘째, 가까운 오퍼는 숫자 말고도 다른 닮은 점이 있어야 해요.
+LUCA: Terzo, l'ordine in cui arrivano. Una gara elettronica si apre in ordine di protocollo, cioè nell'ordine in cui le buste sono state caricate sul portale. Chi arriva per ultimo lo si legge per ultimo, e quindi la sequenza dell'apertura è una piccola cronologia che nessuno ha scritto di proposito.
+> 셋째, 도착한 순서. 전자 입찰은 프로토콜 순서, 곧 포털에 봉투가 올라온 순서대로 개찰해요. 마지막에 온 사람은 마지막에 읽히고, 그러니 개찰 순서는 아무도 일부러 쓰지 않은 작은 연대기예요.
+CAMILLA: E quarto, per il mio mestiere, il luogo: dove si siede chi porta la busta, e con chi. Nei restauri, una macchia sul margine non ti dice niente da sola, ma se la ritrovi su tre dipinti nello stesso angolo, qualcuno ha aperto lo stesso barattolo. In sala vale lo stesso, con le persone al posto delle macchie.
+> 넷째는 제 일에서 말하는 장소예요. 봉투를 가져온 사람이 어디에 앉고 누구와 앉는지요. 복원에서 가장자리의 얼룩 하나는 그 자체로 아무 말도 안 하지만 그림 세 점의 같은 구석에서 발견되면 누군가 같은 통을 열었다는 뜻이에요. 홀에서도 얼룩 대신 사람으로 똑같아요.
+VITTORIA: Giusto, e allora le colonne per oggi sono quattro: ordine, prezzo, persone, documenti. Luca, tu ti occupi di persone e documenti, cioè chi si presenta, con che carta, con quale delega. Camilla, tu guardi il tavolo della commissione e mi dici chi sono, come siedono, chi legge e chi si limita a firmare.
+> 맞아. 오늘 열은 네 개야. 순서, 가격, 사람, 서류. 루카는 사람과 서류 담당이야, 누가 오고 어떤 서류와 어떤 위임장을 갖고 오는지. 카밀라는 위원회 탁자를 보고 그들이 누군지, 어떻게 앉았는지, 누가 읽고 누가 서명만 하는지 알려 줘.
+DARIO: E io e Maria teniamo la colonna dei prezzi, con il tavolo e la linea dei numeri. Maria disegna la linea, io faccio l'aggiunta di un'osservazione «gastronomica» ogni dieci minuti, e Graziani può cancellare quella che lo fa arrabbiare.
+> 저와 마리아는 가격 열을 맡고 표와 수직선을 만들어요. 마리아가 선을 그리고 저는 10분마다 «미식» 관찰을 하나씩 덧붙이고 그라치아니 변호사님이 거슬리는 건 지우시면 돼요.
+GRAZIANI: Una cosa sola, prima che partiate. Oggi, qualunque cosa succeda, non vi trovo in corridoio con un commento ad alta voce, e non vi voglio al telefono con nessuno fuori da questo gruppo. La sala è pubblica, le conversazioni dopo la sala no. Una frase detta male in un corridoio è un verbale che nessuno ha firmato.
+> 출발 전에 하나만요. 오늘 무슨 일이 있어도 복도에서 큰 소리로 논평하는 모습을 보고 싶지 않고, 이 그룹 밖의 누구와도 통화하는 걸 원하지 않습니다. 홀은 공개지만 홀 밖의 대화는 아닙니다. 복도에서 잘못 던진 한마디는 아무도 서명하지 않은 회의록이에요.
+VITTORIA: Detto così è anche un buon motto. Andiamo, e ricordate che oggi il compito è vedere bene, non vedere per primi. Pranzo alle tredici all'EUR, tutti, e a pranzo sì, si parla: la sala è piena di orecchie, il tavolo del bar ne ha meno.
+> 그렇게 말하면 좌우명으로도 좋네. 가자, 오늘의 임무는 먼저 보는 게 아니라 잘 보는 거야. 13시 EUR에서 점심, 모두. 점심 때는 말해도 돼. 홀에는 귀가 많고 바의 탁자에는 적으니까.
+
+# SCENE 3 — IL BAR TRAVERTINO, ORE 13:00 [일상]
+SANDRO: Signor Marini, bentornato, e anche la signora e il signore che non conosco ma che hanno la faccia di chi aspetta qualcosa dal portale. Oggi ho il panino con la porchetta di Ariccia, la pasta fredda con i pomodori secchi, e il tramezzino al tonno che abbiamo fatto fuori orario, ma con affetto.
+> 마리니 씨, 다시 오셨네요. 모르는 분이지만 포털에서 뭔가를 기다리는 얼굴을 한 부인과 신사분도요. 오늘은 아리차 포르케타 샌드위치, 말린 토마토 찬 파스타, 시간 외로 정성껏 만든 참치 트라메치노가 있습니다.
+LUCA: Sandro, ci porti due panini con la porchetta, una pasta fredda per la signora, e per me il tramezzino, perché ho la sensazione che oggi mangeremo poco e male, e un tramezzino resiste meglio di un primo. Un caffè dopo, in tazza grande, perché non so quando ne potrò bere un altro.
+> 산드로, 포르케타 샌드위치 두 개, 부인께는 찬 파스타, 저는 트라메치노로 부탁해요. 오늘은 적게, 안 좋게 먹을 것 같아서 트라메치노가 첫 접시보다 잘 버틸 거예요. 식후 커피는 큰 잔으로요. 언제 또 마실 수 있을지 모르니까.
+VITTORIA: Il caffè lo pago io, e lo pago per un motivo: a questo tavolo si parla, a differenza della sala. Maria mi ha scritto alle dodici e un minuto che il portale ha chiuso e che sono arrivate nove buste, nove e non più, e Dario sta per chiamare con la lista. Scrivete su un tovagliolo, che il quaderno dopo si fa.
+> 커피는 내가 낼게. 이유가 있어. 이 탁자에서는 말해도 되거든, 홀과 다르게. 마리아가 12시 1분에 포털이 닫혔고 봉투가 아홉 개 도착했다고, 아홉 개뿐이라고 보냈어. 곧 다리오가 목록을 갖고 전화할 거야. 냅킨에 적어, 수첩은 나중에 하고.
+DARIO: Eccomi, sono in vivavoce e in sala analisi, e vi leggo la lista dei protocolli come se fosse il menu di un matrimonio. Uno, Tecnostrade Italia, caricata lunedì. Due, Vallesabbia Costruzioni, martedì. Tre, Consorzio stabile Adriatico Nord, mercoledì. Quattro, Gruppo Pianura Lavori, giovedì. Cinque, Lombarda Grandi Opere, venerdì alle nove e cinque.
+> 저예요, 스피커폰이고 분석실이에요. 결혼식 메뉴처럼 프로토콜 목록을 읽어 드릴게요. 1번 테크노스트라다 이탈리아, 월요일에 업로드. 2번 발레삽비아 코스트루치오니, 화요일. 3번 아드리아티코 노르드 상설 컨소시엄, 수요일. 4번 그루포 피아누라 라보리, 목요일. 5번 롬바르다 그란디 오페레, 금요일 9시 5분.
+MARIA: E poi le ultime quattro, che sono tutte di venerdì mattina, nell'ultima ora e un quarto. Sei, il Gruppo Appenninico Lavori con le sue mandanti, undici e quarantotto e quattro. Sette, l'Impresa Lucana Strade con il suo raggruppamento Via del Sud, undici e cinquantuno e quaranta. Otto, la Costruzioni Meridionali con il Sole Basso, undici e cinquantasei e dodici. Nove, l'Alpina Strade e Gallerie, undici e cinquantanove e trentuno.
+> 그리고 마지막 네 개는 모두 금요일 아침, 마지막 한 시간 15분 안이에요. 6번 그루포 아펜니니코 라보리와 협력사들, 11시 48분 4초. 7번 임프레사 루카나 스트라데와 비아 델 수드 컨소시엄, 11시 51분 40초. 8번 코스트루치오니 메리디오날리와 솔레 바소, 11시 56분 12초. 9번 알피나 스트라데 에 갈레리에, 11시 59분 31초.
+LUCA: Segno una cosa subito: gli ultimi quattro caricano nello spazio di undici minuti e mezzo, e tre di loro, il sei, il sette e l'otto, sono quelli di cui abbiamo parlato tutta la settimana. Ricordo la frase del vecchio impiegato: chi arriva per ultimo non ha il prezzo migliore, ha il prezzo più indeciso.
+> 바로 하나 적어 둘게요. 마지막 네 개는 11분 반 사이에 올라왔고 그중 6, 7, 8번은 우리가 한 주 내내 이야기한 곳들이에요. 늙은 직원의 말이 떠올라요. 마지막에 오는 사람은 최고 가격이 아니라 가장 망설인 가격을 가졌다고요.
+DARIO: Che significa che il nove, l'Alpina, ha caricato a ventinove secondi dalla fine? Mi viene un'immagine di panettiere che infornano la teglia quando il forno già suona. Non è che quella busta sia il dolce fuori orario?
+> 9번 알피나는 마감 29초 전에 올렸다는 건 무슨 뜻일까요? 오븐이 이미 울리는데 빵 굽는 사람이 팬을 밀어 넣는 이미지가 떠올라요. 그 봉투가 시간 외 디저트는 아닐까요?
+VITTORIA: Dario, calma, e ricorda che alle dodici in punto la gara è chiusa e quindi a undici e cinquantanove e trentuno la busta era dentro. Un'ultima busta non è un'accusa, è un'ora. E mi interessa di più il fatto che i primi cinque sono caricati in cinque giorni diversi, con calma, mentre gli ultimi quattro sono tutti dello stesso quarto d'ora.
+> 다리오, 진정해. 12시 정각에 입찰은 닫혔으니 11시 59분 31초에 봉투는 안에 있었어. 마지막 봉투는 고발이 아니라 시각이야. 나한테는 처음 다섯 개가 닷새에 걸쳐 차분하게 올라오고 마지막 네 개가 같은 15분에 몰렸다는 사실이 더 흥미로워.
+GRAZIANI: Il «quarto d'ora» vale anche per le società serie: la posizione normale del progettista è lavorare fino all'ultimo e caricare quando il file è finito. Per questo, accanto a ogni ora, scriviamo la colonna «spiegazione ordinaria»: lavoro fino all'ultimo momento. Poi vediamo se la colonna regge.
+> «15분 이론»은 진지한 업체에도 해당합니다. 설계자의 일반적인 습관은 마지막까지 일하다가 파일이 끝나면 올리는 거니까요. 그래서 각 시각 옆에 «일반적 설명» 열을 둡니다. 마지막 순간까지 일했다. 그다음에 그 열이 버티는지 봅니다.
+CAMILLA: Io, dalla sala analisi, con i piedi sulla sedia di Dario che non guarda, aggiungo che la commissione, secondo l'avviso pubblicato sul portale venti minuti fa, è composta da tre persone più un segretario verbalizzante. Il decreto di nomina è del ventinove, alle dodici e quaranta, cioè quaranta minuti dopo la chiusura delle offerte.
+> 분석실에서 다리오가 안 보는 의자에 발을 올리고 제가 덧붙이면, 20분 전 포털에 올라온 공고에 따르면 위원회는 세 명과 서기 한 명으로 구성돼요. 임명 결정서는 29일 12시 40분, 곧 입찰 마감 40분 뒤 날짜예요.
+LUCA: Quaranta minuti dopo? Non è sospetto, è perfettamente normale: la commissione si nomina dopo la scadenza, perché i commissari non devono conoscere le buste in anticipo. Lo scrivo soltanto come cosa da ricordare, perché oggi tutto il mondo sarà regolare e noi dobbiamo vedere dove, dentro la regolarità, c'è un'abitudine.
+> 40분 뒤요? 의심스러운 게 아니라 완벽히 정상이에요. 위원회는 마감 뒤에 임명해요. 위원들이 봉투를 미리 알아서는 안 되니까요. 기억할 것으로만 적어 둘게요. 오늘은 세상이 모두 규칙대로일 테니, 우리는 규칙 안 어디에 습관이 있는지 봐야 해요.
+MARIA: Un'ultima cosa che voglio che tutti abbiano chiara prima di entrare: l'avviso di calendario del ventisette maggio ha attivato, a pagina trentotto del disciplinare, l'inversione procedimentale. Significa che oggi si aprono per primi i prezzi, e il giudizio sul progetto viene dopo, in sedute riservate, mentre la soglia dei quarantadue punti resta in piedi e taglia le offerte che non la raggiungono.
+> 들어가기 전에 모두가 분명히 알았으면 하는 마지막 사항이에요. 5월 27일 일정 공고가 공고문 38쪽의 절차 순서 변경을 발동했어요. 오늘은 가격이 먼저 열리고 설계 평가는 비공개 회의에서 나중에 하며, 42점 하한선은 그대로 서서 이를 못 넘는 오퍼를 잘라 낸다는 뜻이에요.
+DARIO: Detto alla pizza: oggi si guarda prima lo scontrino e dopo si assaggia la pizza, e se la pizza non supera il sessanta per cento, lo scontrino va nel cestino con tutto il suo sconto. Quindi oggi leggiamo prezzi che potrebbero non contare nulla. Vuol dire che il primo giorno è un giorno di mappe, non di vincitori.
+> 피자로 말하면 오늘은 영수증을 먼저 보고 피자는 나중에 맛보는 거고, 피자가 60퍼센트를 못 넘으면 영수증은 할인 전부와 함께 휴지통으로 가요. 그러니 오늘은 아무 의미 없을 수도 있는 가격을 읽는 날이에요. 첫날은 승자의 날이 아니라 지도의 날이라는 뜻이죠.
+VITTORIA: Perfetto, e questa è la frase di oggi: giornata di mappe, non di vincitori. Finite il caffè, che alle due e un quarto dobbiamo essere in fila alla registrazione, e Luca, tu ci vai per primo, perché un cittadino curioso arriva sempre per primo e un'investigatrice arriva sempre per ultima.
+> 완벽해. 오늘의 문장은 이거야. 승자가 아니라 지도의 날. 커피를 마저 마셔, 2시 15분에는 등록 줄에 있어야 해. 루카, 네가 먼저 가. 호기심 많은 시민은 늘 제일 먼저 오고 조사관은 늘 제일 나중에 오니까.
+
+# SCENE 4 — LA REGISTRAZIONE DEL PUBBLICO, ORE 14:10
+FEDELI: Buon pomeriggio, signor Marini, mi dia il documento e firmi qui, nella colonna «pubblico». Le ricordo che in sala non si registra audio né video, che il taccuino è permesso, e che la penna deve restare una penna. Il suo cartellino è il numero undici, e il bagno è a sinistra, perché dopo l'inizio non si esce volentieri.
+> 안녕하세요, 마리니 씨. 신분증을 주시고 «방청» 열에 서명해 주세요. 홀에서는 녹음도 녹화도 안 되고 수첩은 허용되며 펜은 펜으로만 두셔야 합니다. 명찰은 11번이고 화장실은 왼쪽이에요. 시작 후에는 나가기 싫어지니까요.
+LUCA: Grazie, signora Fedeli, e la penna le garantisco che resta una penna: l'unica cosa che registra è la mia calligrafia, e quella non la capisco neanch'io. Posso chiederle quante persone sono iscritte oggi nella colonna del pubblico? Mi serve per scegliere una sedia con la vista libera.
+> 감사합니다, 페델리 여사님. 펜은 펜으로 남는다고 보장해요. 기록하는 건 제 필체뿐인데 저도 못 읽거든요. 오늘 방청 열에 몇 명이 등록됐는지 여쭤봐도 될까요? 시야가 트인 의자를 고르려고요.
+FEDELI: Con lei sono ventidue, di cui nove con una delega di un'impresa, cinque giornalisti di settore, tre studenti di ingegneria che hanno portato il panino, e il resto cittadini come lei. È una buona partecipazione: per un'apertura da un miliardo e novecento, a volte vengono in cinque, e due si addormentano.
+> 선생님까지 스물두 명이에요. 그중 아홉 명은 업체 위임장을 갖고 있고, 기자가 다섯, 샌드위치를 들고 온 공대생 셋, 나머지는 선생님 같은 시민이에요. 참여가 좋은 편이에요. 19억짜리 개찰에도 어떤 때는 다섯 명이 오고 둘은 졸거든요.
+LUCA: Nove deleghe per nove offerte, quindi ogni impresa ha mandato qualcuno, e questa è già una piccola informazione: nessuna ha deciso di non venire. Mi siedo in quinta fila, vicino alla colonna, perché da lì si vede il tavolo, il proiettore e i volti dei delegati senza che nessuno mi guardi in faccia.
+> 위임장 아홉 개에 오퍼 아홉 개이니 모든 업체가 누군가를 보냈고, 이미 작은 정보예요. 아무도 안 오기로 한 곳은 없네요. 5열 기둥 옆에 앉을게요. 거기서는 탁자와 프로젝터와 대표들의 얼굴이 보이고 아무도 제 얼굴을 보지 못하니까요.
+SPINELLI: Mi scusi, questo posto è libero? Sono l'avvocato Spinelli, assisto uno dei concorrenti, ma non le dirò quale, perché oggi sono qui per ascoltare e non per sedurre. Ci siamo già incontrati, mi pare, in una sala d'attesa con un tavolino di formica, quando lei faceva domande da «consulente».
+> 실례합니다, 이 자리 비었나요? 스피넬리 변호사입니다. 응찰자 중 한 곳을 돕지만 어디인지는 말씀드리지 않겠습니다. 오늘은 유혹이 아니라 경청하러 왔으니까요. 우리 전에 포마이카 탁자가 있는 대기실에서 만났죠? 선생님이 «자문위원»으로 질문하시던 때요.
+LUCA: Un posto libero lo è per definizione, avvocato, e mi dispiace deluderla: oggi sono soltanto un cittadino con un taccuino. Un consulente, come sa, ha sempre una consulenza da difendere, mentre un cittadino non ha niente da difendere, e infatti può permettersi di non capire tutto.
+> 빈자리는 정의상 비어 있는 거예요, 변호사님. 실망시켜 죄송하지만 오늘의 저는 수첩 하나를 든 시민일 뿐입니다. 아시다시피 자문위원은 늘 지켜야 할 자문이 있지만 시민은 지킬 게 없고, 그래서 다 이해하지 못해도 되죠.
+SPINELLI: Bella risposta, e io le dico una cosa da avvocato, che non vale niente come informazione: nelle aperture di buste ci sono due tipi di persone, quelle che guardano il tavolo e quelle che guardano la sala. I primi vogliono i numeri, i secondi vogliono capire chi ha paura dei numeri.
+> 좋은 대답이네요. 변호사로서 정보로는 아무 값도 없는 말씀을 하나 드리죠. 개찰에는 두 종류의 사람이 있습니다. 탁자를 보는 사람과 홀을 보는 사람. 앞사람들은 숫자를 원하고 뒷사람들은 누가 숫자를 두려워하는지 알고 싶어 해요.
+LUCA: Io sono in tutte e due le categorie a metà, e infatti mi sono messo in quinta fila, a metà strada. Vedo però che l'ingegnere Mancini sta in piedi vicino alla porta, con le mani dietro la schiena, e non si siede nemmeno oggi. È un modo di dire «io non faccio parte della commissione», o è soltanto un uomo che ha male alla schiena?
+> 저는 두 범주에 반반씩 속해서 중간인 5열에 앉았어요. 그런데 만치니 기사님이 문 가까이에 두 손을 등 뒤로 하고 서 계시네요. 오늘도 앉지 않으세요. «나는 위원회가 아니다»라고 말하는 방식일까요, 아니면 허리가 아픈 사람일까요?
+SPINELLI: Tutte e due, direi, perché il responsabile del procedimento in un'apertura sta in piedi per regola non scritta: non vota, non legge e non tocca le buste, ma garantisce che il tavolo non si sbagli. Un tempo, mi dicono, i RUP restavano seduti, e infatti non erano mai ascoltati.
+> 둘 다일 겁니다. 개찰에서 절차 책임자는 불문율로 서 있어요. 투표하지 않고 읽지 않고 봉투를 만지지 않지만 탁자가 틀리지 않도록 보증하죠. 예전에는 RUP가 앉아 있었는데 그래서 아무도 그의 말을 듣지 않았다고들 해요.
+LAUDADIO: Ma guarda chi si vede, il consulente dei beni culturali di Cosenza, con il quaderno e la faccia di chi non ha niente da vendere! Mi ricordo benissimo la sua domanda sul parere della Soprintendenza, al sopralluogo. Cittadino, adesso? Si cambia spesso mestiere, in questo Paese, ma di solito non nello stesso mese.
+> 이게 누구십니까, 코센차의 문화재 자문위원님이 수첩 들고 팔 게 없는 얼굴로! 현장 설명회에서 문화재청 의견에 대한 질문을 하신 거 아주 잘 기억합니다. 지금은 시민이시라고요? 이 나라에서 직업은 자주 바꾸지만 보통 같은 달에는 안 바꾸죠.
+LUCA: Dottor Laudadio, buon pomeriggio, e le assicuro che il mestiere è lo stesso: curioso di mattina e curioso di pomeriggio. Ho presentato una richiesta come consulente, e oggi vengo come pubblico, perché una seduta aperta a tutti mi sembra il posto giusto per una persona con una sola paga e molte domande.
+> 라우다디오 사장님, 안녕하세요. 직업은 같다고 장담합니다. 아침에도 오후에도 호기심 많은 사람이요. 자문위원으로 질의를 냈고 오늘은 방청객으로 왔어요. 모두에게 열린 회의는 급여는 하나뿐이고 질문은 많은 사람에게 딱 맞는 자리 같아서요.
+LAUDADIO: Giusto, giustissimo, e come cittadino la invito a ricordare una cosa: sono le imprese che portano il lavoro in questo Paese, e le gare non sono teatri. Lei ha l'aria di uno che vuole vedere uno spettacolo, e allora le dico che oggi lo spettacolo è noioso, perché quattro persone leggeranno nove numeri.
+> 맞습니다, 아주 맞는 말씀이에요. 시민으로서 하나만 기억하시라고 권합니다. 이 나라에 일을 가져오는 건 업체들이고 입찰은 극장이 아니에요. 공연을 보고 싶은 분의 분위기인데, 오늘의 공연은 지루합니다. 네 사람이 숫자 아홉 개를 읽을 뿐이니까요.
+CALVI: Dottor Laudadio, la delega dello studio è pronta, con la firma digitale dell'architetto e l'autentica del notaio che ha già vidimato tutto. Buonasera, signor Marini, mi ricordo di lei, anche se non so se lei si ricorda di me: ero quella che le ha detto che l'architetto «non risponde personalmente ai quesiti».
+> 라우다디오 사장님, 스튜디오의 위임장이 준비됐어요. 건축가의 전자 서명이 있고 공증인이 이미 모두 인증했어요. 안녕하세요, 마리니 씨. 기억하는데 저를 기억하실지는 모르겠네요. 건축가가 «질의에 직접 답하지 않는다»고 말씀드린 사람이에요.
+LUCA: La ricordo, dottoressa Calvi, e ricordo anche la frase: era molto chiara e molto breve, come le cose che si dicono per non dire altro. L'architetto non viene oggi? Mi hanno detto che di solito partecipa lui alle aperture, per le parti progettuali.
+> 기억합니다, 칼비 박사님. 그 문장도요. 아주 명료하고 아주 짧았죠, 다른 말을 하지 않으려고 하는 말처럼요. 건축가님은 오늘 안 오세요? 설계 부분 개찰에는 보통 직접 참여한다고 들었는데요.
+CALVI: L'architetto è a Lugano per un impegno che non posso dire, e mi ha chiesto di portare i suoi saluti a tutta la sala. Io ho la delega firmata, con il timbro, e la presenterò al tavolo come previsto: è la prassi, non c'è bisogno che sia lui a sedersi.
+> 건축가님은 제가 말할 수 없는 일정 때문에 루가노에 계시고 홀 전체에 안부를 전해 달라고 하셨어요. 서명과 도장이 있는 위임장이 있고 규정대로 탁자에 제시할 거예요. 관행이니까 본인이 앉을 필요는 없어요.
+PASQUINI: Scusate, ho sentito Lugano, e mi sono ricordato che devo ancora ritirare il cartellino. Buonasera, signor Marini. Io, della mia parte, ho già pronto il foglio per gli appunti: qui siamo tutti uomini di carta, e a fine giornata ci resta soltanto il foglio.
+> 실례합니다, 루가노라는 말을 들었는데 명찰을 아직 안 찾았다는 게 생각났어요. 안녕하세요, 마리니 씨. 저는 제 몫의 메모지를 이미 준비했어요. 우리 모두 종이의 사람들이고 하루가 끝나면 종이만 남으니까요.
+
+# SCENE 5 — LA SALA APPIA, ORE 14:30
+RANIERI: Buon pomeriggio a tutti. Dichiaro aperta la seduta pubblica della commissione giudicatrice per la procedura «Autostrada del Sole Basso», lotti uno e due, offerta unica. Sono l'ingegner Silvia Ranieri, presidente. Alla mia destra il professor Emanuele Brusaferri, alla mia sinistra il dottor Teodoro Casiraghi, e come segretaria verbalizzante la dottoressa Valentina Orsini, dell'Ufficio legale.
+> 모두 안녕하세요. «Autostrada del Sole Basso» 입찰의 심사위원회 공개 회의를 개회합니다. 1·2 로트 통합 오퍼입니다. 의장 실비아 라니에리 기사입니다. 제 오른쪽은 에마누엘레 브루사페리 교수, 왼쪽은 테오도로 카시라기 박사, 서기는 법무실의 발렌티나 오르시니 박사입니다.
+ORSINI: Per il verbale: la commissione è stata nominata con determina di oggi, ventinove maggio, alle dodici e quaranta. Ciascun commissario ha sottoscritto la dichiarazione di assenza di conflitto di interessi e di cause di astensione, e le tre dichiarazioni sono allegate al verbale, numero uno, due e tre. Chiunque, tra il pubblico, abbia osservazioni, le potrà presentare per iscritto al protocollo entro tre giorni.
+> 회의록을 위해 말씀드립니다. 위원회는 오늘 5월 29일 12시 40분 결정서로 임명됐습니다. 각 위원은 이해충돌 및 기피 사유 부존재 선언문에 서명했고 세 선언문은 회의록 1, 2, 3번으로 첨부됩니다. 방청객 중 의견이 있으면 3일 안에 서면으로 접수처에 제출하실 수 있습니다.
+MANCINI: Come responsabile del procedimento ricordo che le offerte pervenute entro le dodici sono nove. Il sistema le presenta in ordine di protocollo, e la commissione non può cambiare quell'ordine. Le buste economiche si aprono una alla volta, in forma elettronica, e il valore del ribasso è letto da me e riportato sullo schermo, a garanzia di chiunque voglia verificare.
+> 절차 책임자로서 12시 이전에 도착한 오퍼가 아홉 개임을 알립니다. 시스템은 프로토콜 순서대로 제시하고 위원회는 그 순서를 바꿀 수 없습니다. 경제 봉투는 전자 방식으로 하나씩 열리고 할인율은 제가 읽고 화면에 표시되어 검증하려는 누구든 확인할 수 있습니다.
+LUCA: Avvocato Spinelli, scusi un sussurro: mi pare che a leggere i prezzi sia il responsabile del procedimento, e non la presidente. È una cosa normale? Nelle gare che conosco, il presidente legge, e il RUP guarda, come uno che tiene il cavallo.
+> 스피넬리 변호사님, 속삭임 하나 실례합니다. 가격을 읽는 사람이 의장이 아니라 절차 책임자인 것 같아요. 정상인가요? 제가 아는 입찰에서는 의장이 읽고 RUP가 지켜보는데, 말고삐를 쥔 사람처럼요.
+SPINELLI: Dipende dal disciplinare di ciascuna stazione appaltante. Qui, all'articolo ventiquattro, il RUP legge i valori e la presidente li conferma. È una scelta per evitare errori di lettura, e a mio parere un buon metodo, perché una persona che legge e un'altra che conferma sono due occhi, non uno.
+> 각 발주처 공고문에 달려 있어요. 여기서는 24조에 따라 RUP가 값을 읽고 의장이 확인합니다. 읽기 실수를 피하려는 선택이고 제 생각에는 좋은 방법이에요. 읽는 사람과 확인하는 사람이면 눈이 하나가 아니라 둘이니까요.
+RANIERI: Procediamo con la verifica delle presenze. La dottoressa Orsini chiamerà i protocolli, e ciascun delegato risponderà «presente» mostrando la delega originale e un documento. Protocollo uno, Tecnostrade Italia S.p.A.
+> 출석 확인을 진행합니다. 오르시니 박사가 프로토콜 번호를 부르면 각 대표는 «출석»이라고 답하고 위임장 원본과 신분증을 보여 주십시오. 프로토콜 1번, 테크노스트라다 이탈리아 주식회사.
+ORSINI: Protocollo uno presente, delegato il dottor Anselmi, delega originale e carta d'identità verificate. Protocollo due, Vallesabbia Costruzioni, presente, delegata la signora Merlo. Protocollo tre, Consorzio stabile Adriatico Nord, presente. Protocollo quattro, Gruppo Pianura Lavori, presente. Protocollo cinque, Lombarda Grandi Opere, presente.
+> 프로토콜 1번 출석, 대표 안셀미 박사, 위임장 원본과 신분증 확인 완료. 2번 발레삽비아 코스트루치오니 출석, 대표 메를로 부인. 3번 아드리아티코 노르드 상설 컨소시엄 출석. 4번 그루포 피아누라 라보리 출석. 5번 롬바르다 그란디 오페레 출석.
+ORSINI: Protocollo sei, Gruppo Appenninico Lavori S.p.A., mandataria, con la mandante Terrazzamenti Sud S.r.l.: presente l'ingegner Pasquini con delega originale. Protocollo sette, Impresa Lucana Strade S.r.l., raggruppamento Via del Sud: presente il delegato, signor Carbone, con delega originale. Protocollo otto, Costruzioni Meridionali S.p.A., mandataria del raggruppamento Sole Basso: presente il dottor Laudadio, rappresentante legale.
+> 6번 그루포 아펜니니코 라보리 주식회사, 대표사이며 협력사는 테라차멘티 수드 유한회사. 파스퀴니 기사가 위임장 원본과 함께 출석. 7번 임프레사 루카나 스트라데 유한회사, 비아 델 수드 컨소시엄, 대표 카르보네 씨가 위임장 원본으로 출석. 8번 코스트루치오니 메리디오날리 주식회사, 솔레 바소 컨소시엄 대표사, 법적 대표 라우다디오 박사 출석.
+ORSINI: Per il raggruppamento Sole Basso è presente anche la dottoressa Irene Calvi, delegata della mandante Studio Cantarini & Partners SA, di Lugano, con delega firmata digitalmente e autenticata da un notaio ticinese. Chiedo alla dottoressa di mostrare l'originale e l'apostille, e al presidente di annotare che il documento arriva con traduzione giurata.
+> 솔레 바소 컨소시엄에는 루가노 소재 협력사 스투디오 칸타리니 앤 파트너스 주식회사의 대리인 이레네 칼비 박사도 출석했고, 전자 서명 위임장은 티치노 공증인이 인증했습니다. 박사님께 원본과 아포스티유를 보여 달라고 요청하고, 의장께는 문서가 선서 번역과 함께 왔음을 기록해 달라고 요청합니다.
+CALVI: Ecco l'originale, con l'apostille del cantone e la traduzione giurata. Dichiaro che l'architetto Cantarini non è presente per un impegno professionale e che il sottoscritto delegato è autorizzato a rappresentare la mandante in tutti gli atti della seduta pubblica, compresa la firma del verbale.
+> 원본과 칸톤의 아포스티유와 선서 번역입니다. 칸타리니 건축가는 직무상 일정으로 불참하며 위임받은 대리인이 공개 회의의 모든 행위, 회의록 서명을 포함해 협력사를 대표할 수 있음을 선언합니다.
+BRUSAFERRI: Una domanda tecnica che metto a verbale: la delega è firmata da una persona che, per la pagina ventidue del bando, ricopre tre ruoli, progettista, direttore dei lavori e collaudatore. Il fatto che una società svizzera con il suo nome sia mandante del raggruppamento è già stato valutato in sede di ammissione?
+> 회의록에 남길 기술적 질문입니다. 위임장에 서명한 사람은 공고 22쪽에 따라 설계자, 공사감독, 준공검사자 세 역할을 맡는 사람입니다. 그 이름의 스위스 회사가 컨소시엄의 협력사라는 사실은 이미 참가 적격 심사에서 평가됐습니까?
+MANCINI: Professore, le verifiche di ammissione si fanno dopo la seduta pubblica, in sede riservata, sui documenti della busta amministrativa. Qui, oggi, ci limitiamo a constatare le presenze. La sua domanda è legittima, e la commissione la registrerà come richiesta di verifica successiva.
+> 교수님, 적격 심사는 공개 회의 뒤에 비공개로 행정 봉투 서류를 놓고 합니다. 오늘 여기서는 출석만 확인합니다. 질문은 정당하고 위원회는 후속 확인 요청으로 기록하겠습니다.
+RANIERI: Così sia annotato. Il professor Brusaferri ha posto una domanda che sarà ripresa in sede riservata, e il verbale la riporta senza commenti. Passiamo all'apertura delle buste economiche, nell'ordine dei protocolli. Chiedo a tutti di mantenere il silenzio mentre il responsabile del procedimento legge, e di rimandare i commenti alla fine.
+> 그렇게 기록하십시오. 브루사페리 교수가 한 질문은 비공개 회의에서 다시 다루고 회의록에는 논평 없이 기재됩니다. 프로토콜 순서대로 경제 봉투 개찰로 넘어갑니다. 절차 책임자가 읽는 동안에는 조용히 해 주시고 논평은 끝나고 하시기 바랍니다.
+LUCA: Segno sul taccuino: la prima domanda sull'architetto l'ha fatta un commissario, e non il pubblico. Questo non prova nulla, ma è una riga che vale una pagina: ci dice che qualcuno, dentro la commissione, ha letto la pagina ventidue prima di entrare.
+> 수첩에 적어 둡니다. 건축가에 관한 첫 질문은 방청객이 아니라 위원이 했어요. 아무것도 입증하지 않지만 한 쪽만큼의 가치가 있는 줄이에요. 위원회 안의 누군가가 들어오기 전에 22쪽을 읽었다는 뜻이니까요.
+
+# SCENE 6 — LA SALA ANALISI IN DIRETTA, ORE 14:55
+CAMILLA: Mi sono messa davanti allo schermo grande con tre matite e una tazza che non berrò, e vi dico come vedo la commissione, dall'alto, come si guarda un affresco prima di toccarlo. Al centro la presidente Ranieri, la schiena dritta, le mani sul bordo del tavolo, e dopo ogni frase di Mancini fa un cenno con il mento: conferma, senza leggere.
+> 큰 화면 앞에 연필 세 자루와 마시지 않을 잔을 놓고 앉았어요. 프레스코를 만지기 전에 위에서 보듯이 위원회를 보여 드릴게요. 가운데는 라니에리 의장, 등이 곧고 두 손은 탁자 가장자리에 있으며 만치니가 한 문장을 읽을 때마다 턱으로 끄덕여요. 읽지 않고 확인해요.
+DARIO: Io, per rispetto della gastronomia, vi dico soltanto che il professore a sinistra ha una cravatta con dei pesci, e quando guarda lo schermo scrive due volte la stessa cifra. O ha poca fiducia nella propria memoria, o ha un cuore di contabile. E poi c'è il dottor Casiraghi, che finora ha toccato solo la bottiglia d'acqua.
+> 저는 미식에 대한 존중으로 이것만 말씀드릴게요. 왼쪽 교수님은 물고기 무늬 넥타이를 맸고 화면을 볼 때 같은 숫자를 두 번 써요. 자기 기억을 믿지 못하거나 회계사의 마음을 가졌거나요. 그리고 카시라기 박사는 지금까지 물병만 만졌어요.
+CAMILLA: Il professor Brusaferri, secondo il curriculum pubblicato con la nomina, è ordinario di tecnica delle costruzioni in un ateneo del Centro Italia, ha scritto due manuali di ponti e ha già fatto parte di nove commissioni di gara, quasi tutte per stazioni appaltanti di opere stradali. La domanda che ha fatto su Cantarini mi dice che legge i bandi come io leggo i bordi di una tela.
+> 임명과 함께 공개된 이력서에 따르면 브루사페리 교수는 중부 이탈리아 한 대학의 건축 구조 정교수이고, 교량 교재를 두 권 썼으며, 도로 발주처의 위원회에 이미 아홉 번 참여했어요. 칸타리니에 대해 한 질문은 제가 캔버스 가장자리를 읽듯이 그가 공고를 읽는다는 걸 말해 줘요.
+MARIA: Per la presidente, il curriculum dice che ha presieduto in cinque anni sette commissioni di gara, e due di queste per la SAAM. Lo metto nella colonna «da verificare», con una nota di Graziani che mi ha scritto di non usare l'espressione «frequente». Sette e due sono numeri, e i numeri, da soli, non sono un'accusa.
+> 이력서에 따르면 의장은 5년 동안 입찰 위원회 의장을 일곱 번 맡았고 그중 두 번이 SAAM이에요. «확인 필요» 열에 넣고, 그라치아니 변호사님이 «빈번하다»는 표현을 쓰지 말라고 메모하셨어요. 7과 2는 숫자일 뿐이고 숫자만으로는 고발이 아니에요.
+CAMILLA: E il dottor Casiraghi, revisore e docente di diritto dei contratti, ha firmato la dichiarazione di assenza di conflitto con una data scritta a mano, in inchiostro blu, mentre le altre due sono datate a macchina. È un dettaglio che non prova nulla: forse la stampante aveva finito il toner, o forse ha firmato in auto.
+> 회계 감사인이자 계약법 강사인 카시라기 박사는 이해충돌 부존재 선언문에 날짜를 파란 잉크로 손으로 썼고 나머지 둘은 타자로 찍은 날짜예요. 아무것도 입증하지 않는 세부 사항이에요. 프린터 토너가 떨어졌을 수도 있고, 차 안에서 서명했을 수도 있죠.
+DARIO: Metto «inchiostro blu» nella colonna «cucina»: in cucina si dice che un piatto fatto in fretta ha sempre una macchia sul bordo. Ma dichiaro che la macchia, qui, non ha ancora un odore. E la segretaria Orsini, Camilla, come la vedi?
+> «파란 잉크»를 «주방» 열에 넣을게요. 부엌에서는 급하게 만든 접시에는 가장자리에 항상 얼룩이 있다고 하죠. 하지만 여기서 그 얼룩은 아직 냄새가 없다고 선언해요. 서기 오르시니는 어때 보여, 카밀라?
+CAMILLA: La vedo con le spalle larghe e le mani ferme, e la sua penna non ha esitato in nessuna riga. Ha un gesto che mi piace: prima di scrivere un numero guarda il presidente, e dopo averlo scritto lo guarda un'altra volta. Non è abitudine di segretaria, è abitudine di chi sa che un numero scritto male non si cancella.
+> 어깨가 넓고 손이 안정적이며 펜이 한 줄도 망설이지 않아요. 마음에 드는 동작이 있어요. 숫자를 쓰기 전에 의장을 보고 쓴 뒤 다시 한 번 봐요. 서기의 습관이 아니라 잘못 쓴 숫자는 지워지지 않는다는 걸 아는 사람의 습관이에요.
+MARIA: Per me la composizione della commissione è la riga più normale della giornata: tre commissari, un segretario, una nomina dopo le dodici, dichiarazioni allegate. Se tutto fosse stato come oggi, nessun istruttore avrebbe da dire. Perciò la annoto come «regolare», e mi riservo di cercare le stesse tre firme nelle commissioni degli ultimi cinque anni.
+> 제게 위원회 구성은 오늘 가장 평범한 줄이에요. 위원 셋, 서기 하나, 12시 이후 임명, 선언문 첨부. 모든 게 오늘처럼이면 어떤 조사관도 할 말이 없을 거예요. 그래서 «정상»으로 적고, 지난 5년 위원회에서 같은 세 서명을 찾아볼 권리는 유보해요.
+CAMILLA: Una cosa ancora sul tavolo, e poi mi zittisco: davanti a ogni commissario c'è un cartoncino con il nome, ma quello del dottor Casiraghi è stato scritto a mano con il pennarello, mentre gli altri sono stampati. Un cartoncino scritto a mano si fa in cinque minuti, e vuol dire che qualcuno ha cambiato i posti all'ultimo.
+> 탁자에 하나만 더 말하고 입을 다물게요. 각 위원 앞에 이름표 카드가 있는데 카시라기 박사 것만 펜으로 손수 썼고 나머지는 인쇄예요. 손글씨 카드는 5분이면 만들고, 누가 마지막에 자리를 바꿨다는 뜻이에요.
+DARIO: Qui il mio istinto si accende: qualcuno ha cambiato il commissario? Ma Maria mi guarda con gli occhi di una nonna che ha già capito che sto per innamorarmi di una coincidenza, e quindi sospendo. Segno: «cartoncino manoscritto, un solo commissario, spiegazione ordinaria: sostituzione all'ultimo per indisponibilità».
+> 여기서 제 본능이 켜져요. 누가 위원을 바꿨나? 하지만 마리아가 제가 우연과 사랑에 빠지려는 걸 이미 눈치챈 할머니의 눈으로 보고 있어서 보류해요. 기록: «수기 이름표, 위원 한 명, 일반적 설명: 불가피한 사유로 직전 교체».
+MARIA: Bravo, e io aggiungo l'unico dato che conta: il decreto di nomina del ventinove alle dodici e quaranta cita già tutti e tre i nomi, e non ha allegati di sostituzione. Quindi, per ora, il cartoncino è una questione di tipografia. Se domani il decreto cambia, ne riparliamo.
+> 잘했어요. 그리고 중요한 유일한 자료를 덧붙일게요. 29일 12시 40분 임명 결정서에는 세 이름이 모두 이미 있고 교체 첨부 서류는 없어요. 그러니 지금은 이름표는 인쇄 문제예요. 내일 결정서가 바뀌면 다시 이야기해요.
+CAMILLA: Intendo: l'occhio indica, il registro conferma. Ora sullo schermo vedo il responsabile Mancini che alza un foglio: la prima busta economica è sullo schermo, e il presidente chiede il silenzio con la mano. Mi fermo, perché i numeri sono di Dario e di Maria.
+> 제 말은 이거예요. 눈이 가리키고 기록부가 확인한다. 이제 화면에서 만치니 책임자가 종이를 들어요. 첫 경제 봉투가 화면에 떠 있고 의장이 손으로 침묵을 요구해요. 숫자는 다리오와 마리아 몫이니 멈출게요.
+
+# SCENE 7 — LA LETTURA DEI RIBASSI, ORE 15:10
+MANCINI: Protocollo uno, Tecnostrade Italia S.p.A., busta economica aperta alle quindici e dodici. Ribasso percentuale unico sul prezzo a base di gara, offerta unica per i lotti uno e due: diciannove virgola settantasei per cento.
+> 프로토콜 1번 테크노스트라다 이탈리아 주식회사, 경제 봉투는 15시 12분에 열렸습니다. 두 로트 통합 오퍼의 입찰 기준가에 대한 단일 할인율은 19.76퍼센트입니다.
+RANIERI: Confermo la lettura: diciannove virgola settantasei. La dottoressa Orsini registra. Protocollo due, Vallesabbia Costruzioni.
+> 읽은 값을 확인합니다. 19.76. 오르시니 박사가 기록합니다. 프로토콜 2번 발레삽비아 코스트루치오니.
+MANCINI: Ventiquattro virgola sessantatré per cento. Protocollo tre, Consorzio stabile Adriatico Nord: ventisei virgola quarantasette per cento. Protocollo quattro, Gruppo Pianura Lavori: ventidue virgola zero otto per cento.
+> 24.63퍼센트입니다. 프로토콜 3번 아드리아티코 노르드 상설 컨소시엄은 26.47퍼센트. 프로토콜 4번 그루포 피아누라 라보리는 22.08퍼센트입니다.
+LUCA: Avvocato, scusi il sussurro: quattro numeri, e finora sembrano le temperature di quattro città diverse. Non c'è un ordine, né crescente né decrescente: su, su, giù. Se questa fosse una partita a carte, direi che ciascuno gioca la propria mano.
+> 변호사님, 속삭임 죄송해요. 네 숫자가 지금까지는 서로 다른 네 도시의 기온 같아요. 오름도 내림도 아닌 순서예요. 올라가고 올라가고 내려가고. 카드놀이라면 각자 자기 패를 내는 거라고 하겠어요.
+SPINELLI: È quello che in aula si chiama un'offerta indipendente: prezzi sparsi, con interi e decimali che non somigliano. Lei ha l'occhio buono, signor Marini, e le dico che se mi chiedessero di indovinare i numeri successivi, direi che cadranno anch'essi in mezzo a questi, tra il quindici e il ventotto.
+> 법정에서는 독립 오퍼라고 부르는 거예요. 흩어진 가격에 정수와 소수가 서로 닮지 않았죠. 눈이 좋으시네요, 마리니 씨. 다음 숫자를 맞혀 보라고 하면 이것들 사이, 15에서 28 사이에 떨어질 거라고 하겠어요.
+MANCINI: Protocollo cinque, Lombarda Grandi Opere S.r.l.: quindici virgola novantadue per cento. La conferma è della presidente.
+> 프로토콜 5번 롬바르다 그란디 오페레 유한회사는 15.92퍼센트입니다. 확인은 의장님이 하십니다.
+RANIERI: Confermo: quindici virgola novantadue. Il più basso ribasso finora è questo, e ne prendo nota per il verbale. Chiedo il silenzio al pubblico, anche per i telefoni, che alle tre vibrano più delle lingue.
+> 확인합니다. 15.92. 지금까지 가장 낮은 할인율이고 회의록에 기재합니다. 방청객께서는 조용히 해 주세요, 전화기도요. 3시에는 전화기가 혀보다 더 많이 떨리니까요.
+MANCINI: Protocollo sei, Gruppo Appenninico Lavori S.p.A., mandataria, con la mandante Terrazzamenti Sud: ventinove virgola diciassette per cento. Il valore corrisponde a un'offerta di un miliardo trecentoquarantacinque milioni e settecentosettantamila euro.
+> 프로토콜 6번 그루포 아펜니니코 라보리 주식회사, 대표사이며 협력사는 테라차멘티 수드. 29.17퍼센트입니다. 이 값은 13억 4,577만 유로의 오퍼에 해당합니다.
+LUCA: Ventinove virgola diciassette: un salto di più di tredici punti dal precedente, e il precedente era il più basso. Mi accorgo che in sala nessuno ha fatto rumore, e questo mi dice che qualcuno se lo aspettava, o che nessuno ha ancora fatto il conto di quanti milioni sono tredici punti.
+> 29.17. 앞선 값에서 13포인트 넘게 뛰었고 앞선 값이 가장 낮은 값이었어요. 홀에서 아무도 소리를 내지 않았다는 걸 알아챕니다. 누군가는 예상했거나 아무도 13포인트가 몇 백만 유로인지 아직 계산하지 않았다는 뜻이에요.
+MANCINI: Protocollo sette, Impresa Lucana Strade S.r.l., raggruppamento Via del Sud, mandanti come da registro: ventinove virgola diciotto per cento. Corrisponde a un miliardo trecentoquarantacinque milioni e cinquecentottantamila euro.
+> 프로토콜 7번 임프레사 루카나 스트라데 유한회사, 비아 델 수드 컨소시엄, 협력사는 등기부대로. 29.18퍼센트입니다. 13억 4,558만 유로에 해당합니다.
+SPINELLI: Ventinove diciotto, subito dopo ventinove diciassette. Mi permetta di dire che a quest'ora, nella mia vita professionale, due prezzi così vicini li ho visti soltanto in due casi: la stessa mano, o lo stesso listino. Ma non dica a nessuno che ho parlato.
+> 29.18, 29.17 바로 다음에. 말씀드려도 될까요, 제 직업 인생에서 이렇게 가까운 두 가격은 두 경우에만 봤어요. 같은 손이거나 같은 가격표. 하지만 제가 말했다고는 아무에게도 말하지 마세요.
+LUCA: Non dirò niente, avvocato: il mio taccuino ha una legge che si chiama «un'osservazione per volta». Scrivo soltanto che uno scarto di un centesimo, cioè di centonovantamila euro, in una gara da un miliardo e novecento, è come se due persone arrivassero a destinazione con l'auto parcheggiata nello stesso posto.
+> 아무 말도 안 할게요, 변호사님. 제 수첩에는 «한 번에 관찰 하나»라는 법이 있어요. 적을 건 이것뿐이에요. 19억짜리 입찰에서 100분의 1포인트, 곧 19만 유로의 차이는 두 사람이 같은 자리에 주차한 차로 목적지에 도착하는 것과 같다는 것.
+MANCINI: Protocollo otto, Costruzioni Meridionali S.p.A., mandataria del raggruppamento Sole Basso: ventinove virgola ventuno per cento. L'offerta corrispondente è di un miliardo trecentoquarantacinque milioni e diecimila euro.
+> 프로토콜 8번 코스트루치오니 메리디오날리 주식회사, 솔레 바소 컨소시엄 대표사. 29.21퍼센트입니다. 해당하는 오퍼 금액은 13억 4,501만 유로입니다.
+RANIERI: Confermo la lettura: ventinove virgola ventuno. Il responsabile del procedimento ripeta il valore sul numero sette e sul numero sei, per chiarezza del verbale, perché tre valori consecutivi vicini meritano una doppia lettura.
+> 읽은 값을 확인합니다. 29.21. 절차 책임자는 회의록의 명확성을 위해 7번과 6번의 값을 다시 읽어 주십시오. 근접한 값 세 개가 연속하면 이중 낭독을 할 가치가 있으니까요.
+MANCINI: Rileggo: protocollo sei, ventinove virgola diciassette; protocollo sette, ventinove virgola diciotto; protocollo otto, ventinove virgola ventuno. Gli scarti sono rispettivamente di un centesimo e di tre centesimi, ovvero centonovantamila e cinquecentosettantamila euro.
+> 다시 읽습니다. 6번 29.17, 7번 29.18, 8번 29.21. 차이는 각각 0.01포인트와 0.03포인트, 곧 19만 유로와 57만 유로입니다.
+LAUDADIO: Presidente, per il verbale la mia società dichiara che il ribasso è frutto di un lavoro di economie di scala e di una struttura di costi che abbiamo costruito con i nostri mandanti in sei mesi. Non c'è alcuna sorpresa, e nessuna relazione con gli altri raggruppamenti.
+> 의장님, 회의록을 위해 우리 회사는 이 할인율이 규모의 경제와 6개월 동안 협력사들과 구축한 비용 구조의 결과임을 선언합니다. 어떤 놀라움도 없고 다른 컨소시엄과의 연관도 없습니다.
+RANIERI: Il verbale riporta la dichiarazione del dottor Laudadio. Ricordo che la commissione non chiede spiegazioni oggi e che eventuali verifiche seguiranno nelle forme del disciplinare. Protocollo nove, Alpina Strade e Gallerie.
+> 회의록은 라우다디오 박사의 선언을 기록합니다. 위원회가 오늘 설명을 요구하지 않으며 확인은 공고문의 방식에 따라 이어진다는 점을 상기시킵니다. 프로토콜 9번 알피나 스트라데 에 갈레리에.
+MANCINI: Diciassette virgola quarantaquattro per cento. Le nove offerte sono state aperte, e la tabella riepilogativa è proiettata sullo schermo. La commissione prende atto che il ribasso più alto è quello del protocollo otto, il più basso quello del protocollo cinque.
+> 17.44퍼센트입니다. 아홉 개 오퍼가 모두 개봉됐고 요약표가 화면에 투사됩니다. 위원회는 가장 높은 할인율이 8번, 가장 낮은 할인율이 5번임을 확인합니다.
+LUCA: Segno l'ultimo, il diciassette quarantaquattro, che è tornato giù come se qualcuno avesse ricordato di essere stato in una fila diversa. Ho scritto i nove numeri in colonna, nell'ordine di lettura: diciannove settantasei, ventiquattro sessantatré, ventisei quarantasette, ventidue zero otto, quindici novantadue, e poi i tre, e poi diciassette quarantaquattro.
+> 마지막 17.44를 적습니다. 마치 누군가가 다른 줄에 서 있었다는 걸 기억해 낸 것처럼 다시 내려갔어요. 아홉 숫자를 읽은 순서대로 열에 적었어요. 19.76, 24.63, 26.47, 22.08, 15.92, 그리고 셋, 그리고 17.44.
+PASQUINI: Scusi, signor Marini, vedo che scrive in colonna. Anch'io faccio così, ma a me, di numeri, oggi ne serve uno solo, il mio. Gli altri li lascio a chi ha tempo, e a chi ha meno interesse di me per il significato.
+> 실례합니다, 마리니 씨. 열로 쓰시는 걸 봤어요. 저도 그렇게 하지만 저는 오늘 숫자가 하나만 필요해요, 제 거요. 나머지는 시간이 있는 사람과 의미에 저보다 관심이 적은 사람에게 맡깁니다.
+LUCA: Un'ottima regola, ingegnere, e la rispetto: ciascuno si porta a casa il numero che serve. Io, che non ho un numero, mi porto a casa la forma, cioè quanto i numeri stanno vicini e quanto stanno lontani. Mi sembra che sia la parte della gara che non ha un padrone.
+> 훌륭한 규칙이고 존중합니다, 기사님. 각자 필요한 숫자를 집에 가져가는 거죠. 숫자가 없는 저는 형태, 곧 숫자들이 얼마나 가깝고 얼마나 먼지를 가져가요. 주인이 없는 입찰의 부분인 것 같아서요.
+RANIERI: Dichiaro chiusa la fase pubblica. La graduatoria economica provvisoria sarà pubblicata sul portale entro le nove di lunedì uno giugno. Le buste tecniche restano chiuse e saranno aperte in sedute riservate. Il pubblico può uscire, e i delegati sono invitati a firmare il verbale alla postazione della dottoressa Orsini.
+> 공개 단계를 폐회합니다. 임시 가격 순위표는 6월 1일 월요일 9시까지 포털에 게시됩니다. 기술 봉투는 닫힌 채로 있고 비공개 회의에서 열립니다. 방청객은 나가셔도 되고 대표들은 오르시니 박사의 자리에서 회의록에 서명해 주세요.
+
+# SCENE 8 — IL LAGO DELL'EUR, ORE 17:20
+VITTORIA: Camminiamo, che sulle panchine si parla troppo e sulle strade si pensa meglio. Graziani, tu stai a sinistra, dove ci sono i platani, e Luca a destra con il quaderno chiuso: finché camminiamo, nessuno è un testimone, siamo tre persone che si fanno digerire un pomeriggio.
+> 걷자. 벤치에서는 말이 너무 많아지고 길에서는 생각이 더 잘 돼. 그라치아니는 플라타너스가 있는 왼쪽, 루카는 수첩을 닫고 오른쪽. 걷는 동안에는 아무도 증인이 아니고 우리는 오후를 소화하는 세 사람일 뿐이야.
+LUCA: Allora comincio dal fatto più semplice, che è anche il più freddo. Nove prezzi, in due gruppi. Sei sparsi: dal quindici virgola novantadue al ventisei virgola quarantasette, con una distanza media tra uno e l'altro di poco più di due punti. E tre insieme, in un intervallo di quattro centesimi: ventinove diciassette, diciotto e ventuno.
+> 가장 단순하고 가장 차가운 사실부터 시작할게요. 아홉 가격이 두 무리예요. 흩어진 여섯은 15.92에서 26.47까지이고 서로 평균 2포인트 조금 넘게 떨어져 있어요. 그리고 셋이 함께 4센트(0.04포인트) 구간에 있어요. 29.17, 29.18, 29.21.
+DARIO: Eccomi in cuffia dall'altra parte del lago, nel senso che sono in sala analisi con la finestra aperta sul parcheggio. Ho il tuo foglio, Luca, e aggiungo la prima regola dei prezzi che ho imparato da mia nonna con il mercato del pesce: se tre pescivendoli vendono la stessa orata allo stesso centesimo e gli altri sei no, o hanno comprato dallo stesso pescatore, o hanno parlato in barca.
+> 호숫가 반대편에서 헤드폰으로 접속했어요. 사실은 분석실에서 주차장 쪽 창을 열어 놓은 거지만요. 루카 선배의 종이를 갖고 있고 제가 할머니께 생선 시장에서 배운 가격의 첫 규칙을 덧붙일게요. 생선 장수 셋이 같은 도미를 같은 센트에 파는데 나머지 여섯은 아니면, 같은 어부에게서 샀거나 배 위에서 이야기를 나눈 거예요.
+MARIA: Io metto il numero accanto alla favola. La distanza tra il sei e l'otto è di zero virgola zero quattro punti, cioè settecentosessantamila euro, su una base da un miliardo e novecento milioni: lo zero virgola zero quattro per cento dell'importo. Tra il sei e il più vicino dei sei sparsi, il ventisei quarantasette, ci sono due virgola settanta punti, cioè cinquantun milioni e trecentomila euro.
+> 저는 숫자를 우화 옆에 놓을게요. 6번과 8번의 거리는 0.04포인트, 곧 76만 유로이고 기준가 19억에 대해서는 금액의 0.04퍼센트예요. 6번과 흩어진 여섯 중 가장 가까운 26.47 사이에는 2.70포인트, 곧 5,130만 유로가 있어요.
+GRAZIANI: Il confronto è corretto, e ora faccio il mio mestiere: elenco le spiegazioni ordinarie. Prima: un listino pubblico comune, il prezzario regionale, che rende simili i costi dei materiali. Seconda: un consulente di prezzo in comune, per esempio lo stesso studio di ingegneria economica. Terza: la conoscenza dello storico, cioè dei ribassi vincenti delle gare passate. Quarta: un accordo.
+> 비교는 정확하고 이제 제 일을 하겠습니다. 일반적 설명을 나열하죠. 첫째, 공통 공공 가격표, 곧 지역 단가표가 자재 비용을 비슷하게 만든다. 둘째, 공동 가격 컨설턴트, 예를 들어 같은 경제 엔지니어링 사무소. 셋째, 지난 입찰의 낙찰 할인율이라는 역사적 자료에 대한 지식. 넷째, 합의.
+LUCA: Sulla prima, un'osservazione da testa dura: se il listino comune bastasse a spiegare, anche gli altri sei dovrebbero essere vicini. Non lo sono, e sono distribuiti su un intervallo di dieci punti e mezzo. Il listino non è la ragione, ma può essere il pretesto: chi ne ha bisogno lo cita.
+> 첫째에 대한 고집스러운 관찰이에요. 공통 가격표로 충분히 설명된다면 나머지 여섯도 가까워야 해요. 그렇지 않고 10.5포인트 구간에 퍼져 있어요. 가격표는 이유가 아니라 구실일 수 있어요. 필요한 사람이 인용하는 거죠.
+VITTORIA: E sulla seconda, il consulente comune, la cosa che mi colpisce è che il Via del Sud e il Gruppo Appenninico condividono già lo stesso progettista dalla settimana del registro, e questa è una somiglianza di mano. Quindi i tre hanno una trama, ma attenzione: il Sole Basso ha un altro progettista, quel nome svizzero comparso alle diciassette e cinquantanove di martedì.
+> 둘째, 공동 컨설턴트에 대해 나를 놀라게 하는 건 비아 델 수드와 아펜니니코가 등록부 주간부터 이미 같은 설계자를 공유한다는 거고 그건 손의 닮음이야. 셋에게 하나의 결이 있지만 조심해, 솔레 바소는 다른 설계자가 있어. 화요일 17시 59분에 나타난 그 스위스 이름이야.
+DARIO: E quindi, sul disegno, due su tre con lo stesso progettista, e sul prezzo tre su tre a pochi centesimi. Capisco il mio dovere di tacere, ma la mia pancia fa una lasagna a strati: il progettista nello strato basso, il prezzo nello strato di mezzo e la delega di Calvi sopra, come il pangrattato.
+> 설계는 셋 중 둘이 같은 설계자이고 가격은 셋 모두 몇 센트 차이예요. 입을 다물어야 한다는 건 알지만 제 배는 라자냐 층을 쌓아요. 아래층에 설계자, 가운데에 가격, 위에 칼비의 위임장이 빵가루처럼 얹혀요.
+MARIA: E io ti restituisco la regola di Luca: tre somiglianze di forma fanno un'ipotesi, non una firma. Ma ti do un numero che serve a tutti: i punti di prezzo. Con la formula del bando, il ventinove ventuno prende trenta punti; il ventinove diciotto prende ventinove virgola novantasette; il ventinove diciassette ne prende ventinove virgola novantasei.
+> 저는 루카의 규칙을 돌려드릴게요. 형태의 닮음 셋은 서명이 아니라 가설이에요. 하지만 모두에게 필요한 숫자 하나를 드려요. 가격 점수예요. 공고문 공식으로 29.21은 30점, 29.18은 29.97점, 29.17은 29.96점을 받아요.
+GRAZIANI: Tradotto in italiano della vita: sul prezzo, i tre sono pari. La differenza tra il primo e il terzo è di quattro centesimi di punto, e con quattro centesimi di punto non si decide niente. Chi vince tra i tre lo deciderà la parte tecnica, i settanta punti, in particolare il sottocriterio C punto tre, il coordinamento storico, sei punti.
+> 실생활 이탈리아어로 번역하면 가격에서 셋은 동점입니다. 첫째와 셋째의 차이는 0.04점이고 0.04점으로는 아무것도 결정되지 않습니다. 셋 중 승자는 기술 부분, 70점이 가를 것이고 특히 C.3 하위 기준, 곧 역사적 조정, 6점이에요.
+LUCA: Quindi il prezzo non serve a decidere tra i tre. Serve a fare un'altra cosa: tenere gli altri sei fuori dal podio. Un ventisei quarantasette prende ventisette virgola diciannove punti, quasi tre punti in meno del primo. Con una formula in cui il progetto vale settanta, tre punti di prezzo sono già un abisso.
+> 그러니 가격은 셋 중에서 결정하는 데 쓰이지 않아요. 다른 일을 해요. 나머지 여섯을 시상대에서 떼어 놓는 거죠. 26.47은 27.19점을 받아 첫째보다 3점 가까이 낮아요. 프로젝트가 70점인 공식에서 가격 3점은 이미 낭떠러지예요.
+VITTORIA: Mettiamolo sul tovagliolo di oggi: prima riga, tre prezzi vicini e sei sparsi. Seconda riga, i tre sono pari sul prezzo, quindi il confine tra loro è tecnico. Terza riga, la tecnica ha una voce da sei punti che ha nome e cognome nel testo di convenzione. Quarta riga, nessuna conclusione. Graziani, prova a scrivere la quarta senza aggettivi.
+> 오늘의 냅킨에 적자. 첫 줄, 가까운 가격 셋과 흩어진 여섯. 둘째 줄, 가격에서 셋은 동점이므로 이들 사이의 경계는 기술이다. 셋째 줄, 기술에는 협약 텍스트에 이름과 성이 있는 6점짜리 항목이 있다. 넷째 줄, 결론 없음. 그라치아니, 넷째 줄을 형용사 없이 써 봐.
+GRAZIANI: «Dai dati disponibili non si può concludere che le tre offerte siano coordinate; si può concludere che la vicinanza dei valori è incompatibile con l'ipotesi che i tre offerenti abbiano calcolato i costi in modo del tutto indipendente, ed è compatibile con un listino, un consulente, un accordo.» Troppi aggettivi, Vittoria?
+> «가용 자료로는 세 오퍼가 조율되었다고 결론 내릴 수 없다. 값의 근접은 세 응찰자가 비용을 완전히 독립적으로 계산했다는 가설과는 양립하기 어렵고, 가격표, 컨설턴트, 합의와는 양립한다.» 형용사가 너무 많은가요, 비토리아?
+VITTORIA: Due, «del tutto» e «incompatibile»: togli «del tutto», e lascia «difficilmente compatibile». Una gara si vince con i verbi, non con gli avverbi. E adesso decidiamo l'unica cosa che oggi conta: nessuna telefonata, nessuna mossa, solo accesso agli atti di verbale e di tabella entro lunedì, fatto da Graziani con la firma di Carrera.
+> 둘이야, «완전히»와 «양립 불가». «완전히»는 빼고 «양립하기 어렵다»만 남겨. 입찰은 동사로 이기는 거지 부사로 이기는 게 아니야. 이제 오늘 중요한 유일한 걸 결정하자. 전화 없음, 움직임 없음, 월요일까지 회의록과 표의 접근 청구만, 그라치아니가 카레라의 서명으로.
+DARIO: E io che sono stato bravo, e ho una domanda da bambino: se lunedì la classifica mettesse il Sole Basso primo e gli altri due secondo e terzo, vi sarebbe il dubbio che tutta la gara sia una finta? Perché una classifica con tre uguali e tre sconfitti ha un po' il sapore di un premio già assegnato.
+> 저는 착하게 있었고 아이 같은 질문이 하나 있어요. 월요일 순위에서 솔레 바소가 1위, 다른 둘이 2·3위로 나오면 입찰 전체가 연극일 수 있다는 의심이 들까요? 동점 셋과 패자 셋이 있는 순위는 이미 정해진 상 맛이 좀 나서요.
+LUCA: L'aroma, Dario, non è un'analisi. Se una classifica ha un sapore, è perché ci sono tre persone sedute a un tavolo con piatti diversi che hanno ordinato quasi la stessa cosa. Il sapore va annotato, ma il nostro lavoro è chiedere il conto, non descrivere il profumo.
+> 향은 분석이 아니야, 다리오. 순위에 맛이 있다면 그건 서로 다른 접시가 놓인 탁자에 앉은 세 사람이 거의 같은 걸 주문했기 때문이야. 맛은 적어 둬야 하지만 우리 일은 향을 묘사하는 게 아니라 계산서를 요구하는 거야.
+
+# SCENE 9 — IL TIRAMISÙ DEL DEBITO, ORE 19:00 [일상]
+MARTA: Consegna a domicilio, Palazzo, sala analisi: un tiramisù intero, con cacao spolverato a mano, mascarpone montato con le uova della signora Elvira, che non dice mai quante ne ha. E un biglietto di Dario che dice, cito, «debito saldato con onore, nessuna parola sul perché è stato contratto».
+> 배달이요, 팔라초 분석실. 손으로 코코아를 뿌리고 엘비라 부인의 달걀로 마스카르포네를 올린 티라미수 한 판이에요. 부인은 몇 개 갖고 있는지 절대 말 안 해요. 그리고 다리오의 카드가 있는데 그대로 읽으면 «명예롭게 갚은 빚, 그 빚이 왜 생겼는지에 대해서는 한마디도 하지 않음».
+DARIO: Marta, sei un angelo con il grembiule, e il tuo tiramisù è la ragione per cui questa cosa chiamata «Stato» ha ancora qualche ragione di esistere. Vittoria, il debito è saldato, e se vuoi lo dico a verbale: tiramisù intero, tre giorni dopo la scommessa di martedì.
+> 마르타, 앞치마를 두른 천사야. 네 티라미수는 «국가»라는 것이 아직 존재할 이유가 조금은 있다는 증거예요. 비토리아, 빚은 갚았어요. 원하시면 회의록에 말할게요. 화요일 내기 사흘 뒤 티라미수 한 판.
+VITTORIA: Il verbale lo teniamo per le cose serie. Il tiramisù entra con una regola: si taglia in sei parti, non in cinque, perché oggi c'è anche la cuoca. Marta, ti fermi cinque minuti e mangi con noi, e non è un invito, è un ordine: la mia autorità funziona soltanto a tavola.
+> 회의록은 진지한 일에 쓰자. 티라미수는 규칙이 있어. 다섯 조각이 아니라 여섯 조각으로 잘라, 오늘은 요리사도 있으니까. 마르타, 5분 앉아서 우리랑 먹어. 초대가 아니라 명령이야. 내 권위는 식탁에서만 작동하니까.
+MARTA: Obbedisco, ma mi siedo vicino alla finestra, che da lì si vede la classifica sullo schermo e io capisco subito se sono tutti uguali. Dimmi, Luca, com'è andata, a parte i numeri? Perché i numeri li leggete voi, ma la faccia delle persone che li dicono la leggo io, ogni sera, dietro il bancone.
+> 복종할게요, 대신 창가에 앉을래요. 거기서는 스크린의 순위가 보여서 다 같은지 바로 알아요. 말해 봐, 루카, 숫자 말고 어땠어? 숫자는 너희가 읽지만 그걸 말하는 사람들의 얼굴은 내가 매일 저녁 카운터 뒤에서 읽거든.
+LUCA: Le facce, allora. Il dottor Laudadio ha parlato prima che qualcuno gli chiedesse una spiegazione, e quando uno spiega senza che gli sia stato chiesto di solito sta rispondendo a una domanda che nessuno ha fatto in pubblico. L'ingegner Pasquini, del numero sei, ha scritto soltanto il suo numero e ha smesso di scrivere dopo il suo.
+> 그럼 얼굴들이요. 라우다디오 박사는 누가 설명을 요구하기 전에 말했어요. 요구받지 않은 설명은 보통 공개된 자리에서 아무도 하지 않은 질문에 답하는 거예요. 6번의 파스퀴니 기사는 자기 숫자만 적고 자기 숫자 뒤로는 적기를 멈췄어요.
+CAMILLA: E la dottoressa Calvi ha tenuto la delega con due mani, come si tiene una tazza troppo piena. Non dico niente, Marta, ma nelle persone che portano un documento firmato da un altro c'è sempre un modo di tenere la carta che mi dice se la firma è loro, o soltanto passata.
+> 칼비 박사는 위임장을 두 손으로 잡았어요. 너무 가득 찬 잔을 들 때처럼요. 아무 말도 안 하지만 마르타, 다른 사람이 서명한 서류를 가져온 사람들은 종이를 쥐는 방식이 있어서 서명이 그들 것인지 그냥 전달된 것인지 알려 줘요.
+MARTA: Mi sembra la differenza tra un cliente che compra un dolce per sé e uno che lo compra «da parte di». Il secondo guarda sempre la targhetta con il nome, e controlla due volte che sia scritto bene. Basta, il tiramisù si scioglie, e io ho pagato io il mascarpone, con la scusa dell'amicizia.
+> 자기를 위해 케이크를 사는 손님과 «누구의 부탁으로» 사는 손님의 차이 같네. 후자는 항상 이름표를 보고 철자가 맞는지 두 번 확인해. 그만, 티라미수가 녹아, 마스카르포네는 우정을 핑계로 내가 낸 거고.
+GRAZIANI: Il mio assaggio è pronto, e la formulo con la prudenza consueta: dolce, equilibrato, compatibile con una cena di famiglia. Non dichiaro di più, ma mi riservo di chiedere un'altra fetta, a verbale.
+> 제 시식 평가가 준비됐습니다. 평소의 신중함으로 말하죠. 달콤하고 균형이 잡혔으며 가족 만찬과 양립합니다. 더는 선언하지 않지만 한 조각 더 요청할 권리는 회의록에 남깁니다.
+VITTORIA: Ecco la vera decisione del venerdì sera, e la prendo con la forchetta in mano. Domani nessuno lavora, e lo dico a Luca e a Maria in particolare, che hanno la faccia di chi tornerà in Palazzo alle otto. Domenica a Todi, Luca, con tua madre e i tagliolini, e lunedì alle nove, alla pubblicazione, tutti qui, con la camicia pulita.
+> 이게 금요일 밤의 진짜 결정이고 포크를 든 채로 내려. 내일은 아무도 일하지 않아. 특히 루카와 마리아에게 말하는데 8시에 팔라초로 돌아올 얼굴을 하고 있네. 일요일은 토디, 루카는 어머니와 탈리올리니, 월요일 9시 게시 때 모두 여기 깨끗한 셔츠로.
+
+# SCENE 10 — LA TELEFONATA DI TERESA, SABATO ORE 20:30 [일상]
+TERESA: Pronto, Luca? Sono io, tua madre, e prima di tutto ti chiedo se hai mangiato, perché la tua voce al telefono ha la forma di un piatto vuoto. Ti avverto che domani i tagliolini ai carciofi sono pronti dalle undici, e che tuo padre ha già apparecchiato per quattro, con il tovagliolo buono, quello con il bordo ricamato.
+> 여보세요, 루카? 네 엄마야. 먼저 밥은 먹었니, 네 전화 목소리가 빈 접시 모양이야. 내일 아티초크 탈리올리니는 11시부터 준비돼 있고 아빠가 벌써 네 명분 식탁을 차려 놨다. 가장자리에 수가 놓인 좋은 냅킨으로.
+LUCA: Ho mangiato, mamma, una pasta al pomodoro che Marta mi ha mandato dentro un contenitore di vetro con un bigliettino in cui c'era scritto «non lasciarla nel frigo più di due giorni». Domani prendo il treno delle dieci e venti e alle dodici e un quarto sono da voi, con una bottiglia di vino e la fame di chi ha lavorato.
+> 먹었어요, 엄마. 마르타가 유리 용기에 담아 보낸 토마토 파스타요. «냉장고에 이틀 넘게 두지 마»라는 쪽지가 같이 있었어요. 내일 10시 20분 기차를 타고 12시 15분에 갈게요. 와인 한 병과 일한 사람의 배고픔을 들고요.
+TERESA: Bene, e il lavoro, come è andato? Non me lo dici, lo so, ma tuo padre dice che quando un figlio telefona con la voce piana vuol dire che è successa una cosa interessante e che non può dirla. Ti racconto una cosa mia, così non devi parlare tu: oggi al mercato di Todi c'era un banco di torte.
+> 그래, 일은 어땠니? 말 못 하는 건 알지만 아빠 말로는 아들이 평평한 목소리로 전화하면 흥미로운 일이 생겼는데 말 못 한다는 뜻이래. 네가 말하지 않아도 되게 내 이야기를 하나 하마. 오늘 토디 시장에 케이크 판매대가 있었어.
+LUCA: Una storia di torte? Mamma, sei una strega, perché stamattina Marta mi ha raccontato la storia di due signore che avevano ordinato la stessa crostata con la stessa sbavatura sulla parola «mandorle». Dimmi la tua, che ho tempo e voglia.
+> 케이크 이야기요? 엄마는 마녀예요. 오늘 아침 마르타가 «아몬드»라는 글자에 같은 번짐이 있는 같은 크로스타타를 주문한 두 부인 이야기를 했어요. 엄마 이야기도 해 줘요, 시간도 있고 듣고 싶어요.
+TERESA: La mia è meglio, perché è vera e ha anche un colpo di scena. C'era il concorso della sagra, con nove torte, nove signore, e una giuria di tre persone che assaggiano senza guardare i nomi. Sei torte erano diverse, una alta, una piatta, una con troppa cannella, una secca come un biscotto.
+> 내 이야기가 더 나아, 진짜고 반전도 있거든. 축제 경연이 있었어, 케이크 아홉 개, 부인 아홉 명, 이름을 보지 않고 맛보는 심사위원 셋. 여섯 개는 서로 달랐어. 높은 것, 납작한 것, 계피가 너무 많은 것, 비스킷처럼 마른 것.
+TERESA: E poi c'erano tre torte gemelle, gialle uguali, alte uguali, con la stessa crepa a forma di virgola sulla superficie. La giuria, che è gente educata, ha detto che si trattava di una coincidenza di forno, e io, che ho settant'anni meno uno, ho detto soltanto che dei tre forni uno era il mio.
+> 그리고 쌍둥이 케이크 셋이 있었어. 똑같이 노랗고 똑같이 높고 표면에 쉼표 모양 균열이 똑같이 있었지. 심사위원들은 점잖아서 오븐의 우연이라고 했고, 나는 일흔에 하나 모자라는 나이로 세 오븐 중 하나가 내 거였다고만 말했어.
+LUCA: Tuo? Mamma, non mi dire che hai fatto una torta gemella a quella di un'altra signora. Come è possibile che una cuoca come te, che non copia nemmeno le ricette di Marta, abbia partecipato a una cosa del genere?
+> 엄마 거요? 다른 부인의 케이크와 쌍둥이 케이크를 만들었다고 하지 마세요. 마르타의 레시피도 베끼지 않는 엄마 같은 요리사가 어떻게 그런 일에 참여했어요?
+TERESA: Non è la mia torta, è il mio forno. Le tre torte sono state cotte nel forno del panificio di via Roma, che presta il forno alle signore del paese, e le crepe uguali venivano dal forno e non dalla ricetta. Ho spiegato alla giuria che due cose uguali non vogliono dire che chi le ha fatte si è parlato: può darsi che le abbia cucinate lo stesso forno.
+> 내 케이크가 아니라 내 오븐이야. 세 케이크는 마을 부인들에게 오븐을 빌려주는 로마 거리 빵집 오븐에서 구웠고 같은 균열은 레시피가 아니라 오븐에서 온 거였어. 심사위원들에게 설명했지, 같은 두 개가 만든 사람들이 서로 말을 맞췄다는 뜻은 아니라고. 같은 오븐이 구웠을 수도 있으니까.
+LUCA: Mamma, in una storia di torte hai messo tutto il mio lavoro di questa settimana, e non lo sai. Una somiglianza può venire dalla ricetta, dal forno, dalla persona che passa la teglia da un tavolo all'altro. Dobbiamo guardare il forno prima delle signore.
+> 엄마, 케이크 이야기 하나에 제 이번 주 일을 다 넣으셨는데 모르시죠. 닮음은 레시피에서도, 오븐에서도, 틀을 이쪽 탁자에서 저쪽으로 건네는 사람에게서도 올 수 있어요. 부인들보다 오븐을 먼저 봐야 해요.
+ALDO: Dammi il telefono, Teresa, che il forno di un attore è la sala, e il forno di un suggeritore è la buca. Luca, ascoltami: tre attori che dicono la stessa battuta nello stesso respiro vogliono dire due cose, o hanno studiato dallo stesso libro, o c'è un suggeritore che ha parlato troppo forte.
+> 전화기를 줘, 테레사. 배우의 오븐은 무대고 프롬프터의 오븐은 박스야. 루카, 들어라. 배우 셋이 같은 대사를 같은 숨에 말하면 두 가지 중 하나야. 같은 책으로 공부했거나, 프롬프터가 너무 크게 말했거나.
+LUCA: E come si distingue, papà, il libro dal suggeritore? Perché qui sono entrambe le possibilità, e abbiamo una regola che ci vieta di sceglierne una prima di sapere chi stava in buca.
+> 그럼 책과 프롬프터를 어떻게 구분해요, 아빠? 여기선 두 가능성이 다 있고, 누가 박스에 있었는지 알기 전에는 하나를 고르지 못하게 하는 규칙이 있어요.
+ALDO: Si distingue dagli errori, non dalle battute giuste. Se tre attori sbagliano la stessa parola nello stesso punto, la fonte è una sola, ed è il copione sbagliato o la voce che ha suggerito. Se sbagliano in punti diversi, hanno studiato ciascuno per conto proprio. Cerca dunque l'errore comune, non la frase bella.
+> 맞는 대사가 아니라 틀린 곳으로 구분하지. 배우 셋이 같은 단어를 같은 지점에서 틀리면 근원은 하나야, 틀린 대본이거나 속삭인 목소리지. 서로 다른 곳에서 틀리면 각자 따로 공부한 거고. 그러니 예쁜 문장 말고 공통의 오류를 찾아라.
+LUCA: L'errore comune, papà, lo segno stasera, con l'inchiostro: non il numero uguale, ma lo sbaglio uguale. È il consiglio più utile che ho ricevuto in tutta la settimana, e la tua tariffa è un piatto di tagliolini, sbaglio?
+> 공통의 오류요, 아빠. 오늘 밤 잉크로 적을게요. 같은 숫자가 아니라 같은 실수를요. 이번 주에 받은 가장 쓸모 있는 조언이에요. 그리고 아빠의 보수는 탈리올리니 한 접시죠?
+TERESA: Doppia porzione, e portati il quaderno, che dopo pranzo, con il caffè, tuo padre vuole sapere come finisce la commedia. Ma lo dico io, come ultimo atto: non si recita mai il finale prima del secondo tempo. Buonanotte, figlio mio, e mangia qualcosa di caldo.
+> 두 배 분량이야, 수첩도 들고 와. 점심 후 커피 마실 때 아빠가 희극이 어떻게 끝나는지 알고 싶어 한다. 마지막 막으로 내가 말하마. 2막 전에는 절대 결말을 연기하지 않는 거야. 잘 자라, 내 아들, 따뜻한 걸 먹어라.
+
+# SCENE 11 — LA GRADUATORIA, LUNEDÌ ORE 09:10
+MARIA: Ventinove maggio ore quindici e cinquanta il verbale della seduta pubblica, e oggi, primo giugno, alle otto e cinquantadue, il portale ha pubblicato la «graduatoria economica provvisoria». Ve la leggo come l'ha scritta la stazione appaltante, in ordine di punteggio di prezzo, senza aggettivi e senza commento.
+> 5월 29일 15시 50분 공개 회의록이 있고 오늘 6월 1일 8시 52분에 포털이 «임시 가격 순위표»를 게시했어요. 발주처가 쓴 그대로 읽을게요. 가격 점수 순으로, 형용사도 논평도 없이요.
+MARIA: Primo, RTI Sole Basso, mandataria Costruzioni Meridionali, ribasso ventinove virgola ventuno, trenta punti. Secondo, RTI Via del Sud, mandataria Impresa Lucana Strade, ventinove diciotto, ventinove virgola novantasette. Terzo, Gruppo Appenninico Lavori con Terrazzamenti Sud, ventinove diciassette, ventinove virgola novantasei.
+> 1위 RTI 솔레 바소, 대표사 코스트루치오니 메리디오날리, 할인율 29.21, 30점. 2위 RTI 비아 델 수드, 대표사 임프레사 루카나 스트라데, 29.18, 29.97점. 3위 그루포 아펜니니코 라보리와 테라차멘티 수드, 29.17, 29.96점.
+MARIA: Quarto, Consorzio stabile Adriatico Nord, ventisei quarantasette, ventisette e diciannove. Quinto, Vallesabbia, ventiquattro sessantatré, venticinque e trenta. Sesto, Gruppo Pianura Lavori, ventidue zero otto, ventidue e sessantotto. Settimo, Tecnostrade, diciannove settantasei, venti e trenta. Ottavo, Alpina, diciassette quarantaquattro, diciassette e novantuno. Nono, Lombarda Grandi Opere, quindici novantadue, sedici e trentacinque.
+> 4위 아드리아티코 노르드 상설 컨소시엄 26.47, 27.19점. 5위 발레삽비아 24.63, 25.30점. 6위 그루포 피아누라 라보리 22.08, 22.68점. 7위 테크노스트라다 19.76, 20.30점. 8위 알피나 17.44, 17.91점. 9위 롬바르다 그란디 오페레 15.92, 16.35점.
+DARIO: Mi viene da dire una cosa di cucina, ma Graziani mi guarda, e allora la dico in giurista: è la classifica che avevamo disegnato sul tovagliolo di venerdì, a parte i nomi. Il primo posto è il primo posto del prezzo, e il prezzo, ricordiamolo, vale trenta punti su cento e non decide niente da solo.
+> 부엌 이야기를 하나 하고 싶은데 그라치아니 변호사님이 보고 계셔서 법률가 식으로 말할게요. 금요일 냅킨에 그린 순위 그대로예요, 이름만 빼고요. 1위는 가격에서의 1위이고, 가격은 100점 중 30점이며 혼자서는 아무것도 결정하지 않는다는 걸 기억해요.
+CAMILLA: Mi sono letta le note a piè di pagina, perché le note sono dove una stazione appaltante scrive le cose che non vuole mettere nel titolo. In fondo alla pagina tre c'è una riga in corsivo, piccola, che dice qualcosa di nuovo. Non c'era venerdì, e non c'era nell'avviso di calendario.
+> 각주를 읽었어요. 각주는 발주처가 제목에 쓰고 싶지 않은 것을 쓰는 곳이니까요. 3쪽 맨 아래에 기울임체로 작은 줄이 하나 있는데 새로운 말을 해요. 금요일에는 없었고 일정 공고에도 없었어요.
+MARIA: La leggo come scritta: «Il responsabile del procedimento, ai sensi dell'articolo ventisei del disciplinare, ha disposto in data primo giugno la verifica di congruità sull'offerta prima in graduatoria. La richiesta di giustificazioni è stata trasmessa al concorrente interessato. Il procedimento resta sospeso nei confronti di tale offerta fino alla conclusione della verifica.»
+> 쓰인 대로 읽을게요. «절차 책임자는 공고문 26조에 따라 6월 1일자로 순위 1위 오퍼에 대한 적정성 검증을 지시했다. 정당화 요청서는 해당 응찰자에게 송부되었다. 검증이 끝날 때까지 해당 오퍼에 대한 절차는 정지된다.»
+GRAZIANI: Trenta secondi di silenzio, come promesso, e poi la mia lettura. «Verifica di congruità» non è una sanzione, e non è nemmeno un'accusa: è lo strumento con cui la stazione appaltante chiede al concorrente di spiegare e di provare che il suo prezzo regge. È un atto dovuto quando l'offerta appare anormalmente bassa, e una scelta quando il responsabile vuole proteggere l'ente.
+> 약속대로 30초 침묵하고 제 해석입니다. «적정성 검증»은 제재도 아니고 고발도 아닙니다. 발주처가 응찰자에게 가격이 버티는지 설명하고 입증하라고 요구하는 수단이에요. 오퍼가 비정상적으로 낮아 보일 때는 의무적 행위이고, 책임자가 기관을 보호하려 할 때는 선택이에요.
+LUCA: E allora la mia domanda, che segno ma non dico: perché proprio il primo? Una verifica sul primo vuol dire che qualcuno, all'interno della stazione appaltante, ha guardato la distanza di ventinove ventuno dagli altri sei e ha deciso che quel prezzo doveva essere spiegato. Oppure vuol dire che il primo è l'unico che si può verificare senza toccare gli altri due.
+> 그러면 제 질문은 적어 두지만 말하지는 않아요. 왜 하필 1위일까요? 1위에 대한 검증은 발주처 안의 누군가가 나머지 여섯과 29.21의 거리를 보고 그 가격은 설명돼야 한다고 판단했다는 뜻일 수 있어요. 아니면 1위가 다른 둘을 건드리지 않고 검증할 수 있는 유일한 오퍼라는 뜻일 수도 있고요.
+MARIA: Aggiungo il dettaglio che conta: la nota non indica una soglia né un calcolo, indica soltanto «articolo ventisei». Il calcolo della soglia di anomalia, nei bandi con due componenti, è una procedura che si applica ai punteggi, e per capire come sia stata scelta la prima offerta dobbiamo leggere la formula del disciplinare, a pagina quaranta.
+> 중요한 세부 사항을 덧붙이면 각주에는 기준선도 계산도 없고 «26조»만 있어요. 두 요소가 있는 공고에서 이상 기준선 계산은 점수에 적용되는 절차이고, 첫 오퍼가 어떻게 선택됐는지 이해하려면 공고문 40쪽의 공식을 읽어야 해요.
+VITTORIA: Questo è il lavoro di mercoledì, e lo faremo con calma. Per ora fissiamo le tre righe di oggi. Primo: la graduatoria conferma la forma dei prezzi di venerdì. Secondo: la stazione appaltante ha attivato, da sola, un controllo sul primo. Terzo: nessuno di noi sa che cosa dirà il concorrente quando risponderà, e quella risposta sarà un documento che il fascicolo conoscerà prima di noi.
+> 그건 수요일의 일이고 차분히 할 거야. 지금은 오늘의 세 줄을 고정하자. 첫째, 순위표는 금요일 가격의 형태를 확인한다. 둘째, 발주처는 스스로 1위에 대한 검증을 발동했다. 셋째, 응찰자가 답할 때 뭐라고 할지 우리 중 누구도 모르고, 그 답은 서류철이 우리보다 먼저 알게 될 문서다.
+DARIO: Posso dire una cosa non tecnica? La parola «giustificazioni» mi fa pensare a un bambino con la bocca sporca di marmellata che dice «non sono stato io». Ma i bambini hanno una scusa, i prezzi hanno una tabella. E una tabella che dica il prezzo di ogni sacco di cemento per un miliardo e trecentoquarantacinque milioni vale più di tutta la marmellata del mondo.
+> 비기술적인 말을 해도 될까요? «정당화»라는 단어를 들으면 입에 잼을 묻힌 아이가 «제가 안 했어요»라고 말하는 게 떠올라요. 하지만 아이에게는 변명이 있고 가격에는 표가 있어요. 13억 4,501만 유로짜리 시멘트 포대 하나하나의 값을 말하는 표는 세상의 모든 잼보다 값져요.
+CAMILLA: E io, con la mia mente di restauratrice, aggiungo la domanda sulla carta: la richiesta è stata trasmessa a un concorrente, e prima o poi sapremo con che inchiostro e in quali tempi risponderà. Una giustificazione scritta in tre giorni, quando se ne hanno quindici, è una cosa che si riconosce guardandola.
+> 복원가의 머리로 종이에 대한 질문을 덧붙이면, 요청서는 한 응찰자에게 송부됐고 조만간 어떤 잉크로 얼마나 빨리 답하는지 알게 될 거예요. 15일이 주어졌는데 사흘 만에 쓴 정당화는 보기만 해도 알아봐요.
+LUCA: Una frase mia, e poi chiudo il quaderno: venerdì abbiamo letto i prezzi, e i prezzi hanno detto che tre offerenti si somigliano. Da oggi dobbiamo leggere quello che il prezzo non dice: che cosa c'è dentro un miliardo trecentoquarantacinque milioni, e chi ha il coraggio di firmare che ci sta dentro.
+> 제 한 문장만 하고 수첩을 닫을게요. 금요일에는 가격을 읽었고 가격은 세 응찰자가 서로 닮았다고 말했어요. 오늘부터는 가격이 말하지 않는 것을 읽어야 해요. 13억 4,501만 유로 안에 무엇이 있는지, 그리고 그 안에 있다고 서명할 용기가 누구에게 있는지요.
+VITTORIA: Appunta anche la mia, e la firmo con il mio nome: un prezzo che si deve giustificare è un prezzo che qualcuno ha deciso di non nascondere, oppure di non difendere. Mercoledì, alle nove, qui, con la tabella delle giustificazioni e un caffè per ciascuno, e Dario, per favore, nessun altro tiramisù: ne abbiamo ancora due fette in frigo.
+> 내 문장도 적어. 내 이름으로 서명할게. 정당화해야 하는 가격은 누군가가 숨기지 않기로 했거나 변호하지 않기로 한 가격이다. 수요일 9시에 여기서, 정당화 표와 각자 커피 한 잔으로. 그리고 다리오, 제발 티라미수는 더 안 돼. 냉장고에 아직 두 조각 있어.
+
+# EXPRESSIONS
+aprire le buste in ordine di protocollo | 접수 순서대로 봉투를 열다 | 전자 입찰 개찰 방식
+il ribasso percentuale unico | 단일 할인율 | 기준가에서 깎는 비율
+a base di gara | 입찰 기준가의 | prezzo a base di gara
+scarto / scarti | 차이, 편차 | 값 사이의 거리
+due prezzi così vicini | 이렇게 가까운 두 가격 | 가격 뭉침을 말할 때
+prezzi sparsi | 흩어진 가격들 | 독립적인 오퍼의 특징
+tradurre la percentuale in euro | 퍼센트를 유로로 옮기다 | 금액 감각 훈련
+la delega originale | 위임장 원본 | 개찰 때 대표가 제시하는 서류
+la dichiarazione di assenza di conflitto di interessi | 이해충돌 부존재 선언 | 위원회 구성 확인
+il segretario verbalizzante | 회의록 서기 | 개찰 위원회의 네 번째 자리
+inversione procedimentale | 절차 순서 변경(가격 먼저) | 공고문 38쪽 조항
+una spiegazione ordinaria | 일반적인 설명 | 의심을 낮추는 열
+non prova nulla | 아무것도 입증하지 않는다 | 판단 유보
+è compatibile con | …와 양립한다 | 법률가의 신중한 어투
+la verifica di congruità | 적정성 검증 | 가격이 버티는지 입증 요구
+la richiesta di giustificazioni | 정당화 자료 요청 | 낮은 가격 제시자에게 보내는 요청
+innamorarsi di una coincidenza | 우연과 사랑에 빠지다 | 분석가의 함정
+cercare l'errore comune, non la frase bella | 예쁜 문장이 아니라 공통의 오류를 찾다 | 알도의 조언

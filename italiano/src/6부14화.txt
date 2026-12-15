@@ -1,0 +1,348 @@
+# META
+part: 6
+ep: 14
+title_it: Il ricorso
+title_ko: 이의신청
+subtitle: 7월 6일 월요일 로마 — 탈락 업체의 소송이 법원 기록에 쏟아 낸 서류, 판결문·감정인 요약·증거물 읽기, 마감일 계산, 공개되는 것과 비공개로 남는 것, 카레라 검사에게 올릴 서면 메모, 그리고 법원이 SAAM에 내린 «내부 법률 메모를 금요일까지 제출하라»는 명령
+level: A2 일상 + B1 서사 + B2 전문(행정소송 기록)
+setting: 7월 6일(월) 12:30 테스타초 트라토리아 → 14:00 로마 팔라초 → 18:30 아페리티보 → 19:30 알도와 통화 → 21:00 팔라초 → 22:15 오르시니 통화
+technique: 소송 기록 활용 — 탈락 업체가 낸 소송은 비밀 서류를 법원 기록 안으로 끌어들인다. ① 소장·증거물(allegati)·결정문을 날짜와 쪽수로 읽기, ② 법원이 선임한 감정인(CTU)의 요약은 당사자의 주장보다 중립적이라는 점 활용, ③ 기한 계산(누가 언제까지 무엇을 내는가), ④ 공개되는 것과 보호받는 것을 구분하고 공식 경로로만 요청하기, ⑤ 카레라에게 올릴 서면 메모는 «사실·출처·한계·요청 하나».
+note: 응찰에서 떨어진 RTI «Appennino Grandi Opere»가 임시 낙찰에 불복해 행정법원에 소송을 내면서, 단가표 분석과 «조정 서비스» 감정 의견이 법원 기록에 올라옵니다. 소송 기록 활용은 공개된 소장·결정문·감정인 요약을 읽고 마감과 한계를 계산하며, 비공개 부분은 공식 경로로만 요청하는 기술입니다. 모든 인물·정당·언론·기관·기업·법원·사건은 허구이며 실제와 무관하고, 특정 정당이나 후보를 지지하거나 반대하지 않습니다. 표현 초점: 소송 용어(depositare agli atti, ordinanza, consulente tecnico d'ufficio, istanza di riservatezza)와 마감을 말하는 표현(entro venerdì, a pena di decadenza).
+next: 6부 15화(마지막): 7월 10일 금요일. 법원 명령의 마감 날, 오르시니의 메모는 법원 기록으로 들어갈까요. 그리고 건축가 칸타리니의 신원 뒤에 숨은 «대통령의 건축가»라는 말을 가설로 검증하는 마지막 장면이 이어집니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 소송 기록을 읽고 카레라에게 올릴 메모의 틀을 잡는 사람
+DARIO | 다리오 피오레 — 분석관, 단가표를 요리 가격표에 빗대어 읽는 사람
+MARIA | 마리아 보르그 — 분석가, 날짜와 쪽수를 맞춰 시간선을 만드는 사람
+CAMILLA | 카밀라 데 안젤리스 — 감정사, 문서의 물질적 형식과 감정 의견의 방법을 읽는 사람
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 행정소송과 비공개 보호 절차를 설명하는 사람
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 식탁과 저녁 사무실에서 결정을 내리는 사람
+CARRERA | 우고 카레라 — 로마 검찰 부검사장, 공식 경로와 증인 보호를 책임지는 사람
+ORSINI | 발렌티나 오르시니 박사 — SAAM 법무 과장, 내부 법률 메모의 작성자
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터, 전화로 극장식 조언을 하는 사람
+GINO | 지노 — 테스타초 트라토리아 주인(이번 화에만 등장)
+NICOLA | 니콜라 비앙키 — 트라스테베레 바 바텐더(이번 화에만 등장)
+
+# SCENE 1 — IL PRANZO DEL LUNEDÌ A TESTACCIO [일상]
+GINO: Buongiorno, signori, il lunedì a mezzogiorno la cucina fa quello che vuole, e oggi vuole fare la gricia, le polpette al sugo e la trippa alla romana, che però finisce presto perché la prenotano gli stessi sei vecchietti da trent'anni. Vi porto il pane subito, così Dario smette di guardare la lavagna come se fosse un tribunale.
+> 안녕하세요, 손님들. 월요일 낮에는 주방이 제멋대로인데 오늘은 그리차와 토마토소스 미트볼, 로마식 곱창을 하고 싶어 해요. 곱창은 삼십 년째 같은 노인 여섯 분이 예약해서 금방 끝나요. 다리오가 칠판을 재판정처럼 보지 않도록 빵부터 가져올게요.
+DARIO: Gino, la lavagna per me è un fascicolo: leggo i prezzi, confronto gli ingredienti e capisco subito chi sta tentando di vendermi una spalla di maiale al prezzo di un controfiletto. Oggi la gricia costa quanto la settimana scorsa, e questo, in un posto serio, è già una prova di buona fede.
+> 지노, 저에게 칠판은 서류철이에요. 가격을 읽고 재료를 비교하면 누가 돼지 어깨살을 안심 값에 팔려는지 금방 알아요. 오늘 그리차는 지난주와 같은 값인데, 진지한 가게에서는 그것만으로도 선의의 증거예요.
+LUCA: Prendo la gricia e un bicchiere di rosso della casa, ma niente telefono sul tavolo, e questo vale anche per te, Dario. Ieri sera Graziani mi ha scritto soltanto tre parole, «ricorso depositato, lunedì», e mi sono ritrovato a rileggerle come un innamorato con un biglietto.
+> 저는 그리차와 하우스 레드 한 잔이요. 그런데 식탁에 전화는 안 돼요, 다리오 너도 마찬가지고. 어제 저녁 그라치아니가 세 마디만 보냈어요. «소송 접수, 월요일». 그걸 연애편지처럼 몇 번이나 다시 읽었네요.
+DARIO: Io l'ho letto sei volte e ogni volta mi sembrava più bello, perché finalmente qualcuno fuori da noi apre un fascicolo e ci mette dentro le carte vere. Il consorzio che ha perso, l'«Appennino Grandi Opere», ha fatto ricorso contro l'aggiudicazione provvisoria a RTI Sole Basso, e un ricorso è una macchina che costringe tutti a scrivere e a depositare.
+> 저는 여섯 번 읽었는데 읽을 때마다 더 좋아 보였어요. 마침내 우리 바깥의 누군가가 서류철을 열고 진짜 서류를 넣거든요. 떨어진 컨소시엄 «아펜니노 그란디 오페레»가 RTI 솔레 바쏘에 대한 임시 낙찰에 소송을 냈어요. 소송은 모두를 쓰고 제출하게 만드는 기계예요.
+GRAZIANI: Vi ho sentito dalla porta, e vi correggo con affetto: un ricorso non è un regalo, è una battaglia fra privati che usa carte pubbliche per scopi privati. Noi non facciamo il tifo per chi ha perso, e quando leggiamo dobbiamo ricordare che ogni pagina è scritta da un avvocato pagato per convincere.
+> 문밖에서 다 들었어요. 애정을 담아 바로잡을게요. 소송은 선물이 아니라 사인 사이의 싸움이고 공적 서류를 사적 목적에 쓰는 거예요. 우리는 진 쪽을 응원하지 않아요. 읽을 때는 모든 쪽이 설득하려고 돈 받은 변호사가 쓴 거라는 걸 기억해야 하고요.
+GINO: Avvocato, per lei la trippa, che il lunedì non si nega a chi lavora con le leggi. E per la signorina Camilla che arriva, due polpette senza mollica di pane in più, perché so che lei i dettagli li nota.
+> 변호사님께는 곱창을 드릴게요. 월요일에 법을 다루는 분께 곱창을 거절하지는 않아요. 그리고 지금 오시는 카밀라 아가씨께는 빵가루를 줄인 미트볼 두 개를 더 드릴게요. 세부를 눈여겨보시는 분인 걸 아니까요.
+CAMILLA: Gino, io i dettagli li noto anche quando preferirei non notarli: nel ragù di oggi c'è una foglia di alloro in più, e io, come per una firma sbagliata, non faccio finta di niente. Scusate il ritardo, ma la metropolitana si è fermata per venti minuti e ho letto il ricorso sul telefono fra due sconosciuti, che fa un effetto strano.
+> 지노, 저는 눈감고 싶을 때도 세부를 알아봐요. 오늘 라구에는 월계수 잎이 하나 더 들었어요. 틀린 서명을 모른 척 못 하듯이요. 늦어서 미안해요. 지하철이 20분 멈춰서 낯선 두 사람 사이에서 전화로 소장을 읽었는데, 느낌이 묘했어요.
+LUCA: Hai letto il ricorso intero? Perché Graziani ha detto che sono ottanta pagine più gli allegati, e io, che non sono avvocato, trovo già coraggioso aprire il file senza avere prima mangiato qualcosa.
+> 소장 전체를 읽었어? 그라치아니 말로는 80쪽에 부속서류까지 있다던데, 변호사가 아닌 나로서는 먹기 전에 파일을 여는 것부터가 용감한 일이에요.
+CAMILLA: Ho letto la parte che mi interessa, cioè gli allegati, perché in un ricorso la verità non sta nel tono ma negli allegati: la perizia, il listino, il verbale. Un avvocato può scrivere «manifestamente illogico» venti volte, ma un allegato o c'è o non c'è, e se c'è ha una data, un timbro e una firma.
+> 제게 필요한 부분만 읽었어요. 부속서류요. 소송에서 진실은 어조가 아니라 부속서류에 있거든요. 감정서, 가격표, 조서요. 변호사는 «명백히 비논리적»이라고 스무 번 쓸 수 있지만 부속서류는 있거나 없거나이고, 있다면 날짜와 도장과 서명이 있어요.
+DARIO: E la cosa bellissima è che gli allegati diventano pubblici in un certo senso: una volta nel fascicolo, li possono leggere le parti, il giudice, il perito, e in alcuni casi anche noi, per le vie regolari. Il vostro piatto, intanto, sta arrivando, e io propongo una regola nuova: nessuna parola in latino finché la gricia non è finita.
+> 그리고 정말 멋진 건 부속서류가 어떤 의미에서 공개된다는 거예요. 기록에 들어가면 당사자와 판사와 감정인이 읽을 수 있고, 어떤 경우에는 정해진 경로로 우리도 읽을 수 있어요. 마침 접시가 오네요. 새 규칙을 제안합니다. 그리차가 끝날 때까지 라틴어 금지.
+GRAZIANI: Accordato, ma avverto che «ricorso» è parola italianissima e che il primo termine che conta, trenta giorni dalla comunicazione dell'aggiudicazione, è già passato. Lunedì scorso il ricorrente ha notificato, oggi ha depositato, e noi ci siamo svegliati con un fascicolo che in teoria non ci appartiene.
+> 합의합니다. 다만 «소송»은 아주 이탈리아어고, 의미 있는 첫 기한, 즉 낙찰 통지 후 30일은 이미 지났어요. 지난 월요일 원고가 송달했고 오늘 제출했으니, 이론상 우리 것이 아닌 서류철과 함께 아침을 맞은 거예요.
+DARIO: Mi hai fatto ridere con i sei vecchietti, Gino, perché io da trent'anni di trippa so solo quello che mi ha raccontato mia nonna. Portaci anche una mezza di acqua naturale, che il vino lo teniamo per stasera, se la serata ce lo permette.
+> 여섯 노인 얘기에 웃었어요, 지노. 저는 곱창에 대해 할머니가 해 주신 말밖에 몰라요. 생수 반 병도 가져다주세요. 와인은 오늘 저녁이 허락하면 그때로 미뤄요.
+GINO: Acqua in arrivo, e ricordatevi che dopo le tre la cucina chiude, perché mia moglie dice che anche i cuochi hanno diritto a una sedia. Se vi serve il conto separato, ditelo adesso, non quando siete già in piedi con la giacca.
+> 물 가져갑니다. 그리고 3시 이후엔 주방이 닫는다는 걸 기억하세요. 제 아내가 요리사도 앉을 권리가 있다고 하거든요. 계산을 따로 하시려면 일어나서 재킷을 입기 전이 아니라 지금 말씀하세요.
+LUCA: Conto unico, Gino, e lo pago io, perché oggi mi hanno promesso che il ricorso non si legge a stomaco vuoto. Graziani, finisci la trippa e poi spiegaci i termini, che io i giorni li conto sempre in difetto.
+> 계산은 하나로, 제가 낼게요, 지노. 오늘 소송은 빈속으로 읽지 않는다고 약속받았으니까요. 그라치아니, 곱창 드시고 기한을 설명해 주세요. 저는 날짜를 늘 모자라게 세요.
+
+# SCENE 2 — IL RICORSO, COME SI LEGGE
+GRAZIANI: Riassumo in due minuti per chi ha la bocca piena. L'«Appennino Grandi Opere», una associazione temporanea di imprese che ha finito seconda, chiede al tribunale amministrativo di annullare l'aggiudicazione provvisoria a RTI Sole Basso, e sostiene tre cose: che l'offerta vincente è anomala, che la capogruppo ha un requisito dubbio, e che i servizi di coordinamento sono stati preparati su misura.
+> 입에 음식이 가득한 분들을 위해 2분 요약입니다. 2위로 끝난 임시 기업 연합 «아펜니노 그란디 오페레»가 행정법원에 RTI 솔레 바쏘에 대한 임시 낙찰의 취소를 구하고, 세 가지를 주장해요. 낙찰 응찰은 이상 저가이고, 대표사의 요건이 의심스럽고, 조정 서비스가 맞춤형으로 준비됐다는 거예요.
+LUCA: Prima domanda da profano: perché un'impresa che ha perso dovrebbe aiutarci? Un secondo classificato non è un santo, è uno che ha pagato dei consulenti per non arrivare secondo, e adesso vuole ripagarli con una sentenza.
+> 비전문가로서 첫 질문. 진 기업이 왜 우리를 돕죠? 2위는 성인이 아니에요. 2위를 면하려고 컨설턴트에게 돈을 줬고 이제 판결로 그 비용을 되찾고 싶은 사람이죠.
+GRAZIANI: Giusta cautela, e infatti non ci aiuta: aiuta se stesso. Ma per dimostrare di avere ragione deve mettere agli atti le prove, e le prove, nel processo amministrativo, vanno nel fascicolo con un numero di allegato, una data e un indice. Questo è il meccanismo che ci interessa: l'interesse privato porta documenti nel luogo più controllato e più verificabile che esista.
+> 옳은 신중함이에요. 사실 우리를 돕는 게 아니라 자기를 돕는 거죠. 하지만 옳다는 걸 증명하려면 증거를 기록에 넣어야 하고, 행정소송에서 증거는 부속서류 번호와 날짜와 목차를 달고 서류철에 들어가요. 이게 우리의 관심사예요. 사적 이익이 가장 통제되고 검증 가능한 곳으로 문서를 끌어옵니다.
+MARIA: Quindi per noi ogni allegato è come una cassetta di sicurezza che qualcun altro ha aperto per noi: non fidiamoci del contenuto, ma notiamo che esiste, che porta un protocollo e che è stato depositato in una data precisa. Una data precisa è già un ancoraggio per la nostra linea temporale.
+> 그러니까 우리에게 부속서류 하나하나는 다른 사람이 우리 대신 열어 준 금고예요. 내용을 믿지 말고 존재한다는 것, 등록번호가 있고 정확한 날짜에 제출됐다는 것을 보자는 거죠. 정확한 날짜는 이미 우리 시간선의 닻이에요.
+GRAZIANI: Esatto, e vi do il primo avvertimento tecnico: gli atti del processo amministrativo non sono segreti per le parti, ma neanche sono un sito aperto a chiunque. Il dispositivo e la sentenza si pubblicano, le memorie e gli allegati li vedono le parti e il collegio, e il terzo che vuole leggere deve chiedere con motivazione. Noi non siamo parte: chiederemo.
+> 맞아요. 첫 기술 경고입니다. 행정소송 기록은 당사자에게는 비밀이 아니지만 누구에게나 열린 사이트도 아니에요. 주문과 판결은 공개되고, 준비서면과 부속서류는 당사자와 재판부가 보며, 읽고 싶은 제3자는 이유를 대고 신청해야 해요. 우리는 당사자가 아니니 신청할 겁니다.
+DARIO: Posso dire che tutto questo mi sembra un menù a tre prezzi? C'è la parte che sta in vetrina, cioè i provvedimenti pubblicati, la parte che si serve solo ai clienti seduti, cioè le parti, e la parte che sta in cucina, cioè i documenti che il giudice ritiene riservati.
+> 이게 가격이 셋인 메뉴 같다고 말해도 될까요? 진열창에 있는 부분, 즉 공개된 결정문. 앉은 손님에게만 나가는 부분, 즉 당사자. 그리고 주방에 있는 부분, 즉 판사가 비공개라고 보는 문서요.
+GRAZIANI: Dario, non so come ci riesci, ma il paragone regge. Aggiungo una quarta voce, il retro del locale: nel fascicolo ci sono dati personali e segreti commerciali, e le parti possono chiedere di oscurarli con un'istanza di riservatezza. Il giudice decide, di solito con un'ordinanza, e può oscurare nomi, cifre, perfino interi paragrafi.
+> 다리오, 어떻게 하는지 모르겠지만 비유가 맞아요. 네 번째 항목, 가게 뒷방을 덧붙일게요. 기록에는 개인정보와 영업비밀이 있고, 당사자는 비공개 신청으로 가려 달라고 요청할 수 있어요. 판사가 보통 결정문으로 판단하고 이름, 금액, 심지어 문단 전체도 가릴 수 있어요.
+LUCA: E noi come partiamo? Vittoria vuole prima di tutto sapere cosa è sicuro e cosa è solo plausibile, e io non voglio portarle un fascicolo letto a metà e un'opinione fatta a tre quarti.
+> 그럼 우리는 어디서 시작하죠? 비토리아는 무엇이 확실하고 무엇이 그럴듯할 뿐인지 먼저 알고 싶어 해요. 저는 반만 읽은 서류철과 3/4쯤 굳어진 의견을 들고 가고 싶지 않아요.
+GRAZIANI: Partiamo da tre oggetti: l'atto introduttivo, cioè il ricorso; l'elenco degli allegati, che è l'indice di tutto; e la camera di consiglio, cioè l'udienza cautelare che il presidente fissa in pochi giorni. Il ricorso ci dice cosa sostengono, l'indice ci dice cosa provano, l'udienza ci dice cosa il giudice prende sul serio.
+> 세 가지 대상에서 시작해요. 소의 시작 서면인 소장, 모든 것의 목차인 부속서류 목록, 그리고 재판장이 며칠 안에 정하는 가처분 심리, 즉 합의 심리예요. 소장은 무엇을 주장하는지, 목록은 무엇을 입증하려는지, 심리는 판사가 무엇을 진지하게 받는지를 알려 줍니다.
+CAMILLA: E io guardo come sono fatti gli allegati, che per me è metà del mestiere: un listino stampato su carta intestata non è come un foglio Excel convertito in PDF, e una perizia firmata con firma digitale, con data e con la dicitura «giurata», pesa più di una relazione senza firma.
+> 저는 부속서류가 어떻게 만들어졌는지 봐요. 그게 제 일의 절반이에요. 이름 박힌 용지에 인쇄한 가격표와 엑셀을 PDF로 바꾼 종이는 달라요. 디지털 서명과 날짜와 «선서» 문구가 있는 감정서는 서명 없는 보고서보다 무겁죠.
+MARIA: Allora io preparo una griglia con quattro colonne: numero allegato, data, chi lo firma, cosa afferma. Così, quando Carrera ci chiederà «da dove viene questa cosa», non risponderemo «dall'avvocato», ma «dall'allegato sette, pagina quattro, depositato il sei luglio».
+> 그럼 저는 네 칸 표를 만들게요. 부속서류 번호, 날짜, 서명자, 주장 내용. 카레라가 «이게 어디서 나온 거죠?»라고 물으면 «변호사에게서요»가 아니라 «부속서류 7번, 4쪽, 7월 6일 제출분에서요»라고 답할 수 있게요.
+GRAZIANI: Brava. E ricordate che il termine di cinque giorni per le memorie e quello per la replica corrono per le parti, non per noi: quello che per noi è urgente è un'altra data, che troverete a pagina nove, e che mi ha fatto pulire gli occhiali due volte.
+> 잘했어요. 그리고 준비서면 5일과 반박서면 기한은 당사자 몫이지 우리 몫이 아니에요. 우리에게 급한 건 다른 날짜인데, 9쪽에서 찾을 거예요. 그 날짜를 보고 저는 안경을 두 번 닦았어요.
+DARIO: Domanda da cuoco che non sa il diritto: se il ricorrente ha ragione, che cosa succede alla gara? Si butta tutto come una torta caduta, o si taglia la parte rovinata e si serve il resto?
+> 법을 모르는 요리사의 질문입니다. 원고가 옳다면 입찰은 어떻게 되죠? 떨어진 케이크처럼 전부 버리나요, 아니면 망가진 부분만 잘라 내고 나머지를 내나요?
+GRAZIANI: Dipende dal giudice: può annullare l'aggiudicazione, può sospenderla in via cautelare, o può respingere tutto. Ma la domanda che ci riguarda non è che cosa decida, è che cosa vedremo prima che decida, perché le carte arrivano molto prima della sentenza.
+> 판사에 달렸어요. 낙찰을 취소할 수도, 가처분으로 정지할 수도, 전부 기각할 수도 있어요. 하지만 우리에게 중요한 질문은 무엇을 결정하느냐가 아니라 결정 전에 무엇을 보게 되느냐예요. 서류는 판결보다 훨씬 먼저 오니까요.
+CAMILLA: E posso chiedere una cosa sul tempo? Nel mio lavoro un documento invecchia in modo leggibile, nell'inchiostro e nella carta. In un tribunale, invece, l'età si legge nelle date: quanti giorni passano fra un atto e il successivo, e chi corre per primo.
+> 시간에 대해 하나 물어도 될까요? 제 일에서 문서는 잉크와 종이에 읽히는 방식으로 늙어요. 법원에서는 나이가 날짜에 읽혀요. 한 서면과 다음 서면 사이에 며칠이 지나는지, 누가 먼저 뛰는지요.
+GRAZIANI: Ottima osservazione, e coincide con la mia regola: nei processi amministrativi i termini sono brevi proprio perché la gara non può aspettare. Un termine non rispettato, a pena di decadenza, cancella un diritto, e i bravi avvocati sono quelli che sanno contare prima di quelli che sanno scrivere.
+> 훌륭한 관찰이고 제 규칙과 일치해요. 행정소송은 입찰이 기다릴 수 없어서 기한이 짧아요. 실권을 조건으로 한 기한을 어기면 권리가 사라지고, 좋은 변호사는 쓰는 법보다 세는 법을 먼저 아는 사람이에요.
+LUCA: Allora una cosa alla volta: leggiamo il ricorso e l'indice, segniamo le date e rinviamo i giudizi. Se un'informazione non ha un numero di pagina, per stasera non esiste.
+> 그럼 하나씩 해요. 소장과 목록을 읽고 날짜를 표시하고 판단은 미뤄요. 쪽수가 없는 정보는 오늘 밤에는 존재하지 않는 거예요.
+VITTORIA: Mi piace il metodo, ma ricordatevi che a un certo punto qualcuno dovrà anche dormire. Vi aspetto al Palazzo alle nove, e il primo che arriva con una brioche in mano avrà un voto in più nella mia memoria.
+> 방법이 마음에 들어요. 하지만 언젠가는 누군가 자야 한다는 것도 기억해요. 9시에 팔라초에서 기다릴게요. 브리오슈를 들고 먼저 오는 사람에게는 제 기억에서 점수를 더 줄게요.
+
+# SCENE 3 — GLI ALLEGATI: IL LISTINO E LA PERIZIA
+DARIO: Eccomi nel mio habitat naturale, il listino prezzi. L'allegato sette è l'analisi dei prezzi unitari dell'offerta vincente, ricostruita dal ricorrente con i prezzi di mercato, e in sostanza dice che i servizi di coordinamento sono pagati meno della metà di quello che si paga per lo stesso lavoro in altri cantieri.
+> 이제 제 서식지, 가격표예요. 부속서류 7번은 원고가 시장 가격으로 재구성한 낙찰 응찰의 단가 분석이에요. 요약하면 조정 서비스는 다른 현장에서 같은 일에 주는 금액의 절반도 안 되게 책정됐다는 거예요.
+LUCA: Prima di indignarci, dobbiamo capire una cosa semplice: perché il coordinamento dovrebbe costare poco? Può essere un'offerta anomala, ma può anche essere che il lavoro sia già pagato altrove, dentro un'altra voce del computo, e allora la cifra bassa nasconde un costo spostato.
+> 분개하기 전에 단순한 것부터 이해해야 해요. 조정 업무가 왜 싸야 하죠? 이상 저가일 수도 있지만 같은 일이 다른 항목, 공사 내역서의 다른 줄에서 이미 지불됐을 수도 있고, 그러면 낮은 금액은 옮겨진 비용을 숨기는 거예요.
+DARIO: Esatto, e io qui noto un dettaglio da cuoco: il ricorrente mette in colonna tre voci, «coordinamento della sicurezza», «coordinamento interfacce» e «supporto alla direzione», e fa vedere che le ultime due, nel progetto Sole Basso, sono state riunite in un unico prezzo a corpo, senza quantità, senza ore, senza tariffa.
+> 맞아요. 그리고 요리사의 눈에 띄는 디테일이 하나 있어요. 원고는 «안전 조정», «접점 조정», «감독 지원» 세 항목을 세로로 놓고, 뒤의 둘이 솔레 바쏘 설계에서는 수량도 시간도 단가도 없이 하나의 일괄 가격으로 합쳐졌음을 보여 줘요.
+CAMILLA: Questo lo riconosco dalla carta: la tabella ha la stessa impostazione di quelle che ho visto nelle perizie di arte, dove il valore è un blocco unico e il percorso per arrivarci è sparito. Una cifra senza metodo non è una bugia, ma è una cifra che non si può controllare, e un'opera senza storia ci insegna la stessa cosa.
+> 이건 종이에서 알아보겠네요. 표의 구성이 제가 미술 감정서에서 본 것과 같아요. 가치는 한 덩어리고 거기 이르는 경로가 사라졌어요. 방법 없는 금액은 거짓말은 아니지만 검증할 수 없는 금액이고, 이력 없는 작품도 같은 걸 가르쳐 줘요.
+MARIA: Passo all'allegato dodici, che è il pezzo forte del ricorrente: un parere tecnico a firma di un professore di ingegneria, depositato come «perizia di parte», che sostiene che i servizi di coordinamento, come descritti all'articolo 12.3 dell'avviso, restringono la concorrenza a pochissimi soggetti. Pagina sei: «soggetti che abbiano storicamente prestato servizi di coordinamento» corrisponde, in pratica, a un solo studio.
+> 이제 부속서류 12번, 원고의 핵심이에요. 공대 교수 서명의 기술 의견서로 «당사자 감정서»로 제출됐고, 공고문 12.3조에 쓰인 조정 서비스가 소수의 주체로 경쟁을 제한한다고 주장해요. 6쪽: «역사적으로 조정 서비스를 제공한 주체»는 사실상 한 스튜디오에만 해당한다고요.
+LUCA: Uno studio solo, che noi conosciamo bene dalla prima puntata della stagione: quello dell'architetto Cantarini, a Roma e a Lugano. Ma attenzione: il perito di parte non lo nomina, lo chiama «il progettista storico della tratta», e lo fa perché nominare non conviene a chi vuole vincere subito.
+> 한 스튜디오 말이죠. 이번 시즌 첫 화부터 아는 건축가 칸타리니의 스튜디오, 로마와 루가노요. 하지만 조심해요. 당사자 감정인은 이름을 대지 않고 «구간의 역사적 설계자»라고 부르는데, 빨리 이기려는 쪽에는 이름을 대는 게 득이 안 되기 때문이에요.
+CAMILLA: Una perizia di parte è una perizia pagata da chi la deposita. Questo non la rende falsa, ma la rende orientata, e quando leggo che il professore «ritiene», «osserva» e «non può non rilevare», mi accorgo che le forme verbali sono già una conclusione. Il mio metodo è semplice: cerco i verbi di fatto e metto una crocetta accanto ai verbi di opinione.
+> 당사자 감정서는 제출하는 쪽이 돈을 낸 감정서예요. 그렇다고 거짓은 아니지만 방향이 있어요. 교수가 «본다», «관찰한다», «지적하지 않을 수 없다»라고 쓸 때, 동사 형태가 이미 결론이에요. 제 방법은 간단해요. 사실 동사를 찾고 의견 동사 옆에는 가위표를 쳐요.
+DARIO: E io metto una crocetta accanto ai prezzi senza fonte. Nell'allegato sette la voce «interfaccia opere civili/impianti» è calcolata con un coefficiente di cui non si dice da dove viene, e questo mi ricorda una torta di Marta senza la ricetta: buona, ma non la posso rifare.
+> 저는 출처 없는 가격 옆에 가위표를 쳐요. 7번의 «토목/설비 접점» 항목은 어디서 왔는지 말하지 않은 계수로 계산됐어요. 레시피 없는 마르타의 케이크 같아요. 맛있지만 제가 다시 만들 수 없어요.
+LUCA: Segnatelo e tenetelo in giallo, quindi. Al momento ciò che risulta provato è questo: il ricorso esiste, gli allegati sette e dodici sono depositati, e le cifre del ricorrente coincidono in parte con i numeri che noi avevamo letto nella documentazione pubblica del bando. Il resto è la tesi di una parte.
+> 그러면 노랑으로 표시해 두죠. 지금 증명된 것은 이거예요. 소송이 존재하고 부속서류 7번과 12번이 제출됐으며 원고의 수치가 우리가 공고문 공개 자료에서 읽은 숫자와 일부 일치한다는 것. 나머지는 한 당사자의 주장입니다.
+MARIA: Allora aggiungo la colonna del colore e anche una piccola nota: «allegato sette, tabella tre, non riproducibile senza coefficiente». Mi piace segnare quello che non si può rifare, perché è lì che di solito il documento nasconde la fretta.
+> 그럼 색상 칸과 작은 메모를 추가할게요. «부속서류 7, 표 3, 계수 없이는 재현 불가». 다시 만들 수 없는 것을 적어 두는 걸 좋아해요. 서류가 서두름을 숨기는 곳이 보통 거기니까요.
+LUCA: C'è altro in quell'allegato sette che a prima vista non quadra? Io leggo una tabella con tre colonne e dentro vedo ancora una cosa sola: un prezzo scelto prima, a cui si è poi adattato tutto il resto.
+> 7번에 첫눈에 안 맞는 게 더 있나요? 저는 세 칸 표를 읽는데 보이는 건 하나예요. 먼저 정한 가격 하나에 나머지를 모두 맞춘 흔적요.
+DARIO: C'è la data dell'estrazione dei prezzi di mercato, che è il tre giugno, cioè il giorno stesso in cui il ricorrente dice di aver ricevuto l'esito. Un consulente che prepara un'analisi in poche ore con quelle quantità non è lento, è già pronto, e questo dice qualcosa sul ricorrente, non sulla gara.
+> 시장 가격 추출일이 있어요. 6월 3일, 원고가 결과를 받았다고 주장하는 바로 그날이죠. 그 분량으로 몇 시간 만에 분석을 만드는 컨설턴트는 느린 게 아니라 이미 준비돼 있었다는 뜻이고, 그건 입찰이 아니라 원고에 대해 말하는 거예요.
+CAMILLA: Annoto allora, accanto alla tabella, che il ricorrente conosceva l'impostazione prima del giorno ufficiale. Non è un reato, è un indizio sulla sua preparazione, e lo scrivo con il lessico giusto: «risulta una elaborazione anteriore alla comunicazione», senza aggettivi.
+> 그럼 표 옆에 원고가 공식 날짜 전에 구성을 알았다고 적을게요. 범죄가 아니라 그의 준비에 대한 정황이고, 알맞은 어휘로 써요. «통지에 앞선 작성이 나타난다». 형용사는 없이요.
+MARIA: Dal lato mio, la perizia dell'allegato dodici porta una data di redazione di tre settimane prima dell'avviso di aggiudicazione. Se è vero, il professore scriveva sulla clausola mentre la gara era ancora in corso, e questo non rende falsa la sua tesi, ma la rende meno spontanea.
+> 제 쪽에서는 12번 감정서의 작성일이 낙찰 공고보다 3주 앞서 있어요. 사실이라면 교수는 입찰이 진행 중일 때 조항에 관해 쓰고 있었고, 그의 논지가 거짓이 되진 않지만 덜 자발적으로 만들어요.
+
+# SCENE 4 — LE DECISIONI PUBBLICHE E IL CONSULENTE D'UFFICIO
+GRAZIANI: Passiamo a ciò che è davvero pubblico. Nel portale della giustizia amministrativa si trovano tre cose senza chiedere permesso a nessuno: il numero di ruolo, l'oggetto, e i provvedimenti depositati, come i decreti, le ordinanze e le sentenze. Stamattina c'è già un decreto del presidente: fissa la camera di consiglio per mercoledì otto luglio.
+> 이제 정말 공개된 것으로 넘어가죠. 행정재판 포털에서는 누구의 허락도 없이 세 가지를 찾을 수 있어요. 사건 번호, 사건 명칭, 그리고 명령·결정·판결 같은 제출된 처분들이죠. 오늘 아침 재판장의 명령이 이미 올라와 있고 합의 심리를 7월 8일 수요일로 잡았어요.
+DARIO: Quindi mercoledì c'è un'udienza, e noi possiamo leggere prima come il giudice descrive la questione, non come la descrive l'avvocato. È una differenza di sapore: l'avvocato è il condimento, il giudice è la pasta.
+> 그러니까 수요일에 심리가 있고, 우리는 변호사가 아니라 판사가 문제를 어떻게 기술하는지 먼저 읽을 수 있어요. 맛이 달라요. 변호사는 양념이고 판사는 파스타예요.
+GRAZIANI: Bene, e c'è anche un precedente che vale la pena leggere: tre anni fa lo stesso tribunale ha deciso un caso su requisiti storici in un appalto di manutenzione, e ha scritto che il requisito di aver svolto in passato un servizio «può essere ammesso solo se proporzionato all'oggetto». Non è il nostro caso, ma il ragionamento ci dà un lessico pulito.
+> 좋아요. 읽을 만한 선례도 있어요. 3년 전 같은 법원이 유지보수 입찰의 역사적 요건 사건을 결정하면서, 과거에 서비스를 수행했다는 요건은 «대상에 비례할 때만 인정될 수 있다»고 썼어요. 우리 사건은 아니지만 그 논리는 깨끗한 어휘를 줍니다.
+LUCA: Come si legge una sentenza, in pratica? Io lo faccio da sempre ma a modo mio: vado alla fine, leggo il dispositivo, poi torno al punto in cui il giudice dice «ritenuto in fatto», e solo dopo guardo le motivazioni.
+> 실제로 판결문은 어떻게 읽죠? 저는 늘 제 방식으로 읽어요. 끝으로 가서 주문을 읽고, 판사가 «사실로 인정되는 바»라고 하는 곳으로 돌아오고, 그다음에야 이유를 봐요.
+GRAZIANI: È un buon metodo, e lo ordino così: primo, il dispositivo, cioè cosa si decide; secondo, il «fatto», cioè cosa il giudice considera acquisito; terzo, il «diritto», cioè perché decide così; quarto, le spese, perché dalle spese si capisce spesso quanto il giudice ha creduto alla causa. Chi ha perso paga, e di solito questo dice più di mille aggettivi.
+> 좋은 방법이에요. 제 순서는 이래요. 첫째 주문, 무엇을 결정했는가. 둘째 «사실», 판사가 확정된 것으로 보는 것. 셋째 «법리», 왜 그렇게 결정하는가. 넷째 비용이에요. 비용을 보면 판사가 소송을 얼마나 믿었는지 알 때가 많거든요. 진 쪽이 내고, 그게 보통 형용사 천 개보다 많은 걸 말해요.
+CAMILLA: E poi c'è il consulente tecnico d'ufficio, il CTU, che è una figura bellissima. Non lavora per nessuna delle due parti, lo nomina il giudice, e prima di cominciare giura di dire il vero. La sua relazione è l'unica perizia del processo che non sia comprata.
+> 그리고 법원 선임 감정인, CTU가 있어요. 정말 멋진 존재죠. 어느 당사자를 위해서도 일하지 않고 판사가 임명하며, 시작하기 전에 진실을 말하겠다고 선서해요. 그의 보고서는 소송에서 돈으로 산 것이 아닌 유일한 감정서예요.
+GRAZIANI: In questo caso il presidente ha già indicato un nome in via preliminare: il professor Gianfranco Bellucci, ingegnere, docente di infrastrutture e già commissario in altre gare. Non dovrebbe decidere nulla, ma deve rispondere a tre quesiti, e il primo è quello che ci riguarda: se l'avviso richieda a un concorrente di aver prestato servizi «di coordinamento» in un modo che di fatto riduce la concorrenza.
+> 이번 사건에서는 재판장이 예비적으로 이름을 지정했어요. 인프라 교수이자 다른 입찰의 위원을 지낸 엔지니어 잔프랑코 벨루치 교수예요. 그가 무언가를 결정하는 건 아니고 세 질문에 답해야 하는데, 첫 질문이 우리와 관련돼요. 공고가 경쟁업체에 «조정» 서비스를 사실상 경쟁을 줄이는 방식으로 요구했는가 하는 거예요.
+MARIA: Allora io, per il momento, voglio leggere il quesito, non la risposta. I quesiti sono la parte più onesta di una consulenza, perché mostrano cosa il giudice non sa. Se la domanda è «quanti operatori in Italia possiedono quel requisito», la risposta sarà un numero, e un numero è più facile da verificare di un aggettivo.
+> 저는 지금은 답이 아니라 질문을 읽고 싶어요. 질문은 감정에서 가장 정직한 부분이에요. 판사가 모르는 것을 보여 주니까요. 질문이 «이탈리아에서 몇 개 사업자가 그 요건을 갖고 있나»라면 답은 숫자일 테고, 숫자는 형용사보다 검증하기 쉬워요.
+DARIO: E abbiamo anche un'anteprima: il CTU ha depositato una breve sintesi preliminare per l'udienza, due pagine, in cui dice che «dalla documentazione pubblica risultano almeno quattro soggetti italiani e due esteri che potrebbero soddisfare il requisito, ma solo uno lo soddisfa senza ricorrere ad avvalimento». Una frase molto prudente e molto utile.
+> 그리고 예고편도 있어요. CTU가 심리를 위해 2쪽짜리 간략한 예비 요약을 제출했는데, «공개 자료상 요건을 충족할 수 있는 이탈리아 주체가 적어도 넷, 외국이 둘이지만 보증 차용 없이 충족하는 것은 하나뿐»이라고 해요. 아주 신중하고 아주 유용한 문장이에요.
+LUCA: Grazie, Dario. Segniamo bene il lessico: il CTU dice «potrebbero», non «possono», e dice «risultano», non «sono». Io non voglio caricare su due pagine più di quanto reggano, ma la parola «avvalimento» mi dice che il concorrente medio, per entrare, deve appoggiarsi proprio a quello studio.
+> 고마워요, 다리오. 어휘를 잘 표시해 두죠. CTU는 «할 수 있다»가 아니라 «할 수도 있다», «이다»가 아니라 «나타난다»라고 써요. 두 쪽에 지탱할 수 있는 것 이상을 얹고 싶지 않지만, «보증 차용»이라는 말은 평균적 응찰자가 들어가려면 바로 그 스튜디오에 기대야 한다는 뜻이에요.
+GRAZIANI: Prudenza giusta. Il CTU non cita l'architetto, e noi non lo citeremo come se lo avesse fatto. Al nostro livello di prova, questa è una conferma neutrale che l'ostacolo di accesso esiste, non una prova di chi ne ha tratto beneficio.
+> 맞는 신중함이에요. CTU는 건축가를 언급하지 않았고 우리도 그가 언급한 것처럼 인용하지 않을 거예요. 우리 증거 단계에서 이건 접근 장벽이 존재한다는 중립적 확인이지, 누가 이득을 봤는지의 증거가 아니에요.
+MARIA: Mi segno anche che il CTU ha dieci giorni per la relazione definitiva, e che le parti possono nominare un loro consulente per assisterlo, il cosiddetto CTP. Il CTU ascolta tutti, e la sua relazione può essere contestata punto per punto, il che la rende più solida di molti pareri.
+> CTU가 최종 보고서에 10일을 갖고, 당사자가 그를 보조할 자기 쪽 감정인, 소위 CTP를 임명할 수 있다는 것도 적어 둘게요. CTU는 모두의 말을 듣고 보고서는 항목마다 이의를 제기할 수 있어서 많은 의견서보다 단단해요.
+DARIO: E il bello, secondo me, è che il CTU scrive con frasi corte. Nessun «ritiene», nessun «non può non rilevare»: «risulta», «è indicato», «non è documentato». Sono i verbi dei buoni cuochi, che dicono «cotto» o «crudo» e non «a mio avviso già quasi cotto».
+> 제가 보기에 멋진 건 CTU가 짧은 문장으로 쓴다는 거예요. «본다»도 «지적하지 않을 수 없다»도 없이 «나타난다», «지시되어 있다», «문서화되지 않았다». 좋은 요리사의 동사예요. «익음»이나 «생것»이라고 하지 «제 생각엔 거의 익은 듯»이라고 하지 않아요.
+LUCA: Prendo nota del tuo paragone, che però vale. Il nostro uso è semplice: leggiamo la sintesi come una fotografia neutra dello stato dei fatti, la mettiamo accanto agli allegati del ricorrente e vediamo dove coincidono. Dove coincidono due fonti indipendenti, cresce il grado di prova.
+> 네 비유는 적어 두죠. 그래도 맞는 말이에요. 우리의 쓰임은 단순해요. 요약을 사실 상태의 중립적 사진처럼 읽고, 원고의 부속서류 옆에 놓아 어디서 일치하는지 봐요. 독립된 두 출처가 일치하는 곳에서 증거 단계가 올라가요.
+CAMILLA: Una cosa, però, la voglio dire: un consulente d'ufficio è un essere umano, ha una carriera, un'università e dei colleghi. Se la sua sintesi coincide con la nostra intuizione, dobbiamo diffidare un po' di più, non di meno, perché un regalo non richiesto non è mai gratis.
+> 하지만 이건 말하고 싶어요. 법원 선임 감정인도 사람이고 경력과 대학과 동료가 있어요. 그의 요약이 우리 직감과 일치하면 덜이 아니라 조금 더 의심해야 해요. 원치 않은 선물은 공짜가 아니니까요.
+LUCA: Giusto, quindi lo segniamo come conferma, non come prova di un disegno. Un giudice incaricato dal tribunale ha scritto che esiste un ostacolo, e noi aggiungiamo soltanto che coincide con il nostro lavoro, senza dare al fatto un nome che non ha.
+> 맞아요. 그러니 구상의 증거가 아니라 확인으로 표시해요. 법원이 맡긴 감정인이 장벽이 있다고 썼고, 우리는 그것이 우리 작업과 일치한다고만 덧붙일 뿐, 그 사실에 갖지 않은 이름을 붙이지 않아요.
+
+# SCENE 5 — L'APERITIVO DOPO LE CARTE [일상]
+CAMILLA: Dopo quattro ore di allegati ho bisogno di qualcosa che abbia un colore a caso: uno spritz arancione, un olivetta verde, un bicchiere pieno di ghiaccio. Dario, dimmi che hai scelto un posto con le patatine fatte in casa e non con quelle del sacchetto da supermercato.
+> 네 시간 부속서류를 보고 나니 아무 색이나 있는 것이 필요해요. 주황 스프리츠, 초록 올리브, 얼음 가득한 잔. 다리오, 슈퍼 봉지 과자가 아니라 집에서 만든 감자칩을 파는 곳을 골랐다고 말해 줘요.
+DARIO: Ho scelto un bar in Trastevere dove le patatine le friggono al momento e il barista si chiama Nicola, che di cognome fa Bianchi ma di fatto è un filosofo. Prima di sederci, un regolamento minimo: durante l'aperitivo non si parla di allegati, ma di stagioni, di mare e, se proprio, di calcio.
+> 트라스테베레에 바 하나를 골랐어요. 감자칩을 즉석에서 튀기고 바텐더 이름이 니콜라 비앙키인데 사실은 철학자예요. 앉기 전에 최소 규칙. 아페리티보 동안에는 부속서류 얘기 금지, 계절과 바다, 꼭 필요하면 축구 얘기만 해요.
+LUCA: Io accetto la regola solo se la rispettiamo per dieci minuti, poi rientra il lavoro: Vittoria mi ha mandato una riga alle sei, «stasera alle nove al Palazzo, portate la nota», e quando lei scrive senza punto interrogativo, la serata è già decisa.
+> 저는 10분 동안만 규칙을 지킨다는 조건으로 받아들일게요. 그다음엔 일이 돌아와요. 비토리아가 6시에 한 줄을 보냈거든요. «오늘 밤 9시 팔라초, 메모 가져와.» 의문부호 없이 쓰면 저녁은 이미 정해진 거예요.
+CAMILLA: Va bene, ma i dieci minuti sono sacri. Nicola, io prendo uno spritz con poco ghiaccio e un tagliere di formaggi, e per il mio collega che fa la faccia da pubblico ministero, un bicchiere d'acqua frizzante con una fetta di limone.
+> 좋아요, 하지만 그 10분은 신성해요. 니콜라, 저는 얼음 적은 스프리츠와 치즈 모둠을 주세요. 그리고 검사 같은 얼굴을 하는 제 동료에게는 레몬 한 조각 넣은 탄산수를요.
+DARIO: Io no, io prendo un Campari soda con le olive e le patatine, perché la mia prima regola della cucina investigativa è che il cervello lavora meglio quando ha qualcosa di amaro e qualcosa di fritto, in equilibrio perfetto.
+> 저는 안 그래요. 캄파리 소다에 올리브와 감자칩이요. 제 수사 요리법의 제1규칙은 뇌가 쓴맛과 튀김이 완벽한 균형을 이룰 때 가장 잘 일한다는 거예요.
+LUCA: Prima che questo equilibrio ci porti via la serata, una domanda da amico: come stai, Camilla? Dopo Milano e dopo l'estate, ho l'impressione che tu sia più leggera e più pronta, e non sei diventata più silenziosa, come invece capita a molti.
+> 이 균형이 우리 저녁을 가져가기 전에 친구로서 묻고 싶어요. 카밀라, 어때요? 밀라노와 여름을 지나고 나니 더 가볍고 더 단단해 보여요. 많은 사람이 그러듯 말이 줄지도 않았고요.
+CAMILLA: Sto bene, davvero. Ho smesso di cercare la firma giusta in ogni stanza, e ho iniziato a cercare il gesto che la firma fa: il modo in cui una persona prende la penna, quanto tempo la tiene sospesa sul foglio. Con gli appalti, se vuoi, è la stessa cosa: non è importante chi ha scritto, ma chi ha deciso quando scrivere.
+> 잘 지내요, 정말로요. 방마다 올바른 서명을 찾는 일은 그만두고, 서명이 하는 동작을 찾기 시작했어요. 사람이 펜을 쥐는 방식, 종이 위에서 얼마나 오래 펜을 들고 있는지요. 입찰도 원한다면 같은 거예요. 누가 썼는지가 아니라 언제 쓰기로 결정했는지가 중요하죠.
+DARIO: Bellissima frase, la scrivo sul tovagliolo, lo metto in tasca e domani la attribuisco a un filosofo del Seicento per fare effetto. Nicola, un'altra porzione di patatine, e per cortesia senza sale, perché nel nostro lavoro il sale è già abbondante.
+> 멋진 문장이에요. 냅킨에 적어 주머니에 넣고 내일 17세기 철학자가 한 말이라고 하겠어요. 니콜라, 감자칩 한 접시 더 주세요. 소금은 빼고요. 우리 일에는 소금이 이미 충분하거든요.
+MARIA: Ho appena sentito la parola «sale», quindi la regola dei dieci minuti è finita. Vi porto una notizia piccola ma importante: ho riletto il decreto del presidente e il numero del ruolo è lo stesso del ricorso, ma c'è una seconda riga, «istanza istruttoria della parte ricorrente».
+> «소금»이라는 말을 방금 들었으니 10분 규칙은 끝났어요. 작지만 중요한 소식이에요. 재판장 명령을 다시 읽었는데 사건 번호는 소장과 같지만, 두 번째 줄이 있어요. «원고의 증거조사 신청».
+LUCA: Cos'è, esattamente, un'istanza istruttoria? Perché io sento «istruttoria» e penso a un'inchiesta di polizia, non a una richiesta di parte in un tribunale amministrativo.
+> «증거조사 신청»이 정확히 뭐죠? «증거조사»라고 하면 저는 경찰 수사를 생각하지, 행정법원의 당사자 신청은 떠올리지 않아요.
+MARIA: In sostanza il ricorrente chiede al giudice di ordinare all'amministrazione di depositare dei documenti che la stazione appaltante ha e che lui non ha. Il decreto non dice quali, rinvia a un «elenco in calce» che non si vede nel portale pubblico, e questo mi ha tenuto sveglia dieci minuti.
+> 원고가 판사에게 발주기관이 가졌고 자신은 가지지 못한 서류를 제출하도록 행정청에 명령해 달라고 요청하는 거예요. 명령은 어떤 서류인지 말하지 않고 공개 포털에는 보이지 않는 «말미 목록»을 가리켜요. 그것 때문에 10분 동안 잠이 깼어요.
+NICOLA: Ecco il vostro spritz con poco ghiaccio, la mezza porzione di formaggi e il Campari con le olive. Vi avverto che stasera il locale chiude presto, perché c'è la partita e la gente di Trastevere, quando c'è la partita, diventa un solo coro.
+> 여기 얼음 적은 스프리츠, 반 접시 치즈, 올리브 곁들인 캄파리예요. 오늘은 가게가 일찍 닫는다는 걸 알려 드려요. 경기가 있어서요. 트라스테베레 사람들은 경기가 있으면 하나의 합창이 돼요.
+DARIO: Nicola, la tua filosofia mi piace: tu dici che il tempo è un cliente che non paga mai. Io ti rispondo che a volte, in certi uffici, il tempo ha anche un indirizzo, e si chiama «venerdì entro mezzogiorno».
+> 니콜라, 네 철학이 마음에 들어요. 시간은 절대 계산하지 않는 손님이라고 했죠. 저는 가끔 어떤 사무실에서는 시간에 주소도 있다고 대답해요. «금요일 정오 이전»이에요.
+CAMILLA: Il mio formaggio ha una crosta che racconta più di un allegato. Ricordatemelo domani, quando qualcuno mi dirà che una firma è «evidentemente autentica»: io rispondo che solo il formaggio, la sera, è evidente.
+> 제 치즈의 껍질은 부속서류보다 많은 것을 이야기해요. 내일 누가 서명이 «명백히 진짜»라고 하면 기억나게 해 줘요. 저녁에 명백한 건 치즈뿐이라고 대답할게요.
+LUCA: Segnato, e grazie per la serata, perché io da solo avrei letto quelle ottanta pagine in piedi, con un panino in mano. Finiamo l'aperitivo, e poi saliamo al Palazzo, dove Vittoria ha detto che ci aspetta con una brioche e una lista di domande.
+> 적어 뒀어요. 오늘 저녁 고마워요. 저 혼자였다면 80쪽을 샌드위치를 들고 서서 읽었을 거예요. 아페리티보를 마치고 팔라초로 올라가요. 비토리아가 브리오슈와 질문 목록을 들고 기다린다고 했어요.
+
+# SCENE 6 — LA TELEFONATA CON ALDO [일상]
+ALDO: Pronto, figlio mio, sono io, il tuo suggeritore, con la voce di chi ha appena sentito sul telegiornale una parola che mi ha fatto fare un salto sulla sedia: «ricorso». Ho pensato subito a te, perché ogni volta che un telegiornale dice una parola seria, tu sei nel cuore di quella parola.
+> 여보세요, 아들아, 나야, 네 프롬프터. 방금 뉴스에서 «소송»이라는 말을 듣고 의자에서 뛰어올랐단다. 바로 네 생각이 났어. 뉴스가 진지한 말을 할 때마다 너는 늘 그 말 한가운데 있잖니.
+LUCA: Papà, lascia stare il telegiornale. Quel ricorso riguarda una gara, e io sono nel cuore di una parola lunga e noiosa che si chiama «documentazione». Ma dimmi di te: hai mangiato, hai preso la pastiglia, e la mamma ti ha lasciato guardare la partita?
+> 아빠, 뉴스는 놔두세요. 그 소송은 입찰 얘기고 저는 «서류»라는 길고 지루한 말 한가운데 있어요. 아빠는 어떠세요. 식사하셨어요, 약 드셨어요, 엄마가 경기 보게 해 주셨어요?
+ALDO: Ho mangiato, ho preso la pastiglia e la partita l'ho vista a volume basso, come i suggeritori, che devono imparare a farsi sentire solo da chi ha bisogno. Senti, Luca, io ho recitato in tre compagnie e ho visto due processi, uno vero, per eredità, e uno a teatro, scritto da un autore napoletano: nel secondo si capiva tutto, nel primo pochissimo.
+> 먹었고 약도 먹었고 경기는 볼륨을 낮춰 봤단다. 프롬프터처럼 말이야, 필요한 사람에게만 들리게 하는 법을 배워야 하니까. 루카, 나는 극단 셋에서 연기했고 재판은 두 번 봤어. 하나는 상속 때문에 진짜, 하나는 나폴리 작가가 쓴 연극. 연극에서는 다 이해됐고 진짜 재판에서는 거의 이해 못 했지.
+LUCA: Era bello capire poco, papà? Perché io, quando leggo atti giudiziari, ho la stessa impressione di quando venivo a vederti: la scena è piena di gente che parla, ma la frase importante, quella che cambia tutto, la dice quasi sempre qualcuno nascosto in quinta.
+> 조금만 이해하는 게 좋으셨어요, 아빠? 저는 소송 서류를 읽으면 아빠 공연을 보러 갈 때와 같은 느낌이에요. 무대엔 말하는 사람이 가득한데, 모든 걸 바꾸는 중요한 대사는 거의 늘 무대 옆에 숨은 누군가가 해요.
+ALDO: Esatto, e il suggeritore è quello che non appare sul programma, ma senza di lui l'attore si ferma. Ti darò una battuta, figlio mio, perché non ho altro che battute: «Quando in aula si deposita una carta, il silenzio si riempie di firme». Vedrai che una firma che manca, in un processo, fa più rumore di dieci avvocati.
+> 맞아. 프롬프터는 프로그램에 안 나오지만 그가 없으면 배우가 멈추지. 아들아, 대사 하나 주마. 나는 대사밖에 없으니까. «법정에 서류가 제출되면 침묵이 서명으로 채워진다.» 소송에서 빠진 서명 하나가 변호사 열 명보다 시끄러운 걸 보게 될 거다.
+LUCA: Me la segno, e domani la attribuisco a te davanti a tutti: Dario ne sarà geloso. Ma ti prego, papà, non dire alla mamma che sono stato sveglio fino a mezzanotte, perché stasera devo tornare al lavoro e lei, se lo sa, mi manda un pacco di biscotti con una frase di rimprovero.
+> 적어 두고 내일 모두 앞에서 아빠 말이라고 할게요. 다리오가 질투하겠네요. 하지만 아빠, 제가 자정까지 안 잤다고 엄마에게 말하지 마세요. 오늘 밤 다시 일하러 가야 하는데 엄마가 알면 꾸중 한 줄과 함께 과자 한 상자를 보내실 거예요.
+ALDO: Tua madre sa tutto già da ieri, perché le ha telefonato Teresa dei Vigili del fuoco, che ha un cognato in Prefettura. A Todi ogni notizia ha tre canali, e quello più veloce è sempre una vicina di pianerottolo. Vai, e chiamami domenica, che ti racconto il finale della commedia che sto leggendo.
+> 네 엄마는 어제부터 다 알아. 소방서의 테레사가 전화했는데 그 집 시동생이 도청에 있거든. 토디에서 모든 소식은 통로가 셋이고 가장 빠른 건 늘 옆집 이웃이란다. 가 봐라. 일요일에 전화해. 내가 읽고 있는 희곡의 결말을 들려주마.
+LUCA: Ti chiamo domenica, e tu non rivelare il finale prima, che con te ho sempre paura che il colpevole sia già nel titolo. Un abbraccio a mamma e ti prometto che a cena mangio qualcosa di vero, non solo patatine fritte con un Campari.
+> 일요일에 전화드릴게요. 결말은 미리 말하지 마세요. 아빠와는 늘 범인이 제목에 이미 있을까 봐 걱정이에요. 엄마께 안부 전해 주세요. 그리고 저녁에는 감자칩과 캄파리가 아닌 진짜 음식을 먹겠다고 약속할게요.
+ALDO: Un'ultima cosa, Luca, e te la dico da vecchio di teatro: quando una scena finisce e gli attori escono, il pubblico guarda ancora il palco vuoto. Non avere fretta di riempirlo, perché il vuoto è la parte in cui si capisce chi aveva davvero la parte.
+> 마지막으로 하나, 루카. 연극 늙은이로서 하는 말이다. 장면이 끝나고 배우들이 나가도 관객은 빈 무대를 본단다. 서둘러 채우지 마라. 빈 곳은 누가 정말 배역을 가졌는지 알게 되는 대목이니까.
+LUCA: Ti ho sentito, papà, e lo scrivo su un foglio. Ora vai a letto, che mamma ha spento la luce del soggiorno da mezz'ora, e domani mi racconti se il colpevole della tua commedia era il maggiordomo oppure un parente lontano.
+> 알겠어요, 아빠. 종이에 적을게요. 이제 주무세요. 엄마가 30분 전에 거실 불을 껐어요. 그리고 내일 아빠 희곡의 범인이 집사였는지 먼 친척이었는지 말해 주세요.
+
+# SCENE 7 — LA NOTA PER CARRERA
+VITTORIA: Sedetevi, e per prima cosa lasciate in corridoio la parola «scoop»: qui nessuno ha scoperto un segreto, abbiamo solo letto con ordine ciò che altri hanno messo nel fascicolo. Voglio una nota scritta per il dottor Carrera entro stanotte, e voglio che si capisca dalla prima riga che siamo rispettosi della procedura.
+> 앉아요. 우선 «특종»이라는 말은 복도에 두고 와요. 여기서는 아무도 비밀을 발견하지 않았고, 다른 사람들이 서류철에 넣은 것을 질서 있게 읽었을 뿐이에요. 오늘 밤까지 카레라 박사에게 서면 메모를 원하고, 첫 줄부터 절차를 존중한다는 게 보이길 바라요.
+LUCA: Ho una struttura in quattro paragrafi: fatti, fonti, limiti, richiesta. Nei fatti metto solo ciò che risulta da un atto depositato o da un provvedimento pubblicato, con numero e data; nelle fonti elenco il portale, l'allegato e il paragrafo; nei limiti scrivo cosa non sappiamo; e nella richiesta, una sola, come ci avete insegnato.
+> 네 문단으로 구성했습니다. 사실, 출처, 한계, 요청. 사실에는 제출된 서류나 공개된 처분에서 나온 것만 번호와 날짜와 함께 넣고, 출처에는 포털과 부속서류와 문단을 적고, 한계에는 우리가 모르는 것을 쓰며, 요청은 가르쳐 주신 대로 하나만 씁니다.
+VITTORIA: Bene. Ma mi serve la tua voce, non un modulo: dimmi qual è la frase che reggerebbe se tutto il resto cadesse.
+> 좋아요. 하지만 서식이 아니라 당신의 목소리가 필요해요. 나머지가 모두 무너져도 버틸 문장 하나를 말해 보세요.
+LUCA: La frase è questa: «Dagli atti pubblici del ricorso risulta che la clausola sui servizi di coordinamento è stata contestata da un concorrente e che un consulente nominato dal giudice ha rilevato, in via preliminare, una restrizione di accesso; non risulta, allo stato, alcun elemento sull'identità di chi ne ha tratto beneficio».
+> 이 문장입니다. «소송의 공개 서류에서, 조정 서비스 조항이 한 경쟁업체에 의해 다투어졌고 법원이 임명한 감정인이 예비적으로 접근 제한을 지적했음이 나타난다. 현재로서는 누가 그 이익을 얻었는지에 관한 요소는 나타나지 않는다.»
+MARIA: Aggiungo la linea del tempo in appendice, con quattro date: avviso del quattordici aprile, aperture del ventinove maggio, aggiudicazione provvisoria, ricorso del sei luglio. E segno in rosso che la nostra lettura del decreto è provvisoria, perché non abbiamo ancora visto l'elenco in calce.
+> 부록에 시간선을 4개 날짜로 붙일게요. 4월 14일 공고, 5월 29일 개찰, 임시 낙찰, 7월 6일 소송. 그리고 우리 명령 해석은 잠정적이라고 빨간색으로 표시할게요. 말미 목록을 아직 못 봤으니까요.
+CAMILLA: E io prendo i due allegati e scrivo, in un paragrafo solo, come sono fatti: formato, firma, data di redazione, presenza o assenza della dicitura «giurata». Un lettore che non è del mestiere deve sapere se ha davanti una perizia che tiene o una lettera di cortesia.
+> 저는 부속서류 둘을 가져와 한 문단으로 어떻게 만들어졌는지 쓸게요. 형식, 서명, 작성일, «선서» 문구의 유무. 비전문가인 독자는 버티는 감정서인지 예의상의 편지인지 알아야 하니까요.
+DARIO: E io metto una tabella di tre righe sui prezzi, ma con un avviso: «cifre del ricorrente, non verificate, coefficiente non dichiarato». Mi piace l'idea di scrivere in italiano onesto cose che gli avvocati scrivono in italiano dolce.
+> 저는 가격에 대한 세 줄짜리 표를 넣되 경고를 붙일게요. «원고의 수치, 미검증, 계수 미공개». 변호사들이 달콤한 이탈리아어로 쓰는 것을 정직한 이탈리아어로 쓰는 게 마음에 들어요.
+VITTORIA: Un'ultima richiesta: nell'ultima pagina, niente nomi. Nel nostro mestiere, un nome scritto in fretta fa più danni di una data sbagliata. Il dottor Carrera sa già di chi parliamo, e a lui basta il numero del ruolo.
+> 마지막 요청. 마지막 쪽에는 이름을 쓰지 마세요. 우리 일에서는 서둘러 쓴 이름이 틀린 날짜보다 더 큰 해를 끼쳐요. 카레라 박사는 우리가 누구 얘기를 하는지 이미 알고, 그에게는 사건 번호면 충분해요.
+LUCA: Metto in chiaro anche i limiti: non abbiamo letto l'elenco in calce, non abbiamo il testo della nota, non sappiamo chi nella stazione appaltante l'abbia letta, e non conosciamo il contenuto della relazione definitiva del CTU. Scrivo tutto in quattro righe, perché un limite ben scritto vale più di una conclusione scritta male.
+> 한계도 분명히 적겠습니다. 말미 목록을 읽지 못했고, 의견서 본문이 없고, 발주기관에서 누가 읽었는지 모르며, CTU 최종 보고서의 내용도 모릅니다. 네 줄에 모두 쓰겠어요. 잘 쓴 한계는 잘못 쓴 결론보다 값지니까요.
+VITTORIA: Giusto, e la richiesta? Una sola, mi raccomando, perché il dottor Carrera ha già tre scrivanie piene e non gli si chiede di fare il quarto lavoro. Voglio una frase che lui possa sottoscrivere senza arrossire.
+> 맞아요. 그리고 요청은요? 하나만, 부탁해요. 카레라 박사는 이미 책상 셋이 가득해서 네 번째 일을 요청할 수 없어요. 그가 얼굴 붉히지 않고 서명할 수 있는 문장을 원해요.
+LUCA: La richiesta è questa: «Si chiede di valutare, nel rispetto dei limiti di competenza, se l'esito dell'udienza del otto luglio e la relazione definitiva del consulente d'ufficio possano essere messi a disposizione dell'Autorità giudiziaria per le vie ordinarie». Una frase lunga, ma con un verbo solo che fa qualcosa: «valutare».
+> 요청은 이렇습니다. «관할의 한계를 존중하며, 7월 8일 심리 결과와 법원 선임 감정인의 최종 보고서를 통상 경로로 사법당국이 이용할 수 있는지 평가해 줄 것을 요청한다.» 긴 문장이지만 무언가 하는 동사는 «평가하다» 하나뿐이에요.
+CAMILLA: Piace anche a me, perché non chiede di ottenere né di usare, ma di valutare. In un processo la differenza fra «chiedere» e «valutare» è la distanza fra una spinta e un invito, e un invito si può accettare senza perdere la faccia.
+> 저도 마음에 들어요. 얻거나 쓰라고 하지 않고 평가하라고 하니까요. 소송에서 «요구하다»와 «평가하다»의 차이는 떠미는 것과 초대의 거리이고, 초대는 체면을 잃지 않고 받아들일 수 있어요.
+
+# SCENE 8 — CARRERA: COSA RESTA RISERVATO
+CARRERA: Ho letto la vostra nota due volte, e vi dico subito che mi piace il punto in cui scrivete «non risulta». È una locuzione rara in un'epoca in cui tutti scrivono «è evidente», e mi riposa. Tuttavia vi devo spiegare cosa un pubblico ministero può fare con un fascicolo amministrativo e cosa non può fare.
+> 메모를 두 번 읽었는데, «나타나지 않는다»라고 쓴 부분이 마음에 든다는 말부터 하죠. 모두가 «명백하다»고 쓰는 시대에 드문 표현이고 저를 쉬게 해 줍니다. 다만 검사가 행정소송 기록으로 할 수 있는 일과 할 수 없는 일을 설명해야겠어요.
+GRAZIANI: Preferirei che lo dicesse lei, dottore, perché da avvocato interno posso parlare di accesso, ma solo il suo ufficio può dire cosa entra in un procedimento penale. Io aggiungo soltanto che noi possiamo chiedere gli atti con istanza motivata, mentre la Procura può acquisirli con un provvedimento.
+> 박사님이 말씀해 주시길 바랍니다. 내부 변호사로서 저는 열람에 대해 말할 수 있지만, 형사 절차에 무엇이 들어가는지는 박사님 사무실만 말할 수 있어요. 저는 우리가 이유를 붙인 신청으로 서류를 요청할 수 있고, 검찰은 처분으로 취득할 수 있다는 것만 덧붙일게요.
+CARRERA: Esatto. Primo: ciò che è pubblico, cioè sentenze, ordinanze e decreti, io posso leggerlo e citarlo come qualunque cittadino. Secondo: ciò che è nel fascicolo ma riservato, come gli allegati con segreti commerciali o i dati personali, richiede un'istanza e il consenso del giudice amministrativo, o un mio provvedimento di acquisizione, ma solo se ho una notizia di reato su cui lavoro.
+> 맞아요. 첫째, 공개된 것, 즉 판결·결정·명령은 시민 누구처럼 저도 읽고 인용할 수 있어요. 둘째, 기록에는 있지만 비공개인 것, 영업비밀이나 개인정보가 든 부속서류는 신청과 행정법관의 동의가 필요하거나, 제가 처분으로 취득해야 하는데 이는 수사 중인 범죄 정보가 있을 때만 가능해요.
+LUCA: Quindi la nostra nota non può diventare uno strumento di pressione. Se il ricorrente ha ottenuto da sé un documento interno di SAAM, e noi lo vediamo nel suo allegato, non possiamo usarlo come se fosse nostro, ma dobbiamo dire da dove viene e chiedere agli uffici regolari.
+> 그러니 우리 메모가 압박의 도구가 되어선 안 되겠네요. 원고가 SAAM의 내부 문서를 스스로 얻어 자기 부속서류에 넣었더라도, 우리가 그걸 우리 것처럼 쓸 수는 없고 출처를 밝히고 정규 부서에 요청해야 하죠.
+CARRERA: Bravo, e c'è un secondo limite, quello degli esperti. Una consulenza d'ufficio vale per quel giudizio. Se la leggo per un'altra ragione, non posso trasformare un quesito sulla concorrenza in una conclusione sulla corruzione: sarebbe cambiare domanda a metà esame, e un avvocato difensore se ne accorgerebbe prima del caffè.
+> 잘했어요. 두 번째 한계는 전문가에 관한 것입니다. 법원 선임 감정은 그 재판에서 유효해요. 다른 이유로 읽으면서 경쟁에 관한 질문을 부패에 관한 결론으로 바꿀 수는 없어요. 시험 도중 질문을 바꾸는 일이고, 변호인은 커피 마시기도 전에 알아챌 겁니다.
+CAMILLA: Questo mi ricorda una regola di bottega: non si cambia il nome dell'opera dopo averla venduta. La perizia ha un oggetto, e noi non possiamo inchiodarla a un altro, anche se somiglia tanto a quello che vogliamo.
+> 공방의 규칙이 떠오르네요. 작품을 판 뒤에 이름을 바꾸지 않는다. 감정서에는 대상이 있고, 우리가 원하는 것과 아무리 닮았어도 다른 것에 못 박을 수 없어요.
+CARRERA: E c'è una terza cosa, più delicata. Dentro l'elenco in calce, che non vediamo, c'è un oggetto che mi ha fatto telefonare a Graziani: la richiesta del ricorrente di acquisire «ogni parere legale interno relativo alla clausola 12.3, in particolare quello redatto nel mese di giugno». Quel parere esiste: ne parla il verbale del seggio, che è pubblico, e lo cita con numero di protocollo.
+> 세 번째가 더 민감합니다. 우리가 보지 못하는 말미 목록 안에 저를 그라치아니에게 전화하게 만든 항목이 있어요. 원고의 «12.3조에 관한 모든 내부 법률 의견, 특히 6월에 작성된 것»을 취득하겠다는 요청이에요. 그 의견서는 존재해요. 공개 문서인 개찰 위원회 조서가 등록번호와 함께 언급해요.
+GRAZIANI: Il verbale dice che «il seggio ha preso atto della nota legale interna prot. 4418 del quindici giugno e ne ha tenuto conto per la valutazione del requisito». Chi l'ha scritta ha la sua firma in calce: non lo dice il verbale, ma lo sanno gli uffici, e lo sa chi legge quel verbale con un po' di malizia.
+> 조서에는 이렇게 있어요. «위원회는 6월 15일자 등록번호 4418의 내부 법률 의견서를 확인했고, 요건 평가에서 이를 고려했다.» 쓴 사람의 서명은 말미에 있어요. 조서가 말하지는 않지만 사무실은 알고, 그 조서를 약간 의심스럽게 읽는 사람도 알아요.
+MARIA: Allora il perimetro è questo: l'esistenza della nota è pubblica, il contenuto no, l'autore non è nominato ma è facilmente riconoscibile. In un processo, la protezione di una persona non coincide con il segreto di un documento, ed è bene che questa distinzione stia scritta nella nostra nota.
+> 그러면 범위는 이래요. 의견서의 존재는 공개, 내용은 비공개, 작성자는 이름이 나오지 않지만 쉽게 알아볼 수 있어요. 소송에서 사람의 보호와 문서의 비밀은 일치하지 않으니, 이 구분이 우리 메모에 적혀 있어야 해요.
+CARRERA: Esattamente. Una cosa è un documento riservato, un'altra è una persona esposta, e il giudice amministrativo, per esempio, tutela la riservatezza dei documenti con più facilità di quanto tuteli la persona che li ha scritti. Se la nota viene prodotta, chi la firma può diventare, agli occhi di tutti, quella che «ha detto qualcosa contro la clausola».
+> 정확해요. 비공개 문서와 노출된 사람은 별개이고, 예컨대 행정법관은 문서의 비밀은 쉽게 보호해도 문서를 쓴 사람을 보호하는 데는 그만큼 쉽지 않아요. 의견서가 제출되면 서명한 사람은 모두의 눈에 «조항에 반하는 말을 한 사람»이 될 수 있어요.
+VITTORIA: Allora nessuno di noi tocca quella nota e nessuno di noi la chiede per vie traverse. Se il giudice la ordinerà, passerà per la porta ufficiale, e noi saremo sulla soglia con una cosa sola in mano: la richiesta di proteggere la persona che l'ha scritta.
+> 그러면 우리 중 누구도 그 의견서를 건드리지 않고 우회로로 요청하지 않아요. 판사가 명령하면 공식 문으로 지나갈 것이고, 우리는 문턱에서 한 가지만 들고 있겠어요. 쓴 사람을 보호해 달라는 요청이에요.
+DARIO: Posso fare una domanda stupida, dottore? Se la nota viene depositata, tutti i dipendenti di SAAM potranno leggerla? Perché io, nei ristoranti, se tutti sanno che hai ordinato il piatto strano, la sera dopo lo sanno anche i camerieri.
+> 바보 같은 질문을 해도 될까요, 박사님? 의견서가 제출되면 SAAM 직원 모두가 읽을 수 있나요? 식당에서는 이상한 요리를 주문한 게 알려지면 다음 날 저녁엔 웨이터들도 알거든요.
+CARRERA: Non una domanda stupida: il fascicolo del giudice amministrativo non è consultabile da tutti i dipendenti, ma gli avvocati delle parti sì, e gli avvocati, per mestiere, parlano con i clienti. È per questo che l'istanza di riservatezza è il solo scudo serio: toglie parole prima che altri le leggano.
+> 바보 같지 않아요. 행정법원 기록을 모든 직원이 볼 수는 없지만 당사자들의 변호사는 볼 수 있고, 변호사는 직업상 의뢰인과 이야기해요. 그래서 비공개 신청이 유일한 진지한 방패예요. 다른 사람이 읽기 전에 말을 지워 주니까요.
+GRAZIANI: Un'ulteriore cautela: la richiesta di oscuramento dovrebbe essere ragionevole e limitata. Un giudice accetta di nascondere dati personali o strategie commerciali, ma è meno disposto a nascondere un ragionamento giuridico. Un parere che dice «il rischio c'è» è proprio ciò che il ricorrente vuole leggere.
+> 추가 주의가 있어요. 가림 신청은 합리적이고 제한적이어야 해요. 판사는 개인정보나 영업 전략을 가리는 건 받아들이지만 법적 논증을 가리는 데는 덜 열려 있어요. «위험이 있다»고 쓴 의견서가 바로 원고가 읽고 싶은 것이니까요.
+
+# SCENE 9 — LA PEC DELLE 21:40
+MARIA: Scusate l'interruzione. Il portale ha appena pubblicato una nuova ordinanza collegiale, firmata alle 21:12, e porta la data di oggi: il tribunale accoglie, in parte, l'istanza istruttoria del ricorrente e ordina alla stazione appaltante di depositare, entro venerdì dieci luglio alle ore dodici, tre documenti.
+> 끊어서 미안해요. 포털에 방금 합의부 결정문이 올라왔어요. 21시 12분 서명, 오늘 날짜입니다. 법원이 원고의 증거조사 신청을 일부 받아들여 발주기관에 7월 10일 금요일 12시까지 서류 세 건을 제출하라고 명령해요.
+GRAZIANI: Leggi lentamente il primo dei tre, per favore, perché la formula conta più di ogni altra parola. Se dice «ogni parere», entra tutto; se dice «il parere», entra una sola nota; se dice «in copia conforme», dobbiamo ancora capire chi la certifica.
+> 세 건 중 첫째를 천천히 읽어 주세요. 문구가 다른 모든 낱말보다 중요해요. «모든 의견서»라고 하면 전부 들어오고, «그 의견서»라고 하면 한 건만 들어오고, «인증 사본으로»라고 하면 누가 인증하는지 따져야 해요.
+MARIA: Il primo punto dice: «la nota legale interna prot. 4418 del 15 giugno, a firma della dirigente dell'ufficio legale, da depositare in copia integrale, con facoltà della stazione appaltante di presentare entro il medesimo termine istanza di riservatezza per i dati personali e commerciali».
+> 첫째 항목은 이렇습니다. «6월 15일자 등록번호 4418 내부 법률 의견서, 법무부서 책임자 서명, 전체 사본으로 제출하되, 발주기관은 같은 기한 내에 개인정보와 영업정보에 대한 비공개 신청을 제출할 수 있다.»
+LUCA: «A firma della dirigente»: il tribunale sa già che chi l'ha scritta è una donna e che è a capo dell'ufficio legale. Anche con un'istanza di riservatezza, la protezione riguarderà il testo, non l'identità, perché il verbale e l'ordinanza hanno già dato abbastanza elementi.
+> «책임자의 서명으로». 법원은 이미 쓴 사람이 여성이고 법무부서의 장이라는 걸 알아요. 비공개 신청을 해도 보호는 본문에 관한 것이지 신원에 관한 게 아니에요. 조서와 결정문이 이미 충분한 단서를 줬으니까요.
+GRAZIANI: Lo temevo. Il termine è venerdì alle dodici, cioè quattro giorni e mezzo da adesso, e la stazione appaltante, che è una società con un avvocato esterno, dovrà scegliere in fretta cosa fare. La nota va depositata, perché un ordine del giudice non si discute: ma si può discutere come e con quali oscuramenti.
+> 걱정했던 대로예요. 기한은 금요일 12시로, 지금부터 4일 반이에요. 외부 변호사를 둔 회사인 발주기관은 서둘러 어떻게 할지 정해야 해요. 의견서는 제출돼야 해요. 판사의 명령은 다툴 수 없으니까요. 하지만 어떻게, 어떤 가림으로 낼지는 다툴 수 있어요.
+CARRERA: Preciso una cosa: la mia voce, adesso, non conta nulla in questa partita. Non posso scrivere al giudice amministrativo né a SAAM per dire «proteggete lei»: se lo facessi, direi implicitamente che so chi è, e cosa so, e perché. Posso solo, se serve, aprire un fascicolo di tutela per una persona che si presenti spontaneamente come testimone o come segnalante.
+> 하나 분명히 하죠. 이 경기에서 제 목소리는 지금 아무 힘이 없어요. 행정법관에게도 SAAM에게도 «그녀를 보호하라»고 쓸 수 없어요. 그러면 제가 누군지, 무엇을, 왜 아는지 암묵적으로 말하는 셈이니까요. 필요하면 스스로 증인이나 제보자로 나선 사람을 위해 보호 절차를 열 수 있을 뿐이에요.
+VITTORIA: E chi dei nostri, nel frattempo, ha una linea con lei? Luca, tu hai il suo contatto ufficiale, quello della settimana dell'incontro con Mancini, ed è l'unico che possiamo usare, senza improvvisare.
+> 그럼 그동안 우리 쪽에서 그녀와 연결선이 있는 사람은요? 루카, 당신이 만시니 면담 주간에 받은 그녀의 공식 연락처를 갖고 있죠. 즉흥 없이 쓸 수 있는 유일한 연락처예요.
+LUCA: Sì, il numero dell'ufficio e un indirizzo di posta ufficiale, ma niente di personale. Se la chiamo adesso, potrei apparire come qualcuno che sta correndo a portare un messaggio, e io preferisco che sia lei a decidere se vuole parlarci.
+> 네, 사무실 번호와 공식 이메일 주소가 있고 개인 연락처는 없어요. 지금 전화하면 서둘러 메시지를 전하러 가는 사람처럼 보일 수 있어요. 우리와 말할지는 그녀가 결정하게 하고 싶어요.
+GRAZIANI: Giusto. Quindi la chiamata sarà così: chiedi se ha bisogno di un'informazione procedurale, dici chi sei, dici che non vuoi sapere cosa c'è nella nota, e non pronunci nomi. Se dice di no, ringrazi e chiudi. Se dice di sì, io sono nella stanza accanto, con il codice del processo aperto.
+> 맞아요. 그러니 통화는 이렇게 해요. 절차에 관한 정보가 필요한지 묻고, 누구인지 밝히고, 의견서에 뭐가 있는지 알고 싶지 않다고 말하고, 이름은 입에 올리지 않아요. 아니라고 하면 감사하고 끊어요. 그렇다고 하면 저는 옆방에서 소송 법전을 펴 놓고 있겠어요.
+DARIO: Io preparo il caffè, che è l'unico contributo di cui sono sicuro. E scrivo su un foglio la parola «venerdì», in grande, perché quando una scadenza è così vicina, io la tengo sotto gli occhi come un timer di un forno.
+> 저는 커피를 준비할게요. 제가 확신하는 유일한 기여예요. 그리고 종이에 «금요일»을 크게 써 둘게요. 마감이 이렇게 가까울 때는 오븐 타이머처럼 눈앞에 둬요.
+LUCA: Ho un solo dubbio sul lessico: «facoltà» significa che la stazione appaltante può scegliere se chiedere l'oscuramento, ma non è obbligata. E se non lo fa, per distrazione o per calcolo, la nota arriva integra a un avvocato di parte avversa che può farne l'uso che vuole.
+> 어휘에 의문이 하나 있어요. «권한»은 발주기관이 가림을 요청할지 선택할 수 있지만 의무는 아니라는 뜻이죠. 그리고 부주의나 계산으로 안 하면 의견서는 온전히 상대 당사자 변호사에게 가서 마음대로 쓰일 수 있어요.
+GRAZIANI: Sì, ed è la ragione per cui la notte è corta. Prima di tutto dobbiamo capire se SAAM ha l'abitudine di proteggere i propri dipendenti, o l'abitudine opposta, e in nessuno dei due casi possiamo intervenire. Ci resta una sola mossa, ed è informare chi può informare, senza dire a nessuno cosa fare.
+> 네, 그래서 밤이 짧아요. 먼저 SAAM이 직원을 보호하는 습관이 있는지, 정반대 습관이 있는지 알아야 하는데 어느 쪽이든 우리는 개입할 수 없어요. 남은 수는 하나, 알릴 수 있는 사람에게 알리되 누구에게도 무엇을 하라고 말하지 않는 거예요.
+MARIA: Aggiungo una piccola cosa: la terza voce dell'ordinanza riguarda i verbali delle riunioni tecniche con il professionista incaricato del coordinamento. Il giudice non ne scrive il nome, ma scrive «lo studio indicato nei documenti di gara come progettista storico». Il tribunale arriva molto vicino a ciò che cerchiamo.
+> 작은 것을 더할게요. 결정문의 세 번째 항목은 조정 업무 담당 전문가와의 기술 회의 조서에 관한 거예요. 판사는 이름을 쓰지 않고 «입찰 서류에 구간의 역사적 설계자로 표시된 스튜디오»라고 써요. 법원이 우리가 찾는 것에 아주 가까이 왔어요.
+GRAZIANI: E anche qui prudenza: «arriva vicino» non è «arriva». Il tribunale ha un quesito sulla concorrenza, non su un patto. Quello che ci interessa è che per venerdì, a mezzogiorno, tre documenti entrano in un fascicolo regolare, e noi, regolarmente, ne vedremo una parte.
+> 여기서도 신중해요. «가까이 왔다»는 «도착했다»가 아니에요. 법원의 질문은 담합이 아니라 경쟁에 관한 거예요. 우리에게 중요한 건 금요일 정오까지 서류 세 건이 정규 기록에 들어가고 우리가 정규 경로로 그 일부를 보게 된다는 거예요.
+
+# SCENE 10 — LA TELEFONATA CON ORSINI
+LUCA: Dottoressa Orsini, buonasera, sono Luca Benedetti, la chiamo dall'indirizzo che compare nel nostro scambio ufficiale dello scorso mese. Le chiedo scusa per l'ora e le dico subito due cose: non voglio sapere nulla del contenuto di nessun documento, e se preferisce che interrompa, interrompo.
+> 오르시니 박사님, 안녕하세요. 지난달 공식 서신 교환에 나온 번호로 전화하는 루카 베네데티입니다. 늦은 시간에 죄송합니다. 먼저 두 가지만 말씀드릴게요. 어떤 서류의 내용도 알고 싶지 않고, 원하시면 바로 끊겠습니다.
+ORSINI: Non interrompa. Ho letto la stessa ordinanza venti minuti fa, e da allora sono seduta in cucina con il telefono in mano, senza sapere a chi telefonare. Mio marito dorme, e io, che quella nota l'ho scritta con tanta calma e con tanta esattezza, adesso la sento come una lettera spedita senza francobollo.
+> 끊지 마세요. 20분 전에 같은 결정문을 읽고 그때부터 전화를 손에 쥔 채 부엌에 앉아 있어요. 누구에게 전화해야 할지 몰랐어요. 남편은 자고 있고, 저는 그 의견서를 그렇게 차분하고 정확하게 썼는데 지금은 우표 없이 부친 편지처럼 느껴져요.
+LUCA: La capisco, e per questo le dico subito una cosa che ho da dire io, non da riferire: l'ordine del giudice è una via ufficiale, non è un'indiscrezione, e nessuno potrà dire che lei abbia parlato con qualcuno. Lei ha fatto il suo lavoro, ed è il suo lavoro che adesso viene richiesto.
+> 이해합니다. 그래서 제가 전할 말이 아니라 제 몫으로 먼저 말씀드리겠습니다. 판사의 명령은 공식 경로이지 누설이 아닙니다. 박사님이 누구와 이야기했다고 말할 수 있는 사람은 없어요. 박사님은 일을 하셨고, 지금 요구되는 것은 그 일 자체입니다.
+ORSINI: Questo è consolante, ma non è abbastanza. In quella nota io scrivo che la clausola «espone l'amministrazione a un rischio di contestazione per restrizione della concorrenza» e che, se fosse ripetuta, «l'ufficio legale non potrebbe escludere un profilo di responsabilità». La direzione l'ha letta, e poi ha fatto ciò che voleva.
+> 위로가 되지만 충분하지 않아요. 그 의견서에 저는 이 조항이 «경쟁 제한으로 인한 이의 제기 위험에 행정청을 노출시킨다»고 썼고, 반복되면 «법무부서는 책임의 측면을 배제할 수 없다»고도 썼어요. 경영진은 그걸 읽었고, 그러고도 하고 싶은 대로 했어요.
+LUCA: Non mi dica altro sul contenuto, la prego, perché chi ascolta non deve diventare testimone di una frase che lei ha scritto per un ufficio. Le dico invece cosa può fare in questa settimana: parlare con il suo avvocato, chiedere per iscritto all'ufficio affari societari come verrà fatta la richiesta di oscuramento, e conservare una copia della sua mail di trasmissione, con data e ora.
+> 내용은 더 말하지 마세요. 듣는 사람이 박사님이 부서를 위해 쓴 문장의 증인이 되면 안 되니까요. 대신 이번 주에 할 수 있는 일을 말씀드리겠습니다. 변호사와 상담하고, 법인 업무 부서에 비공개 가림 요청이 어떻게 진행되는지 서면으로 묻고, 의견서를 보낸 이메일의 날짜와 시간이 있는 사본을 보관하세요.
+ORSINI: Ho un avvocato, un collega fidato, ma lavora per la società, e proprio per questo ho paura. Se oscurano i miei dati personali ma non il mio ruolo, per chiunque in azienda sarò io. E se la nota diventa pubblica con le mie parole, domani i giornali del settore scriveranno che una dirigente ha detto no.
+> 변호사는 있어요. 믿는 동료지만 회사를 위해 일하고, 바로 그래서 두려워요. 제 개인정보는 가리고 직책은 안 가리면 회사 사람 누구에게나 저로 보일 거예요. 그리고 의견서가 제 말 그대로 공개되면 내일 업계 신문은 한 간부가 안 된다고 했다고 쓸 거예요.
+LUCA: Le dico con onestà la mia posizione: non posso promettere che il giudice la protegga, e nessuno può promettere ciò che non dipende da lui. Posso dirle che esiste una strada riservata, regolare, che si può attivare in un solo modo: lei, spontaneamente, si presenta a un pubblico ministero come persona che ha informazioni, con il suo avvocato presente.
+> 솔직한 제 입장을 말씀드릴게요. 판사가 박사님을 보호하리라고 약속할 수 없고, 누구도 자기에게 달리지 않은 것을 약속할 수 없어요. 다만 정규의 비공개 경로가 있고 그건 한 가지 방법으로만 열립니다. 박사님이 스스로, 변호사를 동반해 정보를 가진 사람으로 검사 앞에 나서는 거예요.
+ORSINI: «Spontaneamente»: lo capisco, e capisco che il mio silenzio fino a venerdì potrebbe essere un'altra firma. Non le dico di sì, e non le dico di no. Le dico che domani alle otto parlerò con il mio avvocato esterno e che stasera, per la prima volta in due mesi, mi sento meno sola.
+> «스스로»라는 말을 이해해요. 금요일까지의 제 침묵이 또 다른 서명이 될 수 있다는 것도요. 예라고도 아니라고도 하지 않을게요. 내일 8시에 외부 변호사와 이야기하겠고, 오늘 밤은 두 달 만에 처음으로 덜 외롭다고 말씀드릴게요.
+LUCA: Allora le lascio un ultimo indirizzo, quello dell'ufficio del dottor Carrera, dove può scrivere senza passare da me. E una regola della nostra squadra, che le regalo: quando una carta sta per diventare pubblica, la persona deve decidere come essere nella carta prima che la carta decida per lei.
+> 그럼 마지막으로 카레라 박사 사무실 주소를 남깁니다. 저를 거치지 않고 쓰실 수 있는 곳이에요. 그리고 우리 팀의 규칙 하나를 선물로 드릴게요. 서류가 공개되려 할 때, 사람은 그 서류가 대신 정하기 전에 서류 속에서 어떻게 있을지 스스로 정해야 한다는 것.
+VITTORIA: Mi hai ascoltato in silenzio dalla porta, Luca, e ti dico solo una cosa: hai fatto la telefonata che io avrei voluto fare, con meno parole e con più rispetto. Adesso la partita è sua, e la nostra è soltanto la nota, una pagina, e il numero dell'udienza.
+> 문가에서 조용히 들었어요, 루카. 한마디만 할게요. 제가 하고 싶던 전화를 당신이 했어요. 말은 더 적게, 존중은 더 많이. 이제 경기는 그녀의 것이고 우리의 몫은 메모 한 장과 심리 번호뿐입니다.
+GRAZIANI: Una notizia da ultimissima ora, per chiudere con il piede giusto: il portale segna ora anche il secondo documento da depositare entro venerdì, e non è un parere. È il registro di accesso al fascicolo interno di SAAM, cioè l'elenco di chi, in azienda, ha aperto quella nota dal quindici giugno a oggi.
+> 마지막으로 하나 더, 새 소식이에요. 포털에 금요일까지 제출해야 할 두 번째 서류도 표시됐는데 의견서가 아니에요. SAAM 내부 서류철의 열람 기록, 즉 6월 15일부터 오늘까지 회사에서 누가 그 의견서를 열었는지의 목록이에요.
+LUCA: Quindi il tribunale non vuole solo sapere cosa c'è scritto, vuole sapere chi l'ha letto, e questo vuol dire che la mia chiamata di stasera, anche se regolare, sarà un'ombra lunga fino a venerdì. Dario, scrivi sul foglio, sotto «venerdì», anche «chi ha letto la nota».
+> 그러니 법원은 무엇이 쓰여 있는지만이 아니라 누가 읽었는지까지 알고 싶어 하는 거예요. 제 오늘 밤 전화가 정규였더라도 금요일까지 긴 그림자가 될 수 있다는 뜻이고요. 다리오, «금요일» 아래에 «누가 의견서를 읽었나»도 적어 줘.
+DARIO: Scritto in grande, sottolineato due volte, con accanto una piccola tazzina, perché stanotte nessuno dorme e io, per esperienza, il caffè lo faccio più forte quando l'ordine arriva alle nove e quaranta. Venerdì a mezzogiorno si apre una porta, e sarà meglio sapere chi ci sta dietro.
+> 크게 쓰고 두 번 밑줄 치고 옆에 작은 커피잔도 그렸어요. 오늘 밤은 아무도 못 자니까요. 제 경험으로는 명령이 9시 40분에 오면 커피를 더 진하게 내려요. 금요일 정오에 문이 열릴 텐데, 그 뒤에 누가 있는지 알아 두는 편이 좋겠죠.
+CARRERA: Ho sentito la telefonata dalla porta, e ho solo una raccomandazione. Se Orsini sceglie di parlare, non dovrà farlo prima di venerdì mattina, e non dovrà farlo in ufficio. Una testimonianza resa quando il tribunale sta per decidere può sembrare un'iniziativa tattica, mentre una resa prima è una scelta.
+> 문가에서 통화를 들었는데 권고는 하나입니다. 오르시니가 말하기로 한다면 금요일 아침 전에 하지 말아야 하고 사무실에서 하지도 말아야 해요. 법원이 결정하려는 때의 증언은 전술적 행동처럼 보일 수 있고, 그 전의 증언은 선택입니다.
+LUCA: Quindi la frase da dirle, se richiama, è semplice: decidi tu quando, io non decido per te. Ma sappi che io non so, e nessuno di noi sa, che cosa sia il prossimo documento dopo il registro di accesso. Il giudice ha chiesto tre carte, e noi ne abbiamo lette due.
+> 그러니 그녀가 다시 전화하면 할 말은 간단해요. 언제 할지는 당신이 정해요, 제가 대신 정하지 않아요. 하지만 접근 기록 다음 서류가 무엇인지는 저도 우리 누구도 모르는 것도 알아 두세요. 판사가 서류 세 건을 요청했고 우리는 둘만 읽었어요.
+
+# EXPRESSIONS
+depositare agli atti | 기록에 제출하다 | 소송에서 서류를 법원 기록에 넣는 표준 표현
+ordinanza | (법원의) 결정·명령 | 판결과 달리 절차적 사항을 정하는 결정
+consulente tecnico d'ufficio (CTU) | 법원 선임 감정인 | 당사자 감정인과 구별
+perizia di parte | 당사자 감정서 | 낸 쪽에 유리한 방향이 있음
+istanza di riservatezza | 비공개 신청 | 개인정보·영업비밀을 가려 달라는 요청
+entro venerdì alle dodici | 금요일 12시까지 | 기한을 말하는 기본 문형
+a firma di | ~의 서명으로 | 서류의 작성·서명자를 가리킴
+risulta provato / non risulta | 증명된 것으로 나타난다 / 나타나지 않는다 | 사실 단계를 가르는 표현
+camera di consiglio | 합의 심리 | 재판부가 비공개로 논의·결정하는 심리
+dispositivo | 주문 | 판결에서 실제로 결정한 부분
+ritenuto in fatto | 사실로 인정되는 바 | 판결문의 사실 인정 대목
+con facoltà di | ~할 수 있는 권한을 두고 | 명령에서 선택 가능성을 허용하는 문구
+in copia integrale | 전체 사본으로 | 일부 발췌가 아님을 뜻함
+non promettiamo ciò che non dipende da noi | 우리에게 달리지 않은 것은 약속하지 않는다 | 증인 보호 대화의 원칙
+l'allegato sette, pagina quattro | 부속서류 7번 4쪽 | 출처를 번호와 쪽수로 말하기
+avvalimento | 보증 차용(타사 요건 빌리기) | 입찰에서 요건을 다른 회사에 기대는 제도
+una cosa è il documento, un'altra la persona | 문서는 문서, 사람은 사람 | 비밀 보호와 인물 보호의 구분
+spontaneamente | 스스로, 자발적으로 | 보호 절차를 여는 조건

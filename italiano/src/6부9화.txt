@@ -1,0 +1,372 @@
+# META
+part: 6
+ep: 9
+title_it: L'anomalia
+title_ko: 이상
+subtitle: 6월 3일 수요일 로마 — 가장 낮은 응찰가에 대한 이상(적정성) 심사, 인건비와 자재 단가의 가정, 같은 오타와 같은 엑셀 서식, 한 덩어리로 뭉친 할인율, 돌아가며 낙찰받는 업체들, 에스포스토의 뼈대, 점심·아페리티보·부모님과의 통화, 그리고 «coordinamento»라는 17개 항목
+level: A2 일상 + B1 서사 + B2 전문(이상 입찰 판별)
+setting: 6월 3일(수) 08:15 팔라초 옆 바 → 08:50 소회의실 → 11:00 정독 → 13:00 점심 트라토리아 «Da Ines» → 14:30 오타 수사 → 16:00 통계 → 17:15 법적 경로 → 19:00 아페리티보 → 20:30 토디 통화 → 21:30 팔라초
+technique: 이상 입찰 판별 — ① 이상 판정은 «가격이 낮다»가 아니라 «설명되지 않는다»의 문제, ② 소명서의 구성(인건비·자재·안전비·경비·이윤)을 항목별로 대조, ③ 공공 기준표(임금 하한표·가격 목록)와 비교하고 견적서의 유효기간 확인, ④ 담합의 지문(같은 오타·같은 파일 메타데이터·할인율 군집·돌아가며 낙찰), ⑤ 징후는 증거가 아님, ⑥ 합법 경로(공식 취득 자료만, 에스포스토는 사실·출처·지표 순).
+note: 6월 3일 수요일, 개찰에서 가장 낮은 가격을 낸 컨소시엄의 이상(적정성) 심사가 시작되자 팀은 합법적으로 입수한 소명서와 응찰 서류를 항목별로 읽습니다. 이상 입찰 판별은 가격 자체보다 소명서의 가정(인건비·자재 단가·견적 유효기간)을 점검하고, 같은 오타·같은 파일 서식·뭉친 할인율·돌아가며 낙찰 같은 «담합의 지문»을 징후로 모으되 증거와 구별하는 기술입니다. 모든 인물·기관·기업·사건은 허구이며 실제와 무관하고, 특정 정당이나 인물을 지지하거나 반대하지 않습니다. 표현 초점: 가격을 따지는 말(ribasso, sotto soglia, non congruo)과 증거를 가르는 말(indizio, riscontro, a verbale).
+next: 6부 «Appalti d'oro» 10화: 6월 8~9일 칼라브리아 현장. 서류에서 «coordinamento»라는 이름으로 가격이 매겨진 17개 항목이 이제 실제 도로 위에서 무엇을 뜻하는지, 장비와 인력은 서류와 같은지 두 눈으로 확인하러 갑니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 커피에 까다롭고 모든 숫자를 «그래서 누가 돈을 받는데?»로 바꿔 묻는 사람
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 지시는 짧게 내리고 점심에서야 진짜 질문을 하는 사람
+DARIO | 다리오 피오레 — 분석관, 오타를 쫓는 «오타 탐정»이자 음식 비유 중독자
+MARIA | 마리아 보르그 — 분석가, 소명서의 숫자와 할인율 통계를 맡은 사람
+CAMILLA | 카밀라 데 안젤리스 — 감정사·복원가, 서류의 종이·잉크·서식의 «손맛»을 읽는 사람
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 에스포스토의 틀을 짜는 사람
+VENTURI | 일라리아 벤투리 대위 — 재무경찰 연락관, 공식 취득한 응찰 서류의 원본 파일을 가져온 사람
+CARRERA | 우고 카레라 — 로마 검찰 부검사장, 전화로 법적 경로를 확정해 주는 사람
+INES | 이네스 — 트라토리아 «Da Ines» 주인, 팔라초 사람들의 단골 식당 안주인 (이번 화 한정)
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디의 전화 상대
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터, 오타와 대사 오류에 민감한 사람
+
+# SCENE 1 — IL CAFFÈ E IL REFUSO [일상]
+DARIO: Luca, buongiorno, e non guardarmi in quel modo: sì, ho gli stessi vestiti di ieri, ma almeno la camicia l'ho stirata con il calore del corpo. Ho dormito tre ore, e nel sogno una virgola scappava da un foglio Excel e io la inseguivo con il retino delle farfalle.
+> 루카, 좋은 아침이에요. 그런 눈으로 보지 마요. 맞아요, 어제 옷 그대로예요. 하지만 셔츠는 체온으로 다렸어요. 세 시간 잤는데 꿈에서 쉼표 하나가 엑셀 파일에서 도망쳤고 저는 잠자리채로 쫓아갔어요.
+LUCA: Dario, io non commento i tuoi sogni prima del caffè, e il caffè di questo bar è sempre tiepido, come le scuse di un funzionario in ritardo. Signora, il mio lo vorrei davvero caldo, caldissimo, e in una tazzina che sia stata scaldata, non soltanto pensata.
+> 다리오, 커피 마시기 전에는 네 꿈에 논평 안 해. 그리고 이 바 커피는 늦은 공무원의 변명처럼 늘 미지근해. 아주머니, 제 건 정말 뜨겁게, 아주 뜨겁게 부탁해요. 데워진 잔에요, 생각만 한 잔 말고요.
+MARIA: Buongiorno a tutti e due, e Luca, prima che tu ordini il quarto lamento: venerdì, all'apertura delle buste, hai detto che il primo giorno dopo l'apertura sarebbe stato il più noioso. Ti ricordo che sei venuto qui alle otto e un quarto di tua spontanea volontà.
+> 두 사람 다 좋은 아침이에요. 루카, 네 번째 불평을 주문하기 전에 말해 둘게요. 금요일 개찰 때 개찰 다음 날이 가장 지루할 거라고 했죠. 오늘 8시 15분에 여기 온 건 당신 스스로 온 거예요.
+LUCA: Ricordo male, o è un talento che sviluppo da quando lavoro con voi. Dario, di' la verità: perché mi hai scritto alle sei e quaranta «vieni presto, non dire niente a nessuno» con tre punti esclamativi, e poi un quarto «?» che mi sembra un errore?
+> 제가 잘못 기억하는 건지, 너희랑 일하면서 생긴 재능인지 모르겠네. 다리오, 솔직히 말해. 왜 6시 40분에 «일찍 와요, 아무한테도 말하지 말고»라고 느낌표 세 개를 붙여 보냈고, 마지막에 오타 같은 «?» 하나를 더 붙였어?
+DARIO: Il quarto punto di domanda non è un errore, è un indizio: l'ho messo apposta per vedere se qualcuno nota quando un testo ha un pezzo che non torna. Ieri notte, nei documenti di gara, ho trovato tre parole sbagliate nello stesso identico modo in tre aziende diverse, e un detective dei refusi non lascia un refuso orfano.
+> 네 번째 물음표는 오류가 아니라 단서예요. 글에서 맞지 않는 조각을 누가 알아채는지 보려고 일부러 넣었어요. 어젯밤 입찰 서류에서 서로 다른 세 회사가 똑같은 방식으로 틀린 낱말 세 개를 찾았어요. 오타 탐정은 고아가 된 오타를 그냥 두지 않아요.
+MARIA: Dario ha scritto sul quaderno «Ispettore Refuso» e ha disegnato un cappello a quadri. Io dico solo che quella frase a quest'ora è la più preoccupante, perché quando Dario è felice, di solito dopo arrivano due ore di slide.
+> 다리오는 공책에 «오타 경감»이라고 적고 체크무늬 모자를 그렸어요. 이 시간에 그 말이 가장 걱정돼요. 다리오가 행복하면 보통 그다음에 두 시간짜리 슬라이드가 오거든요.
+DARIO: Le slide sono tre, un cornetto per ciascuna, e il cornetto di oggi è una metafora: un'offerta anomala è come un cornetto con la crema che non basta nemmeno per il primo morso. Il pasticciere dice «ho tagliato i costi», ma la domanda è sempre: dove l'ha tagliata, la crema, e chi se ne accorge solo al terzo morso?
+> 슬라이드는 세 장이고 한 장에 크루아상 하나씩이에요. 오늘의 크루아상은 비유예요. 이상 입찰은 첫 입에 쓸 크림도 모자란 크루아상 같아요. 제빵사는 «원가를 줄였다»고 하지만 질문은 늘 같아요. 크림을 어디서 줄였고, 누가 세 번째 입에서야 알아채느냐는 거예요.
+LUCA: Questa è la prima metafora di Dario che mi serve davvero, e lo dico con dolore. Allora: sappiamo che la prima offerta in graduatoria è molto più bassa delle altre, e che la stazione appaltante ha aperto un controllo. Quanto è bassa, esattamente, e perché secondo il bando è sospetta?
+> 다리오의 비유 중 처음으로 정말 쓸모 있는 거네. 말하기 아프지만. 그럼 정리하자. 순위 1위 응찰가가 다른 것보다 훨씬 낮고, 발주처가 심사를 시작했다는 건 알아. 정확히 얼마나 낮고, 공고문 기준으로 왜 의심스럽다는 거야?
+MARIA: Il ribasso del primo è del ventisette virgola quattro per cento sul prezzo a base di gara. La soglia di anomalia, calcolata con il metodo del bando, è del ventiquattro virgola nove: quindi il primo è oltre la soglia, e la stazione appaltante non può semplicemente firmare, deve prima verificare che l'offerta sia seria.
+> 1위의 할인율은 입찰 기초가격 대비 27.4퍼센트예요. 공고문 방식으로 계산한 이상 기준선은 24.9퍼센트고요. 그러니 1위는 기준선을 넘었고 발주처는 그냥 서명할 수 없어요. 먼저 그 가격이 진지한 것인지 확인해야 해요.
+DARIO: E notate il dettaglio: il secondo, il terzo e il quarto sono a diciassette virgola ottantadue, ottantacinque e novantuno. Tre decimali in fila. Nella vita vera nessuno trova tre amici che pagano al ristorante lo stesso numero di centesimi, e nelle gare, dunque, nemmeno.
+> 그리고 이 점을 보세요. 2위, 3위, 4위는 17.82, 17.85, 17.91이에요. 소수점 줄줄이 붙어 있어요. 실제 인생에서 세 친구가 식당에서 똑같은 센트 단위로 계산하는 일은 없어요. 그러니 입찰에서도 없어야죠.
+LUCA: Ricordo che abbiamo imparato a non dire «è sospetto» finché non abbiamo un secondo documento che lo confermi. Ma intanto capisco perché hai scritto a quell'ora: un numero così non ti lascia dormire. Signora, il caffè è ancora tiepido, lo dico con affetto, e lo bevo comunque.
+> 두 번째 문서로 확인되기 전에는 «의심스럽다»고 말하지 않는다는 걸 배웠지. 그래도 네가 그 시간에 쓴 이유는 알겠어. 그런 숫자는 잠을 못 자게 하니까. 아주머니, 커피가 아직 미지근하지만 애정을 담아 말하는 거예요. 그래도 마실게요.
+MARIA: Allora andiamo, perché Vittoria ci aspetta alle otto e cinquanta nella sala piccola con la porta chiusa, e quando Vittoria chiude una porta, vuol dire che una cosa che non è ancora stata detta non deve uscire nemmeno come eco.
+> 그럼 가요. 비토리아가 8시 50분에 문 닫은 소회의실에서 기다려요. 비토리아가 문을 닫으면 아직 말하지 않은 것이 메아리로도 나가선 안 된다는 뜻이에요.
+DARIO: Prima un secondo, il mio cornetto: lo porto con me, perché la regola dice che nella sala piccola non si mangia, ma non dice che non si possa tenere il cornetto in tasca come un prigioniero politico. Andiamo, Ispettore Refuso è pronto.
+> 잠깐만요, 제 크루아상은 가져갈래요. 소회의실에서 먹으면 안 된다는 규칙은 있어도 주머니에 정치범처럼 넣고 가면 안 된다는 규칙은 없으니까요. 가요, 오타 경감 준비됐어요.
+LUCA: Una nota di metodo, prima di entrare: stiamo guardando documenti che sono arrivati per via formale, non rubati, e non toccheremo niente che non sia stato consegnato con un verbale. Se Ispettore Refuso trova una cosa, la trova a luce accesa, davanti a testimoni.
+> 들어가기 전 방법론 한마디. 우리가 보는 서류는 공식 경로로 온 것이고 훔친 게 아니에요. 인수 조서 없이 전달된 건 만지지도 않아요. 오타 경감이 뭔가 찾는다면 불을 켜고 증인 앞에서 찾는 거예요.
+
+# SCENE 2 — LA SALA PICCOLA, ORE 08:50
+VITTORIA: Buongiorno. Chiudo la porta perché oggi parliamo di un'offerta, e le offerte, come i pettegolezzi, sono più interessanti quando non le ascolta chi le ha scritte. Il capitano Venturi ci ha portato ieri sera, con il verbale di consegna, i file originali delle offerte economiche e le relazioni giustificative delle prime quattro società in graduatoria.
+> 좋은 아침이에요. 문을 닫는 건 오늘 다룰 게 응찰이기 때문이에요. 응찰은 소문처럼 쓴 사람이 듣지 않을 때 더 재미있죠. 벤투리 대위가 어젯밤 인수 조서와 함께 상위 네 회사의 응찰가 원본 파일과 소명서를 가져왔어요.
+GRAZIANI: Preciso subito il percorso, perché lo ripeteremo per tutta la giornata: Carrera ha chiesto alla SAAM, martedì scorso, le copie native, cioè i file originali con i loro dati interni, e la SAAM le ha consegnate alla Guardia di Finanza con una lettera di accompagnamento. Quindi ogni cosa che apriamo oggi ha una data, un timbro e un nome di chi l'ha ricevuta.
+> 경로부터 정확히 하죠. 오늘 하루 계속 되풀이할 거니까요. 카레라 검사가 지난 화요일 SAAM에 «네이티브 사본», 즉 내부 데이터가 담긴 원본 파일을 요청했고 SAAM이 동봉 서한과 함께 재무경찰에 넘겼어요. 오늘 여는 모든 것에는 날짜와 직인과 수령자 이름이 있어요.
+LUCA: Quindi la risposta alla domanda «con quale diritto leggiamo questi file» è: con il diritto di chi li ha avuti da un ufficio che ha risposto a una richiesta di un magistrato. Bene. E il primo in graduatoria è sempre l'RTI Sole Basso, con mandataria Costruzioni Meridionali di Ferdinando Laudadio, vero?
+> 그러니 «무슨 권리로 이 파일을 읽느냐»는 질문의 답은 이거군요. 검사의 요청에 응답한 기관에서 받은 사람의 권리로요. 좋아요. 그리고 1위는 여전히 «RTI Sole Basso», 대표사는 페르디난도 라우다디오의 «Costruzioni Meridionali»죠?
+MARIA: Sì, e la cosa curiosa è che la stazione appaltante non ha aspettato venerdì sera: lunedì primo giugno il RUP, l'ingegner Mancini, ha mandato all'RTI una lettera di avvio della verifica di congruità, con richiesta di integrazioni entro martedì nove giugno. La lettera è stata istruita con il parere dell'ufficio legale, a firma anche della dottoressa Orsini.
+> 네, 흥미로운 건 발주처가 금요일 저녁까지 기다리지 않았다는 거예요. 6월 1일 월요일 RUP 만치니 기사가 RTI에 적정성 심사 개시 서한을 보냈고, 6월 9일 화요일까지 보완 자료를 요구했어요. 서한은 법무팀 의견을 받아 작성했고 오르시니 박사도 서명했어요.
+VITTORIA: Fermiamoci su quel nome, perché nessuno di voi deve cercare la dottoressa Orsini, scriverle, o incontrarla «per caso» in un corridoio. Il suo nome compare su un documento ufficiale, e questo basta: ci sono cose che si valutano a tempo debito, in una scena che arriverà più avanti, con le persone giuste e con la tutela giusta.
+> 그 이름에서 잠깐 멈추죠. 아무도 오르시니 박사를 찾거나 편지를 쓰거나 복도에서 «우연히» 마주쳐선 안 돼요. 그 이름은 공식 문서에 나와 있고 그걸로 충분해요. 어떤 일은 적절한 때에, 적절한 사람들과, 적절한 보호 아래서 판단해요.
+DARIO: Metto tutto in una riga, per non dimenticarlo: «Orsini = nome sul documento, zero contatti». Ho anche un adesivo giallo, e lo attacco qui sul bordo del monitor, dove lo vedo ogni volta che mi viene voglia di fare una domanda furba.
+> 한 줄로 적어 둘게요. «오르시니=문서에 나온 이름, 접촉 없음». 노란 스티커도 있어서 모니터 가장자리에 붙일게요. 약삭빠른 질문을 하고 싶어질 때마다 보이게요.
+VITTORIA: Un adesivo giallo: il mio unico elogio della mattina. Passo la parola a Graziani per le regole. Voglio una cosa da questa giornata: non una condanna, e non una sensazione, ma una pagina che dica «ecco che cosa abbiamo visto, ecco da dove viene, ecco che cosa non sappiamo».
+> 노란 스티커. 오늘 아침 제 유일한 칭찬이에요. 규칙은 그라치아니에게 넘길게요. 오늘 하루에 바라는 건 하나예요. 유죄 판정도 느낌도 아니고 «이것을 봤고, 이렇게 왔고, 이것은 모른다»라고 말하는 한 쪽짜리 문서요.
+GRAZIANI: Le regole sono tre. Uno: nessuna parola come «truccata» o «cartello» nei nostri appunti, ma «indicatore» e «riscontro». Due: ogni anomalia ha una fonte, un numero di pagina e una data. Tre: se un indizio può avere una spiegazione innocente, la scriviamo accanto, nella colonna destra.
+> 규칙은 세 가지예요. 하나, 우리 메모에 «조작»이나 «카르텔» 같은 말은 쓰지 않고 «지표»와 «대조 확인»이라고 써요. 둘, 모든 이상에는 출처와 쪽수와 날짜가 있어요. 셋, 지표에 무죄한 설명이 가능하면 오른쪽 칸에 같이 써요.
+LUCA: E io aggiungo la quarta, quella del mio mestiere: non confondiamo «basso» con «falso». Un prezzo basso può essere il lavoro di un'azienda efficiente, con macchinari propri e una buona cava vicina. L'anomalia comincia quando il prezzo basso non ha una spiegazione che regge.
+> 그리고 제 직업의 넷째 규칙을 더할게요. «낮다»와 «가짜다»를 헷갈리지 않아요. 낮은 가격은 자기 장비와 가까운 채석장을 가진 효율적인 회사의 결과일 수 있어요. 낮은 가격에 버틸 설명이 없을 때 이상이 시작돼요.
+MARIA: Allora il quadro dei numeri: sei offerte valide. Il primo è al ventisette virgola quattro, tre sono a diciassette virgola ottanta circa, e poi due indipendenti a undici virgola due e nove virgola sei. Il valore dell'appalto è di circa un miliardo e nove, quindi un punto di ribasso sono più o meno diciannove milioni di euro.
+> 숫자 그림을 볼게요. 유효 응찰은 여섯 건이에요. 1위가 27.4, 세 곳이 17.80 안팎, 그리고 독립적인 두 곳이 11.2와 9.6이에요. 사업 가치가 약 19억이니 1퍼센트포인트의 할인은 대략 1,900만 유로예요.
+LUCA: Diciannove milioni per ogni punto: quindi la differenza tra il primo e il quarto, dieci punti, vale circa centottanta milioni. Nessuno regala centottanta milioni per amore delle autostrade, a meno che non abbia già deciso dove andarli a riprendere.
+> 1포인트에 1,900만이라, 1위와 4위의 차이 10포인트는 약 1억 8천만 유로네요. 고속도로가 좋아서 1억 8천만을 선물하는 사람은 없죠. 어디서 되찾을지 이미 정해 놓지 않았다면요.
+VITTORIA: Hai appena formulato la domanda di oggi, Luca, e te la lascio così com'è. La giornata è lunga: lavorate in tre gruppi, relazioni giustificative, copie native dei file, serie storica delle gare. Pranzo alle una, tutti, senza telefono sul tavolo, e a me tocca il dolce.
+> 방금 오늘의 질문을 만들었네요, 루카. 그대로 두죠. 하루는 길어요. 세 팀으로 일해요. 소명서, 원본 파일, 과거 입찰 시계열. 점심은 1시에 모두, 탁자 위에 전화기 없이요. 디저트는 제가 사요.
+
+# SCENE 3 — CHE COS'È UN'OFFERTA ANOMALA
+LUCA: Graziani, vorrei che mi spiegasse come lo spiegherebbe a mia madre: che cosa vuol dire, in italiano semplice, «offerta anomala»? Perché «molto bassa» mi sembra un reato di simpatia, e tutti lo vorrebbero: uno stato che paga meno è uno stato contento.
+> 그라치아니 변호사님, 저희 어머니께 설명하듯 설명해 주세요. 쉬운 이탈리아어로 «이상 응찰»이 무슨 뜻이에요? «아주 낮다»는 건 호감 가는 죄 같아서요. 국가가 덜 내면 국가는 기쁘니까 다들 원하잖아요.
+GRAZIANI: Sua madre capirebbe subito: se un muratore le propone di rifare il tetto a metà prezzo, lei non dice «grazie, che bravo», ma «come fa?». L'anomalia è esattamente quella domanda, posta per iscritto. Il codice dei contratti pubblici dice che un'offerta che appare anormalmente bassa deve essere verificata, e il fornitore deve poter spiegare, con documenti, come regge il conto.
+> 어머님은 바로 이해하실 거예요. 미장이가 지붕을 반값에 고쳐 준다고 하면 «고마워요, 훌륭하네요»라고 하지 않고 «어떻게 가능해요?»라고 하시겠죠. 이상 심사는 바로 그 질문을 서면으로 던지는 거예요. 공공계약법은 비정상적으로 낮아 보이는 응찰은 검증해야 하고 업체는 서류로 계산이 맞는 이유를 설명할 수 있어야 한다고 해요.
+LUCA: E chi decide se la spiegazione regge? Perché io, nel suo esempio, il tetto lo faccio fare al muratore che mi sorride di più, non a quello che mi porta i fogli.
+> 그럼 그 설명이 버틴다고 누가 판단하죠? 저라면 예로 든 지붕을 서류를 가져오는 미장이가 아니라 가장 환하게 웃는 미장이에게 맡길 것 같은데요.
+GRAZIANI: Decide la stazione appaltante, attraverso il responsabile unico del progetto, che qui è l'ingegner Mancini, spesso con una commissione. Nel diritto non si usa il sorriso: si usa la congruità, cioè la verifica che i conti dell'offerta siano coerenti, seri, sostenibili e coerenti con la realtà dei prezzi. Se non reggono, l'offerta si esclude, ma l'esclusione dev'essere motivata punto per punto.
+> 발주처가 결정해요. 단일사업책임자(RUP)를 통해서요. 여기서는 만치니 기사이고, 흔히 위원회가 함께해요. 법에서는 미소를 쓰지 않아요. 적정성이라는 걸 쓰죠. 응찰의 계산이 일관되고 진지하고 지속 가능하며 실제 가격 현실과 맞는지 보는 거예요. 안 맞으면 배제하지만 배제는 항목마다 이유를 달아야 해요.
+DARIO: Metto una immagine: la relazione giustificativa è il conto della spesa che la società deve mostrare. «Cemento, tot. Bitume, tot. Operai, tot. Macchinari, tot. Utile, tot.» Se alla fine il conto è «zero euro di utile e mezzo chilo di operai», la cassiera chiama il direttore.
+> 그림으로 말하면 소명서는 회사가 보여 줘야 하는 장보기 영수증이에요. «시멘트 얼마, 아스팔트 얼마, 인부 얼마, 장비 얼마, 이윤 얼마.» 마지막에 «이윤 0유로에 인부 반 킬로»라고 나오면 계산대 직원이 매니저를 불러요.
+MARIA: Sono le cinque famiglie che guardiamo sempre: costo del lavoro, materiali, noli e macchinari, costi della sicurezza, spese generali con utile. Il codice impone di non scendere sotto i minimi dei contratti collettivi e di tenere distinti i costi della sicurezza: lì il ribasso non si può comprare, perché sulla pelle degli operai nessuno deve risparmiare.
+> 우리가 늘 보는 다섯 묶음이에요. 인건비, 자재, 장비 임대, 안전비용, 일반관리비와 이윤. 법은 단체협약의 최저선 아래로 내려가지 못하게 하고 안전비용은 따로 구분하게 해요. 거기서는 할인을 살 수 없어요. 노동자의 몸 위에서 아낄 사람은 없어야 하니까요.
+LUCA: Quindi la prima colonna a sinistra che controllo, per istinto, è il lavoro. Perché i materiali hanno un prezzo di mercato che si può vedere, mentre un operaio che non è stato pagato abbastanza non è mai sul foglio, e si ritrova solo in un cantiere.
+> 그래서 제가 본능적으로 제일 먼저 보는 왼쪽 칸은 노동이에요. 자재에는 눈에 보이는 시장 가격이 있지만 충분히 못 받은 노동자는 종이에는 없고 현장에서만 나타나니까요.
+GRAZIANI: Giusto, ma attenzione alla differenza fra anomalia e illecito. Un'offerta può essere non congrua perché l'azienda ha sbagliato i conti, e questa non è una truffa, è un errore, e il rimedio è l'esclusione. Diventa un problema penale solo se esistono accordi, falsificazioni, o promesse che nessuno dichiara.
+> 맞아요, 하지만 이상과 위법의 차이를 조심하세요. 응찰이 부적정한 건 회사가 계산을 잘못했기 때문일 수도 있어요. 그건 사기가 아니라 실수고 해결책은 배제예요. 형사 문제가 되는 건 합의나 위조, 또는 아무도 밝히지 않는 약속이 있을 때뿐이에요.
+LUCA: Allora chiedo la domanda scomoda: se un'azienda sa di dover rientrare in qualche modo, e il prezzo base non glielo consente, dove può rientrare, senza che il bando glielo vieti?
+> 그럼 불편한 질문을 할게요. 회사가 어떻게든 만회해야 하는데 기초가격으로는 안 된다면 공고문이 금지하지 않는 곳 어디서 만회할 수 있죠?
+MARIA: Con quattro porte: la prima è risparmiare su manodopera e sicurezza, la seconda è comprare i materiali a prezzi che non esistono, la terza è sottopagare i subappaltatori, la quarta, la più elegante, è recuperare dopo con varianti e lavori aggiuntivi. Per questo oggi leggiamo il documento con la seconda mano sulla quarta porta.
+> 문이 네 개예요. 첫째 노동과 안전에서 아끼기, 둘째 존재하지 않는 가격으로 자재 사기, 셋째 하도급업체에 덜 주기, 넷째 가장 우아한 건 나중에 변경과 추가 공사로 회수하기. 그래서 오늘은 서류를 읽으며 다른 손을 네 번째 문에 대고 있어요.
+DARIO: E io la chiamo «la porta del retro»: l'offerta entra in sala con il vestito della festa e si cambia nello spogliatoio, cioè nelle varianti. Ho un disegno, ma Maria ha detto che il disegno non è nella cartella ufficiale.
+> 저는 그걸 «뒷문»이라고 불러요. 응찰은 잔치 옷을 입고 홀로 들어와서 탈의실, 즉 변경 공사에서 갈아입는 거예요. 그림도 있는데 마리아가 공식 폴더에는 없다고 했어요.
+GRAZIANI: E un'ultima cautela di metodo che le chiedo di ricordare, signor Benedetti: in una verifica di congruità non basta dire «il prezzo è troppo basso», bisogna dire quale singola voce è troppo bassa e rispetto a quale riferimento pubblico. Un riferimento, e una data.
+> 마지막으로 베네데티 씨가 기억해 줄 방법론 하나. 적정성 검증에서는 «가격이 너무 낮다»고 말하는 걸로는 부족해요. 어느 항목이 어떤 공공 기준에 비해 너무 낮은지 말해야 해요. 기준 하나와 날짜 하나요.
+LUCA: Un riferimento e una data: me lo scrivo vicino alla frase di Aldo, quella sul sipario. E ora, dove c'è il documento di Sole Basso? Voglio guardare con i miei occhi dove ha messo il lavoro.
+> 기준 하나와 날짜 하나. 알도가 하던 막 이야기 옆에 적어 둘게요. 그럼 «Sole Basso» 서류는 어디 있죠? 노동을 어디에 넣었는지 제 눈으로 보고 싶어요.
+
+# SCENE 4 — LA RELAZIONE GIUSTIFICATIVA
+MARIA: Apro il file. Sono ottantadue pagine, e io le ho divise in quattro colori: azzurro per il lavoro, verde per i materiali, arancione per noli e subappalti, rosso per le cose che non tornano. Comincio dalla pagina quattordici, perché è lì che il lavoro viene giustificato.
+> 파일을 열게요. 82쪽이고 네 가지 색으로 나눴어요. 노동은 하늘색, 자재는 초록, 장비와 하도급은 주황, 안 맞는 건 빨강이에요. 14쪽부터 시작해요. 노동을 정당화하는 곳이니까요.
+MARIA: L'RTI dichiara un costo orario medio di ventuno euro e quaranta, cioè per ogni ora lavorata, compresi oneri e contributi. Le tabelle ministeriali del contratto collettivo per l'edilizia e le infrastrutture, per il livello medio, indicano ventisei euro e ottantacinque. La differenza è di circa il venti per cento, e sulla pagina c'è una nota che dice «efficienze organizzative».
+> RTI는 평균 시간당 인건비를 21.40유로, 즉 부담금과 사회보험료 포함 1시간당 이 금액으로 적었어요. 건설·인프라 단체협약의 장관 고시 표는 중간 등급에 26.85유로를 가리켜요. 차이는 약 20퍼센트이고 쪽 아래 주석에 «조직적 효율»이라고 쓰여 있어요.
+LUCA: «Efficienze organizzative» è il tipo di frase che vuole dire tutto e niente, come «ci vediamo uno di questi giorni». Se non possono pagare meno del minimo, e dichiarano un costo medio sotto il minimo, ci sono due strade: o hanno assunto molti apprendisti, o hanno mescolato categorie.
+> «조직적 효율»은 모든 것을 뜻하면서 아무것도 뜻하지 않는 말이에요. «조만간 봐요» 같은 거죠. 최저선 아래로 줄 수 없는데 평균을 최저선 아래로 적었다면 길은 둘이에요. 도제를 많이 썼거나 직급을 섞었거나요.
+MARIA: Hanno scritto che il quaranta per cento delle ore sarà svolto da operai di livello basso, e che il resto verrà dalla «squadra mobile» dei subappaltatori. Ma attenzione: «squadra mobile» qui non vuol dire un corpo di polizia, vuol dire lavoratori distaccati che passano da un cantiere all'altro, e di cui il documento non indica un contratto.
+> 시간의 40퍼센트는 낮은 등급 노동자가 맡고 나머지는 하도급업체의 «이동 팀»이 맡는다고 적었어요. 하지만 여기서 «이동 팀»은 경찰 조직이 아니라 현장에서 현장으로 옮겨 다니는 파견 노동자를 뜻하고, 서류에 그 계약은 표시가 없어요.
+DARIO: Posso dire una cosa a favore degli avversari? Un'azienda grande ha spesso lavoratori più giovani, e quindi un costo medio basso non è per forza sospetto. Segnalo anche che questa è la mia buona azione della giornata: la prossima la faccio venerdì.
+> 상대편을 위해 한마디 해도 될까요? 큰 회사에는 흔히 더 젊은 노동자가 있어서 평균 비용이 낮은 것 자체가 반드시 의심스럽지는 않아요. 이게 오늘의 제 선행이에요. 다음 선행은 금요일에 할게요.
+MARIA: Giusta osservazione, e la scrivo nella colonna destra: «possibile spiegazione innocente: composizione anagrafica». Ma resta il problema che le tabelle sono un minimo di legge, non una media statistica: sotto quel minimo non si scende, nemmeno con molti giovani.
+> 맞는 지적이에요. 오른쪽 칸에 쓸게요. «무죄 가능 설명: 연령 구성». 하지만 문제는 남아요. 표는 통계적 평균이 아니라 법의 최저선이라서 젊은 사람이 많아도 그 밑으로는 못 내려가요.
+GRAZIANI: Ed è esattamente il tipo di scostamento che la stazione appaltante può contestare per iscritto: «la vostra media è inferiore al minimo tabellare di quattro euro e quarantacinque: giustificate». Il sindacato, in un secondo momento, e solo per via ufficiale, potrebbe fornire dati reali, ma non sono previsti oggi.
+> 발주처가 서면으로 이의를 제기할 수 있는 바로 그런 편차예요. «귀사의 평균이 표 최저선보다 4.45유로 낮다. 소명하라.» 노조가 나중에, 공식 경로로, 실제 자료를 줄 수도 있겠지만 오늘은 예정에 없어요.
+LUCA: Passiamo ai materiali, perché ho letto nel titolo del paragrafo la parola «bitume» e non mi piace come suona accanto a «lettera d'offerta».
+> 자재로 넘어가죠. 단락 제목에서 «아스팔트»라는 낱말을 읽었는데 «견적서»라는 낱말 옆에서 어떻게 들리는지가 마음에 안 들어요.
+MARIA: Il bitume è giustificato con una lettera d'offerta di un fornitore, datata diciotto febbraio, a cinquecentoquaranta euro alla tonnellata. Il prezziario regionale di riferimento, pubblico e aggiornato, indica settecentocinque. E soprattutto la lettera dice, in basso: «validità novanta giorni».
+> 아스팔트는 공급업체의 견적서로 소명했어요. 2월 18일자이고 톤당 540유로예요. 공공 기준인 최신 지역 가격표는 705유로를 가리켜요. 그리고 무엇보다 견적서 아래에 «유효 기간 90일»이라고 적혀 있어요.
+DARIO: Faccio il conto con la calcolatrice del telefono: diciotto febbraio più novanta giorni fa diciannove maggio. La gara chiudeva il ventinove, quindi quando l'RTI ha presentato l'offerta, il prezzo del bitume non valeva più da dieci giorni. È come giustificare il conto del ristorante con un coupon scaduto.
+> 휴대폰 계산기로 계산해 볼게요. 2월 18일에 90일을 더하면 5월 19일이에요. 응찰 마감은 29일이었으니 RTI가 응찰했을 때 아스팔트 가격은 이미 열흘 전부터 효력이 없었어요. 식당 영수증을 유효기간 지난 쿠폰으로 소명하는 셈이에요.
+LUCA: Nota, però, che una lettera scaduta non dimostra la cattiva fede, dimostra una giustificazione debole. Può darsi che il fornitore la rinnovi, e allora la stazione appaltante chiederà una nuova lettera: è un punto che si risolve con un foglio. Io lo scrivo come «debolezza», non come «prova».
+> 하지만 유효기간이 지난 견적서는 악의를 증명하는 게 아니라 약한 소명을 보여 주는 거예요. 공급업체가 갱신할 수도 있고 그러면 발주처가 새 견적서를 요청하겠죠. 종이 한 장으로 풀리는 문제예요. 저는 «증거»가 아니라 «약점»으로 적을게요.
+MARIA: E allora la scrivo rossa lo stesso, perché anche le debolezze hanno un colore. Ho un'altra voce: gli inerti, cioè sabbia e ghiaia, sono attribuiti a una cava di proprietà di un subappaltatore, con prezzo interno uguale a circa la metà del prezziario. Una cava può avere costi bassi, ma «metà» merita una domanda.
+> 그럼 어쨌든 빨간색으로 적을게요. 약점에도 색이 있으니까요. 다른 항목이에요. 골재, 즉 모래와 자갈은 하도급업체 소유 채석장 덕으로 돌리고 내부 가격이 가격표의 대략 절반이에요. 채석장은 비용이 낮을 수 있지만 «절반»은 질문할 만해요.
+DARIO: Posso dire come la vedo, in una frase sola? Un'offerta anomala è come una torta di compleanno troppo bella: dentro, o c'è un pasticciere eccezionale, o c'è una scatola vuota. Il lavoro di oggi è tagliare la prima fetta, e scoprirlo.
+> 한 문장으로 말해도 될까요? 이상 응찰은 너무 예쁜 생일 케이크 같아요. 안에는 뛰어난 제과사가 있거나 빈 상자가 있죠. 오늘 일은 첫 조각을 잘라 보고 알아내는 거예요.
+
+# SCENE 5 — PRANZO DA INES [일상]
+INES: Eccoli, i signori del Palazzo, undici minuti prima del solito! Per voi ho tenuto il tavolo in fondo, quello vicino al forno, che non chiede troppo e sente tutto. Oggi c'è la pasta e ceci, i carciofi alla romana e un baccalà che mi sono vergognata di non offrire a mia suocera.
+> 오셨네요, 팔라초 양반들, 평소보다 11분 일찍! 안쪽 오븐 옆 자리를 비워 뒀어요. 많이 요구하지 않고 다 들리는 자리죠. 오늘은 병아리콩 파스타와 로마식 아티초크, 시어머니께 못 드린 게 부끄러운 염장대구가 있어요.
+VITTORIA: Ines, da lei si sta bene proprio perché non chiede niente: ci porti pasta e ceci per tutti, e un po' di pane, di quello che scrocchia. Luca, siedi qui, mi piace avere il tuo sarcasmo davanti, dove lo posso controllare. Dario, il telefono in tasca, e Maria, il blocco sotto la sedia.
+> 이네스, 아무것도 묻지 않아서 이 집이 편해요. 모두에게 병아리콩 파스타를 주시고 바삭한 빵도 조금 주세요. 루카, 여기 앉아요. 당신의 비꼼은 제가 통제할 수 있게 앞에 두고 싶어요. 다리오는 전화기를 주머니에, 마리아는 공책을 의자 밑에 두세요.
+VENTURI: Buon pranzo a tutti. Mi scuso per l'arrivo senza preavviso: sono passata dalla Finanza per prendere il disco con i file e il verbale, e ho pensato che un posto dove si mangia bene sia anche un posto dove si parla meglio. Ines, ho portato il fiato corto e il portafoglio vuoto.
+> 모두 맛있게 드세요. 예고 없이 와서 죄송해요. 재무경찰에 들러 파일 디스크와 조서를 가져왔는데 잘 먹는 곳이 말도 더 잘 풀리는 곳이라고 생각했어요. 이네스, 숨이 차고 지갑이 비어 있어요.
+INES: Per la capitana ho una sedia, un piatto e una pasta e ceci che le farà tornare il colore. Mi dica solo se oggi c'è una cosa che non devo sentire, e io metto il grembiule sulle orecchie. Per il resto, il vino della casa è buono, poco costoso e ha una brutta fama.
+> 대위님께는 의자와 접시와 안색을 되찾아 줄 병아리콩 파스타를 드릴게요. 오늘 제가 들으면 안 되는 게 있으면 말만 하세요. 앞치마로 귀를 덮을게요. 그 밖에 하우스 와인은 좋고 싸고 평판은 나빠요.
+DARIO: Io prendo la pasta e ceci e anche il baccalà, perché oggi sono in pieno stato di detective e il baccalà favorisce le intuizioni. Capitano, lei che ha visto le nostre carte: la domanda è se in una gara così, dove tutto è formale, un cartello lascia davvero tracce, o se sono tutti più furbi di un refuso.
+> 저는 병아리콩 파스타와 염장대구를 먹을게요. 오늘은 탐정 상태라서 대구가 직감에 좋아요. 대위님은 우리 서류를 보셨죠. 모든 게 형식적인 이런 입찰에서 담합이 정말 흔적을 남기나요, 아니면 다들 오타보다 영리한가요?
+VENTURI: Lasciano tracce più di quanto pensi, Dario, perché chi si mette d'accordo deve scambiarsi qualcosa: un file, un modello, un numero. Chi prepara tre offerte insieme usa lo stesso computer e lo stesso modello, e, come tutti noi, copia e incolla. Il copia-incolla è l'impronta digitale del nostro secolo.
+> 생각보다 많이 남겨요, 다리오. 합의하는 사람은 뭔가를 주고받아야 하거든요. 파일, 서식, 숫자 같은 거요. 세 응찰을 함께 준비하는 사람은 같은 컴퓨터와 같은 서식을 쓰고 우리 모두처럼 복사해서 붙여 넣어요. 복사·붙여넣기는 우리 세기의 지문이에요.
+LUCA: Una frase da mettere nel cornetto di Dario. Capitano, mi permetta una domanda pratica, da uno che di gare ne ha viste: chi sceglie le società di copertura? Perché quelle tre non sono le più piccole del mercato, e hanno tutte un nome rispettabile.
+> 다리오의 크루아상에 넣을 만한 문장이네요. 대위님, 실무적인 질문 하나 허락해 주세요. 입찰을 많이 보셨으니까요. 들러리 회사는 누가 고르나요? 그 세 곳은 시장에서 가장 작은 회사가 아니고 모두 번듯한 이름이 있어요.
+VENTURI: Non le sceglie nessuno, e a volte nemmeno si sentono parte di nulla: spesso c'è una vecchia abitudine, un favore da restituire, un lavoro in subappalto che arriva dopo. Nel nostro mestiere si dice «il giro»: il mio turno, il tuo turno, e un'amicizia dove nessuno scrive niente. Per questo non ci fidiamo delle amicizie.
+> 아무도 고르지 않아요. 자기가 무엇의 일부인지 모르기도 해요. 흔히 오랜 습관이나 갚아야 할 호의, 나중에 오는 하도급 일이 있어요. 우리 업계에서는 «돌림»이라고 해요. 내 차례, 네 차례, 아무도 아무것도 쓰지 않는 우정이죠. 그래서 우리는 우정을 믿지 않아요.
+VITTORIA: Una pasta e ceci, e già cominciano le massime. Voglio però un chiarimento da Maria: il lavoro del pomeriggio è su quali file, in che ordine, e con quali limiti? Quando parlo con il procuratore, la mia frase è sempre: «hanno mangiato, e poi hanno ragionato».
+> 병아리콩 파스타 하나에 벌써 격언이 나오네요. 마리아에게 설명을 듣고 싶어요. 오후 작업은 어느 파일을 어떤 순서로 어떤 한계 안에서 하나요? 검사와 이야기할 때 제 문장은 늘 같아요. «먹고 나서 생각했다.»
+MARIA: Primo, i metadati dei file nativi: autore, data di creazione, ultima modifica, nome del modello. Secondo, i testi, per cercare errori ricorrenti. Terzo, la serie storica delle gare simili nella regione, che sono pubbliche, per vedere chi vince e con quale ribasso. In tutto, tre ore e un caffè.
+> 첫째, 네이티브 파일의 메타데이터. 작성자, 생성일, 마지막 수정, 서식 이름이에요. 둘째, 반복되는 오류를 찾기 위한 본문. 셋째, 지역의 비슷한 입찰 공개 시계열로 누가 어떤 할인율로 이기는지 보는 거예요. 모두 세 시간에 커피 한 잔이에요.
+INES: Il baccalà per il signor detective, e poiché ho sentito la parola «caffè», dico subito che lo faccio buono: non è tiepido come in certi bar che hanno il nome inglese. Luca, so che lei è tra quelli che controllano la temperatura con il dito, e io lo accetto, ma la tazza è pulita.
+> 탐정 선생님께는 대구예요. 그리고 «커피»라는 말을 들었으니 말해 두는데 제 건 맛있어요. 영어 이름 달린 바들처럼 미지근하지 않아요. 루카, 손가락으로 온도를 재는 분이라는 건 알고 받아들여요. 잔은 깨끗해요.
+LUCA: Ines, lei capisce la mia religione. Capitano Venturi, finiamo la pasta e poi mi dà la mano su una cosa: voglio vedere il verbale di consegna prima di aprire qualunque file, perché la prima tentazione di un'indagine è guardare, e la seconda è dimenticare di chi è la chiave.
+> 이네스, 제 종교를 이해하시네요. 벤투리 대위님, 파스타를 끝내고 한 가지만 도와주세요. 어떤 파일을 열기 전에 인수 조서부터 보고 싶어요. 수사의 첫 유혹은 보는 것이고 둘째 유혹은 열쇠가 누구 것인지 잊는 거니까요.
+VENTURI: Il verbale è nella cartella blu, e c'è anche l'hash del disco, un codice che permette di dimostrare che nessuno ha toccato un file dopo la consegna. È il tipo di dettaglio che ai magistrati piace più del dolce, e a me piace più del caffè.
+> 조서는 파란 폴더에 있어요. 디스크의 해시, 즉 인수 뒤에 아무도 파일을 건드리지 않았다는 걸 증명하는 코드도 있고요. 검사들이 디저트보다 좋아하고 저는 커피보다 좋아하는 종류의 세부예요.
+VITTORIA: Ecco il dolce che ho promesso: la crostata di visciole di Ines, a metà tra la nonna e un'idea di giustizia. Mangiate piano, perché quando torniamo in sala c'è un uomo con un cappello a quadri che aspetta di parlare dei suoi refusi.
+> 약속한 디저트예요. 이네스의 비시올레 타르트는 할머니와 정의라는 개념의 중간쯤이죠. 천천히 드세요. 돌아가면 체크무늬 모자를 쓴 남자가 자기 오타 이야기를 하려고 기다리니까요.
+
+# SCENE 6 — L'ISPETTORE REFUSO
+DARIO: Signore e signori, il cappello l'ho lasciato nel cassetto, ma lo spirito è qui. Sullo schermo ho tre estratti dalle relazioni giustificative delle tre società che sono arrivate seconda, terza e quarta: l'RTI Ionica Lavori, l'RTI Appennino Group e l'RTI Tre Mari. Tre aziende, tre sedi, tre firme diverse.
+> 신사 숙녀 여러분, 모자는 서랍에 두고 왔지만 정신은 여기 있어요. 화면에는 2위, 3위, 4위 회사의 소명서에서 뽑은 발췌 세 개가 있어요. RTI Ionica Lavori, RTI Appennino Group, RTI Tre Mari. 세 회사, 세 본사, 세 서명이죠.
+DARIO: Prima parola: «coordinamneto», con la n e la e invertite. Pagina nove nella prima, pagina nove nella seconda, pagina nove nella terza. Non pagina otto, non pagina dieci: nove. E non è un errore di battitura isolato, perché la parola compare ventidue volte in ciascun documento, sempre scritta nello stesso modo.
+> 첫 낱말은 «coordinamneto»예요. n과 e가 뒤바뀌었죠. 첫 번째 서류 9쪽, 두 번째 9쪽, 세 번째 9쪽. 8쪽도 10쪽도 아니고 9쪽이에요. 게다가 고립된 오타가 아니에요. 이 낱말이 서류마다 22번 나오는데 늘 똑같이 틀리게 적혀 있어요.
+MARIA: Un errore che si ripete ventidue volte non nasce dalle dita di tre persone diverse, ma da un testo copiato e incollato da un unico file. Se il correttore automatico non lo segnala è perché il modello è stato salvato con la lingua del documento impostata su «nessuna».
+> 22번 반복되는 오류는 서로 다른 세 사람의 손가락에서 나오지 않아요. 하나의 파일에서 복사해 붙인 글에서 나와요. 자동 맞춤법이 표시하지 않았다면 서식을 문서 언어 «없음»으로 저장했기 때문이에요.
+DARIO: Seconda parola: «manodopra», senza la «e». Terza: «apprestamenit», con l'ultima sillaba fuori posto. Quarta, la mia preferita: «un pò» con l'accento sbagliato, quello grave, che nessun italiano con una buona maestra di quinta elementare scriverebbe. Compare quattro volte, nella stessa frase, nelle tre relazioni.
+> 둘째 낱말은 «manodopra»로 e가 빠졌어요. 셋째는 «apprestamenit»로 마지막 음절이 제자리에 없어요. 넷째, 제가 제일 좋아하는 건 «un pò»예요. 틀린 억양 부호죠. 초등학교 5학년 담임이 좋았다면 어떤 이탈리아 사람도 안 쓸 거예요. 세 소명서의 같은 문장에 네 번 나와요.
+LUCA: Ispettore, mi permetta l'avvocato del diavolo: non potrebbe essere che tre aziende abbiano affidato la relazione allo stesso consulente, uno studio di ingegneria a cui tutti si rivolgono? In una regione piccola, i bravi consulenti sono pochi.
+> 경감님, 악마의 변호인 노릇을 좀 할게요. 세 회사가 같은 컨설턴트, 모두가 찾는 엔지니어링 사무소에 소명서를 맡겼을 수도 있잖아요? 작은 지역에서는 훌륭한 컨설턴트가 몇 안 돼요.
+DARIO: Domanda giusta, e infatti l'ho scritta in colonna destra: «spiegazione innocente numero uno, consulente comune». Ma attenzione: un consulente comune spiegherebbe lo stile, non il fatto che le tre aziende abbiano presentato offerte economiche quasi uguali e firmate, tutte e tre, a un diciassettesimo di punto di distanza.
+> 좋은 질문이라 오른쪽 칸에 적어 뒀어요. «무죄 설명 1번, 공통 컨설턴트.» 하지만 주의하세요. 공통 컨설턴트는 문체는 설명해도 세 회사가 거의 같은 응찰가를 냈고 세 곳이 모두 17분의 1포인트 간격으로 서명했다는 사실까지는 설명하지 못해요.
+VENTURI: Aggiungo una cosa dalla mia parte: i metadati. Nel file nativo del computo, cioè dell'elenco dei prezzi, c'è un campo autore. Nelle tre offerte, l'autore è lo stesso nome: «lavori2». E nel campo «ultimo salvataggio di» c'è sempre «Ufficio gare».
+> 저도 제 쪽에서 하나 더할게요. 메타데이터예요. 물량내역서, 즉 단가 목록의 네이티브 파일에는 작성자 필드가 있어요. 세 응찰 모두 작성자가 같은 이름 «lavori2»예요. 그리고 «마지막 저장자»에는 늘 «Ufficio gare»가 있어요.
+MARIA: E io ho confrontato le date di creazione: ventisette maggio, dalle ventidue e quattordici alle ventidue e venticinque. Undici minuti per tre file di duecento righe. Per scrivere una cosa così in modo indipendente, occorrerebbe una pazienza che le aziende grandi non hanno la sera tardi.
+> 그리고 제가 생성 날짜를 대조했어요. 5월 27일 22시 14분부터 22시 25분까지예요. 200줄짜리 파일 세 개를 11분에. 이런 걸 독립적으로 쓰려면 큰 회사가 밤늦게는 갖지 못하는 인내심이 필요해요.
+DARIO: Poi c'è il foglio nascosto. In tutti e tre i file c'è un foglio chiamato «Foglio3», nascosto, che contiene una sola cella con la scritta «prova 2». Non c'è nulla altro, solo quella prova, dimenticata dentro il modello come un calzino dentro la lavatrice.
+> 그리고 숨겨진 시트가 있어요. 세 파일 모두에 «Foglio3»이라는 숨겨진 시트가 있고 «prova 2»라고 적힌 셀 하나만 들어 있어요. 다른 건 없고 세탁기 안에 잊힌 양말처럼 서식 안에 남은 시험의 흔적이에요.
+CAMILLA: Una nota da perita, collegata in videochiamata dal laboratorio: nelle carte vere il difetto ripetuto conta più del difetto bello. Un restauratore dice che un falso si tradisce quasi sempre non per l'errore grosso, ma per la stessa piccola esitazione ripetuta, la stessa pennellata sbagliata. Un refuso che torna è una pennellata che torna.
+> 연구실에서 화상으로 연결한 감정사의 한마디예요. 진짜 서류에서도 반복되는 결함이 보기 좋은 결함보다 중요해요. 복원가들은 위작이 큰 실수가 아니라 같은 작은 망설임, 같은 잘못된 붓질의 반복으로 들통난다고 말해요. 되돌아오는 오타는 되돌아오는 붓질이에요.
+LUCA: Ben detto, Camilla, e lo dico senza ironia, il che mi succede una volta all'anno. Però anche tu devi accettare la regola di Graziani: questo è un indicatore forte, non una prova. Noi non diciamo «le tre aziende si sono accordate», diciamo «i tre documenti hanno un'origine comune».
+> 잘 말했어, 카밀라. 아이러니 없이 말하는 거야. 일 년에 한 번 있는 일이지. 하지만 너도 그라치아니의 규칙을 받아들여야 해. 이건 강한 지표지 증거가 아니야. 우리는 «세 회사가 짬짰다»고 하지 않고 «세 서류는 공통 기원을 가진다»고 말해.
+GRAZIANI: Una formula più precisa, se mi permette: «risulta una coincidenza di refusi, di metadati e di modello che richiede una spiegazione». La richiesta di spiegazione tocca ai soggetti competenti, non a noi. A noi tocca documentare con ordine che cosa è uguale, che cosa è diverso, e in quale pagina.
+> 허락하신다면 더 정확한 공식을 드릴게요. «오타와 메타데이터와 서식이 일치하여 설명이 필요하다.» 설명을 요구하는 일은 권한 있는 주체의 몫이고 우리 몫이 아니에요. 우리 몫은 무엇이 같고 무엇이 다른지, 어느 쪽에 있는지를 질서 있게 기록하는 거예요.
+DARIO: Annoto in mio onore: «Ispettore Refuso: tre refusi, tre metadati, un foglio nascosto, zero conclusioni». Ho solo una domanda a margine: il primo in graduatoria, Sole Basso, ha gli stessi refusi? Perché se li avesse, la storia sarebbe diversa, e un po' più rumorosa.
+> 제 영예를 위해 적을게요. «오타 경감: 오타 셋, 메타데이터 셋, 숨은 시트 하나, 결론 없음.» 여백 질문이 하나 있어요. 1위인 «Sole Basso»도 같은 오타가 있나요? 있다면 이야기가 달라지고 조금 더 시끄러워질 테니까요.
+MARIA: Il file di Sole Basso è pulito: nessun «coordinamneto», un altro autore, un altro modello, data di creazione il ventotto maggio alle undici e dieci del mattino. In altre parole, il vincitore non assomiglia alle tre «coperture»: sembra scritto da un'altra mano. Ed è un dettaglio interessante, non è rassicurante.
+> «Sole Basso» 파일은 깨끗해요. «coordinamneto»도 없고 작성자도 서식도 다르고 생성일은 5월 28일 오전 11시 10분이에요. 즉 낙찰 후보는 «들러리 셋»과 닮지 않았어요. 다른 손으로 쓴 것 같아요. 흥미로운 세부지만 안심되는 건 아니에요.
+LUCA: Se i tre sembrano scritti dalla stessa mano, e il primo da un'altra, la domanda successiva è chi ha scritto i tre per rendere credibile il primo. Ma la scriviamo come domanda, non come ipotesi, finché non ci sono altri riscontri.
+> 세 개가 같은 손으로 쓰이고 1위가 다른 손으로 쓰였다면 다음 질문은 1위를 그럴듯하게 만들려고 누가 그 세 개를 썼느냐예요. 하지만 다른 대조 확인이 생길 때까지 가설이 아니라 질문으로 적어 둬요.
+
+# SCENE 7 — RIBASSI, ROTAZIONI, PROBABILITÀ
+MARIA: Passo alla statistica, ma la farò in italiano da bar, così nessuno ha bisogno di una laurea. Idea numero uno: in una gara onesta, i ribassi delle offerte sono sparsi, come le persone in coda a un supermercato. In una gara concordata, a volte si vedono dei grumi, cioè gruppi di ribassi quasi uguali.
+> 통계로 넘어가는데 바에서 쓰는 이탈리아어로 할게요. 학위가 필요 없게요. 첫째 생각. 정직한 입찰에서는 응찰의 할인율이 슈퍼마켓 줄의 사람들처럼 흩어져 있어요. 합의된 입찰에서는 가끔 덩어리가, 즉 거의 같은 할인율의 무리가 보여요.
+MARIA: Qui i grumi sono due: il gruppo basso, a undici e a nove virgola sei, formato da due società indipendenti che sembrano giocare davvero, e il gruppo dei tre, a diciassette virgola ottanta. In mezzo c'è un vuoto, e in cima, da solo, c'è il ventisette virgola quattro. Una gara onesta non ha di solito un buco così nitido.
+> 덩어리는 두 개예요. 낮은 쪽은 11.2와 9.6으로 정말 경기를 하는 듯한 독립 회사 둘이고, 다른 하나는 17.80의 세 곳이에요. 중간에는 빈 곳이 있고 맨 위에 혼자 27.4가 있어요. 정직한 입찰은 보통 이렇게 또렷한 구멍을 만들지 않아요.
+LUCA: Aspetta, spiegami come lo spiegherebbe a Teresa. Perché dovrebbero quei tre mettersi lì al diciassette e ottanta, dove non vincono, quando potrebbero giocare più in basso e provarci davvero?
+> 잠깐, 테레사께 설명하듯 설명해 줘. 그 세 곳은 왜 이기지도 못하는 17.80에 모여 있어야 하지? 더 낮게 써서 진짜로 도전할 수도 있는데.
+MARIA: Per due motivi, semplificati. Primo, il metodo di calcolo della soglia di anomalia usa le medie dei ribassi: se metti tre offerte vicine in un punto preciso, sposti la media e quindi la soglia, in modo che il tuo amico stia appena dopo o appena prima di una certa linea. Secondo, tre offerte mantengono la gara «apparentemente competitiva», e nessuno chiede di rifare.
+> 단순화한 이유 두 가지예요. 첫째, 이상 기준선 계산 방식은 할인율의 평균을 쓰기 때문에 가까운 응찰 세 개를 정확한 지점에 두면 평균이 움직이고 기준선도 따라 움직여서 친구가 어떤 선 바로 앞이나 바로 뒤에 있게 돼요. 둘째, 응찰 세 개가 있으면 입찰이 «겉으로는 경쟁적»으로 보이고 아무도 다시 하자고 하지 않아요.
+DARIO: In sintesi: i tre figuranti recitano il pubblico, e il primo recita l'attore. Per questo, al teatro, Aldo direbbe che la scena ha una claque.
+> 요약하면 엑스트라 세 명이 관객 역을 하고 1위가 배우 역을 하는 거예요. 그래서 극장에서라면 알도는 이 장면에 박수부대가 있다고 했을 거예요.
+VENTURI: Con una cautela: la soglia vuole dire che il primo, a ventisette virgola quattro, è oltre la soglia di ventiquattro virgola nove. Se la soglia fosse stata costruita per far vincere il primo, il primo sarebbe appena sotto la soglia, non sopra. Il fatto che sia sopra può voler dire che i calcoli sono stati sbagliati, o che a loro basta arrivare alla verifica.
+> 단서가 하나 있어요. 기준선이 뜻하는 건 27.4의 1위가 24.9를 넘었다는 거예요. 기준선이 1위를 이기게 하려고 만들어졌다면 1위는 기준선 바로 아래에 있었을 거예요. 위에 있다는 건 계산이 틀렸다는 뜻일 수도 있고 심사까지 가는 것으로 충분하다는 뜻일 수도 있어요.
+LUCA: «A loro basta arrivare alla verifica» è una frase che non capisco: perché dovrebbero volere un controllo? Ho sempre pensato che chi bara voglia silenzio.
+> «심사까지 가는 걸로 충분하다»는 말은 이해가 안 돼요. 왜 심사를 원하죠? 속이는 사람은 침묵을 원한다고 늘 생각했어요.
+MARIA: Perché durante la verifica si può rimodulare l'offerta, spostare costi da una voce all'altra senza cambiare il prezzo totale, e riscrivere le giustificazioni con più calma. La verifica non è per forza un nemico: è un secondo tempo, in cui il concorrente può chiarire e il suo conto, se ben spostato, regge.
+> 심사 중에는 총액을 바꾸지 않고 비용을 한 항목에서 다른 항목으로 옮기며 소명을 더 차분히 다시 쓸 수 있기 때문이에요. 심사는 반드시 적이 아니에요. 후반전이라서 경쟁자가 설명하고 계산을 잘 옮기면 버틸 수 있어요.
+LUCA: Quindi la risposta di Mancini è importante anche per questo: se chiede integrazioni precise, voce per voce, riduce lo spazio per spostare i costi. Idea numero due, Maria?
+> 그래서 만치니의 대응이 이 점에서도 중요하군요. 항목별로 정확히 보완을 요구하면 비용을 옮길 공간이 줄어요. 두 번째 생각은요, 마리아?
+MARIA: Idea numero due: la rotazione. Ho scaricato dal portale regionale le cinque gare più simili degli ultimi quattro anni, strade e viadotti in Calabria e Basilicata sopra i cento milioni. Nelle cinque gare partecipano sempre quattro società, a volte da sole, a volte in RTI diversi, e i vincitori sono stati, nell'ordine, A, B, C, A, B.
+> 두 번째 생각은 돌림이에요. 지역 포털에서 최근 4년간 가장 비슷한 입찰 다섯 건을 내려받았어요. 칼라브리아와 바실리카타의 1억 유로 이상 도로·고가교예요. 다섯 건 모두 같은 네 회사가 참여하고, 때로는 단독으로 때로는 다른 RTI로 나왔고 낙찰자는 순서대로 A, B, C, A, B였어요.
+DARIO: Sembra il tavolo della domenica, in cui ognuno porta il dolce a turno. Solo che qui il dolce è un'autostrada.
+> 일요일 식탁 같네요. 모두가 돌아가며 디저트를 가져오는. 다만 여기서는 디저트가 고속도로예요.
+MARIA: Un conto in italiano da bar: se quattro società avessero le stesse probabilità, e i vincitori fossero indipendenti, la probabilità di vedere proprio la sequenza A, B, C, D e di nuovo A, B è bassa, circa una su mille. Non è una prova, perché le società possono essere specializzate in zone diverse, ma è un indicatore che vale una riga rossa.
+> 바에서 쓰는 말로 계산하면, 네 회사의 확률이 같고 낙찰자가 독립적이라면 A, B, C, A, B 같은 순서를 볼 확률은 낮아요. 대략 천 번에 한 번이에요. 회사들이 지역마다 전문화되었을 수 있어서 증거는 아니지만 빨간 줄 한 줄의 가치가 있는 지표예요.
+VENTURI: E in più, in tutte e cinque le gare, il vincitore aveva un ribasso nettamente più alto del secondo, mentre gli altri tre erano raggruppati. Questo lo vedo spesso nei fascicoli: chi vince non vince di poco, vince da solo, e gli altri formano un piccolo coro.
+> 게다가 다섯 건 모두에서 낙찰자의 할인율이 2위보다 확연히 높았고 나머지 셋은 뭉쳐 있었어요. 제 수사 서류에서 자주 보는 모양이에요. 이기는 쪽은 근소하게 이기지 않고 혼자 이기고 다른 쪽은 작은 합창단을 이뤄요.
+LUCA: Chiedo il contro-argomento, come ogni volta: sono quattro società grandi in una regione, quindi è normale che si conoscano e che partecipino sempre. E quando una vince, le altre sanno che non hanno speranze, e giocano alto.
+> 늘 하던 대로 반론을 구해요. 한 지역의 큰 회사 네 곳이니까 서로 알고 늘 참여하는 게 정상이에요. 한 곳이 이기면 나머지는 희망이 없다는 걸 알고 높게 쓰고요.
+MARIA: Lo scrivo: «spiegazione innocente: mercato concentrato, capacità limitata di mobilitare più cantieri contemporaneamente». Ho un'ultima riga, che metto in giallo e non in rosso: il vincitore di ogni gara paga subito dopo subappalti ai tre perdenti. Questo non è illegale, ma è esattamente il tipo di cosa che si guarda con una lente.
+> 적을게요. «무죄 설명: 집중된 시장, 여러 현장을 동시에 움직일 능력의 한계.» 마지막 줄은 빨강이 아니라 노랑으로 넣을게요. 각 입찰의 낙찰자가 곧이어 세 패자에게 하도급을 준다는 것이에요. 불법은 아니지만 돋보기로 봐야 하는 종류의 일이에요.
+DARIO: E io propongo un titolo per la slide: «Giro, giro tondo, casca il mondo, casca l'appalto». Maria ha detto che non lo mettiamo, ma lo scrivo qui, nella chat interna, e lo metto in un cassetto.
+> 슬라이드 제목을 제안해요. «빙글빙글 돌아라, 세상이 쓰러지고 입찰이 쓰러진다.» 마리아가 안 넣는다고 했지만 내부 대화창에 적어 서랍에 넣어 둘게요.
+
+# SCENE 8 — LA VIA LEGALE
+GRAZIANI: Ora fermiamoci e mettiamo in ordine che cosa possiamo fare, perché abbiamo tre tentazioni sbagliate: telefonare all'RTI, scrivere ai giornali, e portare tutto al direttore della SAAM come un regalo di compleanno. Nessuna delle tre è la via giusta, e la via giusta è l'esposto.
+> 이제 멈추고 우리가 할 수 있는 일을 정리하죠. 잘못된 유혹이 셋 있어요. RTI에 전화하기, 신문에 쓰기, SAAM 대표에게 생일 선물처럼 가져가기. 셋 다 옳은 길이 아니고 옳은 길은 에스포스토, 즉 신고서예요.
+LUCA: Per chi ascolta da Todi: l'«esposto» è una segnalazione scritta alla procura, che racconta fatti e chiede una valutazione. Non è un'accusa e non è una querela: è un modo di dire «guardate qui», con le carte in ordine.
+> 토디에서 듣는 분들을 위해 말하면, «에스포스토»는 사실을 적고 검토를 요청하는 검찰 앞 서면 신고예요. 고발도 고소도 아니에요. 서류를 정리해서 «여기를 보세요»라고 말하는 방식이죠.
+GRAZIANI: Il mio schema, in cinque parti. Prima parte, i fatti: sei offerte, ribassi, soglia, avvio della verifica il primo giugno. Seconda parte, le fonti: ogni dato ha un documento, un numero di pagina, e il verbale di consegna con l'impronta del disco. Terza parte, gli indicatori: refusi, metadati, foglio nascosto, grumo dei ribassi, rotazione storica.
+> 제 틀은 다섯 부분이에요. 첫째 사실. 여섯 건의 응찰, 할인율, 기준선, 6월 1일의 심사 개시. 둘째 출처. 모든 자료에 문서와 쪽수, 디스크 지문이 담긴 인수 조서가 있어요. 셋째 지표. 오타, 메타데이터, 숨은 시트, 할인율 덩어리, 과거 돌림이에요.
+GRAZIANI: Quarta parte, le spiegazioni alternative, e questa non è una cortesia ma un obbligo di serietà: consulente comune, mercato concentrato, abitudini del settore. Quinta parte, le richieste: acquisire i file e i log di caricamento sul portale, ascoltare i funzionari competenti nei modi di legge, e verificare le giustificazioni con i riferimenti pubblici.
+> 넷째는 대안적 설명이에요. 호의가 아니라 진지함의 의무예요. 공통 컨설턴트, 집중된 시장, 업계 관행. 다섯째는 요청이에요. 파일과 포털 업로드 로그의 취득, 법에 따라 권한 있는 공무원 청취, 공공 기준을 통한 소명 검증이에요.
+VENTURI: Aggiungo una richiesta concreta, che non è nostra ma della procura: i log del portale, cioè l'indirizzo da cui sono stati caricati i tre file e l'orario. Se i tre file sono stati caricati dallo stesso punto nello stesso minuto, sarebbe un riscontro molto più forte del refuso. Ma serve il decreto: non chiediamo nulla al portale per telefono.
+> 구체적인 요청 하나를 더할게요. 우리가 아닌 검찰의 몫이에요. 포털 로그, 즉 세 파일이 어느 주소에서 몇 시에 올라갔는지예요. 같은 곳에서 같은 분에 올라갔다면 오타보다 훨씬 강한 대조 확인이 될 거예요. 하지만 결정서가 필요해요. 포털에는 전화로 아무것도 요청하지 않아요.
+VITTORIA: Adesso chiamo Carrera, in vivavoce, e gli faccio sentire il tono: non voglio che pensi a un'accusa. Graziani, tu intervieni se una parola mi sfugge.
+> 이제 카레라에게 스피커폰으로 전화해서 어조를 들려줄게요. 고발이라고 생각하지 않게요. 그라치아니, 제가 놓치는 낱말이 있으면 끼어들어요.
+CARRERA: Direttrice, sono io, ho appena lasciato un'udienza e mi trovo in corridoio, quindi parlo come uno che deve tornare dentro tra due minuti. Mi dica la cosa in tre frasi, perché poi mi dovrà dire se ho capito il disegno.
+> 국장님, 접니다. 방금 심리에서 나와 복도에 있어서 2분 뒤 돌아가야 하는 사람처럼 말하겠습니다. 세 문장으로 말씀해 주세요. 그러면 제가 그림을 이해했는지 말씀해 주셔야 하니까요.
+VITTORIA: Prima: l'offerta prima in graduatoria è oltre la soglia, e la sua giustificazione ha due punti deboli, il costo del lavoro sotto le tabelle e un preventivo scaduto. Seconda: le tre offerte seguenti hanno refusi, metadati e un foglio nascosto in comune. Terza: ci sono cinque gare precedenti con una rotazione dei vincitori.
+> 첫째, 순위 1위 응찰이 기준선을 넘었고 소명에는 약점 두 개가 있어요. 표보다 낮은 인건비와 만료된 견적서요. 둘째, 뒤따르는 세 응찰에는 공통의 오타와 메타데이터와 숨은 시트가 있어요. 셋째, 낙찰자가 돌아가며 나온 과거 입찰 다섯 건이 있어요.
+CARRERA: Ho capito il disegno, e vi dico che cosa mi serve. Mi serve un esposto di poche pagine, senza aggettivi, con una tabella di fonti, e una pagina separata con le spiegazioni alternative. Poi chiederò il decreto per i log del portale e, in un secondo tempo, l'audizione del RUP, nelle forme di legge.
+> 그림은 이해했습니다. 필요한 걸 말씀드리죠. 형용사 없는 몇 쪽짜리 에스포스토와 출처 표, 그리고 대안적 설명을 담은 별도 한 쪽이 필요합니다. 그다음 제가 포털 로그 결정서를 요청하고 나중에 법 절차에 따라 RUP의 청취를 하겠습니다.
+GRAZIANI: Dottor Carrera, una precisazione sul perimetro: non contatteremo alcun dipendente della stazione appaltante, e il nome di chi ha firmato la lettera della verifica compare nel fascicolo solo come firmatario, senza alcuna valutazione.
+> 카레라 검사님, 범위에 관한 정정 하나입니다. 발주처 직원은 아무도 접촉하지 않고, 심사 서한에 서명한 사람의 이름은 평가 없이 서명자로만 서류에 나옵니다.
+CARRERA: Giusto, e lo apprezzo: i nomi come quello vanno trattati con il guanto, perché una persona che si espone dall'interno ha bisogno di una porta aperta, non di una luce puntata. Per ora, un fatto basta. Mi mandi la bozza entro domani sera, e io mi riservo un parere venerdì.
+> 맞습니다, 높이 평가합니다. 그런 이름은 장갑을 끼고 다뤄야 해요. 내부에서 자신을 드러내는 사람에게 필요한 건 비추는 빛이 아니라 열린 문이니까요. 지금은 사실 하나로 충분합니다. 초안은 내일 저녁까지 보내 주시고 저는 금요일에 의견을 드리겠습니다.
+LUCA: Dottor Carrera, una domanda da profano, come lei ci insegna: che cosa dobbiamo fare per non far sembrare l'esposto una pressione sulla verifica di Mancini? Perché la verifica è in corso, e un'indagine che arriva nel mezzo può cambiare il comportamento di chi la conduce.
+> 카레라 검사님, 검사님이 가르쳐 주신 대로 비전문가의 질문입니다. 에스포스토가 만치니의 심사에 대한 압박으로 보이지 않게 하려면 어떻게 해야 할까요? 심사가 진행 중이라서 중간에 끼어드는 수사는 심사하는 사람의 행동을 바꿀 수 있습니다.
+CARRERA: Domanda buona. L'esposto non si manda alla stazione appaltante, ma alla procura, e il fascicolo non si cita nella verifica: la verifica va avanti con le sue regole, e se il RUP la completa in modo serio, è la prova migliore che il sistema funziona. Ora devo rientrare: buon lavoro, e non dimenticate di mangiare.
+> 좋은 질문입니다. 에스포스토는 발주처가 아니라 검찰에 보내고 서류는 심사에서 인용하지 않습니다. 심사는 자기 규칙대로 가고, RUP가 그걸 진지하게 마무리한다면 그게 제도가 작동한다는 최고의 증거입니다. 이제 들어가 봐야 합니다. 수고하시고 먹는 것도 잊지 마세요.
+VITTORIA: Ha detto «non dimenticate di mangiare», che da un magistrato è una forma di tenerezza. Bene: bozza entro domani sera, tre mani, e Graziani firma l'impianto. Dario, ti metto a controllare che ogni numero nell'esposto abbia una pagina, e Maria, che ogni pagina abbia una data.
+> «먹는 것도 잊지 마세요»라고 했네요. 검사에게서 나온 말로는 다정함의 한 형태예요. 좋아요. 초안은 내일 저녁까지, 세 사람이 쓰고 그라치아니가 골격에 서명해요. 다리오, 에스포스토의 모든 숫자에 쪽수가 있는지 확인해요. 마리아는 모든 쪽에 날짜가 있는지 확인하고요.
+
+# SCENE 9 — L'APERITIVO A MONTI [일상]
+CAMILLA: Eccomi, e prima di sedermi dichiaro che ho camminato venti minuti con un portatile di diciotto chili e una testa piena di pigmenti. Per favore, uno spritz con poco ghiaccio e un'oliva grande, di quelle che sembrano un piccolo problema di coscienza. Luca, ti vedo più rilassato del solito: miracolo o inganno?
+> 저 왔어요. 앉기 전에 선언해요. 18킬로 노트북과 안료로 가득 찬 머리로 20분을 걸었어요. 얼음 적은 스프리츠 하나와 작은 양심의 문제처럼 보이는 큰 올리브 하나 부탁해요. 루카, 평소보다 편해 보이네요. 기적인가요, 속임수인가요?
+LUCA: Né l'uno né l'altro: il caffè di oggi era tiepido, il pranzo è stato buono, e abbiamo scoperto che tre aziende che non si conoscono scrivono «un pò» con l'accento sbagliato. Non si può pretendere di più da una mercoledì di giugno.
+> 둘 다 아니야. 오늘 커피는 미지근했고 점심은 맛있었고 서로 모른다는 세 회사가 «un pò»에 틀린 억양을 쓴다는 걸 알아냈어. 6월 수요일에 그 이상은 기대할 수 없지.
+DARIO: Ho portato anche Maria, che ha insistito per pagare lo spritz con la regola «chi ha trovato la rotazione offre il primo giro». Ho risposto che era la prima volta che una rotazione mi costava due euro e mezzo, e che accetto il principio, ma non l'importo.
+> 마리아도 데려왔어요. «돌림을 찾은 사람이 첫 잔을 낸다»는 규칙으로 스프리츠를 꼭 내겠다고 했어요. 돌림이 저에게 2.5유로짜리라는 건 처음이라 원칙은 받아들이지만 금액은 아니라고 했어요.
+MARIA: Dario ha pagato lo spritz e io ho pagato le patatine, quindi in realtà la gara è in parità, e non ci sono ribassi sospetti. Camilla, hai visto qualcosa di nuovo, in laboratorio? Questa mattina ho pensato a te quando Dario ha mostrato gli accenti sbagliati.
+> 다리오가 스프리츠를 냈고 제가 감자칩을 냈으니 사실 경쟁은 무승부고 의심스러운 할인도 없어요. 카밀라, 연구실에서 새로운 걸 봤어요? 오늘 아침 다리오가 틀린 억양을 보여 줬을 때 당신 생각이 났어요.
+CAMILLA: Ho una scoperta di cantiere piccola ma carina: in un quadro che sto studiando, una firma è stata ripassata con un inchiostro più recente, e quando ripassi una firma tendi a tremare nello stesso punto, sempre la «e». Come i vostri refusi, la stessa esitazione torna. Chiamatemi «detective della pennellata», se volete concorrere con Dario.
+> 작은 현장 발견이 하나 있어요. 연구 중인 그림에서 서명이 더 새로운 잉크로 덧그려졌어요. 서명을 덧그리면 같은 지점에서, 늘 «e»에서 떨게 돼요. 당신들의 오타처럼 같은 망설임이 돌아와요. 다리오와 겨루고 싶다면 «붓질 탐정»이라고 불러요.
+DARIO: Non ammetto concorrenza, ma ammetto un brindisi: alla prima volta in cui i nostri due mestieri, quello dei refusi e quello delle pennellate, hanno la stessa parola in tasca. E ammetto anche che il supplì al telefono, qui, è fantastico: guardatelo, ha il formaggio che fila, come un buon rinvio al giudizio.
+> 경쟁은 인정하지 않지만 건배는 인정해요. 오타의 직업과 붓질의 직업이 처음으로 같은 낱말을 주머니에 넣게 된 순간을 위해서요. 그리고 여기 수플리가 환상적이라는 것도 인정해요. 보세요, 좋은 기소처럼 치즈가 길게 늘어나요.
+LUCA: Dario, non paragonare un supplì a un rinvio a giudizio, o domani Graziani ti toglie il microfono. Camilla, posso farti una domanda da civile? Se tutta la giornata è fatta di numeri e di indizi che non diventano mai conclusioni, come fai a non impazzire, di notte?
+> 다리오, 수플리를 기소에 비교하지 마. 내일 그라치아니가 마이크를 빼앗을 거야. 카밀라, 민간인 질문 하나 해도 될까? 하루가 결론이 되지 않는 숫자와 단서로만 이루어졌다면 밤에 어떻게 미치지 않아?
+CAMILLA: Mi siedo con una cosa concreta, per esempio con un colore. Quando restauro, penso che la pazienza sia un modo di rispettare ciò che non conosco ancora. Se la chiami «indizio», ti sembra di avere poco; se la chiami «inizio», di colpo ti sembra di avere una strada.
+> 구체적인 것과 함께 앉아요. 예를 들면 색 하나와요. 복원할 때 인내는 내가 아직 모르는 것을 존중하는 방법이라고 생각해요. «indizio(단서)»라고 부르면 적게 가진 것 같고 «inizio(시작)»라고 부르면 갑자기 길이 생긴 것 같아요.
+MARIA: Indizio, inizio: una sola lettera di differenza, e il mio quaderno ne è la prova. Per me il segreto è fare una lista di tre cose finite ogni sera: oggi, i refusi, i ribassi, la rotazione. Quando ne ho tre, chiudo il quaderno, e il cervello si siede al tavolo con me.
+> indizio, inizio. 한 글자 차이고 제 공책이 그 증거예요. 저에게 비결은 매일 저녁 끝낸 일 세 가지를 적는 거예요. 오늘은 오타, 할인율, 돌림이에요. 세 개가 되면 공책을 덮고 뇌가 저와 같은 식탁에 앉아요.
+DARIO: E io, che cosa faccio per non impazzire? Mi mangio un supplì. Tra parentesi, domani devo fare le note a piè di pagina per l'esposto, e vi chiedo il permesso di sognare ancora la virgola che scappa. Non rinuncio al retino per le farfalle.
+> 저는 미치지 않으려고 뭘 하느냐고요? 수플리를 먹어요. 참고로 내일 에스포스토의 각주를 만들어야 해서 도망치는 쉼표 꿈을 또 꿔도 되는지 허락을 구해요. 잠자리채는 포기하지 않아요.
+LUCA: Permesso accordato, a una condizione: al prossimo pranzo del venerdì, il dolce lo offri tu, e scegli un posto dove il caffè sia caldo. Sono due condizioni, ma la seconda è la vera.
+> 허락해. 한 가지 조건으로. 다음 금요일 점심의 디저트는 네가 사고, 커피가 뜨거운 곳을 골라. 조건이 두 개지만 진짜는 두 번째야.
+CAMILLA: Brindo a una cosa semplice: alla cena di domenica a Todi, se Teresa ci vuole ancora, e alla frittata che questa volta mi riuscirà. Alla vostra salute, e a tutti i refusi che non abbiamo ancora letto.
+> 단순한 것을 위해 건배해요. 테레사가 아직 우리를 원하신다면 일요일 토디 저녁 식사를 위해, 그리고 이번에는 성공할 프리타타를 위해서요. 여러분의 건강을 위해, 그리고 아직 읽지 못한 모든 오타를 위해서요.
+MARIA: Alla salute, e ora basta politica degli appalti: raccontatemi di Teresa. Luca, è vero che ti ha chiamato quattro volte oggi e hai lasciato il telefono nel cassetto per tutta la riunione?
+> 건강을 위해, 그리고 이제 입찰 정치는 그만해요. 테레사 이야기를 해 줘요. 루카, 오늘 네 번이나 전화하셨는데 회의 내내 전화기를 서랍에 두었다는 게 사실이에요?
+LUCA: È vero, e mi sento in colpa come un attore che dimentica la battuta nella prima. La richiamo adesso, qui fuori, in dieci minuti, così se mi riprendete il bicchiere non mi accorgo di niente.
+> 사실이에요. 초연에서 대사를 잊은 배우처럼 죄책감이 들어. 지금 바로 밖에서 10분 안에 다시 전화할게. 너희가 내 잔을 가져가도 모를 거야.
+
+# SCENE 10 — TELEFONATA A TODI [일상]
+TERESA: Pronto, Luca? Quattro volte ti ho chiamato, e alla quarta ho pensato: «adesso chiamo la questura e dico che mio figlio è sparito in una gara». Tuo padre mi ha detto di non farlo, perché la questura di Todi è piccola, e non vorrei far fare brutta figura a nessuno.
+> 여보세요, 루카? 네 번 전화했고 네 번째에는 생각했지. «이제 경찰서에 전화해서 우리 아들이 입찰 속에서 사라졌다고 해야지.» 네 아버지가 말렸어. 토디 경찰서는 작아서 누구 체면도 구기기 싫다면서.
+LUCA: Mamma, scusa, ero in una riunione dove non si può avere il telefono, e adesso sono fuori a prendere aria insieme agli altri. Sto bene, ho mangiato pasta e ceci, e per una volta il caffè non era tiepido: non lo dico alla ragione, lo dico a te.
+> 엄마, 미안해요. 전화기를 못 가지는 회의였고 지금은 다른 사람들과 바람 쐬러 나왔어요. 잘 지내요. 병아리콩 파스타를 먹었고 이번에는 커피가 미지근하지 않았어요. 이성한테 하는 말이 아니라 엄마한테 하는 말이에요.
+TERESA: Pasta e ceci, bravo, e Aldo ha detto che hai lo stesso tono di quando eri bambino e dicevi «ho già fatto i compiti» con i compiti in cartella. Aldo, vieni qui, vieni a parlare con tuo figlio, che ti dice delle cose da persona adulta.
+> 병아리콩 파스타라, 잘했다. 그리고 알도가 네 목소리가 어릴 때 가방에 숙제를 넣어 두고 «숙제 다 했어요»라고 하던 때와 같다고 하더라. 알도, 이리 와요. 아들하고 말해요. 어른처럼 말한대요.
+ALDO: «Se vuoi che il pubblico ti creda, non gridare». Così scrive il vecchio capocomico, e io la ripeto da quarant'anni. Luca, figlio mio, sono qui con una penna rossa in mano, perché mi sono messo a correggere il copione di una commedia amatoriale del paese, e sai che cosa ho trovato?
+> «관객이 믿어 주길 바란다면 소리 지르지 마라.» 옛 단장이 쓴 말이고 나는 40년째 되풀이한다. 루카, 아들아, 빨간 펜을 들고 있단다. 마을 아마추어 연극 대본을 고치기 시작했는데 뭘 찾았는지 아니?
+LUCA: Dimmelo, papà, ma ti avverto che oggi ho passato otto ore con i refusi, quindi un po' di sensibilità la devi avere.
+> 말해 보세요, 아빠. 하지만 오늘 여덟 시간을 오타와 보냈다는 걸 알려 드리니 어느 정도 공감해 주세요.
+ALDO: Ho trovato che il copione, che hanno ricopiato in tre, cioè il Gianni, la Pina e il nipote del sindaco, ha lo stesso errore in tre punti: «quasi» scritto con una «w», e in tutti e tre c'è la stessa riga saltata a pagina nove. Un suggeritore lo sa: quando tre copisti sbagliano nello stesso punto, non hanno copiato l'uno dall'altro per caso, hanno copiato dallo stesso originale.
+> 세 사람, 즉 잔니와 피나와 시장 조카가 베낀 대본에 같은 오류가 세 군데 있더구나. «quasi»를 w로 썼고 세 본 모두 9쪽에서 같은 줄이 빠졌어. 프롬프터는 알지. 세 필경사가 같은 곳에서 틀리면 서로를 우연히 베낀 게 아니라 같은 원본을 베낀 거다.
+LUCA: Papà, non ti ho detto niente di quello che facciamo oggi, e tu mi stai già raccontando il mio lavoro. Hai un orecchio che sembra attaccato al telefono del Palazzo.
+> 아빠, 오늘 우리가 하는 일을 아무 말도 안 했는데 벌써 제 일을 이야기하시네요. 귀가 팔라초 전화기에 붙어 있는 것 같아요.
+ALDO: Il teatro è la scuola di tutto, figlio mio: copisti, copioni, entrate fuori tempo. Aggiungo una regola, che sai già, ma la ripeto: un errore ripetuto non dice chi è il colpevole, dice solo che c'è un originale. Per trovare l'autore, devi guardare le mani, non le pagine.
+> 극장은 모든 것의 학교란다, 아들아. 필경사, 대본, 어긋난 등장까지. 규칙 하나를 더하마. 이미 알겠지만 되풀이하마. 반복된 오류는 누가 범인인지 말해 주지 않고 원본이 있다는 것만 말해 준다. 저자를 찾으려면 쪽이 아니라 손을 봐야 해.
+TERESA: Ora basta teatro, fate parlare me: domenica prossima, a Todi, ci siete? Ho comprato un pezzo di agnello più piccolo, perché l'altro era troppo, e ho pensato a una torta di mele senza zucchero per tuo padre, che il medico ha detto di fare attenzione.
+> 이제 연극은 그만하고 나한테 말하게 해요. 다음 일요일 토디에 올 거니? 저번 양고기는 너무 많아서 더 작은 걸 샀고 네 아버지는 의사가 조심하라고 해서 설탕 없는 사과 파이를 생각했단다.
+LUCA: Domenica non lo so, mamma, perché abbiamo in programma un viaggio di lavoro lunedì, e potrebbe essere in Calabria. Però ti prometto che se non posso venire domenica, vengo il sabato sera e riparto alle sei del mattino.
+> 일요일은 모르겠어요, 엄마. 월요일에 출장이 계획돼 있고 칼라브리아일 수 있어요. 하지만 일요일에 못 가면 토요일 저녁에 가서 아침 6시에 떠난다고 약속해요.
+TERESA: Calabria! Allora portami la 'nduja, ma quella vera, non quella dei turisti, e dì al calabrese di turno che mi ricordo ancora la ragazza di Cosenza che mi vendeva il peperoncino nel mercato di Todi trent'anni fa. Non so perché te lo dico: mi è venuto così.
+> 칼라브리아라고! 그럼 은두야를 사 와라. 관광객용 말고 진짜로. 그리고 칼라브리아 사람을 만나면 30년 전 토디 시장에서 고추를 팔던 코센차 아가씨를 아직 기억한다고 전해 줘. 왜 이런 말을 하는지 모르겠다. 그냥 떠올랐어.
+LUCA: Prometto la 'nduja e il messaggio, ma nessun nome: non scriverlo da nessuna parte, mamma, è una regola della casa. Papà, un'ultima cosa: tienila, quella penna rossa, e se un giorno devi correggere un copione più importante, non farlo da solo.
+> 은두야와 전언은 약속해요. 하지만 이름은 안 돼요. 어디에도 적지 마세요, 엄마. 집안 규칙이에요. 아빠, 마지막으로 하나만요. 그 빨간 펜을 잘 가지고 계세요. 언젠가 더 중요한 대본을 고쳐야 한다면 혼자 하지 마세요.
+ALDO: «Il sipario scende, ma il suggeritore resta nella buca». Buonanotte, Luca, e abbraccia Camilla, che ha una bella voce da prima attrice. Chiudo, perché tua madre mi guarda come quando devo spegnere la televisione.
+> «막은 내려가도 프롬프터는 박스에 남는다.» 잘 자라, 루카. 그리고 카밀라를 안아 주렴. 주연배우 같은 좋은 목소리를 가졌어. 끊는다. 네 엄마가 텔레비전 꺼야 할 때처럼 쳐다보는구나.
+
+# SCENE 11 — LE DICIASSETTE VOCI
+DARIO: Luca, scusa se ti scrivo di nuovo, ma sono tornato al Palazzo a ritirare il caricabatterie e non sono riuscito a uscire. Ho aperto il file di Sole Basso, quello pulito, e ho scoperto che il listino non è il solito: ha una colonna in più, che si chiama «coordinamento», e questa colonna ha una cosa strana.
+> 루카, 또 써서 미안해요. 충전기를 가지러 팔라초에 돌아왔다가 못 나갔어요. 깨끗한 «Sole Basso» 파일을 열었는데 단가표가 평소와 달라요. «coordinamento»라는 열이 하나 더 있고 그 열에 이상한 게 있어요.
+LUCA: Sono già in strada, torno su. Maria è con te? E Dario, per favore, non toccare niente nel file originale: lavora sulla copia, e annota l'ora in cui l'hai aperto, perché se è la cosa che penso, quell'ora la chiederà un giudice.
+> 벌써 길에 있어서 올라가요. 마리아도 같이 있어요? 다리오, 원본 파일은 아무것도 건드리지 마. 사본으로 작업하고 연 시각을 적어 둬. 내가 생각하는 그것이라면 판사가 그 시각을 물을 거야.
+MARIA: Sono qui, e confermo: Dario ha lavorato sulla copia, e io ho scritto l'ora, le ventuno e trentadue. Abbiamo davanti l'elenco dei prezzi unitari di Sole Basso, trecentoquaranta voci, e sul lato destro la colonna «coordinamento», quasi tutta vuota.
+> 여기 있어요. 확인해요. 다리오는 사본으로 작업했고 제가 시각을 적었어요. 21시 32분이에요. 화면에는 «Sole Basso»의 단가 목록, 340개 항목이 있고 오른쪽에 «coordinamento»열이 있는데 거의 비어 있어요.
+LUCA: Quasi tutta vuota: la parola importante è «quasi». Dario, tu hai già contato le celle piene?
+> «거의 비어 있다»에서 중요한 낱말은 «거의»야. 다리오, 채워진 셀은 벌써 세어 봤어?
+DARIO: Diciassette. Diciassette celle piene su trecentoquaranta, e in quelle diciassette, il prezzo unitario non è basso, ma alto: tra due e quattro volte il prezzo di riferimento regionale. E tutte le altre trecentoventitré voci, invece, sono sotto il prezziario, come se l'offerta avesse spostato tutta la sua pelle in diciassette punti.
+> 17개예요. 340개 중 17개 셀이 채워져 있고 그 17개에서 단가는 낮지 않고 높아요. 지역 기준가의 2배에서 4배예요. 나머지 323개 항목은 오히려 가격표보다 낮아요. 마치 응찰이 자기 이익을 전부 17곳으로 옮긴 것처럼요.
+MARIA: Ho guardato la relazione giustificativa, pagina cinquantasei, e dice una frase che prima non avevo notato: «l'utile d'impresa è recuperato attraverso i servizi di coordinamento previsti dal capitolato, nelle voci contrassegnate». Le «voci contrassegnate» sono quelle diciassette.
+> 소명서 56쪽을 봤어요. 전에는 못 본 문장이 있어요. «기업 이윤은 시방서에 정해진 조정 용역으로, 표시된 항목에서 회수한다.» «표시된 항목»이 바로 그 17개예요.
+LUCA: Rileggo la frase, perché è quella che ricorderemo: la giustificazione dice che l'offerta non perde, perché il margine è nelle diciassette voci. Quindi il prezzo basso non è un prezzo basso, è un prezzo basso sulle voci che non cambiano e un prezzo alto sulle voci che possono cambiare.
+> 그 문장을 다시 읽어요. 우리가 기억할 문장이니까요. 소명은 응찰이 손해 보지 않는다고 말해요. 이윤이 17개 항목에 있어서요. 그러니 낮은 가격은 낮은 가격이 아니라, 변하지 않는 항목에서는 낮고 변할 수 있는 항목에서는 높은 가격이에요.
+DARIO: E c'è di più, ed è il pezzo che mi ha fatto restare al Palazzo: quelle diciassette voci sono le stesse diciassette che nella nostra mappa del diciannove maggio avevamo segnato come «punti probabili di variante». Non quasi le stesse, le stesse. Ho controllato i numeri di riga due volte.
+> 더 있어요. 제가 팔라초에 남게 한 부분이에요. 그 17개 항목은 5월 19일 우리 지도에서 «변경 가능성이 높은 지점»으로 표시해 둔 17개와 같아요. 거의 같은 게 아니라 똑같아요. 행 번호를 두 번 확인했어요.
+MARIA: E nella colonna «coordinamento», accanto a ciascuna, c'è un rimando alla clausola dodici punto tre, quella dei «soggetti che abbiano storicamente prestato servizi di coordinamento». In pratica, chi coordina le varianti è già scritto nei prezzi: l'offerta non ha bisogno di vincere sulla carta, perché vince nei cambiamenti.
+> 그리고 «coordinamento»열의 각 항목 옆에 12.3조, 즉 «조정 용역을 역사적으로 제공한 주체» 조항을 가리키는 표시가 있어요. 사실상 변경을 누가 조정하는지가 이미 가격에 쓰여 있어요. 응찰은 종이 위에서 이길 필요가 없어요. 변경에서 이기니까요.
+LUCA: Quindi il quadro è questo: le tre società di copertura mi sembrano costruire la soglia, la prima offerta passa dalla verifica spiegando che recupera il margine nelle varianti, e le varianti le coordina chi è nominato dalla clausola dodici punto tre. Una scatola dentro una scatola.
+> 그러면 그림은 이렇네요. 들러리 세 곳은 기준선을 만드는 것으로 보이고, 1위 응찰은 변경에서 이윤을 회수한다고 설명해 심사를 통과하고, 변경은 12.3조에 지명된 사람이 조정해요. 상자 안의 상자예요.
+DARIO: Una matrioska, direi, con la bambola più piccola che si chiama «l'architetto». Nessun refuso, nessun metadato, nessuna rotazione spiegherebbe una cosa così: serve il documento. E il documento, da due ore, lo abbiamo noi.
+> 마트료시카라고 하겠어요. 가장 작은 인형 이름이 «건축가»인. 어떤 오타도 메타데이터도 돌림도 이런 걸 설명하지 못해요. 문서가 필요해요. 그리고 그 문서는 두 시간 전부터 우리 손에 있어요.
+VITTORIA: Non rispondetemi ora, ascoltate soltanto: sono nel taxi e vi ho letti tutti nella chat, e il mio ordine è breve. Nessuno apre altri file stanotte, nessuno scrive il nome di Cantarini in un messaggio, e domattina alle otto, con Graziani, mettiamo le diciassette voci come prima pagina dell'esposto. Se «coordinamento» è la parola che copre il margine, il nostro esposto avrà un titolo nuovo.
+> 지금은 대답하지 말고 듣기만 하세요. 택시 안이고 대화창을 다 읽었어요. 제 지시는 짧아요. 오늘 밤에는 아무도 다른 파일을 열지 말고 아무도 메시지에 칸타리니의 이름을 쓰지 말아요. 내일 아침 8시에 그라치아니와 함께 17개 항목을 에스포스토의 첫 쪽에 넣어요. «coordinamento»가 이윤을 덮는 낱말이라면 우리 에스포스토에는 새 제목이 생길 거예요.
+LUCA: Ricevuto, direttrice: diciassette voci, trecentoventitré sotto prezzo e diciassette sopra, e una frase a pagina cinquantasei che dice dove si recupera il margine. Dario, spegni lo schermo, e che l'Ispettore Refuso vada a dormire. Domani, alle otto, cominciamo dall'unica riga che nessun refuso potrà cambiare.
+> 알겠습니다, 국장님. 17개 항목, 가격표보다 낮은 323개와 높은 17개, 그리고 56쪽에서 이윤을 어디서 회수하는지 말하는 한 문장. 다리오, 화면 꺼. 오타 경감은 자러 가게 해. 내일 8시에 어떤 오타도 바꿀 수 없는 단 한 줄에서 시작해.
+
+# EXPRESSIONS
+offerta anomala | 이상 응찰 | 기준선을 넘어 심사 대상이 된 응찰
+soglia di anomalia | 이상 기준선 | 할인율 평균으로 계산하는 선
+verifica di congruità | 적정성 심사 | 소명서가 현실과 맞는지 보는 절차
+relazione giustificativa | 소명서 | 인건비·자재·이윤 등 구성 설명
+costo orario medio | 평균 시간당 인건비 | 단체협약 표와 비교하는 숫자
+tabelle ministeriali | 장관 고시 임금표 | 최저선의 공공 기준
+lettera d'offerta | 견적서 | «validità novanta giorni»처럼 유효기간 확인
+prezziario regionale | 지역 가격표 | 자재 단가의 공공 기준
+copia nativa | 네이티브 사본 | 메타데이터가 남은 원본 파일
+metadati | 메타데이터 | 작성자·생성일·마지막 저장자 같은 파일 속 정보
+refuso | 오타 | 같은 오타의 반복은 공통 원본의 지표
+indicatore, non prova | 지표이지 증거가 아니다 | 징후와 증거를 가르는 원칙
+spiegazione innocente | 무죄한 설명 | 오른쪽 칸에 적는 대안적 해석
+a verbale | 조서에 기재된 | 인수·진술의 공식 기록
+verbale di consegna | 인수 조서 | 파일 취득 경로의 증명
+rotazione dei vincitori | 낙찰자의 돌림 | 같은 업체가 번갈아 이기는 패턴
+grumo di ribassi | 할인율 덩어리 | 거의 같은 할인율의 무리
+esposto | 에스포스토(신고서) | 사실과 출처를 적어 검토를 요청하는 서면
+copertura | 들러리 | 겉으로 경쟁처럼 보이게 하는 응찰
+porta del retro | 뒷문 | 나중에 변경 공사로 이윤을 회수하는 방식
+voci contrassegnate | 표시된 항목 | 이윤 회수가 몰린 17개 단가 항목
+un riferimento e una data | 기준 하나와 날짜 하나 | 적정성 지적의 최소 요건

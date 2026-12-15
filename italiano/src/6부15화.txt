@@ -1,0 +1,352 @@
+# META
+part: 6
+ep: 15
+title_it: L'architetto del Presidente
+title_ko: 대통령의 건축가
+subtitle: 7월 10일 금요일 로마 — 새벽의 마지막 커피, 세 칸 가설표와 «우리 생각을 바꿀 사건», 12.3 조항의 계보(14.3 → 부속서 C → 12.3), «조정 용역»이라는 임대료, Cantarini의 세 역할과 루가노와 채용의 사슬, 깔끔한 이야기의 유혹, 금요일 점심의 규칙, 몬테포르테 국장 앞의 최종 브리핑, 열려 있는 «Presidente», 보호받는 오르시니, 정지된 낙찰, 팀의 건배, 토디의 일요일 점심, 어머니의 선물, 그리고 갈고리 서명이 찍힌 봉투와 «정원»
+level: A2 일상 + B1 서사 + B2 전문(가설 검증과 한계)
+setting: 7월 10일(금) 07:00 팔라초 옆 바 → 08:30 분석실 가설 점검 → 11:30 Cantarini·루가노 대조 → 13:00 트라토리아 «Da Gilda» 금요일 점심 → 15:00 몬테포르테 국장 앞 최종 브리핑 → 18:30 팔라초 옥상 건배 → 7월 12일(일) 13:00 토디 부모님 집 점심 → 7월 13일(월) 09:00 팔라초
+technique: 가설 검증과 한계 — ① 가설은 한 줄로 쓰고, 그것과 경쟁하는 «대안 설명»을 최소 둘 함께 적는다, ② 각 가설마다 «무엇이 나오면 우리 생각이 바뀌는가»를 미리 정한다, ③ 근거를 입증(녹)·징후(황)·추정(적)으로 나누어 최종 보고서에 등급을 붙인다, ④ 모르는 것(le incognite)을 목록으로 만들어 보고서 맨 앞에 둔다, ⑤ 깔끔한 이야기의 유혹에 저항한다: 이야기가 매끄러울수록 빠진 조각을 의심한다, ⑥ 법적 판단은 검사와 법원의 몫이며 우리는 «경로»를 제시할 뿐이다.
+note: 7월 10일 금요일, 시즌의 마지막 브리핑을 앞두고 팀은 지난 석 달의 이야기를 하나의 매끄러운 이야기로 묶고 싶은 유혹과 싸우며 가설마다 대안 설명과 «생각을 바꿀 증거»를 적습니다. 가설 검증과 한계는 결론을 크게 말하는 기술이 아니라 입증·징후·추정을 나누고, 모르는 것을 보고서 맨 앞에 정직하게 적는 기술입니다. 모든 인물·기관·기업·사건은 허구이며 실제와 무관하고, 특정 정당이나 인물을 지지하거나 반대하지 않습니다. 표현 초점: 가설을 세우고 한계를 말하는 표현(l'ipotesi alternativa, che cosa ci farebbe cambiare idea, allo stato degli atti, non siamo in grado di dire)과 일상의 건배·초대 표현.
+next: 7부 «Il Giardino Nero»(검은 정원) 1화: 가을, 로마. 갈고리 서명이 찍힌 초대장이 말한 «정원»이 문을 엽니다. 정원이란 무엇이고, 루카의 자리는 누가 왜 미리 준비해 두었을까요.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번 화에서 «모른다»를 정확히 말하는 연습을 하는 사람, 커피에 까다로움
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 점심 식탁에서만 진짜 지시를 내리는 사람
+DARIO | 다리오 피오레 — 분석관, 음식 비유 중독, 이번 화에서 «매끄러운 이야기»의 유혹에 가장 먼저 넘어가는 사람
+MARIA | 마리아 보르그 — 분석가, 타임라인과 등급표 담당
+CAMILLA | 카밀라 데 안젤리스 — 감정사·복원가, 눈으로 읽고 입으로는 조심하는 사람
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 법적 한계를 선으로 긋는 사람
+MONTEFORTE | 클렐리아 몬테포르테 박사 — AISE 국장, 결론을 묻고 모르는 것도 묻는 사람
+CARRERA | 우고 카레라 — 로마 검찰 부검사장, 합법 절차와 증인 보호를 책임지는 사람
+VENTURI | 일라리아 벤투리 대위 — 재무경찰 연락관, 공개 장부와 실물을 맡은 사람
+GILBERTO | 질베르토 — 팔라초 옆 바의 바리스타 (이번 화 한정)
+GILDA | 질다 — 트라토리아 «Da Gilda»의 여주인 (이번 화 한정)
+TERESA | 테레사 베네데티 — 루카의 어머니, 일요일 점심 담당
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터
+MARTA | 마르타 베네데티 — 루카의 여동생, 제과점 주인
+
+# SCENE 1 — L'ULTIMO CAFFÈ DELLA STAGIONE [일상]
+LUCA: Buongiorno, Gilberto, un caffè e un bicchiere d'acqua, e non mi dica che la macchina è appena stata pulita, perché oggi non ho la pazienza di un santo. Sono le sette e il mio stomaco ha già deciso che questa è una giornata importante.
+> 안녕하세요, 질베르토. 커피 한 잔과 물 한 잔 주세요. 기계를 방금 청소했다는 말은 하지 마세요. 오늘은 성인 같은 인내심이 없으니까요. 아직 7시인데 제 위장은 벌써 중요한 날이라고 결정했어요.
+GILBERTO: Dottor Benedetti, per lei la macchina è sempre calda, e la lascio parlare così: le preparo il caffè come piace a lei, corto e senza fretta. È l'ultimo venerdì prima delle ferie, e la vedo più nervoso del solito.
+> 베네데티 선생님, 선생님께는 기계가 늘 뜨거워요. 말씀하시는 동안 바로 만들어 드릴게요. 짧고 서두르지 않게, 좋아하시는 대로요. 휴가 전 마지막 금요일인데 평소보다 더 긴장하신 것 같네요.
+LUCA: Non sono nervoso, sono in ordine di marcia, che è un'altra cosa. Oggi dobbiamo dire a una direttrice, a una dottoressa della Procura e a una capitana che cosa sappiamo, e soprattutto che cosa non sappiamo, e la seconda lista è molto più lunga della prima.
+> 긴장한 게 아니라 출발 준비가 된 거예요. 다른 얘기죠. 오늘은 국장님과 검찰 검사님과 대위님께 우리가 무엇을 아는지, 특히 무엇을 모르는지 말해야 해요. 그리고 두 번째 목록이 첫 번째보다 훨씬 길어요.
+DARIO: Eccoti qui, e io ti ho preceduto, perché sono arrivato alle sei e mezza con un sacchetto di cornetti alla crema. Lo dico subito: la crema è il mio modo di non dire che stanotte ho scritto la storia perfetta e non ho dormito.
+> 여기 있었네요. 제가 먼저 왔어요. 6시 반에 크림 크루아상 봉지를 들고 왔거든요. 바로 말할게요. 크림은 제가 어젯밤 완벽한 이야기를 써 놓고 한숨도 못 잤다는 말을 대신하는 방식이에요.
+LUCA: La storia perfetta, Dario, è la frase che mi fa mettere la mano sul portafoglio. In questo mestiere una storia che fila troppo liscia è come un risotto senza una sola pecca: o c'è un cuoco geniale, o qualcuno ha tolto un ingrediente.
+> 완벽한 이야기라니, 다리오. 그 말이 나오면 저는 지갑에 손이 가요. 이 직업에서 너무 매끄럽게 흘러가는 이야기는 흠 하나 없는 리소토 같아요. 천재 요리사가 있거나 누군가 재료 하나를 뺀 거예요.
+DARIO: Ah, la metafora gastronomica la faccio io, è un diritto d'autore. Però hai ragione, e io lo so: la mia storia ha un burattinaio, un denaro che gira, un architetto, una Casa che comanda e un Presidente in cima, e quando l'ho riletta alle quattro mi sembrava un sonetto. Per questo voglio che oggi me la smontiate pezzo per pezzo.
+> 아, 음식 비유는 제 저작권이에요. 하지만 맞아요. 저도 알아요. 제 이야기엔 인형을 부리는 사람과 도는 돈, 건축가, 지시하는 «집», 꼭대기의 «대통령»이 있고 새벽 4시에 다시 읽으니 소네트 같았어요. 그래서 오늘은 여러분이 한 조각씩 분해해 주길 바라요.
+LUCA: Allora vieni con me, il caffè lo beviamo in piedi e la tua storia la smontiamo in sala. Gilberto, metta i cornetti sul mio conto, e un secondo caffè al volo per il collega, che da quattro ore vive di zucchero e di ipotesi.
+> 그럼 나랑 가자. 커피는 서서 마시고 네 이야기는 분석실에서 분해하자. 질베르토, 크루아상은 제 계산서에 올려 주세요. 그리고 네 시간째 설탕과 가설로만 사는 동료에게 두 번째 커피 하나 급히 부탁해요.
+GILBERTO: Ve lo preparo, e voi mi promettete di raccontarmi la fine, quando si potrà. Sono trent'anni che servo i caffè a gente che esce da quel portone con la faccia seria, e non ho mai saputo come finiva niente.
+> 만들어 드릴게요. 그리고 가능해지면 결말을 이야기해 주신다고 약속하세요. 30년 동안 저 정문으로 나가는 심각한 얼굴의 사람들에게 커피를 내렸지만 끝이 어떻게 나는지는 한 번도 몰랐어요.
+LUCA: Gilberto, nel mio mestiere le fini non arrivano mai in una sola puntata, e quando arrivano non le raccontiamo. Però le prometto un'ultima cosa: il giorno in cui questa storia sarà finita, il primo caffè lo bevo qui, e sarà lei a scegliere la tazza.
+> 질베르토, 제 직업에서 결말은 한 회에 오는 법이 없고, 와도 이야기하지 못해요. 하지만 이것만은 약속할게요. 이 이야기가 끝나는 날 첫 커피는 여기서 마시고 잔은 당신이 고르세요.
+
+# SCENE 2 — TRE COLONNE PER OGNI IPOTESI
+MARIA: Buongiorno a tutti. Ho stampato la griglia del metodo, quella che Graziani ci ha dato a febbraio e che nessuno ha mai voluto appendere al muro, perché oggi la appendo io. Tre colonne: «che cosa dice l'ipotesi», «che cos'altro potrebbe spiegare gli stessi fatti» e «che cosa ci farebbe cambiare idea».
+> 모두 안녕하세요. 방법표를 인쇄했어요. 2월에 그라치아니가 주셨지만 아무도 벽에 걸고 싶어 하지 않았던 그 표예요. 오늘은 제가 걸게요. 세 칸이에요. «가설이 말하는 것», «같은 사실을 달리 설명할 수 있는 것», «우리 생각을 바꿀 사건».
+CAMILLA: Mi piace la terza, perché è quella che in laboratorio chiamiamo la prova del contrario. Quando un dipinto mi sembra autentico, scrivo subito che cosa dovrei trovare per cambiare parere: un pigmento che non esisteva, una tela più recente, una firma sotto la vernice. Se non riesco a scriverlo, non sto giudicando, sto tifando.
+> 세 번째 칸이 마음에 들어요. 작업실에서 반대의 시험이라고 부르는 거니까요. 그림이 진짜 같을 때 저는 생각을 바꾸려면 무엇이 나와야 하는지 바로 적어요. 존재하지 않던 안료, 더 최근의 캔버스, 바니시 밑의 서명. 그걸 못 쓰겠다면 판단하는 게 아니라 응원하고 있는 거예요.
+LUCA: Tifare è la parola giusta, e io la dico con rispetto, perché siamo tutti della stessa squadra e proprio per questo siamo pericolosi. Cominciamo dall'ipotesi uno, quella di Dario: «la clausola 12.3 è stata scritta per far entrare in gara un solo soggetto, in nome di una lunga abitudine di servizi di coordinamento». Maria, dammi le alternative.
+> 응원이 맞는 말이에요. 존중하는 마음으로 말하는데 우리 모두 한 팀이라서 바로 그래서 위험해요. 가설 1부터 하죠. 다리오의 것이에요. «12.3 조항은 오래된 조정 용역의 관행을 이유로 단 한 곳만 입찰에 넣으려고 쓰였다». 마리아, 대안 설명을 줘요.
+MARIA: Ne ho tre, e le ho scritte prima di conoscere la risposta. Prima: un testo copiato da un modello vecchio, perché le stazioni appaltanti si passano le clausole come le ricette di famiglia, senza chiedersi chi le abbia inventate. Seconda: un'esigenza reale, perché un'autostrada da un miliardo e nove richiede davvero chi sappia coordinare cantieri e fornitori. Terza: un caso, due testi simili scritti da due mani diverse con la stessa fretta.
+> 세 가지가 있어요. 답을 알기 전에 적었어요. 첫째, 옛 서식을 복사한 문장이에요. 발주처들은 집안 요리법처럼 조항을 주고받으면서 누가 만들었는지는 묻지 않으니까요. 둘째, 실제 필요예요. 19억짜리 고속도로에는 정말 현장과 공급업체를 조정할 사람이 필요해요. 셋째, 우연이에요. 서로 다른 두 사람이 같은 서두름으로 비슷한 글을 썼을 수 있어요.
+DARIO: Posso difendere la mia storia, almeno per cinque minuti? Un modello vecchio spiegherebbe una clausola, ma non spiegherebbe tre documenti in tre anni, con la stessa parola «coordinamento», lo stesso verbo «prestato storicamente» e lo stesso tono da lettera di raccomandazione. La ricetta di famiglia ha un autore, e l'autore ha una grafia.
+> 제 이야기를 최소 5분은 변호해도 될까요? 옛 서식은 조항 하나는 설명하지만 3년 동안 세 문서에 같은 «조정», 같은 «역사적으로 제공한», 추천서 같은 같은 어조가 나오는 건 설명하지 못해요. 집안 요리법에는 만든 사람이 있고, 만든 사람에게는 필체가 있어요.
+CAMILLA: Ed è una buona difesa, ma ricordati la distinzione che ci hanno insegnato: la stessa mano, per ora, è un'impressione di stile. Io posso dirti che le tre formule hanno un ritmo simile, e che in perizia non lo scriverei come prova ma come indizio, perché lo stile si imita e si eredita.
+> 좋은 변호예요. 하지만 우리가 배운 구분을 기억해요. 같은 손은 아직 문체의 인상이에요. 세 문구의 리듬이 비슷하다고는 말할 수 있어요. 하지만 감정서에 증거가 아니라 징후로 쓰겠어요. 문체는 흉내 낼 수도 있고 물려받을 수도 있으니까요.
+LUCA: Quindi, scrivo nella terza colonna che cosa ci farebbe cambiare idea. Se la bozza di clausola trovata nel fascicolo ufficiale risultasse protocollata prima del primo incontro con i consulenti, l'ipotesi uno si indebolisce. Se invece emergesse un documento interno che chiede il testo a chi poi parteciperà alla gara, si rafforza di molto, ma non basta ancora per un reato.
+> 그럼 세 번째 칸에 생각을 바꿀 사건을 적을게요. 공식 서류철에서 나온 조항 초안이 컨설턴트들과의 첫 회의보다 먼저 등록된 것으로 드러나면 가설 1은 약해져요. 반대로 나중에 입찰에 참가할 사람에게 문안을 청하는 내부 문서가 나오면 크게 강해지지만 그래도 범죄에는 아직 부족해요.
+MARIA: Aggiungo una riga alla colonna di destra, perché è quella che si dimentica: «che cosa non possiamo vedere dalla nostra posizione». Non abbiamo i verbali delle riunioni tecniche, non abbiamo la posta interna della stazione appaltante, non abbiamo un mandato per leggere niente di tutto questo. Lo scrivo in rosso, accanto al nome di Carrera.
+> 오른쪽 칸에 한 줄 더 더할게요. 사람들이 잊는 줄이에요. «우리 위치에서는 볼 수 없는 것». 기술 회의 회의록도 없고, 발주처 내부 메일도 없고, 그걸 읽을 영장도 없어요. 빨간색으로 쓰고 카레라의 이름을 옆에 적어요.
+DARIO: Va bene, la ritiro: il sonetto è sospeso, e al suo posto c'è una griglia con tre colonne e un cornetto. Però ammettete che la griglia ha meno fascino della mia storia, e che questo è il motivo per cui le storie belle vincono sempre le riunioni.
+> 좋아요, 철회할게요. 소네트는 보류하고 그 자리에 세 칸짜리 표와 크루아상이 있어요. 하지만 표가 제 이야기보다 매력이 덜하다는 건 인정해 주세요. 그게 아름다운 이야기가 늘 회의에서 이기는 이유니까요.
+LUCA: E noi siamo pagati per perdere quella partita, Dario, e per vincere quella del giorno dopo. Una storia bella si dimentica in una settimana, una griglia che regge si rilegge tra dieci anni davanti a un giudice.
+> 그리고 우리는 바로 그 판에서 지고 다음 날의 판에서 이기라고 월급을 받아. 다리오, 아름다운 이야기는 일주일이면 잊히지만 버티는 표는 10년 뒤에 판사 앞에서 다시 읽혀.
+CAMILLA: Una piccola aggiunta per Dario, che non vuole essere consolato ma ne ha bisogno: la storia perfetta non era inutile. Una buona ipotesi nasce spesso da una storia troppo bella, come un buon restauro nasce da un dipinto troppo ridipinto. L'importante è che alla fine si veda ancora la tela.
+> 다리오에게 작은 덧붙임이에요. 위로받기를 원하지 않지만 필요한 사람이니까요. 완벽한 이야기가 쓸모없었던 건 아니에요. 좋은 가설은 너무 아름다운 이야기에서 나오는 경우가 많아요. 좋은 복원이 지나치게 덧칠된 그림에서 시작하듯이요. 중요한 건 마지막에 캔버스가 여전히 보이는 거예요.
+DARIO: Camilla, mi hai appena dato la frase che metterò sulla tazza del caffè. Va bene, la storia perfetta è la tela sporca, e la griglia è il solvente: ma mi riservo il diritto di piangere un po' mentre sciolgo la vernice.
+> 카밀라, 방금 제가 커피잔에 새길 문장을 주셨어요. 좋아요, 완벽한 이야기는 더러운 캔버스이고 표는 용제예요. 하지만 바니시를 녹이는 동안 조금 울 권리는 남겨 둘게요.
+
+# SCENE 3 — L'ALBERO GENEALOGICO DELLA CLAUSOLA
+MARIA: Passo alla linea genealogica, perché questa è la parte che mi fa dormire male. Quattro anni fa, nel contratto del gas, l'articolo 14.3 prevedeva una commissione di intermediazione per la «Casa», senza nessuna fornitura corrispondente. Un anno dopo, nella bozza di regolamento europeo, l'allegato C ha ripreso la stessa forma, con una frase sui «soggetti che abbiano storicamente prestato servizi di coordinamento».
+> 계보선으로 넘어갈게요. 이 부분이 저를 잘 못 자게 해요. 4년 전 가스 계약의 14.3조는 «집»을 위한 중개 수수료를 규정했고 대응하는 공급은 없었어요. 1년 뒤 유럽 규정 초안의 부속서 C가 같은 형태를 받아 «역사적으로 조정 용역을 제공한 자들»이라는 문장을 썼어요.
+LUCA: E tre mesi fa, nel bando dell'autostrada, la stessa frase è arrivata nella clausola 12.3, a pagina nove, con una sola variante: invece di «prestato storicamente» c'è «che abbiano storicamente prestato», al congiuntivo, come in una clausola più elegante. Scrivo il grado: è un confronto testuale che chiunque può rifare, quindi lo metto in verde.
+> 그리고 석 달 전 고속도로 공고의 12.3조 9쪽에 같은 문장이 도착했어요. 변형은 하나뿐이에요. «prestato storicamente» 대신 «che abbiano storicamente prestato», 접속법이에요. 더 우아한 조항처럼요. 등급을 적을게요. 누구나 다시 할 수 있는 문장 대조라서 녹색이에요.
+CAMILLA: Fermo: verde il confronto, ma non la conclusione. Che tre testi si assomiglino è un fatto, che l'autore sia lo stesso è un'inferenza. In laboratorio diremmo che la craquelure è uniforme, ma che per dire «stessa mano» ci vuole un esame che nessuno ha ancora autorizzato.
+> 잠깐요. 대조는 녹색이지만 결론은 아니에요. 세 문서가 닮았다는 건 사실이고 저자가 같다는 건 추론이에요. 작업실 용어로는 크라클뤼르가 균일하다고 말할 수 있어도 «같은 손»이라고 하려면 아직 아무도 허가하지 않은 검사가 필요해요.
+LUCA: Giusto, e allora ecco le due righe distinte che metterei nella relazione: «Le tre formulazioni coincidono nella sostanza e in sei parole su nove. Non siamo in grado di dire chi le abbia scritte, né se siano state scritte dalla stessa persona». La seconda frase è quella che fa arrabbiare i lettori, ed è la più onesta.
+> 맞아요. 그럼 보고서에 서로 다른 두 줄로 적겠어요. «세 문구는 실질에서 일치하고 아홉 단어 중 여섯이 같다. 누가 썼는지, 같은 사람이 썼는지 우리는 말할 수 없다». 두 번째 문장이 독자를 화나게 하고 가장 정직해요.
+DARIO: E allora devo dire la mia con un po' di dolore: il fatto che la frase si sia ripetuta in tre luoghi diversi può anche indicare che qualcuno la considera una formula ormai «normale», e che la normalità sia il vero scudo. Una clausola che tutti hanno già visto non allarma nessuno.
+> 그럼 조금 아픈 마음으로 제 생각도 말해야겠어요. 문장이 세 곳에서 반복됐다는 건 누군가 그것을 이제 «정상적인» 서식으로 여긴다는 뜻일 수도 있고, 그 정상성이 진짜 방패일 수도 있어요. 모두가 이미 본 조항은 아무도 놀라게 하지 않으니까요.
+MARIA: È una buona osservazione, e la annoto come ipotesi due: «la normalizzazione come strategia». Alternativa: la normalizzazione è semplicemente burocrazia pigra, e nessuno ha voluto niente. Che cosa ci farebbe cambiare idea? Un elenco di tutte le gare degli ultimi cinque anni con la stessa formula, e un conteggio di quante hanno avuto un solo partecipante idoneo.
+> 좋은 관찰이에요. 가설 2로 적을게요. «전략으로서의 정상화». 대안은 정상화가 단순한 게으른 관료주의일 뿐 아무도 아무것도 원하지 않았다는 거예요. 무엇이 우리 생각을 바꿀까요? 최근 5년간 같은 문구를 쓴 모든 입찰의 목록과 그중 적격 참가자가 하나뿐이었던 입찰 수의 계산이에요.
+LUCA: Quel conteggio lo può chiedere soltanto l'Autorità di Vigilanza, o la Procura, e lo aggiungo alla lista delle domande per la dottoressa Carrera. Io, nel frattempo, scrivo una cosa che mi pare indispensabile: la clausola non è un reato, e nemmeno il suo copia-incolla lo è.
+> 그 계산은 감독기구 AVA나 검찰만 요구할 수 있어요. 카레라 검사님께 드릴 질문 목록에 더할게요. 그동안 필수적이라고 생각하는 걸 적어요. 조항은 범죄가 아니고, 그것을 복사해 붙이는 것도 범죄가 아니에요.
+CAMILLA: E ricordiamo di scriverla così nella relazione, perché in questo paese la differenza tra «sospetto» e «colpevole» è una linea che si cancella in tre titoli di giornale. Il nostro lavoro, in fondo, è proteggere quella linea con una matita ben temperata.
+> 보고서에도 그렇게 적도록 해요. 이 나라에서는 «의심»과 «유죄»의 선이 신문 제목 세 개면 지워지니까요. 결국 우리 일은 그 선을 잘 깎은 연필로 지키는 거예요.
+LUCA: Un'ultima riga per la genealogia, e questa la dico a voce alta perché tutti la sentano. Tra il contratto 14.3 e la clausola 12.3 passano quattro anni, tre documenti e almeno quattro uffici. Nessuno di quegli uffici, per quel che ci risulta, ha mai incrociato il testo con gli altri due, e questo è un dato, non una colpa.
+> 계보에 마지막 줄을 하나 더 하겠어요. 모두가 듣도록 소리 내어 말해요. 14.3조와 12.3조 사이에는 4년, 세 문서, 최소 네 개 사무소가 있어요. 우리가 아는 한 그 사무소 중 어느 곳도 이 텍스트를 다른 둘과 교차 대조한 적이 없고, 이건 사실이지 잘못이 아니에요.
+MARIA: E questo dato spiega perché una clausola può camminare per quattro anni senza che nessuno la fermi. Il primo ufficio non conosce il testo del secondo, il secondo non ricorda il primo, e il terzo dà per scontato che gli altri abbiano controllato. La catena regge perché ogni anello pensa che il controllo sia dell'anello vicino.
+> 그 사실은 조항이 4년 동안 아무도 막지 않은 채 걸어갈 수 있는 이유를 설명해요. 첫 사무소는 둘째의 텍스트를 모르고, 둘째는 첫째를 기억하지 못하고, 셋째는 다른 곳이 확인했다고 당연시해요. 사슬은 모든 고리가 확인이 이웃 고리의 일이라고 생각하기 때문에 버텨요.
+
+# SCENE 4 — LA RENDITA DEL COORDINAMENTO
+DARIO: Adesso la parte che mi piace di più, e prometto di mantenerla in verde e in giallo, senza una goccia di rosso. L'affitto dei servizi di coordinamento: nelle diciassette voci che il consorzio più basso ha prezzato come «coordinamento», non c'è nessun nome di persona, nessuna ora, nessun prodotto. C'è solo un importo mensile, e un mese dopo l'altro.
+> 이제 제가 가장 좋아하는 부분이에요. 녹색과 노랑으로만 유지하겠다고 약속해요. 빨강은 한 방울도 없이요. 조정 용역의 «임대료»예요. 가장 낮은 가격을 낸 컨소시엄이 «조정»이라고 값을 매긴 17개 항목에는 사람 이름도, 시간도, 산출물도 없어요. 월별 금액만 있고 한 달 뒤에 또 한 달이 있어요.
+LUCA: Ho sentito la parola «affitto», e la accetto come immagine, ma devo scriverla con le pinze. Un servizio senza prodotto può essere una consulenza legittima, come un abbonamento a un'assistenza tecnica. Che cosa ci farebbe cambiare idea? Un contratto con un elenco di prestazioni, o una relazione di attività con date e firme.
+> «임대료»라는 말은 비유로 받아들이지만 조심스럽게 적어야 해요. 산출물이 없는 용역도 적법한 컨설팅일 수 있어요. 기술 지원 구독처럼요. 무엇이 우리 생각을 바꿀까요? 수행 업무 목록이 있는 계약서나 날짜와 서명이 있는 활동 보고서예요.
+MARIA: Allora metto in colonna: «Ipotesi: il coordinamento è un canone, cioè una rendita pagata per essere presenti. Alternativa: è un servizio reale, descritto male. Alternativa due: il prezzo comprende costi di cantiere che per pigrizia sono stati raccolti sotto una sola etichetta». Tre righe, tre colori diversi, nessuna firma.
+> 그럼 칸에 이렇게 적을게요. «가설: 조정은 사용료, 즉 거기 있는 대가로 지불하는 임대 수입이다. 대안: 실제 용역을 서투르게 묘사했다. 대안 2: 가격이 현장 비용을 포함하는데 게을러서 한 라벨 아래 모았다». 세 줄, 세 가지 색, 서명은 없어요.
+DARIO: E la mia obiezione è che un servizio vero ha un'ombra: una mail, una riunione, un verbale. Un servizio finto, invece, è perfettamente liscio, e la liscezza, nella nostra tabella, la chiamiamo indizio giallo. Non è una prova, ma io la sento sulla pelle come il cotone in una giornata d'estate.
+> 제 반론은 진짜 용역에는 그림자가 있다는 거예요. 메일, 회의, 회의록. 가짜 용역은 완벽하게 매끈하고, 우리 표에서는 그 매끈함을 노란 징후라고 불러요. 증거는 아니지만 여름날의 면 옷처럼 피부로 느껴져요.
+LUCA: Dario, ti fermo con affetto: la tua pelle non è un fascicolo. La penso come te, ma scrivo solo ciò che un estraneo potrebbe rifare con i nostri documenti. Un indizio giallo si scrive così: «assenza di descrizione delle prestazioni in diciassette voci; compatibile con un canone di presenza, ma anche con un'etichetta generica».
+> 다리오, 애정을 담아 말릴게요. 네 피부는 서류철이 아니야. 나도 같은 생각이지만 외부인이 우리 서류로 다시 할 수 있는 것만 적어. 노란 징후는 이렇게 써. «17개 항목에서 수행 업무 설명 부재. 존재 대가의 사용료와도, 막연한 라벨과도 양립 가능».
+CAMILLA: Una nota da parte mia, perché ho visto una cosa che mi fa aggiungere un'avvertenza. Quando in restauro troviamo una tinta uniforme su una vasta superficie, dobbiamo chiederci se sia il segno di una mano o di un intervento sistematico. Qui, il rischio è lo stesso: prendere una regolarità per una regia.
+> 제 쪽에서도 한 가지, 주의 문구를 더하고 싶은 걸 봤어요. 복원에서 넓은 면에 균일한 색이 나오면 그것이 한 손의 흔적인지 체계적인 개입인지 물어야 해요. 여기서도 위험은 같아요. 규칙성을 연출로 착각하는 것이요.
+MARIA: Perfetta, la metto nella relazione come regola finale: «una regolarità non è una regia». E in margine aggiungo, per tutti noi: «e una regia non è un colpevole».
+> 완벽해요. 보고서에 마지막 규칙으로 넣을게요. «규칙성은 연출이 아니다». 그리고 우리 모두를 위해 여백에 덧붙일게요. «그리고 연출이 곧 범인은 아니다».
+LUCA: E aggiungo che questa frase vale anche per noi, e non soltanto per loro. Se per sei mesi guardiamo lo stesso dettaglio, la nostra mente comincia a vederlo ovunque, come quando si impara una parola nuova e poi la si sente in ogni conversazione.
+> 그리고 이 문장은 그들뿐 아니라 우리에게도 해당한다고 덧붙여요. 6개월 동안 같은 세부를 보면 우리 머리가 어디서나 그것을 보기 시작해요. 새 단어를 배우면 모든 대화에서 그것이 들리듯이요.
+
+# SCENE 5 — TRE RUOLI, DUE INDIRIZZI, UNA CATENA DI ASSUNZIONI
+LUCA: Passiamo a Cantarini, e qui chiedo a tutti di tenersi alla sedia. Primo fatto, verde: nel progetto dell'autostrada Cantarini è progettista, direttore dei lavori e collaudatore, tre ruoli che normalmente stanno in tre stanze diverse. Secondo fatto, verde: la stazione appaltante ha firmato una dichiarazione di assenza di conflitto, e la verifica che la sostiene è durata tre giorni, con due soli registri consultati.
+> Cantarini로 넘어가요. 모두 의자를 붙잡아요. 첫 번째 사실, 녹색. 고속도로 프로젝트에서 Cantarini는 설계자이자 공사감독이자 준공검사자예요. 보통은 서로 다른 세 방에 있어야 할 역할이죠. 두 번째 사실, 녹색. 발주처는 이해충돌 부재 선언서에 서명했고 그것을 뒷받침하는 검증은 3일 걸렸으며 조회한 등록부는 둘뿐이에요.
+MARIA: Terzo fatto, giallo, perché è un'osservazione di Camilla e non una perizia: la stessa carta con filigrana lanterna e tre onde compare sulla lettera di Cantarini e sulla scheda di istruttoria interna. Quarto fatto, verde: a marzo il responsabile della verifica di quell'ufficio ha lasciato la stazione appaltante per una società di consulenza di Lugano.
+> 세 번째 사실, 노랑입니다. 카밀라의 관찰이지 감정이 아니니까요. 등불과 세 물결의 워터마크 종이가 Cantarini의 서한과 내부 조사 카드에 나타나요. 네 번째 사실, 녹색. 3월에 그 사무소의 검증 책임자가 발주처를 떠나 루가노의 컨설팅 회사로 갔어요.
+CAMILLA: E io, a proposito della carta, devo confessare che non ho dormito perché ogni volta che immagino la spiegazione banale ne trovo un'altra più banale ancora. Un grossista di Roma che vende la stessa risma a tutti gli studi professionali e a tutti gli uffici pubblici del quartiere, per esempio, e noi che costruiamo un romanzo su un fornitore di carta.
+> 종이에 대해서는 고백할게요. 제가 잠을 못 잔 이유는 평범한 설명을 상상할 때마다 더 평범한 설명이 하나 더 나오기 때문이에요. 예를 들어 로마의 도매상이 같은 종이 묶음을 동네 모든 사무소와 공공기관에 팔고, 우리는 종이 공급업체 위에 소설을 쓰는 거죠.
+LUCA: Ed è proprio quello che devi dire in aula, se mai ti chiamano. Una buona perita non è quella che ha trovato la prova, ma quella che ha spiegato con chiarezza quante spiegazioni c'erano. Adesso, Lugano: c'è un edificio, con tre società iscritte allo stesso indirizzo, tra cui lo studio di Cantarini e la società che ha assunto l'ex responsabile.
+> 그게 바로 법정에서 해야 할 말이에요, 혹시 부르면요. 좋은 감정인은 증거를 찾은 사람이 아니라 설명이 몇 가지였는지를 명확히 말한 사람이에요. 이제 루가노예요. 건물 하나에 같은 주소로 등기된 회사 셋이 있고 그중에 Cantarini의 스튜디오와 전직 책임자를 채용한 회사가 있어요.
+DARIO: Chiamiamola la catena delle assunzioni, e io la scrivo come una freccia: ufficio che verifica, poi società che consiglia, poi stesso indirizzo dello studio che progetta e controlla e collauda. Se la guardo di sera sembra una scala a chiocciola; se la guardo di mattina sembra un trasloco normale.
+> «채용의 사슬»이라고 부르고 화살표로 적을게요. 검증하는 사무소, 그다음 자문하는 회사, 그다음 설계하고 감독하고 준공검사하는 스튜디오와 같은 주소. 저녁에 보면 나선 계단 같고 아침에 보면 평범한 이사 같아요.
+MARIA: E la domanda è: la catena è stata decisa prima o dopo la verifica? Se il lavoro nuovo è stato discusso mentre la scheda era aperta, il periodo di raffreddamento potrebbe essere stato aggirato. Se è stato offerto dopo, è soltanto una carriera. Non lo sappiamo, e non possiamo chiederlo a lui, e questo va a pagina uno.
+> 문제는 이 사슬이 검증 전에 정해졌느냐 후에 정해졌느냐예요. 카드가 열려 있는 동안 새 일자리가 논의됐다면 냉각기간이 우회되었을 수 있어요. 이후에 제안되었다면 그냥 경력이에요. 우리는 알지 못하고 그에게 물을 수도 없고 이건 1쪽에 올라가야 해요.
+LUCA: Perfetto, pagina uno si intitola «Che cosa non sappiamo», e la lista è: chi ha scritto la frase, quando è stato offerto il lavoro all'ex responsabile, che cosa fa lo studio di Lugano per i soldi che incassa, e chi, in ultima istanza, trae vantaggio da tutto questo. Quest'ultima è la domanda più grande, ed è l'unica a cui non devo rispondere io.
+> 완벽해요. 1쪽의 제목은 «우리가 모르는 것»이고 목록은 이렇습니다. 누가 그 문장을 썼는가, 전직 책임자에게 언제 일자리가 제안되었는가, 루가노 스튜디오는 받는 돈으로 무엇을 하는가, 마지막으로 누가 이 모든 것에서 이익을 얻는가. 마지막이 가장 큰 질문이고 제가 답할 필요가 없는 유일한 질문이에요.
+DARIO: Ah, la parola «Presidente». Io l'ho lasciata per ultima, perché mi fa tremare. Nel biglietto anonimo c'era scritto «l'architetto del Presidente», e io, a notte fonda, ho elencato quattro presidenti possibili, e per ognuno ho trovato una ragione per cui poteva essere lui.
+> 아, «대통령»이라는 말. 마지막에 남겨 뒀어요. 저를 떨게 하니까요. 익명 쪽지에 «대통령의 건축가»라고 쓰여 있었고, 저는 한밤중에 가능한 «Presidente» 네 명을 나열하고 각각 그가 맞을 이유를 찾아냈어요.
+LUCA: Allora li scriviamo in tabella uno per uno, e li smontiamo con il solito sistema. Il fatto che tu trovi una ragione per ciascuno è la prova che non ne hai ancora nessuna: quando ogni ipotesi calza, vuol dire che i fatti non stringono abbastanza.
+> 그럼 표에 하나씩 적고 늘 하던 방식으로 분해해요. 네가 각각에 이유를 찾아낸다는 건 아직 아무 이유도 없다는 증거야. 모든 가설이 맞아떨어진다면 사실이 충분히 조여지지 않았다는 뜻이니까.
+
+# SCENE 6 — QUATTRO PRESIDENTI POSSIBILI
+MARIA: Scrivo i quattro, nell'ordine in cui Dario li ha messi. Uno: «il Presidente» come figura pubblica, il capo di un ente o di una regione. Due: il presidente del consiglio di amministrazione di una delle imprese in gara. Tre: un titolo interno alla «Casa», cioè una carica che solo gli iniziati conoscono. Quattro: lo stesso Cantarini, che nella visura di Lugano figura come presidente del consiglio di amministrazione del proprio studio.
+> 네 가지를 다리오가 놓은 순서대로 적을게요. 하나, 공적 인물로서의 «대통령», 기관이나 지방 수장. 둘, 입찰에 참여한 기업의 이사회 의장. 셋, «집» 내부의 직함, 즉 입문자만 아는 직책. 넷, Cantarini 자신. 루가노 등기부에서 그는 자기 스튜디오 이사회 의장으로 나와요.
+CAMILLA: La quarta è quella che mi diverte di più, perché sarebbe una beffa magnifica: «l'architetto del Presidente» che significa «l'architetto che è presidente». Basta una virgola, o una distrazione, e chi ha scritto il biglietto può aver voluto dire tutt'altro, o aver voluto farci credere altro.
+> 넷째가 가장 재미있어요. 훌륭한 조롱일 테니까요. «대통령의 건축가»가 «대통령인 건축가»를 뜻하는 거예요. 쉼표 하나나 방심만 있으면 쪽지를 쓴 사람은 전혀 다른 뜻으로 썼을 수도, 우리가 다른 걸로 믿기를 원했을 수도 있어요.
+DARIO: E la terza è quella che mi fa venire i brividi, ma è anche quella che non possiamo verificare in nessun modo, perché nessuno di noi ha mai visto un organigramma della Casa. Il sospetto è che la Casa non abbia un capo ma una funzione, un po' come il direttore d'orchestra in un'orchestra senza partitura.
+> 셋째는 소름이 돋지만 어떤 식으로도 검증할 수 없어요. 우리 중 누구도 «집»의 조직도를 본 적이 없으니까요. 의심은 «집»에 우두머리가 없고 기능만 있다는 거예요. 악보 없는 오케스트라의 지휘자 같은 거죠.
+LUCA: Scrivo accanto a ciascuna ipotesi lo stato attuale. La prima: indizio rosso, nessun documento la sostiene. La seconda: giallo debole, perché il presidente di un'impresa partecipante è una figura comune nelle gare, e il biglietto non dice di quale. La terza: non valutabile. La quarta: giallo, perché la visura è un fatto pubblico, ma il significato del biglietto no.
+> 각 가설 옆에 현재 상태를 적을게요. 첫째, 적색 추정으로 어떤 문서도 뒷받침하지 않아요. 둘째, 약한 노랑. 입찰 참여 기업의 이사회 의장은 입찰에서 흔한 인물이고 쪽지는 어느 기업인지 말하지 않으니까요. 셋째, 평가 불가. 넷째, 노랑. 등기 사실은 공개 자료지만 쪽지의 의미는 그렇지 않아요.
+MARIA: E che cosa ci farebbe cambiare idea? Per la quarta, un secondo uso della frase «architetto del Presidente» in un documento che non sia il biglietto. Per la seconda, un nome in un verbale. Per la prima, una qualunque traccia di un incarico pubblico di Cantarini con una persona che ricopre quella carica. Per la terza, un testimone che parli, e a quel punto non è più una nostra ipotesi.
+> 그리고 무엇이 우리 생각을 바꿀까요? 넷째에는 쪽지가 아닌 문서에서 «대통령의 건축가»라는 표현이 다시 쓰이는 것. 둘째에는 회의록 속의 이름. 첫째에는 Cantarini가 그 직책을 가진 사람과 맺은 공적 용역의 어떤 흔적. 셋째에는 증언자가 말하는 것이고, 그 순간에는 더 이상 우리의 가설이 아니에요.
+CAMILLA: Una cosa che mi preme dire è che il biglietto è anonimo, e un anonimo è sempre un'arma a due tagli. Chi lo ha scritto sa qualcosa, oppure vuole che noi andiamo a guardare in un posto preciso: in entrambi i casi dobbiamo chiederci perché ha scelto proprio quella parola, e perché proprio a noi.
+> 말씀드리고 싶은 건 쪽지가 익명이고 익명은 늘 양날의 칼이라는 거예요. 쓴 사람이 뭔가를 알고 있거나, 우리가 정확한 곳을 보게 하려는 거예요. 어느 쪽이든 왜 하필 그 단어를 골랐는지, 왜 하필 우리에게인지 물어야 해요.
+LUCA: È l'ipotesi cinque, e la lascio dentro la tabella con un cartello rosso e uno solo: «il biglietto potrebbe essere stato scritto per orientarci». Se è vero, siamo stati guidati; se è falso, siamo stati fortunati; in tutti e due i casi non possiamo scoprirlo da soli.
+> 그건 가설 5예요. 표 안에 빨간 표지를 하나만 붙여 둘게요. «쪽지는 우리를 유도하려고 쓰였을 수 있다». 사실이라면 우리는 이끌렸고, 거짓이라면 운이 좋았던 거예요. 어느 쪽이든 우리끼리는 알아낼 수 없어요.
+DARIO: Io lo dico con tristezza: la mia storia perfetta aveva una fine, e questa tabella non ne ha nessuna. Riesco soltanto a vedere che, quando la finiamo, il Presidente rimane una cosa vuota in mezzo alla pagina, come la sedia lasciata libera a una cena.
+> 슬프게 말할게요. 제 완벽한 이야기에는 결말이 있었는데 이 표에는 결말이 없어요. 우리가 끝낼 때 «대통령»은 만찬에서 비워 둔 의자처럼 페이지 한가운데에 빈 채로 남아 있다는 것만 보여요.
+LUCA: E quella sedia vuota va scritta così com'è, Dario, non riempita. Il nostro lavoro è disegnare con precisione la forma di ciò che manca, perché sarà quella forma a dire alla Procura dove cercare.
+> 그 의자는 채우는 게 아니라 있는 그대로 적어야 해, 다리오. 우리 일은 없는 것의 모양을 정확히 그리는 거야. 그 모양이 검찰에 어디를 찾을지 알려 줄 테니까.
+
+# SCENE 7 — IL VENERDÌ DELLA REGOLA [일상]
+GILDA: Eccoli, la tavolata del venerdì, e oggi siete in sei invece di quattro, perciò vi ho riservato il tavolo grande con la tovaglia buona. Dottor Benedetti, lei ha l'aria di chi ha pensato troppo; la ribollita di luglio non esiste, ma per voi ho fatto una zuppa fredda di pomodoro e pane, e ci metto sopra olio nuovo.
+> 왔네요, 금요일의 큰 식탁. 오늘은 넷이 아니라 여섯이라 좋은 식탁보를 깐 큰 탁자를 잡아 놓았어요. 베네데티 선생님은 너무 많이 생각한 얼굴이네요. 7월에 리볼리타는 없지만 여러분께는 토마토와 빵의 차가운 수프를 만들었고 새 올리브유를 얹었어요.
+VITTORIA: Gilda, grazie, e mi permetta di dire che la pappa al pomodoro è l'unica cosa che accetto di mangiare dopo una settimana di tabelle. Dario, sei pallido: stai sorridendo perché ti senti in colpa, o perché hai già inventato una metafora per il piatto?
+> 질다, 고마워요. 그리고 토마토 빵죽은 한 주의 표를 보낸 뒤 제가 기꺼이 먹는 유일한 음식이라고 말씀드릴게요. 다리오, 창백하네요. 죄책감에 웃는 거예요, 아니면 이미 이 요리의 비유를 만든 거예요?
+DARIO: Tutte e due, direttrice. La pappa al pomodoro è un'ipotesi: pane vecchio, pomodoro maturo, tempo, e nessuno può dire con certezza quale ingrediente l'abbia fatta riuscire. Vedete che il metodo mi ha cambiato, perché prima avrei detto che era il basilico.
+> 둘 다예요, 국장님. 토마토 빵죽은 가설이에요. 오래된 빵, 익은 토마토, 시간. 어떤 재료가 성공하게 했는지는 아무도 확신할 수 없어요. 방법이 저를 바꿨죠. 예전에는 바질이라고 단언했을 거예요.
+VITTORIA: Il metodo ha cambiato anche me, Dario, e te lo dico a tavola, che è l'unico posto in cui dico le cose vere. La regola del venerdì, questa volta, non è «niente lavoro a tavola»: è «niente storie a tavola». Chi racconta una storia bella paga il caffè, e il caffè di Luca costa caro.
+> 방법은 저도 바꿨어요, 다리오. 진짜 이야기를 하는 유일한 장소인 식탁에서 말하는 거예요. 이번 금요일의 규칙은 «식탁에서 일 금지»가 아니라 «식탁에서 이야기 금지»예요. 아름다운 이야기를 하는 사람이 커피를 사요. 그리고 루카의 커피는 비싸요.
+LUCA: Accetto la regola con entusiasmo, e anticipo che oggi pagherò molto poco. Vittoria, ti devo però una domanda seria, e te la faccio con la bocca piena di pane: se alle tre dobbiamo dire alla direttrice «non lo sappiamo» venti volte, non sembreremo incapaci?
+> 열정적으로 받아들일게요. 오늘은 거의 낼 게 없을 거라고 미리 말해 둘게요. 하지만 비토리아, 진지한 질문이 있어요. 빵을 입에 문 채 묻는데, 3시에 국장님께 «모릅니다»를 스무 번 말해야 한다면 무능해 보이지 않을까요?
+VITTORIA: Se dici «non lo sappiamo» venti volte con una pagina che spiega perché, sembri un servizio serio. Se lo dici una volta sola e trovi un modo elegante per riempire il vuoto, sembri un servizio pericoloso. Clelia Monteforte ha un fiuto infallibile per chi riempie i vuoti, e lo ha imparato nelle stanze dove i vuoti si riempivano con la fantasia.
+> «모릅니다»를 스무 번 말해도 이유를 설명하는 한 쪽이 있으면 진지한 기관처럼 보여요. 한 번만 말하고 우아하게 빈칸을 채우면 위험한 기관처럼 보이죠. 클렐리아 몬테포르테는 빈칸을 채우는 사람을 알아보는 데 틀림없는 감각이 있어요. 상상으로 빈칸을 채우던 방에서 배운 감각이에요.
+MARIA: Allora preparo la pagina «Che cosa non sappiamo» in carattere grande, e lascio le colonne grigie per dopo. Vittoria, posso dirle una cosa fuori programma, e non sulla pratica? Quando ho cominciato sei mesi fa non avrei mai pensato che il mio lavoro migliore sarebbe stato scrivere una lista di ciò che mi manca.
+> 그럼 «우리가 모르는 것» 쪽을 큰 글씨로 준비하고 회색 칸은 나중으로 남길게요. 비토리아, 계획에 없던 말씀을 드려도 될까요? 사건 얘기는 아니에요. 6개월 전 시작했을 때는 제 최고의 업무가 모자란 것의 목록을 쓰는 일이 되리라고는 생각도 못 했어요.
+VITTORIA: È la lista migliore che si possa scrivere, Maria, e te lo dico da una che ne ha scritte parecchie, quasi tutte sbagliate. Mangiate, perché il secondo è un coniglio alla cacciatora, e Gilda non perdona i piatti che raffreddano mentre si parla di strategia.
+> 쓸 수 있는 가장 좋은 목록이에요, 마리아. 그런 걸 꽤 많이 쓴 사람으로서 하는 말이에요. 대부분은 틀렸지만요. 드세요. 두 번째 요리는 토끼 사냥꾼식이고 질다는 전략 이야기를 하다가 식어 버린 접시를 용서하지 않아요.
+GILDA: Per i sei del tavolo grande, ecco anche una bottiglia di vino bianco dei colli, fredda al punto giusto, e la offre la casa: mio marito dice che chi lavora tutta la settimana con la carta merita almeno un bicchiere con qualcosa di vero dentro.
+> 큰 식탁의 여섯 분께 언덕에서 온 화이트 와인도 한 병 드릴게요. 딱 알맞게 차가워요. 가게의 선물이에요. 남편 말로는 한 주 내내 종이와 일하는 사람은 적어도 진짜가 들어 있는 한 잔을 받을 자격이 있대요.
+VITTORIA: Gilda, lo accetto a nome di tutti. Facciamo così: oggi pago io il caffè, perché ho raccontato la storia più bella della giornata, quella di una squadra che dice «non lo sappiamo» e rimane in piedi.
+> 질다, 모두를 대표해 받아들이겠어요. 이렇게 하죠. 오늘 커피는 제가 낼게요. 오늘 가장 아름다운 이야기를 제가 했으니까요. «모릅니다»라고 말하고도 서 있는 팀의 이야기요.
+GILDA: E non scherzo: a me il coniglio piace caldo, il vino piace fermo e le discussioni piacciono brevi. Poi se avete da dirvi cose segrete, per cortesia tenete il tono basso, e se invece sono cose allegre, ridete pure, che nel mio locale non c'è nessuno che sappia leggere le labbra.
+> 농담이 아니에요. 저는 토끼는 따뜻하게, 와인은 얌전하게, 토론은 짧게 좋아해요. 비밀 이야기가 있으면 목소리를 낮추고, 즐거운 이야기면 마음껏 웃으세요. 제 가게에는 입술을 읽을 줄 아는 사람이 없으니까요.
+CAMILLA: Gilda, il coniglio è perfetto e la sua cucina è l'unico posto di Roma dove io non cerco crepe nella vernice. Brindiamo con l'acqua, dato che alle tre ci aspetta la direttrice, e con il vino riserviamo il brindisi per stasera.
+> 질다, 토끼는 완벽하고 로마에서 제가 바니시의 균열을 찾지 않는 유일한 곳이 당신의 주방이에요. 3시에 국장님이 기다리시니 물로 건배하고 와인 건배는 오늘 저녁으로 남겨 둬요.
+
+# SCENE 8 — IL BRIEFING FINALE
+MONTEFORTE: Buon pomeriggio a tutti, e grazie per esserci. Dottor Carrera, capitano Venturi, avvocato Graziani, vi chiedo la cortesia di non interrompere i nostri analisti quando dicono «non lo sappiamo», perché è la frase più difficile da pronunciare davanti a un direttore. Luca, a lei la parola: mi dia la struttura in quattro minuti.
+> 여러분, 안녕하세요. 와 주셔서 감사합니다. 카레라 검사님, 벤투리 대위님, 그라치아니 변호사님, 분석관들이 «모른다»고 말할 때 끼어들지 말아 주세요. 국장 앞에서는 가장 말하기 어려운 문장이니까요. 루카, 말씀하세요. 4분 안에 구조를 주세요.
+LUCA: Direttrice, comincio dalla pagina che normalmente si mette in fondo, e che noi abbiamo messo in testa: i nostri limiti. Non conosciamo l'autore della frase della clausola 12.3, non conosciamo la data in cui è stato offerto il lavoro all'ex responsabile della verifica, non sappiamo che cosa faccia lo studio di Lugano per gli importi che incassa, e non sappiamo chi sia il «Presidente».
+> 국장님, 보통은 맨 뒤에 두는 쪽으로 시작합니다. 저희는 맨 앞에 두었습니다. 우리의 한계입니다. 12.3조 문장의 저자를 모릅니다. 검증 전직 책임자에게 일자리가 제안된 날짜를 모릅니다. 루가노 스튜디오가 받는 금액에 대해 무엇을 하는지 모릅니다. 그리고 «Presidente»가 누구인지 모릅니다.
+MONTEFORTE: La trovo la pagina più utile, e la trovo anche scomoda. Lei sa che di solito mi presentano un quadro con tutte le tessere al loro posto, e io passo la mattina a cercare quella forzata. Mi dica ora che cosa sappiamo, con il colore che le avete dato.
+> 가장 유용한 쪽이라고 생각하고, 동시에 불편하기도 합니다. 보통은 모든 조각이 제자리에 있는 그림을 보여 주고 저는 아침 내내 억지로 끼운 조각을 찾죠. 이제 우리가 아는 것을 여러분이 붙인 색과 함께 말해 주세요.
+LUCA: In verde, provato: la genealogia testuale, dalla commissione del contratto 14.3, all'allegato C, alla clausola 12.3, tre testi che coincidono nella sostanza. In verde anche i tre ruoli di Cantarini nello stesso progetto, e la verifica di tre giorni con due registri, perché sono atti pubblici. In verde, infine, che l'ex responsabile ha cambiato indirizzo a marzo, e che lo studio e la società che lo ha assunto sono iscritti allo stesso indirizzo di Lugano.
+> 녹색, 입증된 것. 계약 14.3조의 수수료에서 부속서 C, 12.3조까지 이어지는 문장의 계보, 실질이 일치하는 세 텍스트입니다. Cantarini가 같은 프로젝트에서 맡은 세 역할과 두 등록부로 사흘 걸린 검증도 녹색입니다. 공문서이기 때문입니다. 마지막으로 전직 책임자가 3월에 소속을 옮겼고 스튜디오와 그를 채용한 회사가 같은 루가노 주소로 등기되어 있다는 것도 녹색입니다.
+CARRERA: Mi permetta di fermarla, Luca, perché devo fissare una cosa a verbale. Quello che lei chiama «provato» è provato come fatto, non come condotta: tre testi simili non sono, di per sé, un'intesa illecita, e tre ruoli in una stessa persona non sono, di per sé, un conflitto sanzionabile, se l'eccezione di legge è stata applicata correttamente.
+> 루카, 끊어도 될까요? 기록에 남길 게 있어서요. «입증됐다»고 하신 것은 사실로서 입증된 것이지 행위로서 입증된 것이 아닙니다. 비슷한 세 텍스트가 그 자체로 불법 합의는 아니고, 한 사람이 가진 세 역할도 법의 예외가 올바르게 적용되었다면 그 자체로 제재 가능한 이해충돌이 아닙니다.
+LUCA: Concordo, dottoressa, ed è per questo che la nostra relazione usa il verbo «risulta» e mai il verbo «è». Passo al giallo, gli indizi: l'affitto dei servizi di coordinamento in diciassette voci senza descrizione delle prestazioni, la carta con filigrana lanterna e tre onde sulle due schede, la tempistica ravvicinata tra la chiusura della verifica e il cambio di indirizzo.
+> 동의합니다, 검사님. 그래서 저희 보고서는 «이다»가 아니라 «나타난다»라는 동사를 씁니다. 노랑, 징후로 넘어가겠습니다. 수행 업무 설명이 없는 17개 항목의 조정 용역 임대료, 두 카드에 있는 등불과 세 물결 워터마크 종이, 그리고 검증이 닫힌 시점과 소속이 바뀐 시점의 근접입니다.
+VENTURI: Una precisazione da parte della Guardia di Finanza: sulla filigrana, la nostra sezione di polizia scientifica non ha ancora un campione da confrontare, quindi per noi è una circostanza e non un riscontro. Lo dico senza voler sminuire la dottoressa De Angelis, la cui lente resta più fine della nostra.
+> 재무경찰 쪽에서 한 가지 정정합니다. 워터마크에 대해서는 우리 과학수사과에 아직 비교할 시료가 없어서 정황일 뿐 확인이 아닙니다. 데 안젤리스 박사의 확대경이 우리 것보다 정밀하다는 사실을 깎아내리려는 말은 아닙니다.
+CAMILLA: Capitano, mi dà proprio il bene di una limitazione necessaria: io ho visto, non ho periziato, e nel verbale la mia frase è «osservazione compatibile con una stessa partita di carta, non esclusiva». Sarei lieta se la Guardia potesse acquisire un campione ufficiale, perché i nostri occhi, per quanto buoni, non sono un esame.
+> 대위님, 꼭 필요한 한계를 말씀해 주셨네요. 저는 본 것이지 감정한 것이 아니고, 기록에 제 문장은 «같은 종이 묶음과 양립하는 관찰이며 배타적이지 않음»입니다. 재무경찰이 공식 시료를 확보해 주시면 좋겠습니다. 우리 눈은 아무리 좋아도 시험이 아니니까요.
+MONTEFORTE: E il rosso? Perché a questo punto, dottor Fiore, mi aspetto che sia lei a dirmi dove la fantasia ha il diritto di camminare, purché lo faccia con la luce accesa.
+> 그럼 빨강은요? 피오레 군, 이 단계에서는 상상이 어디서 걸어도 되는지, 불을 켜고 걷는다는 조건으로 말해 주길 기대합니다.
+DARIO: Con la luce accesa, direttrice. In rosso, ipotesi: che il «coordinamento» sia una rendita pagata per presenza, che la normalizzazione della formula sia una strategia, che l'architetto sia il punto in cui convergono più fili. A ciascuna ho affiancato l'alternativa innocente e la cosa che ci farebbe cambiare idea, e lo dico con orgoglio: stanotte ho cancellato una storia che mi piaceva moltissimo.
+> 불을 켜고요, 국장님. 빨강, 추정. «조정»이 존재에 대한 대가로 지불되는 임대 수입이라는 것, 문구의 정상화가 전략이라는 것, 건축가가 여러 실이 만나는 지점이라는 것. 각각에 결백한 대안과 우리 생각을 바꿀 사건을 나란히 적었습니다. 자랑스럽게 말하는데, 어젯밤 저는 아주 마음에 들었던 이야기 하나를 지웠습니다.
+MONTEFORTE: Lo apprezzo, e lo dico senza ironia. Una storia che piace molto è la prima cosa che un servizio di informazione deve diffidare di se stesso, perché è il punto in cui smettiamo di guardare. E il «Presidente»? Lei ha quattro candidati nella tabella, mi dicono.
+> 높이 평가합니다. 반어가 아닙니다. 정보기관이 스스로를 가장 먼저 경계해야 하는 것이 아주 마음에 드는 이야기입니다. 거기서 우리는 바라보기를 멈추니까요. 그럼 «대통령»은요? 표에 후보가 넷 있다고 들었습니다.
+MARIA: Quattro candidati, e nessun nome proprio, direttrice. Figura pubblica, presidente di un'impresa in gara, titolo interno della Casa, oppure lo stesso Cantarini nella sua veste di presidente dello studio. Nessuna delle quattro supera lo stato di ipotesi, e al momento non abbiamo un atto che ci permetta di scartarne alcuna.
+> 후보는 넷이고 고유 명사는 없습니다, 국장님. 공적 인물, 입찰 기업의 의장, «집»의 내부 직함, 또는 자기 스튜디오의 의장 자격의 Cantarini입니다. 넷 중 어느 것도 가설의 단계를 넘지 못하고, 현재로서는 어느 하나를 배제할 수 있는 문서도 없습니다.
+GRAZIANI: Aggiungo come garante della legittimità che la nostra relazione non contiene nessun metodo che richieda scuse: niente accesso a sistemi, niente ricerche oltre confine, niente registrazioni. Quello che a Lugano ci è sembrato interessante, lo abbiamo osservato da una strada pubblica, e l'avvocato Bernasconi ci ha spiegato che, per il resto, serve una rogatoria.
+> 적법성 보증인으로 덧붙이겠습니다. 우리 보고서에는 사과가 필요한 방법이 하나도 없습니다. 시스템 접근도, 국경 너머의 조사도, 녹음도 없습니다. 루가노에서 흥미로웠던 것은 공공 거리에서 관찰한 것이고 나머지는 베르나스코니 변호사가 설명했듯 사법공조 요청이 필요합니다.
+CARRERA: E la rogatoria, a questo punto, la preparo io, senza fretta e senza promettere il risultato. Chiederò i nomi dei soci delle tre società allo stesso indirizzo, il periodo del rapporto di lavoro con l'ex responsabile, e i flussi di pagamento verso lo studio, e vi avverto: tra la richiesta e la risposta passeranno mesi, forse più di un anno.
+> 사법공조 요청서는 이 단계에서 제가 준비하겠습니다. 서두르지 않고 결과도 약속하지 않으면서요. 같은 주소의 세 회사의 사원 명단, 전직 책임자와의 고용 기간, 스튜디오로 가는 지불 흐름을 요청하겠습니다. 요청과 답 사이에는 몇 달, 어쩌면 1년이 넘게 걸릴 겁니다.
+
+# SCENE 9 — IL PRESIDENTE RESTA UNA DOMANDA
+MONTEFORTE: Veniamo alla domanda che nessuno vuole dire per primo: chi è il Presidente? Se dovessi riferire al Ministro, direi che non lo sappiamo. Ma voglio capire se questo «non lo sappiamo» è una soglia o una porta, perché sono due cose molto diverse.
+> 아무도 먼저 말하고 싶어 하지 않는 질문으로 가죠. 대통령은 누구입니까? 장관께 보고한다면 모른다고 하겠습니다. 하지만 이 «모른다»가 문턱인지 문인지 알고 싶습니다. 아주 다른 것이니까요.
+LUCA: Direttrice, oggi è una porta socchiusa, e non la spingiamo. Abbiamo quattro ipotesi, nessuna sostenuta da un atto, e il fatto più solido che possediamo è un biglietto anonimo con una frase, che non sappiamo se ci informi o se ci orienti. Se mi chiede di scegliere una candidata, non lo faccio, e le dico con rispetto che non sarebbe corretto farlo.
+> 국장님, 오늘은 살짝 열린 문이고 우리는 밀지 않습니다. 가설이 넷이고 어느 것도 문서로 뒷받침되지 않으며, 가장 단단한 사실은 한 문장이 적힌 익명 쪽지인데 그것이 알려 주는 건지 유도하는 건지도 모릅니다. 후보 하나를 고르라고 하시면 하지 않겠습니다. 정중히 말씀드리는데 그건 옳지 않습니다.
+CAMILLA: Direttrice, posso aggiungere una cosa che riguarda la mia professione? Quando non riesco a stabilire l'autore di un'opera, scrivo «ambito di», non il nome. Qui sto per fare lo stesso: «nell'ambito di una cultura professionale che ha prodotto quella formula». Non un nome, ma un perimetro, e un perimetro, se è onesto, è già un risultato.
+> 국장님, 제 직업에 관한 말을 덧붙여도 될까요? 작품의 작가를 정할 수 없을 때 저는 이름이 아니라 «~의 권역»이라고 씁니다. 여기서도 같은 일을 하려 합니다. «그 문구를 만든 직업 문화의 권역 안에서». 이름이 아니라 경계인데, 정직한 경계는 이미 하나의 결과입니다.
+MONTEFORTE: Mi piace il vocabolario dei suoi atelier, dottoressa, e lo prendo in prestito per la relazione al Ministro: «ambito di». Non è una risposta, ma è l'unica forma onesta di risposta che abbiamo.
+> 당신의 작업실 어휘가 마음에 듭니다, 박사님. 장관께 올릴 보고서에 빌려 쓰겠습니다. «~의 권역». 답은 아니지만 우리가 가진 유일하게 정직한 형태의 답입니다.
+VITTORIA: E io, come direttrice delle operazioni, sostengo la sua scelta, Clelia. Nella mia carriera ho visto due servizi cadere con la stessa frase: «a questo punto è ovvio che sia lui». Quando una persona diventa ovvia senza un documento, qualcuno ha lavorato per renderla tale.
+> 그리고 저는 작전국장으로서 그의 선택을 지지합니다, 클렐리아. 제 경력에서 같은 문장으로 두 기관이 무너지는 걸 봤습니다. «이 시점에서는 그가 틀림없다». 문서 없이 누군가가 자명해질 때는 누군가가 그렇게 보이도록 일했다는 뜻입니다.
+MONTEFORTE: Annoto la frase, e mi serve una conclusione operativa. Dottor Carrera, che cosa fa la Procura, ora, con questo materiale, senza chiederci di fare qualcosa che non possiamo fare?
+> 그 문장을 적어 둡니다. 작전적 결론이 필요합니다. 카레라 검사님, 이 자료를 가지고 검찰은 지금 우리에게 할 수 없는 일을 요구하지 않으면서 무엇을 합니까?
+CARRERA: Tre cose. Primo, trasmetto la relazione alla sezione competente con le tre colonne intatte, perché non voglio che una frase pulita in una pagina riassuntiva cancelli l'incertezza. Secondo, ho già ottenuto dall'Autorità di Vigilanza la sospensione dell'aggiudicazione in attesa di riesame, quindi, allo stato degli atti, il contratto non può essere firmato. Terzo, la dottoressa Orsini.
+> 세 가지입니다. 첫째, 세 칸이 그대로 있는 보고서를 담당 부서에 넘깁니다. 요약 쪽의 깔끔한 문장이 불확실성을 지우는 걸 원치 않으니까요. 둘째, 감독기구에서 재검토까지 낙찰 정지를 이미 받았습니다. 그래서 현재 기록 상태에서는 계약을 서명할 수 없습니다. 셋째, 오르시니 박사입니다.
+VENTURI: Sull'aggiudicazione sospesa devo aggiungere una nota di prudenza: la sospensione non è un annullamento, e il riesame può anche concludersi con la conferma. Non la presento come una vittoria, ma come tempo, che è l'unica cosa che oggi ci serve. Il tempo permette ai documenti di arrivare prima delle firme.
+> 정지된 낙찰에 대해서는 신중한 주석을 달아야겠습니다. 정지는 취소가 아니고 재검토가 확정으로 끝날 수도 있습니다. 승리가 아니라 시간으로 제시합니다. 오늘 우리에게 필요한 유일한 것이니까요. 시간은 서류가 서명보다 먼저 도착하게 해 줍니다.
+CARRERA: Esatto, capitano, e per la dottoressa Orsini ho fissato una misura di protezione con l'ufficio competente: la sua segnalazione è stata acquisita a verbale, il suo nome non compare nei documenti di lavoro, e da lunedì ha un riferimento diretto presso la Procura, se qualcuno nel suo ufficio dovesse cambiare tono con lei.
+> 맞습니다, 대위님. 오르시니 박사에 대해서는 담당 부서와 보호 조치를 정했습니다. 그녀의 제보는 조서에 편입되었고 이름은 업무 문서에 나오지 않으며, 사무실의 누군가가 어조를 바꾸면 월요일부터 검찰에 직통 연락처가 있습니다.
+GRAZIANI: E lo scrivo con una nota di cautela: la protezione riguarda ciò che sappiamo oggi, e non è un sigillo. Nei prossimi mesi, se il suo nome dovesse emergere per altra via, dovremo rivedere tutto. Per ora è protetta, come abbiamo promesso a giugno, e abbiamo mantenuto le tre promesse che abbiamo fatto: poche, e tutte e tre mantenute.
+> 신중함의 주석과 함께 적겠습니다. 보호는 오늘 우리가 아는 것에 대한 것이지 봉인이 아닙니다. 앞으로 몇 달 동안 그녀의 이름이 다른 경로로 드러나면 모든 걸 다시 봐야 합니다. 지금은 6월에 약속한 대로 보호받고 있고, 우리가 한 세 가지 약속은 적었고 셋 모두 지켜졌습니다.
+MONTEFORTE: Chiudo la riunione con due frasi. La prima: questa relazione è la migliore che ho letto in tre anni, e non lo dico perché abbia risposto alle domande, ma perché ha dichiarato le sue domande. La seconda: il «Presidente» resta un'incognita, e come tale entra nell'archivio, e chiunque di voi la riempia con una congettura prima di un documento risponderà a me.
+> 두 문장으로 회의를 닫겠습니다. 첫째, 이 보고서는 3년 동안 읽은 것 중 최고입니다. 질문에 답해서가 아니라 질문을 선언했기 때문입니다. 둘째, «대통령»은 미지수로 남고 그대로 문서고에 들어갑니다. 문서보다 앞서 추측으로 채우는 사람은 누구든 저에게 답해야 합니다.
+LUCA: Direttrice, firmo la seconda frase prima ancora di leggerla, e credo che i miei colleghi facciano lo stesso. Una cosa sola da aggiungere, a verbale: la parte più difficile di questo lavoro non è stata trovare il filo, ma lasciare che rimanesse un filo, senza annodarlo in un cappio per qualcuno.
+> 국장님, 두 번째 문장은 읽기 전에 서명하겠습니다. 동료들도 그럴 겁니다. 기록에 하나만 덧붙입니다. 이 일의 가장 어려운 부분은 실을 찾는 것이 아니라 그것을 누군가를 위한 올가미로 매듭짓지 않고 실로 남겨 두는 것이었습니다.
+
+# SCENE 10 — IL BRINDISI SUL TERRAZZO [일상]
+DARIO: Signore e signori, ho comprato io le bollicine, dieci minuti fa, alla bottega all'angolo, e il vecchio proprietario mi ha chiesto se avessimo un matrimonio. Gli ho risposto che sì, in un certo senso: dopo sei mesi di ipotesi, stasera ci sposiamo con l'incertezza.
+> 신사 숙녀 여러분, 스푸만테는 제가 10분 전에 모퉁이 가게에서 샀어요. 늙은 주인이 결혼식이냐고 묻더군요. 어떤 의미로는 그렇다고 답했어요. 6개월의 가설 끝에 오늘 밤 우리는 불확실성과 결혼한다고요.
+MARIA: Non esagerare, Dario, e passami un bicchiere. Brindo alla prima volta che ho scritto «non lo sappiamo» in un documento ufficiale senza provare vergogna, e al fatto che la direttrice lo abbia letto con le sopracciglia ferme.
+> 과장하지 마, 다리오. 그리고 잔 하나 줘. 공식 문서에 «모른다»를 부끄러움 없이 처음 쓴 일과, 국장님이 눈썹을 움직이지 않고 읽으신 일에 건배할게.
+CAMILLA: Io brindo al mio piccolo foglio di carta con filigrana, che una settimana fa era soltanto un foglio e oggi è finito in un verbale ufficiale, e brindo al fatto che nessuno mi abbia chiesto di dire «è lo stesso» quando potevo dire soltanto «è compatibile».
+> 저는 워터마크가 있는 제 작은 종이에 건배해요. 일주일 전에는 그냥 종이였는데 오늘은 공식 조서에 들어갔어요. 그리고 «같은 것이다»라고 말해 달라고 요구한 사람이 없었다는 것에도 건배해요. 제가 말할 수 있었던 건 «양립한다»뿐이었으니까요.
+VITTORIA: Brindo a un metodo, che non è una persona e non ha nome: «una cosa non è provata finché non possiamo dire che cosa ci farebbe cambiare idea». Brindo anche a chi non c'è: ad Orsini, a Nina, alla caposquadra di Calabria con la voce onesta, e a tutti quelli che hanno scelto di parlare e non sapevano come sarebbe finita.
+> 방법에 건배해요. 사람이 아니라 이름이 없는 거예요. «생각을 바꿀 사건을 말할 수 없는 한 어떤 것도 입증되지 않았다». 여기 없는 사람들에게도 건배해요. 오르시니, 니나, 목소리가 정직했던 칼라브리아의 반장, 말하기를 선택하면서 결말을 몰랐던 모든 사람에게요.
+LUCA: Alzo il bicchiere per l'ultima volta in questa stagione, e brindo a una cosa piccola: alla pagina in cui abbiamo scritto «non lo sappiamo» venti volte, e a nessuno di noi che ha provato a nasconderla in una nota a piè di pagina. Salute a tutti, e un grazie a ciascuno, anche a Dario che per fortuna ha cancellato il suo sonetto.
+> 이번 시즌 마지막으로 잔을 들어요. 작은 것에 건배해요. «모른다»를 스무 번 쓴 쪽에, 그리고 그것을 각주에 숨기려 하지 않은 우리 모두에게요. 모두 건강하길 바라고 모두에게 감사해요. 소네트를 다행히 지운 다리오에게도요.
+DARIO: Ma io non l'ho cancellato, l'ho messo nel cassetto sotto la scritta «non per uso operativo». Ogni tanto, la sera, mi piace rileggerlo, come si rilegge un film che si sa già che finisce male.
+> 하지만 지우지 않았어요. «작전용 아님»이라는 표시와 함께 서랍에 넣었어요. 가끔 저녁에 다시 읽는 게 좋거든요. 끝이 나쁘게 끝난다는 걸 이미 아는 영화를 다시 보듯이요.
+VITTORIA: Fai bene, e non dirlo a Graziani. Ora, una regola del venerdì per la sera: chi parla di lavoro paga la prossima bottiglia. Luca, sei il primo ad avere la bocca aperta.
+> 잘하는 거예요. 그라치아니에게는 말하지 마요. 이제 금요일 저녁의 규칙이에요. 일 얘기를 하는 사람이 다음 병값을 내요. 루카, 입이 열린 첫 사람은 당신이에요.
+LUCA: Stavo per chiedere soltanto se qualcuno vuole ancora un po' di spumante, e già mi accusate. Ma accetto la sanzione, perché stasera il mio portafoglio è leggero e il mio cuore è leggerissimo: due settimane di ferie, Todi domenica, e nessuna tabella.
+> 스푸만테를 더 마실 사람이 있는지 물으려던 참인데 벌써 고발하네요. 하지만 제재는 받아들일게요. 오늘 밤 제 지갑은 가볍고 마음은 아주 가벼워요. 휴가 2주, 일요일 토디, 표는 하나도 없어요.
+
+# SCENE 11 — IL PRANZO DELLA DOMENICA A TODI [일상]
+TERESA: Luca, sei arrivato con un quarto d'ora di ritardo, e io avevo già messo il sugo da una parte, la pasta dall'altra e tuo padre in mezzo, perché non litigassero. Entra, lavati le mani, e dimmi subito se hai mangiato qualcosa di decente a Roma, perché dalla voce mi sembravi dimagrito.
+> 루카, 15분 늦게 도착했구나. 나는 소스를 한쪽에, 파스타를 다른 쪽에, 네 아버지를 가운데에 놓아서 싸우지 않게 해 뒀단다. 들어와서 손 씻고, 로마에서 제대로 된 걸 먹었는지 바로 말해. 목소리로는 야위었던 것 같아.
+LUCA: Mamma, ho mangiato una pappa al pomodoro venerdì, un coniglio e un cornetto alla crema, quindi sono cresciuto di mezzo chilo. Ma la tua tavola è un'altra cosa: sento già l'odore del ragù, e dei cappelletti, e di qualcosa che bolle sul fornello piccolo.
+> 엄마, 금요일에 토마토 빵죽과 토끼 요리와 크림 크루아상을 먹어서 반 킬로 늘었어요. 하지만 엄마 식탁은 다른 문제죠. 벌써 라구 냄새가 나고, 카펠레티 냄새와 작은 화구에서 끓는 뭔가의 냄새가 나요.
+ALDO: Eccolo, il protagonista, e il pubblico si alza in piedi. «Entra in scena il figlio che ha salvato la patria», e il suggeritore, cioè io, suggerisce che si saluti il padre con un abbraccio e non con una battuta sulla sua pancia.
+> 주인공이 왔구나. 관객은 일어서고. «조국을 구한 아들이 무대에 등장한다». 프롬프터인 나는 아버지에게 배에 대한 농담이 아니라 포옹으로 인사하라고 속삭이마.
+LUCA: Papà, ti abbraccio, e la tua pancia non l'ho nominata, ti ricordo però che sei tu ad averla fatta entrare per primo nella conversazione. Marta, ciao, e i tuoi biscotti sono già sul tavolo, vedo, perché la glassa è ancora lucida.
+> 아빠, 안아 드릴게요. 배는 언급하지 않았어요. 하지만 대화에 먼저 들여놓은 건 아빠라는 점은 상기시켜 드려요. 마르타, 안녕. 네 쿠키가 벌써 식탁에 있네. 글레이즈가 아직 반짝이니까.
+MARTA: Sono arrivata alle nove con la teglia, e Papà ha già assaggiato tre biscotti, e ha detto che erano per «verificare la qualità». Ti passo il vassoio solo se prometti di non fare l'analisi della glassa.
+> 9시에 틀을 들고 왔는데 아빠가 벌써 쿠키를 세 개나 맛보고 «품질을 검증하는 것»이라고 하셨어. 글레이즈를 분석하지 않겠다고 약속해야 쟁반을 줄게.
+ALDO: «Verificare la qualità», lo confermo, e la verifica è stata positiva su tutta la linea. Mi sembra però di notare che mio figlio, quando entra in una stanza, guarda ancora l'angolo del soffitto e la porta dietro di me: un riflesso del mestiere, o una diffidenza verso questo vecchio?
+> «품질 검증», 확인합니다. 검증은 전반적으로 긍정적이었어. 그런데 내 아들은 방에 들어서면 아직도 천장 모서리와 내 뒤의 문을 보는 것 같구나. 직업의 반사 작용이냐, 이 늙은이에 대한 불신이냐?
+LUCA: È un riflesso, papà, e questa settimana ho imparato che per un riflesso bisogna scrivere anche l'ipotesi alternativa: forse guardo la porta perché cerco la via d'uscita, o forse perché da bambino aspettavo che entrassi in scena, e non so dire quale delle due sia vera.
+> 반사 작용이에요, 아빠. 이번 주에 배웠는데 반사 작용에도 대안 가설을 적어야 해요. 출구를 찾느라 문을 보는 걸 수도 있고, 어릴 때 아빠가 무대에 등장하길 기다리던 습관일 수도 있어요. 어느 쪽이 맞는지 말 못 하겠어요.
+TERESA: Basta con le ipotesi a tavola. Sedetevi, che i cappelletti in brodo non aspettano nessuno, e per secondo c'è un arrosto di maiale con le patate. Marta, taglia il pane, Aldo, versa il vino, e Luca, tu racconta una cosa vera, ma una sola, e prima di sentire il brodo non parlare di niente di segreto.
+> 식탁에서 가설은 그만. 앉아라. 국물 카펠레티는 아무도 기다려 주지 않는단다. 두 번째는 감자를 곁들인 돼지고기 구이야. 마르타는 빵을 썰고, 알도는 와인을 따르고, 루카는 진짜 이야기를 하나만 해라. 국물을 맛보기 전엔 비밀스러운 얘기는 하지 말고.
+LUCA: Una cosa vera sola? La più vera di tutte è che questa estate ho sbagliato il caffè di Gilberto tre volte e mi è dispiaciuto per quattro giorni. E poi una seconda, ma è piccola: due settimane di ferie, che passerò qui, con voi, senza telefono.
+> 진짜 이야기를 하나만요? 가장 진짜인 건 올여름 질베르토의 커피를 세 번 잘못 마시고 나흘 동안 속상했다는 거예요. 그리고 두 번째는 작아요. 2주 휴가를 전화기 없이 여기서 여러분과 보낼 거예요.
+MARTA: Senza telefono? Ti prendo in parola e lo scrivo sul foglio dei turni della pasticceria, così se ti vedo guardare lo schermo ti metto a impastare. Il mio compito, comunque, è anche un altro: dire che la mamma ha una cosa per te, e che da ieri è nervosa come all'ultimo giorno di scuola.
+> 전화기 없이? 말한 대로 제과점 근무표에 적어 둘게. 화면을 보다 들키면 반죽을 시킬 거야. 아무튼 내 임무는 하나 더 있어. 엄마가 오빠에게 줄 게 있고 어제부터 학기 마지막 날처럼 초조해하신다는 거 말해 주는 것.
+TERESA: Marta, non ti ho detto di dirlo! Va bene, lo dico io, ma dopo il caffè. Mangiate, che il brodo si fredda, e non guardatemi con quelle facce da processo, che vi ricordo che a casa mia l'unico tribunale è la cucina.
+> 마르타, 말하라고 한 적 없잖아! 좋아, 내가 말하마. 하지만 커피 뒤에. 먹어라, 국물이 식는다. 그런 재판관 같은 얼굴로 보지 마라. 우리 집의 유일한 법정은 부엌이야.
+ALDO: Una cosa vera, e la dico io perché mi spetta il diritto d'autore: l'altro giorno ho riletto il copione della mia ultima stagione, e a pagina trenta c'era una nota scritta da me trent'anni fa. «Il pubblico sa sempre più di quanto l'attore pensi». Mi sembra una frase da tenere sul comodino.
+> 진짜 이야기 하나, 저작권이 있으니 내가 하마. 며칠 전 내 마지막 시즌 대본을 다시 읽었는데 30쪽에 30년 전 내가 쓴 메모가 있더구나. «관객은 늘 배우가 생각하는 것보다 더 많이 안다». 침대 머리맡에 둘 만한 문장 같다.
+LUCA: Papà, quella frase la dovrei far incorniciare nel nostro ufficio, e invece la tengo qui, dove il pubblico siete voi. Mi ricorda una cosa che questa settimana ho studiato per cinque giorni: chi guarda da fuori vede spesso una forma prima di chi la costruisce, e bisogna avere il coraggio di chiederglielo.
+> 아빠, 그 문장은 우리 사무실에 액자로 걸어야 하는데 여기에 두고 있어요. 관객이 바로 여러분이니까요. 이번 주 닷새 동안 공부한 걸 떠올리게 해요. 밖에서 보는 사람은 형태를 만든 사람보다 먼저 보는 경우가 많고 그에게 물어볼 용기가 필요하다는 거요.
+
+TERESA: Ecco, il caffè è pronto, con la moka che hai regalato a papà e che ormai è più sua che tua. Ti ho tenuto da parte la ciambella di Marta, e il piattino della nonna, quello con l'orlo azzurro che da bambino non volevi mai toccare perché pensavi che si sarebbe rotto.
+> 자, 커피 나왔다. 네가 아버지께 선물했고 이제는 아버지 것이 된 모카 포트로 만들었어. 마르타의 도넛을 남겨 뒀고, 어릴 때 깨질까 봐 만지지 않으려 했던 하늘색 테두리의 할머니 접시에 담았다.
+LUCA: Mamma, il caffè è buono come sempre, e il piattino lo tocco adesso con grande coraggio. Mi dici di che cosa si tratta? Marta ha detto che sei nervosa, e a quanto vedo hai le mani che non stanno ferme sul grembiule.
+> 엄마, 커피는 언제나처럼 맛있고 접시도 이제는 아주 용감하게 만질게요. 무슨 일인지 말해 줄래요? 마르타가 엄마가 초조하다고 했고 보니 앞치마 위에서 손이 가만있지 않네요.
+TERESA: Tieni, aprilo adesso, e non guardarmi mentre lo apri. L'ho cucito io, l'inverno scorso, quando eri a Milano e non sapevo quando sarebbe finita questa storia. È una custodia di stoffa per il tuo taccuino, quella grigia di lino che ho trovato in un cassetto, con una tasca per la penna e un nastro per tenere chiusa la pagina.
+> 자, 지금 열어 봐. 열 때는 나를 쳐다보지 마라. 내가 지난겨울에 꿰맸단다. 네가 밀라노에 있고 이 일이 언제 끝날지 몰랐을 때. 네 수첩을 위한 천 덮개야. 서랍에서 찾은 회색 린넨으로 만들었고 펜을 꽂는 주머니와 쪽을 닫아 두는 리본이 있어.
+LUCA: Mamma, è bellissima, e il lino ha il tuo odore di sapone di Marsiglia. Sulla fodera c'è una frase ricamata, in filo blu, e la leggo lentamente: «Scrivi quello che sai, lascia in bianco quello che non sai». Chi te l'ha suggerita?
+> 엄마, 정말 예뻐요. 린넨에서 엄마의 마르세유 비누 냄새가 나요. 안감에 파란 실로 수놓은 문장이 있네요. 천천히 읽을게요. «아는 것은 쓰고, 모르는 것은 빈칸으로 두어라». 누가 알려 줬어요?
+TERESA: Nessuno, figlio mio, l'ho pensata io. Tu non mi racconti mai niente, e io ho imparato a capire il tuo lavoro dalle telefonate e dai silenzi. Una volta mi hai detto che il compito più difficile è non riempire gli spazi vuoti, e io, che riempio sempre tutto, ho pensato che forse una frase di sartoria avrebbe aiutato.
+> 아무도, 아들아. 내가 생각해 냈다. 너는 나한테 아무것도 이야기하지 않지만 나는 전화와 침묵으로 네 일을 알아 가는 법을 배웠어. 언젠가 가장 어려운 일은 빈 곳을 채우지 않는 거라고 했지. 늘 다 채우는 나는 바느질의 문장이 도움이 될지도 모른다고 생각했단다.
+ALDO: Un colpo di scena da applauso, e io, che non ne sapevo nulla, rivendico per intero il merito della grafia: ho tracciato io le lettere con la matita sul tessuto, perché Teresa ha i ricami di una sarta e la calligrafia di un medico.
+> 박수 받을 반전이로구나. 나는 아무것도 몰랐지만 글씨의 공은 전부 내 몫이야. 천에 연필로 글자를 그린 건 나다. 테레사는 재단사의 자수 솜씨와 의사의 필체를 가졌으니까.
+LUCA: Papà, la tua scrittura è perfetta, e la tua modestia è un po' meno. Mamma, la metto subito sul taccuino che ho in tasca, che è un po' consumato agli angoli, e tengo questa frase con me, anche quando sarò a Milano, a Lugano, o in qualunque stanza senza finestre.
+> 아빠, 글씨는 완벽하고 겸손은 조금 덜 완벽해요. 엄마, 주머니에 있는 수첩에 바로 씌울게요. 모서리가 조금 닳았어요. 이 문장은 밀라노든 루가노든 창문 없는 어떤 방이든 늘 가지고 다닐게요.
+MARTA: Gli occhi lucidi li vedo, e nessuno li nomina. Io, comunque, ho un regalo più piccolo: una scatola di amaretti per la pausa, perché so che oggi hai detto «grazie» molte volte e sei stanco, e ho imparato che con i pasticcieri funziona così.
+> 눈이 촉촉한 건 보이지만 아무도 말하지 않네. 아무튼 나는 더 작은 선물이 있어. 쉬는 시간에 먹을 아마레티 상자야. 오늘 «고마워»를 많이 했고 피곤하다는 걸 아니까. 제빵사에게는 그렇게 통한다는 걸 배웠어.
+LUCA: Marta, tu sei l'unica che mi capisca senza che io parli, e questo, da un fratello maggiore, è un riconoscimento pesante. Mamma, papà, vi prometto una cosa vera, una sola: quando questa storia avrà una fine, sarete i primi a saperlo, e saprete anche perché non ve l'ho potuto dire prima.
+> 마르타, 네가 말하지 않아도 나를 이해하는 유일한 사람이야. 오빠로서는 무거운 인정이지. 엄마, 아빠, 진짜 약속을 하나만 할게요. 이 이야기가 끝나면 두 분이 가장 먼저 아실 거예요. 그리고 왜 미리 말할 수 없었는지도요.
+TERESA: Questo mi basta, e mi basta anche il silenzio. Ora fai un altro caffè, perché il primo l'hai lasciato nella tazzina a parlare di cose serie, e a casa mia il caffè freddo è un peccato di cui rispondo io.
+> 그거면 충분하고 침묵도 충분하단다. 이제 커피를 한 잔 더 마셔라. 첫 잔은 진지한 이야기를 하느라 잔에 남겨 뒀구나. 우리 집에서 식은 커피는 내가 책임지는 죄악이야.
+
+# SCENE 12 — LA BUSTA CON IL GANCIO
+VITTORIA: Luca, buongiorno, e so che sei in ferie, ma ho una busta in mano e non voglio che tu la veda per telefono. È arrivata ieri in portineria del Palazzo, e il portiere di sabato me l'ha segnalata solo stamattina, così sono passata io. Dice che l'ha portata un corriere in bicicletta, senza una parola, e senza voler lasciare un nome.
+> 루카, 안녕. 휴가 중인 걸 알지만 손에 봉투가 있어요. 전화로 보여 주고 싶지는 않아요. 어제 팔라초 수위실에 도착했는데 토요일 수위가 오늘 아침에야 알려 줘서 제가 들렀어요. 수위 말로는 자전거 배달원이 한 마디도 없이 이름도 남기지 않고 놓고 갔대요.
+LUCA: Vittoria, sono a Todi con un caffè in mano e mia madre alle spalle che finge di non ascoltare. Ti ascolto, e dimmi soltanto che cosa vedi, senza interpretare: la carta, la scrittura, il timbro.
+> 비토리아, 저는 토디에서 커피를 들고 있고 어머니가 뒤에서 듣지 않는 척하고 있어요. 듣고 있어요. 해석하지 말고 보이는 것만 말해 줘요. 종이, 필체, 소인.
+VITTORIA: Carta color avorio, fine, con filigrana. Scrittura a stilografica nera, a mano, e sul fondo, in basso a destra, una firma che conosciamo, con la stessa «L» a gancio che abbiamo imparato a vedere nelle lettere di un'altra stagione. Il timbro postale è di Roma, e il mittente è un indirizzo di una via dell'Aventino che non ho trovato in nessuno dei nostri elenchi.
+> 상아색의 얇은 종이이고 워터마크가 있어요. 검은 만년필로 손글씨이고 오른쪽 아래에는 우리가 아는 서명이 있어요. 다른 시즌의 편지들에서 보는 법을 익힌 갈고리 «L»이 그대로 있어요. 소인은 로마이고 발신 주소는 아벤티노의 한 길인데 우리 명단 어디에도 없어요.
+LUCA: Un gancio, quindi, e io non ti dico che cosa penso, perché la mia ipotesi è la prima che dobbiamo mettere in tabella. Leggimi la frase, parola per parola, e leggila due volte.
+> 갈고리라, 그럼 제 생각은 말하지 않겠어요. 제 가설이 표에 맨 처음 넣을 거니까요. 문장을 한 단어씩 읽어 줘요. 두 번 읽어요.
+VITTORIA: «Il Giardino apre in autunno. Il suo posto è già preparato.» Nient'altro: niente data, niente indirizzo di invito, niente nome. Solo quelle due frasi, e quella firma.
+> «정원은 가을에 문을 엽니다. 당신의 자리는 이미 준비되어 있습니다.» 다른 건 없어요. 날짜도 초대 주소도 이름도 없어요. 문장 둘과 그 서명뿐이에요.
+LUCA: Il suo posto, Vittoria, non «un posto»: è un singolare con il possessivo, scritto da chi sa che io esisto. Dimmi anche questo, ti prego, perché lo scrivo subito nella colonna: la frase è indirizzata a me, o alla squadra, o al Palazzo?
+> 당신의 자리, 비토리아. «어떤 자리»가 아니라 소유 형용사가 붙은 단수예요. 내가 존재함을 아는 사람이 썼다는 뜻이에요. 이것도 말해 줘요. 곧바로 칸에 적을게요. 이 문장은 저에게 한 것인가요, 팀에게요, 아니면 팔라초에게요?
+VITTORIA: La busta porta il tuo cognome a mano, «Benedetti», e dentro non c'è il nome di battesimo. Chi l'ha scritta sa che il cognome basta, come per una persona che si conosce già da molto tempo. Non la tocco più, la porto a Camilla per la carta e a Dario per la grafia, e te la fotografo solo se me lo ordini tu.
+> 봉투에는 손으로 쓴 네 성 «베네데티»가 있고 안에는 세례명이 없어요. 쓴 사람은 오래 알아 온 사람처럼 성만으로 충분하다는 걸 알아요. 더는 만지지 않고 종이는 카밀라에게, 필체는 다리오에게 가져갈게요. 사진은 네가 명령할 때만 보낼게요.
+LUCA: Fotografala, e tienila nella cassaforte del Palazzo. E ora scrivo la prima riga della nuova tabella, la prima di una stagione che comincia da qui: «ipotesi uno, la lettera è autentica; alternativa, qualcuno vuole che io lo creda; che cosa ci farebbe cambiare idea, un secondo contatto che non ho chiesto».
+> 사진을 찍고 팔라초 금고에 보관해 줘요. 그리고 새 표의 첫 줄을 적을게요. 새 시즌의 첫 줄이에요. «가설 1, 서한은 진짜다. 대안, 누군가 내가 그렇게 믿기를 원한다. 무엇이 우리 생각을 바꿀까, 내가 청하지 않은 두 번째 접촉».
+VITTORIA: E io ti dico quello che non scrivo in nessun registro: se questo fosse il primo anonimo di una lunga serie, ti vorrei in un posto sicuro per un po', ma so già che mi risponderai che un posto sicuro non è dove si fanno le domande. Dimmi, almeno, che cosa ti turba di più, se la firma o la frase.
+> 그리고 어떤 기록부에도 적지 않을 말을 할게요. 이것이 긴 연작의 첫 익명이라면 한동안 안전한 곳에 있었으면 하지만, 안전한 곳은 질문하는 곳이 아니라고 대답할 걸 이미 알아요. 적어도 무엇이 더 신경 쓰이는지 말해 줘요. 서명인가요, 문장인가요?
+LUCA: La parola «preparato», Vittoria. Un posto si «offre», si «riserva», si «propone»; si «prepara» soltanto quando qualcuno ha già deciso la forma di chi lo occuperà. E allora ti faccio la domanda che la tabella non sa ancora scrivere: che cos'è il Giardino?
+> «준비되어 있다»라는 말이에요, 비토리아. 자리는 «제안»되고 «예약»되고 «권유»되는 거예요. «준비된다»는 건 그 자리를 채울 사람의 모양을 누군가 이미 정했을 때뿐이에요. 그래서 표가 아직 못 쓰는 질문을 해요. 정원이란 무엇이죠?
+VITTORIA: Non lo so, Luca, e lo dico per la prima volta in vent'anni senza un cartellino di colore. Ma so che cosa farò: chiamerò Clelia dopo ferragosto, e le dirò che nella nostra pagina «Che cosa non sappiamo» c'è una riga nuova, e che la riga è un giardino.
+> 모릅니다, 루카. 20년 만에 처음으로 색 딱지 없이 말하는 겁니다. 하지만 무엇을 할지는 알아요. 8월 중순 이후에 클렐리아에게 전화해서 «우리가 모르는 것» 쪽에 새 줄이 생겼고 그 줄이 정원이라고 말할 겁니다.
+LUCA: Allora brindo, per telefono, con il caffè di mia madre: alle domande che arrivano con un anno di anticipo, e a chi le sa lasciare in bianco. Torna al lavoro, Vittoria, che io torno al brodo.
+> 그럼 전화로 어머니의 커피로 건배할게요. 1년 먼저 도착하는 질문들에, 그리고 그것을 빈칸으로 둘 줄 아는 사람들에게요. 일하러 돌아가요, 비토리아. 저는 국물로 돌아갈게요.
+TERESA: Luca, chi era al telefono, e perché hai il viso di chi ha visto una commedia che finisce a metà? Non rispondere, lo vedo da me, ma metti il cellulare nella scatola dei biscotti e vieni a mangiare, che l'autunno arriva comunque, anche se non lo inviti.
+> 루카, 누구였니? 그리고 왜 반쯤에서 끝나는 희극을 본 얼굴을 하고 있니? 대답하지 마라, 보면 안다. 하지만 휴대폰은 쿠키 상자에 넣고 와서 먹어라. 가을은 초대하지 않아도 오니까.
+LUCA: Hai ragione, mamma, l'autunno arriva comunque. Spengo il telefono, e per questa sera nessuna domanda, soltanto il tuo arrosto. Ma sulla porta, mentre salgo le scale di casa tua, mi ripeto una frase sola, a voce bassa: «Il suo posto è già preparato», e mi chiedo: da chi, e per chi?
+> 맞아요, 엄마. 가을은 어차피 와요. 전화기를 끄고 오늘 저녁은 질문 없이 엄마의 구이만 먹을게요. 하지만 엄마 집 계단을 오르며 문가에서 한 문장만 낮은 목소리로 되뇌어요. «당신의 자리는 이미 준비되어 있습니다». 그리고 묻죠. 누가, 누구를 위해?
+
+# EXPRESSIONS
+l'ipotesi alternativa | 대안 가설 | 같은 사실을 달리 설명하는 가설
+che cosa ci farebbe cambiare idea | 무엇이 우리 생각을 바꿀까 | 가설마다 적는 세 번째 칸
+allo stato degli atti | 현재 기록 상태로는 | 법적 판단을 유보하는 말
+non siamo in grado di dire | 우리는 말할 수 없다 | 한계를 인정하는 정중한 표현
+risulta dagli atti | 기록에 나타난다 | «è»보다 신중한 동사
+una regolarità non è una regia | 규칙성은 연출이 아니다 | 우연과 의도를 가르는 규칙
+la sospensione dell'aggiudicazione | 낙찰의 정지 | 취소가 아니라 재검토 동안의 중단
+in attesa di riesame | 재검토를 기다리며 | 법 서류의 결정문 문구
+la misura di protezione | 보호 조치 | 제보자를 위해 정하는 절차
+una soglia o una porta | 문턱인가 문인가 | 모름이 끝인지 시작인지 묻는 은유
+la rogatoria | 사법공조 요청 | 외국 당국에 정식으로 청하는 문서
+la catena delle assunzioni | 채용의 사슬 | 사무소에서 자문회사로 이어지는 이동 경로
+il periodo di raffreddamento | 냉각기간 | 공직 이탈 후 민간 이동 제한 기간
+Chi racconta una storia bella paga il caffè. | 아름다운 이야기를 하는 사람이 커피를 산다 | 금요일 점심의 새 규칙
+non per uso operativo | 작전용 아님 | 서랍에 넣은 소네트의 표시
+Scrivi quello che sai, lascia in bianco quello che non sai. | 아는 것은 쓰고 모르는 것은 빈칸으로 둬라 | 테레사의 수 놓은 문장
+Il suo posto è già preparato. | 당신의 자리는 이미 준비되어 있습니다 | 7부 후크 문장
+Salute a tutti! | 모두 건강하길! | 건배할 때
