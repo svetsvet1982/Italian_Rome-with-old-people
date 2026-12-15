@@ -8,7 +8,7 @@ level: A2 일상 + B1 서사 + B2 전문(송장·대조·의심거래)
 setting: 토리노 (AISE 임시 사무실 → 파스티체리아 → 반냐 카우다 식당 → 장부 작업 → 밤 영상통화)
 technique: 자금 흐름 추적(follow the money) — 송장 해부(번호·날짜·부가세 번호·설명·금액·지급 계좌), 발주·진행확인·송장·이체의 대조(riconciliazione), 둥근 금액과 일련번호 이상 징후, 급여 대 현금 인출 비교, 부가세 회전(유령 공급자) 기초, 현금이 시스템으로 다시 들어오는 지점 찾기, 의심거래 보고와 검사 허가 하의 정식 자료 요청(해킹 금지)
 note: 사바우다 시멘티가 바카리의 하청 회사에, 하청 회사가 다시 작은 업체들에 일을 넘기는 «3단 하청»의 송장과 계좌 이체를 팀이 장부 위에서 따라간다. 자금 추적은 «얼마가 어디서 나와 어디로 가는가»를 대조하는 기술이며, AISE는 검사 안셀미의 허가를 받은 정식 요청으로 얻은 자료만 읽고 해킹은 하지 않는다. 모든 인물·기관·사건은 허구이다. 표현 초점: 장부와 송장을 읽는 표현, 숫자를 비교하고 의심하는 표현, 식당에서 음식을 권하고 가족과 화상통화로 안부를 묻는 표현.
-next: 2부 5화 «Tunisi, prima tappa»(튀니스 첫 기착): 루카는 제노바에서 야간 연락선을 타고 튀니지로 건너가 파트너 기관의 연락관 나빌 하므디를 처음 만난다. CS-14 상자가 라데스 항에 닿기 전에 서류와 항구의 길을 먼저 읽어야 한다.
+next: 2부 5화 «Tunisi, prima tappa»(튀니스 첫 기착): 루카는 마리아와 함께 말펜사에서 비행기로 튀니지로 건너가 파트너 기관의 연락관 나빌 하므디를 처음 만난다. CS-14 상자가 라데스 항에 닿기 전에 서류와 항구의 길을 먼저 읽어야 한다.
 
 # CAST
 LUCA | 루카 베네데티 — AISE 요원, 장부보다 커피를 먼저 이해하는 사람
@@ -302,15 +302,15 @@ ALDO: E ricorda, figlio mio, che il denaro è il peggiore degli attori: recita s
 LUCA: Terrò a mente questa battuta, papà, e la metto in cima ai miei appunti. Buonanotte a tutti e due, e un saluto speciale alla gallina svenuta, che ho visto sullo schermo e mi è sembrata in forma.
 > 그 대사를 기억해 둘게요, 아빠. 메모 맨 위에 쓸게요. 두 분 모두 안녕히 주무세요. 쓰러졌던 암탉에게도 특별한 안부를요. 화면에서 봤는데 건강해 보였어요.
 
-# SCENE 10 — LA NAVE PER TUNISI
+# SCENE 10 — IL VOLO PER TUNISI
 VITTORIA: Luca, ti ho fatto salire qui in sala riunioni prima che i cuochi comincino a lavare i piatti, perché quello che ti dico adesso non è una battuta e non è una ricetta. Siediti, e non toccare il telefono: se vibra, è Dario che vuole sapere se ha vinto qualcosa.
 > 루카, 요리사들이 설거지를 시작하기 전에 회의실로 올라오게 했어. 지금 하는 말은 농담도 레시피도 아니니까. 앉아서 휴대폰은 만지지 마. 진동이 울리면 다리오가 뭔가 이겼는지 알고 싶어서 그런 거야.
 LUCA: Sono seduto e disarmato, capa. Se la cena si è trasformata in una riunione, sappi che l'ho capito dal tuo modo di stare in piedi: hai l'aria di chi ha già comprato i biglietti.
 > 앉아 있고 비무장 상태예요, 국장님. 저녁이 회의로 변했다면 서 있는 모습으로 알았어요. 이미 표를 산 사람의 모습이에요.
-VITTORIA: Ho comprato i biglietti, e te lo dico con ordine. Ti ricordi il carico che parte da Voltri giovedì alle undici di sera con quattro casse gialle, le CS-14? Dai numeri di Maria e dai documenti arrivati stasera so che il carico, con il suo cemento, arriverà a Radès tra cinque giorni, di lunedì all'alba.
-> 표를 샀어. 순서대로 말할게. 목요일 밤 11시에 볼트리에서 출발하는, 노란 상자 네 개가 실린 CS-14 화물을 기억하지? 마리아의 숫자와 오늘 저녁 도착한 서류로 알아냈는데 화물은 시멘트와 함께 닷새 뒤 월요일 새벽에 라데스에 도착할 거야.
-LUCA: Cinque giorni, quindi, e la domanda ovvia è: perché non rimango a Torino a seguire il cemento fino alla nave, e poi ci rimetto la testa dentro i fogli?
-> 닷새라. 그럼 당연한 질문은 이거예요. 왜 토리노에 남아 배에 오를 때까지 시멘트를 따라가고 다시 서류에 머리를 넣지 않죠?
+VITTORIA: Ho comprato i biglietti, e te lo dico con ordine. Ti ricordi il carico che parte da Voltri giovedì alle undici di sera con quattro casse gialle, le CS-14? Dai numeri di Maria e dai documenti arrivati stasera so che salirà sulla «Santa Giulia B» insieme al cemento e arriverà a Radès sabato alle sei del mattino: cinque giorni dopo il vostro atterraggio di lunedì.
+> 표를 샀어. 순서대로 말할게. 목요일 밤 11시에 볼트리에서 출발하는, 노란 상자 네 개가 실린 CS-14 화물을 기억하지? 마리아의 숫자와 오늘 저녁 도착한 서류로 알아냈는데 그건 시멘트와 함께 «산타 줄리아 B»호에 실려 토요일 아침 6시에 라데스에 도착할 거야. 너희가 월요일에 착륙하고 닷새 뒤야.
+LUCA: Cinque giorni dopo l'atterraggio, quindi, e la domanda ovvia è: perché non rimango a Torino a seguire il cemento fino alla nave, e poi ci rimetto la testa dentro i fogli?
+> 착륙 닷새 뒤라. 그럼 당연한 질문은 이거예요. 왜 토리노에 남아 배에 오를 때까지 시멘트를 따라가고 다시 서류에 머리를 넣지 않죠?
 VITTORIA: Perché i soldi che abbiamo seguito oggi finiscono a Milano, ma le casse gialle finiscono a Tunisi, e le due strade sono parenti. Una fattura di Sabauda a Salammbô Béton, che Maria ha letto oggi, riporta cemento speciale a quarantuno euro la tonnellata: un prezzo quasi regalato, quasi un quarto di quello normale. Un'azienda non regala, se non si compra qualcos'altro in cambio.
 > 오늘 우리가 따라간 돈은 밀라노에서 끝나지만 노란 상자는 튀니스에서 끝나고, 두 길은 친척이기 때문이야. 마리아가 오늘 읽은 사바우다에서 살람보 베통으로 가는 송장에는 특수 시멘트가 톤당 41유로야. 거의 선물에 가까운, 보통 가격의 4분의 1 정도지. 기업은 대가로 다른 것을 사지 않는다면 선물하지 않아.
 MARIA: Posso rivelare una cosa che sapevo e che non sapevo come dire? Il prezzo basso mi fa pensare che il cemento sia soltanto il camion che porta le casse. Io, con il notaio, ho visto molte volte la stessa cosa: l'oggetto più economico è la valigia, e dentro c'è l'oggetto più costoso.
@@ -321,20 +321,20 @@ VITTORIA: No: ti mando a farti presentare, perché in un Paese straniero l'unica
 > 아니, 소개받으러 보내는 거야. 외국에서는 누가 문을 열어 주느냐가 유일하게 중요한 일이니까. 튀니지 파트너 기관이 우리의 협력 요청을 받아들였어. 로마에서 쓰고 서명한 요청이고, 우리와 관련된 부분은 안셀미 검사님의 허가를 받았어. 그쪽 담당자 나빌 하므디가 너를 기다릴 거야.
 LUCA: Nabil Hamdi. Mi ricordo il nome da un appunto di Dario: quarantasei anni, un uomo che si dice parli italiano meglio di me, e che non si fida di nessuno prima del secondo caffè. Dove ci vediamo, e con quali regole?
 > 나빌 하므디. 다리오의 메모에서 이름을 기억해요. 46세, 나보다 이탈리아어를 잘한다는 소문이고 두 번째 커피 전에는 아무도 믿지 않는 남자죠. 어디서 만나고 규칙은 뭐죠?
-VITTORIA: Prendi la nave di Genova sabato pomeriggio, quella che parte alle quindici e arriva a Tunisi domenica verso sera, con una cabina sul ponte e un passaporto a tuo nome. Il ritorno è un volo da Tunisi a Roma mercoledì, che ho prenotato anch'esso, per non farti rischiare di rimanere là.
-> 토요일 오후 제노바에서 배를 타. 15시에 출발해서 일요일 저녁 무렵 튀니스에 도착하는 배야. 갑판 쪽 객실과 네 이름의 여권이야. 돌아오는 건 수요일 튀니스–로마 항공편이고 그것도 예약해 놨어. 네가 거기 남게 되는 일이 없도록.
-LUCA: Una nave, invece di un aereo. Ho il sospetto che tu l'abbia fatto perché io vedessi lo stesso mare delle casse, e perché vuoi che, come un buon pasticcere, io osservi il lievito prima del forno.
-> 비행기 대신 배군요. 내가 상자와 같은 바다를 보게 하려고, 그리고 좋은 제과사처럼 오븐 전에 효모를 보게 하려고 그렇게 한 것 같아요.
-VITTORIA: Il tuo sospetto è corretto e un po' poetico. Aggiungo una ragione molto più pratica: sulle navi non ci sono telefoni che squillano ogni quindici minuti, e quando le casse arriveranno, tu avrai già dormito, ti sarai già abituato alla città e conoscerai un uomo che sa dove stare in piedi nel porto di Radès.
-> 네 의심은 맞고 조금 시적이야. 훨씬 실용적인 이유도 더할게. 배에는 15분마다 울리는 전화가 없고, 상자가 도착할 때 너는 이미 잠을 자서 도시에 익숙해져 있을 거고 라데스 항에서 어디에 서야 하는지 아는 사람을 알고 있을 거야.
-DARIO: Scusate l'interruzione, ma ho sentito la parola «nave» dall'altra stanza, e ho portato a Luca due cose importanti. Primo, un sacchetto di grissini torinesi per il viaggio, che a bordo costano un occhio. Secondo, un foglio con le prime tre domande da fare ai Tunisini, in ordine di educazione.
-> 중단해서 죄송해요. 옆방에서 «배»라는 단어를 듣고 루카에게 중요한 두 가지를 가져왔어요. 첫째 여행용 토리노 그리시니 봉지예요. 배에서는 값이 엄청나거든요. 둘째 튀니지 사람들에게 할 첫 세 질문이 적힌 종이예요. 예의 순서대로요.
+VITTORIA: Lunedì mattina c'è un volo da Malpensa per Tunisi, e ho prenotato due posti: uno per te, con un passaporto a tuo nome, e uno per Maria, che viene come supporto e traduttrice. Il ritorno è un altro volo, da Tunisi a Roma, che ho già riservato per non farvi rischiare di rimanere là.
+> 월요일 아침 말펜사에서 튀니스행 비행기가 있어. 두 자리를 예약했어. 하나는 네 이름의 여권으로 너, 하나는 지원과 통역으로 가는 마리아. 돌아오는 건 튀니스–로마 항공편이고 너희가 거기 남게 되는 일이 없도록 이미 잡아 놨어.
+LUCA: Maria viene con me. Ho il sospetto che tu l'abbia deciso perché le casse parlano di numeri, e perché la signorina, con il suo maltese, ha già mezzo orecchio per l'arabo di laggiù.
+> 마리아가 나와 함께 간다고요. 상자가 숫자 얘기를 하기 때문에, 그리고 아가씨가 몰타어 덕분에 이미 그곳 아랍어에 귀가 반쯤 열려 있기 때문에 결정하신 것 같네요.
+VITTORIA: Il tuo sospetto è corretto. Aggiungo una ragione molto più pratica: in due si guarda meglio e si ricorda meglio, e quando le casse arriveranno sabato avrete già dormito, vi sarete abituati alla città e conoscerete un uomo che sa dove stare in piedi nel porto di Radès.
+> 네 의심은 맞아. 훨씬 실용적인 이유도 더할게. 둘이면 더 잘 보고 더 잘 기억해. 상자가 토요일에 도착할 때 너희는 이미 잠을 자서 도시에 익숙해져 있을 거고 라데스 항에서 어디에 서야 하는지 아는 사람을 알고 있을 거야.
+DARIO: Scusate l'interruzione, ma ho sentito la parola «Tunisi» dall'altra stanza, e ho portato a Luca due cose importanti. Primo, un sacchetto di grissini torinesi per il viaggio, perché in aereo costano un occhio. Secondo, un foglio con le prime tre domande da fare ai Tunisini, in ordine di educazione.
+> 중단해서 죄송해요. 옆방에서 «튀니스»라는 단어를 듣고 루카에게 중요한 두 가지를 가져왔어요. 첫째 여행용 토리노 그리시니 봉지예요. 비행기에서는 값이 엄청나거든요. 둘째 튀니지 사람들에게 할 첫 세 질문이 적힌 종이예요. 예의 순서대로요.
 LUCA: Ti ringrazio, Dario, e per le domande ti dico già che la prima sarà «come si chiama il suo caffè preferito», perché è l'unica domanda che i Tunisini hanno il diritto di non farmi ripetere. Per i grissini, invece, accetto con commozione.
 > 고마워, 다리오. 질문 중 첫 번째는 «가장 좋아하는 커피가 뭡니까»일 거야. 튀니지 사람들이 내게 다시 하라고 하지 않을 권리가 있는 유일한 질문이니까. 그리시니는 감동하며 받을게.
-MARIA: E io ti lascio una cosa scritta a mano: l'elenco delle tre società di Milano con i nomi degli amministratori, e il numero totale che porteremo a Roma. Non sono una brava consigliera, ma so che chi viaggia con i numeri in tasca si sente meno solo.
-> 그리고 저는 손으로 쓴 걸 하나 남길게요. 밀라노 회사 세 곳의 대표 이름 목록과 우리가 로마로 가져갈 총합 숫자예요. 훌륭한 조언자는 아니지만 숫자를 주머니에 넣고 여행하는 사람은 덜 외롭다는 건 알아요.
-VITTORIA: Così è deciso. Sabato alle quindici sei a Genova, e dopodomani passi qui da me, da solo, per l'ultima raccomandazione: a Tunisi, dove i dolci hanno il miele e le persone hanno il tempo, la tua fretta è il tuo unico difetto. E adesso andate, che la cena è finita e la lavagna, stasera, ha ancora una riga da scrivere.
-> 그렇게 결정됐어. 토요일 15시에 제노바에서 승선하고, 모레 혼자 내게 들러서 마지막 당부를 들어. 단 것에 꿀이 들어가고 사람들에게 시간이 있는 튀니스에서는 네 조급함이 유일한 흠이야. 이제 가. 저녁은 끝났고 칠판엔 오늘 밤 쓸 줄이 하나 남아 있어.
+MARIA: E io vi lascio una cosa scritta a mano: l'elenco delle tre società di Milano con i nomi degli amministratori, e il numero totale che porteremo a Roma. Non sono una brava viaggiatrice, ma so che chi parte con i numeri in tasca si sente meno sola, e con Luca accanto forse non svengo prima del decollo.
+> 그리고 저는 손으로 쓴 걸 하나 남길게요. 밀라노 회사 세 곳의 대표 이름 목록과 우리가 로마로 가져갈 총합 숫자예요. 훌륭한 여행자는 아니지만 숫자를 주머니에 넣고 떠나는 사람은 덜 외롭다는 건 알아요. 루카가 옆에 있으면 이륙 전에 기절하지 않을지도 몰라요.
+VITTORIA: Così è deciso. Lunedì all'alba siete a Malpensa, e dopodomani passate qui da me per l'ultima raccomandazione: a Tunisi, dove i dolci hanno il miele e le persone hanno il tempo, la tua fretta, Luca, è il tuo unico difetto. E adesso andate, che la cena è finita e la lavagna, stasera, ha ancora una riga da scrivere.
+> 그렇게 결정됐어. 월요일 새벽에 말펜사에 있어야 해. 모레 둘 다 마지막 당부를 들으러 내게 들러. 단 것에 꿀이 들어가고 사람들에게 시간이 있는 튀니스에서는 루카, 네 조급함이 유일한 흠이야. 이제 가. 저녁은 끝났고 칠판엔 오늘 밤 쓸 줄이 하나 남아 있어.
 LUCA: Va bene, capa, ci vediamo dopodomani con il caffè. Spegno le luci della sala e porto con me due cose: il numero settanta per cento e la parola «Radès», che non so ancora pronunciare come si deve.
 > 알겠어요, 국장님. 모레 커피와 함께 봬요. 회의실 불을 끄고 두 가지를 가져갈게요. 70퍼센트라는 숫자와 아직 제대로 발음할 줄 모르는 «라데스»라는 단어요.
 
@@ -357,4 +357,4 @@ I soldi non hanno odore, ma hanno abitudini. | 돈에는 냄새가 없지만 습
 il contante deve rientrare nel sistema | 현금은 시스템으로 다시 들어와야 한다 | 재투입·배치 개념
 un decreto firmato dal magistrato | 검사가 서명한 결정문 | 정식 허가 문서
 Non entriamo in nessun sistema senza autorizzazione. | 허가 없이는 어떤 시스템에도 들어가지 않는다. | 해킹 금지 선
-tra cinque giorni, di lunedì all'alba | 닷새 뒤 월요일 새벽에 | 일정 말하기
+tra cinque giorni, di sabato alle sei | 닷새 뒤 토요일 아침 6시에 | 일정 말하기
