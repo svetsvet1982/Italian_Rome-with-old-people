@@ -1,0 +1,364 @@
+# META
+part: 3
+ep: 9
+title_it: Baku
+title_ko: 바쿠
+subtitle: 접대 자리 정보 수집 — 열린 질문, 아첨 없는 호기심, 듣기 비율(70 대 30), «틀린 사실» 던지기, 미러링(끝말 되받기), 통역 활용, 대화에서 우아하게 빠져나오기, 이름 목록을 머릿속에 정리하기, 술은 입만 대기, 한 시간 안에 디브리핑
+level: A2 일상 + B1 서사 + B2 전문(접대 자리 대화·가스 계약 수수료)
+setting: 바쿠 호텔 아침 식사 → 비토리아와 브리핑 → 찻집(차이하나)에서 차와 단 과자 → 테레사와 전화 → 다리오·마리아 원격 준비 → 팔라초 시르반 리셉션 도착 → 알탄 마마도프와 대화 → 이탈리아 자문가 바시와 대화 → 복도에서 엿들은 한 문장 → 호텔 옥상 디브리핑
+technique: 접대 자리 정보 수집 — 리셉션에서는 묻기보다 듣는다. 열린 질문과 아첨 없는 호기심으로 상대가 스스로 말하게 하고, 일부러 «틀린 사실»을 던져 바로잡게 만들며, 상대의 끝말을 되받아 이어 가고, 통역이 고른 단어를 관찰하고, 한 대화에 오래 머물지 않고 우아하게 빠져나오며, 이름을 머릿속 목록에 넣고, 술은 입만 대고, 한 시간 안에 팀이 따로 적어 맞춰 본다.
+note: 루카와 카밀라는 상필리포가 초대한 문화 후원자와 감정사로, 비토리아는 외교관의 손님으로 «카스피 링크» 가스 사업을 기념하는 이탈리아–아제르바이잔 리셉션에 들어가 가격 공식이 «참여 수수료»와 어떻게 얽히는지 사람들의 말에서 모은다. 접대 자리 정보 수집의 핵심은 캐묻지 않고 상대가 말하고 싶어 하도록 만드는 것이며, 모은 것은 한 시간 안에 기억이 꿰매지기 전에 각자 따로 적는다. 이 이야기는 전부 허구이며 등장하는 호텔·회사·인물은 실제와 무관하고, 바쿠와 아제르바이잔의 환대 문화는 존중하는 마음으로 그렸다. 표현 초점: 열린 질문(Mi racconti come..., Che cosa significa per voi...), 되받기(Un accordo «flessibile»?), 정중한 마무리(La lascio ai suoi ospiti, è stato un piacere).
+next: 3부 10화 «Il Caspio»: 알탄 마마도프가 지나가듯 말한 «남쪽 부두의 배»를 따라 팀은 바쿠 항구 쪽으로 간다. 유조선과 가스 운반선의 항적, 선박 식별 번호와 공개 항만 자료, 낡은 부두의 항만 관리인과 차 한 잔. 다리오는 화면 앞에서 지도와 시간표를 겹쳐 놓고, 루카는 바람 부는 방파제에서 누가 누구의 배를 기다리는지 센다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 복원가 «루카 메시나»로 리셉션에 초대된 문화 후원자
+CAMILLA | 카밀라 데 안젤리스 — 44세, 복원·감정 전문가, 이번에는 전시 컬렉션 감정사
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, «코르테시 부인»이라는 이름으로 외교관의 손님
+SANFILIPPO | 아킬레 상필리포 사령관 — 66세, MGI의 가스 중개인, 두 사람을 데려온 호스트
+ALTAN | 알탄 마마도프 — 50대, 카스피 링크의 상업 담당 임원, 정중하고 신중한 사람
+LEYLA | 레일라 아슬라노바 — 통역, 이탈리아어와 영어와 아제르바이잔어를 오가는 베테랑
+BASSI | 레오나르도 바시 — 60세, 트레 안코레 신탁회사와 연결된 이탈리아 자문가, 말이 부드럽다
+SARTORI | 발레리아 사르토리 — 이탈리아 영사, 리셉션의 안주인 격, 비토리아의 «친구»
+OSTE | 찻집 주인 — 70대, 차와 설탕에 관해 철학을 가진 노인
+DARIO | 다리오 피오레 — 로마의 분석관, 음식 비유 중독
+MARIA | 마리아 보르그 — 팔라초 분석가, 이름과 날짜를 맞춰 본다
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디의 집에서 전화
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 극장 프롬프터
+
+# SCENE 1 — [일상] COLAZIONE A BAKU
+CAMILLA: Buongiorno, Luca. Qui il pane lo portano caldo dal forno a tandir, e se non mi avessi guardato con quella faccia da uomo che non ha dormito, ti direi che sembra una pizza che ha deciso di fare la poeta. Il formaggio è bianco e salato, il miele è nel vasetto, e la panna densa si chiama qaymaq: la signora al buffet me l'ha spiegato con tanto orgoglio che ho preso tre cucchiaini.
+> 좋은 아침이에요, 루카. 여기 빵은 탄디르 화덕에서 따끈하게 가져오는데, 당신이 잠 못 잔 사람 얼굴로 날 보지만 않았다면 피자가 시인이 되기로 한 것 같다고 말했을 거예요. 치즈는 하얗고 짭짤하고 꿀은 작은 항아리에 있고, 걸쭉한 크림은 카이마크라고 해요. 뷔페의 아주머니가 어찌나 자랑스럽게 설명해 주시는지 저는 세 숟가락을 담았어요.
+LUCA: Ho dormito quattro ore, e le altre due le ho passate a pensare a una busta. Quella che il corriere ha lasciato ieri a Palermo da Fiduciaria Tre Ancore aveva il timbro dell'ufficio di Caspian Link qui a Baku, e io non riesco a mangiare formaggio mentre una busta mi guarda dalla parete della memoria.
+> 네 시간 잤고 나머지 두 시간은 봉투 하나를 생각했어요. 어제 팔레르모의 트레 안코레 신탁회사에 택배원이 놓고 간 봉투에 여기 바쿠 카스피 링크 사무실 소인이 찍혀 있었잖아요. 기억의 벽에서 봉투가 쳐다보는데 치즈가 넘어가질 않네요.
+CAMILLA: Allora comincia dal pane, perché il formaggio non ha colpe e il tè sta arrivando. Ti ricordo che oggi non dobbiamo scoprire il contratto: dobbiamo ascoltare delle persone che parlano volentieri di sé, di lavoro e di famiglia, e in una sera di brindisi questo è più facile che aprire una cassaforte.
+> 그럼 빵부터 시작해요. 치즈는 죄가 없고 차도 오고 있어요. 오늘은 계약서를 알아내야 하는 게 아니라 자기 얘기, 일 얘기, 가족 얘기를 기꺼이 하는 사람들의 말을 들어야 한다는 걸 상기시켜요. 건배가 오가는 저녁에는 금고를 여는 것보다 이게 더 쉬워요.
+LUCA: Hai ragione, ed è proprio questo che mi fa paura: io sono un uomo che di solito aspetta in silenzio davanti a un quadro, e stasera mi chiedono di sorridere davanti a duecento persone con un bicchiere in mano. Dimmi la verità, ho il vestito giusto per un museo trasformato in sala da ballo?
+> 맞아요, 바로 그게 무서운 거예요. 저는 보통 그림 앞에서 말없이 기다리는 사람인데, 오늘 밤엔 손에 잔을 들고 이백 명 앞에서 웃으라고 하니까요. 솔직히 말해 줘요, 박물관을 무도회장으로 바꾼 곳에 어울리는 옷이에요?
+CAMILLA: Hai una giacca blu che non ha mai visto un cantiere, una cravatta che Tina avrebbe approvato con un sospiro e un paio di scarpe lucide: sembri un mecenate leggermente imbarazzato, e un mecenate imbarazzato è molto credibile. Io farò la perita con le mani in tasca, e se qualcuno mi chiede dell'argento del museo risponderò con una parola che ho studiato ieri: «incantevole».
+> 공사장을 본 적 없는 파란 재킷, 티나가 한숨 쉬며 승인했을 넥타이, 반짝이는 구두. 약간 쑥스러워하는 후원자처럼 보이는데 쑥스러워하는 후원자는 아주 그럴듯해요. 저는 두 손을 주머니에 넣은 감정사 역을 할 거고, 누가 박물관 은기에 대해 물으면 어제 외운 단어 «매혹적이다»로 답하겠어요.
+LUCA: Sul serio, grazie, e adesso il tè: quel bicchiere a forma di pera, stretto in mezzo, si chiama armudu e la mano non lo tocca dove è caldo. Lo tengo per il bordo con due dita, come ha fatto il cameriere, perché la prima regola di un ospite è non sembrare uno che sta per rompere le tazze del padrone di casa.
+> 진심으로 고마워요. 이제 차를 마셔요. 가운데가 잘록한 배 모양 잔은 아르무두라고 하고 뜨거운 데는 손으로 안 잡아요. 웨이터가 한 것처럼 가장자리를 두 손가락으로 잡을게요. 손님의 첫 규칙은 주인집 찻잔을 깰 사람처럼 보이지 않는 거니까요.
+CAMILLA: Bravo, e senti: lo zucchero qui lo mettono in bocca prima del sorso, oppure si appoggia un cubetto tra i denti. Io preferisco la marmellata di ciliegia nel piattino, che sembra un piccolo dolce di famiglia, e se mi vedi sorridere mentre mangio è perché la signora del buffet mi ha dato un cucchiaino in più.
+> 잘했어요. 그리고 여기서는 설탕을 한 모금 전에 입에 넣거나 각설탕을 이 사이에 물고 마셔요. 저는 접시에 담긴 체리잼이 집에서 만든 작은 디저트 같아서 좋아요. 제가 먹으면서 웃고 있으면 뷔페 아주머니가 숟가락을 하나 더 주셨기 때문이에요.
+LUCA: Dopo il tè dobbiamo vedere Vittoria nella hall, e lei non verrà come la direttrice che conosciamo: l'ambasciata l'ha invitata come «la signora Cortesi», una vecchia amica del console che si occupa di biblioteche. Mi hanno chiesto di non salutarla come una capa, ma di salutarla come una zia che incontro per caso.
+> 차를 마시고 로비에서 비토리아를 봐야 해요. 우리가 아는 국장님으로 오는 게 아니에요. 대사관이 «코르테시 부인», 도서관 일을 하는 영사의 오랜 친구로 초대했어요. 상관으로 인사하지 말고 우연히 만난 이모처럼 인사하라고 하더군요.
+CAMILLA: Una zia che per cinque minuti decide tutto, e che poi ti chiede se hai mangiato. Mi sembra una buona definizione di Vittoria, e adesso finisci il tuo pane: oggi hai bisogno di zucchero, di calma e di una buona memoria per i nomi.
+> 오 분 동안 모든 걸 결정하고 나서 밥은 먹었냐고 묻는 이모군요. 비토리아에게 어울리는 정의예요. 이제 빵을 마저 먹어요. 오늘은 설탕과 침착함, 그리고 이름을 위한 좋은 기억력이 필요해요.
+LUCA: I nomi sono la parte che temo di meno, perché ho una casa con dodici porte nella testa e, per ogni ospite che incontro, ci metto una scena stupida sulla soglia. Ma il difficile sarà ascoltare per due ore senza guardare l'orologio, io che detesto aspettare e detesto ancora di più le chiacchiere vuote.
+> 이름은 덜 걱정돼요. 머릿속에 열두 개의 문이 있는 집이 있고, 만나는 손님마다 문턱에 바보 같은 장면을 하나씩 두거든요. 어려운 건 두 시간 동안 시계를 보지 않고 듣는 일이에요. 저는 기다리는 걸 싫어하고 빈 수다는 더 싫어하니까요.
+CAMILLA: Fai come con una crepa sottile: non la spingi, la lasci mostrare. Se stasera ti viene voglia di parlare troppo, pensa a una pennellessa sul bordo del restauro e a una mano che si ferma prima dell'ultimo colpo.
+> 가는 균열을 대하듯 해요. 누르지 말고 드러나게 두는 거예요. 오늘 밤 말이 너무 많아질 것 같으면, 복원 가장자리의 붓과 마지막 터치 전에 멈추는 손을 떠올려요.
+LUCA: D'accordo, e prima di andare ti dico una cosa che non è nel piano: quel pane è il più buono che abbia mangiato quest'anno. Se Nando venisse a Baku, vorrebbe una guida, un forno e una mappa di tutti i posti dove si fa il formaggio.
+> 알겠어요. 가기 전에 계획에 없는 이야기를 하나 할게요. 이 빵은 올해 먹은 것 중 가장 맛있어요. 나노가 바쿠에 왔다면 안내인 한 명, 화덕 한 개, 치즈 만드는 곳 전부가 표시된 지도를 원했을 거예요.
+CAMILLA: E avrebbe già fatto amicizia con il cuoco e con i suoi quattro cugini. Dai, paga il cameriere con un sorriso e andiamo: Vittoria non ama i ritardi, nemmeno quando si chiama Cortesi.
+> 벌써 요리사와 그의 사촌 네 명이랑 친구가 됐을 거예요. 자, 웃으면서 웨이터에게 계산하고 가요. 비토리아는 코르테시라는 이름일 때도 지각을 안 좋아해요.
+
+# SCENE 2 — BRIEFING NELLA HALL
+VITTORIA: Buongiorno, signor Messina, che piacere vederla: la sorpresa è mia e il mio cappello è un cappello innocente. Camilla, mia cara, venga ad abbracciarmi, e finga di non avere fretta: le persone che incontriamo in una hall guardano soprattutto chi ha fretta.
+> 좋은 아침이에요, 메시나 씨, 뵙게 되어 반갑네요. 놀란 건 저고 제 모자는 순진한 모자예요. 카밀라, 이리 와서 안아 줘요. 서두르지 않는 척하면서요. 로비에서 만나는 사람들은 서두르는 사람을 제일 눈여겨봐요.
+LUCA: Signora Cortesi, anche per me è una sorpresa e un onore. Mi avevano detto che sarebbe arrivata con il console, e invece è qui con una borsa piena di libri e un sorriso che sembra costare molto poco e valere moltissimo.
+> 코르테시 부인, 저도 놀랍고 영광입니다. 영사님과 같이 오신다고 들었는데 책이 가득한 가방과, 값은 거의 안 드는데 가치는 엄청난 미소를 지으신 채 여기 계시네요.
+VITTORIA: Camminiamo verso il bar, che è la stanza dove le cose serie si dicono come se fossero pettegolezzi. Il tavolino sotto la palma è il migliore: ha una pianta alle spalle, uno specchio davanti e nessun altoparlante nei dintorni, ho controllato personalmente.
+> 바로 걸어가죠. 바는 진지한 이야기를 뒷담화처럼 하는 방이에요. 야자나무 아래 작은 탁자가 제일 좋아요. 뒤에는 화분, 앞에는 거울, 주변엔 스피커가 없어요. 제가 직접 확인했어요.
+CAMILLA: Allora ci sediamo e parliamo del tempo, e intanto ci dici qual è l'obiettivo di stasera. Perché il museo di sera è un posto bellissimo per perdersi, e io vorrei sapere in anticipo da che parte tornare.
+> 그럼 앉아서 날씨 얘기를 하면서 오늘 밤 목표를 말해 주세요. 박물관의 밤은 길 잃기 아주 좋은 곳이라, 어느 쪽으로 돌아와야 하는지 미리 알고 싶어요.
+VITTORIA: L'obiettivo è piccolo, e lo dico con una frase sola per non farvi ballare con troppi pensieri: capire chi, in questa storia, ha disegnato la formula del prezzo insieme alla «participation fee». Non vogliamo sapere cos'è scritto, perché quello lo sappiamo da Roma, ma chi ha avuto l'idea e chi l'ha accettata con un sorriso.
+> 목표는 작아요. 생각이 너무 많아서 춤추지 않게 한 문장으로 말하죠. 이 이야기에서 가격 공식을 «참여 수수료»와 함께 설계한 사람이 누구인지 이해하는 거예요. 거기에 뭐가 쓰여 있는지는 로마에서 이미 알고 있으니 알고 싶은 건 누가 아이디어를 냈고 누가 미소로 받아들였느냐예요.
+LUCA: Un nome e un motivo, quindi, non un documento. E per il nome abbiamo due candidati: Altan Mammadov, direttore commerciale di Caspian Link, e un consulente italiano che Dario ha già legato a Tre Ancore, un certo Leonardo Bassi, di cui sappiamo poco e che a Palermo non ha mai messo piede.
+> 문서가 아니라 이름 하나와 동기군요. 이름 후보는 둘이에요. 카스피 링크의 상업 이사 알탄 마마도프와, 다리오가 이미 트레 안코레와 이은 이탈리아 자문가 레오나르도 바시요. 아는 게 거의 없고 팔레르모엔 발을 들인 적도 없어요.
+VITTORIA: E adesso la parte che mi piace di più, cioè la tecnica. Si chiama «raccogliere informazioni in un ricevimento», e si divide in sette regole che vi ripeterò come una filastrocca finché non le sognerete. Prima regola: ascoltare vale più di parlare, e il vostro rapporto deve essere settanta per cento ascolto e trenta per cento voce.
+> 이제 제가 제일 좋아하는 부분, 기술이에요. «접대 자리에서 정보 모으기»라고 하고 일곱 규칙으로 나뉘는데 꿈에 나올 때까지 동요처럼 반복해 줄 거예요. 첫째 규칙, 듣기가 말하기보다 값져요. 듣기 70퍼센트, 말하기 30퍼센트가 여러분의 비율이에요.
+CAMILLA: Settanta e trenta: lo tengo come la miscela di un mezzo, un po' di colore e molto fondo. E la seconda?
+> 70 대 30, 안료 배합처럼 외우겠어요. 색은 조금, 바탕은 많이요. 둘째는요?
+VITTORIA: La seconda: domande aperte, quelle che non si possono chiudere con un sì o un no. «Come è nata questa idea?» funziona, «È stata una buona idea?» è una porta sbattuta. E la terza è la curiosità senza adulazione: non dite mai «lei è un genio», perché l'adulazione fa sospettare tutti, e la gente che si sente adulata smette di raccontare per cominciare a recitare.
+> 둘째, 열린 질문. 예나 아니오로 닫히지 않는 질문이요. «이 아이디어는 어떻게 나왔나요?»는 통하고 «좋은 생각이었나요?»는 쾅 닫는 문이에요. 셋째는 아첨 없는 호기심이에요. «천재시군요»라고 절대 말하지 말아요. 아첨은 모두를 의심하게 하고, 아첨받는 사람은 이야기하는 대신 연기하기 시작하니까요.
+LUCA: Quindi curiosità vera, come quando guardo un'ombra su una tela e voglio solo capire cosa c'è sotto. Io non devo ammirare il Mammadov, devo interessarmi alle sue giornate, ai suoi problemi con le banche e al viaggio di ieri.
+> 그러니까 진짜 호기심이군요. 캔버스의 그림자를 보고 그 아래에 뭐가 있는지 알고 싶은 것처럼요. 마마도프를 칭찬할 게 아니라 그의 하루, 은행과의 문제, 어제의 여행에 관심을 가져야 해요.
+VITTORIA: Esatto. Quarta regola, la più divertente: lo «sbaglio voluto». Se dite una cosa un po' sbagliata, la persona che sa la verità non resiste e vi corregge, e nel correggervi vi regala la cifra, il nome o la data che volevate. Dire «Mi hanno detto che il prezzo è fisso per vent'anni» è meglio che chiedere «Com'è il prezzo?».
+> 정확해요. 넷째, 제일 재미있는 «일부러 틀리기». 조금 틀린 말을 하면 진실을 아는 사람은 참지 못하고 바로잡아 주고, 바로잡으면서 원하던 숫자, 이름, 날짜를 선물해요. «가격은 20년 동안 고정이라고 들었어요»라고 말하는 게 «가격이 어때요?»라고 묻는 것보다 나아요.
+CAMILLA: E non si deve esagerare: lo sbaglio dev'essere piccolo e umano, tipo uno che capisce male al volo. Se dico che la crepa è del Settecento mentre so che è dell'Ottocento, il collega mi corregge con gioia, ma se dico che il quadro è di Picasso lui mi guarda con pietà.
+> 과하면 안 되고요, 틀림은 작고 인간적이어야 해요. 얼핏 잘못 알아들은 사람처럼요. 균열이 18세기라고, 실제론 19세기인 걸 알면서 말하면 동료는 신나서 바로잡지만 그림이 피카소 작품이라고 하면 동정 어린 눈으로 쳐다보겠죠.
+VITTORIA: Perfetta, Camilla. Quinta, lo specchio: ripetere le ultime due o tre parole dell'altro con tono interessato, e lui continua da solo. Se dice «un contratto molto flessibile», voi dite «Flessibile?», e in dieci secondi vi spiega perché.
+> 완벽해요, 카밀라. 다섯째는 거울이에요. 상대의 마지막 두세 단어를 관심 어린 어조로 되받으면 상대는 혼자 이어 가요. «아주 유연한 계약»이라 하면 «유연한?»이라고 하고, 십 초 안에 이유를 설명해 줘요.
+LUCA: E la sesta e la settima? Immagino che parlino di bicchieri e di porte, perché ho già visto lei in azione una volta, nel corridoio di un tribunale.
+> 여섯째와 일곱째는요? 잔과 문에 관한 거라고 짐작해요. 법원 복도에서 한 번 지켜본 적이 있으니까요.
+VITTORIA: La sesta è bere poco: tenete in mano un bicchiere pieno per un'ora e fate l'inchino con le labbra, mai con lo stomaco. La settima è uscire bene da una conversazione, con una frase gentile e vera, tipo «La lascio ai suoi ospiti», e poi entro un'ora sedersi e scrivere tutto separatamente, ciascuno per conto proprio, perché la memoria cuce e il debriefing serve a scucire.
+> 여섯째는 적게 마시기. 가득 찬 잔을 한 시간 들고 있으면서 입술로만 인사하고 위로는 절대 마시지 마요. 일곱째는 대화에서 잘 빠져나오기. «손님들 곁으로 보내 드리겠습니다» 같은 친절하고 진실한 문장으로요. 그리고 한 시간 안에 각자 따로 앉아 전부 적어요. 기억은 꿰매고 디브리핑은 뜯어내는 일이니까요.
+CAMILLA: E per le tre cose che non abbiamo detto: tradurre è una porta in più. Se ci sarà un'interprete, la useremo per guadagnare tempo e per osservare quale parola sceglie quando il suo capo dice qualcosa di scomodo.
+> 말하지 않은 세 번째로, 통역은 문 하나가 더 있는 거예요. 통역사가 있다면 시간을 벌고, 상사가 불편한 말을 할 때 어떤 단어를 고르는지 관찰하는 데 쓸게요.
+VITTORIA: Brava, è la regola ottava che avevo tenuto in tasca. Ora vado, il console mi aspetta per un caffè e una conversazione sui libri: ricordate che io non vi conosco bene, e che stasera chi mi guarda vede una signora curiosa di tappeti.
+> 잘했어요. 제가 주머니에 넣어 둔 여덟째 규칙이에요. 이제 갈게요. 영사가 커피와 책 이야기를 하자고 기다려요. 저는 여러분을 잘 모르는 사이고, 오늘 밤 저를 보는 사람은 양탄자에 호기심 많은 부인을 본다는 걸 기억해요.
+LUCA: Signora Cortesi, grazie del consiglio e della mattinata. Se mi viene voglia di fare una domanda a cui lei risponderebbe con una smorfia, mi metto una mano nella tasca e ricomincio da «come».
+> 코르테시 부인, 조언과 아침 시간에 감사드립니다. 부인이라면 찡그림으로 답할 질문을 하고 싶어지면 주머니에 손을 넣고 «어떻게»부터 다시 시작할게요.
+
+# SCENE 3 — [일상] IL CAYXANA DEL VECCHIO ISMAIL
+CAMILLA: Questo è il posto che mi ha suggerito il portiere: una casa da tè con le panche coperte di tappeti e un samovar che sembra più vecchio del museo. Guarda quelle tre signore che giocano a carte e quell'uomo che sorveglia il fuoco: nessuno qui guarda il telefono, e questo è già un miracolo.
+> 이곳은 포터가 추천해 준 곳이에요. 벽 대신 양탄자가 덮인 의자가 있고 박물관보다 오래돼 보이는 사모바르가 있는 찻집이죠. 카드 치는 세 아주머니와 불을 지키는 남자 좀 봐요. 아무도 휴대폰을 안 보는데 이것만도 기적이에요.
+OSTE: Benvenuti, amici, accomodatevi pure dove c'è più luce. Il tè è nero, e se volete lo prendo con il limone, oppure con la marmellata, oppure con tutte e due, perché in questa casa chi viene da lontano ha diritto a un piattino in più.
+> 어서 오세요, 친구들. 빛이 많은 쪽에 편하게 앉으세요. 차는 홍차이고 원하시면 레몬이랑, 잼이랑, 아니면 둘 다 드릴게요. 이 집에서는 멀리서 온 사람에게 접시가 하나 더 허락됩니다.
+LUCA: Grazie mille, con la marmellata e con un po' di curiosità, se non le dispiace: lei ha l'aria di uno che conosce questa strada da prima che nascesse la mia. Posso chiederle da quanto tempo tiene aperto?
+> 정말 고맙습니다. 잼을 곁들여서, 그리고 괜찮으시다면 약간의 호기심도 같이요. 제가 태어나기 전부터 이 거리를 아시는 분 같으세요. 이 가게를 얼마나 오래 하셨는지 여쭤도 될까요?
+OSTE: Quarantadue anni, e prima di me l'aveva mio zio, che faceva il tè con l'acqua di un pozzo che oggi non esiste più. Io mi chiamo Ismail, e vi dico una cosa: il tè non è bevanda, è una scusa per sedersi accanto a qualcuno.
+> 사십이 년이오. 저 전에는 삼촌이 하셨는데 지금은 없어진 우물 물로 차를 끓이셨죠. 제 이름은 이스마일이고 한 가지 말해 드리죠. 차는 음료가 아니라 누군가 옆에 앉기 위한 핑계입니다.
+LUCA: Una scusa per sedersi accanto a qualcuno: è la più bella definizione di diplomazia che io abbia sentito in vita mia. Mi racconti, per favore, come è cambiata questa zona da quando ha cominciato, e che cosa le manca di più?
+> 누군가 옆에 앉기 위한 핑계라니, 제가 평생 들은 외교의 정의 중 가장 아름답네요. 시작하신 뒤로 이 동네가 어떻게 바뀌었는지, 가장 그리운 게 뭔지 말씀해 주시겠어요?
+OSTE: Prima c'erano solo case basse e cortili, adesso ci sono torri di vetro con gli uffici del gas e del petrolio, e i giovani con le cartelle entrano qui a mezzogiorno per non parlare. Mi manca il rumore dei bambini che giocavano a palla davanti alla porta, ma non mi lamento: i clienti con le cartelle pagano il tè con un sorriso e poi lasciano la mancia.
+> 예전엔 낮은 집과 안뜰뿐이었는데 지금은 가스와 석유 사무실이 들어찬 유리 타워가 있고, 서류 가방을 든 젊은이들이 점심에 이야기하지 않으려고 여기 들어와요. 문 앞에서 공놀이하던 아이들 소리가 그립지만 불평은 안 합니다. 가방 든 손님들이 웃으며 차값을 내고 팁도 놓고 가니까요.
+CAMILLA: «Per non parlare», dice? Mi incuriosisce, perché in tutte le città del mondo la gente va al bar per parlare, e lei mi dice che qui i giovani vengono per stare zitti.
+> «이야기하지 않으려고요»라고요? 궁금하네요. 세상 어느 도시에서나 사람들은 말하려고 카페에 가는데, 여기서는 젊은이들이 입 다물려고 온다고 하시니까요.
+OSTE: Perché lì, nelle torri, ogni parola ha un prezzo e ogni telefonata ha un orecchio. Qui, tra il samovar e le carte, nessuno ascolta nessuno, e per questo vengono. Io li ho visti sedersi con la faccia stanca e alzarsi con la faccia leggera, e non ho mai chiesto che lavoro facessero.
+> 저 탑 안에서는 말마다 값이 붙고 통화마다 귀가 있으니까요. 여기 사모바르와 카드 사이에서는 아무도 남의 말을 안 듣고, 그래서 오는 겁니다. 지친 얼굴로 앉았다가 가벼운 얼굴로 일어나는 걸 봤고 무슨 일을 하는지는 한 번도 안 물었죠.
+LUCA: Questa è già una lezione di tecnica: non chiedere è il modo migliore per sentirsi dire tutto. Mi permetta di dire che il suo tè è il più buono che abbia assaggiato da quando siamo arrivati, e che questa pasta, quella a forma di rombo con le noci, ha un profumo che mi fa tornare bambino.
+> 벌써 기술 수업이네요. 묻지 않는 게 모든 걸 듣는 최고의 방법이라는 거요. 도착한 뒤 마신 차 중 이 집 차가 제일 맛있고, 호두를 넣은 마름모꼴 이 과자는 향이 저를 어린 시절로 데려가요.
+OSTE: È la paklava, signore, fatta stamattina con il burro di mia nuora, che si arrabbia se non finite il piatto. Ci sono anche le shekerbura, a forma di mezzaluna con la mandorla dentro, e mia nuora dice che si mangiano in due: una per chi è con voi, una per chi vi aspetta a casa.
+> 파흘라바입니다, 손님. 오늘 아침 며느리의 버터로 만들었는데 접시를 비우지 않으면 화를 내요. 안에 아몬드가 든 반달 모양 셰커부라도 있는데, 며느리 말로는 둘이 먹는답니다. 하나는 같이 있는 사람 몫, 하나는 집에서 기다리는 사람 몫이라고요.
+CAMILLA: Allora ne prendo due, e ne porto una a mia nipote, che non sa nemmeno che sono a Baku. Grazie, Ismail, siamo ospiti di un museo qui vicino, e stasera ci aspetta una serata con troppi discorsi: lei sa dirci qual è il segreto per sopravvivere a un ricevimento?
+> 그럼 두 개 주문할게요. 하나는 제가 바쿠에 있는 줄도 모르는 조카에게 가져갈게요. 고마워요, 이스마일. 가까운 박물관의 손님으로 와서 오늘 밤 연설이 많은 저녁이 기다려요. 리셉션에서 살아남는 비결을 아세요?
+OSTE: Il segreto è semplice: arrivare con la pancia piena, ascoltare più che parlare, bere poco e dire grazie due volte. La prima volta quando entrate, la seconda quando uscite, e nel mezzo, mi creda, il silenzio fa un buon lavoro.
+> 비결은 간단해요. 배부르게 가고, 말보다 더 듣고, 적게 마시고, 고맙다는 말은 두 번 하는 겁니다. 들어갈 때 한 번, 나올 때 한 번. 그리고 그 사이에서는 침묵이 일을 잘해 줘요.
+LUCA: Settanta per cento ascolto, trenta per cento voce, bere poco e due grazie: questo è un vero maestro, e senza scuola. Posso offrirle un tè, io, la prossima volta che passiamo?
+> 듣기 70, 말하기 30, 적게 마시기, 그리고 감사 두 번이라니 학교 없이도 진짜 스승이세요. 다음에 지나갈 때는 제가 차 한 잔 대접해도 될까요?
+OSTE: Una prossima volta sarà un onore. E adesso bevete, perché il tè ha il brutto vizio di raffreddarsi proprio quando si comincia a parlare di cose serie.
+> 다음에 오시면 영광이죠. 이제 드세요. 차는 진지한 얘기를 시작하는 바로 그때 식어 버리는 나쁜 버릇이 있으니까요.
+
+# SCENE 4 — [일상] TELEFONATA CON TERESA
+TERESA: Pronto, Luca? Aldo, abbassa la radio, è il nostro Luca che chiama da Baku! Dimmi la verità, hai mangiato qualcosa che non sia stato cotto da una persona di cui non conosci il nome?
+> 여보세요, 루카? 알도, 라디오 좀 줄여요, 우리 루카가 바쿠에서 전화했어요! 사실대로 말해, 이름도 모르는 사람이 요리한 게 아닌 걸 먹은 적 있니?
+LUCA: Ciao, mamma. Ho mangiato un pane caldo che sembrava uscire da un sogno, un formaggio bianco molto salato e un dolce con le noci che ho diviso con una collega. Lo so che mi stai per chiedere se ho dormito, e la risposta è «abbastanza», che è una parola che tra te e me ha un significato molto piccolo.
+> 안녕, 엄마. 꿈에서 나온 것 같은 따뜻한 빵, 아주 짭짤한 흰 치즈, 동료와 나눠 먹은 호두 과자를 먹었어. 잠은 잤냐고 물으실 텐데 답은 «그럭저럭»이고 엄마와 나 사이에서 그 단어는 아주 작은 뜻이야.
+TERESA: Allora dormi stasera, perché un uomo che non dorme sbaglia la cravatta. Qui a Todi il gallo ha cantato alle cinque, io ho fatto la pasta con le zucchine e tuo padre ha provato di nuovo una scena del Cyrano davanti alle galline, che non applaudono ma almeno non escono.
+> 그럼 오늘 밤엔 자렴. 잠 못 잔 남자는 넥타이를 잘못 매니까. 여기 토디는 수탉이 다섯 시에 울었고 나는 호박 파스타를 했고, 네 아버지는 암탉들 앞에서 또 시라노의 한 장면을 연습했어. 암탉은 박수는 안 쳐도 적어도 나가진 않으니까.
+ALDO: Luca, figlio mio, sono il sipario che si alza! Teresa mi ha detto che stasera sei a un grande ricevimento, e allora ti do il consiglio di un vecchio suggeritore: chi parla troppo dimentica la battuta, e chi ascolta bene la ricorda e la suggerisce all'altro quando serve.
+> 루카, 내 아들, 막이 오르는 소리다! 테레사가 오늘 밤 큰 리셉션에 간다고 하더구나. 늙은 프롬프터의 조언을 주마. 말이 많은 사람은 대사를 잊고 잘 듣는 사람은 대사를 기억해서 필요할 때 상대에게 속삭여 준단다.
+LUCA: Me lo ricordo, papà: il suggeritore sta nella buca, non si vede e non parla, ma tutta la scena dipende da lui. Stasera io faccio la buca, e se qualcuno dice una battuta importante la tengo nella testa fino a mezzanotte.
+> 기억해요, 아빠. 프롬프터는 박스 속에 있어서 보이지도 않고 말도 안 하지만 장면 전체가 그에게 달려 있죠. 오늘 밤은 제가 그 박스가 되어서 누가 중요한 대사를 말하면 자정까지 머릿속에 간직할게요.
+TERESA: Basta teatro, parliamo di cose vere: hai la maglia di lana nella valigia? A Baku c'è vento, me lo ha detto la signora Lucia che ha un nipote che ci ha lavorato un anno. E se ti offrono da bere, ricorda di bere piano, che il vino fa ridere ma poi fa parlare.
+> 연극은 그만하고 진짜 얘기를 하자. 가방에 털 스웨터 있니? 바쿠엔 바람이 분다고 루치아 아주머니가 그러던데, 손자가 거기서 일 년 일했대. 그리고 마실 걸 권하면 천천히 마시렴. 포도주는 웃게 하다가 말하게 만드니까.
+LUCA: Hai appena dato la sesta regola della mia lezione, e senza averla mai ascoltata. Berrò pochissimo, te lo prometto, e se qualcuno insiste dirò che il mio medico mi ha vietato tutto tranne l'acqua con il limone.
+> 방금 엄마가 내 수업의 여섯 번째 규칙을 말했어요. 들어 본 적도 없으면서요. 아주 조금만 마실게요. 누가 고집하면 의사가 레몬 물 말고는 다 금지했다고 말할게요.
+TERESA: Bravo. E il «P»? Lo hai mandato stamattina? Perché ieri sera sono rimasta fino a mezzanotte con il telefono accanto al piatto, e Renato mi ha detto di andare a dormire come una persona normale.
+> 잘했어. 그런데 «P»는? 오늘 아침에 보냈니? 어젯밤엔 자정까지 접시 옆에 전화기를 놓고 있었는데, 레나토가 평범한 사람처럼 가서 자라고 하더라.
+LUCA: L'ho mandato alle sette e dieci, ma deve essere rimasto nel mare tra Baku e Todi. Lo rimando adesso, e stasera ne mando uno più tardi, e tu per favore non aspettare accanto al piatto, che la pasta si raffredda.
+> 7시 10분에 보냈는데 바쿠와 토디 사이 바다에 걸려 있나 봐. 지금 다시 보내고 저녁에 더 늦게 하나 더 보낼게. 그러니 접시 옆에서 기다리지 마, 파스타 식어요.
+TERESA: Mi raccomando, non farti vedere stanco davanti alle persone importanti. Una madre lo sa: quando il figlio è stanco parla meno, e le persone importanti pensano che sia un uomo serio, mentre è solo un uomo stanco.
+> 중요한 사람들 앞에서 피곤한 모습은 보이지 마라. 어미는 아는 거야. 아들이 피곤하면 말수가 줄고, 중요한 사람들은 진지한 남자라고 생각하지만 그냥 피곤한 남자일 뿐이란 걸.
+LUCA: Allora sarò serio e stanco insieme, che è la mia specialità. Un bacio a papà, e dite alle galline che le ascolto con molto rispetto, come una platea di prima fila.
+> 그럼 진지하고 피곤한 사람이 될게요, 제 특기죠. 아빠에게 뽀뽀해 주고 암탉들에게는 맨 앞줄 관객처럼 존중하며 듣고 있다고 전해 줘요.
+ALDO: Sipario, figlio mio, ma questa volta con tutte le luci accese. Ricorda che dietro ogni battuta c'è un respiro, e che chi sa aspettare il respiro dell'altro, sa già il resto della scena.
+> 막이다, 내 아들, 하지만 이번엔 불을 모두 켠 채로. 모든 대사 뒤에는 숨이 있고 상대의 숨을 기다릴 줄 아는 사람은 이미 장면의 나머지를 안다는 걸 기억하렴.
+
+# SCENE 5 — I NOMI E LE DOMANDE
+DARIO: Eccoci in collegamento, e prima di tutto una notizia di cucina: qui a Roma sono le nove e ho in mano un panino con la mortadella, perché una spia di fiducia sa che la concentrazione parte da un buon panino. Maria ha la lista, io ho le mappe, e voi due avete tre ore prima di entrare in sala.
+> 연결됐어요. 먼저 부엌 소식이에요. 여기 로마는 9시이고 저는 모르타델라 빵을 쥐고 있어요. 믿을 만한 스파이는 집중이 좋은 빵에서 시작한다는 걸 아니까요. 마리아는 명단이, 저는 지도가 있고 두 분은 홀에 들어가기 전에 세 시간이 있어요.
+MARIA: Buongiorno a tutti, e buona fortuna. Ho preparato una scheda semplice con sei nomi probabili per la serata, ciascuno con una riga di contesto e una frase che potete usare per cominciare. Non è un copione, è una ringhiera: ci si appoggia quando serve, e quando non serve si lascia.
+> 모두 좋은 아침이에요, 행운을 빌어요. 오늘 저녁에 나올 만한 이름 여섯 개를 한 줄 설명과 대화를 시작할 문장 하나씩 곁들여 간단한 카드로 준비했어요. 대본이 아니라 난간이에요. 필요할 때 기대고 필요 없으면 놓으면 돼요.
+LUCA: Dammi i nomi, uno alla volta, e io li metto nei miei dodici posti. Se ne dimentico uno, mi ricorderò lo scherzo che gli ho appeso alla porta.
+> 이름을 하나씩 줘요, 내 열두 자리에 넣을게요. 하나를 잊으면 그 사람 문에 걸어 둔 농담을 기억해 낼 거예요.
+MARIA: Primo: Altan Mammadov, direttore commerciale di Caspian Link, cinquantatré anni, laureato a Istanbul, due figli, e conosciuto per essere ottimo ascoltatore. Secondo: Leyla Aslanova, interprete professionista, che lavora per l'azienda da otto anni e conosce a memoria la terminologia del contratto.
+> 첫째, 알탄 마마도프, 카스피 링크 상업 이사, 53세, 이스탄불 졸업, 아이 둘, 아주 훌륭한 청자로 알려져 있어요. 둘째, 레일라 아슬라노바, 전문 통역사로 8년째 회사에서 일하고 계약서 용어를 외우고 있어요.
+DARIO: Terzo: Leonardo Bassi, consulente italiano, sessant'anni, alto e gentile, già avvocato a Genova, poi «consulente indipendente»: di indipendente ha soltanto la cravatta. Nei registri pubblici risulta che la sua società abbia lo stesso indirizzo di Fiduciaria Tre Ancore per quattro mesi, in un'altra città e con un altro nome.
+> 셋째, 레오나르도 바시, 이탈리아 자문가, 60세, 키가 크고 친절하며 제노바에서 변호사였다가 «독립 자문가»가 됐어요. 독립적인 건 넥타이뿐이죠. 공개 등기에 따르면 그의 회사가 네 달 동안 다른 도시, 다른 이름으로 트레 안코레와 같은 주소였어요.
+MARIA: Quarto: Valeria Sartori, console d'Italia, ospite della serata, che ha invitato la signora Cortesi e conosce tutti. Quinto: un ingegnere di nome Rashad Quliyev, responsabile della manutenzione dei gasdotti, che per una sera diventa un nome da conoscere perché potrebbe sapere dove finisce il gas. Sesto: la direttrice del museo, dottoressa Nigar Hasanova, che vi farà da guida.
+> 넷째, 발레리아 사르토리, 이탈리아 영사, 저녁의 주인 격이며 코르테시 부인을 초대했고 모두를 알아요. 다섯째, 라샤드 굴리예프라는 기술자, 가스관 유지보수 책임자로 가스가 어디서 끝나는지 알 수 있어서 하룻저녁 알아 둘 이름이에요. 여섯째, 박물관 관장 니가르 하사노바 박사가 안내를 맡아요.
+LUCA: Ho capito, e ti dico come li metto. Altan è come un altare: grande e silenzioso, e lo metto sulla porta dell'ingresso. Leyla è come una foglia di tè, piccola e piena di sapore, sulla finestra della cucina. Bassi, che è alto, lo metto nel corridoio con una bassa sedia, perché gli scherzi meno gentili funzionano meglio.
+> 알았어요, 어떻게 놓는지 말할게요. 알탄은 제단 같아요, 크고 조용하죠. 현관문에 놓을게요. 레일라는 찻잎 같아요, 작지만 맛이 가득하죠. 부엌 창가에요. 키 큰 바시는 낮은 의자와 함께 복도에 둘게요. 덜 점잖은 농담이 더 잘 기억되니까요.
+DARIO: Eccellente, e adesso la mia parte da cuoco: la formula del prezzo di questo contratto è come una torta di mele con la cannella. In superficie sembra solo mele, ma se la tagli vedi che la cannella, cioè la «participation fee», è sparsa in ogni strato, e nessuno ricorda di averla messa.
+> 훌륭해요. 이제 요리사 몫이에요. 이 계약의 가격 공식은 계피를 넣은 사과 파이 같아요. 겉으로는 사과뿐이지만 잘라 보면 계피, 즉 «참여 수수료»가 모든 층에 퍼져 있고 아무도 자기가 넣었는지 기억하지 못해요.
+MARIA: Nel testo italiano Fee for Services è «compenso per servizi», nel testo inglese è «participation fee» in due articoli diversi e «service charge» in un allegato. La domanda per voi non è quale sia la parola giusta, ma chi ha scelto di usare tre parole diverse per la stessa cosa.
+> 이탈리아어 본문에서 Fee for Services는 «서비스 보수»이고 영어 본문에서는 두 조항에 «participation fee», 부속서에는 «service charge»예요. 두 분이 알아낼 건 어느 말이 맞는지가 아니라 같은 것에 누가 세 가지 단어를 쓰기로 했느냐예요.
+LUCA: Mi serve una domanda aperta per quello: «Come avete scelto i nomi dei vari compensi?» A Mammadov, perché è commerciale, e a Bassi, che alla parola «compenso» si illumina.
+> 그걸 위한 열린 질문이 필요해요. «여러 보수의 이름은 어떻게 정하셨나요?» 상업 담당인 마마도프에게, 그리고 «보수»라는 말에 눈이 빛나는 바시에게요.
+MARIA: Perfetta, ma aggiungi un po' di ignoranza: «Sono un restauratore, per me tre nomi sono tre mani diverse». Così non sembri un interrogatore, e l'altro sente il piacere di insegnarti qualcosa.
+> 완벽한데 약간의 무지를 더해요. «저는 복원가라 이름 세 개면 서로 다른 손 세 개로 보여요.» 그러면 심문관처럼 안 보이고 상대는 뭔가 가르치는 기쁨을 느껴요.
+DARIO: Una cosa ancora: la busta di ieri. L'abbiamo letta soltanto dall'esterno, perché la fiduciaria l'ha aperta subito, ma l'etichetta diceva «Ufficio di Baku – aggiornamento accordo – urgente». Se sentite la parola «aggiornamento» fate la faccia di uno che pensa al pranzo.
+> 하나만 더요. 어제 그 봉투요. 신탁회사가 곧바로 열어서 겉만 봤는데 라벨에 «바쿠 사무실 – 계약 갱신 – 긴급»이라고 쓰여 있었어요. «갱신»이라는 말을 들으면 점심을 생각하는 사람의 얼굴을 하세요.
+LUCA: Faccia di pranzo: l'ho già, la uso da quando sono nato. Grazie a entrambi, tenete il collegamento aperto sul telefono di Camilla, e non mandate niente mentre siamo nella sala.
+> 점심 얼굴이라면 이미 있어요, 태어날 때부터 쓰고 있죠. 두 분 모두 고마워요. 카밀라의 전화로 연결을 열어 두되 우리가 홀에 있는 동안은 아무것도 보내지 마요.
+MARIA: Ricevuto, e per i nomi una cosa pratica: ripeteteli ad alta voce appena li sentite, tipo «Altan, piacere», così li fissate e li ascolta chi li ha detti. Se sbagliate, correggetevi con un sorriso: un nome pronunciato male è un invito a una conversazione.
+> 알겠어요. 이름에 대해 실용적인 팁이에요. 들으면 바로 소리 내어 반복하세요. «알탄, 반갑습니다»처럼요. 그러면 고정되고 말한 사람이 듣죠. 틀리면 웃으며 고치세요. 잘못 발음한 이름은 대화에의 초대예요.
+
+# SCENE 6 — [일상] ARRIVO AL PALAZZO SHIRVAN
+SANFILIPPO: Signor Messina, dottoressa De Angelis, benvenuti al Palazzo Shirvan! Questa è la casa di un mercante del vecchio secolo che oggi è diventata museo e albergo, e questa sera sembra più bella del solito: guardate le candele nel cortile, e non vi dico quanti tappeti sono stati stesi per l'occasione.
+> 메시나 씨, 데 안젤리스 박사님, 팔라초 시르반에 오신 걸 환영합니다! 옛 세기 상인의 집이 오늘은 박물관이자 호텔이 됐는데 오늘 밤은 평소보다 더 아름답군요. 안뜰의 촛불을 보시고, 이날을 위해 얼마나 많은 양탄자를 깔았는지는 말하지 않겠습니다.
+LUCA: Commendatore, grazie dell'invito: la prima cosa che ho visto è il soffitto di legno dipinto, che mi sembra del tardo Ottocento e meriterebbe un restauro leggero, ma mi taccio, perché stasera sono qui come ospite e non come tecnico.
+> 사령관님, 초대 감사합니다. 처음 눈에 들어온 건 칠한 나무 천장인데 19세기 후반 같고 가벼운 복원이 어울리지만 입을 다물겠습니다. 오늘 밤 저는 기술자가 아니라 손님이니까요.
+SANFILIPPO: Si tace con intelligenza, e infatti lei mi piace per questo. Le presento subito la signora console Sartori, che ci ha fatto l'onore di essere qui, e poi il direttore Mammadov, che è l'uomo con la pazienza più lunga di tutta l'azienda.
+> 지혜롭게 침묵하시는군요, 그래서 마음에 듭니다. 영광스럽게 와 주신 사르토리 영사님을 바로 소개하고, 그다음 회사에서 인내심이 가장 긴 마마도프 이사를 소개하죠.
+SARTORI: Piacere, signor Messina, e ben arrivata, dottoressa. Il Commendatore mi ha raccontato che state aiutando il museo con una valutazione delle collezioni, e vi dico subito che qui tutti sono entusiasti di chiunque venga dall'Italia e abbia mani gentili con le cose antiche.
+> 반갑습니다, 메시나 씨, 어서 오세요, 박사님. 사령관님이 두 분이 박물관의 컬렉션 평가를 도와주고 있다고 하셨어요. 여기서는 이탈리아에서 와서 오래된 물건을 부드럽게 다루는 분이라면 누구든 모두 열렬히 반긴다는 걸 바로 말씀드리죠.
+CAMILLA: Grazie, console, il piacere è nostro: la collezione degli argenti è davvero incantevole, e ho già trovato un piccolo samovar con una firma che meriterebbe una mezz'ora. Ma stasera si guarda e si chiacchiera, e domani si pesa e si misura.
+> 고맙습니다, 영사님, 저희가 더 영광이에요. 은기 컬렉션이 정말 매혹적이고 반 시간쯤 들여다볼 만한 서명이 있는 작은 사모바르를 이미 찾았어요. 하지만 오늘 밤은 보고 이야기하는 날이고 내일은 무게를 달고 재는 날이에요.
+ALTAN: Buonasera e benvenuti, vi stringo la mano con grande piacere. Sono contento che l'Italia mandi i suoi restauratori a guardare le nostre vecchie cose: noi in questo Paese abbiamo molta storia e, a volte, poco tempo per ascoltarla.
+> 안녕하세요, 환영합니다, 반갑게 악수드립니다. 이탈리아가 복원가들을 보내 우리 오래된 물건을 봐 주어 기쁩니다. 이 나라에는 역사가 많고 때로는 그 역사에 귀 기울일 시간이 적죠.
+LEYLA: Il direttore dice che l'Azerbaigian ha molta storia e che a volte ha poco tempo per ascoltarla. Io sono Leyla, l'interprete della serata, e se vi serve una parola più lenta o più semplice mi basta alzare un dito, e il direttore fa una pausa lunga come una pausa di orchestra.
+> 이사님은 아제르바이잔에 역사가 많고 때로는 그것을 들을 시간이 적다고 말씀하세요. 저는 오늘 저녁의 통역사 레일라예요. 더 느린 말이나 쉬운 말이 필요하시면 손가락을 올리면 되고, 이사님은 오케스트라의 휴지처럼 긴 쉼을 두실 거예요.
+LUCA: Piacere, Altan, piacere, Leyla: ripeto i nomi perché, a differenza dei colori, io li dimentico in fretta. Direttore, mi dice una cosa che mi incuriosisce da stamattina: com'è una giornata normale per chi lavora alla vostra parte del gasdotto?
+> 알탄, 반갑습니다. 레일라, 반갑습니다. 이름을 반복하는 건 색깔과 달리 이름은 금방 잊기 때문이에요. 이사님, 오늘 아침부터 궁금했던 걸 말씀해 주세요. 가스관의 이쪽 편에서 일하는 사람의 평범한 하루는 어떤가요?
+ALTAN: Una giornata normale comincia con il caffè nero, con tre telefonate che cominciano con «urgente» e con una riunione in cui tutti dicono di essere d'accordo. Poi, nel pomeriggio, si scopre che ciascuno era d'accordo con una cosa diversa, e si ricomincia con il tè.
+> 평범한 하루는 블랙커피와 «긴급»으로 시작하는 전화 세 통, 모두가 동의한다고 말하는 회의로 시작합니다. 그리고 오후에는 저마다 다른 것에 동의했다는 게 드러나고 차를 마시며 다시 시작하죠.
+SANFILIPPO: Ah, la sincerità del direttore Mammadov è la ragione per cui lo stimo: dice la verità con un sorriso e la tiene sempre nella tasca destra. Vi lascio a lui, io devo salutare il ministro, e poi vi cerco per la cena.
+> 아, 마마도프 이사의 솔직함이 제가 그를 존경하는 이유죠. 미소로 진실을 말하고 늘 오른쪽 주머니에 넣어 두니까요. 두 분을 이사님께 맡기고 저는 장관께 인사하러 가겠습니다. 이후 만찬 때 찾을게요.
+CAMILLA: Bene, io vado a guardare il samovar con la direttrice del museo, e voi due fate conversazione: se vi servirò di nuovo dovrete soltanto alzare un sopracciglio. E ricordate il tè: stasera è il vostro bicchiere a mezza altezza, lo prendete e non lo toccate.
+> 좋아요, 저는 박물관 관장님과 사모바르를 보러 갈게요. 두 분은 이야기 나누세요. 제가 다시 필요하면 눈썹 하나만 올려요. 그리고 차를 기억해요. 오늘 밤 당신의 잔은 반쯤 찬 채로 들고만 있는 거예요.
+LUCA: Messo a mezza altezza. Direttore, mi dica, e la prego di perdonare l'ignoranza di un restauratore: com'è iniziata la collaborazione tra Caspian Link e le aziende italiane, e che cosa ha pensato, la prima volta che ha sentito parlare di un accordo di vent'anni?
+> 반쯤 찬 채로 들고 있을게요. 이사님, 복원가의 무지를 용서해 주시고 말씀해 주세요. 카스피 링크와 이탈리아 기업들의 협력은 어떻게 시작되었고, 20년짜리 합의 이야기를 처음 들었을 때 어떤 생각이 드셨나요?
+
+# SCENE 7 — ALTAN MAMMADOV
+ALTAN: Quando ho sentito «vent'anni» ho pensato a mio padre, che costruiva i suoi tavoli con il legno di una sola quercia e non ne usava mai un'altra. Venti anni sono una promessa lunga, e io sono un uomo che diffida delle promesse lunghe quando sono scritte da persone che hanno fretta.
+> «20년»이라는 말을 들었을 때 한 그루 참나무로만 탁자를 만들고 다른 나무는 쓰지 않던 아버지가 떠올랐어요. 20년은 긴 약속이고 저는 서두르는 사람들이 쓴 긴 약속을 믿지 않는 사람입니다.
+LEYLA: Il direttore dice che venti anni gli hanno ricordato suo padre, che costruiva i tavoli con una sola quercia, e che non si fida delle promesse lunghe scritte da persone che hanno fretta. Posso aggiungere una piccola nota, perché in azero la parola che ha usato ha anche il senso di «chi ha fretta di firmare».
+> 이사님은 20년이라는 말에서 참나무 하나로 탁자를 만든 아버지가 떠올랐고, 서두르는 사람들이 쓴 긴 약속은 믿지 않는다고 하세요. 작은 주석을 더하자면, 이사님이 쓰신 아제르바이잔어 단어에는 «서명을 서두르는 사람»이라는 뜻도 들어 있어요.
+LUCA: «Persone che hanno fretta»? Mi piace, perché anch'io, quando restauro, diffido di chi vuole una tela finita in due giorni. Mi racconti, la prego, chi aveva più fretta in questo caso: voi, gli italiani, o i vostri partner in Libia?
+> «서두르는 사람들»이라고요? 마음에 드네요. 저도 복원할 때 이틀 만에 캔버스를 끝내라는 사람을 못 믿거든요. 이번 경우 누가 더 서두르셨는지 말씀해 주세요. 이사님들인가요, 이탈리아 쪽인가요, 아니면 리비아 쪽 파트너들인가요?
+ALTAN: La fretta vera è sempre di chi è in mezzo, e in mezzo ci sono sempre gli intermediari. Chi vende e chi compra, di solito, si siedono con calma: è chi tiene la penna a metà strada che ha il telefono sempre acceso.
+> 진짜 서두름은 늘 중간에 있는 사람의 몫이에요. 그리고 중간엔 언제나 중개인이 있죠. 파는 쪽과 사는 쪽은 보통 느긋하게 앉고 길 중간에서 펜을 쥔 사람이 전화를 늘 켜 놓습니다.
+LUCA: Un telefono sempre acceso, a metà strada: è un'immagine che mi resta in testa. E come funziona, in pratica, la parte intermedia? Io da fuori vedo soltanto il tubo e le firme, e non ho mai capito dove nasca un prezzo.
+> 길 중간에서 늘 켜져 있는 전화라니, 머릿속에 남는 그림이네요. 실제로 중간 부분은 어떻게 돌아가나요? 저는 밖에서 관과 서명만 보고 가격이 어디서 생기는지는 한 번도 이해하지 못했어요.
+ALTAN: Un prezzo nasce in una stanza con poca luce e molti caffè. Si parte da un indice internazionale, si guarda il ritardo di sei mesi, si mette una soglia minima e una massima, e poi si arriva alla parte che nessuno ama spiegare: i servizi, che servono per «mantenere buoni i rapporti».
+> 가격은 빛이 적고 커피가 많은 방에서 생깁니다. 국제 지수에서 출발해 6개월 지연을 보고, 하한과 상한을 정하고, 아무도 설명하기 좋아하지 않는 부분인 «좋은 관계를 유지하기 위한» 서비스에 이르죠.
+LUCA: «Mantenere buoni i rapporti»? E come si misura, mi scusi, una cosa così? Io, con le tele, uso il centimetro, ma i rapporti, secondo me, non hanno un metro.
+> «좋은 관계를 유지하기 위한»이요? 그런 걸 어떻게 측정하는지 죄송하지만 여쭙니다. 저는 캔버스에 자를 쓰는데 관계에는 자가 없을 것 같아요.
+LEYLA: Il direttore dice che i rapporti si misurano in percentuale, e che in questo contratto la percentuale è molto «partecipata». Uso la parola «partecipata» perché in inglese ha detto «participation», ma in azero ha usato un verbo che si può anche tradurre «condivisa tra amici».
+> 이사님은 관계는 퍼센트로 측정하고 이 계약에서 그 퍼센트는 아주 «참여된» 것이라고 하세요. 영어로 «participation»이라고 하셔서 «참여된»이라 옮겼는데, 아제르바이잔어에서는 «친구들 사이에서 나누어 가진»이라고도 옮길 수 있는 동사를 쓰셨어요.
+LUCA: «Condivisa tra amici»: è una frase che farebbe sorridere un notaio. Direttore, mi dica, e questa è una domanda sbagliata di proposito: ho letto da qualche parte che questa percentuale è fissata dal governo di Baku in un decreto pubblico, vero?
+> «친구들 사이에서 나누어 가진»이라니, 공증인도 웃을 말이네요. 이사님, 일부러 틀린 질문을 하나 드립니다. 이 비율은 바쿠 정부가 공개 법령으로 정한 걸로 어디선가 읽었는데 맞죠?
+ALTAN: No, no, il governo non c'entra, per fortuna. Quel numero non è mai stato in nessun decreto, è una proposta che ci è arrivata dall'Italia, con tre pagine di spiegazione e una frase che io ho sempre trovato elegante: «una quota di partecipazione per chi porta la fiducia».
+> 아니, 아니에요, 정부는 상관없습니다, 다행히도요. 그 숫자는 어떤 법령에도 들어 있지 않아요. 이탈리아에서 우리에게 온 제안으로 세 쪽의 설명과 제가 늘 우아하다고 생각해 온 문장이 달려 있었죠. «신뢰를 가져오는 이에게 주는 참여 몫».
+LUCA: «Per chi porta la fiducia»: che bella frase. E chi, secondo lei, porta la fiducia in un contratto? Il compratore, il venditore, il notaio o qualcuno che non appare nella prima pagina?
+> «신뢰를 가져오는 이에게»라니 아름다운 문장이네요. 계약에서 누가 신뢰를 가져온다고 보세요? 사는 쪽, 파는 쪽, 공증인, 아니면 첫 쪽에 나타나지 않는 누군가요?
+ALTAN: Ah, lei fa una domanda che fanno soltanto i restauratori e i bambini. Posso dirle che nella prima pagina ci sono tre società, ma nell'ultima c'è una firma che io non ho mai visto con i miei occhi: arriva sempre un corriere con la busta già firmata, e io la accetto con il timbro.
+> 아, 복원가와 아이들만 하는 질문을 하시네요. 첫 쪽에는 회사 세 곳이 있지만 마지막 쪽에는 제가 직접 본 적 없는 서명이 있다고 말씀드릴 수 있겠네요. 늘 이미 서명된 봉투를 택배원이 가져오고 저는 도장을 찍어 받습니다.
+LUCA: Sempre già firmata? Questa è una cosa che nella mia professione sarebbe sospetta: un'opera che arriva firmata prima che qualcuno la dipinga. Ma immagino che nel gas sia normale.
+> 항상 이미 서명되어서요? 제 직업에서는 의심스러운 일이에요. 누가 그리기도 전에 서명이 있는 작품이 오는 셈이니까요. 하지만 가스 업계에서는 평범한 일이겠죠.
+LEYLA: Il direttore dice che non è normale, ma che è molto abituale, e ha usato due parole diverse. Io le traduco entrambe perché non voglio addolcirle: «non normale» e «molto abituale», e il direttore ha riso piano.
+> 이사님은 평범하진 않지만 아주 관례적이라고 하세요, 두 단어를 다르게 쓰셨어요. 순화하고 싶지 않아서 둘 다 옮겨요. «평범하지 않다»와 «아주 관례적이다». 이사님은 조용히 웃으셨어요.
+ALTAN: Leyla ha un orecchio più fino del mio. Le dico una cosa da amico: i contratti lunghi sono come i fiumi, si fidano di quello che trovano sulla strada. Io posso decidere dove mettere il ponte, ma non da dove viene l'acqua.
+> 레일라는 저보다 귀가 밝군요. 친구로서 하나 말하죠. 긴 계약은 강과 같아서 길에서 만난 것을 믿고 흘러갑니다. 다리를 어디에 놓을지는 제가 정하지만 물이 어디서 오는지는 정하지 못해요.
+LUCA: Un ponte e un fiume: lei parla come un poeta commerciale. Mi permetta un'ultima curiosità e poi la lascio ai suoi ospiti: da dove ha pensato che venisse l'acqua, la prima volta che ha letto questo contratto?
+> 다리와 강이라니 상업의 시인처럼 말씀하시네요. 마지막으로 궁금한 걸 하나 여쭙고 이사님을 손님들께 보내 드리겠습니다. 이 계약서를 처음 읽으셨을 때 물이 어디서 온다고 생각하셨어요?
+ALTAN: Da Palermo, lo so, e da un ufficio che sta in un palazzo con un nome di mare. Ma non mi chieda di più, perché sono un uomo che parla bene finché non comincia a dire i nomi.
+> 팔레르모에서요, 알아요, 바다 이름이 붙은 건물의 사무실에서요. 하지만 더는 묻지 마세요. 저는 이름을 말하기 전까지만 말을 잘하는 사람이니까요.
+LUCA: Lo capisco perfettamente, e la ringrazio per la franchezza. La lascio ai suoi ospiti, direttore: è stato un vero piacere, e spero che l'orchestra di stasera la tratti bene.
+> 충분히 이해하고 솔직함에 감사드립니다. 이사님, 손님들께 돌려 드리겠습니다. 정말 즐거웠고 오늘 저녁 오케스트라가 이사님께 잘해 주길 바랍니다.
+
+# SCENE 8 — IL CONSULENTE ITALIANO
+CAMILLA: Luca, vieni qui un momento: ti presento il dottor Bassi, che ha scoperto che sono un'ammiratrice del suo accento genovese. Dottore, questo è il signor Messina, il restauratore di cui le parlavo, e siamo qui grazie al Commendatore.
+> 루카, 잠깐 이리 와요. 바시 박사님을 소개할게요, 제가 제노바 억양의 팬이라는 걸 아셨어요. 박사님, 이쪽은 말씀드린 복원가 메시나 씨예요. 사령관님 덕분에 이곳에 있어요.
+BASSI: Piacere di conoscerla, signor Messina, e permetta che mi presenti come si deve: Leonardo Bassi, consulente, con tre telefoni e nessuna fretta. Io stasera sono qui a fare quello che faccio sempre, cioè a stringere mani e a ricordare che «una buona cena è la migliore firma».
+> 만나서 반갑습니다, 메시나 씨. 제대로 인사드리죠. 레오나르도 바시, 자문가, 전화기는 세 대이고 서두름은 없습니다. 저는 오늘 밤 늘 하는 일, 즉 악수를 하고 «좋은 저녁은 최고의 서명이다»를 상기시키는 일을 하러 왔어요.
+LUCA: Piacere mio, dottor Bassi, e mi ripeto il nome così non lo dimentico: Bassi, come «basso», che non le corrisponde. Mi dica, consulente di che cosa, esattamente? Perché io, nel mio mondo, capisco il consulente delle ombre, ma non sempre quello dei contratti.
+> 저야말로 반갑습니다, 바시 박사님. 이름을 반복해서 잊지 않을게요. 바시, «낮다»는 뜻인데 박사님과는 전혀 안 맞네요. 정확히 무엇의 자문가신가요? 제 세계에서는 그림자의 자문가는 이해하지만 계약의 자문가는 늘 이해하진 못해서요.
+BASSI: Ah, bellissima domanda, e le rispondo con un'immagine: io sono quello che disegna il tavolo su cui gli altri mangiano. Non cucino, non servo, e non pago il conto, ma se il tavolo è storto, si accorgono tutti, e il tavolo l'ho fatto io.
+> 아, 아주 좋은 질문이군요. 이미지로 답하죠. 저는 다른 사람들이 식사하는 식탁을 그리는 사람입니다. 요리도 안 하고 서빙도 안 하고 계산도 안 하지만 식탁이 기울면 모두가 알아차리고, 식탁을 만든 건 저예요.
+LUCA: Quindi lei disegna la struttura, come un architetto. Mi racconti, per favore, come si comincia a disegnare un tavolo per un contratto di vent'anni: ci si siede e si pensa a chi mangerà, o a quanti mangeranno?
+> 그러니까 건축가처럼 구조를 그리시는군요. 20년짜리 계약의 식탁은 어떻게 그리기 시작하는지 말씀해 주세요. 앉아서 누가 먹을지를 생각하나요, 아니면 몇 명이 먹을지를 생각하나요?
+BASSI: «Quanti», sempre «quanti»: la tavola ha tanti posti quanti sono gli amici che servono, e non uno di più, perché ogni posto in più è una fetta in meno. La formula del prezzo, per esempio, ha un posto per l'indice, un posto per la soglia, e un posto per «chi ha reso possibile l'accordo».
+> «몇 명이냐», 언제나 «몇 명이냐»입니다. 식탁에는 필요한 친구의 수만큼 자리가 있고 하나도 더 없어요. 자리가 하나 늘면 조각이 하나 줄어드니까요. 가격 공식에도 지수의 자리, 하한의 자리, 그리고 «합의를 가능하게 한 사람»의 자리가 있죠.
+LUCA: «Chi ha reso possibile l'accordo»: e questo posto è occupato dalla «participation fee»? Io ho capito male, forse: pensavo che la quota fosse una parola per i consulenti come lei, e invece mi sembra che lei dica che è una parola per gli amici.
+> «합의를 가능하게 한 사람»이라, 그 자리를 «참여 수수료»가 차지하나요? 제가 잘못 이해했을 수도 있어요. 그 몫이 박사님 같은 자문가를 위한 단어라고 생각했는데 친구를 위한 단어라고 말씀하시는 것 같아서요.
+BASSI: Lei capisce più di quanto dà a vedere, e questo mi piace. Diciamo che una parola può servire a più persone, come un ombrello alla fermata: io non la prendo, ma la tengo aperta per chi arriva. In questo contratto la «participation fee» è il nome elegante di un ombrello che copre due o tre persone.
+> 보이는 것보다 많이 이해하시는군요, 마음에 듭니다. 단어 하나가 여러 사람에게 쓰일 수 있다고 하죠, 정류장의 우산처럼요. 제가 쓰진 않지만 오는 사람을 위해 펼쳐 둡니다. 이 계약에서 «참여 수수료»는 두세 사람을 덮는 우산의 우아한 이름이에요.
+CAMILLA: Due o tre persone sotto un ombrello: mi ricorda un quadro dell'Ottocento, dove ogni figura sembra guardare altrove. Dottor Bassi, posso farle una domanda da profana? Un contratto così, quando passa gli anni, deve essere ritoccato, giusto? Come un affresco che si pulisce ogni tanto?
+> 한 우산 아래 두세 사람이라니 19세기 그림이 떠올라요. 각 인물이 다른 곳을 보는 것 같죠. 바시 박사님, 문외한으로서 질문해도 될까요? 이런 계약은 세월이 지나면 손질해야 하겠죠? 가끔 닦아 주는 프레스코처럼요.
+BASSI: Esattamente, dottoressa, un contratto vivo ha bisogno di un ritocco, e lo chiamiamo «aggiornamento». Il prossimo è già nell'aria: entro dicembre dobbiamo avere tutte le firme, perché a fine anno scade una clausola di «sole», e nessuno vuole che la luce si spenga mentre la cena è a metà.
+> 정확해요, 박사님. 살아 있는 계약은 손질이 필요하고 우리는 그걸 «갱신»이라 부르죠. 다음 갱신은 벌써 공기 중에 있어요. 12월까지 모든 서명을 받아야 해요. 연말에 «일몰» 조항이 만료되는데, 식사가 한창일 때 불이 꺼지는 건 아무도 원하지 않으니까요.
+LUCA: «A metà»? Interessante. Una cena a metà non è mai una buona cena. E questo aggiornamento di dicembre, mi scusi se chiedo con ignoranza, che cosa cambia di preciso per i commensali? Più posti o più piatti?
+> «한창일 때»라, 흥미롭네요. 중간에 끊긴 식사는 좋은 식사가 아니니까요. 그리고 이 12월 갱신은 식사하는 사람들에게 정확히 무엇을 바꾸나요? 자리가 늘어나나요, 접시가 늘어나나요?
+BASSI: Né l'uno né l'altro: cambia il modo di pagare il conto. Oggi la quota è del due e mezzo per cento e si paga ogni trimestre, domani sarà un unico versamento anticipato per cinque anni, e quel versamento ha un nome che mi piace molto: «pagamento protetto».
+> 둘 다 아니에요. 계산서를 내는 방식이 바뀝니다. 지금은 몫이 2.5퍼센트이고 분기마다 내지만, 내일은 5년치를 한꺼번에 선불로 내고 그 지불에는 제가 아주 좋아하는 이름이 있어요. «보호된 지불».
+LUCA: «Pagamento protetto»: protetto da che cosa? Mi viene in mente una cassa di legno, di quelle che si inchiodano per proteggere una tela durante il trasporto. Ma in questo caso la tela chi sarebbe?
+> «보호된 지불»이라, 무엇으로부터 보호되나요? 운송 중 캔버스를 보호하려고 못질하는 나무 상자가 떠오르네요. 그런데 이 경우 캔버스는 누굴까요?
+BASSI: Ah, mi sta tendendo un piccolo tranello da restauratore, e io lo evito con eleganza. Dico soltanto che proteggere un pagamento è un lavoro delicato, che si fa meglio quando le persone giuste firmano nell'ordine giusto: prima gli operativi, poi i consulenti, e per ultima, sempre, la Casa.
+> 아, 복원가식 작은 덫을 놓으시는군요, 우아하게 피하죠. 지불을 보호하는 건 섬세한 일이고 알맞은 사람들이 알맞은 순서로 서명할 때 가장 잘된다고만 하죠. 먼저 실무자, 그다음 자문가, 그리고 마지막은 언제나 «카사»입니다.
+LUCA: La Casa. Che parola piacevole, e quanto casalinga: la sento già come una zia che arriva a mezzanotte con un dolce. Ma è soltanto un modo di dire, vero, dottore?
+> 카사(집)라, 듣기 좋고 참 가정적인 말이네요. 자정에 케이크를 들고 오는 이모처럼 들려요. 하지만 그냥 표현일 뿐이죠, 박사님?
+BASSI: Naturalmente, è un modo di dire, come dire «il padrone di casa» di una festa dove nessuno ha il coraggio di chiedere chi sia. Ora mi scusi, devo salutare il ministro: la lascio con un pensiero, signor Messina. Un buon restauratore sa che il colore più vero è quello che si mette per ultimo.
+> 물론이죠, 아무도 누구냐고 물을 용기가 없는 파티의 «주인»이라고 하는 것과 같은 표현일 뿐입니다. 이제 장관께 인사하러 가야겠어요. 한 가지 생각을 남기죠, 메시나 씨. 좋은 복원가는 가장 참된 색이 마지막에 얹는 색이라는 걸 알죠.
+CAMILLA: Che bell'uomo, e che bella pronuncia: la sua erre fa venire fame. Luca, hai la faccia di uno che sta pensando al pranzo, e io ti dico che è la faccia che serve.
+> 멋진 분에, 발음도 멋져요. R 발음이 배고프게 만들어요. 루카, 점심을 생각하는 사람 얼굴이에요. 지금 필요한 얼굴이 바로 그거예요.
+LUCA: Ho detto «pranzo» a me stesso tre volte, e per fortuna il mio bicchiere è ancora a mezza altezza. Ma il nome Bassi l'ho già messo sull'ingresso del corridoio, con una sedia piccola, e le sue tre parole le ripeto nel cuore, senza muovere le labbra.
+> 속으로 «점심»이라고 세 번 말했고 다행히 제 잔은 아직 반쯤 차 있어요. 바시라는 이름은 복도 입구에 작은 의자와 함께 놓았고 그의 세 마디는 입술을 움직이지 않고 마음속으로 되뇌고 있어요.
+
+# SCENE 9 — LA SOGLIA DEL CORRIDOIO
+CAMILLA: Io resto qui vicino al tavolo degli argenti, tu vai verso il bagno con il bicchiere in mano e fai il giro lungo, così hai un buon motivo per camminare lentamente. E se vedi qualcuno che parla a bassa voce, rallenta e guarda un quadro: l'orecchio funziona meglio quando gli occhi guardano altrove.
+> 저는 은기 탁자 옆에 있을 테니 당신은 잔을 들고 화장실 쪽으로 가면서 길게 돌아가요. 그러면 천천히 걸을 좋은 구실이 생겨요. 낮은 목소리로 말하는 사람이 보이면 속도를 늦추고 그림을 쳐다봐요. 눈이 딴 데를 볼 때 귀가 더 잘 들리니까요.
+LUCA: Ho già individuato la mia opera d'arte, un ritratto di mercante con il turbante e uno sguardo da uomo che sa dove sono nascosti i soldi. Vado, e nel frattempo tu pensa a una frase gentile per quando il console ti chiederà dell'argento.
+> 제가 볼 작품은 이미 정했어요. 터번을 쓴 상인의 초상인데 돈이 어디 숨겨졌는지 아는 사람의 눈빛을 하고 있어요. 다녀올게요. 그동안 영사가 은기에 대해 물으면 할 친절한 말을 생각해 둬요.
+ALTAN: Allora in dicembre, Leonardo, devono avere tutto sulla scrivania entro il quindici, perché dopo il venti la banca non lavora più. E non dimenticare la lettera di conferma da mandare a Palermo: non mi piace avere in mano carte che nessuno ha ancora letto.
+> 그러니까 12월에, 레오나르도, 15일까지 모든 게 책상에 있어야 해요. 20일이 지나면 은행이 일하지 않으니까요. 그리고 팔레르모로 보낼 확인 서한도 잊지 마세요. 아직 아무도 읽지 않은 서류를 손에 쥐고 있는 건 싫습니다.
+BASSI: Sta' tranquillo, Altan: tutto procede come l'olio. Il nostro amico ha già detto sì per telefono, i legali hanno già visto le bozze, e per quanto riguarda la firma finale, lo sai: la Casa firma sempre per ultima, e quando firma non fa mai domande.
+> 걱정 말아요, 알탄. 모든 게 기름처럼 매끄럽게 진행돼요. 우리 친구가 이미 전화로 승낙했고 법률가들도 초안을 봤고, 최종 서명은 알다시피 «카사는 언제나 마지막에 서명하고» 서명할 때는 절대 질문하지 않아요.
+ALTAN: Questo è quello che mi preoccupa e mi rassicura nello stesso momento. Dicembre non si sposta, né per me, né per la Casa, né per i ministri: dopo dicembre, con la clausola che scade, ogni pagamento diventa una conversazione con gli avvocati.
+> 그게 저를 걱정시키면서 동시에 안심시킵니다. 12월은 움직이지 않아요, 저에게도, 카사에게도, 장관들에게도요. 12월이 지나고 조항이 만료되면 모든 지불이 변호사들과의 대화가 됩니다.
+LUCA: Scusate, non volevo interrompere: stavo ammirando questo ritratto, che ha un naso che racconta tutta una vita. Direttore, dottor Bassi, la serata è stupenda, e mi chiedo se questo signore del dipinto non assomigli un po' a uno dei vostri presidenti.
+> 실례합니다, 끊으려던 건 아니에요. 이 초상화를 감탄하며 보고 있었는데 코가 인생 전체를 말해 주네요. 이사님, 바시 박사님, 저녁이 근사하고 이 그림 속 신사가 두 분의 회장님 중 한 분과 조금 닮지 않았나 싶어요.
+BASSI: Ah, Messina, non pensavo di trovarla qui: stavamo parlando di vecchi mobili. Il ritratto è di un mercante che, secondo la tradizione, non firmava mai niente prima di aver mangiato bene, e credo che sia la sola cosa in cui assomiglia ai nostri presidenti.
+> 아, 메시나 씨, 여기서 뵐 줄 몰랐네요. 낡은 가구 이야기를 하고 있었어요. 이 초상은 전통에 따르면 잘 먹기 전에는 아무것도 서명하지 않던 상인이고 우리 회장님들과 닮은 점은 그것뿐일 겁니다.
+LUCA: Vi lascio ai vostri mobili, allora, e vado a cercare il bagno senza perdermi nel corridoio. Grazie ancora, direttore, è stato un piacere ascoltare la sua storia della quercia.
+> 그럼 두 분의 가구 이야기를 돌려 드리고 복도에서 길을 잃지 않고 화장실을 찾으러 가겠습니다. 다시 한번 감사합니다, 이사님. 참나무 이야기를 들어 즐거웠어요.
+ALTAN: Il piacere è stato mio, signor Messina, e la prego di non dimenticare il tè: nella sala accanto c'è un samovar che è più vecchio di tutti noi, e il cameriere ha la marmellata di albicocca che a Roma non trovate.
+> 저야말로 즐거웠어요, 메시나 씨. 차를 잊지 마세요. 옆 홀에는 우리 모두보다 오래된 사모바르가 있고 웨이터가 로마에서는 못 구하는 살구잼을 갖고 있어요.
+LUCA: Seguirò il consiglio con gratitudine, e proverò la marmellata subito. Buona serata a entrambi, e che dicembre sia gentile con voi.
+> 감사히 조언을 따르고 바로 잼을 맛볼게요. 두 분 모두 좋은 저녁 보내시고, 12월이 두 분께 친절하기를 바랍니다.
+CAMILLA: Eccoti, hai la faccia di chi ha trovato il bagno ma ha perso un pezzo di cena. Hai sentito qualcosa? Perché il tuo sopracciglio sinistro si è alzato di due millimetri, e di solito è un segno.
+> 왔네요. 화장실은 찾았는데 저녁 식사 한 조각을 잃은 사람 얼굴이에요. 뭔가 들었어요? 당신 왼쪽 눈썹이 2밀리 올라갔는데 보통 그건 신호거든요.
+LUCA: Più tardi, in camera, con la carta davanti e nessuno vicino. Ora prendiamo un po' di marmellata di albicocca, salutiamo il console e la signora Cortesi, e fra venti minuti diciamo che abbiamo mal di testa: è la scusa più sincera che esista a un ricevimento.
+> 나중에, 방에서, 종이를 앞에 놓고 주변에 아무도 없을 때요. 지금은 살구잼을 먹고 영사와 코르테시 부인에게 인사하고 이십 분 뒤에 두통이 있다고 하죠. 리셉션에서 가장 솔직한 핑계예요.
+
+# SCENE 10 — DEBRIEFING SULLA TERRAZZA
+VITTORIA: Dieci minuti di ritardo, e ve lo concedo perché siete arrivati con i vestiti ancora in ordine. Il console mi ha lasciata tra due ministri e un cameriere con una torta di noci, e per rispetto alla torta ho ascoltato tutto con attenzione: siamo dentro l'ora, quindi cominciamo.
+> 십 분 지각인데 옷차림이 아직 단정하게 도착했으니 봐주죠. 영사는 저를 장관 둘과 호두 케이크를 든 웨이터 사이에 두고 갔고, 케이크에 대한 존중으로 전부 주의 깊게 들었어요. 한 시간 안이니 시작하죠.
+LUCA: Prima regola del debriefing: ciascuno scrive per conto proprio, e solo dopo si confronta. Io ho scritto quattordici righe sul retro di un menu, e le ho già nascoste dentro la manica della giacca, che è un bel posto da testimone.
+> 디브리핑의 첫 규칙은 각자 따로 쓰고 나서야 비교하는 거예요. 저는 메뉴 뒷면에 열네 줄을 썼고 이미 재킷 소매 속에 숨겼어요. 증인에게 좋은 자리죠.
+CAMILLA: Io ne ho scritte nove, e due sono disegni di samovar. Cominciamo dai fatti, e in colonna separata da quello che ricordiamo e da quello che pensiamo: se mettiamo la nostra opinione in mezzo ai fatti, il rapporto diventa una poesia, e Dario si arrabbia.
+> 저는 아홉 줄을 썼고 둘은 사모바르 그림이에요. 사실부터 시작하고, 우리가 기억하는 것과 생각하는 것은 따로 칸에 써요. 의견을 사실 사이에 넣으면 보고서가 시가 돼서 다리오가 화를 내요.
+LUCA: Fatti: Altan Mammadov ha detto che il governo azero non ha deciso la percentuale della quota di partecipazione, e che la proposta è arrivata dall'Italia con tre pagine di spiegazione e la frase «per chi porta la fiducia». Ha detto anche che l'ultima firma arriva sempre su una busta già firmata, portata da un corriere.
+> 사실, 알탄 마마도프는 아제르바이잔 정부가 참여 몫의 비율을 정하지 않았고 제안이 이탈리아에서 세 쪽의 설명과 «신뢰를 가져오는 이에게»라는 문장과 함께 왔다고 말했어요. 마지막 서명은 늘 택배원이 가져오는, 이미 서명된 봉투로 온다고도 말했어요.
+CAMILLA: Fatto numero tre: Bassi ha confermato che la quota oggi è due e mezzo per cento e che nell'aggiornamento diventerà un unico versamento per cinque anni, chiamato «pagamento protetto». Ha detto che la formula ha tre posti: indice, soglia e «chi ha reso possibile l'accordo».
+> 사실 셋, 바시는 몫이 지금 2.5퍼센트이고 갱신에서 5년치 일시 지불이 되며 «보호된 지불»이라 불린다고 확인했어요. 공식에 세 자리, 즉 지수, 하한, 그리고 «합의를 가능하게 한 사람»이 있다고도 말했어요.
+VITTORIA: Molto bene. E la mia parte: il console mi ha detto, tra due sorsi di tè, che il ministro è preoccupato per il «dopo dicembre», e che due banche hanno chiesto la lettera di conferma in più copie. Piccola cosa che ho ascoltato con la faccia di una signora che pensa ai tappeti.
+> 아주 좋아요. 제 몫입니다. 영사가 차 두 모금 사이에 장관이 «12월 이후»를 걱정하고 두 은행이 확인 서한을 여러 부 요청했다고 말했어요. 양탄자를 생각하는 부인의 얼굴로 들은 작은 이야기죠.
+LUCA: E adesso la frase del corridoio, che ho sentito io e nessun altro: Bassi ha detto ad Altan «la Casa firma sempre per ultima, e quando firma non fa mai domande». Altan ha risposto che dicembre non si sposta, né per lui, né per la Casa, né per i ministri.
+> 이제 복도의 문장입니다. 제가 들었고 다른 사람은 못 들었어요. 바시가 알탄에게 «카사는 언제나 마지막에 서명하고 서명할 때는 절대 질문하지 않는다»고 말했어요. 알탄은 12월은 자신에게도, 카사에게도, 장관들에게도 움직이지 않는다고 답했어요.
+VITTORIA: Sottolineatela due volte: è la prima volta che sentiamo la parola «Casa» dalla bocca di un uomo che non sapeva di essere ascoltato. Ora separiamo le due colonne: che cosa sappiamo, e che cosa ci è sembrato. Io dico che sappiamo che Bassi conosce la Casa, e che ci sembra che non la nomini con paura, ma con abitudine.
+> 두 번 밑줄 치세요. 들키는 줄 몰랐던 남자의 입에서 «카사»라는 말을 처음 들었어요. 이제 두 칸을 나눠요. 우리가 아는 것과 그렇게 보인 것이요. 저는 바시가 카사를 안다는 걸 알고, 그가 두려움이 아니라 습관으로 그 이름을 말하는 것 같다고 봐요.
+CAMILLA: Aggiungo una cosa da perita: nel suo modo di dire «ombrello» ho sentito una frase che ha già detto molte volte. Quando uno spiega una cosa con la stessa immagine ogni volta, vuol dire che l'ha imparata a memoria in una riunione, e forse l'ha ripetuta davanti a qualcuno che l'ha corretta.
+> 감정사로서 하나 덧붙일게요. 그가 «우산»이라고 말하는 방식에서 이미 여러 번 한 말이라는 걸 느꼈어요. 한 사람이 매번 같은 이미지로 설명한다면 회의에서 외웠다는 뜻이고, 누군가 앞에서 반복하다 고쳐진 적이 있을지도 몰라요.
+LUCA: E io aggiungo l'errore voluto: ho detto che la percentuale era fissata da un decreto pubblico, e Altan non ha difeso il governo, ha difeso la sua propria innocenza. Questo mi dice che ha già avuto la conversazione con qualcuno e che gli è rimasta sul cuore.
+> 저는 일부러 한 틀림을 덧붙일게요. 비율이 공개 법령으로 정해졌다고 했더니 알탄은 정부를 변호하지 않고 자기 결백을 변호했어요. 이미 누군가와 그 대화를 했고 마음에 남았다는 뜻이죠.
+VITTORIA: Il mio voto è questo: l'idea della «quota di partecipazione» arriva dall'Italia, e Bassi la traduce in una frase morbida per chi firma. Ma attenzione, non ho prove che sia lui l'autore, ho soltanto una pista che passa dalla busta, dal corriere, e da un palazzo con un nome di mare.
+> 제 표는 이래요. «참여 몫»이라는 발상은 이탈리아에서 오고 바시가 서명하는 사람들을 위한 부드러운 문장으로 옮겨요. 하지만 그가 저자라는 증거는 없고, 봉투와 택배원과 바다 이름이 붙은 건물을 지나는 길 하나가 있을 뿐이에요.
+DARIO: Buonasera da Roma, e perdonate l'interruzione: Maria e io abbiamo ascoltato la vostra registrazione audio dei nomi e abbiamo fatto un incrocio in fretta. La busta di ieri, con il timbro di Baku, è stata spedita da un indirizzo vicino al palazzo dove siete adesso, e il corriere è lo stesso che ha portato due anni fa una busta a Palermo con la stessa calligrafia sull'etichetta.
+> 로마에서 저녁 인사 드려요, 끼어들어 미안해요. 마리아와 제가 여러분의 이름 녹음을 듣고 급히 교차 확인했어요. 어제 바쿠 소인이 찍힌 봉투는 지금 계신 팔라초 근처 주소에서 발송됐고, 택배원은 2년 전 팔레르모에 같은 필체 라벨 봉투를 가져온 사람과 같아요.
+MARIA: E per i nomi una nota: ho cercato «Rashad Quliyev» nelle fonti pubbliche e risulta come responsabile di manutenzione soltanto per una società di servizi, non per Caspian Link. Se qualcuno vi dice il contrario, non è per forza una bugia, può essere un piccolo errore: segnalatelo e basta.
+> 이름에 대한 메모예요. «라샤드 굴리예프»를 공개 자료에서 찾았는데 카스피 링크가 아니라 어느 서비스 회사의 유지보수 책임자로만 나와요. 누가 반대로 말하더라도 꼭 거짓말은 아니고 작은 착오일 수 있어요. 표시만 해 두세요.
+VITTORIA: Lo teniamo come «C» e lo confrontiamo domani. Una cosa ancora: Altan ha detto, a un certo punto, «da Palermo, lo so, e da un ufficio che sta in un palazzo con un nome di mare». Bassi, nel corridoio, ha detto «il nostro amico ha già detto sì per telefono». Sono due frasi che da sole non valgono niente, e insieme formano una porta.
+> «C»로 두고 내일 대조하죠. 하나 더요. 알탄은 한때 «팔레르모에서요, 알아요, 바다 이름이 붙은 건물의 사무실에서요»라고 했어요. 바시는 복도에서 «우리 친구가 이미 전화로 승낙했다»고 했죠. 따로는 아무 가치 없는 두 문장이지만 합치면 문이 됩니다.
+LUCA: Una porta chiusa a chiave, dove la chiave si chiama «dicembre»: tutti quanti devono firmare entro quella data, e l'ultima firma arriva sempre da una busta già chiusa. Se riusciamo a capire chi porta la busta e chi la riceve a Palermo, abbiamo una mano e un volto.
+> «12월»이라는 열쇠가 있는 잠긴 문이에요. 모두가 그 날짜까지 서명해야 하고 마지막 서명은 늘 이미 닫힌 봉투로 오죠. 누가 봉투를 가져오고 팔레르모에서 누가 받는지 알아내면 손과 얼굴을 얻어요.
+CAMILLA: E mi viene un'idea per domani, da restauratrice: se la busta viene da un ufficio di Baku, forse l'ufficio sta in un porto, perché Altan ha parlato del «ponte» e del «fiume», e il fiume, qui, è il Caspio. Chi porta il gas, porta anche le barche.
+> 복원가로서 내일에 대한 생각이 하나 떠올라요. 봉투가 바쿠 사무실에서 온다면 그 사무실은 항구에 있을지도 몰라요. 알탄이 «다리»와 «강»을 말했는데 여기서 강은 카스피해예요. 가스를 나르는 사람은 배도 나르죠.
+VITTORIA: Così si fa. Domani mattina, nel porto a sud, sarete due turisti con una macchina fotografica e un tè in mano, e Dario vi dirà il resto con le tabelle. Ora tutti a letto, ma prima, una regola finale: chi ha bevuto più di un dito di vino sale sul balcone a bere un bicchiere d'acqua, e io controllo.
+> 이렇게 하는 거예요. 내일 아침 남쪽 항구에서 두 사람은 카메라와 차를 든 관광객이 되고, 나머지는 다리오가 표로 알려 줄 거예요. 이제 모두 자러 가요. 다만 마지막 규칙, 포도주를 한 손가락 넘게 마신 사람은 발코니에 올라가 물 한 잔 마시고, 제가 확인합니다.
+LUCA: Io ho bevuto zero dita, ma accetto volentieri l'acqua e il controllo. Ho una frase che non voglio dimenticare e la ripeto come una battuta di mio padre: «La Casa firma sempre per ultima». Non è una prova, è una luce, ma stasera è la luce più grande che abbiamo.
+> 저는 한 손가락도 안 마셨지만 기꺼이 물과 확인을 받아들일게요. 잊고 싶지 않은 문장이 있어서 아버지의 대사처럼 반복할게요. «카사는 언제나 마지막에 서명한다.» 증거가 아니라 등불이지만 오늘 밤 우리가 가진 가장 큰 불빛이에요.
+
+# EXPRESSIONS
+Come è nata questa idea? | 이 아이디어는 어떻게 나왔나요? | 열린 질문의 기본형
+Mi racconti come funziona, in pratica. | 실제로 어떻게 돌아가는지 말씀해 주세요. | 상대가 길게 설명하도록 유도
+Chiedo con ignoranza, mi scusi. | 무지하게 묻는 거라 죄송합니다. | 겸손한 호기심의 문장
+Ho sentito dire che il prezzo è fisso per vent'anni. | 가격이 20년 고정이라고 들었어요. | «일부러 틀린 사실»로 상대가 고치게 만들기
+«Persone che hanno fretta»? | «서두르는 사람들»이요? | 미러링, 끝말 되받기
+La lascio ai suoi ospiti, è stato un piacere. | 손님들 곁으로 보내 드리겠습니다, 즐거웠어요. | 대화에서 우아하게 빠져나오기
+Settanta per cento ascolto, trenta per cento voce. | 듣기 70퍼센트, 말하기 30퍼센트. | 리셉션에서의 비율 규칙
+Tengo il bicchiere a mezza altezza. | 잔을 반쯤 찬 채로 들고 있어요. | 술은 입만 대기
+Ripeto il nome ad alta voce per non dimenticarlo. | 잊지 않으려고 이름을 소리 내어 반복해요. | 이름 외우기
+Il tè è una scusa per sedersi accanto a qualcuno. | 차는 누군가 옆에 앉기 위한 핑계다. | 이스마일의 말
+Una luce, non una prova. | 증거가 아니라 등불이다. | 약한 단서를 과장하지 않기
+Scriviamo ciascuno per conto proprio. | 각자 따로 씁니다. | 디브리핑의 첫 규칙
+La memoria cuce, il debriefing scuce. | 기억은 꿰매고 디브리핑은 뜯어낸다. | 한 시간 안에 정리하는 이유
+Una quota di partecipazione per chi porta la fiducia. | 신뢰를 가져오는 이에게 주는 참여 몫. | 수수료의 우아한 포장
+Il pagamento protetto | 보호된 지불 | 5년치 선납을 부르는 이름
+Entro dicembre devono arrivare tutte le firme. | 12월까지 모든 서명이 와야 한다. | 계약 갱신의 마감
+La Casa firma sempre per ultima. | 카사는 언제나 마지막에 서명한다. | 엿들은 핵심 문장
+Fa una pausa lunga come una pausa di orchestra. | 오케스트라의 휴지만큼 긴 쉼을 둔다. | 통역을 쓸 때의 시간 벌기
