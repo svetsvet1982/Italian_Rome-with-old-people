@@ -1,0 +1,349 @@
+# META
+part: 8
+ep: 3
+title_it: Il libraio
+title_ko: 서적상
+subtitle: 1월 11일 월요일 밀라노 브레라 — 프레차로사 안의 위장 신분 점검, 마돈니나 거리의 호텔 Corte Brera, Caffè del Cortile의 아침, 피오리 키아리 거리의 쇼윈도 읽기, 서점 Libreria Morandi의 에토레와 클라라, 서가 깊숙한 장부 모양의 책 한 권, 점심과 테레사의 전화, 영상 회의, 아페리티보, 그리고 폐점 시간에 나온 한마디 «매년 십이월마다, 삼십 년째»
+level: A2 일상 + B1 서사 + B2 전문(고서 거래 용어)
+setting: 1월 11일(월) 08:10 프레차로사 로마→밀라노 → 10:00 호텔 Corte Brera(마돈니나 거리) → 10:30 Caffè del Cortile(피나코테카 옆) → 11:15 피오리 키아리 거리 → 11:30 Libreria Morandi → 13:15 점심 → 14:30 테레사 전화 → 15:30 영상 회의 → 17:30 아페리티보 → 19:00 서점 폐점 시간
+technique: 도시 위장 직업(고서 시장) — ① 들어가기 전에 쇼윈도와 카탈로그 문구로 가게의 전문 분야를 읽는다 ② 만지기 전에 «Posso?»라고 묻는 거래 예절을 지킨다 ③ 출처(provenienza)·상태·제본의 전문 용어를 정확히 쓴다 ④ 판매 대상이 아닌 물건에는 관심을 보이지 않고 상대가 먼저 말하게 둔다 ⑤ 위장의 진실의 핵(복원가라는 직업)은 그대로 두고 의뢰인 이야기만 허구로 둔다
+note: 1월 11일 월요일, 루카와 카밀라는 «Luca Ferrante», 고서와 종이 복원가로 밀라노 브레라의 고서점 Libreria Morandi를 찾아갑니다. 도시 위장 직업은 그 직업의 말투와 예절, 용어를 실제 전문가처럼 쓰면서 관찰은 천천히, 요구는 하지 않는 기술입니다. 모든 인물과 장소와 기관은 허구이며, 팀은 어떤 약점 자료도 사용하거나 거래하지 않습니다. 표현 초점: 고서 거래 용어(legatura, fioriture, provenienza)와 정중한 요청(Posso? / Le dispiace se...).
+next: 8부 4화: 1월 14일 목요일, 밀라노 브레라. 은행가 발리 박사가 변호사 페로네와 함께 처음으로 이야기를 시작합니다. 십일 년 동안 조용히 치러 온 것이 무엇인지, 그리고 서점의 책과는 어떤 관계인지 천천히 밝혀집니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번 시즌 «Luca Ferrante»(고서·종이 복원가)로 활동하는 사람
+CAMILLA | 카밀라 데 안젤리스 — 감정사·복원가, 종이 전문가 역으로 동행
+ETTORE | 에토레 모란디 — 72세, 고서 서적상, Libreria Morandi 주인, 온화하고 아이러니한 홀아비
+CLARA | 클라라 로마노 — 28세, 모란디의 젊은 조수
+ORNELLA | 오르넬라 — 호텔 Corte Brera 주인
+LORENZA | 로렌차 — Caffè del Cortile 주인
+DARIO | 다리오 피오레 — 분석관, 음식 비유 중독
+MARIA | 마리아 보르그 — 분석가, 출처표와 등급표 담당
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 규칙을 지키는 사람
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 전화로 잔소리하는 사람
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터
+BARISTA | 아페리티보 바 점원 — 에피소드에만 나오는 인물
+
+# SCENE 1 — SUL FRECCIAROSSA, PRIMA DI BRERA
+LUCA: Siamo a Orvieto e tu non hai ancora toccato il caffè, Camilla. Lo so che il bicchierino del treno non ti convince, ma ti vedo guardare il paesaggio come se dovesse darti ragione su qualcosa. Ripassiamo la leggenda un'ultima volta, piano, come si ripassa una parte prima di entrare in scena.
+> 우리 지금 오르비에토야, 카밀라, 넌 아직 커피에 손도 안 댔어. 기차 종이컵 커피가 마음에 안 드는 건 알지만 풍경이 뭔가에 대해 네 편을 들어 줘야 하는 것처럼 보고 있네. 무대에 오르기 전에 대사를 맞추듯 마지막으로 천천히 설정을 복습하자.
+CAMILLA: Il caffè lo bevo quando arriva il primo vero, in Brera, non prima. Allora: tu sei Luca Ferrante, restauratore di libri e carte con bottega a Roma, e io sono la tua perita di carta, quella che dice «mmh» davanti a una filigrana e fa alzare i prezzi di tutti. Il nostro cliente è una collezionista umbra che sta rimettendo in ordine la biblioteca di famiglia e vuole materiali buoni.
+> 커피는 브레라에서 첫 진짜 커피가 나올 때 마실 거야, 그 전엔 안 마셔. 자, 너는 루카 페란테, 로마에 공방이 있는 책과 종이의 복원가고 나는 워터마크 앞에서 «음»이라고 해서 모두의 가격을 올리게 만드는 종이 감정사야. 우리 의뢰인은 가문 서재를 정리하며 좋은 재료를 원하는 움브리아의 수집가고.
+LUCA: E la regola di Graziani sulla verità: il mestiere è vero, i gesti sono veri, la cliente è inventata. Non mentiamo su ciò che sappiamo fare, perché un libraio vero si accorge di un restauratore finto dalla prima domanda sul colletto di una legatura. Mentiamo soltanto su chi paga.
+> 그리고 진실에 관한 그라치아니의 규칙. 직업은 진짜고 손동작도 진짜고 의뢰인만 지어낸 거야. 우리가 할 줄 아는 것에 대해서는 거짓말하지 않아. 진짜 서적상은 제본의 이음매에 관한 첫 질문만으로 가짜 복원가를 알아보니까. 우리는 누가 돈을 내는지에 대해서만 거짓말하는 거야.
+CAMILLA: Mi piace come lo dici, sembra quasi una morale. Però guarda che i librai antiquari sono i peggiori da ingannare, perché vivono di una sola cosa: ricordarsi chi ha toccato che cosa. Un buon libraio ti ricorda anche vent'anni dopo, se hai posato un volume con la mano sbagliata.
+> 네가 말하면 거의 교훈처럼 들리네. 그런데 고서 서적상은 속이기 가장 어려운 사람들이야, 한 가지로 먹고사니까. 누가 무엇을 만졌는지 기억하는 것 말이야. 좋은 서적상은 이십 년 뒤에도 네가 책을 잘못된 손으로 내려놓은 걸 기억해.
+LUCA: Allora mani pulite e voce bassa. E un'altra cosa che ho promesso a Vittoria prima di partire: oggi non cerchiamo nessuno e non chiediamo di nessuno. La pagina di dicembre parla di una voce in corso, ma da una pagina a un uomo non c'è una strada, e noi non la inventiamo con la fantasia.
+> 그럼 깨끗한 손과 낮은 목소리로. 출발 전에 비토리아에게 약속한 게 하나 더 있어. 오늘은 아무도 찾지 않고 누구에 대해서도 묻지 않는 거야. 십이월의 페이지는 진행 중인 항목을 말하지만 한 페이지에서 한 사람에게 가는 길은 없고, 우리는 상상으로 그 길을 만들지 않아.
+CAMILLA: D'accordo, oggi siamo due professionisti che vogliono comprare carta buona. Io ho anche la lista dei materiali della cliente, quella vera, che mi ha dato la mia bottega a Roma: carta vergata bianca, un po' di carta marmorizzata per le sguardie, e un manuale del legatore dell'Ottocento se ne trovano uno decente.
+> 좋아, 오늘 우리는 좋은 종이를 사려는 두 전문가야. 내게는 의뢰인의 재료 목록도 있어. 진짜 목록이고 로마 내 공방에서 받은 거야. 흰 줄무늬 종이, 면지용 마블링 종이 조금, 그리고 괜찮은 게 있다면 19세기 제본 매뉴얼 한 권.
+LUCA: Perfetto, così la nostra copertura ha un carrello della spesa vero. E quando il libraio ti chiede quanto vuoi spendere, tu non dici una cifra, dici «dipende dallo stato». È la risposta che dice che sei del mestiere.
+> 완벽해, 그러면 우리 위장에 진짜 장바구니가 생겨. 서적상이 예산을 물으면 숫자를 말하지 말고 «상태에 따라 달라요»라고 해. 같은 업계 사람이라는 걸 알려 주는 대답이야.
+CAMILLA: Lo so, me l'hai ripetuto da Roma Tiburtina. Piuttosto, ti chiedo una cosa sola: se vedo qualcosa che mi fa drizzare le antenne, ti tocco il gomito due volte e poi parliamo di tutt'altro. Non voglio fare la parte di quella che ha trovato il tesoro in una libreria.
+> 알아, 로마 티부르티나부터 반복했잖아. 그보다 하나만 정해 두자. 내 안테나가 서는 걸 보면 네 팔꿈치를 두 번 건드리고 그다음엔 전혀 다른 이야기를 하는 거야. 서점에서 보물을 발견한 사람 연기를 하고 싶지 않아.
+LUCA: Due tocchi sul gomito, e io inizio a parlare di legature fino alla fine del mondo. Siamo a Milano tra pochi minuti, e vedo già i palazzi grigi e il cielo basso dell'inverno lombardo: bellissimo, e con un freddo che entra nelle ossa.
+> 팔꿈치 두 번이면 나는 세상 끝까지 제본 이야기를 시작할게. 몇 분 뒤면 밀라노야. 벌써 회색 건물과 롬바르디아 겨울의 낮은 하늘이 보여. 아름답고 뼛속까지 들어오는 추위야.
+CAMILLA: Mi hai già detto che non ti piace il freddo, e io ti ho già risposto che in Brera c'è il cappotto di lana di un signore che vende cappotti da quarant'anni. Ma prima il libro, poi il cappotto.
+> 추운 건 싫다고 이미 말했고, 나는 이미 브레라에 사십 년째 외투를 파는 노신사의 양모 코트가 있다고 대답했어. 하지만 먼저 책, 그다음에 외투.
+LUCA: Sono d'accordo, e sai perché mi fido di te? Perché non dici mai «sarà facile». Dici «proviamo», e io dopo vent'anni a Roma ho imparato che «proviamo» è la parola più onesta del mestiere.
+> 동의해. 내가 왜 너를 믿는지 알아? 넌 «쉬울 거야»라고 절대 말하지 않아. «해 보자»라고 말하지. 로마에서 이십 년 일한 끝에 «해 보자»가 이 일에서 가장 정직한 말이라는 걸 배웠어.
+CAMILLA: E tu dopo vent'anni non sai ancora chiedere un cappuccino senza avere l'aria di chi interroga un testimone. Sistemati il bavero, che stiamo per entrare in Milano Centrale e dobbiamo sembrare due persone che hanno la giornata libera.
+> 그리고 너는 이십 년이 지나도 증인을 신문하는 얼굴 없이는 카푸치노 하나를 주문하지 못해. 옷깃 좀 정리해, 밀라노 중앙역에 들어가려는데 우린 하루 쉬는 사람들처럼 보여야 하잖아.
+LUCA: Hai ragione, e lo faccio. Ultima cosa, la parola di rientro: se uno dei due dice «il catalogo è in ritardo», l'altro chiude la conversazione con garbo e si esce. Non serve una scena, serve una scusa buona.
+> 맞아, 그렇게 할게. 마지막으로 철수 신호. 둘 중 한 명이 «카탈로그가 늦어지고 있어요»라고 하면 다른 사람이 정중하게 대화를 닫고 나가는 거야. 소동은 필요 없고 좋은 핑계 하나면 돼.
+
+# SCENE 2 — L'HOTEL CORTE BRERA, VIA MADONNINA [일상]
+ORNELLA: Ma guarda chi è tornato, i due signori di Roma! Dalla volta scorsa ho cambiato le tende della sala, ve ne siete accorti? No, certo che no, voi guardate soltanto le chiavi, ma io le ho cambiate lo stesso per voi. Benvenuti a Corte Brera, la camera dodici è pronta e il salottino ha la stufa accesa.
+> 어머나, 누가 돌아왔나요, 로마에서 온 두 분이네요! 지난번 이후 응접실 커튼을 바꿨는데 알아채셨어요? 아니, 물론 못 하셨겠죠, 열쇠만 보시니까요. 그래도 두 분을 위해 바꿨어요. 코르테 브레라에 오신 걸 환영해요, 열두 번 방이 준비됐고 작은 응접실엔 난로를 피웠어요.
+LUCA: Signora Ornella, le tende sono bellissime, e mi scusi se non l'ho detto subito: avevo gli occhi sulla pietra del cortile, che è sempre la stessa e per fortuna non la cambia. Questa volta abbiamo due camere, se è possibile, perché lavoriamo e parliamo e non si riposa mai insieme.
+> 오르넬라 부인, 커튼이 정말 예뻐요. 곧바로 말씀드리지 못해 죄송해요. 안뜰의 돌에 눈이 가 있었어요, 늘 같고 다행히 바뀌지 않으니까요. 이번에는 가능하면 방을 두 개 주세요. 일하고 이야기하고 함께 쉬는 일은 없으니까요.
+ORNELLA: Due camere, certo, la dodici e la quattordici, che danno sul cortile e non sulla via. In via Madonnina la mattina è un teatro: i furgoni dei fornitori, la signora con il carrello della verdura e il ragazzo dei giornali che grida il titolo. Se volete dormire fino alle sette, la quattordici è la camera giusta.
+> 방 두 개요, 물론이죠. 열두 번과 열네 번이고 둘 다 거리가 아니라 안뜰 쪽이에요. 마돈니나 거리의 아침은 극장이에요. 납품 트럭, 채소 카트를 끄는 부인, 신문 제목을 외치는 소년. 일곱 시까지 자고 싶으시면 열네 번이 맞는 방이에요.
+CAMILLA: Prendo la quattordici, io dormo come un sasso, ma conto di avere una buona ragione per svegliarmi presto domani. Signora, una domanda da cliente: mi consiglia dove fare colazione, oggi? Ho un'idea, ma voglio sapere se la sua coincide con la mia.
+> 열네 번은 제가 쓸게요, 전 돌처럼 자는데 내일 일찍 일어날 좋은 이유가 있을 것 같아요. 부인, 손님으로서 질문 하나. 오늘 아침은 어디서 먹으라고 추천하세요? 제게 생각이 있는데 부인과 같은지 알고 싶어서요.
+ORNELLA: Se pensa al Caffè del Cortile, accanto alla Pinacoteca, la mia idea coincide: Lorenza fa le brioche con la crema al limone, e in questa stagione il tavolo vicino alla vetrata è il più caldo di Brera. Dica che la manda Ornella, e le toglie una brioche dal conto, forse due.
+> 피나코테카 옆 Caffè del Cortile를 생각하신다면 제 생각과 같아요. 로렌차는 레몬 크림 브리오슈를 만들고 이 계절엔 유리창 옆 테이블이 브레라에서 제일 따뜻해요. 오르넬라가 보냈다고 하면 브리오슈 하나 값을 빼 줄 거예요, 어쩌면 두 개요.
+LUCA: Un'ultima cosa, signora: la nostra valigia con i campioni di carta è un po' delicata, e ha dentro due fogli di carta antica che non devono prendere umidità. Le dispiace se la lasciamo nel vostro ripostiglio con la stufa, fino a quando torniamo nel pomeriggio?
+> 마지막으로 하나, 부인. 종이 견본 가방이 좀 민감해요, 습기를 받으면 안 되는 오래된 종이 두 장이 들어 있어서요. 오후에 돌아올 때까지 난로가 있는 창고에 두어도 괜찮을까요?
+ORNELLA: Ma certo, la mettiamo dietro la reception e la copre mia nipote Elena con il suo scialle, che da quando lavora qui si è fatta la reputazione di custode di ogni cosa. Le chiavi sono queste, e per qualsiasi cosa alla reception c'è sempre qualcuno, anche di notte.
+> 물론이죠, 접수대 뒤에 두고 제 조카 엘레나가 숄로 덮어 줄 거예요. 여기서 일하면서 뭐든 지키는 사람이라는 평판을 얻었거든요. 열쇠는 여기 있어요, 무슨 일이든 접수대에는 밤에도 늘 누군가 있어요.
+
+LUCA: Non ho altro da chiedere, signora Ornella, se non una sveglia gentile domattina, alle sette, senza telefono: va bene anche un bussare leggero alla porta. Ho bisogno di un'ora di silenzio prima che la via cominci a gridare i titoli dei giornali.
+> 더 부탁드릴 건 없습니다, 오르넬라 부인, 내일 아침 일곱 시에 전화 없이 부드럽게 깨워 주시는 것 말고는요. 문을 가볍게 두드려 주셔도 좋아요. 거리가 신문 제목을 외치기 시작하기 전에 한 시간의 고요가 필요해서요.
+ORNELLA: Il tocco leggero è la mia specialità, e le porto anche un vassoio con il caffè e due biscotti al burro che fa mia sorella. Se piove, la cameriera passa a prendere i vostri ombrelli e li asciuga vicino alla stufa, come se fossero ospiti d'onore.
+> 가벼운 노크는 제 특기이고 제 동생이 만든 버터 쿠키 두 개와 커피 쟁반도 가져다 드릴게요. 비가 오면 객실 담당이 우산을 받아다 난로 옆에서 귀한 손님처럼 말려 드려요.
+CAMILLA: Questo sì che si chiama accoglienza di Brera, signora, e glielo dico da persona che ha dormito in tutte le pensioni d'Italia. Grazie, ci vediamo stasera, e se arrivano pacchi per noi, li lasci pure alla reception con il biglietto.
+> 이게 바로 브레라의 환대예요, 부인. 이탈리아의 모든 펜션에서 자 본 사람으로서 하는 말이에요. 감사합니다, 저녁에 뵐게요. 저희에게 소포가 오면 쪽지와 함께 접수대에 두세요.
+
+# SCENE 3 — COLAZIONE AL CAFFÈ DEL CORTILE [일상]
+LORENZA: Buongiorno, accomodatevi dove volete, ma vi dico subito che la vetrata è libera soltanto per i prossimi cinque minuti: alle undici arrivano i professori dell'Accademia e si prendono tutto. Per voi? La brioche al limone è appena uscita dal forno, e il cappuccino lo faccio con la schiuma che regge il cucchiaino.
+> 안녕하세요, 편한 곳에 앉으세요. 다만 유리창 자리는 앞으로 오 분만 비어 있다고 미리 말씀드릴게요. 열한 시에 아카데미 교수님들이 와서 다 차지하거든요. 뭐로 하시겠어요? 레몬 브리오슈가 방금 나왔고 카푸치노는 숟가락이 서 있는 거품으로 만들어요.
+CAMILLA: Due brioche al limone, un cappuccino per me, e per lui un caffè lungo senza zucchero con l'aria di chi sta facendo un sacrificio. Mi manda la signora Ornella, quella di Corte Brera, e dice che con questa frase si toglie una brioche dal conto.
+> 레몬 브리오슈 두 개, 저는 카푸치노, 이 사람은 설탕 없는 룽고를 희생이라도 하는 얼굴로 주세요. 코르테 브레라 오르넬라 부인이 보냈어요, 이 말을 하면 브리오슈 하나를 빼 준다고 하셨어요.
+LORENZA: Ornella mi vuole rovinare, ogni volta mi manda qualcuno con la stessa frase. Va bene, una la tolgo, e ne metto un'altra sul vassoio per il signore con l'aria sacrificata: gliela offre la casa, che non si deve soffrire a stomaco vuoto in Brera.
+> 오르넬라는 날 망하게 하려나 봐요, 매번 같은 말을 한 사람들을 보내요. 알았어요, 하나는 빼고 희생하는 얼굴의 이 신사분 쟁반엔 하나 더 올려 드릴게요, 가게에서 드려요. 브레라에서는 빈속으로 고생하면 안 되니까요.
+LUCA: La ringrazio, signora, e le giuro che la faccia sacrificata è soltanto il mio modo di essere felice. Il suo cortile è bellissimo: si vede la parete della Pinacoteca con la statua in mezzo, e i ragazzi dell'Accademia che passano con le cartelle sotto il braccio.
+> 감사합니다, 부인. 이 희생하는 얼굴은 제가 행복한 방식이라고 맹세해요. 안뜰이 정말 예뻐요. 가운데 조각상이 있는 피나코테카의 벽이 보이고 아카데미 학생들이 화판을 옆구리에 끼고 지나가네요.
+LORENZA: Sono tutti figli e nipoti di questo quartiere, o come minimo di una strada: via Brera, via Fiori Chiari, via Madonnina. Qui ci si conosce tutti, il libraio sa chi compra il pane e il pasticciere sa chi legge. Se avete bisogno di qualcosa, in Brera si trova sempre una persona che lo sa.
+> 모두 이 동네의 자식이고 손자거나 적어도 어느 거리의 사람들이에요. 브레라 거리, 피오리 키아리 거리, 마돈니나 거리. 여기선 서로 다 알아요. 서점 주인은 누가 빵을 사는지 알고 제과점 주인은 누가 책을 읽는지 알죠. 필요한 게 있으면 브레라에는 늘 그걸 아는 사람이 있어요.
+CAMILLA: Allora le chiedo una cosa da persona che ama i libri antichi: c'è ancora qualche libreria di quelle vere, con la polvere buona, qui intorno? Ne ricordavo una in via Fiori Chiari, ma sono passati anni e le insegne cambiano più in fretta dei libri.
+> 그럼 고서를 좋아하는 사람으로서 하나 여쭐게요. 이 근처에 좋은 먼지가 있는 진짜 서점이 아직 있나요? 피오리 키아리 거리에 하나 있었던 기억이 나는데 몇 해가 지났고 간판은 책보다 빨리 바뀌니까요.
+LORENZA: La Libreria Morandi, certo, in fondo alla via, sulla sinistra, con la vetrina che non cambia da trent'anni. Ettore Morandi è un signore gentile e un po' ironico, vedovo da qualche anno, e ha una ragazza in negozio, Clara, che conosce a memoria dove sta ogni cosa. Ma attenzione, apre alle undici e un quarto, e non prima.
+> 물론 Libreria Morandi죠, 거리 끝 왼쪽에 삼십 년 동안 바뀌지 않은 쇼윈도가 있어요. 에토레 모란디는 친절하고 약간 아이러니한 신사로 몇 해 전 홀아비가 되셨고 가게에 클라라라는 아가씨가 있는데 모든 물건이 어디 있는지 외우고 있어요. 하지만 조심하세요, 열한 시 십오 분에 열고 그 전엔 안 열어요.
+LUCA: Undici e un quarto, ci siamo: abbiamo il tempo di finire la brioche e di fare due passi senza correre. E questa è la prima regola dei librai antiquari, Camilla: mai arrivare prima che il negozio sia pronto a ricevere, perché chi entra con la porta ancora chiusa dice subito che ha fretta.
+> 열한 시 십오 분이면 맞아, 브리오슈를 끝내고 뛰지 않고 몇 걸음 걸을 시간이 있어. 이게 고서 서적상의 첫 번째 규칙이야, 카밀라. 가게가 손님을 받을 준비가 되기 전에 도착하지 말 것. 문이 아직 닫혔을 때 들어오는 사람은 곧바로 서두른다고 말하는 셈이니까.
+CAMILLA: E la seconda: non chiedere mai «che cosa avete di interessante?». Quella domanda vuol dire che non sai che cosa cerchi, e il libraio ti dà quello che vuole liberarsi. Si chiede invece: «avete qualcosa su questo preciso argomento?», e se non lo sai, dici che cerchi carta e legature.
+> 그리고 두 번째. «흥미로운 게 뭐가 있나요?»라고 절대 묻지 말 것. 그 질문은 무엇을 찾는지 모른다는 뜻이고 서적상은 처분하고 싶은 걸 주거든. 대신 «이 정확한 주제에 관한 게 있나요?»라고 물어. 모르면 종이와 제본을 찾는다고 말하고.
+LORENZA: Siete esperti, si sente! Io i libri li guardo da fuori e basta, ma ogni anno il Natale mi arriva uno scaffale in più nel retro, perché mia figlia compra più romanzi di quanti ne legga. Eccovi i cappuccini, e le brioche calde: mangiate, che il freddo di gennaio non perdona.
+> 전문가시군요, 느껴져요! 저는 책을 밖에서만 보지만 크리스마스마다 뒤쪽에 선반이 하나씩 늘어요, 딸이 읽는 것보다 소설을 더 많이 사거든요. 카푸치노 나왔어요, 브리오슈도 따뜻해요. 드세요, 일월의 추위는 봐주지 않으니까요.
+CAMILLA: Questa brioche è una cosa seria, Luca, la crema al limone ha la punta di acido giusta. Dopo mi spieghi com'è che in tutta la mia vita ho sempre trovato il limone migliore dove non ero venuta a cercarlo.
+> 이 브리오슈 진지하다, 루카. 레몬 크림에 딱 맞는 새콤함이 있어. 나중에 설명해 줘, 내 평생 최고의 레몬은 왜 늘 찾으러 오지 않은 곳에서 나왔는지.
+LUCA: Perché le cose migliori si trovano quando uno non le cerca con ansia. Vale anche per i libri: chi corre in libreria compra il volume sbagliato, e chi cammina piano compra quello che resta nella memoria. Finiamo il caffè, e poi via Fiori Chiari, a passo da persone senza fretta.
+> 가장 좋은 건 불안하게 찾지 않을 때 발견되니까. 책도 마찬가지야. 서점으로 달려가는 사람은 잘못된 책을 사고 천천히 걷는 사람은 기억에 남는 책을 사. 커피를 마저 마시고 피오리 키아리 거리로, 서두르지 않는 사람의 걸음으로 가자.
+
+# SCENE 4 — VIA FIORI CHIARI, LEGGERE UNA VETRINA
+CAMILLA: Eccola, via Fiori Chiari: i sampietrini umidi, il portone con il cortile dietro, la bottega di cornici e quella del liutaio. Ricordi la lezione? Prima di entrare, la vetrina ti dice già metà di quello che il libraio vuole che tu sappia di lui. Leggiamola insieme, come una pagina.
+> 여기가 피오리 키아리 거리야. 축축한 자갈, 안뜰이 있는 대문, 액자 가게와 현악기 장인의 공방. 수업 기억나지? 들어가기 전에 쇼윈도가 서적상이 자기에 대해 알리고 싶은 것의 절반을 이미 말해 줘. 한 페이지처럼 같이 읽어 보자.
+LUCA: Vedo cinque libri in vetrina, e tutti hanno la copertina in pelle o in tela scura, nessun tascabile e nessuna novità. Sono volumi di storia locale, un atlante, un manuale di prospettiva e un erbario con la cartella aperta: questo libraio sa che chi passa in Brera cerca radici, non titoli del momento.
+> 쇼윈도에 책이 다섯 권인데 모두 가죽이나 어두운 천 표지고 문고본도 신간도 없어. 지역사, 지도첩, 원근법 교본, 그리고 폴더가 펼쳐진 식물도감이야. 이 서적상은 브레라를 지나는 사람이 유행하는 제목이 아니라 뿌리를 찾는다는 걸 알아.
+CAMILLA: Bene, e adesso guarda i cartellini: sono scritti a mano con la stilografica, non stampati, e la parola «prezzo» non compare mai. C'è soltanto «cfr. catalogo», che vuol dire che il prezzo vero sta nel catalogo che ti danno dentro. E vedi quel timbro piccolo sul vetro in basso? È l'associazione dei librai antiquari: una libreria con quel timbro rispetta le regole del mestiere.
+> 좋아, 이제 가격표를 봐. 인쇄가 아니라 만년필 손글씨고 «가격»이라는 말은 한 번도 안 나와. «카탈로그 참조»뿐이라 진짜 가격은 안에서 주는 카탈로그에 있다는 뜻이야. 그리고 아래쪽 유리의 작은 도장 보여? 고서 서적상 협회야. 그 도장이 있는 서점은 업계의 규칙을 지켜.
+LUCA: Quindi qui non si tira sul prezzo come al mercato. Si chiede, al massimo, lo sconto di categoria: dieci per cento tra professionisti, e va chiesto una volta sola, sorridendo, quando il libraio ha già deciso che gli piaci. Prima dello sconto, il rispetto.
+> 그러니까 여기선 시장처럼 값을 깎지 않아. 많아야 업계 할인을 요청하는 정도, 전문가끼리 십 퍼센트고 서적상이 이미 우리를 마음에 들어 했을 때 웃으면서 한 번만 묻는 거야. 할인에 앞서 존중.
+CAMILLA: Esatto, e adesso il vocabolario del catalogo, che dobbiamo usare senza esitare. «Esemplare in buono stato» vuol dire che ha difetti ma non gravi. «Legatura coeva» vuol dire che la copertina è dell'epoca del libro. «Fioriture» sono le macchie ruggine sulla carta, e «brunitura» è l'ingiallimento. Ripetili, e usali come se li dicessi da sempre.
+> 맞아, 이제 카탈로그 어휘야, 망설임 없이 써야 해. «양호한 상태의 개체»는 결함은 있지만 심하지 않다는 뜻이야. «당대 제본»은 표지가 책이 만들어진 시대의 것이라는 뜻이고. «폭스잉»은 종이에 생기는 녹빛 얼룩이고 «갈변»은 누렇게 변하는 것. 따라 해 보고 오래전부터 말해 온 듯이 써.
+LUCA: Esemplare in buono stato, legatura coeva, fioriture sparse, brunitura leggera ai margini. Poi c'è la parola che rovina o salva un acquisto: «provenienza». Chi ha posseduto il libro prima di te, e come si può dimostrarlo, con un ex libris, con un timbro, con una dedica a penna. Per un libraio la storia di un libro vale quanto il libro.
+> 양호한 상태의 개체, 당대 제본, 군데군데 폭스잉, 가장자리의 가벼운 갈변. 그리고 구매를 망치거나 살리는 단어 «출처»가 있어. 이 책을 전에 누가 소유했고 어떻게 증명하는가, 장서표나 도장이나 펜으로 쓴 헌사로. 서적상에게 책의 이야기는 책만큼의 가치가 있어.
+CAMILLA: E aggiungo la regola più importante: non si chiede mai a un libraio da chi ha comprato un certo volume. Può dirtelo lui, di sua volontà, ma se lo chiedi tu sembri uno che vuole saltare l'intermediario, e per un libraio è come sentirsi dire che non serve a niente.
+> 가장 중요한 규칙을 덧붙일게. 서적상에게 어떤 책을 누구에게서 샀는지는 절대 묻지 않아. 본인이 스스로 말해 줄 수는 있지만 네가 묻으면 중개인을 건너뛰려는 사람처럼 보이고 서적상에게는 쓸모없다는 말을 듣는 것과 같아.
+LUCA: Lo scrivo nella testa: la provenienza si lascia raccontare, non si estorce. È la stessa regola della nostra parte del mestiere, solo con la carta al posto dei testimoni. Guarda però che il cartellino a sinistra è diverso dagli altri: non c'è nessun «cfr. catalogo», c'è soltanto un piccolo cerchio disegnato a matita.
+> 머릿속에 적어 둘게. 출처는 이야기되도록 두는 것이고 억지로 캐내는 게 아니야. 우리 쪽 일의 규칙과 같고 증인 대신 종이가 있을 뿐이지. 그런데 왼쪽 가격표는 다른 것들과 달라. «카탈로그 참조»가 없고 연필로 그린 작은 동그라미뿐이야.
+CAMILLA: Il cerchio a matita è un codice dei librai: vuol dire «esemplare prenotato», già promesso a un cliente. Un libraio onesto lo lascia in vetrina per dire ai passanti che qualcuno ha già scelto. Non è un mistero, è cortesia, e ti insegna che qui la vetrina parla piano e senza bugie.
+> 연필 동그라미는 서적상들의 부호야. «예약된 개체», 이미 손님과 약속된 책이라는 뜻이야. 정직한 서적상은 누군가 이미 골랐다고 지나가는 사람에게 알리려고 진열해 둬. 비밀이 아니라 예의이고 여기 쇼윈도가 조용히 거짓 없이 말한다는 걸 알려 줘.
+LUCA: Prima di entrare ripassiamo il galateo, che a me serve più che a te. Si saluta per primi, si dice il proprio nome e il proprio mestiere in una frase, si chiede il permesso prima di toccare qualsiasi cosa, e non si fotografa nulla senza domandare. Un libraio vero non ti caccia per un errore, ma lo ricorda per sempre.
+> 들어가기 전에 예절을 복습하자, 너보다 내게 더 필요해. 먼저 인사하고 이름과 직업을 한 문장으로 말하고 무엇이든 만지기 전에 허락을 구하고 묻지 않고는 아무것도 촬영하지 않아. 진짜 서적상은 실수 하나로 쫓아내지 않지만 영원히 기억해.
+CAMILLA: E non dimentichiamo il paragrafo che ci ha dato Graziani: nessuna fotografia agli scaffali, nessun appunto sul quaderno davanti ai librai, e nessuna domanda su chi ha venduto o comprato che cosa. Le note le scriviamo stasera in hotel, a memoria, e con le due iniziali di ogni persona, mai il nome intero.
+> 그라치아니가 준 항목도 잊지 말자. 서가 촬영 금지, 서적상 앞에서 공책에 메모 금지, 누가 무엇을 팔고 샀는지에 대한 질문 금지. 메모는 오늘 저녁 호텔에서 기억에 의지해 사람마다 두 이니셜로만 쓰고 전체 이름은 쓰지 않아.
+LUCA: Mi piace questo posto già dalla vetrina, e non è un buon segno: quando mi piace una vetrina, di solito dentro c'è una sorpresa. Ricorda il segnale. Due tocchi sul gomito se c'è qualcosa, e il resto è mestiere. Sono le undici e quattordici, entriamo adesso.
+> 이 장소가 쇼윈도부터 마음에 들어, 그건 좋은 신호가 아니야. 쇼윈도가 마음에 들면 보통 안에 놀랄 일이 있거든. 신호를 기억해. 뭔가 있으면 팔꿈치 두 번, 나머지는 직업이야. 열한 시 십사 분이야, 이제 들어가자.
+
+# SCENE 5 — LIBRERIA MORANDI
+CLARA: Buongiorno! Entrate pure, la porta è un po' dura, bisogna spingerla con la spalla. Se volete lasciare le borse qui accanto alla scrivania, nessun problema: abbiamo il riscaldamento a stufa, e il freddo di fuori non fa bene ai libri né alle persone.
+> 안녕하세요! 들어오세요, 문이 좀 뻑뻑해서 어깨로 밀어야 해요. 가방은 여기 책상 옆에 두셔도 돼요. 난로로 난방하는데 바깥 추위는 책에도 사람에게도 좋지 않거든요.
+LUCA: Buongiorno, grazie. Prima di tutto ci dica se possiamo guardare i volumi sugli scaffali bassi e se, per quelli sopra, è meglio chiedere a voi. Siamo restauratori, abituati a pensare che la carta si spezza più in fretta di quanto si creda, e preferiamo non fare danni.
+> 안녕하세요, 감사합니다. 우선 낮은 선반의 책들은 봐도 되는지, 위쪽 책들은 여러분께 부탁드리는 게 나은지 알려 주세요. 저희는 복원가라 종이가 생각보다 빨리 부서진다는 걸 알고 있어서 피해를 주고 싶지 않아요.
+CLARA: Siete restauratori? Allora il signor Morandi vi vuole conoscere subito, perché lui dice che i restauratori sono le uniche persone che entrano in una libreria con le mani in tasca. I volumi bassi li guardi quanto vuole, con le mani libere, per quelli alti li prendo io, e per qualsiasi cosa sotto vetro chieda al signor Ettore. Eccolo, arriva.
+> 복원가세요? 그럼 모란디 씨가 바로 만나고 싶어 하실 거예요. 복원가는 서점에 손을 주머니에 넣고 들어오는 유일한 사람들이라고 하시거든요. 낮은 책들은 마음껏 보세요, 위쪽은 제가 꺼내 드릴게요. 유리 안의 것은 에토레 씨께 여쭤보세요. 오시네요.
+ETTORE: Buongiorno, buongiorno. Lasciate che mi presenti, anche se Clara ha già detto metà del mio nome: Ettore Morandi, libraio da quarantaquattro anni, e da due anni anche un po' libraio per ostinazione, perché a settantadue si potrebbe smettere, ma i libri non mi danno il permesso. Con chi ho il piacere di parlare?
+> 안녕하세요, 안녕하세요. 소개를 드리죠, 클라라가 이미 제 이름의 절반을 말했지만. 에토레 모란디, 사십사 년째 서적상이고 이 년 전부터는 고집으로도 서적상입니다. 일흔둘이면 그만둘 수 있지만 책들이 허락을 안 해 줘서요. 누구와 이야기하는 기쁨을 누리고 있습니까?
+LUCA: Luca Ferrante, restauratore di libri e carte, con una piccola bottega a Roma. Questa è Camilla De Angelis, la mia perita di carta, di cui mi fido più di me stesso quando c'è da leggere una filigrana. Lavoriamo per una collezionista umbra che sta riordinando la biblioteca di famiglia, e cerchiamo materiali buoni: carta vergata, qualche carta marmorizzata, e se capita un manuale del legatore.
+> 루카 페란테, 책과 종이 복원가이고 로마에 작은 공방이 있습니다. 이쪽은 카밀라 데 안젤리스, 제 종이 감정사이고 워터마크를 읽을 때는 저 자신보다 믿습니다. 가문 서재를 정리하는 움브리아 수집가를 위해 일하며 좋은 재료를 찾아요. 줄무늬 종이, 마블링 종이 몇 장, 그리고 우연히 있다면 제본 매뉴얼도요.
+ETTORE: Una perita di carta, che bella professione, e una rarità: di solito i periti parlano di quadri e di firme, e della carta non parla nessuno. Bene, signori, vediamo che cosa posso fare. La carta vergata la tengo nel cassettone laggiù, il marmorizzato ce l'ho in cartelle da cinquant'anni, e il manuale ottocentesco, ora che ci penso, credo di averlo.
+> 종이 감정사라니, 멋진 직업이고 드문 일이에요. 보통 감정사는 그림과 서명을 이야기하고 종이는 아무도 말하지 않거든요. 자, 제가 뭘 해 드릴 수 있나 봅시다. 줄무늬 종이는 저기 서랍장에 있고 마블링은 오십 년 전부터 폴더에 있고 19세기 매뉴얼은 생각해 보니 있을 것 같아요.
+CAMILLA: Ci fa molto piacere, signor Morandi, e prima ancora di vedere i fogli le chiedo il permesso di una cosa: possiamo controllare le carte controluce, vicino alla finestra? Se ha un banco di luce, ancora meglio, ma per una prima occhiata basta la vetrata, e non toccheremo i bordi con le dita.
+> 정말 기쁩니다, 모란디 씨. 종이를 보기도 전에 허락을 구할 게 있어요. 창가에서 빛에 비춰 종이를 확인해도 될까요? 라이트 박스가 있으면 더 좋지만 첫 확인엔 유리창이면 충분하고 가장자리를 손가락으로 만지지 않을게요.
+ETTORE: Ecco una persona che sa chiedere. Certo che può, la finestra è stata fatta per questo, e ho anche i guanti di cotone nel cassetto, nel caso Lei non voglia usare le mani nude. Clara, porta alla signora la cartella grigia, quella con il nastro rosso, che è la nostra carta migliore e anche la più costosa, ma non glielo dica.
+> 질문할 줄 아는 분이네요. 물론 됩니다, 창문은 그러라고 만든 거니까요. 맨손을 쓰기 싫으시면 서랍에 면장갑도 있고요. 클라라, 부인께 붉은 리본이 달린 회색 폴더를 가져다 드려. 우리 최고의 종이이자 가장 비싼 종이지만 말씀드리진 말고요.
+CLARA: Il signor Ettore dice sempre così e poi glielo dice lui stesso dopo due minuti. Ecco la cartella, signora, sono sei fogli vergati con la filigrana a stella, di fine Settecento, e quest'altro foglio è di cartiera lombarda, con le catenelle molto regolari.
+> 에토레 씨는 늘 그렇게 말하고 이 분 뒤에 본인이 직접 말해 버리세요. 폴더 여기 있어요, 부인. 별 워터마크가 있는 줄무늬 종이 여섯 장이고 18세기 말 것이에요. 이쪽 다른 한 장은 롬바르디아 제지소 것이라 체인 라인이 아주 규칙적이에요.
+CAMILLA: Stella, sì, e le vergelle sono fitte, buona fattura. Il foglio lombardo ha una leggera brunitura sul bordo destro, ma nessuna fioritura grave, e non vedo tracce di colla animale. Signor Morandi, mi dice un prezzo di catalogo per i sei fogli, e per lo sconto di categoria, se la prassi lo permette, ne parliamo dopo?
+> 별 무늬 맞네요, 줄무늬가 촘촘하고 제작이 좋아요. 롬바르디아 종이는 오른쪽 가장자리에 가벼운 갈변이 있지만 심한 폭스잉은 없고 동물성 풀 흔적도 안 보여요. 모란디 씨, 여섯 장의 카탈로그 가격을 말씀해 주시겠어요? 업계 할인은 관행이 허락한다면 나중에 이야기해도 될까요?
+ETTORE: Ah, il «dopo» è una parola da libraio, e lo apprezzo. Centottanta euro per i sei fogli, ed è un prezzo giusto, glielo dico con serenità. Sul resto, tra colleghi, vedremo quando avremo scelto anche il resto della carta. Intanto mi dica, signor Ferrante, a chi avete in mente di mandare la fattura: alla cliente, o a Lei?
+> 아, «나중에»는 서적상의 말이고 높이 삽니다. 여섯 장에 백팔십 유로, 공정한 가격이고 편안하게 말씀드립니다. 나머지는 동료끼리 다른 종이까지 고르고 나서 봅시다. 그동안 말씀해 보세요, 페란테 씨. 청구서는 누구에게 보낼 생각이십니까, 의뢰인에게요, 아니면 선생님께요?
+LUCA: A me, e poi la giro alla cliente con la mia parcella. È la prassi della bottega: io rispondo di quello che compro, e la cliente risponde del lavoro che le consegno. Preferisco avere un solo nome sulla fattura, quello di chi può essere chiamato se qualcosa non va.
+> 제게요, 그리고 제 수수료와 함께 의뢰인에게 넘겨요. 공방의 관행이에요. 저는 제가 사는 것에 책임지고 의뢰인은 제가 넘기는 작업에 책임져요. 청구서에는 문제가 생겼을 때 불릴 수 있는 사람의 이름 하나만 있는 걸 선호해요.
+ETTORE: Una risposta da persona seria, e le dico perché mi piace: quando uno mi dice «un solo nome», vuol dire che ha già avuto qualcuno che ha lasciato il suo nome in giro per sbaglio. Non me lo spieghi, è un'osservazione da vecchio libraio. Clara, prepara il tè, che i signori sono venuti da Roma e sul tè non si risparmia.
+> 진지한 사람의 대답이고 마음에 드는 이유를 말씀드리죠. «이름 하나만»이라고 하는 사람은 이미 이름을 실수로 흘린 누군가를 겪었다는 뜻이에요. 설명하지 마세요, 늙은 서적상의 관찰일 뿐입니다. 클라라, 차를 준비해. 손님들이 로마에서 오셨고 차는 아끼는 게 아니야.
+
+ETTORE: Ora Le faccio vedere il manuale, signor Ferrante, e mi dica se l'edizione Le sembra quella giusta. Si intitola «Il legatore pratico», terza edizione, con le tavole fuori testo, la legatura originale in mezza tela e un ex libris a stampa sul risguardo. L'esemplare è in buono stato, con fioriture sparse nelle prime pagine.
+> 이제 매뉴얼을 보여 드리죠, 페란테 씨, 적당한 판본인지 말씀해 주세요. 제목은 «실용 제본가», 삼판이고 본문 밖 도판이 있고 원 제본은 반 천 제본이며 면지에 인쇄된 장서표가 있습니다. 상태 양호한 개체이고 앞쪽 페이지에 군데군데 폭스잉이 있어요.
+LUCA: Posso? Lo apro con calma sul banco, tenendo il piatto con la mano sinistra. Le tavole sono pulite e le cuciture reggono, ma vedo che l'ex libris è stato raschiato in un angolo. Mi può dire qualcosa sulla provenienza, se lo ritiene opportuno? Ci serve per la scheda che consegneremo alla cliente.
+> 해도 될까요? 탁자 위에서 천천히 열겠습니다, 왼손으로 표지를 받치고요. 도판은 깨끗하고 실 박음은 버티지만 장서표 한 귀퉁이가 긁혀 있네요. 적절하다고 생각하시면 출처에 대해 알려 주시겠어요? 의뢰인에게 줄 카드에 필요해서요.
+ETTORE: La domanda è giusta e anche educata, e le rispondo volentieri. L'ho comprato da un'eredità di uno studio d'ingegneria di Monza, insieme ad altri sessanta volumi, nel 2009. Il nome sull'ex libris l'ha raschiato un erede, per vendere senza storie, e io l'ho segnato nella mia scheda con la parola «proprietario anonimo».
+> 질문이 옳고 예의도 바르니 기꺼이 대답하죠. 2009년에 몬차의 한 엔지니어링 사무소의 유산에서 다른 육십 권과 함께 샀습니다. 장서표의 이름은 한 상속인이 이야기 없이 팔려고 긁어냈고 저는 제 카드에 «익명의 소유자»라고 적어 두었어요.
+CAMILLA: «Proprietario anonimo» è una formula onesta, e a una collezionista piacerà di più di un nome inventato. Noi nella scheda scriveremo: «provenienza: eredità di studio tecnico, Monza, acquisto 2009, ex libris asportato». Le sembra corretto, signor Morandi?
+> «익명의 소유자»는 정직한 표현이고 의뢰인은 지어낸 이름보다 좋아할 거예요. 저희는 카드에 이렇게 쓸게요. «출처: 기술 사무소 유산, 몬차, 2009년 구입, 장서표 제거». 맞나요, 모란디 씨?
+ETTORE: Corretto, e Le dirò di più: per tutta la mia carriera la regola è questa, il libro porta con sé la sua storia, e il libraio non la inventa mai. Quando manca un pezzo, si scrive «non noto», e così nessuno viene ingannato, né tra cent'anni, né tra cinque minuti.
+> 맞습니다. 더 말씀드리죠. 제 평생의 규칙은 이렇습니다. 책은 자기 이야기를 가지고 있고 서적상은 그것을 지어내지 않아요. 한 조각이 없으면 «미상»이라고 쓰고 그러면 백 년 뒤에도 오 분 뒤에도 아무도 속지 않습니다.
+LUCA: È una regola che vorrei vedere in tutti i mestieri, signor Morandi. Prendo il manuale e le sei carte vergate, il marmorizzato rosso e due fogli di quello azzurro. Per lo sconto di categoria, se lei lo permette, ne parlo una volta sola: sarebbe possibile il dieci per cento sul totale?
+> 모든 직업에서 보고 싶은 규칙입니다, 모란디 씨. 매뉴얼과 줄무늬 종이 여섯 장, 붉은 마블링 종이, 푸른 마블링 두 장을 가져가겠습니다. 업계 할인은 허락하신다면 한 번만 여쭐게요. 합계에 십 퍼센트가 가능할까요?
+ETTORE: Dieci per cento, e le arrotondo la cifra per fare più in fretta, perché un collega che chiede una volta sola merita il sorriso e non la calcolatrice. Clara, segna: «Ferrante, Roma, restauratore, sconto di categoria». E ricordati di scrivere il nome giusto, che ultimamente lo storpi.
+> 십 퍼센트이고 빨리 하려고 금액을 반올림해 드리죠, 한 번만 묻는 동료는 계산기가 아니라 미소를 받을 자격이 있으니까요. 클라라, 적어. «페란테, 로마, 복원가, 업계 할인». 그리고 이름은 제대로 써, 요즘 자꾸 틀리니까.
+
+# SCENE 6 — LO SCAFFALE DEL FONDO
+CLARA: Se volete aspettare il tè, nel frattempo potete vedere il fondo della libreria: lì il signor Ettore tiene le cose che non mette in vetrina. Ci sono i manuali di bottega, qualche album di disegni, e un po' di registri e libri contabili che la gente porta e non sa dove mettere. Vi accompagno, ma attenzione al gradino.
+> 차를 기다리시는 동안 서점 안쪽을 보셔도 돼요. 에토레 씨가 진열하지 않는 것들을 두는 곳이에요. 공방 매뉴얼, 소묘 앨범 몇 권, 사람들이 가져오지만 어디 둘지 모르는 장부들이 약간 있어요. 안내해 드릴게요, 계단 한 칸 조심하세요.
+LUCA: Grazie, Clara. Mi permette una domanda sul mestiere? Quanto lavoro c'è per un restauratore come me nei registri e nei libri contabili? Non li compro quasi mai per la cliente, ma da Roma mi capita spesso di essere chiamato a salvare i registri di un notaio o di una parrocchia, con la costola che si stacca.
+> 고마워요, 클라라. 직업에 관해 하나 물어도 될까요? 저 같은 복원가가 장부나 회계 책에서 할 일이 얼마나 되나요? 의뢰인을 위해 거의 사지는 않지만 로마에서는 공증인이나 성당의 장부를 살려 달라고 불리는 일이 자주 있어요, 책등이 떨어져서요.
+CLARA: Ne arrivano pochi, a dire la verità, ma sono belli da vedere: la tela verde scuro, il dorso con la targhetta di carta, le pagine rigate a mano. Qui, sul terzo ripiano, ne abbiamo tre o quattro dell'Ottocento, di una cartoleria che ha chiuso. Quell'altro, in fondo, quello con la fascetta grigia, non so da dove sia arrivato, ma non è in vendita.
+> 솔직히 많이 오진 않지만 보기 좋아요. 짙은 초록 천, 종이 라벨이 붙은 책등, 손으로 줄을 그은 페이지. 여기 셋째 칸에 문을 닫은 문구점의 19세기 것이 서너 권 있어요. 맨 끝의 회색 띠지가 있는 저건 어디서 왔는지 모르지만 판매용은 아니에요.
+CAMILLA: Il terzo ripiano ha un odore di cantina asciutta, e questo mi piace, vuol dire che i volumi sono rimasti in ambiente stabile. Posso guardare soltanto il dorso, da qui, senza toccare? Mi interessa il tipo di tela, perché la cliente ha un registro simile con la tela che si sfarina.
+> 셋째 칸에서 마른 지하실 냄새가 나는데 좋은 신호예요, 책들이 안정된 환경에 있었다는 뜻이니까요. 만지지 않고 여기서 책등만 봐도 될까요? 천 종류가 궁금해요, 의뢰인에게 비슷한 장부가 있는데 천이 부스러지거든요.
+CLARA: Naturalmente, guardi pure il dorso e le cuciture dal fondo. La fascetta grigia c'è da sempre, dice che è un volume «in custodia». Io gli passo la polvere ogni settimana con il pennello, ma il signor Ettore non vuole che nessuno lo apra. Ha un cartellino piccolo sul dorso, con il numero due in matita.
+> 물론이죠, 뒤쪽에서 책등과 실 박음을 보세요. 회색 띠지는 예전부터 있었고 «보관 중»인 책이라고 해요. 저는 매주 붓으로 먼지를 털지만 에토레 씨는 아무도 열지 못하게 하세요. 책등에 연필로 «2»가 적힌 작은 라벨이 있어요.
+CAMILLA: Capisco, e rispetto la regola: un volume in custodia non si discute. Ma la tela è interessante, è un cotone con una grana a spina di pesce molto fitta, e la targhetta del dorso è fatta a mano, con l'inchiostro che sembra azzurro, e c'è uno schizzo minuscolo sotto il numero, quasi una lanterna. È una sua piccola firma di bottega, forse?
+> 이해하고 규칙을 존중해요. 보관 중인 책은 논의하지 않죠. 그런데 천이 흥미로워요. 아주 촘촘한 헤링본 결의 면직이고 책등 라벨은 손으로 만들었는데 잉크가 푸르스름해 보여요. 숫자 아래에 거의 등불 같은 작은 스케치가 있어요. 혹시 공방의 작은 서명인가요?
+CLARA: Non lo so, signora, non è un segno nostro: noi mettiamo l'etichetta con la sigla ML, Morandi Libri. Quello l'ha messo chi ce l'ha lasciato. Ma non chieda a me, che sono qui da tre anni e mi hanno sempre detto di non farmi domande su quel volume. Il signor Ettore lo spiega meglio, e quando vuole.
+> 모르겠어요, 부인. 저희 표시가 아니에요. 저희는 ML, 모란디 서적이라는 약호의 라벨을 붙여요. 저건 맡기신 분이 붙인 거예요. 하지만 저한테 묻지 마세요, 저는 삼 년째 일하는데 그 책에 대해선 질문하지 말라는 말만 들었어요. 에토레 씨가 더 잘 설명하세요, 원하실 때요.
+LUCA: Non ci permettiamo di domandare nulla, Clara, soprattutto su un volume che non è in vendita. Camilla, ti ricordi quel registro della parrocchia di Spello con la tela a spina di pesce? Era lo stesso tipo di cotone, e ci è voluta una settimana per rimettere insieme la costola. Parliamo della costola, che è un problema nostro.
+> 우리는 아무것도 묻지 않아요, 클라라. 특히 판매용이 아닌 책에 대해서는요. 카밀라, 스펠로 성당 장부 기억해? 헤링본 천이었잖아. 같은 종류의 면이었고 책등을 다시 맞추는 데 일주일 걸렸지. 책등 이야기를 하자, 그건 우리 문제니까.
+CAMILLA: Me lo ricordo benissimo, e ricordo anche che avevamo usato una colla di amido invece di quella animale, perché la tela non reggeva l'umidità. Poi, tra una cosa e l'altra, ci è arrivato il tè e un grande vassoio di biscotti. Torniamo di là, Luca, che il signor Morandi ci ha preparato un tavolo.
+> 아주 잘 기억해, 천이 습기를 못 버텨서 동물성 풀 대신 전분 풀을 썼던 것도. 그러다 보니 차와 쿠키가 담긴 큰 쟁반이 왔네. 저쪽으로 돌아가자, 루카, 모란디 씨가 탁자를 마련해 두셨어.
+ETTORE: Ah, eccovi, e il tè è fumante, che a Brera è già una conquista in gennaio. Clara mi dice che la signora ha un occhio da vera perita, ha letto il dorso del mio volume tranquillo senza averlo toccato. Una persona che guarda e non tocca è la ragione per cui una libreria antiquaria non è ancora fallita.
+> 아, 오셨네요, 차는 김이 나고 일월의 브레라에서는 그것만으로도 성과예요. 클라라가 말하길 부인이 진짜 감정사의 눈을 가졌고 제 조용한 책을 만지지 않고 책등을 읽었다고요. 보고 만지지 않는 사람은 고서점이 아직 망하지 않은 이유입니다.
+CAMILLA: Chiedo scusa se ho guardato un volume che non era per noi: è un'abitudine professionale, e mi è bastato un secondo per capire che era in custodia. Non le chiedo niente, signor Morandi. Le dico solo che la tela è molto bella e che chi l'ha scelta aveva buon gusto.
+> 저희용이 아닌 책을 봐서 죄송해요. 직업적 습관이고 보관 중이라는 걸 아는 데 일 초면 충분했어요. 아무것도 묻지 않을게요, 모란디 씨. 천이 아주 아름답고 그걸 고른 사람이 취향이 좋았다는 것만 말씀드려요.
+ETTORE: Lei è gentile, e non c'è niente di male: si può guardare ciò che sta in vista. Ma sul mio volume ho una sola regola, quella di non parlarne finché la persona che me l'ha lasciato non mi autorizza. È una promessa antica e un po' sciocca, come tutte le promesse fatte a un vecchio amico.
+> 친절하시네요, 나쁠 건 없어요. 눈에 보이는 건 봐도 됩니다. 하지만 제 그 책에 관해서는 규칙이 하나뿐입니다. 맡긴 사람이 허락할 때까지는 이야기하지 않는다는 것. 오래되고 약간 어리석은 약속이에요, 오랜 친구에게 한 약속이 다 그렇듯이.
+LUCA: Una promessa non è mai sciocca, signor Morandi, soprattutto quando si mantiene da tanto tempo. Mi permetta di tornare ai miei fogli: ho visto la carta marmorizzata nella cartella verde, e le chiedo se la «Olandese a pettine» è disponibile in due colori, perché la cliente ha le sguardie rosse e le vorrebbe a tono.
+> 약속은 결코 어리석지 않습니다, 모란디 씨. 오래 지켜 왔다면 더욱요. 제 종이 이야기로 돌아가겠습니다. 초록 폴더에서 마블링 종이를 봤는데 «빗살 네덜란드식» 무늬가 두 가지 색으로 있나요? 의뢰인의 면지가 붉은색이라 어울리게 하고 싶어 해서요.
+ETTORE: Rosso e azzurro, sì, ho entrambi. Vi faccio vedere il rosso con calma: è del 1840 circa, da un laboratorio di Offenbach che non esiste più. Guardate come sono nitidi i pettini, fatti con una mano ferma, e senza fretta, che la carta non ama gli uomini frettolosi.
+> 붉은색과 푸른색, 둘 다 있어요. 붉은색을 천천히 보여 드리죠. 1840년경 지금은 없는 오펜바흐 공방 것입니다. 빗살이 얼마나 선명한지 보세요, 흔들리지 않는 손으로 서두르지 않고 만든 거예요. 종이는 서두르는 남자를 좋아하지 않거든요.
+
+# SCENE 7 — PRANZO IN VIA MADONNINA E UNA TELEFONATA DA TODI [일상]
+LUCA: Dopo tre ore di carta e di tè, il mio stomaco chiede una zuppa e una cosa calda. In via Madonnina c'è una trattoria con il pavimento a scacchi: si mangia in sala piccola, con i tavoli vicini alla finestra, e il cameriere porta i piatti con un'aria da maggiordomo inglese. Ci vado ogni volta che passo di qui.
+> 세 시간의 종이와 차를 보내고 나니 내 위장은 수프와 따뜻한 걸 요구해. 마돈니나 거리에 바닥이 체크무늬인 트라토리아가 있어. 창가 가까운 테이블이 있는 작은 홀에서 먹고 웨이터가 영국 집사 같은 얼굴로 접시를 가져와. 여기 올 때마다 가.
+CAMILLA: Ordino la minestra di verza con le costine e un bicchiere di rosso, e tu prendi la cotoletta, perché oggi non hai la faccia di chi sa decidere. Parliamo di una cosa che non è il lavoro, mentre aspettiamo: com'è stato svegliarsi con le tende nuove di Ornella nel salottino?
+> 나는 양배추 수프와 갈비, 레드 와인 한 잔을 주문할게. 너는 커틀릿을 시켜, 오늘은 결정할 줄 아는 사람의 얼굴이 아니니까. 기다리는 동안 일이 아닌 이야기를 하자. 오르넬라의 새 커튼이 달린 응접실에서 깨는 건 어땠어?
+LUCA: Stasera ti rispondo con calma, perché adesso il telefono vibra e il numero è inconfondibile: «Mamma». Rispondo con il vivavoce basso, perché se ti lascio da sola con una telefonata di Teresa Benedetti rischi di diventare maggiorenne in un'altra famiglia. Pronto, mamma?
+> 저녁에 천천히 대답할게, 지금 전화가 울리는데 번호가 틀림없는 «엄마»야. 작은 스피커로 받을게, 테레사 베네데티의 전화에 너를 혼자 두면 다른 가족의 성인이 될 위험이 있으니까. 여보세요, 엄마?
+TERESA: Luca, finalmente! Sei a Milano, me l'ha detto tuo padre, che l'ha saputo da Marta, che l'ha saputo da te, e io l'ultima come sempre. Hai mangiato la colazione? Cosa hai mangiato? E hai freddo? A Milano a gennaio si muore di freddo, non scherzare con la sciarpa.
+> 루카, 드디어! 밀라노에 있다며, 아빠가 말했는데 아빠는 마르타에게서 들었고 마르타는 너한테서 들었고 나는 늘 그렇듯 마지막이야. 아침은 먹었니? 뭘 먹었어? 춥지 않니? 일월 밀라노는 추워서 죽는다, 목도리 갖고 장난치지 마.
+LUCA: Ho mangiato una brioche al limone con il cappuccino, e adesso aspetto una cotoletta, mamma. La sciarpa ce l'ho, quella blu che mi hai fatto a Natale, e ti assicuro che nel cortile della Pinacoteca ha avuto un grande successo. Camilla, che è qui accanto, ti saluta.
+> 레몬 브리오슈와 카푸치노를 먹었고 지금은 커틀릿을 기다려, 엄마. 목도리는 있어, 크리스마스에 엄마가 떠 준 파란 거. 피나코테카 안뜰에서 큰 성공을 거뒀다고 장담해. 옆에 있는 카밀라가 인사드려.
+CAMILLA: Buongiorno, signora Teresa! Luca ha detto la verità, la sciarpa blu è stata notata anche dalla signora del caffè. Stiamo bene, mangiamo, e tra un po' andiamo a vedere se troviamo un vecchio manuale di legatura per una cliente. Tutto molto tranquillo, come lei desidera.
+> 안녕하세요, 테레사 부인! 루카가 사실을 말했어요, 카페 부인도 파란 목도리를 눈여겨봤어요. 우리는 잘 지내고 먹고 있고 조금 뒤에 의뢰인을 위해 오래된 제본 매뉴얼을 찾으러 가요. 부인이 바라시는 대로 아주 평온해요.
+TERESA: Camilla cara, tu sei l'unica che dice le cose come stanno. E lo so che il lavoro è tranquillo, quando lo dite voi: la vostra tranquillità è quella delle anatre, che sopra sono ferme e sotto remano come matte. Dammi un po' di buone notizie. Hai trovato una libreria bella? Tuo padre dice che a Brera ce n'era una con le scale di legno.
+> 사랑하는 카밀라, 사실을 그대로 말하는 건 너뿐이구나. 너희가 평온하다고 할 때 일이 평온하다는 건 알아, 너희의 평온은 오리의 평온이야, 위에선 가만히 있고 아래에선 미친 듯이 노를 젓지. 좋은 소식 좀 줘. 예쁜 서점을 찾았니? 아빠가 그러는데 브레라에 나무 계단이 있는 서점이 있었대.
+LUCA: Una libreria bella l'abbiamo trovata, mamma, con un libraio gentile che ha settantadue anni e fa il tè migliore di Milano. Papà ricorda bene, ha anche una scala di legno per i volumi in alto. Gli dico di andarci a Pasqua, se vuole, e di non dimenticare il cappello.
+> 예쁜 서점을 찾았어, 엄마. 일흔둘의 친절한 서적상이 밀라노에서 제일 맛있는 차를 내줘. 아빠가 잘 기억하시네, 위쪽 책을 위한 나무 사다리도 있어. 부활절에 가 보시라고 할게, 원하시면. 모자는 잊지 마시고.
+TERESA: Tuo padre il cappello lo dimentica da quarant'anni e io glielo ricordo da quarant'anni, sono due buone abitudini. Ma senti, c'è una cosa che voglio dirti con calma: stamattina ho incontrato Marta nel forno, e dice che sei strano, da dicembre. Non mi dire niente, non voglio sapere, ma mangia e dormi, che la salute sta tutta lì.
+> 네 아빠는 사십 년째 모자를 잊고 나는 사십 년째 일깨우니 둘 다 좋은 습관이지. 그런데 차분히 하고 싶은 말이 있어. 오늘 아침 제과점에서 마르타를 만났는데 십이월부터 네가 이상하다더라. 내게 아무것도 말하지 마, 알고 싶지 않아, 대신 먹고 자라, 건강은 거기에 다 있어.
+LUCA: Prometto, mamma, che dormo e mangio, e che stasera telefono a Marta per dirle di non preoccuparsi per niente. Ti ripeto la parola che le ho detto a dicembre: «lenta». Una giornata lenta, con carta vecchia e tè caldo. Non c'è altro da temere.
+> 약속할게, 엄마, 자고 먹을게. 그리고 오늘 저녁에 마르타에게 전화해서 아무 걱정도 말라고 할게. 십이월에 마르타에게 한 말을 되풀이할게, «느린». 오래된 종이와 따뜻한 차의 느린 하루야. 걱정할 건 다른 게 없어.
+TERESA: «Lenta» mi piace, tienila e restituiscimela domani. Vi lascio al vostro pranzo, e tuo padre vi manda un abbraccio e una domanda: se il cameriere ha gli stivali. Dice che i camerieri di Milano hanno sempre gli stivali, ma non so perché glielo chiedo ogni volta.
+> «느린»이 마음에 들어, 간직했다가 내일 돌려줘. 점심 방해하지 않을게, 아빠가 포옹을 보내시고 질문 하나 하셔. 웨이터가 부츠를 신었는지. 밀라노 웨이터는 늘 부츠를 신는다고 하시는데 왜 매번 나한테 묻는지 모르겠다.
+CAMILLA: Gli dica che oggi il cameriere ha i mocassini lucidi, signora, e che è l'uomo più elegante della via. Un abbraccio a lei e al signor Aldo, e quando torniamo vorrei raccontarle tutta la giornata davanti a una torta, se me lo permette.
+> 오늘 웨이터는 윤나는 로퍼를 신었고 거리에서 가장 우아한 남자라고 전해 주세요, 부인. 부인과 알도 씨께 포옹을 보내요. 돌아가면 케이크 앞에서 하루 이야기를 다 들려 드리고 싶어요, 허락하신다면요.
+TERESA: Sarà fatto, e passatemi la cotoletta in foto stasera, che a me basta guardarla per stare tranquilla. Mangiate piano e non parlate di lavoro a tavola, che il lavoro si digerisce peggio della panna.
+> 그렇게 할게. 오늘 저녁엔 커틀릿 사진을 보내 줘, 보기만 해도 나는 마음이 놓이니까. 천천히 먹고 식탁에서 일 이야기는 하지 마, 일은 크림보다 소화가 안 되거든.
+
+# SCENE 8 — PASSEGGIATA LUNGO VIA BRERA E L'ORTO BOTANICO
+CAMILLA: Dopo la cotoletta camminiamo un po', che io senza una passeggiata dopo pranzo mi addormento sulla prima panchina. Via Brera, a quest'ora, è bellissima: i negozi di cornici, la porta dell'Accademia, e quelle voci di studenti che escono per fumare e parlano di prospettiva come di una cosa seria.
+> 커틀릿 먹고 좀 걷자, 점심 뒤 산책이 없으면 첫 벤치에서 잠들어 버리니까. 이 시간 브레라 거리는 아름다워. 액자 가게들, 아카데미의 문, 담배 피우러 나와 원근법을 진지한 일처럼 이야기하는 학생들의 목소리.
+LUCA: Senti anche tu il rumore delle ruote sui sampietrini? In Brera il suono più bello è quello dei carrelli: il fiorista che porta le piante, il fornaio che consegna il pane, il ragazzo che spinge una cassa di libri verso un portone. Ogni mestiere ha il suo rumore, e questo quartiere li tiene tutti.
+> 자갈 위 바퀴 소리 너도 들려? 브레라에서 가장 아름다운 소리는 카트 소리야. 화분을 나르는 꽃집 주인, 빵을 배달하는 제빵사, 책 상자를 대문 쪽으로 미는 청년. 직업마다 자기 소리가 있고 이 동네는 그걸 다 품고 있어.
+CAMILLA: Ed ecco il portone dell'Orto Botanico, con il cancello socchiuso: in inverno l'orto sembra addormentato, ma le serre hanno ancora le camelie e il vecchio ginkgo tiene le foglie gialle nell'angolo. Entriamo dieci minuti? Abbiamo il biglietto da due euro e un cartello che dice di non toccare le piante.
+> 식물원 대문이 여기 있네, 철문이 반쯤 열려 있어. 겨울에 식물원은 잠든 것 같지만 온실에는 아직 동백이 있고 은행나무는 구석에서 노란 잎을 간직하고 있어. 십 분 들어갈까? 이 유로 입장권이 있고 식물을 만지지 말라는 표지판이 있어.
+LUCA: Entriamo, e la regola del cartello vale anche per noi: guardare senza toccare è l'etichetta di ogni luogo antico, che sia un orto o una libreria. Mi piace pensare che i librai e i giardinieri siano la stessa razza di persone, quelli che curano ciò che durerà più di loro.
+> 들어가자, 표지판의 규칙은 우리에게도 적용돼. 만지지 않고 보는 건 식물원이든 서점이든 모든 오래된 장소의 예절이야. 서적상과 정원사는 같은 부류라고 생각하고 싶어. 자신보다 오래갈 것을 돌보는 사람들.
+CAMILLA: Hai detto «giardinieri» e mi è venuto in mente Cesare, con la sua voce toscana e le mani da albero. Mi dispiace per lui che il suo giardino sia chiuso fino a primavera. Qui almeno i vecchi giardini hanno il permesso di dormire, e nessuno viene a svegliarli con un ordine.
+> «정원사들»이라고 하니 체사레가 생각나, 토스카나 목소리에 나무 같은 손을 가진. 그의 정원이 봄까지 닫혀 있어서 안타까워. 적어도 여기서는 오래된 정원이 잠들 허락을 받고 아무도 명령으로 깨우지 않아.
+LUCA: E io penso a un'altra cosa, e te la dico qui perché fuori il vento copre le voci: stamattina, quando Morandi ha detto «un amico», non ha detto «un cliente». Un libraio parla di clienti, non di amici, quando la cosa è una faccenda di mestiere. L'amicizia, in quel volume, pesa più del mestiere.
+> 그리고 나는 다른 걸 생각해, 밖에서는 바람이 목소리를 덮으니 여기서 말할게. 오늘 오전에 모란디가 «친구»라고 했지 «손님»이라고 하지 않았어. 서적상은 일의 문제일 때 손님을 말하지 친구를 말하지 않아. 그 책에서는 우정이 직업보다 무겁다는 거야.
+CAMILLA: È un'osservazione, non una prova, e l'ho scritta nella mia memoria con la lettera giusta: grado C. Tuttavia hai ragione che un uomo così non nasconde una cosa per malizia. La nasconde per lealtà, e la lealtà è la cosa più difficile da rompere e la più facile da sfruttare.
+> 관찰이지 증거가 아니고 올바른 글자를 붙여 기억에 적어 뒀어, C등급. 하지만 그런 사람은 악의로 숨기지 않는다는 네 말이 맞아. 충성으로 숨기는 거고 충성은 깨기 가장 어렵고 이용하기 가장 쉬운 것이야.
+LUCA: Non sfruttiamo niente, ricordalo: il nostro lavoro è proteggere chi è stato usato. Se un giorno il signor Morandi ci racconterà il resto, sarà perché ha deciso lui, e con un magistrato presente, con un verbale e con la sua avvocata se vuole. Mai per un favore tra amici.
+> 우리는 아무것도 이용하지 않아, 기억해. 우리 일은 이용당한 사람을 보호하는 거야. 언젠가 모란디 씨가 나머지를 이야기한다면 그가 스스로 결정했기 때문이고 검사가 입회하고 조서가 있고 원하면 변호사가 있는 자리여야 해. 친구 사이의 호의로는 절대 아니야.
+CAMILLA: Giusto. Adesso guarda la serra: ci sono due studenti con i quaderni che disegnano una felce, e uno disegna con una mano sola perché con l'altra regge un panino. L'arte, in Brera, ha sempre il panino in mano.
+> 맞아. 이제 온실을 봐. 공책을 든 학생 둘이 고사리를 그리는데 한 명은 다른 손에 샌드위치를 들고 있어서 한 손으로만 그려. 브레라에서 예술은 늘 손에 샌드위치를 들고 있어.
+LUCA: Il panino mi ricorda che alle tre e mezza abbiamo la riunione, e che dobbiamo tornare in hotel prima che il freddo scenda. Vieni, usciamo dal cancello, e la prossima volta porto una sciarpa in più, perché la mia è già sull'orlo del dovere.
+> 샌드위치를 보니 세 시 반에 회의가 있고 추위가 내려오기 전에 호텔로 돌아가야 한다는 게 생각나. 가자, 문으로 나가자. 다음에는 목도리를 하나 더 가져오겠어, 내 건 이미 한계야.
+
+# SCENE 9 — RIUNIONE IN VIDEO, STANZA DODICI
+DARIO: Eccoci in collegamento, e prima di tutto una domanda di servizio: avete mangiato? Perché io non riesco a lavorare con un team a stomaco vuoto, e se mi dite di no, comincio subito a immaginare un piatto di tagliatelle che mi guarda dallo schermo. Maria, dì qualcosa, o parto con la metafora della cucina.
+> 연결됐네요. 먼저 업무 질문, 드셨어요? 저는 빈속의 팀과는 일할 수 없고 안 먹었다고 하시면 화면에서 나를 쳐다보는 탈리아텔레 한 접시를 곧바로 상상하기 시작할 거예요. 마리아, 뭐라도 말해 줘요, 아니면 부엌 비유를 시작할 거예요.
+MARIA: Buongiorno a tutti, il collegamento è sicuro e il registro della riunione è aperto con l'ora di inizio: ore quindici e trentuno. Dario, la metafora della cucina la tieni per dopo, per favore. Luca, Camilla, cominciate voi con una sintesi senza conclusioni: che cosa avete visto, e che cosa è un'ipotesi?
+> 모두 안녕하세요, 연결은 안전하고 회의 기록은 시작 시각과 함께 열렸어요. 열다섯 시 삼십일 분. 다리오, 부엌 비유는 나중으로 미뤄 주세요. 루카, 카밀라, 결론 없는 요약부터 시작해 주세요. 무엇을 봤고 무엇이 가설인가요?
+LUCA: I fatti sono questi. La Libreria Morandi esiste, ha un titolare di settantadue anni, Ettore Morandi, e una collaboratrice, Clara Romano, di ventotto. Ci hanno accolti e venduto i fogli di carta per la cliente. Nello scaffale in fondo c'è un volume con una fascetta grigia, con un numero due in matita e un piccolo disegno sul dorso. La commessa dice che è «in custodia», il titolare conferma che lo tiene per conto di un'altra persona.
+> 사실은 이렇습니다. Libreria Morandi는 존재하고 일흔둘의 주인 에토레 모란디와 스물여덟의 직원 클라라 로마노가 있습니다. 환영해 주었고 의뢰인을 위한 종이도 팔았습니다. 안쪽 선반에 회색 띠지가 있고 연필로 «2»가 적히고 책등에 작은 그림이 있는 책 한 권이 있습니다. 직원은 «보관 중»이라 하고 주인은 다른 사람을 위해 맡고 있다고 확인했습니다.
+CAMILLA: Aggiungo le osservazioni sul materiale, con l'etichetta di grado: la tela è cotone a spina di pesce, grado A, la targhetta è fatta a mano, con inchiostro azzurro, grado B perché l'ho visto soltanto a due metri, e il disegno sotto il numero può sembrare una lanterna, grado C. Non ho toccato nulla, non ho fotografato, e non ho chiesto niente sul suo contenuto.
+> 자료에 관한 관찰을 등급 표시와 함께 덧붙일게요. 천은 헤링본 결의 면직, A등급. 라벨은 손으로 만들었고 푸른 잉크, 이 미터 거리에서만 봐서 B등급. 숫자 아래 그림은 등불처럼 보일 수 있고 C등급. 아무것도 만지지 않았고 촬영하지 않았고 내용에 대해 묻지 않았어요.
+GRAZIANI: Benissimo, e lo scrivo con parole esatte: «osservazione visiva a distanza di un volume non in vendita, senza contatto». Una lanterna, a due metri, su un'etichetta a mano, non fa un nesso con la pagina di dicembre: fa una coincidenza di segno che resta in sospeso. E vi ricordo i due divieti: non chiedete di acquistare il volume, e non cercate di vederne l'interno.
+> 아주 좋습니다. 정확한 말로 적겠습니다. «판매용이 아닌 책의 접촉 없는 원거리 육안 관찰». 이 미터 거리에서 손으로 쓴 라벨 위의 등불은 십이월 페이지와의 연결이 아니라 보류 중인 기호의 우연의 일치입니다. 금지 두 가지를 다시 알립니다. 책을 사겠다고 하지 마시고 안을 보려 하지도 마십시오.
+DARIO: Posso dirlo piano? Un registro in custodia, con un due in matita, e un piccolo segno che sembra una lanterna. Se la pagina del Libro dei debiti è la prima pagina, un volume due ha il sapore di una stagione che segue, come una seconda portata che arriva quando credi di aver finito il pranzo. Ma ho giurato di stare zitto sulle ipotesi, quindi la ritiro.
+> 조용히 말해도 될까요? 보관 중인 장부, 연필로 쓴 «2», 등불 같은 작은 기호. 빚의 책 페이지가 첫 페이지라면 2권은 점심이 끝났다고 생각할 때 나오는 두 번째 코스 같은 이어지는 계절의 맛이 나요. 하지만 가설에 관해선 조용히 있기로 맹세했으니 철회할게요.
+MARIA: La ritiriamo e la scriviamo nella colonna giusta: «ipotesi non verificata, fonte Dario, da non seguire». Registro anche una domanda aperta: «chi è la persona per conto della quale Morandi tiene il volume?». La domanda resta aperta e non viene posta al libraio da voi, né oggi né a mezzo di un amico. Lo sapete.
+> 철회하고 올바른 칸에 적을게요. «검증되지 않은 가설, 출처 다리오, 추적하지 않음». 열린 질문도 하나 기록해요. «모란디가 책을 맡고 있는 사람은 누구인가?» 질문은 열려 있고 두 분이 서적상에게 오늘도 친구를 통해서도 묻지 않아요. 알고 계시죠.
+LUCA: Lo sappiamo, e il nostro lavoro per oggi è un altro: continuare a essere due restauratori che comprano carta e che non lasciano nessuna traccia strana. Se il libraio parla, ascoltiamo; se non parla, beviamo il tè. Per ora non torniamo in libreria a fare domande, perché giovedì vedremo il dottor Valli con la sua avvocata, ed è da loro che sta il vero lavoro.
+> 알고 있고 오늘의 우리 일은 다른 거예요. 종이를 사는 두 복원가로 남고 이상한 흔적을 남기지 않는 것. 서적상이 말하면 듣고 말하지 않으면 차를 마셔요. 당분간 서점에 가서 질문하지 않아요. 목요일에 발리 박사를 변호사와 만나고 진짜 일은 그쪽에 있어요.
+GRAZIANI: Sì, giovedì, e la pagina di dicembre resta dove sta: sigillata e nelle mani della Procura. Un'ultima prassi, Luca: ogni acquisto di oggi va in una nota spese con la ricevuta, e la ricevuta con il nome vero del negozio. Un acquisto onesto è la miglior copertura che esista, e nessuno potrà dire che siete andati nella libreria per altro.
+> 네, 목요일이고 십이월 페이지는 있는 곳에 있습니다. 봉인된 채 검찰의 손에. 마지막 절차입니다, 루카. 오늘의 모든 구매는 영수증이 있는 경비 명세서에 들어가고 영수증에는 가게의 진짜 이름이 있어야 합니다. 정직한 구매는 존재하는 가장 좋은 위장이고 아무도 두 분이 다른 이유로 서점에 갔다고 말할 수 없을 겁니다.
+DARIO: E io propongo la cosa che mi riesce meglio: una lista di caffè di Brera dove potete passare senza sembrare in missione. Per esempio quello della signora Lorenza è sicuro, ma ce ne sono altri due in via Solferino e uno in via Fiori Chiari dove il cappuccino è giusto e la schiuma non cade.
+> 그리고 저는 제일 잘하는 걸 제안할게요. 임무 중으로 보이지 않고 들를 수 있는 브레라의 카페 목록. 예를 들어 로렌차 부인 가게는 안전하지만 솔페리노 거리에 둘, 피오리 키아리 거리에 카푸치노가 제대로이고 거품이 가라앉지 않는 곳이 하나 더 있어요.
+CAMILLA: Accettiamo con gratitudine, e se la lista ha anche un posto dove l'aperitivo non costa un rene, ancora meglio. Stasera abbiamo l'aperitivo in una cantinetta che ci ha consigliato Ornella, e io mi sono data una sola regola: nessuna parola su ciò che si è visto oggi, perché in Brera le pareti ascoltano come in una vecchia commedia.
+> 감사히 받을게요. 아페리티보가 신장을 팔 만큼 비싸지 않은 곳이 목록에 있다면 더 좋고요. 오늘 저녁은 오르넬라가 추천한 작은 와인 바에서 아페리티보를 하는데 저는 규칙 하나를 정했어요. 오늘 본 것에 대해선 한마디도 하지 않는 것. 브레라에서는 벽이 오래된 희극처럼 듣거든요.
+MARIA: Allora chiudo il registro: ore quindici e cinquantadue, nessuna richiesta, nessun contatto con la persona di cui non sappiamo il nome. Dario, spegni il collegamento. E Luca, un consiglio da amica: mangia anche stasera una cosa calda. Si capisce, anche attraverso lo schermo, quando non lo fai.
+> 그럼 기록을 닫아요. 열다섯 시 오십이 분, 요청 없음, 이름을 모르는 사람과의 접촉 없음. 다리오, 연결을 끊어요. 그리고 루카, 친구로서 조언 하나. 오늘 저녁에도 따뜻한 걸 먹어요. 화면을 통해서도 먹지 않을 때는 티가 나요.
+
+# SCENE 10 — APERITIVO IN BRERA [일상]
+BARISTA: Buonasera, signori, benvenuti alla cantinetta. L'aperitivo di stasera è un buffet con la focaccia, i crostini al lardo, l'insalata di farro e le olive, e il vino della casa è un Barbera giovane che sta bene con il freddo. Se vi sedete sul divanetto vicino alla stufa, vi porto tutto con calma.
+> 안녕하세요, 어서 오세요, 작은 와인 바입니다. 오늘 저녁 아페리티보는 포카치아, 라드 크로스티니, 파로 샐러드와 올리브가 있는 뷔페고 하우스 와인은 추위와 어울리는 젊은 바르베라예요. 난로 옆 작은 소파에 앉으시면 천천히 다 가져다 드릴게요.
+LUCA: Due calici di Barbera, grazie, e il crostino al lardo per me, ma senza esagerare con il pepe. Il divanetto va benissimo: da qui si vede la via e la gente che esce dagli studi, con i cappelli e i pacchi sotto il braccio. Brera alle sei è una commedia in tre atti, e noi siamo in prima fila.
+> 바르베라 두 잔 주세요, 감사합니다. 저는 라드 크로스티니, 후추는 너무 많지 않게요. 작은 소파가 아주 좋아요, 여기서 거리와 모자를 쓰고 소포를 낀 채 작업실에서 나오는 사람들이 보여요. 여섯 시의 브레라는 삼 막의 희극이고 우리는 맨 앞줄에 있어요.
+CAMILLA: Brindiamo a una giornata in cui nessuno ha mentito su una cosa che sapeva, soltanto sulla cliente che non esiste. Alla carta buona, Luca, e ai librai che parlano piano. Dimmi la verità: ti è piaciuto fare il restauratore di Roma con un libraio vero davanti?
+> 아는 것에 대해서는 아무도 거짓말하지 않고 존재하지 않는 의뢰인에 관해서만 거짓말한 하루를 위해 건배. 좋은 종이와 조용히 말하는 서적상들을 위해, 루카. 솔직히 말해 봐. 진짜 서적상 앞에서 로마의 복원가를 하는 게 마음에 들었어?
+LUCA: Mi è piaciuto più di quanto pensassi, perché con Morandi non sono stato costretto a recitare. Ho parlato di colle e di legature e mi sono sentito di nuovo il ragazzo che a ventidue anni guardava i fogli del laboratorio con un'ansia felice. È strano usare un mestiere vero come una copertura: il rischio è affezionarsi.
+> 생각보다 마음에 들었어. 모란디 앞에선 연기할 필요가 없었으니까. 풀과 제본 이야기를 하면서 스물두 살에 공방의 종이를 행복한 초조함으로 보던 청년이 된 기분이었어. 진짜 직업을 위장으로 쓰는 건 이상해, 위험은 정이 드는 거야.
+CAMILLA: E quella è una buona cosa, finché ti ricordi chi sei quando esci dalla porta. Io ho notato che Morandi ti ha guardato con una simpatia che non vorrei sprecare: è un uomo solo, con una libreria che amano in pochi, e noi dobbiamo trattarlo con delicatezza, qualunque cosa ci sia dietro quel volume.
+> 그건 좋은 일이야, 문을 나설 때 네가 누군지 기억하는 한. 모란디가 낭비하고 싶지 않은 호감으로 너를 보더라. 그는 혼자고 소수만 사랑하는 서점이 있고 우리는 그 책 뒤에 무엇이 있든 그를 섬세하게 대해야 해.
+LUCA: Sì, e io ho una paura precisa: che il volume sia soltanto un volume. Che un uomo di settantadue anni abbia accettato un favore da un amico e che noi, con la nostra pagina in tasca, andiamo a pesargli sulle spalle un peso che non sa di avere. La delicatezza è un obbligo, non uno stile.
+> 맞아, 그리고 나는 정확한 두려움이 하나 있어. 그 책이 그저 책일 뿐일 수 있다는 것. 일흔둘의 남자가 친구의 부탁을 들어줬을 뿐인데 우리가 호주머니 속 페이지를 들고 그가 지고 있는지도 모르는 짐을 어깨에 얹는 것. 섬세함은 스타일이 아니라 의무야.
+CAMILLA: Hai detto una cosa giusta, e adesso mangia il crostino prima che il lardo si raffreddi. Ti dico anche che il mio piano per stasera è semplice: tornare in albergo, farmi una doccia calda e leggere dieci pagine di un romanzo che non c'entra niente con questa storia, e poi dormire.
+> 맞는 말을 했어, 이제 라드가 식기 전에 크로스티니를 먹어. 오늘 저녁 내 계획도 간단해. 호텔로 돌아가 따뜻한 샤워를 하고 이 이야기와 아무 상관 없는 소설을 열 페이지 읽고 자는 거야.
+LUCA: Un piano da persona saggia, e io lo copio. Solo che prima, alle sette meno un quarto, dobbiamo passare un momento in libreria: Morandi ha detto che chiude alle sette e mezza e che, se vogliamo pagare i fogli con calma e firmare la ricevuta, ci aspetta a fine giornata. Cinque minuti e il tè lo offre lui, ha detto.
+> 현명한 사람의 계획이고 나도 따라 할게. 다만 그 전에 여섯 시 사십오 분에 잠깐 서점에 들러야 해. 모란디가 일곱 시 반에 닫는다고 했고 종이 값을 천천히 치르고 영수증에 서명하려면 하루가 끝날 때 기다리겠다고 했어. 오 분이고 차는 자기가 낸다고 했어.
+CAMILLA: Voglio dirti una cosa sul tuo lavoro oggi: hai parlato con Morandi come con un collega e non come con un testimone, e lui l'ha sentito. Nel nostro mestiere, a volte, l'ascolto onesto apre più porte di una domanda furba.
+> 오늘 네 일에 대해 하나 말하고 싶어. 모란디에게 증인이 아니라 동료처럼 말했고 그는 그걸 느꼈어. 우리 일에서 정직한 경청은 때로 영리한 질문보다 더 많은 문을 열어.
+LUCA: Me l'ha insegnato un maestro che oggi non c'è più, e che diceva: «Le domande servono quando non sai ascoltare». Ho impiegato vent'anni a capirlo, e mi accorgo che lo capisco davvero soltanto quando sono in una libreria con il tè in mano.
+> 지금은 안 계신 스승이 가르쳐 주셨어, 이렇게 말씀하셨지. «질문은 들을 줄 모를 때 필요하다.» 이해하는 데 이십 년이 걸렸고 찻잔을 들고 서점에 있을 때에야 진짜 이해한다는 걸 깨달아.
+CAMILLA: Allora finiamo il Barbera e andiamo, con il passo di due persone che hanno comprato carta e devono pagarla. Un'ultima cosa: guarda come è bella la luce in questa via a quest'ora. Il lampione all'angolo, la pietra bagnata, il cielo che diventa color vino.
+> 그럼 바르베라를 마저 마시고 가자, 종이를 사서 값을 치러야 하는 두 사람의 걸음으로. 마지막으로 이 시간 이 거리의 빛이 얼마나 예쁜지 봐. 모퉁이의 가로등, 젖은 돌, 포도주색이 되어 가는 하늘.
+LUCA: Hai ragione, è la parte del lavoro che nessuno mi rimprovera. Pago io l'aperitivo, e tu paghi la prossima volta, e non voglio discussioni. Signore, il conto, per favore, e conservi lo scontrino, che serve alla nota spese di una persona molto ordinata.
+> 맞아, 아무도 나무라지 않는 일의 부분이야. 아페리티보는 내가 낼게, 다음에는 네가 내고 토를 달지 마. 계산서 부탁합니다, 영수증은 아주 꼼꼼한 사람의 경비 명세서에 필요하니 보관해 주세요.
+
+# SCENE 11 — LA CHIUSURA
+ETTORE: Eccovi, puntuali come due orologi svizzeri, e io ho appena abbassato la serranda a metà, che si faccia una chiusura con stile. Sedetevi vicino alla stufa, il tè è sempre caldo e Clara è già andata a casa, che ha la lezione di inglese. La ricevuta è sul banco, con i sei fogli di carta vergata, il marmorizzato rosso e il manuale.
+> 오셨네요, 스위스 시계처럼 정확하고 저는 방금 셔터를 반쯤 내렸습니다, 폐점도 멋있게 하려고요. 난로 옆에 앉으세요, 차는 늘 따뜻하고 클라라는 영어 수업이 있어 이미 집에 갔어요. 영수증은 계산대 위에 있고 줄무늬 종이 여섯 장, 붉은 마블링 종이와 매뉴얼이 있습니다.
+LUCA: Grazie, signor Morandi, firmo subito e saldo con il bonifico dello studio, come ci siamo detti. Mi permetta di dirle una cosa: in vent'anni di mestiere non ho mai trovato un libraio che mi lasciasse guardare la carta con tanta fiducia. È raro, e lo dico da persona che nei libri ci vive.
+> 감사합니다, 모란디 씨, 바로 서명하고 말씀대로 공방 계좌이체로 정산하겠습니다. 한 가지 말씀드리고 싶어요. 직업 이십 년 동안 이렇게 믿고 종이를 보게 해 준 서적상은 처음입니다. 드문 일이고 책 속에서 사는 사람으로서 하는 말입니다.
+ETTORE: Lei è gentile, e le dico perché mi sono fidato: ha chiesto il permesso tre volte in un'ora, e non ha chiesto che cosa ci fosse in fondo alla libreria. Un uomo che ha il coraggio di non chiedere mi fa pensare che sappia ascoltare. E io, alla mia età, ho più bisogno di chi ascolta che di chi compra.
+> 친절하시군요, 믿은 이유를 말씀드리죠. 한 시간에 세 번 허락을 구했고 서점 안쪽에 무엇이 있는지는 묻지 않았어요. 묻지 않을 용기가 있는 사람은 들을 줄 안다고 생각하게 합니다. 제 나이엔 사는 사람보다 들어 주는 사람이 더 필요해요.
+CAMILLA: Sono due cose che vanno insieme, signor Morandi, e non è una frase fatta: una libreria come la sua tiene in vita un quartiere. Qui, tra via Fiori Chiari e via Madonnina, la gente si ferma davanti alla vetrina e si ricorda che c'è qualcosa che dura più di una stagione.
+> 두 가지는 함께 가는 거예요, 모란디 씨, 상투적인 말이 아니에요. 이런 서점이 동네를 살게 합니다. 여기 피오리 키아리 거리와 마돈니나 거리 사이에서 사람들은 쇼윈도 앞에 멈춰서 한 계절보다 오래 가는 게 있다는 걸 기억하니까요.
+ETTORE: Mia moglie Lidia diceva la stessa cosa, con più parole e più ironia. Sono vedovo da sei anni e non ho ancora imparato a chiudere il negozio senza dirle «a domani». Perdoni questa confidenza da vecchio: stasera mi viene facile parlare, forse perché mi avete fatto compagnia, forse perché fuori c'è una nebbia che invita a dire cose.
+> 제 아내 리디아가 같은 말을 했어요, 더 많은 말과 더 많은 아이러니로. 홀아비가 된 지 육 년이고 아직 «내일 봐»라고 말하지 않고 가게를 닫는 법을 배우지 못했어요. 노인의 허물없음을 용서하세요. 오늘 밤은 말이 쉽게 나오는데 두 분이 함께해 줘서일 수도 있고 밖에 말을 하게 만드는 안개가 있어서일 수도 있어요.
+LUCA: Non c'è niente da perdonare, signor Morandi. Una persona che parla di chi ha amato non ha bisogno di scusarsi, soprattutto in una libreria. Se vuole che ce ne andiamo, lo facciamo subito: il catalogo è in ritardo, abbiamo ancora due cose da sistemare in albergo.
+> 용서할 건 없습니다, 모란디 씨. 사랑한 사람을 이야기하는 사람은 사과할 필요가 없어요, 서점에서는 더더욱요. 저희가 가기를 원하시면 곧 가겠습니다. 카탈로그가 늦어지고 있고 호텔에서 정리할 게 두 가지 있어요.
+CAMILLA: Luca, siediti un secondo, il tè è appena stato versato e non vorrei che il signor Morandi pensasse che ci scappiamo. Cinque minuti non ci cambiano la serata. Signor Morandi, anzi, ci dica lei: la sua libreria ha avuto momenti difficili, in questi anni? Anche i librai hanno stagioni.
+> 루카, 잠깐 앉아, 차를 방금 따랐고 모란디 씨가 우리가 도망친다고 생각하는 건 싫어. 오 분은 우리 저녁을 바꾸지 않아. 모란디 씨, 오히려 말씀해 주세요. 이 몇 해 동안 서점이 어려운 시기를 겪으셨나요? 서적상에게도 계절이 있으니까요.
+ETTORE: Molte stagioni, signora, e le più dure sono state quelle senza clienti, quando Lidia era malata e io tenevo aperto soltanto per non stare a casa. In quegli anni ho capito una cosa: un libraio è anche un custode. Custodisce libri che non sono suoi, parole che non ha scritto, e qualche volta qualcosa che un amico gli affida senza spiegazioni.
+> 많은 계절이었어요, 부인. 가장 힘든 건 손님이 없던 때, 리디아가 아플 때 집에 있지 않으려고 문만 열어 두던 시절이었죠. 그 시절 하나를 알게 됐어요. 서적상은 지키는 사람이기도 하다는 것. 자기 것이 아닌 책과 자신이 쓰지 않은 말을 지키고 때로는 친구가 설명 없이 맡긴 무언가도 지킵니다.
+LUCA: Custodire è una bella parola, e una responsabilità: la prima regola di chi tiene le cose di altri è che la responsabilità non si discute con nessuno. Lei ha fatto bene a mantenere il suo segreto, e noi non vogliamo che si senta obbligato a spiegare niente.
+> «지키다»는 아름다운 말이고 책임이기도 합니다. 남의 것을 맡은 사람의 첫 규칙은 책임을 누구와도 논하지 않는 것이죠. 비밀을 지키신 건 잘하신 일이고 저희는 무엇이든 설명해야 한다고 느끼시길 바라지 않습니다.
+ETTORE: Lo so, ed è proprio per questo che ve lo dico, e non vi chiedo di fare nulla. Lo dico perché c'è una porta dentro di me che si è aperta stasera, e perché vedo due persone che sanno quanto pesa un oggetto che si tiene per conto d'altri. Non è un segreto di Stato, è una piccola stranezza di un vecchio libraio.
+> 알아요, 그래서 말씀드리는 것이고 뭘 해 달라고 하지 않습니다. 오늘 저녁 제 안의 문이 하나 열렸고 남을 위해 맡은 물건이 얼마나 무거운지 아는 두 사람을 보기 때문에 말하는 거예요. 국가 기밀이 아니라 늙은 서적상의 작은 기이함이에요.
+CAMILLA: Se è una stranezza che le pesa, la ascoltiamo come amici, signor Morandi, senza che nessuno scriva niente. Ma può anche tacere, e stare in silenzio con noi, davanti a questo tè, è già una buona serata.
+> 마음을 무겁게 하는 기이함이라면 친구로서 듣겠습니다, 모란디 씨, 아무도 아무것도 적지 않아요. 하지만 말하지 않아도 되고 이 차 앞에서 함께 침묵하는 것만으로도 좋은 저녁이에요.
+ETTORE: Vi ringrazio, e allora lo dico una volta, e basta. Il volume che avete visto in fondo, quello con la fascetta grigia, non è un caso unico. C'è una persona che mi lascia in custodia un volume ogni dicembre, da trent'anni. Non l'ho mai aperto, e non ho mai capito che cosa custodisco davvero, e stasera, guardando le vostre mani sulla carta, ho pensato che forse era il momento di dirlo a qualcuno.
+> 감사합니다, 그럼 한 번만 말하고 끝내겠습니다. 안쪽에서 보신 회색 띠지의 책은 하나뿐이 아닙니다. 가게에는 매년 십이월마다 삼십 년째 책 한 권을 제게 맡기는 사람이 있어요. 한 번도 열어 본 적이 없고 제가 정말 무엇을 지키는지 이해한 적도 없는데, 오늘 밤 종이 위의 두 분 손을 보면서 이제 누군가에게 말할 때일지도 모른다고 생각했습니다.
+
+# EXPRESSIONS
+posso? / le dispiace se... | 해도 될까요? / ~해도 괜찮을까요? | 만지기 전, 거래 전의 정중한 요청
+legatura coeva | 당대 제본 | coevo = 같은 시대의
+fioriture / brunitura | 폭스잉 / 갈변 | 종이의 녹빛 얼룩과 누렇게 변함
+esemplare in buono stato | 양호한 상태의 개체 | 카탈로그 문구
+la provenienza | 출처, 소유 이력 | 장서표·도장·헌사로 증명
+sconto di categoria | 업계 할인 | 전문가끼리 보통 10퍼센트, 한 번만 묻는다
+cfr. catalogo | 카탈로그 참조 | 쇼윈도 가격표 대신 쓰는 약식
+in custodia | 보관 중인, 맡겨진 | 소유가 아니라 맡은 상태
+esemplare prenotato | 예약된 개체 | 연필 동그라미가 상징
+controluce | 빛에 비춰 | 워터마크를 확인하는 방법
+non toccare, guardare | 만지지 않고 보다 | 고서점의 기본 예절
+a stomaco vuoto | 빈속으로 | 일상 표현
+Il catalogo è in ritardo | 카탈로그가 늦어지고 있다 | 정중하게 나가기 위한 철수 신호
+in prima fila | 맨 앞줄에 | 구경하기 좋은 자리
+una cosa è un'osservazione, non una prova | 관찰이지 증거가 아니다 | 등급을 붙여 말하는 습관
+tenere per conto di qualcuno | 누군가를 대신해 맡다 | 남의 물건을 보관하는 상황
+da trent'anni | 삼십 년째 | da + 기간 = 지속
+una promessa antica | 오래된 약속 | 비밀을 지키는 근거
