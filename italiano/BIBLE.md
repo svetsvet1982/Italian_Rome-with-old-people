@@ -182,3 +182,24 @@
 - 13화(바쿠): TEYMUR RUSTAMOV(45, 알탄의 부하, 토리노 폴리테크닉 출신; 아내 Gunel, 딸 Aysel 17), 통역 Leyla의 어머니 SEVIL, 플로브 식당(Gülsüm). 위장 «Fondazione Messina» 카펫 복원. 신호어 «il tè è freddo». Graziani 규칙: 보호·이주 약속 금지, 독립 변호사 선택, Venturi·팔레르모 procura 경로. 10/31 출발·11/1 팔레르모 16:00, 11/2 귀국. 봉투=서명 없는 «importo finale»+Bassi 메모; 5년치 수수료 12/31 전 선지급(가설).
 - 14화(팔레르모 11/1, Pasticceria Mastro Vito, 주인 Vito·아내 Carmela): Aldo=«signor Gaspare»(3번 테이블), Tina=사촌 Concetta, 맞은편 Pina 아파트에서 관찰, Lo Bue 뒷골목. 신호: 신문·앞치마 매듭, 안전문장 «La cassata è finita…», 경보 «caffè», 중단 «sipario». Teymur 16:04 봉투 전달→16:09 주방으로 Nando 차 탈출. Pellerito(7번 테이블 11년)는 녹색 폴더에 봉투, «il Presidente non dimentica nessuno». 16:05 국화 화분 카드 «Per il signor Sigla, da chi non dimentica i santi». 감시: 초록 재킷 여성, 흰 밴, 번호판 27 Fiat. 푸른 코트·회색 목도리 노인이 약 170유로 받고 갈고리 서명 영수증 → Aldo 기억 «avv. Galvani, per la proprietà» → Ottone Galvani(Cavaliere의 사촌, 2부18 Ranieri 사진) «ipotesi uncino».
 - 15화(팔레르모→로마, 11/9 월 09:00 브리핑): AISE 국장 Dott.ssa CLELIA MONTEFORTE, 검사 UGO CARRERA, 증인 코드 T-1(Graziani 봉인 부속서), 시료 1~7 Venturi 인계, 격차 약 457만 «una C con la ricetta». Sanfilippo 체포 안 됨, 계약 효력 정지·12월 서명 무산. 11/8 토디 점심, Camilla 잔류 결정(Prof. Tanzi 크리스마스 퇴임). 4부 연결: «Tavolo riservato di preparazione. Roma, Bruxelles, Oltretevere…»가 «Al dott. Luca Benedetti, con il rispetto dei costruttori»(본명)로 도착, 갈고리 서명, 1993 랜턴+물결 세 개 워터마크 → 4부 «Il tavolo»/Gli Architetti.
+
+## 4부 «Gli Architetti» (건축가들) — 로마·브뤼셀·오트레테베레(바티칸 인접·가상 재단) — 15화 — 복원가 3부작(실) 2부 — 난이도 B1~B2
+후크: 3부 말 «Tavolo riservato di preparazione. Roma, Bruxelles, Oltretevere… l'architettura dei prezzi e delle garanzie». 가스 계약의 «Protected Payments»(변경법·불가항력에서 제외되는 지급)를 합법으로 만드는 «규칙의 설계자들»(Gli Architetti)이 로마–브뤼셀–성 밖 재단을 잇는 비공개 «준비 테이블»에서 가격·보증 규칙을 미리 짜고 있다. 모든 기관·인물은 가상. EU는 가상의 «Consiglio Europeo per la Stabilità Energetica (CESE)»와 «Direzione Garanzie e Mercato» 등으로, 교황청 인접은 가상 «Fondazione Oltretevere per le Opere di Carità»로 표기(실제 기관명 금지). 팀: 3부와 동일 + 새 인물.
+새 인물(안): AVV. OTTONE GALVANI(80대 초, 갈고리 서명 용의자, 가설), Dott. TOMMASO RENZI(로마 규제기관 가상 «Autorità per i Mercati Energetici» 국장급, 40대 후반), BRUXELLES: CLAIRE DUVAL(프랑스계 정책 보좌관·번역 담당, 40), Dott. HANS VERBRUGGEN(벨기에 로비스트 «Verbruggen & Partner»), Mons. FEDERICO LONGHI(재단 사무총장 사제, 60대, 말투 부드러움), GIANNI PELLEGRINI(로마 출판·행사 기획자, 정보원 후보).
+| 화 | 제목 | 무대 | 줄거리 | 첩보 기술 |
+|---|---|---|---|---|
+| 1 | Il tavolo (테이블) | 로마 | 본명으로 온 쪽지의 의미 분석, 팀 재편, 보안 재점검. | 노출(번) 평가·위협 평가 |
+| 2 | La mappa del potere (권력 지도) | 로마 | 공개 정보로 이해관계자 네트워크 도표 작성. | 관계 지도(링크 분석) |
+| 3 | Il convegno (학회) | 로마 | 에너지 규제 컨퍼런스에 복원가·문화재단 대표 자격으로 잠입. | 행사 침투와 명함 수집 |
+| 4 | Il lobbista (로비스트) | 로마 | 로비스트 Verbruggen과의 점심, 접근 작전. | 접근 에이전트 활용 |
+| 5 | Bruxelles | 브뤼셀 | 도착, 위장 정책 컨설턴트, 이중 통신. | 해외 도시 적응과 이동 보안 |
+| 6 | La commissione (위원회) | 브뤼셀 | 공청회 방청, 문서 회람 경로 추적. | 문서 흐름 추적 |
+| 7 | La bozza (초안) | 브뤼셀 | 규정 초안 버전 비교(redline)로 숨은 한 문장 발견. | 문서 버전 비교·텍스트 포렌식 |
+| 8 | L'interprete (통역) | 브뤼셀 | Claire Duval과 신뢰 구축, 통역 부스의 침묵. | 정보원 개발(합법·윤리) |
+| 9 | La cena (만찬) | 브뤼셀 | 대사급 만찬 자리의 좌석·화법 관찰. | 비언어 단서·좌석 읽기 |
+| 10 | Il treno (기차) | 브뤼셀→로마 | 야간열차 이동 중 미행 확인과 문서 인계. | 이동 중 접선·감시 탐지 |
+| 11 | Oltretevere (성 밖) | 로마 | 가상 재단 방문, 자선기금과 보증 구조. | 자선·재단 자금 흐름 읽기 |
+| 12 | Il monsignore (몬시뇰) | 로마 | 사무총장 사제와의 대화, 선의와 이용의 경계. | 선의의 이용(비의도적 협조자) 평가 |
+| 13 | La notte dei documenti (문서의 밤) | 로마 | 합법 경로로 확보한 자료 대조, 시간대별 정리. | 타임라인·모순 탐지 |
+| 14 | La contromossa (대응) | 로마 | 상대가 팀의 관심을 눈치채고 역정보를 흘린다. | 역정보 식별 |
+| 15 | La firma dell'architetto (건축가의 서명) | 로마 | 갈고리 서명자 정체 가설 검증, 제5부 연결(Le Elezioni). | 귀속(attribution)의 한계 |
