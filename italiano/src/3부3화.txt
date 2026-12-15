@@ -1,0 +1,353 @@
+# META
+part: 3
+ep: 3
+title_it: Pigmenti e crepe
+title_ko: 안료와 균열
+subtitle: 미술품 감정(진위 판별) — 시대에 맞지 않는 안료(티타늄 화이트), 인공 균열과 자연 균열, 캔버스 직조, 바탕층, 자외선 형광, X선·적외선 촬영, 출처 서류의 흔적, 뒷면 도장과 라벨, 덧칠이 아래층을 숨기는 법, 그림으로 현금 없이 가치를 옮기는 방법(과대평가·선물·기부)
+level: A2 일상 + B1 서사 + B2 전문(미술품 감정)
+setting: 팔레르모 아침 바 → 상필리포 사령관의 서재 → 시장 점심 → 서재의 자외선 검사 → 산 가에타노 성당 제단화 → 돈 피노의 부엌과 부모님 통화 → 재무경찰 연락관과의 아침 → 로마와의 밤 화상 회의
+technique: 미술품 감정(진위 판별) — 눈으로 보기(사광 조명으로 균열의 방향과 깊이 보기), 캔버스 뒷면과 직조·바탕층 확인, 자외선 형광으로 니스와 덧칠 가려내기, 휴대용 X선 형광 분석으로 원소(티타늄) 확인, 적외선으로 밑그림과 아래 그림 읽기, 그림 뒷면의 도장·라벨·번호와 출처 서류 따라가기, 감정서 한 장만 믿지 않기, 그리고 가짜 그림이 과대평가·기부·선물로 현금 없이 가치를 옮기는 방식 이해하기
+note: 루카는 상필리포 사령관의 서재에서 «개인 소장 그림» 복원을 혼자 시작하고, 귀에 꽂은 «복원 팟캐스트» 이어폰으로 카밀라가 원격 지도를 한다. 이 그림은 19세기 작품으로 알려졌지만 균열은 인공이고 흰색 안료는 그 시대에 없던 티타늄 화이트이며, 그런데도 서류의 감정서에는 «진품, 120만 유로»라고 적혀 있다. 이 이야기는 전부 허구이며 인물·기관·그림은 실제와 관계없고, 감정 방법은 일반 상식 수준으로만 소개한다. 표현 초점: «sembra, ma non è»(그렇게 보이지만 아니다)와 근거를 대는 말, 즉 «dipende da»·«non basta»·«lo dice la carta, non la crepa»처럼 보이는 것과 증명되는 것을 구분하는 표현.
+next: 3부 4화 «Il contratto»: 그림의 값이 서류에서 어디로 흘러가는지 찾던 팀에게 상필리포가 MGI와 리비아 측의 장기 공급 계약서 초안을 보여 주며 루카에게 «법률가 친구와 함께 읽어 달라»고 부탁한다. 계약서의 숨은 조항은 어디에 있을까.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 복원가 «루카 메시나»로 위장해 서재에서 그림을 다룬다
+CAMILLA | 카밀라 데 안젤리스 — 44세, 복원·감정 전문가, 이어폰과 현장에서 루카를 돕는다
+SANFILIPPO | 아킬레 상필리포 사령관 — 66세, 가스 중개인이자 성당 후원자, 정중한 감독자
+DON PINO | 돈 피노 아레나 — 68세, 산 가에타노 데이 나비간티 성당 주임신부, 요리 솜씨 좋음
+LO BUE | 살바토레 «토토» 로 부에 — 팔레르모 재무경찰 마레샬로, 음식 자랑
+VENTURI | 일라리아 벤투리 대위 — 재무경찰 미술·평가 담당 연락관, 차분하고 정확한 사람
+DARIO | 다리오 피오레 — 로마의 분석관, 경매 도록과 서류를 찾는다
+MARIA | 마리아 보르그 — 팔라초 분석가, 고인 공증인의 조카
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 로마에서 연결한다
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 극장 프롬프터
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디의 집에서 통화
+
+# SCENE 1 — [일상] COLAZIONE E AURICOLARE
+CAMILLA: Buongiorno, maestro, mi senti? Io ti sento benissimo, e ti sento anche masticare, quindi presumo che tu abbia davanti una brioche con la granita. Dimmi solo sì con un colpo di tosse, così non sembri un uomo che parla da solo al bancone.
+> 안녕하세요, 마에스트로, 들려요? 저는 아주 잘 들리고, 씹는 소리까지 들려서 앞에 그라니타와 브리오슈가 있다고 짐작해요. 기침 한 번으로 «예»라고 해요. 그래야 카운터에서 혼잣말하는 사람처럼 안 보이니까.
+LUCA: Ehm. Sì, la brioche c'è, ed è così buona che quasi mi dispiace essere in servizio. Il barista mi ha già chiesto che cosa ho nell'orecchio, e io gli ho risposto che è un podcast sul restauro.
+> 으흠. 응, 브리오슈가 있고 너무 맛있어서 근무 중인 게 거의 아쉬울 정도야. 바리스타가 귀에 뭐가 있냐고 벌써 물었는데, 복원에 관한 팟캐스트라고 대답했어.
+CAMILLA: Ottima copertura, perché è la verità: il podcast si chiama «Il restauro in cuffia», ho registrato io una puntata finta tre anni fa, e se qualcuno ti chiede di che cosa parla, tu dici «di cracchi e di vernici». Adesso ripassiamo i segnali, che sono tre e non si discutono.
+> 훌륭한 위장이에요, 사실이니까. 팟캐스트 이름은 «이어폰 속 복원»이고 3년 전에 제가 가짜 회차를 하나 녹음했어요. 누가 무슨 내용이냐고 물으면 «균열과 니스 이야기»라고 해요. 이제 신호를 복습해요, 세 개고 논의하지 않아요.
+LUCA: Dimmi pure, ma facciamo in fretta: sono una persona che odia aspettare, e questa mattina ho già aspettato un caffè che non è arrivato, perché qui la granita è un'alternativa e non un complemento.
+> 말해 봐, 그런데 빨리. 나는 기다리는 걸 싫어하는 사람이고 오늘 아침에도 오지 않은 커피를 기다렸어. 여기서는 그라니타가 보충이 아니라 대체품이거든.
+CAMILLA: Primo segnale: se dici «metto in pausa», io non parlo più finché non dici «riprendo». Secondo: se dici «puoi ripetermi l'ultimo minuto?», significa che ti serve una spiegazione semplice e io la do in venti secondi. Terzo: se dici «che bella luce», vuol dire che hai trovato qualcosa e io ti dico che cosa guardare.
+> 첫째, «일시정지할게»라고 하면 «재개할게»라고 할 때까지 제가 말하지 않아요. 둘째, «마지막 1분만 다시 말해 줄래?»라고 하면 쉬운 설명이 필요하다는 뜻이고 20초로 해 줘요. 셋째, «빛이 참 좋네»라고 하면 뭔가 발견했다는 뜻이고 제가 무엇을 볼지 말해 줘요.
+LUCA: «Che bella luce» lo so già dire, di solito lo dico quando l'unica finestra della stanza è sul muro di un altro palazzo. Ma c'è una cosa che non mi hai ancora spiegato: che cosa devo fare esattamente, in uno studio privato, con un quadro che non conosco?
+> «빛이 참 좋네»는 이미 할 줄 알아. 보통 방의 유일한 창이 다른 건물 벽을 향할 때 쓰는 말이지. 하지만 아직 설명해 주지 않은 게 있어. 모르는 그림을 두고 개인 서재에서 정확히 무엇을 해야 해?
+CAMILLA: Fai il restauratore, che è il lavoro più bello per guardare senza che nessuno si insospettisca. Compili una scheda dello stato di conservazione: fronte, retro, bordi, vernice, crepe, ritocchi. Ogni voce è una scusa per osservare, e ogni osservazione è un indizio che io poi leggo.
+> 복원가 노릇을 하는 거예요. 누구도 의심하지 않고 관찰할 수 있는 가장 좋은 일이니까요. 상태 기록표를 써요. 앞면, 뒷면, 가장자리, 니스, 균열, 덧칠. 항목 하나하나가 관찰할 핑계고 관찰 하나하나가 제가 읽을 단서예요.
+LUCA: Quindi, in pratica, un questionario che mi autorizza a guardare dietro un quadro senza sembrare un ladro. Mi piace, ha la stessa aria di un menu: ogni voce promette qualcosa e alla fine il conto lo paga qualcun altro.
+> 그러니까 사실상 도둑처럼 보이지 않고 그림 뒤를 봐도 되게 해 주는 설문지네. 마음에 들어, 메뉴 같은 분위기야. 항목마다 뭔가를 약속하고 결국 계산은 다른 사람이 하지.
+CAMILLA: E poi c'è la parte che sembra una piccola noia ma è decisiva: fotografa tutto con la luce radente, cioè con la lampada tenuta quasi parallela alla tela. Una crepa vera e una crepa finta si somigliano di fronte, ma di fianco la luce le tradisce.
+> 그다음은 사소한 귀찮음처럼 보여도 결정적인 부분이에요. 사광, 즉 램프를 캔버스와 거의 평행하게 들고 전부 찍어요. 진짜 균열과 가짜 균열은 정면에서는 닮았지만 옆에서 보면 빛이 폭로해요.
+LUCA: Ricevuto. E se il Commendatore mi chiede perché sto fotografando il retro, gli dico che è la prassi, che nel mestiere si documenta prima di toccare, e che un restauratore che non fotografa è un chirurgo senza cartella clinica.
+> 알았어요. 사령관이 왜 뒷면을 찍느냐고 물으면 관행이라고 하겠어요. 이 일에서는 손대기 전에 기록하고, 사진을 안 찍는 복원가는 진료기록이 없는 외과의사라고요.
+CAMILLA: Perfetto, ti prendo una percentuale sulla battuta. Ultima cosa, e questa te la dico con la voce seria: tu sei solo, io sono un orecchio, e un orecchio non può fermare una mano. Se qualcosa ti sembra pericoloso, dici «metto in pausa» e te ne vai a fare un caffè.
+> 완벽해요, 그 농담에서 수수료를 받아야겠네요. 마지막은 진지한 목소리로 말할게요. 당신은 혼자이고 저는 귀일 뿐이고, 귀는 손을 막을 수 없어요. 뭔가 위험해 보이면 «일시정지할게»라고 하고 커피나 마시러 나가요.
+LUCA: Non ho mai detto che io mi spaventi per un quadro. Mi spavento per le persone che lo comprano, e quelle di solito lasciano la mancia più alta di tutti.
+> 그림 때문에 겁먹는다고 한 적은 없어. 나는 그림을 사는 사람들이 무서워. 그런 사람들은 보통 팁을 제일 많이 두고 가거든.
+CAMILLA: Bene, allora vai. E ricordati che una brioche mangiata prima di una crepa non si perdona: lasciati un angolo di granita, da brava persona, per quando torni.
+> 좋아요, 그럼 가요. 그리고 균열을 보기 전에 먹은 브리오슈는 용서받지 못한다는 것도 기억해요. 착한 사람답게 돌아올 때 먹을 그라니타 한 귀퉁이는 남겨 둬요.
+LUCA: Lo farò, ma non prometto che sia la stessa granita. Se non torno entro mezzogiorno, vuol dire che il Commendatore mi ha offerto un caffè vero, e in quel caso non chiedermi niente fino alle due.
+> 그렇게 할게, 같은 그라니타일지는 약속 못 하지만. 정오까지 안 돌아오면 사령관이 진짜 커피를 줬다는 뜻이니까 그땐 두 시까지 아무것도 묻지 마.
+
+# SCENE 2 — LO STUDIO DEL COMMENDATORE
+SANFILIPPO: Maestro Messina, benvenuto, e mi perdoni se la faccio entrare dalla porta del giardino: il portone è sotto restauro anche lui, e in questa casa tutto è sempre sotto restauro tranne me. Prego, questa è la mia stanza preferita, e quel quadro sul cavalletto è la ragione per cui l'ho cercata.
+> 메시나 마에스트로, 어서 오세요. 정원 문으로 모셔서 죄송합니다. 정문도 수리 중이고 이 집에서는 저만 빼고 전부 늘 수리 중이거든요. 자, 이 방이 제가 제일 좋아하는 방이고 저 이젤 위의 그림이 제가 당신을 찾은 이유입니다.
+LUCA: Commendatore, la ringrazio per la fiducia, ma devo essere onesto: oggi non toccherò niente. Prima si guarda, si fotografa, si compila una scheda, e solo dopo si decide se pulire, consolidare o lasciare in pace. È la regola che rende un restauro reversibile e non una vendetta.
+> 사령관님, 믿어 주셔서 감사합니다만 솔직히 말씀드리면 오늘은 아무것도 손대지 않겠습니다. 먼저 보고 찍고 기록표를 쓰고, 그다음에야 닦을지 보강할지 그냥 둘지 정합니다. 복원을 복수가 아닌 되돌릴 수 있는 일로 만드는 규칙입니다.
+SANFILIPPO: Una regola eccellente, e la rispetto in anticipo. Io mi siedo qui con il giornale e il mio caffè, in silenzio, come uno spettatore al teatro: lei lavori, e se ha bisogno di qualcosa suoni quel campanello, e la signora Nina arriverà con le mandorle.
+> 훌륭한 규칙이고 미리 존중하겠습니다. 저는 여기 신문과 커피와 함께 극장 관객처럼 조용히 앉아 있겠습니다. 일하세요. 필요한 게 있으면 저 벨을 누르시면 니나 부인이 아몬드를 들고 올 겁니다.
+CAMILLA: Eccolo, il Commendatore con il giornale: è la posa di chi ti guarda senza farsi vedere mentre ti guarda. Tu fingi di non accorgerti, e intanto leggi il quadro dall'alto verso il basso come un libro.
+> 나왔네요, 신문을 든 사령관. 보는 걸 들키지 않으면서 당신을 보는 사람의 자세예요. 모르는 척하면서 그림을 책처럼 위에서 아래로 읽어요.
+LUCA: Intanto dico quello che vedo, Commendatore, perché amo il rumore dei miei pensieri. Un «Ritratto di signora con ventaglio», olio su tela, circa novanta per settantatré, ambientato nella seconda metà dell'Ottocento: un abito blu notte, un fondo bruno e un viso con un'espressione di chi sa già come finisce la serata.
+> 제가 보는 것을 말씀드릴게요, 사령관님. 제 생각이 내는 소리를 좋아해서요. «부채를 든 부인의 초상», 캔버스에 유채, 대략 90×73cm, 19세기 후반 배경이고 밤색 파랑 드레스, 갈색 배경, 저녁이 어떻게 끝날지 이미 아는 사람의 표정이네요.
+SANFILIPPO: Che bella descrizione: la signora è un'antenata, o almeno così mi piace pensare. La attribuiscono a Francesco Paolo Ruvolo, un pittore palermitano di cui si sa poco e si vende molto, e ho persino il certificato, perché in questa casa i quadri sono più documentati dei parenti.
+> 참 좋은 묘사군요. 부인은 조상이거나 적어도 저는 그렇게 생각하고 싶습니다. 팔레르모 화가 프란체스코 파올로 루볼로의 작품으로 보는데, 알려진 건 적고 팔리는 건 많은 화가죠. 감정서까지 있습니다. 이 집에서 그림은 친척보다 기록이 잘 되어 있거든요.
+LUCA: Il certificato è un documento importante, e io lo guardo volentieri, ma lo metto da parte per ora. Un restauratore deve leggere prima il quadro, e solo dopo la carta, altrimenti la carta gli suggerisce che cosa vedere, e questo è il modo migliore per sbagliare con eleganza.
+> 감정서는 중요한 서류고 기꺼이 보겠습니다만 지금은 옆에 두겠습니다. 복원가는 그림을 먼저 읽고 종이를 나중에 읽어야 합니다. 안 그러면 종이가 무엇을 볼지 알려 주고, 그건 우아하게 틀리는 가장 좋은 방법이니까요.
+SANFILIPPO: Una massima che farei scrivere sul muro. Eccolo comunque, il certificato, nella cartellina azzurra: firmato dal professor Egidio Brancato, perito del tribunale, due anni fa. «Autentico, Ruvolo, bottega palermitana, valore stimato un milione e duecentomila euro». Lo lascio qui, così lo consulta quando vuole.
+> 벽에 써 붙이고 싶은 격언이군요. 어쨌든 여기 감정서가 있습니다, 하늘색 서류철에. 2년 전 법원 감정인 에지디오 브란카토 교수의 서명이 있고, «진품, 루볼로, 팔레르모 공방, 추정 가치 120만 유로». 여기 두겠습니다, 원하실 때 보세요.
+CAMILLA: Un milione e duecentomila, hai sentito. Per un pittore «di cui si sa poco» è una cifra da pittore famoso, e questo è già un primo odore, ma ricordati: un odore non è un indizio. Per ora sorridi e non commentare il prezzo.
+> 120만, 들었죠. «알려진 게 적은» 화가에게는 유명 화가의 금액이고 벌써 첫 냄새가 나요. 하지만 냄새는 단서가 아니라는 걸 기억해요. 지금은 웃고 가격에 대해 말하지 마요.
+LUCA: Un milione e duecentomila euro è una cifra che mi fa tremare le mani, Commendatore, e io non voglio lavorare con le mani che tremano. Mi permette di prendere un campioncino piccolissimo, meno di un millimetro, da un bordo dove la pittura è già caduta? Fa parte della diagnosi, e non si vede.
+> 120만 유로는 제 손을 떨게 하는 금액이고 저는 손이 떨리는 채로 일하고 싶지 않습니다. 이미 칠이 떨어진 가장자리에서 아주 작은 시료를, 1밀리미터도 안 되는 걸 떼어 가도 될까요? 진단의 일부이고 눈에 띄지 않습니다.
+SANFILIPPO: Naturalmente, maestro, un campione serve a conoscere, e conoscere è l'unica forma di rispetto. Lo scriva sulla scheda e firmo io il consenso: cosa vuole che sia un millimetro, in confronto a un secolo e mezzo di storia?
+> 물론이죠, 마에스트로. 시료는 알기 위한 것이고 아는 것이야말로 유일한 존중입니다. 기록표에 적으시면 제가 동의서에 서명하죠. 150년 역사에 견주면 1밀리미터가 무엇이겠습니까?
+CAMILLA: Ha detto sì, e ha detto sì per iscritto: questo è oro puro, perché un consenso firmato vale più di dieci sorrisi. Adesso lo ringrazi e gli chieda un tavolo con la luce da una sola direzione, come se fosse un capriccio da artista.
+> 예라고 했고 서면으로 했어요. 순금이에요, 서명된 동의는 미소 열 번보다 값어치가 있으니까. 이제 감사 인사를 하고 예술가의 변덕인 척 한쪽 방향에서만 빛이 오는 책상을 부탁해요.
+LUCA: Un'ultima richiesta da artista capriccioso, Commendatore: chiudere le tende della finestra a sinistra e lasciare soltanto la lampada sulla scrivania. La luce di una mattina siciliana è generosa, ma per le crepe è troppo allegra.
+> 변덕스러운 예술가의 마지막 부탁입니다, 사령관님. 왼쪽 창의 커튼을 닫고 책상 램프만 남겨 주세요. 시칠리아 아침빛은 너그럽지만 균열에게는 너무 명랑합니다.
+SANFILIPPO: Ma certo, ma certo, qui si lavora come a teatro: luce di scena e silenzio in sala. Nina, le tende, per favore. Io intanto resto nella mia poltrona, e se il maestro vuole parlare con il suo podcast, faccia pure: in questa casa nessuno ha mai disturbato un monologo.
+> 물론이죠, 물론. 여기서는 극장처럼 일합니다. 무대 조명과 객석의 침묵. 니나, 커튼 부탁해요. 저는 제 안락의자에 있겠고 마에스트로가 팟캐스트와 이야기하고 싶으면 하세요. 이 집에서 독백을 방해한 사람은 없으니까요.
+
+# SCENE 3 — LA TELA E LA CREPA
+LUCA: Che bella luce, Commendatore. Con questa lampada quasi orizzontale, la superficie sembra un campo arato al tramonto: ogni piccola crepa fa la sua ombra, e a me piace sapere come cresce un campo prima di giudicare il raccolto.
+> 빛이 참 좋네요, 사령관님. 이 거의 수평인 램프 아래에서 표면이 해 질 녘 갈아 놓은 밭 같아요. 균열마다 작은 그림자를 만들고 저는 수확을 판단하기 전에 밭이 어떻게 자랐는지 알고 싶어요.
+CAMILLA: «Che bella luce»: perfetto, e ti ascolto. Guarda la rete delle crepe e dimmi a bassa voce una cosa sola: sono tutte uguali? Una crepa naturale nasce dove la tela si muove, sotto i listelli del telaio, agli angoli, e ha dimensioni diverse come i rami di un albero.
+> «빛이 참 좋네»라, 완벽해요, 듣고 있어요. 균열의 그물을 보고 낮은 목소리로 하나만 말해요. 전부 똑같은가요? 자연 균열은 캔버스가 움직이는 곳, 틀의 가로대 아래와 모서리에서 생기고 나뭇가지처럼 크기가 제각각이에요.
+LUCA: No, non sono per niente diverse, ed è questo che mi preoccupa. Ho una griglia di crepe quasi identiche per tutto il quadro, dalla guancia della signora al margine del ventaglio, e non vedo nessuna differenza sopra il telaio: sembrano fatte con il rullo da pasticciere.
+> 아니, 전혀 다르지 않고 그게 신경 쓰여. 부인의 뺨부터 부채 가장자리까지 그림 전체에 거의 똑같은 균열의 격자가 있고 틀 위쪽에도 차이가 안 보여. 제과용 밀대로 만든 것 같아.
+CAMILLA: Ecco, la prima frase che mi piace: «rullo da pasticciere». Sono le crepe indotte, quelle che si ottengono arrotolando la tela, scaldandola o stendendo una vernice che si spacca da sola. Una crepa vera attraversa vernice, colore e preparazione insieme, mentre una finta si ferma spesso a un solo strato.
+> 첫 번째 마음에 드는 문장이에요, «제과용 밀대». 이게 유도된 균열이에요, 캔버스를 말거나 가열하거나 저절로 갈라지는 니스를 발라서 얻죠. 진짜 균열은 니스·물감·바탕층을 함께 가로지르고 가짜는 종종 한 겹에서 멈춰요.
+LUCA: Puoi ripetermi l'ultimo minuto? Voglio capire bene prima di guardarmi la faccia nello specchio, perché devo trovare un modo di verificare senza mettere nessuna mano su una cosa che costa quanto un appartamento.
+> 마지막 1분만 다시 말해 줄래? 거울에 내 얼굴을 보기 전에 정확히 이해하고 싶어. 아파트 한 채 값인 물건에 손을 대지 않고 확인할 방법을 찾아야 하니까.
+CAMILLA: Venti secondi. Guarda dentro una crepa con la lente da quindici ingrandimenti: se ci vedi dentro sporco antico, grigio e compatto, come polvere dentro una grondaia, la crepa è vecchia. Se il fondo è pulito, oppure scuro come inchiostro steso con un pennellino, qualcuno ha sporcato la crepa per farla sembrare antica.
+> 20초예요. 15배 확대경으로 균열 안을 봐요. 빗물받이 속 먼지처럼 회색에 단단하게 엉긴 오래된 때가 보이면 균열이 오래된 거예요. 바닥이 깨끗하거나 작은 붓으로 바른 잉크처럼 어두우면 누군가 오래돼 보이게 균열을 더럽힌 거예요.
+LUCA: Lo guardo con calma, e mi serve un attimo, Commendatore: il lavoro dei restauratori sembra un momento di stasi, ma in realtà è una piccola caccia. Ecco, il fondo delle crepe è nero perfetto e lucido, come se qualcuno l'avesse tracciato con una penna fine.
+> 천천히 보겠습니다, 잠깐만요, 사령관님. 복원가의 일은 정지된 순간처럼 보이지만 실은 작은 사냥입니다. 보세요, 균열 바닥이 완벽한 검정에 윤이 나서 누가 가는 펜으로 그은 것 같아요.
+SANFILIPPO: Non si preoccupi, maestro, i quadri antichi sono come i vecchi parenti: hanno rughe, e le rughe non vanno giudicate. Lei guardi quanto vuole: a me interessa soltanto che il lavoro sia fatto bene, e che il quadro sia pronto per la cerimonia di giugno in chiesa.
+> 걱정 마세요, 마에스트로. 오래된 그림은 늙은 친척 같아서 주름이 있고 주름은 판단하는 게 아닙니다. 원하는 만큼 보세요. 저는 일이 잘 되어서 6월 성당 기념식에 그림이 준비되기만 하면 됩니다.
+CAMILLA: «La cerimonia di giugno in chiesa»: segnatelo, perché un quadro privato che deve comparire in una cerimonia di chiesa è un quadro che cambia di mano o di stato. Adesso gira la tela e guardiamo il retro, che è più sincero del davanti.
+> «6월 성당 기념식», 적어 둬요. 개인 소장 그림이 성당 기념식에 나온다면 주인이나 지위가 바뀌는 그림이에요. 이제 캔버스를 돌려 뒷면을 봐요, 앞면보다 솔직하니까.
+LUCA: Posso girarlo, Commendatore, con i guanti? Il retro è come la schiena di una persona: non mente mai, e di solito non è stato truccato con tanta cura quanto la faccia.
+> 장갑을 끼고 돌려 봐도 될까요, 사령관님? 뒷면은 사람의 등 같아서 거짓말을 하지 않고, 보통 얼굴만큼 정성 들여 꾸미지 않습니다.
+SANFILIPPO: Faccia pure, ma con il suo ritmo: io ho avuto cura di questa tela per anni, e immagino che l'ultima persona a girarla sia stato il perito. Nina, porti il vassoio, per favore, che il maestro merita un po' di zucchero mentre lavora.
+> 하세요, 다만 본인 속도로. 저는 이 캔버스를 오래 아껴 왔고 마지막으로 돌려 본 사람은 감정인이었을 겁니다. 니나, 쟁반을 가져와요. 마에스트로가 일하는 동안 설탕이 좀 필요하겠어요.
+CAMILLA: Descrivimi la trama della tela: la vedi dal retro, e anche dal bordo piegato sul telaio. Una tela antica è tessuta a mano o su telai stretti: i fili hanno spessori irregolari, qualche nodo, e le righe non sono mai perfette come un foglio quadrettato.
+> 캔버스의 직조를 설명해 줘요. 뒷면과 틀에 접힌 가장자리에서 보여요. 오래된 캔버스는 손이나 좁은 직기로 짜서 실 굵기가 불규칙하고 매듭이 좀 있고 줄이 모눈종이처럼 완벽하지 않아요.
+LUCA: La trama è molto regolare, quasi industriale, con un filo sottile e uniforme: sembra il tessuto che si compra in rotolo. Però il bordo ha un colore giallo tabacco, e i chiodi sembrano vecchi, ma le teste dei chiodi sono tutte ossidate allo stesso modo, come se le avessero sistemate in una sera sola.
+> 직조가 매우 규칙적이고 거의 공장제 같아요. 가는 실이 균일한 걸 보면 두루마리로 파는 천 같고요. 그런데 가장자리는 담배색 노란색이고 못도 낡아 보이지만 못 머리가 전부 똑같이 산화돼서 하룻밤에 정리한 것 같아요.
+CAMILLA: Chiodi ossidati tutti uguali e tela regolare: tieni a mente queste due cose, ma non cantare vittoria. Una tela industriale può essere un rifacimento antico, e un restauro del Novecento può averla messa su un telaio nuovo: stiamo raccogliendo indizi, non una sentenza.
+> 똑같이 산화된 못과 규칙적인 캔버스, 이 둘을 기억하되 승리를 외치지 마요. 공장제 천은 오래된 보수일 수도 있고 20세기 복원이 새 틀에 올렸을 수도 있어요. 우리는 판결이 아니라 단서를 모으고 있어요.
+LUCA: Concordo, e per questo scrivo sulla scheda soltanto «trama regolare, fissaggi omogenei, da approfondire». È una frase onesta e noiosa, che è la miglior combinazione per chi vuole evitare problemi.
+> 동의해요, 그래서 기록표에는 «직조 규칙적, 고정 상태 균질, 추가 확인 필요»만 쓰겠어요. 정직하고 지루한 문장이고, 문제를 피하고 싶은 사람에게 가장 좋은 조합이죠.
+SANFILIPPO: Maestro, devo scusarmi, ho una telefonata che non posso rimandare con un amico di Tripoli. La lascio con la signora Nina e con le sue mandorle, e torno tra mezz'ora: faccia come se fosse a casa sua, ma senza spostare le statuette, che a mia moglie, buonanima, erano molto care.
+> 마에스트로, 죄송합니다. 미룰 수 없는 트리폴리 친구와의 통화가 있어요. 니나와 아몬드와 함께 두고 30분 뒤에 돌아오겠습니다. 집처럼 편히 하시되 작은 조각상은 옮기지 마세요, 돌아가신 아내가 아꼈거든요.
+CAMILLA: Trenta minuti da solo, e un uomo che esce dicendo «Tripoli»: due buone notizie in una frase. Fai una cosa semplice: fotografa il retro intero, il telaio, ogni etichetta, ogni timbro anche sporco, e poi riprendi i bordi con la luce radente. Facciamolo in ordine, senza correre.
+> 혼자 있는 30분에 «트리폴리»를 말하고 나가는 남자라니, 한 문장에 좋은 소식 둘이에요. 단순하게 해요. 뒷면 전체, 틀, 모든 라벨, 더러운 것이라도 모든 도장을 찍고 가장자리를 사광으로 다시 찍어요. 서두르지 말고 순서대로 해요.
+
+# SCENE 4 — [일상] PANELLE AL MERCATO
+CAMILLA: Eccomi, finalmente ti vedo in faccia! Sono atterrata stamattina e ho lasciato la valigia in albergo, quindi ora pretendo il pranzo di cui tutti parlano a Palermo. Dove mi porti, maestro Messina, a un posto per turisti o a un posto vero?
+> 드디어 얼굴을 보네요! 오늘 아침에 도착해서 짐은 호텔에 두었으니 이제 팔레르모 사람들이 다 말하는 점심을 요구해요. 어디로 데려가요, 메시나 마에스트로, 관광객용 가게예요, 진짜 가게예요?
+LUCA: Al mercato, dove c'è un signore che prepara le panelle da quarant'anni e non ha mai alzato il prezzo, perché dice che il prezzo non è una opinione, è una promessa. Prendiamo panelle, crocchè, due arancine e un panino con la milza, se hai lo stomaco di un restauratore.
+> 시장으로요. 40년째 파넬레를 만들면서 가격을 한 번도 안 올린 아저씨가 있어요. 가격은 의견이 아니라 약속이라고 하거든요. 파넬레, 크로케, 아란치니 두 개, 그리고 복원가의 위장이 있다면 비장 샌드위치도 먹죠.
+CAMILLA: Lo stomaco di un restauratore resiste a solventi e a gente educata, quindi la milza non mi spaventa. Ma intanto ti dico che il tuo servizio fotografico del retro è eccellente: ho visto sedici etichette e timbri, e tre sono davvero interessanti.
+> 복원가의 위장은 용제와 예의 바른 사람들도 견디니 비장은 무섭지 않아요. 그런데 뒷면 사진 촬영은 훌륭했어요. 라벨과 도장 열여섯 개를 봤고 그중 세 개는 정말 흥미로워요.
+LUCA: Prima di parlare dei timbri, mangia, che le panelle fredde sono un peccato. Allora, spiegami come una persona che deve dirlo a suo padre in dieci minuti: perché i pigmenti sono una prova più forte delle crepe? Le crepe le vedo, i pigmenti no.
+> 도장 얘기 전에 먹어요, 식은 파넬레는 죄악이에요. 자, 아버지에게 10분 안에 말해야 하는 사람처럼 설명해 줘. 왜 안료가 균열보다 더 강한 증거야? 균열은 보이지만 안료는 안 보여.
+CAMILLA: Perché la crepa si può imitare, ma un pigmento ha una data di nascita. Il bianco di piombo si usa da secoli, il bianco di zinco entra nell'Ottocento, ma il bianco di titanio, quello delle pitture moderne, si diffonde solo dopo gli anni Venti del Novecento. Se lo trovo in un quadro del 1860, quel quadro non può essere del 1860.
+> 균열은 흉내 낼 수 있지만 안료에는 출생일이 있으니까요. 연백은 수 세기 전부터 쓰이고 아연백은 19세기에 들어오지만 현대 물감의 흰색인 티타늄 화이트는 20세기 1920년대 이후에야 퍼져요. 1860년 그림에서 그걸 찾으면 그 그림은 1860년 작품일 수 없어요.
+LUCA: Quindi è come trovare un telefonino in un film in costume: il pubblico non se ne accorge per dieci minuti, ma poi basta un attimo e l'incantesimo si rompe. Mio padre direbbe che è un errore di scena.
+> 그러니까 사극 영화에서 휴대폰을 발견하는 것과 같네. 관객은 10분쯤 모르지만 한순간에 마법이 깨지지. 아버지라면 무대 실수라고 하실 거야.
+CAMILLA: Esatto, e infatti il falsario deve essere un buon scenografo ma anche un buon chimico, perché i colori sbagliati lo tradiscono. Per scoprirli non si porta via il quadro: si usa uno strumento portatile, una specie di pistola a raggi X, che legge gli elementi chimici sulla superficie senza toccarla.
+> 맞아요, 그래서 위조범은 좋은 무대미술가이자 좋은 화학자여야 해요. 틀린 색이 그를 배신하니까요. 알아내려고 그림을 가져가지 않고 휴대용 기기, 일종의 X선 총으로 표면을 건드리지 않고 화학 원소를 읽어요.
+LUCA: E questa pistola, scusa, entra in uno studio privato senza che il Commendatore si faccia delle domande? Io ho già dovuto giustificare un microcampione, e il Commendatore ha un orecchio più fine del mio.
+> 그런데 그 총이 사령관이 의문을 갖지 않고 개인 서재에 들어가나? 나는 이미 시료를 정당화해야 했고 사령관은 내 귀보다 예민한 귀를 가졌어.
+CAMILLA: Arrivo come consulente scientifica del cantiere della pala di San Gaetano: ho già chiesto a Don Pino di presentarmi, e lui ha risposto che per un restauro «ci vuole un po' di scienza, ma anche una bella cena». Lo strumento sembra un grosso phon grigio, e i signori di una certa età non temono mai un phon.
+> 산 가에타노 제단화 공사장의 과학 자문으로 들어가요. 이미 돈 피노에게 소개를 부탁했고 신부님은 복원에는 «약간의 과학, 그리고 좋은 저녁 식사도 필요하다»고 했어요. 기기는 커다란 회색 헤어드라이어처럼 생겼고 나이 지긋한 신사들은 헤어드라이어를 무서워하지 않죠.
+LUCA: E gli altri strumenti? Ho sentito parlare di raggi ultravioletti, raggi X e infrarossi, e ammetto che sono parole che capisco soltanto quando sono in un menu a degustazione di una clinica.
+> 다른 도구는? 자외선, X선, 적외선 얘기를 들었는데, 병원 코스 요리 메뉴에 있을 때만 이해하는 단어라는 걸 인정해.
+CAMILLA: Te li spiego con il cibo, come piace a Dario. L'ultravioletto è la lampada nera: una vernice antica brilla verdolina, i ritocchi recenti restano scuri come macchie di caffè su una tovaglia. I raggi X sono come una radiografia: i colori con il piombo restano chiari e mostrano quello che c'è sotto. L'infrarosso invece attraversa certe pitture e fa vedere il disegno a carboncino.
+> 다리오 취향대로 음식으로 설명할게요. 자외선은 검은 램프예요. 오래된 니스는 연초록으로 빛나고 최근 덧칠은 식탁보 위 커피 얼룩처럼 어둡게 남아요. X선은 엑스레이 사진 같아서 납이 든 색은 하얗게 남아 아래에 뭐가 있는지 보여 줘요. 적외선은 어떤 물감을 통과해서 목탄 밑그림을 보여 줘요.
+LUCA: Fammi riassumere come un cameriere: lampada nera per le vernici e i ritocchi, raggi X per il piombo e gli strati nascosti, infrarosso per il disegno sotto la pittura. Mi sembra un menu di tre portate e sei una bravissima cuoca.
+> 웨이터처럼 요약해 볼게. 검은 램프는 니스와 덧칠, X선은 납과 숨은 층, 적외선은 그림 아래 밑그림. 세 코스 메뉴 같고 당신은 아주 훌륭한 요리사야.
+CAMILLA: Ti do un otto, perché hai dimenticato il caffè finale: ogni analisi ha una conclusione, e senza una carta della storia del quadro, cioè la provenienza, anche la miglior analisi è una frase senza soggetto. Dobbiamo capire chi l'ha avuto, da quando, e con quali documenti.
+> 8점 줄게요, 마지막 커피를 빼먹었으니까요. 모든 분석에는 결론이 있고 그림의 이력, 즉 출처 서류가 없으면 최고의 분석도 주어 없는 문장이에요. 누가 가졌는지, 언제부터인지, 어떤 서류로인지 알아야 해요.
+LUCA: Accetto l'otto, ma chiedo il bis di panelle. E dimmi una cosa onesta: se tutto è davvero falso, perché mai un uomo ricco e educato avrebbe un finto Ruvolo sul cavalletto con un certificato da un milione e duecentomila?
+> 8점은 받고 파넬레 앙코르를 요청할게요. 그리고 솔직히 말해 줘. 전부 정말 가짜라면, 왜 부유하고 교양 있는 남자가 120만 유로 감정서가 붙은 가짜 루볼로를 이젤에 놓았을까?
+CAMILLA: Questa è la domanda giusta, e la risposta non sta nella pittura ma nella carta. Un falso con un certificato alto non serve a decorare una parete: serve a far dire a un documento che c'è un valore dove non c'è. E un valore scritto si può regalare, prestare o far pagare a qualcun altro.
+> 바로 그 질문이에요, 답은 그림이 아니라 종이에 있어요. 높은 감정서가 붙은 가짜는 벽을 장식하려는 게 아니라 서류에게 없는 곳에 가치가 있다고 말하게 하려는 거예요. 그리고 쓰인 가치는 선물하거나 빌려주거나 다른 사람에게 지불하게 할 수 있어요.
+
+LUCA: Un valore scritto che si regala o si presta: mi piace poco, perché somiglia a un debito che non fa rumore. Però ti confesso che adesso capisco perché Vittoria dà le istruzioni vere a tavola: davanti a una panella, anche una cosa brutta sembra una cosa che si può spiegare.
+> 쓰인 가치를 선물하거나 빌려준다니 마음에 안 들어, 소리 없는 빚 같아서. 하지만 이제 비토리아가 왜 식탁에서 진짜 지시를 내리는지 알겠어. 파넬레 앞에서는 나쁜 일도 설명할 수 있는 일처럼 보이거든.
+CAMILLA: E allora finisci l'arancina, perché oggi pomeriggio ci aspetta lo studio del Commendatore, e io voglio vedere la sua faccia quando gli dico che ho bisogno di una lampada nera e di un po' di buio. Gli uomini sicuri di sé di solito chiudono le tende con piacere, finché non scoprono il motivo.
+> 그럼 아란치니를 끝내요. 오늘 오후에는 사령관의 서재가 기다리고, 검은 램프와 약간의 어둠이 필요하다고 말할 때 그의 얼굴을 보고 싶어요. 자신만만한 남자들은 보통 이유를 알기 전까지는 기꺼이 커튼을 닫으니까요.
+
+# SCENE 5 — LA LUCE NERA
+SANFILIPPO: Maestro Messina, ecco la sua collega: la dottoressa De Angelis, mi ha presentato Don Pino per telefono con un entusiasmo che di solito riserva soltanto alle sagre. Dottoressa, benvenuta, e mi dica pure se la mia casa le sembra abbastanza polverosa per una scienziata.
+> 메시나 마에스트로, 동료분이 오셨군요. 데 안젤리스 박사님, 돈 피노가 평소엔 축제에만 아끼는 열정으로 전화로 소개해 주셨습니다. 박사님, 어서 오세요. 제 집이 과학자께 충분히 먼지가 있어 보이는지 말씀해 주세요.
+CAMILLA: Commendatore, è un piacere, e mi scusi se arrivo con una valigetta che sembra un phon e una lampada che sembra un'idea strana: sono qui per la pala di San Gaetano, ma Don Pino mi ha detto che lei è stato così gentile da lasciare al maestro anche questo quadro, e io non resisto ai quadri.
+> 사령관님, 반갑습니다. 헤어드라이어 같은 가방과 이상한 아이디어 같은 램프를 들고 와서 죄송합니다. 저는 산 가에타노 제단화 건으로 왔는데 돈 피노가 사령관님이 이 그림도 마에스트로에게 맡기는 친절을 베풀었다고 해서요. 저는 그림 앞에서 못 참아요.
+SANFILIPPO: Ma certo, la scienza è la benvenuta, purché sia discreta. Se vuole misurare, misuri: io starò qui, e quando uscirò per la telefonata con Tripoli, la signora Nina vi porterà il tè. La prego soltanto di dire a me, prima che a chiunque altro, se trova qualche problema.
+> 물론이죠, 과학은 신중하기만 하면 환영입니다. 재고 싶으시면 재세요. 저는 여기 있다가 트리폴리 통화를 하러 나갈 때 니나 부인이 차를 갖다 드릴 겁니다. 문제가 있으면 누구보다 제게 먼저 말씀해 주세요.
+CAMILLA: Lo farò volentieri, anche perché in questo mestiere i problemi sono come i sassolini nelle scarpe: meglio parlarne subito. Luca, ecco lo strumento, e adesso tengo la finestra della misura di due millimetri sul bianco del colletto, che è il bianco più grosso del quadro.
+> 기꺼이 그러겠습니다. 이 일에서 문제는 신발 속 자갈 같아서 바로 말하는 게 낫죠. 루카, 기기예요. 이제 그림에서 가장 큰 흰색인 깃의 흰색에 2밀리미터 측정창을 대요.
+LUCA: Ti ascolto, e intanto scrivo il valore sulla scheda. Il display mostra una lista di simboli: piombo, zinco, calcio, ferro, e una riga con scritto titanio che, se non sbaglio, sale molto più dei vicini. Camilla, questa è la riga che cercavamo?
+> 듣고 있고 수치는 기록표에 써요. 화면에 기호 목록이 나와요. 납, 아연, 칼슘, 철, 그리고 티타늄이라고 쓰인 줄이 있는데 내가 틀리지 않았다면 이웃들보다 훨씬 높게 올라가요. 카밀라, 우리가 찾던 줄이야?
+CAMILLA: Sì, ed è una riga alta come una torre: titanio nel bianco del colletto, nella luce sul ventaglio e nelle lumeggiature della guancia. Il bianco di piombo c'è, ma è poco; il resto è un bianco da pittura moderna. Per un quadro dichiarato dell'Ottocento, è come trovare una cerniera lampo in un abito del Settecento.
+> 네, 탑처럼 높은 줄이에요. 깃의 흰색, 부채 위의 빛, 뺨의 하이라이트에 티타늄이 있어요. 연백은 있지만 적고 나머지는 현대 물감의 흰색이에요. 19세기라고 선언된 그림에서 이건 18세기 드레스에서 지퍼를 발견하는 것과 같아요.
+SANFILIPPO: Tutto bene, dottoressa? Vi vedo molto seri, e di solito la serietà in una stanza è un presagio. Spero che la mia signora con il ventaglio non abbia tradito il suo cuore.
+> 괜찮으세요, 박사님? 두 분이 아주 진지해 보이는데 방 안의 진지함은 보통 불길한 조짐이죠. 부채를 든 제 부인이 마음을 배신하지 않았기를 바랍니다.
+CAMILLA: Niente affatto, Commendatore, stiamo soltanto misurando i materiali e annotando valori. Come in un esame del sangue: un numero da solo non è una diagnosi, e noi non scriviamo mai una diagnosi prima di avere il quadro completo, comprese le analisi di laboratorio.
+> 전혀 아니에요, 사령관님. 재료를 측정하고 수치를 적을 뿐이에요. 혈액 검사처럼 숫자 하나는 진단이 아니고 실험실 분석을 포함한 전체 그림이 있기 전에는 진단을 쓰지 않아요.
+SANFILIPPO: Una risposta da vera professionista. Vi lascio un quarto d'ora, e quando torno spero di trovare due sorrisi e una scheda piena. Nina, venga con me: i signori hanno bisogno di silenzio, e a me serve un'ora di telefonate in giardino.
+> 진짜 전문가의 대답이군요. 15분 드리고, 돌아왔을 때 미소 둘과 가득 찬 기록표를 보면 좋겠습니다. 니나, 저와 같이 가요. 두 분은 조용함이 필요하고 저는 정원에서 한 시간 통화가 필요하니까요.
+LUCA: Si è alzato con troppa fretta per un uomo che voleva soltanto stare in poltrona, e ha preso il telefono prima di arrivare alla porta. Adesso la lampada nera: spengo la lampada della scrivania e chiudo anche la fessura della tenda.
+> 안락의자에만 있고 싶었던 사람치고 너무 서둘러 일어났고 문에 도착하기도 전에 전화를 들었어. 이제 검은 램프야. 책상 램프를 끄고 커튼 틈도 닫을게.
+CAMILLA: Accendo l'ultravioletto. Guarda il fondo bruno: dovrebbe avere una luce verdolina compatta, quella della vernice naturale invecchiata. Invece vedo macchie scure e rotonde sulla guancia e lungo il bordo, dove la luce si spegne: sono ritocchi recenti, e in basso a sinistra c'è un rettangolo tutto opaco, ridipinto.
+> 자외선을 켤게요. 갈색 배경을 보세요. 오래 묵은 천연 니스의 연초록 빛이 균일하게 나야 해요. 그런데 뺨과 가장자리에 빛이 꺼지는 어둡고 둥근 얼룩이 보이고 왼쪽 아래에는 완전히 불투명한 직사각형이 있어요. 새로 덧칠한 거예요.
+LUCA: Il rettangolo in basso a sinistra è proprio dove di solito c'è la firma. Camilla, dimmi se sbaglio: qualcuno ha coperto una zona con un colore nuovo, e sotto potrebbe esserci un'altra firma, o addirittura un altro disegno.
+> 왼쪽 아래 직사각형은 보통 서명이 있는 바로 그 자리야. 틀리면 말해 줘, 누군가 새 색으로 한 영역을 덮었고 그 아래에 다른 서명이나 다른 그림이 있을 수도 있어.
+CAMILLA: Non sbagli. È la ridipintura: un velo di pittura che nasconde un livello precedente, come una mano di bianco su una scritta sul muro. Ora lascia che passi la telecamera all'infrarosso, che è sensibile al carbone. Tienila ferma a dieci centimetri e aspetta tre secondi.
+> 틀리지 않아요. 덧칠이에요. 벽의 낙서 위에 흰색을 한 번 칠한 것처럼 아래 층을 숨기는 얇은 물감 막이죠. 이제 탄소에 민감한 적외선 카메라를 지나가게 해요. 10센티미터 거리에서 고정하고 3초 기다려요.
+LUCA: Ferma, tre secondi. Sullo schermo compare un disegno confuso, con un ovale e una linea lunga e inclinata, come un albero di una nave. Camilla, sotto la signora con il ventaglio c'è un'altra composizione, e non è lo stesso quadro.
+> 고정하고 3초. 화면에 타원과 길게 기운 선이 있는 흐릿한 그림이 나타나. 배의 돛대 같아. 카밀라, 부채를 든 부인 아래에 다른 구도가 있고 같은 그림이 아니야.
+CAMILLA: Questo è il trucco più antico del falsario: prende una tela vecchia e poco costosa, magari una marina ottocentesca che nessuno comprerebbe, la dipinge sopra e ottiene tela, telaio e preparazione che sembrano autentici. Poi fa le crepe indotte, e il quadro nuovo si siede sulla storia di uno vecchio.
+> 이게 위조범의 가장 오래된 수법이에요. 낡고 싼 캔버스, 아무도 사지 않을 19세기 바다 그림 같은 것을 가져와서 그 위에 그리면 진짜처럼 보이는 캔버스·틀·바탕층이 생겨요. 그다음 인공 균열을 만들면 새 그림이 옛 그림의 역사 위에 앉아요.
+LUCA: Quindi la tela può essere vecchia e la pittura nuova, e il certificato può avere visto un oggetto vero ma una pittura finta. Prima di fotografare, devo chiederti una cosa che mi preoccupa: come facciamo a documentare tutto senza far arrabbiare il padrone di casa?
+> 그러니까 캔버스는 오래됐고 물감은 새것일 수 있고, 감정서는 진짜 물건을 보았지만 가짜 물감을 본 걸 수도 있네. 촬영하기 전에 걱정되는 걸 물어볼게. 집주인을 화나게 하지 않고 어떻게 전부 기록해?
+CAMILLA: Fotografiamo con il programma «condizioni di conservazione», che è un lavoro regolare di restauro, e salviamo ogni immagine con data e ora. Ora fammi vedere il retro con la lampada nera: se il quadro ha avuto etichette, adesivi o timbri puliti e poi rimossi, qualcosa di scuro potrebbe restare.
+> «보존 상태» 프로그램으로 찍어요. 정규 복원 작업이고 모든 이미지를 날짜와 시각과 함께 저장해요. 이제 검은 램프로 뒷면을 보여 줘요. 그림에 라벨이나 스티커나 도장이 있었다가 닦였다면 어두운 무언가가 남을 수 있어요.
+LUCA: Giro la tela con le mani guantate. Sul retro, vicino al telaio, c'è una macchia rettangolare debole, quasi invisibile, come un timbro lavato con troppa insistenza. Sento i passi del Commendatore nel corridoio e non riesco a leggere nulla.
+> 장갑 낀 손으로 캔버스를 돌려요. 뒷면 틀 근처에 거의 보이지 않는 희미한 직사각형 얼룩이 있어요. 너무 열심히 닦인 도장 같아요. 복도에서 사령관의 발소리가 들리는데 아무것도 읽을 수 없어요.
+CAMILLA: Non fermarti sui passi: fai tre fotografie con la luce nera, una per volta, e poi rimetti la tela al suo posto con la faccia in avanti. La parte importante non è leggerlo adesso, ma avere l'immagine: a Roma la ingrandiamo, e un timbro cancellato è un testimone che parla piano.
+> 발소리에 멈추지 마요. 검은 빛으로 세 장, 한 장씩 찍고 캔버스를 앞면이 보이게 제자리에 돌려놔요. 중요한 건 지금 읽는 게 아니라 이미지를 갖는 거예요. 로마에서 확대하면 되고, 지워진 도장은 조용히 말하는 증인이에요.
+
+# SCENE 6 — LA LANTERNA E IL DUECENTO
+DON PINO: Eccovi nella mia chiesa, e sentite che profumo: cera, incenso, e un pizzico di sapone di Marsiglia per i candelieri. Questa è la pala che il Commendatore ha donato a San Gaetano tredici anni fa, e prima che me lo chiediate: sì, mi dà un po' di emozione e un po' di mal di schiena a guardarla ogni giorno.
+> 제 성당에 오신 걸 환영합니다, 이 향기를 맡아 보세요. 밀랍, 향, 그리고 초를 닦는 약간의 세제. 이게 사령관이 13년 전에 산 가에타노에 기증한 제단화이고 물으시기 전에 말씀드리면, 매일 보면 약간의 감동과 약간의 허리 통증이 있습니다.
+LUCA: Don Pino, la prima volta che sono entrato ho pensato che fosse una pala dolcissima, e la seconda volta ho pensato che non fosse completamente dolce: nell'angolo in basso a destra, sotto la vernice, avevo notato un piccolo segno a matita, una lanterna e un numero, duecento.
+> 돈 피노, 처음 들어왔을 때는 아주 다정한 제단화라고 생각했고 두 번째에는 완전히 다정하지는 않다고 생각했습니다. 오른쪽 아래 모서리 니스 아래에 연필로 그린 작은 표시, 등불과 숫자 200을 봤거든요.
+DON PINO: Quel segno lo conosco, o meglio, ne ho sempre sentito parlare senza vederlo: i vecchi sacrestani dicevano che era il segno del giorno in cui il quadro «è stato visto», o forse comprato. Io pensavo a un numero di inventario, e non ho mai chiesto di più, perché a un sacerdote di campagna i misteri piacciono interi.
+> 그 표시는 압니다. 정확히는 보지 못한 채 늘 이야기만 들었죠. 옛 성당지기들은 그림이 «보였던», 혹은 구입된 날의 표시라고 했습니다. 저는 재고 번호라고 생각해서 더 묻지 않았어요. 시골 사제에게는 신비가 통째로 있는 게 좋거든요.
+CAMILLA: Don Pino, permettete che accenda un momento la lampada nera, con la chiesa semispenta, e illumini l'angolo dove c'è la lanterna? Poi la fotografo da sola, perché sono curiosa e perché un segno a matita sotto la vernice, in genere, è stato fatto prima della vernice.
+> 돈 피노, 성당을 반쯤 어둡게 하고 검은 램프를 잠깐 켜서 등불이 있는 모서리를 비춰도 될까요? 그다음 혼자 찍을게요. 호기심이 있고, 니스 밑의 연필 표시는 보통 니스보다 먼저 그려졌으니까요.
+DON PINO: Fate come in casa vostra, ma state attenti: la candela di Santa Lucia è mia, e se cade mi toccherà fare un fioretto. Intanto io vado in sacrestia a controllare la pentola, perché il mio ragù non perdona.
+> 편하게 하세요, 다만 조심하세요. 산타 루치아의 초는 제 것이고 떨어지면 제가 속죄를 해야 합니다. 그동안 저는 성구실로 가서 냄비를 확인할게요. 제 라구는 용서가 없거든요.
+CAMILLA: Ecco, vedi la lanterna? Disegnata con una linea sola, e il «200» sotto. È una matita grassa, quella che usano i mercanti e le case d'asta per marcare un lotto prima della vendita. Non è un numero d'inventario della chiesa: è un numero di catalogo.
+> 보이죠, 등불? 선 하나로 그렸고 아래에 «200». 상인과 경매사가 판매 전에 로트에 표시하는 굵은 연필이에요. 성당의 재고 번호가 아니라 도록 번호예요.
+LUCA: Quindi una casa d'asta ha messo il quadro nel catalogo con il numero duecento, e qualcuno ha segnato il lotto con la sua lanterna: la stessa lanterna dei fogli che conosco da una vita di lavoro. Dario deve sentirlo adesso.
+> 그러니까 경매사가 그림을 200번으로 도록에 넣었고 누군가 자기 등불로 로트를 표시했네. 내가 평생 일하며 아는 서류의 그 등불과 같은 등불이야. 다리오가 지금 들어야 해.
+DARIO: Sono qui, in linea dal Palazzo, con un cornetto in mano e un cervello a metà gas: ho sentito «lotto duecento» e ho già aperto tre archivi. Dimmi se l'asta è palermitana, e se per caso ricordi la data, perché i cataloghi veri hanno più date di un calendario di sagre.
+> 팔라초에서 연결돼 있고 손에는 크루아상, 머리는 반쯤 가스 상태예요. «로트 200»을 듣자마자 아카이브 세 개를 열었어요. 경매가 팔레르모였는지, 날짜를 혹시 기억하는지 말해 줘요. 진짜 도록에는 축제 달력보다 날짜가 많거든요.
+CAMILLA: Il Commendatore dice di aver donato la pala tredici anni fa, quindi cerca cataloghi di quel periodo, case d'asta siciliane, lotto duecento, soggetto «Madonna con naviganti», scuola siciliana, secolo diciassettesimo. E guarda se lo stesso catalogo ha un'altra voce con una lanterna in margine.
+> 사령관은 제단화를 13년 전에 기증했다고 하니 그 시기의 도록, 시칠리아 경매사, 로트 200, 주제 «선원들과 성모», 시칠리아 화파, 17세기를 찾아요. 같은 도록에 여백에 등불이 있는 다른 항목이 있는지도 봐요.
+DARIO: Trovato, e mi vergogno di quanto è stato facile: Casa d'Aste Peloritana, Palermo, quattordici anni fa, lotto duecento, «Madonna con San Gaetano e naviganti, olio su tela, stima da quaranta a sessantamila euro, aggiudicato a trentottomila». Prezzo di martello trentottomila, comprato da un acquirente per conto terzi.
+> 찾았어요, 너무 쉬워서 창피할 정도예요. 펠로리타나 경매사, 팔레르모, 14년 전, 로트 200, «성모와 성 가에타노와 선원들, 캔버스에 유채, 추정가 4만~6만 유로, 낙찰 3만 8천». 낙찰가 3만 8천 유로, 제3자를 위한 구매자가 샀어요.
+LUCA: Trentottomila euro. E il certificato della donazione alla chiesa, Don Pino, che valore indicava? Voglio dire, quando il Commendatore ha donato il dipinto, qualcuno ha scritto una cifra su un foglio per le tasse?
+> 3만 8천 유로. 그럼 성당 기증 증서에는 얼마가 적혀 있었나요, 돈 피노? 사령관이 그림을 기증했을 때 누가 세금용 서류에 금액을 적었나요?
+DON PINO: Ho il documento nel cassetto della sacrestia, lo so a memoria perché l'ho letto cento volte: «valore stimato seicentomila euro». Io ho pensato, che bella cosa, il Signore ci ha mandato un grande santo e un grande benefattore. Perché, c'è qualcosa che non va, figliolo?
+> 증서는 성구실 서랍에 있고 백 번 읽어서 외웁니다. «추정 가치 60만 유로». 저는 생각했죠, 참 좋은 일이라고, 주님이 위대한 성인과 위대한 후원자를 보내 주셨다고. 왜요, 뭔가 문제 있나요, 얘야?
+CAMILLA: Don Pino, io non voglio turbarla, quindi le dico soltanto una frase vera: le stime di una donazione possono essere molto più alte del prezzo pagato, e per il restauro e per l'assicurazione il valore ufficiale conta. Sarebbe bello se lei lasciasse quel documento dove sta, e non ne parlasse con nessuno, nemmeno con il Commendatore.
+> 돈 피노, 신부님을 불안하게 하고 싶지 않으니 진실한 문장 하나만 말씀드릴게요. 기증 평가액은 지불한 가격보다 훨씬 높을 수 있고, 복원과 보험에서는 공식 가치가 중요합니다. 그 서류를 있는 자리에 두고 누구에게도, 사령관에게도 말하지 않으시면 좋겠어요.
+DON PINO: Non sono un uomo che parla troppo, tranne quando racconto la vita di San Gaetano. Va bene, lascio il foglio dov'è, e guardo la pala con gli stessi occhi di sempre: se un santo è stato comprato a trentottomila e scritto seicentomila, il santo non ha colpa, ma qualcuno ha un po' di conti da spiegare.
+> 저는 말이 많은 사람이 아니에요, 성 가에타노의 생애를 이야기할 때만 빼고요. 좋아요, 서류는 있는 자리에 두고 늘 같은 눈으로 제단화를 보겠습니다. 성인이 3만 8천에 사서 60만으로 쓰였다면 성인에게는 잘못이 없지만 누군가는 설명할 계산이 있겠네요.
+
+# SCENE 7 — [일상] LA CUCINA DI DON PINO
+DON PINO: A tavola, signori, che la caponata è una creatura sensibile e non aspetta nessuno. L'ho fatta con le melanzane fritte, il sedano croccante, le olive, i capperi di Pantelleria e un cucchiaino di aceto e zucchero, che è la chiave: l'agrodolce è il carattere dei siciliani.
+> 식탁으로 오세요, 여러분. 카포나타는 예민한 생물이라 아무도 기다리지 않습니다. 튀긴 가지, 아삭한 셀러리, 올리브, 판텔레리아 케이퍼, 식초와 설탕 한 스푼으로 만들었고 그게 열쇠예요. 새콤달콤함은 시칠리아 사람들의 성격이죠.
+LUCA: Don Pino, qui la caponata ha il profumo di una cosa che rimette a posto il mondo, e io non ho mangiato altro che brioche e panelle. Ma prima di tutto, a nome di Camilla e mio, grazie per averci aperto la sacrestia: sa, la fiducia è un ingrediente raro.
+> 돈 피노, 이 카포나타에서는 세상을 제자리로 돌려놓는 냄새가 나는데 저는 브리오슈와 파넬레밖에 안 먹었어요. 무엇보다 카밀라와 제 이름으로 성구실을 열어 주셔서 감사합니다. 신뢰는 드문 재료니까요.
+CAMILLA: E io faccio un complimento da tecnico: l'acidità giusta, senza coprire il sapore della melanzana. Don Pino, se le dessi la tavolozza di un pittore del Seicento, farebbe un affresco dell'Ultima Cena con la sua caponata come sfondo.
+> 저는 기술자의 칭찬을 할게요. 가지 맛을 덮지 않는 딱 맞는 산미예요. 돈 피노, 17세기 화가의 팔레트를 드리면 카포나타를 배경으로 최후의 만찬 프레스코를 그리실 거예요.
+DON PINO: Magari! Ora assaggiate gli involtini: li ho fatti con il pesce spada, pan grattato, pinoli, uvetta e un po' di foglia d'alloro tra un involtino e l'altro, e poi alla griglia. Chi ne mangia due senza dire una preghiera, deve lavare i piatti.
+> 그러면 좋겠네요! 이제 인볼티니를 드셔 보세요. 황새치, 빵가루, 잣, 건포도로 만들고 인볼티니 사이에 월계수 잎을 끼워 구웠어요. 기도 없이 두 개 먹는 사람은 설거지를 해야 합니다.
+LUCA: Prego, allora lo faccio io: lavare i piatti dopo un pranzo così è l'unica penitenza che accetto volentieri. Ah, mi suona il telefono: è la mia famiglia, di solito mi chiamano all'ora del dolce per controllare che io non sia morto di fame.
+> 그럼 제가 할게요. 이런 식사 뒤 설거지는 제가 기꺼이 받아들이는 유일한 속죄예요. 아, 전화가 울리네요. 가족인데 보통 후식 시간에 제가 굶어 죽지 않았는지 확인하려고 전화해요.
+TERESA: Luca, sono la mamma, sono qui con papà e ti metto in vivavoce, così senti anche le sue tragedie. Hai mangiato? Dimmi la verità, perché Paola mi ha detto che a Palermo si mangia bene ma si salta tutto per lavorare, e io non ho cresciuto un figlio per vederlo a dieta di brioche.
+> 루카, 엄마야, 아빠와 같이 있고 스피커로 돌릴게. 아빠의 비극도 듣게. 밥은 먹었니? 사실대로 말해, 파올라가 그러는데 팔레르모는 맛있게 먹지만 일하느라 다 거른다더라. 크루아상 다이어트하는 아들 보라고 키운 게 아니야.
+LUCA: Mamma, ho appena mangiato caponata e involtini di pesce spada fatti da un sacerdote che merita una stella. Sono in casa del parroco della chiesa dove lavoro, con una collega, e vi saluto da una cucina dove il pane è ancora caldo.
+> 엄마, 방금 별 하나 받을 만한 신부님이 만든 카포나타와 황새치 인볼티니를 먹었어요. 일하는 성당의 주임신부님 댁에서 동료와 함께 있고 빵이 아직 따뜻한 부엌에서 인사드려요.
+ALDO: Luca, figlio mio, «la cena è servita, l'uomo è nato per mangiare, e la tragedia, per fortuna, arriva dopo il dolce»! Ti racconto una cosa che mi è tornata in mente stamattina, mentre tua madre cercava gli occhiali che aveva sulla testa: quando facevo il suggeritore, avevamo un pittore di scene, Cosimo, che dipingeva il marmo con una spugna e del tè freddo.
+> 루카, 내 아들, «저녁 식사가 준비되었다, 인간은 먹기 위해 태어났고 다행히 비극은 후식 뒤에 온다»! 오늘 아침에 생각난 이야기를 해 줄게. 네 엄마가 머리 위에 있는 안경을 찾던 때였지. 내가 프롬프터였을 때 무대 화가 코지모가 있었는데 스펀지와 식은 차로 대리석을 그렸어.
+TERESA: Aldo, lascia in pace il tè freddo e le spugne, che il ragazzo ha già l'aria stanca. Luca, ascolta tuo padre solo per dieci minuti, ma intanto mangia, e dimmi se ti trattano bene in quella chiesa.
+> 알도, 식은 차와 스펀지 얘기는 그만해요. 애가 벌써 피곤해 보여요. 루카, 아빠 얘기는 10분만 들어. 그동안 먹고 그 성당에서 잘 대해 주는지 말해.
+ALDO: Sono dieci minuti d'oro, Teresa, e il ragazzo è un uomo di cultura. Cosimo diceva: «la pittura che finge di essere vera è il mestiere più onesto del mondo, perché lo dichiara all'ingresso». Dipingeva una colonna di marmo in tre ore, e il pubblico a quattro metri ci credeva, ma l'ispettore antincendio a venti centimetri no.
+> 황금 같은 10분이에요, 테레사. 애는 교양인이고요. 코지모는 이렇게 말했어. «진짜인 척하는 그림은 세상에서 가장 정직한 일이다, 입구에서 선언하니까.» 기둥을 세 시간에 그렸고 4미터 거리의 관객은 믿었지만 20센티미터 거리의 소방 검사관은 믿지 않았지.
+CAMILLA: Signor Aldo, una frase così vale una lezione universitaria: il falso da teatro funziona perché sa dove sta il pubblico. Il guaio comincia quando qualcuno lo avvicina a un occhio non teatrale e dice che è vero, magari con un certificato.
+> 알도 씨, 이런 문장은 대학 강의 한 번의 가치가 있어요. 극장의 가짜는 관객이 어디 있는지 알기 때문에 통해요. 문제는 누군가 그걸 연극이 아닌 눈에 가까이 대고 진짜라고 말할 때, 어쩌면 감정서와 함께 말할 때 시작되죠.
+ALDO: Brava, signorina, lei parla come un soffio di prompter! E ti dirò di più, Luca: il marmo finto aveva le crepe fatte con una candela e un phon, e Cosimo le chiamava «le rughe a pagamento». Chi paga la ruga paga l'età, e l'età, nel mondo, vale più del marmo.
+> 브라바, 아가씨, 프롬프터의 속삭임처럼 말씀하시네요! 더 말해 줄게, 루카. 가짜 대리석의 균열은 양초와 헤어드라이어로 만들었고 코지모는 그걸 «유료 주름»이라고 불렀어. 주름값을 내는 사람은 나이를 사는 거고, 세상에서는 나이가 대리석보다 값이 나가지.
+LUCA: Papà, mi hai appena dato una battuta da usare, e non sai quanto ti ringrazio. Ora devo chiudere, perché Don Pino sta già portando la cassata e guarda il telefono con severità. Mamma, sto bene, e prometto che domani mando una fotografia di me con una faccia da persona che ha mangiato.
+> 아빠, 방금 써먹을 말을 주셨는데 얼마나 감사한지 몰라요. 이제 끊어야 해요. 돈 피노가 벌써 카사타를 들고 오며 전화기를 엄하게 보고 있어요. 엄마, 잘 지내고 있고 내일 밥 먹은 사람 얼굴의 사진을 보낼게요.
+TERESA: Allora mi accontento, ma se la faccia è ancora pallida, la prossima volta ti mando il brodo con un corriere. Salutami il parroco, e ringrazialo da parte di una madre, che di solito non ringrazia i preti per il pesce spada.
+> 그럼 만족해 두겠지만 얼굴이 아직 창백하면 다음엔 육수를 택배로 보낼 거야. 신부님께 안부 전하고 어머니를 대신해 감사하다고 해. 보통은 황새치 때문에 신부님께 감사하지 않지만.
+DON PINO: Signora Teresa, sono io, e la ringrazio con la forchetta in mano: suo figlio mangia con la grazia di un cardinale e con l'appetito di un camionista. E ora, Luca, la cassata, perché i dolci non si commentano, si finiscono.
+> 테레사 부인, 접니다. 포크를 든 채로 감사합니다. 아드님은 추기경의 우아함과 트럭 운전사의 식욕으로 먹습니다. 자, 루카, 카사타예요. 디저트는 평하는 게 아니라 끝내는 겁니다.
+
+CAMILLA: Don Pino, un'ultima cosa da tavola: se qualcuno le chiede di firmare un foglio che parla della pala, non lo faccia da solo e mi chiami. Un parroco che firma senza leggere è un uomo di fede, ma la fede non vale come ricevuta.
+> 돈 피노, 식탁에서 마지막으로 하나만요. 누가 제단화에 관한 서류에 서명하라고 하면 혼자 하지 말고 저를 불러 주세요. 읽지 않고 서명하는 사제는 신앙인이지만 신앙은 영수증이 되지 않습니다.
+DON PINO: Ho capito, figliola, e non lo dimenticherò: le ricevute sono la preghiera dei commercialisti. Ora prendete anche la cassata, e domani mattina presto vi preparo il caffè nella moka vecchia, quella che ha più anni di me.
+> 알겠어요, 아가씨, 잊지 않겠습니다. 영수증은 회계사들의 기도죠. 이제 카사타도 드세요. 내일 이른 아침에는 저보다 나이 많은 낡은 모카포트로 커피를 끓여 드릴게요.
+
+# SCENE 8 — IL CAPITANO DELLA FINANZA
+LO BUE: Luca, fratello mio, ti presento il capitano Ilaria Venturi, della Guardia di Finanza, nucleo che si occupa di opere d'arte e di valutazioni. Ci siamo dati appuntamento in questa pasticceria perché qui il caffè è serio, i cannoli li farcisce il cliente, e io pago, come promesso, anche se il capitano mi ha già guardato con sospetto.
+> 루카, 형제여, 재무경찰의 일라리아 벤투리 대위를 소개할게. 미술품과 평가를 다루는 부서야. 이 과자점에서 만나자고 한 건 커피가 진지하고 칸놀리는 손님이 직접 채워 넣고, 약속대로 내가 사니까. 대위는 벌써 의심스럽게 날 봤지만.
+VENTURI: Piacere, dottor Benedetti, mi dia pure del Lei, almeno per i primi dieci minuti, che per il tu c'è sempre tempo. Il maresciallo mi ha detto che lei ha un quadro, una cartellina azzurra e un'idea. Io preferisco le carte alle idee, ma sono disposta ad ascoltare entrambe.
+> 반갑습니다, 베네데티 선생님, 처음 10분은 Lei로 불러 주세요. 말 놓는 건 언제든 할 수 있으니까요. 마레샬로가 선생님께 그림 하나, 하늘색 서류철, 그리고 아이디어가 있다고 했어요. 저는 아이디어보다 서류를 좋아하지만 둘 다 들을 의향이 있어요.
+LUCA: Piacere mio, capitano, e le do le carte: la scheda dello stato di conservazione, le fotografie con luce radente e ultravioletta, i valori dello strumento portatile, e una copia fotografica del certificato. Aggiungo l'idea: il quadro non è dell'Ottocento, e qualcuno vuole che un documento dica il contrario.
+> 저도 반갑습니다, 대위님. 서류를 드릴게요. 보존 상태 기록표, 사광과 자외선 사진, 휴대용 기기 수치, 감정서 사본 사진입니다. 아이디어도 더하자면, 그림은 19세기 작품이 아니고 누군가는 서류가 그 반대를 말하길 원합니다.
+VENTURI: Quindi lei mi sta dicendo che un quadro, valutato un milione e duecentomila, vale forse qualche migliaio di euro. Una cosa molto semplice, ma io devo chiedere: a chi conviene un valore alto, e in che modo questo valore si trasforma in vantaggio concreto, se nessuno vende il quadro?
+> 그러니까 120만 유로로 평가된 그림이 어쩌면 몇천 유로의 가치일 뿐이라는 말씀이네요. 아주 단순한 이야기지만 제가 물어야겠습니다. 누구에게 높은 가치가 이득이고, 아무도 그림을 팔지 않는다면 이 가치는 어떻게 구체적 이득이 되나요?
+LUCA: Questa è proprio la domanda, e ho una mia ipotesi ma voglio sentire prima la sua risposta. Camilla, tu che spieghi tutto con il cibo, diccelo in tre piatti.
+> 바로 그 질문이에요. 저한테 가설이 있지만 먼저 대위님의 답을 듣고 싶어요. 카밀라, 모든 걸 음식으로 설명하는 당신이 세 접시로 말해 줘요.
+CAMILLA: Volentieri, anche se il capitano è più esperta di me. Il primo piatto è la garanzia: la banca o un partner prestano denaro e accettano il quadro come pegno, e un quadro «da un milione» permette di prendere un prestito da centinaia di migliaia di euro. Quando il quadro vale poco, la perdita non è dell'uomo che lo ha, ma di chi gli ha prestato.
+> 기꺼이요, 대위님이 저보다 전문가시지만. 첫 접시는 담보예요. 은행이나 파트너가 돈을 빌려주고 그림을 저당으로 받는데, «100만짜리» 그림이면 수십만 유로의 대출이 돼요. 그림 값이 낮으면 손해는 가진 사람이 아니라 빌려준 사람의 것이에요.
+VENTURI: Il secondo piatto è la donazione, e lì sono le carte che parlano. Chi dona un bene a un ente, a una fondazione o a una chiesa, in certi casi riceve vantaggi fiscali o benefici di immagine proporzionati al valore dichiarato. Se compro un quadro a trentottomila e lo dono dichiarando seicentomila, creo un valore che sulla carta esiste e nella realtà non è mai arrivato.
+> 두 번째 접시는 기증이고 거기서는 서류가 말합니다. 재화를 단체나 재단이나 성당에 기증하는 사람은 일정한 경우 신고 가치에 비례한 세금 혜택이나 이미지 이득을 얻어요. 3만 8천에 사서 60만으로 신고해 기증하면 서류상으로만 존재하고 현실에는 도착한 적 없는 가치를 만들게 되죠.
+LO BUE: E io, che sono un uomo semplice, aggiungo il terzo piatto, che è il più saporito: il regalo a un funzionario. Un amico mette un quadro, «una cosa di famiglia», in mano a un assessore o a un dirigente, con un certificato bellissimo. Nessuno ha dato un euro in contanti, nessuno ha lasciato una busta: eppure il favore è stato pagato.
+> 그리고 단순한 사람인 저는 가장 맛있는 세 번째 접시를 더하죠. 공무원에게 하는 선물이에요. 친구가 «집안 물건»이라며 그림을 위원이나 간부 손에 쥐여 주고 아름다운 감정서도 붙여요. 아무도 현금 한 푼 주지 않고 봉투를 남기지도 않았는데 호의는 이미 지불된 셈이에요.
+VENTURI: È un meccanismo che noi chiamiamo «trasferimento di valore»: il denaro non passa per un conto bancario, passa per un oggetto e per un foglio di carta. La seconda parte è che l'oggetto può tornare indietro: il funzionario lo «restituisce» o lo «dona» a un museo, e a quel punto un altro foglio dice che ha ricevuto un bene da un milione.
+> 우리는 이를 «가치 이전»이라고 부릅니다. 돈은 은행 계좌를 통과하지 않고 물건과 종이 한 장을 통과해요. 둘째 부분은 물건이 되돌아올 수 있다는 점이에요. 공무원이 «돌려주거나» 박물관에 «기증»하면 그때 다른 종이 한 장이 100만 유로 상당의 재화를 받았다고 말하죠.
+LUCA: Quindi per distinguere un dono innocente da un pagamento mascherato non basta guardare la pittura. Bisogna avere la storia del quadro: chi l'ha comprato, quando, da chi, chi ha firmato la perizia, chi ha ricevuto il quadro e chi ne ha tratto beneficio.
+> 그러니까 순수한 선물과 위장된 지불을 구별하려면 그림만 봐서는 부족하네요. 그림의 이력이 있어야 해요. 누가 샀는지, 언제, 누구에게서, 누가 감정서에 서명했는지, 누가 그림을 받았고 누가 이득을 보았는지.
+VENTURI: Esatto, e questa si chiama provenienza: un buon fascicolo contiene fatture, cataloghi, etichette di mostre, inventari, passaggi doganali, ricevute di trasporto e foto storiche. Un falso con una bella perizia ha quasi sempre una provenienza con buchi: spesso l'unico documento che non manca è il certificato.
+> 맞습니다, 이를 출처라고 불러요. 좋은 서류철에는 송장, 도록, 전시 라벨, 재고 목록, 통관 기록, 운송 영수증, 옛 사진이 들어 있어요. 좋은 감정서가 붙은 가짜에는 거의 항상 구멍 난 출처가 있고, 종종 빠지지 않는 유일한 서류가 감정서죠.
+LO BUE: E il certificato del Commendatore lo ha firmato un perito del tribunale, il professor Brancato, che ha due studi e quattro incarichi, e che io conosco perché a Pasqua mi manda sempre una colomba. Una colomba di buona qualità, devo dire, ma resta una colomba.
+> 그리고 사령관의 감정서에 서명한 건 법원 감정인 브란카토 교수인데, 사무실이 둘이고 위촉이 넷이며, 부활절마다 저에게 콜롬바 빵을 보내서 제가 알아요. 품질 좋은 콜롬바라고 말해야겠지만, 어쨌든 콜롬바죠.
+VENTURI: Maresciallo, il suo senso dell'umorismo mi preoccupa, ma lo apprezzo. Dottor Benedetti, io posso aprire una verifica formale sulla perizia, ma ho bisogno di prove pulite: un campione prelevato con il consenso scritto del proprietario, una catena di custodia, e un laboratorio indipendente. Lei ha già il consenso, giusto?
+> 마레샬로, 당신의 유머 감각이 걱정되지만 높이 삽니다. 베네데티 선생님, 저는 감정서에 대한 정식 점검을 열 수 있지만 깨끗한 증거가 필요해요. 소유자의 서면 동의로 채취한 시료, 보관 이력, 독립 연구소. 이미 동의를 받으셨죠?
+LUCA: Sì, per iscritto: il Commendatore ha firmato lui stesso il consenso al prelievo, con tanto di data e ora. Camilla porterà il campione nel suo laboratorio di Roma e lo sigilleremo davanti a testimoni. E io non mi muovo da quella casa finché non siamo pronti.
+> 네, 서면으로요. 사령관이 날짜와 시각까지 적어 직접 채취 동의서에 서명했습니다. 카밀라가 시료를 로마 연구소로 가져가고 증인들 앞에서 봉인할 겁니다. 그리고 우리가 준비되기 전까지 저는 그 집에서 움직이지 않을 거예요.
+VENTURI: Bene, e mi permetta un consiglio da collega più formale: non ne parli con il proprietario nemmeno se il proprietario le offre un cannolo. I cannoli, qui, sono un modo di chiedere informazioni senza dirlo. Maresciallo, lei questo lo sa meglio di me.
+> 좋아요, 더 형식적인 동료로서 조언 하나 드리죠. 소유자가 칸놀로를 권하더라도 그와 이 이야기는 하지 마세요. 여기서 칸놀리는 말하지 않고 정보를 묻는 방법이니까요. 마레샬로, 당신이 저보다 잘 알죠.
+LO BUE: Capitano, una sola precisazione: il cannolo di questo bar è l'unico in Sicilia che non chiede nulla. Chiede soltanto di essere mangiato. Luca, assaggia, e poi tornate al vostro quadro con la pancia piena, che i falsi si smascherano meglio dopo il dolce.
+> 대위님, 한 가지만 정정할게요. 이 가게의 칸놀로는 시칠리아에서 아무것도 묻지 않는 유일한 칸놀로예요. 먹히기만을 요구해요. 루카, 맛보고 배가 부른 채로 그림에게 돌아가세요. 가짜는 후식 뒤에 더 잘 벗겨지니까.
+
+# SCENE 9 — L'ETICHETTA SUL RETRO
+VITTORIA: Buonasera a tutti, collegamento sicuro dal Palazzo, e comincio dal mio tavolo, dove ho un piatto di pasta fredda e tre schermi. Dario, Maria, Camilla, Luca: ditemi che cosa avete, in ordine di importanza e non di simpatia, perché la simpatia la dividiamo dopo il caffè.
+> 모두 안녕하세요, 팔라초에서 보안 연결입니다. 제 책상에서 시작하는데 차가운 파스타 한 접시와 화면 세 개가 있어요. 다리오, 마리아, 카밀라, 루카, 호감 순이 아니라 중요도 순으로 가진 걸 말해 줘요. 호감은 커피 뒤에 나눠요.
+CAMILLA: Il primo risultato è il quadro: il fondo bruno e il bianco del colletto contengono titanio in quantità alta, il craquelé è indotto, la tela è una vecchia tela riusata sopra una composizione precedente, e la firma è stata ridipinta. In breve, un «Ritratto di signora» dipinto negli ultimi decenni su una tela antica.
+> 첫 결과는 그림입니다. 갈색 배경과 깃의 흰색에 티타늄이 많이 들었고 균열은 유도된 것이고, 캔버스는 이전 구도 위에 재사용한 낡은 천이며 서명은 덧칠됐습니다. 요컨대 «부인의 초상»이 최근 수십 년 사이 옛 캔버스 위에 그려진 거예요.
+VITTORIA: Quindi il certificato da un milione e duecentomila è sbagliato oppure comprato. Dario, tu hai trovato qualcosa sui flussi del quadro e sulla pala di San Gaetano, giusto? Io vorrei un solo numero per cominciare, il più semplice.
+> 그러니까 120만 유로 감정서는 틀렸거나 매수된 거네요. 다리오, 그림의 흐름과 산 가에타노 제단화에 대해 찾은 게 있죠? 시작은 가장 단순한 숫자 하나로 해 주세요.
+DARIO: Il numero semplice è trentottomila contro seicentomila per la pala: la lanterna con il «200» è il lotto della Casa d'Aste Peloritana, comprato per conto di una società fiduciaria e donato alla chiesa con una stima quindici volte superiore. In più, la fiduciaria ha lo stesso indirizzo di un ufficio che compare nei documenti di una fondazione legata a Mediterranea Gas Italia.
+> 간단한 숫자는 제단화의 3만 8천 대 60만입니다. «200»이 적힌 등불은 펠로리타나 경매사의 로트였고 신탁회사를 통해 구매되어 15배 높은 평가액으로 성당에 기증되었어요. 게다가 그 신탁회사는 Mediterranea Gas Italia와 연결된 재단의 서류에 나오는 사무실과 주소가 같아요.
+MARIA: Questo mi riguarda, e lo dico con una voce che non voglio emozionata: Luca, nelle fotografie che hai fatto con la luce nera, sul retro del quadro privato, c'è una macchia rettangolare debole. Camilla l'ha migliorata con il contrasto, e adesso si legge una scritta che io conosco meglio di molte altre.
+> 이건 저와 관련이 있고, 감정적이지 않은 목소리로 말하고 싶어요. 루카, 검은 빛으로 찍은 개인 그림 뒷면 사진에 희미한 직사각형 얼룩이 있어요. 카밀라가 대비를 높였더니 제가 다른 많은 글씨보다 잘 아는 문구가 읽혀요.
+CAMILLA: Condivido lo schermo: ecco il retro, in luce ultravioletta, con il contrasto aumentato. Un rettangolo di carta lavato con un solvente, e sotto, in bianco azzurro, un timbro e una riga a mano: «Studio Notarile Vella – La Valletta – Deposito n. 14». Più in basso, una data a matita e un piccolo leone.
+> 화면을 공유할게요. 대비를 높인 자외선 아래 뒷면이에요. 용제로 닦인 종이 직사각형이고 그 아래 청백색으로 도장 하나와 손글씨 한 줄이 있어요. «Studio Notarile Vella – La Valletta – Deposito n. 14». 그 아래에는 연필로 쓴 날짜와 작은 사자가 있어요.
+LUCA: Il notaio Vella. Carmelo Vella, il notaio di La Valletta, quello della cassaforte e della lettera, e adesso il suo timbro compare sul retro di un falso ritratto in un palazzo di Palermo. Non credo alle coincidenze quando sono scritte con un timbro, e per una volta vorrei sbagliarmi.
+> 공증인 벨라. 금고와 편지의 발레타 공증인 카르멜로 벨라, 그런데 이제 그의 도장이 팔레르모 저택의 가짜 초상화 뒷면에 나타났어. 도장으로 쓰인 우연은 믿지 않고, 이번만은 내가 틀렸으면 좋겠어.
+MARIA: Zio Carmelo teneva un registro dei depositi: oggetti che i clienti gli affidavano per custodia, con un numero e una data, e un timbro con il leone che ho visto mille volte sul suo tavolo. Il deposito numero quattordici, io lo cercherò: non nei registri che ho già, ma in quelli che non ho mai aperto.
+> 카르멜로 삼촌은 보관 등록부를 갖고 있었어요. 고객이 맡긴 물건을 번호와 날짜와 함께 기록했고, 사자 도장은 삼촌 책상에서 수없이 봤어요. 14번 보관물은 제가 찾아볼게요. 이미 가진 등록부가 아니라 한 번도 열어 보지 않은 것에서요.
+VITTORIA: Maria, nessuna scorciatoia emotiva: prima c'è un verbale, e poi c'è un nome. Il timbro prova soltanto che il quadro è passato, un giorno, dallo Studio Vella, e non dice ancora se Vella lo custodiva, lo ha autenticato o lo ha nascosto. Una luce, non una prova, come diciamo qui.
+> 마리아, 감정적 지름길은 없어요. 먼저 조서가 있고 그다음에 이름이 있어요. 도장은 그림이 언젠가 벨라 사무소를 거쳤다는 것만 증명하고, 벨라가 그것을 보관했는지 인증했는지 숨겼는지는 아직 말해 주지 않아요. 여기서 말하듯 증거가 아니라 등이에요.
+DARIO: E poi c'è la cosa che mi dà fastidio come un sasso nella scarpa: la lanterna con il «200» sulla pala e il timbro con il leone sul retro del quadro privato sono due oggetti diversi, ma entrambi sembrano appartenere a una sola storia. La Casa, qualunque cosa sia, scrive su cose diverse con la stessa mano.
+> 그리고 신발 속 자갈처럼 거슬리는 게 있어요. 제단화의 «200» 등불과 개인 그림 뒷면의 사자 도장은 서로 다른 물건인데 둘 다 하나의 이야기에 속하는 것 같아요. «라 카사»가 무엇이든, 다른 물건 위에 같은 손으로 쓰는 거죠.
+LUCA: Una Casa che firma con una lanterna e scrive con il piombo e con il titanio: avremmo dovuto saperlo dopo il teatro dei palchetti e le due righe blu. Vittoria, il Commendatore mi vuole di nuovo domani, e vuole mostrarmi, ha detto, «una carta più importante di un quadro».
+> 등불로 서명하고 납과 티타늄으로 쓰는 집. 칸막이석 극장과 파란 두 줄 이후로 알았어야 했네. 비토리아, 사령관이 내일 다시 나를 부르는데, 자기 말로는 «그림보다 더 중요한 서류»를 보여 주고 싶대.
+VITTORIA: Allora domani apri bene gli occhi e chiudi bene la bocca: se ti mostra una carta importante, tu non la fotografi di nascosto, la leggi con la mente e poi la scrivi sulla scheda, come un restauratore che documenta. Camilla porta il campione a Roma stasera, e Dario prepara per te una lista di domande sulle clausole.
+> 그럼 내일은 눈을 잘 뜨고 입은 잘 닫아요. 중요한 서류를 보여 주면 몰래 찍지 말고 머리로 읽은 뒤 기록하는 복원가처럼 기록표에 적어요. 카밀라는 오늘 밤 시료를 로마로 가져가고 다리오는 조항에 관한 질문 목록을 준비해요.
+LUCA: Una carta più importante di un quadro, e la scena finale la scrive lui con le sue stesse mani. Dormirò con un orecchio libero, come in teatro, quando lo spettacolo è finito ma la scena successiva si sente già dietro il sipario.
+> 그림보다 중요한 서류, 그리고 마지막 장면은 그가 직접 쓰는군요. 한쪽 귀를 열어 두고 잘게요. 극장에서 공연이 끝났는데 다음 장면이 벌써 막 뒤에서 들리는 때처럼.
+MARIA: Prima di salutarvi, una frase che dico a me stessa e a voi: zio Carmelo non sapeva sempre che cosa custodiva, ma sapeva sempre chi glielo aveva portato. Se il deposito numero quattordici esiste ancora, avrà un nome accanto, e quel nome sarà la prossima porta.
+> 인사하기 전에 저 자신과 여러분에게 하는 문장이 있어요. 카르멜로 삼촌은 늘 무엇을 보관하는지 아는 건 아니었지만 누가 가져왔는지는 항상 알았어요. 14번 보관물이 아직 있다면 옆에 이름이 있을 거고 그 이름이 다음 문이에요.
+DARIO: E io preparo la lista per domani: il «contratto» che il Commendatore ha nominato a mezza bocca ha di sicuro una clausola sui prezzi, e una clausola sui prezzi è il quadro finto più elegante che esista, perché cambia il valore senza cambiare niente di visibile.
+> 저는 내일을 위한 목록을 준비할게요. 사령관이 우물거리며 말한 «계약»에는 분명 가격 조항이 있고, 가격 조항은 눈에 보이는 것을 하나도 바꾸지 않고 가치를 바꾸니 가장 우아한 가짜 그림이에요.
+VITTORIA: Buonanotte a tutti, e Luca, non dimenticare di mangiare qualcosa che non sia un cannolo. Domani il Commendatore ti mostrerà una carta, e la carta, a differenza della tela, ha un unico vantaggio: se la leggi con calma, non può fingere di essere più vecchia di quello che è.
+> 모두 안녕히 주무세요. 루카, 칸놀로가 아닌 것도 좀 먹어요. 내일 사령관이 서류를 보여 줄 텐데 서류는 캔버스와 달리 한 가지 장점이 있어요. 차분히 읽으면 실제보다 오래된 척할 수 없다는 거죠.
+
+# EXPRESSIONS
+Che bella luce. | 빛이 참 좋네. | 루카와 카밀라의 신호어(뭔가 발견했다는 뜻)
+Metto in pausa. | 일시정지할게. | 이어폰에서 말하지 말라는 신호
+Puoi ripetermi l'ultimo minuto? | 마지막 1분만 다시 말해 줄래? | 쉬운 설명이 필요하다는 신호
+Luce radente | 사광(비스듬한 빛) | 균열과 표면 요철을 드러내는 조명
+Una crepa vera attraversa tutti gli strati insieme. | 진짜 균열은 모든 층을 함께 가로지른다. | 자연 균열과 인공 균열의 구분
+Sembra un rullo da pasticciere. | 제과용 밀대로 만든 것 같다. | 지나치게 규칙적인 인공 균열
+Un pigmento ha una data di nascita. | 안료에는 출생일이 있다. | 티타늄 화이트는 20세기 이후
+Una luce, non una prova. | 증거가 아니라 등이다. | 약한 단서를 과장하지 않는 태도
+Non basta: lo dice la carta, non la crepa. | 부족하다. 말하는 건 균열이 아니라 서류다. | 보이는 것과 증명되는 것의 구분
+Un consenso firmato vale più di dieci sorrisi. | 서명된 동의는 미소 열 번보다 값어치가 있다. | 시료 채취의 서면 동의
+Lampada nera | 검은 램프(자외선) | 니스와 덧칠을 구별
+Ridipintura | 덧칠 | 아래 층을 숨기는 물감 막
+Provenienza | 출처(소장 이력) | 송장·도록·라벨·통관 기록
+Trasferimento di valore | 가치 이전 | 현금 없이 물건과 종이로 가치를 옮기기
+Il falso con la perizia bella | 아름다운 감정서가 붙은 가짜 | 서류로 가치를 만드는 방식
+La pittura che finge di essere vera | 진짜인 척하는 그림 | 알도의 무대 화가 코지모 이야기
+Prima si guarda, poi si legge la carta. | 먼저 보고 나서 서류를 읽는다. | 서류가 시선을 이끌지 않게
+Nessuna scorciatoia emotiva. | 감정적 지름길은 없다. | 비토리아의 조언
+Sono dieci minuti d'oro. | 황금 같은 10분이다. | 알도의 극장식 과장
