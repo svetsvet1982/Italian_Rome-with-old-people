@@ -1,0 +1,350 @@
+# META
+part: 6
+ep: 5
+title_it: Le varianti
+title_ko: 변경
+subtitle: 5월 19일 화요일 로마 팔라초 — 협약안 31조 «공사 중 변경(최대 30%)», 보충 단가표(Allegato T-3), 낮은 응찰가가 높은 최종 비용이 되는 길(변경·유보 청구·가격 조정), 감독관과 준공검사자가 같은 사람인 «설계상 충돌», 마리아의 19억 유로 장난감 모형(20% = 3억 8천만), 카밀라의 3부 조항 비교, 단가표 감사, 지역 가격표보다 훨씬 비싼 17개 항목
+level: A2 일상 + B1 서사 + B2 전문(변경계약 구조 분석)
+setting: 5월 19일(화) 08:40 로마 팔라초 분석실 → 10:15 다리오의 «변경 수업» → 12:50 «Friggitoria da Sandra»의 수플리 점심 → 14:30 오후 에스프레소 → 15:30 마리아의 모형 → 17:10 단가표 감사 → 20:40 테레사의 전화 → 22:05 루카의 메모
+technique: 변경계약 구조 분석 — ① 낮은 응찰가는 «끝 가격»이 아니라 «시작 가격»이다: 공사 중 변경·추가 공사·유보 청구(riserve)·가격 조정이 얼마나 열려 있는지를 조항에서 읽는다. ② 변경 한도(예: 30%), 누가 결정하고 누가 승인하는지, 변경 단가가 입찰 할인(ribasso)을 적용받는지를 적는다. ③ 결정자와 승인자가 같은 사람이면 «설계상 충돌»이다: 텍스트의 등급(A)과 의도의 등급(C)을 분리한다. ④ 보충 단가표는 지역 가격표와 항목별로 대조(감사)한다. ⑤ 모형은 «가설 변수»로만 쓰고 결론으로 말하지 않는다.
+note: 5월 19일 화요일, 팀은 지난 금요일에 포털에 올라온 보충 단가표를 협약안 31조와 함께 읽습니다. 다리오와 그라치아니가 «낮게 써내고 나중에 변경과 유보 청구로 이익을 되찾는» 구조를 쉬운 말로 풀고, 마리아는 19억 유로 계약과 20%의 변경 창구 3억 8천만 유로로 장난감 모형을 만들며, 카밀라는 3부의 가격 조항과 비교합니다. 협약안 한 줄(감독관이 결정하고 준공검사자가 승인하며 둘 다 같은 사람)은 텍스트로는 확실하지만 의도는 아직 모릅니다. 모든 인물·기업·기관·사건은 허구이며 실제와 무관하고, 특정 정당이나 인물을 지지하거나 비난하지 않습니다. 표현 초점: 변경·가격의 말(variante in corso d'opera, ribasso, elenco prezzi, riserva, revisione prezzi, a corpo/a misura)과 평가의 말(sul testo, nelle intenzioni, a parità di condizioni).
+next: 6부 6화 «Il subappalto»: 5월 21일 목요일, 17개 «조정 서비스» 항목을 누가 실제로 수행하는지, 하도급의 사슬을 따라갑니다. 일은 어디서 시작해 어느 문 앞에서 이름이 바뀔까요?
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 조항마다 «누가 결정하고 누가 승인하나»를 묻는 사람
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 수플리 점심에서 진짜 지시를 내리는 사람
+DARIO | 다리오 피오레 — 분석관, 변경 조항을 커피 주문에 비유하는 사람
+MARIA | 마리아 보르그 — 분석가, 19억 유로 장난감 모형을 만드는 사람
+CAMILLA | 카밀라 데 안젤리스 — 감정사, 3부의 가격 조항과 이번 단가표를 견주는 사람
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 변경 조항의 적법한 용도와 한계를 설명하는 사람
+SANDRA | 산드라 — 팔라초 근처 «Friggitoria da Sandra»의 주인(이번 화에만 등장)
+ENZO | 엔초 — 팔라초 1층 바의 바리스타(이번 화에만 등장)
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 전화로 잔소리하는 사람
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터
+
+# SCENE 1 — MARTEDÌ, ORE 8:40: L'ALLEGATO CHE MANCAVA
+DARIO: Buongiorno a tutti, e benvenuti alla prima riunione della settimana in cui il tema è un numero che non esiste ancora, e che esisterà soltanto quando qualcuno lo scriverà nel mezzo del cantiere. Ho stampato l'allegato tecnico con l'articolo trentuno, e l'ho stampato fronte e retro, per dare al nostro tavolo un po' di spessore morale.
+> 모두 안녕하세요. 이번 주 첫 회의의 주제는 아직 존재하지 않는 숫자예요. 누군가 공사 한가운데서 쓰는 순간에야 생기는 숫자죠. 31조가 든 기술 부속서를 인쇄했는데, 우리 테이블에 도덕적 두께를 좀 주려고 앞뒷면으로 뽑았습니다.
+LUCA: Prima di aprire la matita, rimettiamo in fila i fatti, perché giovedì scorso Maria ci ha lasciato una frase da custodire. L'articolo trentuno parla di varianti in corso d'opera fino al trenta per cento, e rinvia a un elenco prezzi integrativo che nella cartella verde non c'era. Maria, dove lo abbiamo trovato?
+> 연필을 열기 전에 사실부터 다시 줄 세우자. 지난 목요일 마리아가 지켜야 할 문장 하나를 남겼으니까. 31조는 공사 중 변경을 최대 30%까지 다루고, 초록 폴더에 없던 보충 단가표를 가리켜. 마리아, 그걸 어디서 찾았지?
+MARIA: Nel portale, sezione chiarimenti, venerdì quindici maggio alle diciotto e cinque, sotto il titolo «Integrazione documentale a seguito del quesito numero ventitré». Un altro concorrente aveva chiesto dove fosse l'elenco richiamato dall'articolo trentuno, e la stazione appaltante ha pubblicato l'allegato T-3 per tutti, come vuole la parità di trattamento.
+> 포털의 해명 항목에서요. 5월 15일 금요일 18시 5분, «질의 23번에 따른 서류 보완»이라는 제목 아래에 있었어요. 다른 경쟁자가 31조가 가리키는 단가표가 어디 있느냐고 물었고, 발주처가 평등 대우 원칙에 따라 모두에게 T-3 부속서를 공개했어요.
+CAMILLA: Quindi nessuno di noi l'ha cercato con un trucco, nessuno di noi l'ha ottenuto con un favore: è arrivato nel modo più noioso e più pulito possibile. Lo dico per il verbale, perché tra un mese qualcuno potrebbe chiedere come abbiamo avuto in mano quelle pagine, e la risposta migliore è «dalla vetrina, come tutti».
+> 그러니까 우리 중 누구도 꾀를 써서 찾은 것도, 호의로 얻은 것도 아니야. 가장 지루하고 가장 깨끗한 방식으로 온 거지. 조서를 위해 말하는 거야. 한 달 뒤에 누가 그 쪽들을 어떻게 손에 넣었냐고 물을 수 있는데, 가장 좋은 답은 «다른 사람들처럼 진열창에서»이니까.
+GRAZIANI: E aggiungo il mio timbro di avvocato: il documento è pubblico, è stato pubblicato per tutti i concorrenti, e noi lo leggiamo da concorrenti ipotetici che non presentano offerta. Non c'è nulla di riservato qui, e vorrei che questa frase fosse la prima del nostro registro di oggi.
+> 변호사로서 도장을 하나 더 찍을게요. 이 문서는 공개되어 있고 모든 경쟁자에게 게시됐으며, 우리는 응찰하지 않는 가상의 경쟁자로서 읽는 겁니다. 여기에는 비공개인 것이 하나도 없고, 오늘 장부의 첫 문장이 이것이었으면 합니다.
+LUCA: Prima frase del registro: «allegato T-3 pubblico dal quindici maggio, ore diciotto e cinque, per tutti». Seconda frase: oggi studiamo la struttura, non le persone, e chiamiamo i numeri con il loro livello di prova. Dario, hai promesso una lezione, e io ho promesso a me stesso un caffè prima della terza pagina.
+> 장부 첫 문장: «T-3 부속서는 5월 15일 18시 5분부터 모두에게 공개». 둘째 문장: 오늘은 사람이 아니라 구조를 공부하고 숫자는 증거 등급과 함께 부른다. 다리오, 수업을 약속했지. 난 세 번째 쪽 전에 커피를 약속했고.
+DARIO: Il caffè arriva, ma prima un annuncio: oggi ognuno di voi riceve un compito di sopravvivenza, e il mio è spiegare una cosa difficile con una cosa che amiamo. Sappiate che l'articolo trentuno non è un articolo, è un menù con la voce «a discrezione dello chef» in fondo, e noi dobbiamo leggere soprattutto quella riga.
+> 커피는 오고 있어요. 그 전에 공지 하나. 오늘 각자 생존 과제를 받고, 제 과제는 어려운 것을 우리가 사랑하는 것으로 설명하는 겁니다. 31조는 조항이 아니라 맨 아래에 «셰프 재량»이라고 적힌 메뉴판이고, 우리는 무엇보다 그 줄을 읽어야 해요.
+MARIA: Io intanto apro il foglio di calcolo con tre colonne vuote e una prudente: «ipotesi», «fatto», «da verificare». Se oggi mi sfugge un numero, sappiate che l'ho scritto nella colonna sbagliata, e vi chiedo di dirmelo subito, senza pietà e senza panna.
+> 저는 그동안 칸이 셋은 비어 있고 하나는 조심스러운 계산 시트를 열게요. «가설», «사실», «확인 필요». 오늘 숫자 하나를 놓치면 칸을 잘못 쓴 거니까, 곧바로 알려 주세요. 인정사정없이, 생크림 없이.
+CAMILLA: E io porto da casa la differenza tra una clausola e una intenzione, che è la cosa che ho imparato di più a Palermo e di meno al liceo. Una clausola si legge con gli occhi, una intenzione si ricostruisce con i testimoni, e noi oggi non abbiamo testimoni, abbiamo solo carta.
+> 저는 집에서 조항과 의도의 차이를 가져왔어. 팔레르모에서 가장 많이 배우고 고등학교에서 가장 적게 배운 거야. 조항은 눈으로 읽고, 의도는 증인으로 재구성하는데, 오늘 우리에게는 증인이 없고 종이뿐이야.
+LUCA: Ottimo, allora la regola di oggi è questa: sul testo parliamo con certezza, sulle intenzioni parliamo con prudenza, e non mescoliamo i due piani nemmeno per un'ora. Se qualcuno scivola da una colonna all'altra, Graziani alza la mano e ci riporta indietro.
+> 좋아. 그럼 오늘의 규칙은 이거야. 텍스트에 대해서는 확신을 갖고 말하고, 의도에 대해서는 조심스럽게 말하고, 두 층을 한 시간도 섞지 않는다. 누가 한 칸에서 다른 칸으로 미끄러지면 그라치아니가 손을 들어 되돌려 놓는 거지.
+GRAZIANI: Con piacere, e con una raccomandazione supplementare: nelle clausole sulle varianti, la parola «possibile» è la più pericolosa del vocabolario. Quasi tutto ciò che il testo rende possibile è anche legittimo, e quasi nulla di ciò che è legittimo è stato fatto per cattiva intenzione, quindi la sola cosa onesta è descrivere.
+> 기꺼이요. 추가로 당부 하나 하자면, 변경 조항에서 «가능하다»는 사전에서 가장 위험한 단어예요. 텍스트가 가능하게 하는 거의 모든 것은 적법하고, 적법한 것의 거의 어느 것도 나쁜 의도로 만들어지지 않았으니, 정직한 길은 묘사뿐입니다.
+DARIO: Bene, allora parto: immaginate di entrare al bar con una sola domanda in testa, quanto costa un caffè? Sulla lavagna c'è scritto uno virgola venti, e voi entrate felici, ma io vi dico che il prezzo in lavagna è soltanto il prezzo dell'ingresso.
+> 좋아요, 시작합니다. 머릿속에 질문 하나만 들고 바에 들어간다고 해 봐요. 커피 한 잔이 얼마냐고. 칠판에는 1유로 20센트라고 쓰여 있고 여러분은 기뻐서 들어가지만, 칠판 가격은 입장료일 뿐이라고 제가 말하겠어요.
+
+# SCENE 2 — LE VARIANTI COME LE VARIANTI DEL CAFFÈ
+DARIO: Allora, uno virgola venti è l'espresso, ma se lo volete macchiato sono dieci centesimi in più, se lo volete corretto sono cinquanta, se lo volete lungo in tazza grande è una voce che non è in lavagna, e se lo volete decaffeinato con latte di soia «a richiesta» scende il silenzio. Le varianti del caffè sono la prova che nessuno vince una gara con l'espresso, ma tutti la vincono con la variante.
+> 그러니까 1.20은 에스프레소고, 마키아토로 하면 10센트가 더 붙고, 코레토로 하면 50센트고, 큰 잔에 롱으로 하면 칠판에 없는 항목이며, 디카페인에 두유를 «요청에 따라» 하면 침묵이 내려요. 커피의 변형은 아무도 에스프레소로 경쟁을 이기지 않고 모두가 변형으로 이긴다는 증거예요.
+MARIA: Quindi nel tuo esempio il cliente ha scelto la gara con il prezzo più basso e ha poi pagato la tazza, il latte, la correzione e la panna, che nel cartello non apparivano. Il punto, però, è che qui il cliente non ordina, perché le varianti le decide il cantiere, non il tavolo.
+> 그러니 네 예시에서 손님은 가장 싼 가격으로 경쟁에 들어가고 나중에 잔과 우유와 코레토와 생크림을 냈는데, 그건 안내판에 없었다는 거네. 다만 여기서는 손님이 주문하지 않아. 변경은 테이블이 아니라 공사 현장이 결정하니까.
+DARIO: Esatto, Maria, e questo è il passaggio che mi piace di più: nel bar, il cliente decide la variante; nell'appalto, la decide chi dirige il lavoro. Se l'impresa offre un ribasso del dodici per cento per vincere, quel dodici per cento non è un regalo, è un prestito, e il rimborso passa per la variante, per la riserva e per l'aggiornamento dei prezzi.
+> 정확해, 마리아. 그게 제가 제일 좋아하는 대목이에요. 바에서는 손님이 변경을 정하고, 입찰에서는 공사를 지휘하는 사람이 정해요. 업체가 이기려고 12% 할인(ribasso)을 써내면 그 12%는 선물이 아니라 대출이고, 상환은 변경과 유보 청구와 가격 갱신을 통해서 이루어지죠.
+GRAZIANI: Prima che la metafora corra troppo: nessuno di questi tre strumenti è un abuso in sé. Le varianti esistono perché sotto la terra ci sono rocce che il progetto non vedeva, le riserve esistono perché un'impresa deve poter dire «questo costa di più di quanto previsto» senza essere punita, e l'adeguamento dei prezzi esiste perché l'acciaio non aspetta il bando.
+> 비유가 너무 달리기 전에 말해 두자면, 이 세 도구 중 어느 것도 그 자체로 남용이 아니에요. 변경은 땅속에 설계가 못 본 암반이 있기에 있고, 유보 청구는 업체가 «예상보다 더 든다»고 벌 받지 않고 말할 수 있어야 해서 있고, 가격 조정은 철강이 공고를 기다려 주지 않아서 있습니다.
+LUCA: Ho una domanda da profano che di solito è la domanda giusta: dove sta il confine tra la variante che serve al cantiere e quella che serve al bilancio dell'impresa? Perché dal tavolo, a me, sembra che la differenza non stia nella pagina, ma nella mano che firma l'ordine.
+> 비전문가의 질문이 하나 있는데 보통 그게 맞는 질문이야. 공사에 필요한 변경과 업체의 장부에 필요한 변경의 경계는 어디지? 책상에서 보기엔 차이가 쪽에 있는 게 아니라 명령에 서명하는 손에 있는 것 같거든.
+GRAZIANI: La distinzione che usano i giuristi è tecnica ma comprensibile: una variante è legittima quando risponde a una circostanza imprevista, documentata, e non cambia la natura del contratto. Ciò che nessun contratto vuole è che la variante diventi il modo ordinario di finire un'opera che si era promessa, e nessun controllore dovrebbe fidarsi di un lavoro in cui il tre per cento dell'imprevisto è diventato il trenta per cento della normalità.
+> 법률가들이 쓰는 구분은 기술적이지만 이해할 만해요. 변경은 문서로 입증된 예측 불가능한 사정에 대응하고 계약의 성격을 바꾸지 않을 때 적법합니다. 어떤 계약도 원하지 않는 건 변경이 약속된 공사를 마치는 평소 방식이 되는 것이고, 어떤 감독자도 예측 불가능한 것의 3%가 일상의 30%가 된 공사를 믿어선 안 돼요.
+CAMILLA: Lo vedo anche nel mio mestiere, in piccolo: se un restauro che costava cento ne costa centoventi perché sotto l'intonaco c'era un affresco, l'imprevisto è reale; se ne costa centoventi tutte le volte, il preventivo era la variante. Il sospetto non nasce dal sovrapprezzo, nasce dalla ripetizione.
+> 내 직업에서도 작게 보여. 회반죽 밑에 프레스코가 있어서 100짜리 복원이 120이 되면 예기치 못한 일은 진짜야. 그런데 매번 120이 되면 견적서가 곧 변경이었던 거지. 의심은 추가 금액에서 나오는 게 아니라 반복에서 나와.
+DARIO: Ecco il mio diagramma a quattro pentole, che disegno qui sulla lavagna con il pennarello verde: la prima pentola è l'offerta bassa, la seconda è la variante, la terza è la riserva, la quarta è la revisione prezzi. Il gioco è semplice: chi vince con la prima pentola vuota deve riempirla con le altre tre, e il modo di riempirla dipende da chi tiene il mestolo.
+> 초록 펜으로 칠판에 그리는 네 냄비 도표예요. 첫 번째 냄비는 낮은 응찰가, 두 번째는 변경, 세 번째는 유보 청구, 네 번째는 가격 조정이죠. 게임은 단순해요. 빈 첫 냄비로 이긴 사람은 나머지 세 개로 채워야 하고, 채우는 방식은 국자를 누가 쥐고 있느냐에 달렸어요.
+MARIA: E in questo gioco la domanda più utile è «a parità di condizioni»: se tutti i concorrenti hanno le stesse possibilità di variante, l'offerta bassa è soltanto concorrenza, mentre se solo uno ha la chiave della dispensa, l'offerta bassa è un biglietto d'ingresso con una scorciatoia incorporata.
+> 이 게임에서 가장 쓸모 있는 질문은 «동일한 조건에서냐»야. 모든 경쟁자가 같은 변경 가능성을 가지면 낮은 응찰가는 그냥 경쟁이지만, 한 곳만 식품 창고 열쇠를 가졌다면 낮은 응찰가는 지름길이 내장된 입장권이야.
+LUCA: Quindi la nostra domanda non è «chi offre meno», ma «chi può, dopo, rimettere dentro quello che ha tolto». E se non possiamo saperlo dal prezzo, dovremo saperlo dalle clausole, ed è per questo che non abbiamo ancora mangiato.
+> 그러니 우리 질문은 «누가 더 싸게 쓰나»가 아니라 «누가 나중에 뺀 것을 다시 넣을 수 있나»야. 그리고 가격으로 알 수 없다면 조항으로 알아야 하는데, 그래서 우리가 아직 점심을 안 먹은 거지.
+DARIO: Il motivo del digiuno è nobile e lo ricordo con orgoglio, ma ricordo anche che c'è un limite fisiologico al numero di pagine che un analista legge a stomaco vuoto, ed è undici. Oltre la pagina undici comincio a leggere le virgole come se fossero capperi.
+> 단식의 이유는 고귀하고 자랑스럽게 기억하지만, 분석관이 빈속으로 읽을 수 있는 쪽 수에는 생리학적 한계가 있고 그게 열한 쪽이에요. 열한 쪽이 넘으면 쉼표가 케이퍼로 보이기 시작해요.
+GRAZIANI: Allora resto sul solido finché possiamo: una variante ha tre ingredienti, e sono la causa, il prezzo e la firma. Se la causa è imprevista, il prezzo è rimandato a un listino noto, e la firma è di una persona indipendente da chi ne beneficia, la variante regge in tribunale; se uno dei tre manca, la variante si può difendere con un buon avvocato ma non con un buon argomento.
+> 그럼 가능한 동안 단단한 땅에 있죠. 변경에는 원인, 가격, 서명 세 재료가 있어요. 원인이 예측 불가능했고, 가격이 알려진 가격표로 연결되고, 서명이 이익을 보는 쪽과 독립된 사람의 것이면 변경은 법정에서 버팁니다. 셋 중 하나가 없으면 좋은 변호사로는 방어되지만 좋은 논거로는 안 되죠.
+LUCA: Causa, prezzo e firma: lo scrivo in alto sulla pagina e lo useremo come griglia per tutto l'articolo trentuno. Maria, leggi tu il testo, io faccio il segretario e sottolineo.
+> 원인, 가격, 서명. 페이지 위에 적어 두고 31조 전체에 틀로 쓰자. 마리아, 네가 본문을 읽어. 나는 서기를 하면서 밑줄을 칠게.
+
+# SCENE 3 — L'ARTICOLO TRENTUNO A MATITA
+MARIA: Articolo trentuno, «Varianti in corso d'opera», comma uno: il concessionario ha facoltà di proporre e il direttore dei lavori di disporre varianti, aggiunte e soppressioni di lavorazioni entro il limite del trenta per cento dell'importo contrattuale. Comma due: il direttore dei lavori decide sulla necessità e sull'entità della variante con ordine di servizio motivato.
+> 31조 «공사 중 변경», 1항. 사업자는 변경, 추가, 삭제를 제안할 수 있고 감독관은 계약 금액의 30% 한도 안에서 이를 명령할 수 있다. 2항. 감독관은 변경의 필요성과 규모를 이유를 붙인 업무 명령으로 결정한다.
+LUCA: Sottolineo «decide» e «ordine di servizio motivato», e mi ricordo che il verbo non dice «propone»: dice «decide». Il direttore dei lavori non fa raccomandazioni, dispone, e una disposizione è già un atto.
+> «결정한다»와 «이유를 붙인 업무 명령»에 밑줄을 칠게. 동사가 «제안한다»가 아니라 «결정한다»라는 걸 기억해 둬. 감독관은 권고하지 않고 명령하고, 명령은 이미 하나의 행위야.
+MARIA: Comma tre: per le prime variazioni, fino al venti per cento, non è richiesta una nuova approvazione dell'ente concedente, ma soltanto la comunicazione. Dal venti al trenta per cento serve una relazione tecnica, e, comma cinque, l'approvazione del collaudatore in corso d'opera.
+> 3항. 최초 변경은 20%까지는 발주 기관의 새 승인이 필요 없고 통보만 하면 된다. 20%에서 30% 사이에는 기술 보고서가 필요하고, 5항에서 공사 중 준공검사자의 승인이 필요하다.
+CAMILLA: Fermiamoci un istante sul numero venti, perché mi sembra il centro della stanza: fino al venti per cento nessuno approva nulla, c'è solo una comunicazione. Un ente che riceve una comunicazione sa già che i soldi sono usciti, e sta soltanto firmando la ricevuta.
+> 20이라는 숫자에서 잠깐 멈추자. 방의 중심 같으니까. 20%까지는 아무도 아무것도 승인하지 않고 통보만 있어. 통보를 받는 기관은 이미 돈이 나갔다는 걸 알고 영수증에 서명만 하는 셈이야.
+GRAZIANI: Do atto che il testo, letto così, non è irregolare in sé: molte convenzioni prevedono soglie di comunicazione. Ciò che mi colpisce è la sovrapposizione dei due ruoli indicati più avanti, e vi chiedo di leggere con me l'articolo ventidue della convenzione, a pagina ventidue.
+> 이렇게 읽으면 텍스트 자체가 위법은 아니라고 인정해요. 많은 협약이 통보 기준을 둡니다. 저를 놀라게 하는 건 뒤에서 지정된 두 역할의 겹침이고, 협약 22조, 22쪽을 함께 읽어 보자고 청합니다.
+MARIA: Pagina ventidue, articolo ventidue, il numero è simpatico: «Il progettista, il direttore dei lavori e il collaudatore in corso d'opera sono designati nella persona dell'architetto Aurelio Cantarini, con studio in Roma e in Lugano». Poi, comma quattro: «Le funzioni sono esercitate con autonomia tecnica».
+> 22쪽 22조, 숫자가 재밌네요. «설계자, 감독관, 공사 중 준공검사자는 로마와 루가노에 사무소를 둔 건축가 아우렐리오 칸타리니로 지정한다». 그리고 4항. «이 기능들은 기술적 자율성을 갖고 행사된다».
+LUCA: Rimettiamo ordine: l'articolo trentuno dice che il direttore dei lavori decide la variante, e il comma cinque dice che il collaudatore approva quella oltre il venti per cento. L'articolo ventidue dice che il direttore dei lavori e il collaudatore sono la stessa persona. Quindi, sulla carta, chi decide e chi approva sono la stessa mano.
+> 정리하자. 31조는 감독관이 변경을 결정하고, 5항은 준공검사자가 20% 넘는 변경을 승인한다고 말해. 22조는 감독관과 준공검사자가 같은 사람이라고 말하지. 그러니 서류상으로는 결정하는 사람과 승인하는 사람이 같은 손이야.
+DARIO: In cucina sarebbe lo chef che prepara il piatto, lo assaggia, lo approva e poi lo firma sul conto, e se qualcuno lo contesta, la persona che risponde è lui che si è appena dato ragione. Come struttura, io la chiamerei un conflitto disegnato con il righello.
+> 주방이라면 셰프가 요리를 만들고, 맛보고, 승인하고, 계산서에 서명하는 거죠. 누가 이의를 제기하면 대답하는 사람은 방금 스스로에게 옳다고 한 바로 그 사람이에요. 구조로 말하자면 자로 그린 충돌이라고 부르겠어요.
+GRAZIANI: Fermo, Dario, e te lo dico con il sorriso che uso per le correzioni: «conflitto disegnato» è una conclusione sull'intenzione, e noi non siamo ancora lì. La formula corretta è: dal testo risulta che le due funzioni sono attribuite alla stessa persona; che questo sia un difetto di stesura, una prassi accettata o una scelta, il testo non lo dice.
+> 잠깐, 다리오. 교정할 때 쓰는 미소로 말할게. «설계된 충돌»은 의도에 대한 결론인데 우리는 아직 거기 있지 않아요. 맞는 표현은 이렇죠. 텍스트에 따르면 두 기능은 같은 사람에게 부여되어 있다. 이것이 작성상의 결함인지, 용인된 관행인지, 선택인지는 텍스트가 말하지 않는다.
+LUCA: Allora usiamo la scala di valutazione che abbiamo: sul testo diamo A, perché la sovrapposizione è scritta e verificabile da chiunque abbia il portale; sull'intenzione diamo C, perché è una lettura plausibile e non confermata da una seconda fonte. Una riga, due lettere.
+> 그럼 우리의 평가 척도를 쓰자. 텍스트에는 A를 줘. 겹침은 글로 적혀 있고 포털이 있는 누구나 확인할 수 있으니까. 의도에는 C를 줘. 그럴듯한 해석이지만 두 번째 출처로 확인되지 않았으니까. 한 줄에 두 글자.
+MARIA: L'ho scritto così: «Art. 22 c. 1, pag. 22: stessa persona per progetto, direzione, collaudo in corso d'opera. Grado A sul testo. Intenzione: C, ipotesi, da non riferire come fatto». E in colonna accanto, «da verificare»: esistono altre convenzioni con la stessa struttura?
+> 이렇게 적었어요. «22조 1항, 22쪽: 설계, 감독, 공사 중 준공검사가 같은 사람. 텍스트 A등급. 의도: C, 가설, 사실로 보고하지 말 것». 옆 칸에는 «확인 필요»로 다른 협약도 같은 구조인가?
+CAMILLA: E io aggiungo il mio piccolo contributo da perita: un dato favorevole all'altra tesi, perché dobbiamo cercare anche quelli. Il comma quattro dice «autonomia tecnica», e in molti contratti questa formula è proprio lo scudo che dovrebbe separare le funzioni, anche quando le persone sono le stesse.
+> 나는 감정사로서 작은 기여를 더할게. 반대 가설에 유리한 자료야. 우리는 그것도 찾아야 하니까. 4항은 «기술적 자율성»이라고 하고, 많은 계약에서 이 문구는 사람이 같아도 기능을 분리하는 방패 역할을 하라고 쓰이거든.
+GRAZIANI: Giusto, e anzi la formula esiste per questo. Il problema giuridico, se c'è, comincia quando l'autonomia dichiarata non ha un presidio concreto: un controllo esterno, un parere terzo, una pubblicazione degli atti di variante. Cerchiamo nel testo se qualcosa di questo genere esiste.
+> 맞아요. 그 문구는 바로 이를 위해 있죠. 법적 문제가 있다면 선언된 자율성에 구체적 방어선이 없을 때 시작돼요. 외부 통제, 제3자 의견, 변경 서류의 공개 같은 것이요. 텍스트에 이런 게 있는지 찾아봅시다.
+MARIA: Comma sei: «Le varianti sono comunicate all'ente concedente a cadenza trimestrale». Nient'altro. Non c'è parere di un terzo, non c'è pubblicazione sul portale, non c'è un organismo indipendente, c'è soltanto una comunicazione ogni tre mesi.
+> 6항. «변경은 분기마다 발주 기관에 통보된다». 그게 전부예요. 제3자의 의견도, 포털 공개도, 독립 기구도 없고, 석 달에 한 번의 통보만 있어요.
+LUCA: Allora segna questo, in colonna fatto: «unico presidio: comunicazione trimestrale». E segna che ho notato una parola, «cadenza», perché una cadenza trimestrale in un cantiere da sei anni significa ventiquattro comunicazioni in tutto, e ognuna arriva dopo che la cosa è stata fatta.
+> 그럼 사실 칸에 적어. «유일한 방어선: 분기 통보». 그리고 내가 한 단어를 봤다고 적어 줘. «주기»야. 6년짜리 공사에서 분기 주기란 통틀어 24번의 통보이고, 각각은 일이 이미 이루어진 뒤에 오니까.
+
+# SCENE 4 — CAMILLA RICORDA PALERMO
+CAMILLA: Mi permetto una parentesi che non è un ricordo sentimentale, è un confronto di metodo. A Palermo, nel contratto tra la società del gas e il fornitore libico, la clausola che contava non era il tubo, era la formula del prezzo, con un pavimento a ventidue e un tetto a quarantotto, e un indice che arrivava con sei mesi di ritardo.
+> 괄호 하나만 열게. 감상적인 추억이 아니라 방법의 비교야. 팔레르모에서 가스 회사와 리비아 공급사의 계약에서 중요한 건 파이프가 아니라 가격 공식이었어. 바닥은 22, 천장은 48, 지수는 6개월 늦게 도착했지.
+LUCA: Me lo ricordo bene, e ricordo anche la frase di Vittoria che ci ha accompagnato fino a Tripoli: «È la clausola, non il tubo». Qui il tubo è un'autostrada, e la domanda è se la clausola, di nuovo, sia un'altra cosa rispetto a quello che il bando racconta.
+> 잘 기억해. 트리폴리까지 우리를 따라온 비토리아의 말도 기억하고. «파이프가 아니라 조항이다». 여기서 파이프는 고속도로인데, 질문은 이번에도 조항이 공고가 이야기하는 것과 다른 무엇인가 하는 거야.
+CAMILLA: Tre somiglianze di struttura, e le chiamo somiglianze, non prove. La prima è che il prezzo di partenza era onesto e visibile, mentre il prezzo che contava era in un meccanismo successivo. La seconda è che il meccanismo successivo era descritto con parole educate: là «indicizzazione», qui «adeguamento».
+> 구조의 닮은 점 세 가지인데 증거가 아니라 닮음이라고 불러. 첫째, 출발 가격은 정직하고 눈에 보였지만 중요한 가격은 나중의 장치에 있었어. 둘째, 나중의 장치는 점잖은 말로 적혀 있었어. 거기서는 «지수 연동», 여기서는 «조정».
+DARIO: E la terza?
+> 그럼 세 번째는요?
+CAMILLA: La terza è la voce di servizio. Nel contratto di Palermo c'era un «Fee for Services» al due virgola cinque per cento, e il riepilogo fiscale lo chiamava «consulenti vari» all'uno virgola cinque: un nome generico per un pagamento specifico. Quando una voce ha un nome troppo largo, io alzo la lente.
+> 셋째는 서비스 항목이야. 팔레르모 계약에는 2.5%의 «서비스 수수료»가 있었고 세무 요약은 그걸 1.5%의 «여러 컨설턴트»라고 불렀어. 구체적인 지급에 붙은 너무 일반적인 이름이지. 항목 이름이 너무 넓으면 나는 확대경을 들어.
+MARIA: Annoto la terza come «analogia di struttura, grado C, non trasferibile come prova», perché la società e il Paese sono diversi, e perché io ho il vizio di scrivere sotto «attenzione: stesso tipo di parola, non necessariamente stessa persona». Ma devo confessare che mi serve, la tua lente, a guardare l'allegato T-3.
+> 세 번째는 «구조적 유사, C등급, 증거로 전용 불가»로 적을게요. 회사도 나라도 다르고, 저는 «주의: 같은 종류의 말이지 반드시 같은 사람은 아님»이라고 아래에 쓰는 버릇이 있으니까요. 그래도 고백하자면 T-3을 보려면 네 확대경이 필요해요.
+GRAZIANI: La cautela di Maria è la mia benedizione, e mi permetto di aggiungere che il paragone è utile soprattutto come domanda: «Dov'è il prezzo vero?». Nel vecchio contratto il prezzo vero stava nel meccanismo, qui potrebbe stare nell'elenco prezzi integrativo, e quindi è lì che guardiamo, senza aspettarci che qualcosa ci sia.
+> 마리아의 신중함이 제 축복이고, 비교는 무엇보다 질문으로서 유용하다고 덧붙이겠어요. «진짜 가격은 어디에 있나?» 옛 계약에서는 장치에 있었고, 여기서는 보충 단가표에 있을 수 있으니 거기를 보되 뭔가 있기를 기대하지는 않습니다.
+LUCA: Perfetto, e ora la domanda pratica: l'articolo trentuno dice che i prezzi delle varianti derivano dall'elenco integrativo. Maria, hai letto come si calcolano, e se il ribasso offerto in gara si applica anche a quei prezzi?
+> 좋아. 그럼 실용적인 질문이야. 31조는 변경 가격이 보충 단가표에서 나온다고 해. 마리아, 계산 방식을 읽었어? 입찰에서 쓴 할인이 그 가격에도 적용돼?
+MARIA: Comma quattro dell'articolo trentuno: «I prezzi dell'elenco prezzi integrativo sono applicati senza il ribasso offerto in sede di gara». E subito dopo: «Per le lavorazioni non previste, il direttore dei lavori può concordare nuovi prezzi con il concessionario, con riferimento a prezzari regionali o a analisi».
+> 31조 4항. «보충 단가표의 가격은 입찰에서 제시한 할인 없이 적용된다». 그리고 바로 이어서, «예상되지 않은 공정에 대해서는 감독관이 사업자와 지역 가격표나 분석을 참조해 새 가격을 합의할 수 있다».
+DARIO: Aspetta, questo è il punto che vale una bottiglia buona: se il ribasso non si applica, un concorrente può offrire il venti per cento di sconto sulle voci del progetto, e poi lavorare per un terzo dell'opera ai prezzi pieni. L'offerta bassa non è più una promessa, è un'etichetta su una parte dei lavori.
+> 잠깐, 이게 좋은 와인 한 병값이 되는 대목이에요. 할인이 적용되지 않으면 경쟁자는 설계 항목에서 20% 할인을 써내고도, 공사의 3분의 1을 정가로 할 수 있어요. 낮은 응찰가는 더 이상 약속이 아니라 공사 일부에 붙는 라벨이죠.
+GRAZIANI: Questo è un meccanismo noto, e in sé non è illecito: esistono contratti in cui i prezzi nuovi non soggiacciono al ribasso, soprattutto se le lavorazioni non sono confrontabili. La criticità è l'ampiezza: quanto della variante sarà pagato con prezzi non ribassati, e chi decide che lavorazione è «non prevista»?
+> 이건 알려진 장치이고 그 자체로 불법은 아니에요. 새 가격이 할인을 받지 않는 계약이 존재해요. 특히 공정을 비교할 수 없을 때요. 문제는 폭이에요. 변경의 얼마가 할인 없는 가격으로 지급되고, 어떤 공정이 «예상되지 않은 것»인지 누가 정하는가.
+LUCA: E la risposta, dal testo, è la stessa mano di prima: il direttore dei lavori, che decide, e il collaudatore, che approva, e che sono, per articolo ventidue, la stessa persona. Lo scrivo con grado A sul testo e non aggiungo una parola sull'intenzione.
+> 그리고 텍스트에서 답은 아까와 같은 손이야. 결정하는 감독관, 승인하는 준공검사자, 그리고 22조에 따르면 같은 사람이지. 텍스트에 대해서는 A로 적고 의도에 대해서는 한 마디도 덧붙이지 않을게.
+
+# SCENE 5 — RISERVE E REVISIONE PREZZI
+MARIA: Vado avanti con gli altri due strumenti, perché l'articolo trentaquattro regola le riserve e il trentatré la revisione prezzi. Per le riserve il testo dice che l'impresa può iscrivere nel registro di contabilità qualsiasi pretesa economica, entro quindici giorni dal fatto, e che se le riserve superano il cinque per cento dell'importo si apre una procedura di accordo bonario.
+> 다른 두 도구로 갈게요. 34조는 유보 청구, 33조는 가격 조정을 규정해요. 유보에 대해서는 업체가 사실이 있은 뒤 15일 안에 회계 장부에 모든 금전 청구를 기입할 수 있고, 유보가 금액의 5%를 넘으면 합의 조정 절차가 열린다고 해요.
+DARIO: Traduco per chi, come me, parla meglio il ristorante: la riserva è quando il cliente dice «scrivete sul conto che il tavolo era sporco, così ne parliamo alla fine», e la scrive subito, perché se aspetta, perde il diritto. Il cinque per cento è la soglia oltre la quale arrivano i mediatori, che di solito costano ma risolvono.
+> 식당 말을 더 잘하는 저를 위해 번역할게요. 유보는 손님이 «테이블이 더러웠다고 계산서에 적어 주세요, 끝에 얘기하죠»라고 하면서 바로 적는 거예요. 기다리면 권리를 잃으니까요. 5%는 중재자가 오는 기준이고, 보통 돈이 들지만 해결해 줘요.
+GRAZIANI: La traduzione è corretta, e la riserva è uno strumento di difesa: serve all'impresa per non perdere il diritto di chiedere ciò che le spetta. Il rischio non è lo strumento, ma l'uso strategico: un'impresa che ha offerto troppo poco può iscrivere riserve in serie e usare l'accordo bonario come luogo in cui il ribasso si rinegozia.
+> 번역이 맞고 유보 청구는 방어 도구예요. 업체가 자기 몫을 요구할 권리를 잃지 않게 해 주죠. 위험은 도구가 아니라 전략적 사용이에요. 너무 낮게 써낸 업체가 연속으로 유보를 기입하고 합의 조정을 할인을 재협상하는 장소로 쓸 수 있어요.
+LUCA: E chi tiene il registro di contabilità dove si iscrivono le riserve? Perché se la riserva la scrive l'impresa, la cosa comincia e finisce con la penna dell'impresa, ma la prima risposta alla riserva chi la dà?
+> 그리고 유보를 기입하는 회계 장부는 누가 관리하지? 유보를 업체가 쓴다면 일은 업체의 펜에서 시작하고 끝나는데, 유보에 처음 답하는 사람은 누구야?
+MARIA: Articolo trentaquattro comma due: «Il direttore dei lavori esprime le proprie controdeduzioni sulle riserve entro trenta giorni, e il collaudatore, in sede di collaudo, ne verifica la fondatezza». Quindi la stessa persona che ha ordinato la variante risponde alla riserva, e la stessa persona, a fine opera, verifica se la riserva era fondata.
+> 34조 2항. «감독관은 30일 안에 유보에 대한 반론을 표명하고, 준공검사자는 준공검사 때 그 타당성을 확인한다». 그러니까 변경을 명령한 같은 사람이 유보에 답하고, 같은 사람이 공사 끝에 유보가 타당했는지 확인해요.
+CAMILLA: Tre piani della stessa partita, con lo stesso arbitro: ordina, risponde, verifica. Non dico che sia un problema, dico che è una scena in cui l'arbitro è anche allenatore e raccattapalle, e il pubblico non lo vede perché sta guardando i giocatori.
+> 같은 경기의 세 층에 같은 심판이야. 명령하고, 답하고, 확인하지. 문제라고 말하는 게 아니라, 심판이 감독이자 볼보이도 맡는 장면이라는 거야. 관중은 선수들을 보고 있어서 그걸 못 보고.
+DARIO: Poi c'è il quarto ingrediente, la revisione prezzi, che è il pepe sul piatto. Maria, leggimi l'articolo trentatré, che io intanto cerco di non commentare.
+> 그리고 네 번째 재료가 있죠. 가격 조정이라는 후추요. 마리아, 33조를 읽어 줘. 나는 그동안 논평을 참아 볼게.
+MARIA: Articolo trentatré, comma uno: «Se l'indice dei costi di costruzione sale oltre il cinque per cento rispetto alla data dell'offerta, la maggiorazione eccedente è riconosciuta all'ottanta per cento». Comma due: «L'indice di riferimento è quello pubblicato dall'istituto nazionale di statistica per la categoria opere stradali». Comma tre: «Il riconoscimento è disposto dal direttore dei lavori».
+> 33조 1항. «건설비 지수가 응찰일 대비 5%를 넘으면 초과분의 80%가 인정된다». 2항. «기준 지수는 국가 통계 기관이 도로 공사 범주에서 공표하는 것이다». 3항. «인정은 감독관이 명한다».
+LUCA: Terzo caso in cui il verbo «dispone» è dello stesso soggetto, e vale la pena notare che la revisione ha una soglia, il cinque per cento, e una percentuale, l'ottanta. Sono parametri chiari e verificabili, che è un buon segno per il testo: chiunque può ricalcolarli.
+> 같은 주체가 «명한다»는 동사를 쓰는 세 번째 경우고, 조정에는 기준 5%와 비율 80%가 있다는 점도 짚어 둘 만해. 명확하고 검증 가능한 매개변수이니 텍스트에는 좋은 신호야. 누구나 다시 계산할 수 있으니까.
+GRAZIANI: Sì, e lo metto agli atti come elemento a favore: la revisione prezzi è regolata da un indice pubblico e da una formula, non dalla discrezione. Se tutto l'articolo trentuno fosse scritto così, con un riferimento esterno al posto della frase «a discrezione», avremmo un testo più tranquillo.
+> 네, 유리한 요소로 기록에 남겨요. 가격 조정은 재량이 아니라 공개 지수와 공식으로 규정돼 있어요. 31조 전체가 «재량에 따라» 대신 외부 기준을 두고 이렇게 쓰였다면 훨씬 마음 편한 텍스트였을 겁니다.
+DARIO: Quindi, riepilogo per i lettori del verbale: l'offerta bassa è la prima pentola, e poi la variante ha una finestra del venti per cento comunicata a posteriori, un ribasso non applicato sulle voci integrative, una riserva che si risponde da sola, e una revisione prezzi con un indice pubblico, che è l'unico elemento in vista.
+> 조서 독자를 위한 요약이에요. 낮은 응찰가가 첫 냄비이고, 변경은 사후 통보되는 20% 창구, 보충 항목에는 할인 미적용, 스스로 답하는 유보 청구, 그리고 유일하게 눈에 보이는 공개 지수 가격 조정이 있어요.
+LUCA: Rimettiamo in tabella con le lettere giuste: finestra e ribasso non applicato, A; risposta alle riserve e verifica da parte della stessa persona, A; indice pubblico, A in positivo; intenzione dietro la struttura, C. È una tabella con tre A e una C, e la C è l'unica cosa che non possiamo tenere in mano.
+> 알맞은 글자로 표에 다시 넣자. 창구와 할인 미적용 A, 같은 사람의 유보 답변과 확인 A, 공개 지수는 긍정적으로 A, 구조 뒤의 의도 C. A가 셋과 C가 하나인 표이고, C만이 우리가 손에 쥘 수 없는 것이야.
+
+# SCENE 6 — [일상] SUPPLÌ AL TELEFONO
+DARIO: Annuncio ufficiale: sono le dodici e cinquanta, la pagina undici è oltre, e io sono tornato dal pellegrinaggio alla friggitoria con due vassoi di carta. Sandra mi ha detto che oggi i supplì sono venuti «come quelli di mia nonna, ma senza il rimprovero», e io ho chiesto se sono garantiti.
+> 공식 발표. 12시 50분이고, 열한 쪽은 지났고, 저는 종이 쟁반 두 개를 들고 튀김집 순례에서 돌아왔어요. 산드라가 오늘 수플리는 «우리 할머니 것처럼 나왔는데 꾸지람만 없다»고 했고 저는 보증되냐고 물었죠.
+SANDRA: Garantiti, tesoro, e a Lei lo dico apposta, dottor Fiore, perché in questo quartiere si discute di tutto tranne che dei supplì. Quando li ha portati via sono usciti dall'olio da quattro minuti, e se li mangia nei prossimi cinque, il filo di mozzarella arriva fino alla porta.
+> 보증하죠, 사랑하는 분. 일부러 말씀드리는데요, 피오레 선생님, 이 동네에서는 수플리만 빼고 다 토론하거든요. 가져가실 때 기름에서 나온 지 4분이었으니, 5분 안에 드시면 모차렐라 실이 문까지 닿아요.
+VITTORIA: Il filo di mozzarella è la ragione per cui si chiama «al telefono», Dario, e se è venuto bene vuol dire che la linea non è interrotta. Prendetene uno ciascuno e mettete il tovagliolo sotto il mento, perché oggi a tavola non ci sono analisti, ci sono persone con le mani unte.
+> 모차렐라 실 때문에 «전화기 수플리»라고 부르는 거야, 다리오. 잘 나왔다면 회선이 끊기지 않았다는 뜻이지. 하나씩 집고 냅킨을 턱 밑에 대. 오늘 식탁에는 분석관이 없고 손에 기름이 묻은 사람들만 있으니까.
+MARIA: Io ne ho preso uno al ragù e uno cacio e pepe, e la regola del mio calcolo è sempre la stessa: assaggiare prima di prevedere. Un analista che non conosce il sapore del proprio campione è un analista che prevede il tempo guardando la finestra dell'ufficio accanto.
+> 저는 라구 맛과 치즈 후추 맛을 하나씩 골랐고, 제 계산의 규칙은 늘 같아요. 예측하기 전에 맛보기. 자기 표본의 맛을 모르는 분석가는 옆 사무실 창문을 보고 날씨를 예측하는 거예요.
+CAMILLA: Mi arrendo, è perfetto, e lo dico io che di solito giudico i dipinti con un'espressione da comitato di esperti. Questo ha la crosta che si rompe in un solo punto, la rotondità del riso sul fondo, e un cuore che non scotta in superficie: è un restauro riuscito del supplì antico.
+> 항복해, 완벽해. 보통 전문가 위원회 표정으로 그림을 평가하는 내가 하는 말이야. 한 곳에서만 깨지는 껍질, 바닥에 둥글게 남은 쌀, 겉은 안 데는 속살. 옛 수플리의 성공한 복원이야.
+VITTORIA: Ora la parte per cui siamo qui, a tavola: la mattina ha dato una tabella con tre A e una C, e io vi dico che la C è il punto su cui siamo tentati. Ognuno di noi ha una vocina che dice «è chiaro che l'hanno scritto così apposta», e io vi chiedo di tenerla a bada, con la stessa disciplina con cui tenete il coltello in mano.
+> 이제 식탁에서 해야 할 이야기야. 오전에 A 셋과 C 하나의 표가 나왔고, 나는 C가 우리가 유혹받는 지점이라고 말해 두겠어. 우리 각자에게는 «일부러 이렇게 썼다는 게 분명해»라고 말하는 작은 목소리가 있고, 칼을 쥘 때와 같은 절도로 그 목소리를 다스리라고 부탁해.
+LUCA: Prometto, e prometto anche di scrivere nel mio quaderno la sentenza contraria: se un progettista ha lavorato per anni nella stessa area e conosce il terreno, può essere il solo a poter dirigere i lavori e il solo a poter collaudarli per ragioni pratiche. Non è la mia ipotesi, ma è una ipotesi onesta.
+> 약속해요. 그리고 반대 가설도 수첩에 적겠다고 약속하고요. 설계자가 수년간 같은 지역에서 일하며 땅을 안다면 실무상 이유로 감독할 수 있는 유일한 사람이자 준공검사할 수 있는 유일한 사람일 수 있죠. 제 가설은 아니지만 정직한 가설이에요.
+VITTORIA: Bene, e lo tengo come regola per il pomeriggio: una frase a favore per ogni frase contro. Detto questo, la mia richiesta è di metodo: voglio sapere quanto costa questo meccanismo, in ordine di grandezza, ma voglio che Maria me lo dica come modello giocattolo, non come accusa.
+> 좋아, 오후의 규칙으로 삼겠어. 반대하는 문장 하나마다 찬성하는 문장 하나. 그리고 내 요청은 방법에 관한 거야. 이 장치의 비용이 어느 정도 규모인지 알고 싶고, 마리아가 비난이 아니라 장난감 모형으로 말해 주길 바라.
+MARIA: Capito, capo: un modello giocattolo con variabili dichiarate, dove ogni numero è un'ipotesi e ogni risultato porta scritto «se». Lo preparo dopo il caffè e lo presento alle tre e mezza, con una tabella e con le formule visibili, in modo che chiunque possa cambiarle.
+> 알겠습니다, 국장님. 변수가 선언된 장난감 모형을 만들고, 모든 숫자는 가설이고 모든 결과에 «만약»이 적혀 있게 하겠어요. 커피 뒤에 준비해서 3시 반에 표와 보이는 공식으로 발표할게요. 누구나 바꿔 볼 수 있게요.
+DARIO: E io, nel frattempo, mi faccio perdonare il quarto supplì, che non avevo previsto di mangiare. Sandra, se mi sente, il quarto lo conto come una variante in corso d'opera: non era nel preventivo, ma il cantiere lo ha richiesto.
+> 그동안 저는 예상하지 못했던 네 번째 수플리를 용서받을게요. 산드라, 듣고 있다면 네 번째는 공사 중 변경으로 칠게요. 견적에는 없었는데 현장이 요구했거든요.
+GRAZIANI: Con la differenza, Dario, che qui il direttore dei lavori è lei, il collaudatore è lei, e il pagamento lo fa la sua circonferenza. Come esempio, è perfetto, perché illustra tutto l'articolo ventidue in un solo boccone.
+> 다만 차이가 있죠, 다리오. 여기서는 감독관도 당신이고, 준공검사자도 당신이고, 지급은 당신의 허리둘레가 해요. 예시로는 완벽해요. 22조 전체를 한입에 보여 주니까.
+VITTORIA: La riunione riprende alle due e mezza dopo un caffè, e chiedo gentilmente a chi è già al terzo supplì di non chiamare «variante» il resto della giornata. È una parola che, da stamattina, comincia a avere troppo peso.
+> 회의는 커피 뒤 2시 반에 재개해. 이미 세 번째 수플리를 먹은 사람은 하루 남은 시간 동안 «변경»이라는 말을 쓰지 말아 줘. 오늘 아침부터 그 단어가 너무 무거워지기 시작했거든.
+
+# SCENE 7 — [일상] L'ESPRESSO DELLE DUE E MEZZA
+ENZO: Buongiorno di nuovo, dottor Benedetti, il solito? Un espresso ristretto, senza zucchero, nella tazzina calda: lo preparo come l'ha insegnato lei, che a Roma, sul serio, nessuno ordina il ristretto con la serietà con cui lo ordina lei.
+> 또 안녕하세요, 베네데티 선생님. 늘 드시는 걸로? 설탕 없는 리스트레토, 데운 잔에요. 선생님이 가르쳐 주신 대로 만들죠. 로마에서 정말 아무도 선생님처럼 진지하게 리스트레토를 주문하지 않아요.
+LUCA: Grazie, Enzo, ma oggi cambio, e lo dico a bassa voce perché mi pare una piccola eresia: un macchiato caldo. Mi hanno parlato tutta la mattina di varianti, e mi è venuta la curiosità di assaggiarne una vera, di quelle che si pagano dieci centesimi in più.
+> 고마워요, 엔초. 그런데 오늘은 바꿀게요. 작은 이단 같아서 작게 말하는데, 따뜻한 마키아토요. 아침 내내 변형 얘기를 들었더니 진짜 변형을 맛보고 싶어졌어요. 10센트 더 내는 걸로요.
+ENZO: Un macchiato caldo, con piacere, e le dico che l'ho sentito dire dal collega di sotto: nei palazzi dove si parla troppo di numeri, a quest'ora arriva sempre qualcuno che ordina il contrario di ciò che ordina di solito. È un sintomo di riunione lunga, dottore.
+> 따뜻한 마키아토, 기꺼이요. 아래층 동료도 그런 말을 하더군요. 숫자 얘기를 너무 많이 하는 건물에서는 이 시간에 늘 평소와 반대로 주문하는 사람이 온다고요. 긴 회의의 증상이에요, 선생님.
+CAMILLA: Per me un caffè d'orzo grande, con la schiuma e senza zucchero, e rimango a guardare, perché il rito di Enzo con la lancia del vapore è una piccola lezione di restauro. Non si ottiene niente forzando la macchina, si ottiene aspettando che la schiuma abbia raggiunto la temperatura giusta.
+> 나는 보리 커피 큰 걸로, 거품은 넣고 설탕은 빼서요. 그리고 지켜볼래요. 엔초가 스팀 봉으로 하는 의식은 복원의 작은 수업이니까요. 기계를 억지로 몰아서는 얻는 게 없고 거품이 알맞은 온도에 닿길 기다려야 얻어요.
+LUCA: Posso confidarti una cosa, Camilla, mentre aspettiamo? Stamattina, quando Maria ha letto «decide» e «approva» a poca distanza, ho sentito quel piccolo fastidio che provo quando una frase è troppo comoda, e la tua frase sulla differenza tra clausola e intenzione mi ha aiutato a metterlo da parte.
+> 기다리는 동안 하나 털어놔도 될까, 카밀라? 오늘 아침 마리아가 «결정한다»와 «승인한다»를 가깝게 읽었을 때 문장이 너무 편리할 때 느끼는 작은 불편함이 들었어. 조항과 의도에 대한 네 말이 그걸 접어 두는 데 도움이 됐어.
+CAMILLA: Il fastidio è un buon strumento, a patto che non lo si scambi per una prova, e tu lo sai fare meglio di me. Mi preoccupa di più il contrario: il rischio che noi, a furia di cercare la parola «conflitto», smettiamo di cercare la parola «giustificazione».
+> 불편함은 좋은 도구야. 증거와 혼동하지만 않으면. 그리고 너는 나보다 그걸 더 잘하지. 오히려 반대가 더 걱정이야. 우리가 «충돌»이라는 단어를 찾는 데 열중하다 «정당화»라는 단어를 찾기를 멈추는 위험.
+ENZO: Ecco il suo macchiato, dottore, e il caffè d'orzo della signora. Il macchiato costa dieci centesimi in più e l'orzo cinquanta in più, ma non vi chiedo di firmare un ordine di servizio: pagate alla cassa, come tutti.
+> 마키아토 나왔습니다, 선생님. 그리고 사모님의 보리 커피요. 마키아토는 10센트, 보리는 50센트가 더 붙지만 업무 명령에 서명하라고는 안 할게요. 다른 분들처럼 계산대에서 내세요.
+LUCA: Sono mezz'ora che nessuno sente una battuta migliore, Enzo, e la tengo per la prossima riunione. A proposito, per favore tre cappuccini da portare di sopra a Maria, a Dario e a Graziani: il modello giocattolo, dicono, si fa meglio con la schiuma.
+> 반 시간 동안 이보다 나은 농담은 아무도 못 들었어요, 엔초. 다음 회의 때 써먹을게요. 그건 그렇고, 위층 마리아와 다리오와 그라치아니에게 카푸치노 세 잔을 부탁해요. 장난감 모형은 거품이 있어야 더 잘 만들어진대요.
+CAMILLA: Una cosa ancora, prima di salire, e la dico con la voce da restauratrice che sa dove sono le crepe. Quando in un affresco c'è una crepa in un punto strutturale, la prima cosa che si fa è misurarla, e la seconda è decidere se è attiva, perché una crepa ferma si ripara e una crepa che si muove si studia.
+> 올라가기 전에 하나만 더 말할게. 균열이 어디 있는지 아는 복원가의 목소리로. 프레스코의 구조적인 곳에 균열이 있으면 먼저 하는 일은 재는 거고, 둘째는 활성인지 판단하는 거야. 멈춘 균열은 수리하고 움직이는 균열은 연구해.
+LUCA: E tu vuoi dirmi che il nostro articolo trentuno è una crepa che dobbiamo misurare prima di decidere se si muove. Mi piace come immagine, perché lo strumento giusto è la misura, e la misura oggi la fa Maria con il suo foglio, con la schiuma sul labbro.
+> 그러니까 우리의 31조는 움직이는지 판단하기 전에 재야 하는 균열이라는 말이지. 이미지가 마음에 들어. 맞는 도구는 측정이고, 측정은 오늘 마리아가 입술에 거품을 묻히고 시트로 하니까.
+CAMILLA: Esatto, e il mio consiglio di crepaologa è questo: misuriamo prima la larghezza, cioè quanto vale la finestra, e poi la profondità, cioè quanto vale la voce di prezzo più sospetta. Una crepa larga e superficiale non è una crepa profonda e stretta.
+> 정확해. 균열 연구자의 조언은 이거야. 먼저 폭을 재자. 창구가 얼마인지. 그리고 깊이를 재자. 가장 수상한 가격 항목이 얼마인지. 넓고 얕은 균열은 깊고 좁은 균열과 달라.
+
+# SCENE 8 — IL MODELLO GIOCATTOLO DA UN MILIARDO E NOVECENTO
+MARIA: Allora, alle tre e mezza, con il macchiato di Luca sulla coscienza di tutti, presento il modello giocattolo, e lo chiamo così perché ogni cosa che vedete ha un'etichetta gialla con scritto «ipotesi». Parto dal contratto: un miliardo e novecento milioni di euro, e lo prendo come cifra tonda, solo per far tornare i conti a voce.
+> 그럼 3시 반입니다. 모두의 양심에 루카의 마키아토를 얹고 장난감 모형을 발표할게요. 보이는 모든 것에 «가설»이라고 적힌 노란 라벨이 붙어 있어서 그렇게 불러요. 계약부터요. 19억 유로이고, 말로 계산이 맞도록 둥근 숫자로 잡았어요.
+DARIO: E io ho già l'acquolina, perché so che con le cifre tonde le grandi storie diventano piccole e le piccole diventano chiare. Proseguiamo: il ribasso è il dodici per cento, mi pare, come nel mio esempio con le tazzine?
+> 저는 벌써 군침이 돌아요. 둥근 숫자로 하면 큰 이야기는 작아지고 작은 이야기는 선명해지니까요. 계속해요. 할인이 12%였죠, 제 찻잔 예시처럼?
+MARIA: Dodici per cento, sempre come ipotesi, e significa che l'impresa rinuncia a duecentoventotto milioni rispetto alla base d'asta. Quella è la prima pentola, quella che nel diagramma di Dario è vuota, e la domanda del modello è: quanta parte di questa rinuncia può rientrare nelle altre tre?
+> 12%이고 이것도 가설이에요. 업체가 입찰 기준가에서 2억 2,800만 유로를 포기한다는 뜻이죠. 다리오의 도표에서 비어 있는 첫 냄비이고, 모형의 질문은 이 포기의 얼마가 나머지 셋으로 되돌아올 수 있느냐예요.
+LUCA: Fermati un secondo sulla parola «rinuncia», perché in un bilancio vero un'impresa non rinuncia mai a niente senza una ragione. Aggiungi, per favore, la colonna «ipotesi alternativa»: l'impresa ha trovato un modo di fare il lavoro a costi più bassi, e il ribasso è onesto.
+> «포기»라는 말에서 잠깐 멈춰 줘. 실제 장부에서 업체는 이유 없이 아무것도 포기하지 않으니까. «대안 가설» 칸을 추가해 줘. 업체가 더 낮은 비용으로 일할 방법을 찾았고 할인은 정직하다는 가설.
+MARIA: Fatto, riga ventitré, «ribasso sostenuto da efficienza reale», e la lascio accesa accanto a ogni scenario. Secondo passo: la finestra delle varianti. Il venti per cento di un miliardo e novecento è trecentoottanta milioni, e questo è il numero che volevo dirvi con calma.
+> 했어요, 23번 줄 «실제 효율로 뒷받침된 할인», 모든 시나리오 옆에 켜 둘게요. 두 번째 단계는 변경 창구예요. 19억의 20%는 3억 8천만이고, 천천히 말씀드리고 싶던 숫자예요.
+DARIO: Trecentoottanta milioni, cioè una piccola città di cantieri e di cemento, e il testo l'ha scritto senza chiedere il permesso a nessuno, perché fino al venti per cento basta la comunicazione.
+> 3억 8천만. 공사장과 시멘트로 된 작은 도시네요. 20%까지는 통보로 충분해서 텍스트는 아무에게도 허락을 구하지 않고 그걸 썼고요.
+MARIA: Primo scenario, il più semplice: la variante vale per intero la finestra, trecentoottanta milioni, e i prezzi sono quelli dell'elenco integrativo senza il ribasso. Se le stesse quantità fossero state pagate con il ribasso del dodici, sarebbero costate trecentotrentaquattro virgola quattro milioni: la differenza è quarantacinque virgola sei milioni.
+> 첫 시나리오는 가장 단순해요. 변경이 창구 전체인 3억 8천만이고 가격은 할인 없는 보충 단가표 가격이에요. 같은 물량을 12% 할인으로 쳤다면 3억 3,440만이 들었을 테니 차이는 4,560만 유로예요.
+CAMILLA: Quindi il ribasso non applicato vale circa il venti per cento della rinuncia iniziale, e lo scrivo, perché è un rapporto che si ricorda facilmente: quarantacinque virgola sei su duecentoventotto fa esattamente il venti.
+> 그러니까 적용되지 않은 할인은 처음 포기액의 약 20%에 해당해. 기억하기 쉬운 비율이라 적어 둘게. 228 중 45.6이면 딱 20%야.
+MARIA: Secondo scenario: le riserve. Ipotizzo che l'impresa iscriva riserve per il tre per cento dell'importo, cioè cinquantasette milioni, e che metà venga riconosciuta in accordo bonario. Sono ventotto virgola cinque milioni, e la mia colonna «ipotesi» è rossa, perché è la più arbitraria di tutte.
+> 두 번째 시나리오는 유보 청구예요. 업체가 금액의 3%, 즉 5,700만 유로의 유보를 기입하고 절반이 합의 조정으로 인정된다고 가정해요. 2,850만 유로이고, «가설» 칸은 빨강이에요. 제일 임의적이니까요.
+GRAZIANI: Mi permetto di dire che il due per cento di riserve riconosciute è, nel mondo reale, già un numero alto, e il tre per cento è una prudenza di segno opposto. Sul lavoro di Maria direi che è un modello didattico con intenzioni cautelari, e ve lo dico perché nessuno lo prenda come una stima di fatto.
+> 한마디 하자면, 인정된 유보 2%는 실제 세계에서는 이미 높은 숫자이고 3%는 반대 방향의 신중함이에요. 마리아의 작업은 조심하려는 의도를 가진 교육용 모형이라고 말하고 싶어요. 아무도 그것을 실제 추정으로 받아들이지 않도록요.
+MARIA: Per questo la colonna è rossa, avvocato, e sotto ho scritto in grassetto «scenario illustrativo, non previsione». Terzo scenario: la revisione prezzi. Ipotizzo che l'indice salga del nove per cento, quindi quattro punti oltre la soglia del cinque, e che metà del contratto sia ancora da eseguire quando succede.
+> 그래서 칸이 빨강이에요, 변호사님. 그 아래에는 굵은 글씨로 «예시적 시나리오, 예측 아님»이라고 적었어요. 세 번째 시나리오는 가격 조정이에요. 지수가 9% 올라 기준 5%를 4포인트 넘고, 그때 계약의 절반이 아직 시행 전이라고 가정해요.
+DARIO: Il calcolo me lo faccio a mente: metà di un miliardo e novecento è novecentocinquanta milioni, quattro per cento sono trentotto, ottanta per cento di trentotto fa trenta virgola quattro. Ho sbagliato?
+> 암산해 볼게요. 19억의 절반은 9억 5천만이고, 4%는 3,800만, 그 80%는 3,040만이에요. 틀렸나요?
+MARIA: Sei bravissimo, trenta virgola quattro milioni, e per una volta l'indice è l'elemento più pulito del quadro, perché è pubblico e verificabile da chiunque. Sommando i tre scenari, il totale è centoquattro virgola cinque milioni, e confrontato con i duecentoventotto di ribasso, vale quarantasei per cento.
+> 잘했어요, 3,040만이고, 이번에는 지수가 그림에서 가장 깨끗한 요소예요. 누구나 확인할 수 있는 공개 값이니까요. 세 시나리오를 합치면 1억 450만이고, 할인 2억 2,800만과 비교하면 46%예요.
+LUCA: Dillo con la formula che lascia il segno: nel modello giocattolo, quasi la metà del ribasso può rientrare. E subito dopo la formula, per favore, la riga che nessuno dovrebbe saltare.
+> 마음에 남는 공식으로 말해 줘. 장난감 모형에서 할인의 거의 절반이 되돌아올 수 있다. 그리고 공식 바로 뒤에 아무도 건너뛰지 말아야 할 줄을 붙여 줘.
+MARIA: «Questo non è il costo dell'opera, non è una stima, non è una previsione: è un esercizio che mostra quanto la struttura potrebbe spostare, se tutte le ipotesi si avverassero». E aggiungo la riga che mi piace di più: «con ipotesi diverse, il risultato può essere zero».
+> «이것은 공사의 비용도, 추정도, 예측도 아니다. 모든 가설이 실현된다면 구조가 얼마나 움직일 수 있는지를 보여 주는 연습이다.» 그리고 제가 제일 좋아하는 줄을 더해요. «다른 가설이면 결과는 0일 수 있다.»
+VITTORIA: Brava, e adesso il mio contributo da vecchia lettrice di preventivi: un modello giocattolo serve non a sapere quanto, ma a sapere dove guardare. Il numero che mi interessa non è il centoquattro, è la riga uno: il ribasso non applicato alle voci integrative, perché è l'unica delle tre che dipende da un elenco, e un elenco si può controllare.
+> 잘했어, 그리고 견적서를 오래 읽어 온 사람의 기여를 더할게. 장난감 모형은 얼마인지를 알려는 게 아니라 어디를 봐야 하는지 알려는 거야. 내 관심은 104가 아니라 첫 줄이야. 보충 항목에 적용되지 않은 할인. 셋 중 유일하게 목록에 달린 것이고, 목록은 검사할 수 있으니까.
+LUCA: Allora il prossimo compito è l'elenco, e lo facciamo con il metodo del revisore: voce per voce, con il prezzario regionale accanto. Dario, lo trovi tu sul sito della regione? Maria, prepara la tabella con una colonna in più, quella del rapporto.
+> 그럼 다음 과제는 목록이고, 감사인의 방법으로 하자. 항목마다 옆에 지역 가격표를 두고. 다리오, 지역 사이트에서 네가 찾을래? 마리아, 열을 하나 더 넣은 표를 준비해. 비율 열이야.
+
+# SCENE 9 — L'ELENCO PREZZI SOTTO LA LENTE
+DARIO: Trovato, e per una volta il sito della regione ha funzionato al primo colpo: il «Prezzario regionale delle opere pubbliche», edizione di quest'anno, pubblico e scaricabile, quattrocentoventi pagine. L'ho aperto accanto all'allegato T-3, e prima di cominciare vi dico che ho paura di una cosa sola: il numero di pagine.
+> 찾았어요. 지역 사이트가 이번에는 한 번에 작동했네요. «지역 공공사업 가격표», 올해판, 공개되어 있고 내려받을 수 있고 420쪽이에요. 이걸 T-3 부속서 옆에 열었고, 시작하기 전에 무서운 건 쪽 수 하나뿐이라고 말해 둬요.
+GRAZIANI: Prima di cominciare ricordo le avvertenze di metodo, perché il confronto con un listino è un'operazione delicata. Primo, il confronto è tra voci simili, non identiche; secondo, la stessa descrizione può nascondere prestazioni diverse; terzo, un rapporto alto è un segnale di domanda, non di risposta.
+> 시작하기 전에 방법상의 주의를 상기시켜요. 가격표와의 비교는 섬세한 작업이니까요. 첫째, 비교는 동일한 항목이 아니라 유사한 항목 사이에서 한다. 둘째, 같은 설명이 서로 다른 용역을 감출 수 있다. 셋째, 높은 비율은 답이 아니라 질문의 신호다.
+LUCA: Mettiamo il metodo in cinque passi sul foglio, e lo faccio leggere a Camilla come se lo dettasse a un praticante. Primo, mappare ogni voce dell'elenco integrativo sulla voce regionale più vicina. Secondo, controllare l'unità di misura. Terzo, calcolare il rapporto. Quarto, segnare tutto ciò che supera una volta e mezza. Quinto, vedere in quale capitolo cadono i segnati.
+> 방법을 다섯 단계로 종이에 적자. 카밀라가 실습생에게 받아쓰게 하듯 읽어 줘. 첫째, 보충 단가표의 각 항목을 가장 가까운 지역 가격표 항목에 대응시킨다. 둘째, 단위를 확인한다. 셋째, 비율을 계산한다. 넷째, 1.5배를 넘는 것을 표시한다. 다섯째, 표시된 것이 어느 장에 떨어지는지 본다.
+CAMILLA: Il passo due lo sottolineo due volte, perché l'errore più comune è confrontare un prezzo a giornata con un prezzo a corpo, o un prezzo mensile con uno orario. Un rapporto di sette può sparire quando si porta lo stesso servizio alla stessa unità.
+> 두 번째 단계에는 밑줄을 두 번 칠게. 가장 흔한 실수는 일당 가격과 일괄 가격을, 월 가격과 시간 가격을 비교하는 거야. 7배라는 비율도 같은 용역을 같은 단위로 맞추면 사라질 수 있어.
+MARIA: L'allegato T-3 ha trentotto pagine, in tutto duecentododici voci, e le ho inserite in tabella con un codice e una descrizione. Dario mi legge la voce regionale, io inserisco il prezzo e controllo l'unità, e andiamo avanti per capitoli: A è scavi, B è strutture, C è pavimentazioni, e via fino alla L.
+> T-3은 38쪽에 모두 212개 항목이고, 코드와 설명을 달아 표에 넣었어요. 다리오가 지역 항목을 읽어 주면 제가 가격을 넣고 단위를 확인하고, 장별로 가요. A는 굴착, B는 구조물, C는 포장이고, L까지 이어져요.
+DARIO: Capitolo A, scavo di sbancamento in terreno ordinario: il prezzo integrativo è di quattro euro e venti al metro cubo, il regionale è di quattro e dieci. Capitolo B, calcestruzzo per strutture, classe di resistenza media: il prezzo è di centodieci euro al metro cubo contro centosei. Qui mi sembra sano.
+> A장, 일반 토질 절토 굴착. 보충 단가는 세제곱미터당 4.20유로, 지역 가격은 4.10이에요. B장, 중간 강도 등급의 구조용 콘크리트. 세제곱미터당 110유로 대 106이고요. 여기까지는 건강해 보이네요.
+MARIA: Capitolo C, conglomerato bituminoso per strato di usura: centotrentuno contro centoventotto. Capitoli D, E e F, segnaletica, barriere, drenaggi: rapporti da zero virgola novantatré a uno virgola undici. In tutto, per centonovantacinque voci su duecentododici, il rapporto sta nella banda del dodici per cento in più o in meno.
+> C장, 마모층용 역청 혼합물. 131 대 128이에요. D, E, F장 표지, 방호벽, 배수는 비율이 0.93에서 1.11 사이예요. 모두 212개 중 195개 항목은 비율이 12% 위아래 범위 안에 있어요.
+LUCA: Quindi nel novantadue per cento dell'elenco il prezzo è normale, e mi viene da dire «bene», ma ne mancano diciassette, e quelle diciassette sono quelle che il metodo mi ha insegnato a guardare per prime. Che cosa succede alle altre?
+> 그럼 목록의 92%에서는 가격이 정상이고 «좋다»고 말하고 싶어지는데, 17개가 모자라. 그리고 그 17개가 방법이 내게 가장 먼저 보라고 가르친 것들이야. 나머지는 어떻게 됐어?
+MARIA: Le diciassette voci hanno rapporti tra tre virgola quattro e sette virgola sei, con una media di cinque virgola due, e sono tutte sopra la soglia di una volta e mezza. La voce SC-tre, per esempio, è il «coordinamento tecnico-amministrativo delle interferenze», a giornata di gruppo: quattromilaottocentosessanta euro, contro seicentoquaranta della voce regionale più vicina.
+> 17개 항목은 비율이 3.4에서 7.6 사이이고 평균 5.2이며, 모두 1.5배 기준 위예요. 예컨대 SC-03은 «간섭의 기술·행정 조정», 팀 일당 기준으로 4,860유로인데 가장 가까운 지역 항목은 640유로예요.
+DARIO: Sette virgola sei volte, e per essere chiari, per un gruppo di coordinamento a giornata, cioè un pomeriggio di riunioni e di telefonate. Io, con tutta la fantasia che ho, per chiamare quel pomeriggio «una variante» dovrei spiegare al bar perché lo pago come un tavolo di diciotto.
+> 7.6배예요. 분명히 말하면 하루 조정팀의 값이고, 그건 회의와 전화로 채운 오후 한나절이에요. 제 모든 상상력을 동원해도 그 오후를 «변형»이라고 부르려면 바에서 왜 18명 테이블값을 치르는지 설명해야 해요.
+MARIA: SC-undici, «redazione e aggiornamento del cronoprogramma integrato», a corpo mensile: trentottomilacinquecento contro novemiladuecento, rapporto quattro virgola due. SC-diciassette, «gestione documentale e reporting», a corpo mensile: ventunomila contro tremilaquattrocento, rapporto sei virgola due. La più mite è la SC-nove, a tre virgola quattro.
+> SC-11, «통합 공정표 작성과 갱신», 월 일괄 기준으로 3만 8,500 대 9,200, 비율 4.2예요. SC-17, «문서 관리와 보고», 월 일괄로 2만 1천 대 3,400, 비율 6.2고요. 가장 온건한 건 SC-09로 3.4예요.
+CAMILLA: Dal punto di vista del metodo, devo dire che i tre esempi sono chiari, ma applico la cautela di Graziani: voci di coordinamento possono comprendere più prestazioni di quelle del prezzario, e la descrizione della voce regionale potrebbe non coprire tutto. Il rapporto è una domanda: «che cosa c'è dentro a questo prezzo?».
+> 방법의 관점에서 세 예시는 분명한데 그라치아니의 신중함을 적용할게. 조정 항목은 가격표의 것보다 더 많은 용역을 포함할 수 있고, 지역 항목의 설명이 전부를 덮지 못할 수도 있어. 비율은 질문이야. «이 가격 안에 무엇이 들어 있나?»
+GRAZIANI: Giustissimo, e a questa domanda il testo dell'allegato non risponde: le diciassette voci hanno una descrizione di una riga e un'unità, e non c'è un'analisi dei prezzi, cioè la scomposizione in manodopera, mezzi, materiali e utile. Nelle altre voci il prezzario regionale ha l'analisi, qui no.
+> 맞아요. 그리고 이 질문에 부속서 텍스트는 답하지 않아요. 17개 항목은 한 줄의 설명과 단위만 있고 가격 분석, 즉 인건비·장비·자재·이윤으로의 분해가 없어요. 다른 항목은 지역 가격표에 분석이 있는데 여기는 없습니다.
+LUCA: Aggiungo un fatto che è appena emerso e che mi fa fermare il pennarello. Maria, in quale capitolo cadono le diciassette voci? Non in sedici capitoli diversi, spero, ma in uno solo, perché altrimenti avrei una dispersione e non una concentrazione.
+> 방금 드러난 사실을 하나 더하는데, 펜을 멈추게 해. 마리아, 17개 항목은 어느 장에 떨어져? 서로 다른 열여섯 개 장은 아니길 바라. 그러면 집중이 아니라 분산이 될 테니까.
+MARIA: In uno solo, Luca, ed è il capitolo SC, «Servizi di coordinamento»: contiene esattamente diciassette voci, da SC-uno a SC-diciassette, e tutte e diciassette sono sopra la soglia. Non c'è nessuna voce del capitolo SC con un rapporto normale, e non c'è nessuna voce fuori da SC con un rapporto superiore a uno virgola undici.
+> 한 곳에만요, 루카. SC장, «조정 서비스»이고, 정확히 17개 항목이 SC-01부터 SC-17까지 있으며 17개 모두 기준 위예요. SC장에 정상 비율인 항목은 하나도 없고, SC장 밖에는 1.11을 넘는 항목이 하나도 없어요.
+DARIO: Mi sono appena versato un bicchiere d'acqua sulla tastiera, ma non importa: capitolo SC significa «servizi di coordinamento», e i «servizi di coordinamento» sono le tre parole che stavano nell'articolo dodici punto tre del bando, nella frase dei soggetti che abbiano storicamente prestato servizi di coordinamento.
+> 키보드에 물 한 잔을 쏟았지만 괜찮아요. SC장은 «조정 서비스»이고, «조정 서비스»는 공고 12.3조의 문장 «역사적으로 조정 서비스를 제공한 주체들»에 있던 세 단어예요.
+GRAZIANI: Il collegamento lessicale è un fatto, e lo registro con il livello più alto: la stessa espressione compare nell'articolo dodici punto tre e nel capitolo SC dell'allegato T-3. Che sia un collegamento di sostanza, cioè che chi ha prestato quei servizi in passato sia lo stesso che li presterà in variante, è un'ipotesi che il testo non autorizza.
+> 어휘의 연결은 사실이고 가장 높은 등급으로 기록합니다. 같은 표현이 12.3조와 T-3의 SC장에 모두 나와요. 이것이 실질적 연결, 즉 과거에 그 서비스를 제공한 이가 변경 때 그것을 제공할 같은 이라는 것은 텍스트가 허용하지 않는 가설이에요.
+LUCA: Scrivo: «SC-uno... SC-diciassette: tutte sopra una volta e mezza, media cinque virgola due, grado A sul rapporto; grado C sulla spiegazione». E aggiungo la ripartizione che Maria dovrà rifare appena ha il tempo: se questi servizi pesassero il quindici per cento della finestra, cosa cambia nel modello?
+> 적을게. «SC-01 ... SC-17: 모두 1.5배 초과, 평균 5.2, 비율에는 A등급, 설명에는 C등급». 그리고 마리아가 시간이 나면 다시 해야 할 분할도 더할게. 이 서비스가 창구의 15%를 차지한다면 모형에서 무엇이 달라지나?
+MARIA: L'ho già fatto su un foglio a parte mentre parlavate, ma lo dichiaro come aggiunta, non come somma: il quindici per cento di trecentoottanta milioni è cinquantasette, e se il prezzo regionale vale un quarto di quello integrativo, la differenza è quarantadue virgola settantacinque. Non sommo con la riga uno, perché una parte dei due numeri si sovrappone.
+> 여러분이 말하는 동안 이미 별도 시트에서 해 봤는데 합계가 아니라 추가분으로 선언할게요. 3억 8천만의 15%는 5,700만이고, 지역 가격이 보충 단가의 4분의 1이라면 차이는 4,275만이에요. 두 숫자가 일부 겹치므로 첫 줄과는 합산하지 않아요.
+VITTORIA: Bene, e adesso la regola che voglio che resti scritta anche domani: l'unico fatto che abbiamo in mano è il rapporto tra due liste pubbliche. Tutto il resto, che cosa c'è dentro, chi lo eseguirebbe, se è davvero un servizio, è ancora da leggere, e non tocca a noi far finta di saperlo.
+> 좋아, 그리고 내일도 남아 있길 바라는 규칙이야. 우리 손에 있는 유일한 사실은 두 공개 목록의 비율이야. 나머지, 그 안에 무엇이 있는지, 누가 수행할지, 정말 용역인지는 아직 읽어야 하고, 아는 척하는 건 우리 몫이 아니야.
+
+# SCENE 10 — [일상] LA TELEFONATA DI TERESA
+TERESA: Pronto, Luca, finalmente, sono le otto e quaranta e tuo padre ha già detto tre volte che ti avrebbe richiamato lui. Ho fatto il brodo di cappone con i tortellini, e dato che siete tutti troppo impegnati, lo mangiamo io, lui e il cane della signora Bruna, che ha fame di giustizia.
+> 여보세요, 루카. 드디어. 8시 40분인데 네 아버지가 직접 다시 전화하겠다고 벌써 세 번이나 말했어. 거세닭 육수에 토르텔리니를 끓였는데 너희가 다들 너무 바쁘니 나랑 네 아버지랑 브루나 아주머니네 강아지가 먹고 있어. 걔는 정의에 굶주렸대.
+LUCA: Ciao, mamma, scusa il ritardo, oggi la giornata è stata più lunga dei supplì che ho mangiato a pranzo. Il brodo lo immagino dall'odore del telefono, e il cane della signora Bruna, per fortuna, ha un'opinione fiscale che rispetto.
+> 안녕하세요, 엄마. 늦어서 미안해요. 오늘은 점심에 먹은 수플리 실보다 하루가 길었어요. 수프는 전화 냄새로 상상이 가고, 브루나 아주머니네 강아지는 다행히 제가 존중하는 세금 감각을 가졌네요.
+TERESA: Mi dici sempre «giornata lunga», e io ti rispondo sempre «mangi?». Oggi, secondo tuo padre, hai parlato per otto ore di una cosa che si chiama «varianti», e io gli ho detto che le uniche varianti che conosco sono le varianti del sugo, che a Todi si fanno con la salsiccia o con il guanciale.
+> 넌 늘 «하루가 길었다»고 하고 난 늘 «먹었니?»라고 대답하지. 네 아버지 말로는 오늘 «변형»이라는 걸 여덟 시간 동안 얘기했다던데, 나는 변형이라면 소스의 변형밖에 몰라. 토디에서는 소시지로 하거나 관찰레로 하지.
+LUCA: Non è sbagliato, mamma: nella tua variante del sugo c'è un ingrediente che nessuno scrive nel menù e che costa più degli altri, ed è il tempo. Il guanciale lo vedi, ma il sugo che cuoce tre ore lo paghi con la pazienza, e noi oggi abbiamo studiato un prezzo che si dimentica del tempo.
+> 틀린 말이 아니에요, 엄마. 엄마의 소스 변형에는 메뉴에 아무도 안 쓰지만 다른 재료보다 비싼 재료가 있어요. 시간이죠. 관찰레는 눈에 보이지만 세 시간 끓는 소스는 인내로 값을 치르고, 우리는 오늘 시간을 잊은 가격을 공부했어요.
+ALDO: Dammi il telefono, Teresa, che il figlio parla da attore e io lo voglio ascoltare da suggeritore. Luca, la vera variante è quando il copione cambia in scena senza che il regista lo sappia, e il suggeritore, che sta nella buca, è l'unico che si accorge del cambio.
+> 전화기 줘, 테레사. 아들이 배우처럼 말하는데 나는 프롬프터로서 듣고 싶구나. 루카야, 진짜 변형은 연출가가 모르는 사이에 대본이 무대에서 바뀌는 거고, 프롬프터 박스에 있는 프롬프터만이 그 바뀜을 알아채지.
+LUCA: E il suggeritore, papà, che cosa fa quando se ne accorge? Non può fermare lo spettacolo, non può correggere l'attore ad alta voce, e può soltanto sussurrare la battuta originale, sperando che qualcuno la senta.
+> 그리고 프롬프터는 알아챘을 때 뭘 하나요, 아버지? 공연을 멈출 수 없고, 배우를 큰 소리로 고칠 수도 없으니, 원래 대사를 속삭이면서 누가 듣기를 바랄 뿐이잖아요.
+ALDO: Esatto, e a volte è sufficiente, perché la battuta giusta, detta piano, dà all'attore la scelta di tornare sul testo. Ma ti dico una cosa che ho imparato in cinquant'anni: se il copione cambia sempre nello stesso punto, in ogni replica, non è un errore dell'attore, è una regia.
+> 맞아. 가끔은 그걸로 충분하단다. 옳은 대사를 조용히 말하면 배우가 대본으로 돌아올 선택을 갖게 되니까. 그래도 오십 년 동안 배운 걸 말해 주마. 대본이 공연마다 늘 같은 곳에서 바뀌면 그건 배우의 실수가 아니라 연출이야.
+LUCA: Me lo segno, papà, e te lo restituisco con un'aggiunta: non so ancora quale sia la regia, e finché non lo so lo scrivo soltanto come ipotesi, in matita. Passami la mamma, che il brodo si fredda, e a lei devo promettere una cosa.
+> 적어 둘게요, 아버지. 그리고 덧붙여 돌려 드릴게요. 연출이 뭔지는 아직 몰라서 알기 전에는 연필로 가설로만 적어 둬요. 엄마를 바꿔 주세요. 수프가 식으니까요. 엄마에게 약속할 게 있어요.
+TERESA: Eccomi, e la cosa che devi promettere è semplice: domenica non voglio sapere né di varianti né di riserve, voglio un figlio con le maniche rimboccate a tirare la sfoglia. E porta Camilla, che l'ultima volta ha fatto i cappelletti con una precisione che mi ha messo in soggezione.
+> 여기 있다. 약속할 건 간단해. 일요일에는 변형도 유보도 듣고 싶지 않고, 소매를 걷고 반죽을 미는 아들을 보고 싶어. 그리고 카밀라도 데려와. 지난번에 카펠레티를 어찌나 정확하게 빚던지 내가 주눅이 들었으니까.
+LUCA: Prometto la sfoglia, mamma, e Camilla, e non prometto il silenzio sul lavoro, ma prometto di parlare soltanto di tortellini e di tuo padre, che di varianti ne ha fatte più di chiunque. Buonanotte a voi e al cane di Bruna, e mangiate piano.
+> 반죽 약속할게요, 엄마. 카밀라도요. 일 얘기를 안 하겠다는 약속은 못 하지만 토르텔리니와 아버지 얘기만 하겠다고는 약속해요. 아버지는 누구보다 변형을 많이 하셨으니까요. 두 분과 브루나 강아지에게 안녕히 주무시라고 전해 주세요. 천천히 드세요.
+
+# SCENE 11 — ORE 22:05, IL FOGLIO DELLE DICIASSETTE RIGHE
+MARIA: Scusa l'ora, Luca, ma ti scrivo prima di chiudere il file perché la tabella è finita, e voglio che tu la veda sull'ultimo foglio. Le diciassette righe sono in ordine, con codice, descrizione, unità, prezzo, rapporto, e ho aggiunto una colonna «chi dovrebbe eseguire il servizio», che resta vuota perché l'allegato non lo dice.
+> 시간 미안해, 루카. 파일을 닫기 전에 쓰는 거야. 표가 끝났고 마지막 장에서 보면 좋겠어서. 17줄은 코드, 설명, 단위, 가격, 비율 순으로 정리했고 «누가 그 서비스를 수행해야 하는가»라는 칸을 추가했는데, 부속서가 말하지 않아서 비어 있어.
+LUCA: Hai fatto bene a lasciarla vuota, perché una colonna vuota onesta vale più di una colonna piena di intuizioni. Ho appena riletto la pagina quattordici del bando, la frase dell'articolo dodici punto tre, e l'ho messa accanto alle tue diciassette righe in una sola cartella.
+> 비워 둔 건 잘했어. 정직한 빈 칸이 직관으로 채운 칸보다 가치 있으니까. 방금 공고 14쪽, 12.3조의 문장을 다시 읽고 네 17줄 옆에 한 폴더로 놓았어.
+MARIA: E che cosa ti sembra, a occhio nudo? Io, dopo un'intera giornata di tabelle, ho smesso di fidarmi del mio occhio, e ti chiedo, come favore, di dirmi soltanto che cosa vedi e non che cosa pensi.
+> 맨눈으로 보면 어때? 하루 종일 표를 보고 나니 내 눈을 믿지 못하겠어서, 부탁인데 네가 무엇을 생각하는지가 아니라 무엇을 보는지만 말해 줘.
+LUCA: Vedo due testi pubblici che usano la stessa espressione, in due punti diversi di un procedimento: nel bando, come una condizione per partecipare, e nell'allegato, come un capitolo dell'elenco prezzi con diciassette voci che costano cinque volte il listino. Non vedo un nome, non vedo una società, vedo due frasi che si guardano.
+> 두 공개 텍스트가 절차의 서로 다른 두 지점에서 같은 표현을 쓰는 걸 봐. 공고에서는 참가의 조건으로, 부속서에서는 가격표의 다섯 배인 17개 항목을 가진 단가표의 한 장으로. 이름도 회사도 보이지 않고, 서로를 바라보는 두 문장이 보여.
+MARIA: Ottimo, è lo stesso modo in cui lo avrei scritto io nel registro: «due frasi, un'espressione, nessun nome». Lo scrivo e lo chiudo, e domani lo porto a Graziani per capire che cosa possiamo domandare, e a chi, senza uscire dalla porta unica.
+> 훌륭해, 내가 장부에 쓸 방식과 같아. «두 문장, 하나의 표현, 이름 없음». 적고 닫을게. 내일 그라치아니에게 가져가서, 단일 문을 벗어나지 않고 무엇을 누구에게 물을 수 있는지 알아볼게.
+LUCA: E giovedì, per il programma, tocca al subappalto: se i servizi di coordinamento sono voci di un elenco, qualcuno li dovrà eseguire, e un servizio che non si esegue da soli si affida. Chi lo esegue? E a nome di chi viene fatturato, se non a nome di chi lo ordina?
+> 그리고 목요일은 일정상 하도급 차례야. 조정 서비스가 목록의 항목이라면 누군가 수행해야 하고, 혼자 수행하지 않는 서비스는 맡기게 되지. 누가 수행하고, 주문하는 사람 이름이 아니라면 누구 이름으로 청구서가 나갈까?
+MARIA: Giovedì ventuno, ho segnato in agenda, e mi preparo con la lista dei partecipanti, le visure e il registro delle imprese, tutto pubblico. Intanto buonanotte, Luca, e ti lascio una frase che tenevo da tutto il giorno: la parola più cara nella gara non è «variante», è «coordinamento».
+> 5월 21일 목요일이라고 일정에 적었고, 참가자 명부와 등기부와 기업 등록부를 준비해 갈게. 모두 공개 자료야. 그럼 안녕히 주무세요, 루카. 하루 종일 간직한 말을 남길게. 입찰에서 가장 비싼 단어는 «변경»이 아니라 «조정»이야.
+LUCA: Buonanotte, Maria, e la tengo in tasca accanto alla matita. Diciassette righe, un capitolo, una frase del bando che somiglia a un capitolo: domani leggeremo che cosa c'è sotto a «coordinamento», e giovedì cercheremo, nella catena, la prima mano.
+> 안녕히 자, 마리아. 연필 옆 주머니에 넣어 둘게. 17줄, 한 장, 장과 닮은 공고의 문장 하나. 내일은 «조정» 아래에 무엇이 있는지 읽고, 목요일에는 사슬에서 첫 손을 찾아보자.
+
+# EXPRESSIONS
+variante in corso d'opera | 공사 중 변경 | 31조: 최대 30%, 20%까지는 통보만
+ribasso | (입찰) 할인, 인하율 | 낮은 응찰가의 열쇠
+elenco prezzi integrativo | 보충 단가표 | 변경 가격의 기준, 할인 미적용
+riserva | (시공사의) 유보 청구 | 회계 장부에 15일 안에 기입
+revisione prezzi | 가격 조정 | 지수가 5% 넘으면 초과분의 80%
+ordine di servizio motivato | 이유를 붙인 업무 명령 | 감독관이 변경을 결정하는 서류
+a parità di condizioni | 동일한 조건에서 | 경쟁의 공정성을 묻는 말
+sul testo, nelle intenzioni | 텍스트에서, 의도에서 | A등급과 C등급을 분리하는 말
+autonomia tecnica | 기술적 자율성 | 기능이 겹칠 때 방패로 쓰이는 문구
+grado A / grado C | A등급 / C등급 | 증거의 확실성 표시
+è la clausola, non il tubo | 파이프가 아니라 조항이다 | 3부에서 이어진 비토리아의 말
+analisi dei prezzi | 가격 분석 | 인건비·장비·자재·이윤의 분해
+a corpo / a misura | 일괄 / 실측(수량) 기준 | 단가의 단위
+un rapporto alto è una domanda, non una risposta | 높은 비율은 답이 아니라 질문이다 | 가격표 대조의 원칙
+scenario illustrativo, non previsione | 예시적 시나리오, 예측이 아님 | 모형에 붙이는 경고
+colonna «ipotesi alternativa» | «대안 가설» 칸 | 반대 가설을 항상 켜 두기
+due frasi, un'espressione, nessun nome | 두 문장, 하나의 표현, 이름 없음 | 사실만 기록하는 문장
+una crepa ferma si ripara, una che si muove si studia | 멈춘 균열은 수리하고 움직이는 균열은 연구한다 | 측정 먼저
+senza il ribasso offerto in sede di gara | 입찰 때 제시한 할인 없이 | 31조 4항

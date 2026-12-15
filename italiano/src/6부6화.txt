@@ -1,0 +1,358 @@
+# META
+part: 6
+ep: 6
+title_it: Il subappalto
+title_ko: 하도급
+subtitle: 5월 21일 목요일 칼라브리아 국도변 바의 아침 커피, 로마의 하도급 사슬 지도, 그라치아니의 «할 수 있는 것과 없는 것», 채석장, 농가 점심, 장비 임대 야적장 주인의 입, 사촌의 회사, 그리고 루가노의 사서함
+level: A2 일상 + B1 서사 + B2 전문(공공 입찰 하도급·장비 임대)
+setting: 5월 21일(목) 07:10 칼라브리아 국도변 바 → 09:30 로마 팔라초 분석실(화상 연결) → 10:40 이동 중 차 안 → 11:30 채석장 → 13:30 농가 점심 → 15:30 장비 임대 야적장 → 18:00 차 안·화상 통화 → 20:30 숙소에서 가족 전화 → 22:00 로마 분석실
+technique: 하도급 사슬 추적 — ① 신고된 사슬(dichiarato)과 현장의 사슬(cancello)을 따로 그린다, ② 장비 임대 «nolo a freddo»(운전자 없는 임대)와 «nolo a caldo»(운전자·연료 포함 임대)를 구분한다, ③ 누가 누구에게 언제 어떤 방식으로 돈을 주는지(지급 흐름)를 적는다, ④ 송장의 패턴(날짜·금액·내역·발송지)을 읽는다, ⑤ 화이트리스트와 공개 등록부로 확인한다, ⑥ 돈이 현금으로 바뀌는 «마지막 구간»을 찾는다.
+note: 5월 21일 목요일, 로마의 마리아와 다리오는 세 컨소시엄(RTI)이 입찰서에 신고한 하도급 업체를 한 장의 지도로 그리고, 칼라브리아에서는 루카가 문화유산 조사 위장 신분으로, 난도가 운전기사로 채석장과 중장비 임대 야적장을 찾아갑니다. 하도급 사슬 추적은 서류에 적힌 사슬과 정문에서 실제로 보이는 사슬을 나란히 놓고, 지급 흐름과 송장 패턴, 그리고 현금이 나타나는 마지막 구간을 확인하는 기술입니다. 모든 인물·기업·기관·사건은 허구이며 실제와 무관하고, 특정 업계나 지역을 비난하지 않습니다. 표현 초점: 사슬을 설명하는 말(a monte, a valle, per conto di, a catena)과 확인의 말(risulta, a quanto dice, non mi risulta, da verificare).
+next: 6부 7화 «La busta»: 5월 26일 화요일 로마, 응찰 마감을 사흘 앞두고 전자 제출 기록과 봉투의 움직임을 읽습니다. 루가노의 사서함 한 칸이 응찰 서류 속에도 나타날까요?
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번 화에서 문화유산 조사 위장으로 채석장과 야적장을 방문하는 사람
+NANDO | 난도 에스포지토 — 운전기사, 나폴리 출신, 말이 많고 시골 식당에 밝은 사람
+MARIA | 마리아 보르그 — 분석관, 신고된 하도급 사슬과 송장의 날짜·금액 패턴을 읽는 사람
+DARIO | 다리오 피오레 — 분석관, 사슬을 음식 비유로 설명하는 수다쟁이
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 하도급·장비 임대의 법적 선을 설명하는 사람
+CARMINE | 카르미네 — 국도변 바 «Bar Il Ponticello»의 주인, 이 화에서만 등장
+ROCCO | 로코 탈라리코 — 채석장 현장 반장, 이 화에서만 등장
+ROSETTA | 로제타 — 농가 식당 «Agriturismo Le Fiumare»의 안주인, 이 화에서만 등장
+MIMMO | 도메니코 «미모» 스칼포 — 중장비 임대 야적장 «Autoparco Scalfo»의 주인, 이 화에서만 등장
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 저녁 전화를 받는 사람
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터, 전화로도 극장식 말투를 쓰는 사람
+
+# SCENE 1 — IL CAFFÈ DEL PONTICELLO [일상]
+CARMINE: Buongiorno! Voi due non siete di qui, si vede dalle scarpe: quelle sono scarpe da ufficio, e da noi, a quest'ora, le scarpe vanno bene solo se hanno già preso un po' di polvere. Che vi do, due caffè e due cornetti?
+> 안녕하세요! 두 분은 이 동네 사람이 아니네요, 신발만 봐도 알아요. 그건 사무실 구두인데, 여기서는 이 시간에 먼지가 좀 묻은 구두만 괜찮거든요. 뭘 드릴까요, 커피 두 잔과 크루아상 두 개요?
+NANDO: Due caffè, sì, ma io lo voglio in tazza calda, bollente, che se ci metti il dito ti brucia, e il cornetto lo voglio con la crema. Mio cugino dice sempre che la crema, al mattino, è come un'assicurazione: non serve finché non ti serve.
+> 커피 두 잔, 맞아요. 그런데 저는 잔을 뜨겁게, 손가락을 대면 델 정도로 데워 주세요. 크루아상은 크림으로요. 제 사촌은 아침의 크림은 보험 같다고 늘 말해요. 필요해지기 전까지는 필요 없다고요.
+LUCA: Io il cornetto lo prendo vuoto, e il caffè lo bevo al banco, in piedi, perché mi hanno insegnato che chi si siede al tavolino di un bar di strada comincia una conversazione che non finisce più. Dica la verità: da quando hanno aperto i cantieri, il lavoro qui è cambiato?
+> 저는 크루아상을 속 없이 주세요. 커피는 바에 서서 마실게요. 길가 바의 작은 탁자에 앉으면 끝나지 않는 대화가 시작된다고 배웠거든요. 솔직히 말씀해 주세요, 공사가 시작된 뒤로 이쪽 일이 달라졌나요?
+CARMINE: Se è cambiato? Prima dei rilievi, a quest'ora avevo tre camionisti e un pensionato. Adesso a colazione vengono i topografi, quelli con i palloncini colorati sulle paline, e poi i camion con le targhe di mezza Italia. Solo che i camion cambiano ogni settimana, capisce, e io le facce non faccio in tempo a imparare.
+> 달라졌냐고요? 측량 전에는 이 시간에 트럭 기사 셋과 연금 생활자 한 명이었어요. 지금은 아침마다 측량사들이 와요, 말뚝에 알록달록한 표지를 다는 사람들요. 그리고 전국 각지 번호판을 단 트럭들이 오죠. 그런데 트럭이 매주 바뀌어서 얼굴을 익힐 틈이 없어요.
+NANDO: Cambiano ogni settimana! Luca, hai sentito? A me sembra una bella frase: i camion cambiano, i lavori restano. Signor Carmine, e quelli che stanno nel cantiere da prima, i muratori, gli operai della zona, li vede ancora la mattina?
+> 매주 바뀐다니! 루카, 들었어? 멋진 문장이야, 트럭은 바뀌는데 공사는 남는다는 거. 카르미네 씨, 그럼 전부터 현장에 있던 석공이나 이 동네 일꾼들은 아침에 아직 보이나요?
+CARMINE: Gli operai della zona li vedo alle cinque e mezza, quando passa il furgone bianco che li raccoglie davanti alla farmacia chiusa. Non li fermo mai, perché il furgone non si ferma: loro il caffè se lo bevono a casa, o non se lo bevono, e a me del furgone non risulta niente, io faccio solo il barista.
+> 동네 일꾼들은 5시 반에 봐요, 문 닫은 약국 앞에서 그들을 태우는 흰 승합차가 지나갈 때요. 저는 그들을 붙잡지 않아요, 승합차가 서지 않으니까요. 커피는 집에서 마시거나 못 마시거나지, 승합차에 대해 제가 아는 건 없어요. 저는 바텐더일 뿐이니까요.
+LUCA: Il furgone bianco davanti alla farmacia, alle cinque e mezza: me lo segno, non come accusa, ma come abitudine. Dica, la strada per la cava di Serra Bianca è quella che gira dietro il distributore, oppure devo passare dal ponte?
+> 약국 앞 5시 반의 흰 승합차, 적어 둘게요. 고발이 아니라 습관으로요. 그런데 세라 비앙카 채석장으로 가는 길은 주유소 뒤로 도는 길인가요, 아니면 다리로 건너야 하나요?
+CARMINE: Dal ponte, e poi sempre dritto fino al cartello giallo con la pala meccanica disegnata. Se trova la sbarra abbassata, non si spaventi: Rocco, il caposquadra, la alza solo quando ha finito di contare i camion, e a contarli è lento ma preciso.
+> 다리로 건너서 굴착기 그림이 있는 노란 표지판까지 쭉 가세요. 차단봉이 내려와 있어도 놀라지 마세요. 반장 로코는 트럭을 다 세고 나서야 올리는데, 느리지만 정확하게 세거든요.
+NANDO: Un uomo che conta i camion è un uomo che mi piace, perché chi conta ricorda. Mi dia anche un'acqua per il viaggio, e un altro cornetto alla crema: se oggi dobbiamo parlare con i caposquadra, ci vuole lo stomaco in ordine.
+> 트럭을 세는 사람은 제 마음에 들어요. 세는 사람은 기억하거든요. 이동하면서 마실 물도 한 병 주시고 크림 크루아상도 하나 더 주세요. 오늘 반장들과 이야기해야 하니 배 속이 든든해야죠.
+LUCA: Nando, ricordati la regola del bar: pagare è l'unico modo di essere ricordati con simpatia, e poi lasciare quanto basta per il caffè del prossimo. Signor Carmine, ecco, e il resto lo metta nella tazzina dei sospesi, se ne avete una.
+> 난도, 바의 규칙을 기억해. 계산하는 것이 호감을 남기는 유일한 방법이고, 그다음엔 다음 사람의 커피값 정도를 남기는 거야. 카르미네 씨, 여기요. 거스름돈은 «맡겨둔 커피» 그릇이 있으면 거기에 넣어 주세요.
+CARMINE: Che bei modi, dottore. Io una tazzina per i sospesi ce l'ho, è quella senza manico dietro la macchina del caffè. Se tornate nel pomeriggio, vi offro il caffè del ritorno, che è quello che mi fa più piacere servire.
+> 예의 바르시네요, 박사님. «맡겨둔 커피» 잔은 있어요, 커피머신 뒤의 손잡이 없는 잔이에요. 오후에 다시 오시면 돌아오는 길의 커피를 대접할게요. 그게 제가 제일 기쁘게 내는 커피예요.
+NANDO: Signor Carmine, ancora una cosa, e poi la lascio lavorare: se un camionista volesse sapere dove si dorme bene e si paga poco, lei a chi lo manda? Lo chiedo perché io, in viaggio, sono un uomo che si fida dei baristi più che dei navigatori.
+> 카르미네 씨, 하나만 더 여쭙고 일하시게 해 드릴게요. 트럭 기사가 잘 자고 싸게 묵을 곳을 알고 싶어 하면 어디로 보내세요? 저는 여행 중에는 내비보다 바텐더를 더 믿는 사람이라서요.
+CARMINE: Lo mando da mia cognata, sulla costa, che ha tre stanze e una cucina dove nessuno esce affamato. Però dica ai camionisti di arrivare prima delle nove, perché dopo le nove mia cognata chiude il portone e apre il televisore. Buon lavoro a voi, e attenti al cane del cantiere: abbaia, ma è buono.
+> 해안에 사는 올케에게 보내요, 방이 셋이고 아무도 배고프게 나가지 않는 부엌이 있어요. 다만 기사들에게 9시 전에 도착하라고 하세요, 9시가 넘으면 올케가 대문을 닫고 텔레비전을 켜거든요. 두 분 일 잘 보세요, 현장의 개는 조심하시고요. 짖지만 순해요.
+
+# SCENE 2 — LA MAPPA DEL DICHIARATO
+MARIA: Buongiorno, Luca, vi sento bene dalla macchina. Ti mostro la lavagna: dopo quattro giorni sui documenti dei tre RTI, ho finalmente una mappa che si legge anche a colpo d'occhio. Ogni scatola è un'impresa, ogni freccia è un subappalto dichiarato nell'offerta, e le scatole grigie sono quelle di cui non abbiamo ancora nessuna informazione pubblica.
+> 안녕, 루카, 차에서 잘 들려. 칠판을 보여줄게. 세 RTI의 서류를 나흘간 본 끝에 드디어 한눈에 읽히는 지도가 생겼어. 상자는 각 기업이고, 화살표는 입찰서에 신고된 하도급이야. 회색 상자는 아직 공개 정보가 하나도 없는 곳이고.
+DARIO: E io ho fatto il lavoro umile: ho ritagliato ogni nome, ogni partita IVA e ogni sede legale, e li ho ordinati come i formaggi in una cantina. Maria sostiene che sono un maniaco, ma un nome in più nel posto sbagliato è come un cacio fuori stagione: lo senti subito.
+> 그리고 저는 궂은일을 했어요. 모든 이름과 부가세 번호, 법인 주소를 오려서 지하 저장고의 치즈처럼 정리했죠. 마리아는 제가 집착한다고 하지만, 엉뚱한 자리의 이름 하나는 철 지난 치즈 같아서 바로 티가 나요.
+LUCA: Cominciamo dall'alto, come si fa con una tavola apparecchiata. Chi sono i tre mandatari, e quali nomi compaiono più di una volta? Perché in una gara pulita, mi aspetto che i concorrenti si facciano la concorrenza, anche nelle imprese che li servono.
+> 위에서부터 시작하자, 차려진 식탁을 볼 때처럼. 대표 기업 셋은 누구고, 이름이 한 번 이상 나오는 곳은 어디야? 깨끗한 입찰이라면 경쟁자끼리 경쟁하고, 그들에게 납품하는 기업들도 마찬가지일 테니까.
+MARIA: Qui viene la prima osservazione, e ti prego di tenerla come osservazione, non come conclusione. L'RTI «Sole Basso» ha come mandataria la Costruzioni Meridionali, che nell'offerta dichiara come subappaltatrice la Tirrena Servizi per i movimenti di terra, e Tirrena Servizi compare, per servizi diversi, anche nell'elenco di un secondo RTI. Un nome che serve due concorrenti non è un reato, ma è un'informazione.
+> 첫 관찰이 여기 있어. 관찰이지 결론이 아니라는 점을 꼭 지켜줘. «솔레 바소» RTI의 대표 기업은 코스트루치오니 메리디오날리인데, 입찰서에서 토공 하도급업체로 티레나 세르비치를 신고했어. 그리고 티레나 세르비치는 다른 서비스로 두 번째 RTI의 명단에도 나와. 두 경쟁자를 모두 섬기는 이름은 위법이 아니지만 하나의 정보야.
+DARIO: Tirrena Servizi, signori, è quel nome che abbiamo già incontrato a Milano: quattro, cinque mesi fa, tra i donatori dell'elenco pubblico dei contributi. Io non dico che sia lo stesso filo, dico che quando una pasta ti torna davanti in due ristoranti diversi, conviene chiedere chi ha comprato la farina.
+> 티레나 세르비치는, 여러분, 우리가 이미 밀라노에서 만난 이름이에요. 4~5개월 전 공개 기부자 명부에서요. 같은 실이라고 말하는 건 아니에요. 다만 같은 파스타가 서로 다른 두 식당에서 나오면 누가 밀가루를 샀는지 물어봐야 한다는 거죠.
+MARIA: Il metodo, però, lo spiego prima di andare avanti, perché oggi è la tecnica, non il sospetto. Ci sono due catene da disegnare: la catena del dichiarato, cioè chi compare sulla carta della gara, e la catena del cancello, cioè chi entra davvero in cantiere con una pala, un camion o un badge. Le due catene non devono coincidere, ma quando divergono molto bisogna sapere perché.
+> 방법부터 설명하고 갈게. 오늘은 의심이 아니라 기술이니까. 그려야 할 사슬은 두 개야. 입찰 서류에 나오는 «신고된 사슬»과, 실제로 삽, 트럭, 출입증을 들고 현장에 들어오는 «정문의 사슬». 둘이 같을 필요는 없지만 많이 갈라지면 이유를 알아야 해.
+DARIO: E poi ci sono i due nolo, che sono la parte che a me piace di più, perché nel nolo c'è tutta la differenza tra comprare il pane e noleggiare il fornaio. Nolo a freddo: affitto la macchina e basta, la guido io. Nolo a caldo: affitto la macchina con l'operatore e il gasolio, e a quel punto di fatto ti ho dato anche il mio lavoro.
+> 그리고 두 가지 임대가 있는데 제가 제일 좋아하는 부분이에요. 임대에는 빵을 사는 것과 제빵사를 빌리는 것만큼의 차이가 있거든요. «nolo a freddo»는 기계만 빌려주고 운전은 제가 하는 거고, «nolo a caldo»는 운전자와 경유까지 함께 빌려주는 거라서, 사실상 사람의 일까지 넘겨주는 거예요.
+LUCA: E quindi un nolo a caldo può essere un subappalto che si presenta con un altro nome. Maria, nella tua mappa quante sono le società di noli, e quante di queste dichiarano esplicitamente di fornire anche gli operatori?
+> 그러면 «nolo a caldo»는 다른 이름으로 포장한 하도급일 수 있다는 거네. 마리아, 네 지도에서 임대 회사는 몇 곳이고, 그중 운전자까지 제공한다고 명시한 곳은 몇이야?
+MARIA: Tra i tre RTI compaiono molte società di noli, ma nelle offerte quasi nessuna dichiara di fornire anche gli operatori: quasi tutte si presentano come noli a freddo, cioè forniture, non subappalti. Questa è una scelta lecita, ma se un nolo a freddo ha sempre lo stesso gruppo di operai che arriva con la macchina, la parola «freddo» comincia a scaldarsi.
+> 세 RTI에는 임대 회사가 많이 나오는데, 입찰서에서 운전자까지 제공한다고 밝힌 곳은 거의 없어. 거의 다 «nolo a freddo», 즉 납품이지 하도급이 아니라고 소개해. 그건 적법한 선택이지만, 같은 일꾼 무리가 늘 기계와 함께 오면 «차갑다»는 말이 따뜻해지기 시작하지.
+DARIO: Una frase degna di un teatro, signora Maria, la ruberò per la prossima riunione. Comunque, tra quelle scatole grigie ce n'è una che mi incuriosisce: una società di noli che si chiama «Noleggi Ionio», che compare come fornitrice di Tirrena, non della mandataria. Cioè sta un gradino più in basso, dove nessuno guarda.
+> 극장에 어울릴 문장이에요, 마리아. 다음 회의에서 훔칠게요. 아무튼 회색 상자 중에 제 호기심을 끄는 게 있어요. «놀레지 이오니오»라는 임대 회사인데, 대표 기업이 아니라 티레나의 공급자로 나와요. 그러니까 아무도 안 보는 한 계단 아래에 있는 거죠.
+LUCA: Un gradino più in basso è dove di solito la luce è meno forte. Fatemi il quadro della catena, per ora la parte a monte: Costruzioni Meridionali, poi Tirrena Servizi, poi Noleggi Ionio, e a valle, cioè nel cantiere, chi? Chi c'è fisicamente dopo l'ultima scatola?
+> 한 계단 아래는 보통 불빛이 약한 곳이지. 사슬을 정리해 줘, 우선 상류부터. 코스트루치오니 메리디오날리, 그다음 티레나 세르비치, 그다음 놀레지 이오니오. 그럼 하류, 즉 현장에는 누가 있어? 마지막 상자 뒤에 실제로 누가 있지?
+MARIA: Questo non lo so, ed è esattamente la ragione per cui voi due siete in Calabria e noi siamo qui. Sulla carta, dopo Noleggi Ionio non c'è più nessuna freccia. Il che significa o che le macchine arrivano e lavorano da sole, e non mi pare, o che la catena è più lunga di quanto qualcuno abbia voluto scrivere.
+> 그건 몰라, 그리고 바로 그 이유로 너희 둘이 칼라브리아에 있고 우린 여기 있는 거야. 서류상으로는 놀레지 이오니오 뒤에 화살표가 더 없어. 기계가 혼자 와서 일한다는 뜻이거나, 그건 아닌 것 같고, 누군가 쓰고 싶지 않았던 만큼 사슬이 더 길다는 뜻이야.
+DARIO: Per la cronaca, ho trovato anche un dettaglio che mi fa sorridere. Tre RTI su tre, nei documenti, dichiarano come subappaltatori gli stessi due frantoi della zona, e tutti e tre, nelle offerte, scrivono «per eventuali esigenze di fornitura». Sembra una ricetta copiata da un quaderno unico.
+> 참고로 웃음이 나는 세부도 찾았어요. 서류상 세 RTI 모두 같은 지역 쇄석장 두 곳을 하도급업체로 신고하고, 셋 다 «필요시 공급용»이라고 써요. 하나의 공책에서 베낀 레시피 같아요.
+MARIA: Anche questa è una osservazione, Dario, non una prova: in una zona piccola, con due cave e un solo frantoio, è normale che i concorrenti peschino dagli stessi fornitori. Quello che mi interessa è se i frantoi hanno contratti separati con ciascun RTI, o se esiste un unico accordo quadro che li tiene tutti dentro.
+> 이것도 증거가 아니라 관찰이야, 다리오. 채석장 둘에 쇄석장 하나뿐인 작은 지역이면 경쟁자들이 같은 공급자를 쓰는 건 정상이야. 내 관심은 쇄석장이 각 RTI와 따로 계약했는지, 아니면 모두를 묶는 하나의 기본 협약이 있는지야.
+LUCA: E come lo scopriamo, senza chiedere a nessuno dei tre? Perché Graziani ci ha detto che nessun contatto con le imprese, e io sono d'accordo: ogni domanda a Costruzioni Meridionali sarebbe un campanello che suona nella casa sbagliata.
+> 세 곳 중 누구에게도 묻지 않고 어떻게 알아내지? 그라치아니가 기업과는 어떤 접촉도 하지 말라고 했고 나도 동의해. 코스트루치오니 메리디오날리에 던지는 질문은 엉뚱한 집에서 울리는 초인종이 될 테니까.
+MARIA: Lo scopriamo con le carte pubbliche: i bilanci depositati, gli avvisi sui siti dei comuni, le autorizzazioni dei subappalti già chiesti alla stazione appaltante per i lavori preparatori. Ogni autorizzazione ha una data, un importo e una categoria, e la somma delle categorie dice molto di quanta parte del lavoro è già stata promessa.
+> 공개 서류로 알아내지. 제출된 재무제표, 지자체 사이트의 공고, 준비 공사에 대해 발주처에 이미 요청된 하도급 승인들. 모든 승인에는 날짜, 금액, 범주가 있고 범주의 합은 일의 얼마가 이미 약속됐는지 많이 알려 줘.
+
+# SCENE 3 — LE REGOLE DI GRAZIANI
+GRAZIANI: Buongiorno a tutti. Prima che Luca e Nando entrino in qualsiasi cancello, voglio fissare tre cose, e le dico una volta sola. Mi dispiace che sia un monologo, ma in un'operazione come questa, la regola ripetuta è più utile della regola brillante.
+> 모두 안녕하세요. 루카와 난도가 어떤 문이든 들어가기 전에 세 가지를 정해 두겠습니다. 한 번만 말씀드리겠어요. 독백처럼 되어 미안하지만, 이런 작전에서는 멋진 규칙보다 반복되는 규칙이 더 쓸모 있습니다.
+LUCA: Dica pure, avvocato, abbiamo ancora venti minuti di strada e un navigatore che si perde sempre alla stessa rotonda. Se la regola è breve, la imparo prima della cava.
+> 말씀하세요, 변호사님. 아직 20분 거리가 남았고, 내비는 늘 같은 로터리에서 길을 잃어요. 규칙이 짧다면 채석장 전에 외울게요.
+GRAZIANI: Prima: la legge distingue il subappalto dal nolo. Il nolo a freddo, cioè la sola macchina, normalmente non è un subappalto. Il nolo a caldo, con l'operatore e il carburante, in molti casi lo è, e allora deve essere dichiarato e autorizzato dalla stazione appaltante. Se un'impresa lo chiama «fornitura» per evitare le regole, questo è un fatto interessante: ma non lo chiamate illecito davanti a nessuno, perché la qualifica la dà un giudice, non un bar.
+> 첫째, 법은 하도급과 임대를 구분합니다. «nolo a freddo», 즉 기계만 빌리는 것은 보통 하도급이 아닙니다. 운전자와 연료가 따르는 «nolo a caldo»는 많은 경우 하도급이고, 그러면 신고해서 발주처의 승인을 받아야 합니다. 어떤 회사가 규칙을 피하려고 그것을 «납품»이라 부른다면 흥미로운 사실이지만, 누구 앞에서도 불법이라고 부르지 마세요. 판단은 바에서가 아니라 판사가 하니까요.
+NANDO: Avvocato, io sono un autista e queste cose le imparo mentre guido. Quindi, se vedo un camion con la scritta di un'impresa e un autista di un'altra, devo pensare male oppure no?
+> 변호사님, 저는 운전기사라서 이런 건 운전하면서 배워요. 그러니까 한 회사 이름이 적힌 트럭에 다른 회사 운전자가 타고 있는 걸 보면, 나쁘게 생각해야 하나요, 아니면 아니에요?
+GRAZIANI: Deve pensare «da verificare», signor Esposito, che è la frase più utile di tutto il mestiere. Un camion intestato a una società e guidato da un dipendente di un'altra può essere un nolo regolare, un comodato, un errore di verniciatura. La seconda cosa: tutto ciò che vedete lo annotate come vedete, e non come interpretate.
+> «확인 필요»라고 생각하셔야 합니다, 에스포지토 씨. 이 직업에서 가장 쓸모 있는 말이죠. 한 회사 명의의 트럭을 다른 회사 직원이 몰 수 있는데, 정상적인 임대일 수도, 무상 대여일 수도, 도색의 실수일 수도 있습니다. 둘째, 보는 것은 본 대로 적고 해석한 대로 적지 마세요.
+GRAZIANI: Terza: i documenti. Se qualcuno vi mostra una fattura o una bolla, potete leggerla; non potete portarla via, non potete fotografarla di nascosto e non potete chiedere a nessuno di fare ciò che non farebbe davanti a un ispettore. Se qualcuno vuole davvero consegnare carte, lo dirà a un'autorità, non a voi.
+> 셋째, 서류입니다. 누가 송장이나 운송장을 보여주면 읽을 수는 있지만, 가져갈 수도 없고 몰래 찍을 수도 없으며, 감독관 앞에서 하지 않을 일을 누구에게도 요구하면 안 됩니다. 누군가 정말 서류를 넘기고 싶다면 당신들이 아니라 당국에 말하게 해야 합니다.
+LUCA: Una domanda sulla copertura: io mi presento come consulente per il patrimonio, per una ricognizione sul tracciato, che è vero, perché lo studio esiste e io ci ho lavorato in passato. Se qualcuno mi chiede di chi sono io, posso rispondere?
+> 위장 신분에 대한 질문입니다. 저는 노선 답사를 하는 문화유산 자문가로 소개하는데, 연구소가 실제로 있고 저도 예전에 거기서 일했으니 사실입니다. 누가 제가 누구 소속이냐고 물으면 대답해도 됩니까?
+GRAZIANI: Alla domanda «di chi sei» puoi rispondere con ciò che è vero: «lavoro per la ricognizione dei beni lungo il tracciato». Non puoi dire che sei un ispettore, né un pubblico ufficiale, né che hai poteri che non hai. Se qualcuno ti chiede apertamente se sei dello Stato, non menti: o rispondi con la verità, o ti ritiri con garbo.
+> «당신은 누구 소속이냐»는 질문에는 사실인 것으로 대답하세요. «노선 따라 문화재 답사를 한다»고요. 감독관이라거나 공무원이라거나 가지지 않은 권한이 있다고 말하면 안 됩니다. 누군가 국가 소속이냐고 정면으로 물으면 거짓말하지 말고, 진실로 대답하거나 정중하게 물러나세요.
+MARIA: Aggiungo un dato pratico per il lato registri. Il codice identificativo della gara e il conto dedicato obbligano le imprese a pagare i subappaltatori con bonifici tracciabili. Se tra Tirrena e Noleggi Ionio troveremo pagamenti normali, vuol dire che la parte difficile è dopo, dove i bonifici finiscono.
+> 등록부 쪽의 실무 정보를 덧붙일게요. 입찰 식별 코드와 전용 계좌 때문에 기업들은 하도급업체에 추적 가능한 계좌이체로 지급해야 해요. 티레나와 놀레지 이오니오 사이에서 정상적인 지급이 나온다면, 어려운 부분은 이체가 끝나는 그 뒤라는 뜻이에요.
+GRAZIANI: Giusto, e qui entra la quarta cosa, che è un invito più che una regola: esistono elenchi pubblici, le cosiddette liste di imprese verificate dalla prefettura. Consultate quelli, non fatevi mai indirizzare da chi vi dice che un'impresa «è a posto»: è a posto o non è a posto secondo un registro, non secondo un amico.
+> 맞습니다. 여기서 네 번째가 나오는데, 규칙이라기보다 권고입니다. 공개 명부가 있어요, 이른바 도청이 확인한 업체 명단입니다. 그것을 찾아보고, 누가 어떤 회사를 «문제없다»고 말해도 따라가지 마세요. 문제가 있는지 없는지는 친구가 아니라 등록부가 말합니다.
+DARIO: Noto con piacere che in tutte le regole di Graziani manca la parola «pericolo»: ci sono «da verificare», «registro», «giudice». Sono parole fredde, ma a me, come i piatti in brodo, scaldano da dentro.
+> 그라치아니 변호사의 모든 규칙에서 «위험»이라는 말이 빠져 있는 걸 반갑게 알아챘어요. «확인 필요», «등록부», «판사». 차가운 말이지만 국물 요리처럼 안에서부터 데워 줘요.
+GRAZIANI: Dario, la prossima volta che mi paragoni a una minestra, almeno specifica se è una minestra di verdura o di legumi. In ogni caso: chiamatemi dopo ogni cancello, non dopo il pranzo, e se qualcuno dei due ha dubbi, il dubbio vince sul sopralluogo.
+> 다리오, 다음에 나를 수프에 비유하려거든 채소 수프인지 콩 수프인지는 밝혀 줘요. 아무튼 점심 뒤가 아니라 문 하나를 나올 때마다 전화하고, 둘 중 누구든 의심이 들면 의심이 답사를 이깁니다.
+MARIA: Avvocato, una precisazione sulle liste: se un'impresa non è iscritta, è un'informazione, non una colpa, vero? Mi capita di vedere imprese piccole che semplicemente non hanno chiesto l'iscrizione perché non lavorano con la pubblica amministrazione.
+> 변호사님, 명단에 관해 한 가지 확인할게요. 어떤 기업이 등재되지 않았다면 그것은 정보이지 잘못이 아니죠? 공공 부문과 일하지 않아서 그냥 등재를 신청하지 않은 작은 기업들을 종종 보거든요.
+GRAZIANI: Esattamente, Maria. L'assenza da una lista non è un indizio, e la presenza non è una garanzia: la lista dice cosa è stato verificato in un certo giorno, non cosa succederà domani. Se la scrivete nel vostro quadro, scrivetela con la data della consultazione, come per ogni altra fonte aperta.
+> 정확합니다, 마리아. 명단에 없다는 것은 단서가 아니고, 있다는 것은 보증이 아닙니다. 명단은 어느 날 무엇이 확인되었는지를 말하지 내일 무슨 일이 일어날지를 말하지 않아요. 도식에 쓰실 때는 다른 공개 출처처럼 열람 날짜와 함께 쓰세요.
+LUCA: Va bene, avvocato. Per chiudere con una precisione: se il titolare di un autoparco, magari, ci chiede se siamo dello Stato, rispondiamo la verità e lasciamo che decida lui se continuare. Posso confermare che non sto contravvenendo a nessuna delle sue quattro regole?
+> 알겠습니다, 변호사님. 정리하는 뜻에서 확인할게요. 야적장 주인이 우리가 국가 소속이냐고 물으면 사실대로 답하고 계속할지는 그가 정하게 두는 거죠. 네 가지 규칙 중 어느 것도 어기지 않는 거라고 확인해도 될까요?
+
+# SCENE 4 — LA CAVA DI SERRA BIANCA
+ROCCO: Eccolo, il dottore delle pietre! Mi hanno avvisato che veniva un incaricato della ricognizione, ma pensavo a uno con il casco nuovo. Lei invece ha le scarpe di uno che cammina. Mi dica pure cosa le serve, perché alle undici arriva il camion del calcestruzzo e dopo non ho più un minuto.
+> 돌 박사님이 오셨군요! 답사 담당자가 온다고 들었는데 새 안전모를 쓴 사람인 줄 알았어요. 그런데 걷는 사람의 신발이시네요. 필요한 걸 말씀하세요, 11시에 콘크리트 트럭이 오고 나면 1분도 없거든요.
+LUCA: Le rubo poco tempo, caposquadra. La ricognizione riguarda il tratto tra il torrente e la collina, dove la carta archeologica segnala frammenti di un vecchio muro a secco e un tratturo. Mi serve sapere se il materiale che voi estraete arriva fino a quel punto, o se i camion passano da altre strade.
+> 시간은 조금만 뺏겠습니다, 반장님. 답사는 계곡과 언덕 사이 구간에 관한 것인데, 고고학 지도에 오래된 마른 돌담과 가축 이동로의 흔적이 표시되어 있어요. 여기서 캐신 자재가 그 지점까지 가는지, 아니면 트럭들이 다른 길로 가는지 알아야 합니다.
+ROCCO: Il materiale per i rilevati lo portiamo noi, con i nostri camion e con quelli dei padroncini. Passano tutti dalla provinciale vecchia, e il muro a secco lo conosco bene, perché ci giocavo da bambino. Se vuole le dico io dove cominciano le pietre buone e dove quelle messe a caso dagli ultimi arrivati.
+> 성토용 자재는 저희 트럭과 개인 기사들 트럭으로 나릅니다. 전부 옛 지방도로 지나가고, 마른 돌담은 어릴 때 거기서 놀아서 잘 알아요. 원하시면 어디서부터가 좋은 돌이고 어디가 요즘 온 사람들이 아무렇게나 쌓은 건지 말씀드릴게요.
+LUCA: Mi farebbe un favore. A proposito dei camion: li vedo con insegne diverse, e questo è un problema per la mia relazione, perché devo indicare quale impresa è responsabile del transito vicino al tratturo. Chi risponde dei camion che escono da qui?
+> 큰 도움이 되겠네요. 트럭 얘기를 하자면 간판이 제각각인데, 제 보고서에는 문제예요. 가축 이동로 근처 통행에 대해 어느 회사가 책임지는지 적어야 하거든요. 여기서 나가는 트럭에는 누가 책임을 집니까?
+ROCCO: Dipende dal giorno. I nostri camion rispondono alla cava, quelli con la scritta «Tirrena» rispondono, come dire, a chi li manda, e poi ci sono quelli senza scritta, che arrivano con la bolla di un'altra ditta. Io non chiedo, io peso, firmo il pezzo di carta e li faccio uscire. Il resto non è il mio mestiere.
+> 날마다 달라요. 저희 트럭은 채석장에 책임이 있고, «티레나»라고 적힌 트럭은 보내는 쪽에 책임이 있다고 해야 할까요. 그리고 글씨 없는 트럭은 다른 회사 운송장을 들고 와요. 저는 묻지 않고 무게를 달고 종이에 서명하고 내보내요. 나머지는 제 일이 아니에요.
+NANDO: Capisco, caposquadra, il suo mestiere è la bilancia, e la bilancia non fa domande. Però una bilancia ha una memoria, giusto? Se io ho un camion che passa il giovedì, il giorno dopo lei sa dire quanti chili ha portato?
+> 알겠습니다, 반장님. 반장님의 일은 저울이고 저울은 질문을 하지 않죠. 하지만 저울에는 기억이 있잖아요? 제가 목요일에 트럭 한 대를 몰고 지나가면, 다음 날 몇 킬로를 실었는지 말씀하실 수 있나요?
+ROCCO: Certo che lo so, la bolla di pesata ha sempre due copie, una resta a me e una va al conducente, e il registro lo vede soltanto chi ha il diritto di vederlo. Non lo mostro a lei, dottore, e non si offenda: me lo ha insegnato mio padre, che i pesi si dicono a chi li deve sapere.
+> 물론 알죠. 계량표는 늘 두 장이고 한 장은 제가, 한 장은 운전자가 갖습니다. 장부는 볼 권리가 있는 사람만 봐요. 박사님께는 안 보여드려요, 기분 나빠 하지 마세요. 무게는 알아야 하는 사람에게만 말하라고 아버지가 가르쳤거든요.
+LUCA: Non mi offendo, anzi la stimo per questo: un caposquadra che mostra il registro al primo che passa non lo tiene da molto. Le chiedo allora solo una cosa che si vede a occhio: il gruppo di operai che carica i camion, quelli con i gilet gialli, sono dipendenti della cava?
+> 기분 나쁘지 않아요, 오히려 존경합니다. 처음 지나가는 사람에게 장부를 보여주는 반장은 오래 못 가니까요. 그렇다면 눈에 보이는 것만 하나 여쭙겠습니다. 트럭에 싣는 노란 조끼 일꾼들은 채석장 직원인가요?
+ROCCO: Quelli arrivano con il furgone bianco, la mattina presto, e vanno via con il furgone bianco, la sera. Il capo è uno che chiamano Saverio, e per me sono tutti bravi, lavorano senza lamentarsi, e non so altro, perché a pagarli non sono io.
+> 그 사람들은 이른 아침 흰 승합차로 와서 저녁에 흰 승합차로 돌아가요. 우두머리는 사베리오라고 부르는 사람이고, 제가 보기엔 다들 불평 없이 일 잘해요. 나머지는 몰라요, 급여를 주는 건 제가 아니니까요.
+LUCA: Ho capito. Una nota di mestiere, che non riguarda lei: nella mia relazione scriverò che i lavori di carico sono affidati a squadre esterne, senza altro. E se un giorno qualcuno la intervisterà in modo ufficiale, dica pure ciò che mi ha detto, né più né meno.
+> 알겠습니다. 반장님과는 상관없는 직업적 메모인데, 보고서에는 상차 작업이 외부 팀에 맡겨져 있다고만 쓰겠습니다. 나중에 누가 공식적으로 반장님께 묻더라도 오늘 저에게 하신 말씀만, 더도 덜도 없이 하시면 됩니다.
+ROCCO: Lo farò. Una cosa però gliela dico, perché lei ha un modo di guardare che non mi dà fastidio: se vuole sapere dove stanno le macchine che scavano il torrente, non venga a chiedere a me. Vada all'autoparco di Scalfo, sulla statale, dopo il bivio per il mulino.
+> 그렇게 할게요. 그런데 한 가지만 말씀드릴게요, 박사님은 보는 눈이 거슬리지 않거든요. 계곡을 파는 기계들이 어디 있는지 알고 싶으면 저한테 묻지 말고 국도의 스칼포 야적장에 가 보세요, 방앗간 가는 갈림길 지나서요.
+NANDO: Caposquadra, io osservo i camion mentre lei parla, e quello rosso, quello con la cabina un po' ammaccata: ha una scritta sulla portiera che è stata coperta con un telo. È una cosa normale da queste parti, coprire le scritte, o è solo una moda?
+> 반장님, 말씀하시는 동안 트럭을 보는데 저 빨간 것, 운전실이 조금 찌그러진 것은 문에 쓴 글씨를 천으로 가렸네요. 이 동네에서 글씨를 가리는 건 흔한 일인가요, 아니면 그냥 유행인가요?
+ROCCO: Quello viene qualche volta, e sì, la scritta la coprono quando il camion cambia padrone a metà settimana, perché ridipingere costa e l'adesivo si stacca. Non pensi male, signore: nel nostro mestiere un telo è come un cappotto prestato, serve finché fa freddo.
+> 그건 가끔 오는데, 맞아요, 트럭이 주중에 주인이 바뀌면 글씨를 가려요. 다시 칠하면 돈이 들고 스티커는 떨어지니까요. 나쁘게 생각하지 마세요, 우리 일에서 천은 빌린 외투 같은 거라 추울 때만 필요하죠.
+LUCA: Una bella immagine, ma segno solo che «la scritta è coperta». Una cosa pratica per la ricognizione: ci sono giorni in cui la cava è chiusa? Perché vorrei tornare per fotografare il tratto del muro a secco senza il rumore dei camion.
+> 멋진 비유지만 저는 «글씨가 가려져 있다»고만 적습니다. 답사를 위한 실무적인 질문인데, 채석장이 쉬는 날이 있나요? 트럭 소음 없이 마른 돌담 구간을 찍으러 다시 오고 싶어서요.
+ROCCO: La domenica la cava è chiusa, e il sabato lavoriamo fino alle due. Se viene il sabato, passi prima dal bar sul ponte, da Carmine, che le dice se piove: lui sente la pioggia nei dolori della schiena, e ha sbagliato solo due volte in vent'anni.
+> 일요일은 채석장이 쉬고 토요일은 2시까지 일해요. 토요일에 오시려면 먼저 다리 위 바의 카르미네에게 들러 보세요, 비가 올지 말해 줄 거예요. 허리 통증으로 비를 알아채는데 20년 동안 두 번만 틀렸어요.
+
+# SCENE 5 — PRANZO ALLE FIUMARE [일상]
+ROSETTA: Accomodatevi, accomodatevi! Il tavolo sotto il fico è l'unico dove arriva l'aria, e oggi l'aria ci serve. Il menu non esiste: c'è quello che ho cucinato stamattina, e se vi piace bene, se non vi piace lo mangiate lo stesso, perché a casa mia si dice così.
+> 앉으세요, 앉으세요! 무화과나무 아래 식탁이 바람이 오는 유일한 자리고, 오늘은 바람이 필요하죠. 메뉴는 따로 없어요. 오늘 아침에 만든 게 있고, 마음에 들면 좋은 거고, 마음에 안 들어도 드세요. 우리 집에서는 그렇게 말하거든요.
+NANDO: Signora Rosetta, a me basta il profumo che arriva dalla cucina per sapere che è stata una buona idea sbagliare strada. Che cos'è, pasta fresca? Una nonna ha lasciato una ricetta, o qui siete dei maghi di nascita?
+> 로제타 부인, 부엌에서 오는 냄새만으로도 길을 잘못 든 게 좋은 생각이었다는 걸 알겠어요. 이게 뭐예요, 생면인가요? 할머니가 레시피를 남기셨나요, 아니면 이곳 분들은 타고난 마법사인가요?
+ROSETTA: Sono fileja, quelle che si fanno avvolgendo la pasta attorno a un ferro da calza, e il sugo è di capra, che stasera sarà un ricordo. Poi ci sono le melanzane sott'olio, la ricotta salata e, per chi ha ancora spazio, la soppressata di mio cognato. Se non finite tutto, la prendo come offesa personale.
+> 뜨개바늘에 말아 만든 필레야고, 소스는 염소 고기예요. 저녁이면 추억이 되겠죠. 그 밖에 기름에 절인 가지, 소금 간한 리코타, 아직 배가 남은 분께는 매제가 만든 소프레사타가 있어요. 다 안 드시면 개인적인 모욕으로 받아들일 거예요.
+LUCA: Prometto che non offenderò nessuno, signora. Mi dica una cosa, visto che lei vede passare la zona tutti i giorni: a mezzogiorno qui si fermano gli operai dei cantieri, o è un posto troppo caro per loro?
+> 아무도 모욕하지 않겠다고 약속합니다, 부인. 하나 여쭙겠습니다. 매일 이 일대를 지켜보시니까요. 정오에 공사장 일꾼들이 여기서 쉬나요, 아니면 그분들에게는 너무 비싼 곳인가요?
+ROSETTA: Gli operai non vengono, non perché costi troppo, ma perché a mezzogiorno mangiano nel furgone, panini preparati la sera prima da chi ha una famiglia, o niente da chi non ce l'ha. Io una volta ho portato una teglia di parmigiana a quelli che stavano davanti al cancello, e il capo ha detto che non potevano accettare.
+> 일꾼들은 안 와요. 비싸서가 아니라 정오에는 승합차 안에서 먹거든요. 가족 있는 사람은 전날 저녁에 싼 샌드위치를, 없는 사람은 아무것도 안 먹고요. 한번은 문 앞에 있는 사람들에게 파르미자나 한 판을 가져갔는데 우두머리가 받을 수 없다고 했어요.
+NANDO: Non potevano accettare una parmigiana! Questa è una cosa che io, napoletano, non perdono a nessuno. Ma lei, signora, ha mai capito perché? Per una questione di regole del cantiere, o di paura?
+> 파르미자나를 받을 수 없다니! 나폴리 사람인 저로서는 누구에게도 용서 못 할 일이에요. 그런데 부인은 이유를 아셨어요? 공사장 규칙 때문인가요, 아니면 두려움 때문인가요?
+ROSETTA: Io non dico paura, io dico che chi lavora con un orario deciso da altri non ha tempo per i regali. E poi uno dei ragazzi mi ha detto, quando il capo non guardava, che la loro paga arriva in un'altra maniera, e che a fine settimana ci sono giorni segnati e giorni non segnati. Non ho capito, e non ho chiesto.
+> 두려움이라고는 안 할게요. 다른 사람이 정한 시간에 일하는 사람은 선물 받을 시간이 없다는 거예요. 그리고 한 청년이 우두머리가 안 볼 때 말하길, 자기네 급여는 다른 방식으로 들어오고 주말에는 기록되는 날과 기록되지 않는 날이 있다고 했어요. 저는 이해 못 했고 묻지도 않았어요.
+LUCA: Fa bene a non chiedere, signora, queste sono domande che vanno fatte da chi ha il diritto di farle. Quello che posso dire io è che il suo piatto di fileja, se continua così, mi farà dimenticare il motivo per cui sono venuto. Posso avere un altro mestolo di sugo?
+> 묻지 않으시는 게 좋습니다, 부인. 그런 질문은 물을 권리가 있는 사람이 해야 하니까요. 제가 말씀드릴 수 있는 건, 필레야가 이렇게 맛있으면 제가 온 이유를 잊을 것 같다는 거예요. 소스 한 국자만 더 주시겠어요?
+ROSETTA: Quanto ne vuole! Il sugo si fa in pentola grande, perché i pentolini sono per chi cucina per sé. E se volete il caffè, lo faccio con la moka, non con la macchina, perché a casa mia il caffè deve avere il tempo di arrabbiarsi un poco.
+> 얼마든지요! 소스는 큰 냄비에 만들어요, 작은 냄비는 자기만 위해 요리하는 사람 몫이니까요. 커피를 원하시면 머신이 아니라 모카포트로 내려요. 우리 집 커피는 조금 화가 날 시간이 필요하거든요.
+NANDO: Luca, annota: «Rosetta ha ragione sulla moka». E ora che siamo pieni, ti dico io cosa ho notato mentre tu parlavi con la signora: alle dodici e venti è passato il furgone bianco, e dentro non c'erano cinque persone, ce n'erano nove, e due guardavano fuori con la faccia di chi non è del posto.
+> 루카, 적어 둬. «모카포트에 관해서는 로제타가 옳다». 그리고 배가 부르니 부인과 네가 이야기하는 동안 내가 본 걸 말할게. 12시 20분에 흰 승합차가 지나갔는데 안에는 다섯 명이 아니라 아홉 명이 있었고, 둘은 이 지역 사람이 아닌 얼굴로 밖을 보고 있었어.
+LUCA: Segnalo: ore dodici e venti, furgone bianco, nove persone. Senza targa completa non possiamo usarlo, ma è un dato che entra nella colonna del cancello. Signora Rosetta, il conto, per favore, e una porzione di soppressata da portare via, per mio padre, che a Todi dice sempre di non mangiare più salumi e li mangia tutti.
+> 12시 20분, 흰 승합차, 아홉 명. 번호판이 다 안 보이니 쓸 수는 없지만 «정문의 사슬» 칸에 들어가는 자료야. 로제타 부인, 계산서 부탁드립니다. 그리고 아버지께 드릴 소프레사타 한 덩이도 포장해 주세요. 토디에서 아버지는 이제 햄을 안 먹는다고 늘 말하면서 다 드시거든요.
+NANDO: Signora Rosetta, un'ultima domanda da uomo che ha mangiato troppo: il formaggio che mi ha dato con le melanzane, quello che brucia un po' in fondo alla gola, lo fa lei o lo compra? Perché a mia moglie, a casa, lo racconterò per un mese, e voglio dirlo giusto.
+> 로제타 부인, 너무 많이 먹은 사람의 마지막 질문인데요, 가지와 함께 주신 목구멍 안쪽이 살짝 화끈한 치즈는 직접 만드세요, 사 오세요? 집에서 아내에게 한 달은 이야기할 텐데 정확히 말하고 싶어서요.
+ROSETTA: Lo fa mio fratello con il latte delle sue pecore, e lo lascia stagionare nella grotta dove una volta tenevano il vino. Se lo vuole, nel retro ho una forma intera: sessanta euro, e l'ho già incartata, perché ho visto subito che lei è uno che torna.
+> 제 오빠가 양젖으로 만들어서 예전에 포도주를 두던 동굴에서 숙성시켜요. 원하시면 뒤에 한 덩이가 있어요, 60유로이고 이미 포장해 놨어요. 한눈에 다시 올 사람이라는 걸 알았거든요.
+
+# SCENE 6 — L'AUTOPARCO SCALFO
+MIMMO: Chi è? Se siete dell'ispettorato, la porta è quella, e vi dico subito che i miei libretti sono tutti in ordine. Se siete venditori, la porta è la stessa. Se siete due che vogliono una macchina, entrate e vediamo.
+> 누구시오? 감독관이라면 문은 저쪽이고, 제 장비 서류는 전부 정리돼 있다고 미리 말해 두겠소. 영업사원이라면 문은 같고. 기계를 원하는 두 사람이라면 들어오세요, 봅시다.
+LUCA: Né ispettori né venditori. Mi chiamo Luca, lavoro a una ricognizione per i beni culturali lungo il tracciato, e il mio collega guida. Ci ha mandati da lei il caposquadra della cava di Serra Bianca, il signor Rocco: ha detto che qui si vedono tutte le macchine che lavorano sul torrente.
+> 감독관도 영업사원도 아닙니다. 저는 루카이고, 노선을 따라 문화재 답사를 하고 있으며 동료는 운전을 맡았습니다. 세라 비앙카 채석장의 로코 반장님이 보내셨어요. 계곡에서 일하는 기계는 여기서 다 보인다고 하시더군요.
+MIMMO: Rocco parla troppo, ma almeno parla bene. Venite, vi faccio vedere il piazzale. Qui ho dodici anni di macchine: escavatori, pale, rulli, due dumper che mio nonno non avrebbe riconosciuto. Alcuni sono miei, altri sono qui perché qualcuno ha deciso che qui stanno meglio.
+> 로코는 말이 많지만 적어도 말은 잘하지. 오세요, 야적장을 보여드리죠. 여기 12년 된 기계들이 있소. 굴착기, 로더, 롤러, 할아버지라면 알아보지 못했을 덤프트럭 두 대. 일부는 내 것이고, 일부는 누군가 여기가 더 낫다고 결정해서 와 있는 것이오.
+NANDO: Che belle macchine, e che ordine! Io sono un uomo che guarda i piazzali, perché dal piazzale si capisce tutto di un proprietario. Questo giallo con il braccio lungo, per esempio, che sta lì in fondo con la targhetta nuova: è suo, o qui in ospitalità?
+> 멋진 기계들이고 정돈도 잘돼 있네요! 저는 야적장을 보는 사람인데, 야적장을 보면 주인에 대해 다 알 수 있거든요. 예를 들어 저 안쪽에 새 명판을 단 팔 긴 노란 기계는 사장님 건가요, 아니면 맡겨 둔 건가요?
+MIMMO: Bravo, ha l'occhio. Quello è mio, ma è in nolo da un anno e mezzo a una società che lo usa lungo la statale. A freddo, badi bene: io affitto la macchina, e basta, a chi la usa decide chi ci sale sopra. Una volta ci mandavo anche un mio operaio, poi ho smesso, perché le carte erano un incubo.
+> 눈이 좋으시군. 저건 내 건데 일 년 반째 국도에서 쓰는 회사에 임대 나가 있소. «차갑게» 말이오, 명심하시오. 나는 기계만 빌려주고, 누가 올라타는지는 쓰는 쪽이 결정하지. 예전엔 우리 기사도 같이 보냈는데 서류가 악몽이라서 그만뒀소.
+LUCA: Capisco: quindi lei affitta a una società, e quella società lo mette nel cantiere con i suoi operai. Mi dica solo una cosa che serve alla mia relazione: i mezzi che escono da qui per la valle del torrente passano per un'unica società, o per più d'una?
+> 알겠습니다. 사장님은 어떤 회사에 임대하고, 그 회사가 자기 일꾼과 함께 기계를 현장에 둔다는 거죠. 제 보고서에 필요한 것만 하나 여쭙겠습니다. 계곡으로 가는 이곳 장비는 한 회사를 통해 나가나요, 여러 회사를 통해 나가나요?
+MIMMO: Per una. Per quasi tutto. Da quando è arrivato il grosso, sei mesi fa, c'è una società di noli che prende i miei mezzi, e anche quelli di altri due o tre colleghi, e li rimette sul mercato con il suo nome. Si chiama Noleggi Ionio, e i contratti li firmo con loro, non con chi lavora il torrente.
+> 한 회사를 통해서요. 거의 전부. 큰 일감이 들어온 여섯 달 전부터 임대 회사 하나가 내 장비와 동료 두세 명의 장비를 받아 자기 이름으로 다시 시장에 내놓고 있소. 이름은 놀레지 이오니오이고, 계약은 계곡을 작업하는 쪽이 아니라 그들과 하오.
+LUCA: Noleggi Ionio, grazie. Una curiosità professionale: perché un proprietario come lei affitta a una società di mezzo, invece di affittare direttamente a chi lavora? Mi sembra che si perda un pezzo del guadagno.
+> 놀레지 이오니오, 감사합니다. 직업적 호기심인데, 사장님 같은 소유주가 일하는 쪽에 직접 임대하지 않고 중간 회사에 빌려주는 이유가 뭡니까? 수익의 한 조각을 잃는 것 같은데요.
+MIMMO: Perché con la società di mezzo si guadagna meno ma si dorme di più. Mi pagano a sessanta giorni, con bonifico, e se un escavatore si rompe, il problema è loro. Una volta uno come me poteva dire di no e aspettare il cliente giusto; oggi, se dici di no, la macchina sta ferma e il finanziamento no.
+> 중간 회사가 있으면 덜 벌지만 잠은 더 자기 때문이오. 60일 뒤에 계좌이체로 주고, 굴착기가 고장 나면 문제는 그쪽 몫이지. 예전엔 나 같은 사람도 싫다고 하고 맞는 고객을 기다릴 수 있었는데, 지금은 싫다고 하면 기계는 서 있어도 할부금은 서 있지 않소.
+NANDO: Questa frase la scriverei sopra il cancello, signor Scalfo: la macchina sta ferma e il finanziamento no. Ma mi dica, il bonifico lo riceve proprio da Noleggi Ionio, oppure da qualcun altro che paga per loro?
+> 그 문장은 대문 위에 써 붙이고 싶네요, 스칼포 씨. 기계는 서 있어도 할부금은 서 있지 않다는 말. 그런데 이체는 정말 놀레지 이오니오에서 받으세요, 아니면 그들 대신 다른 누가 내나요?
+MIMMO: Dal loro conto, e questo lo posso dire, perché il bonifico è una cosa che si vede. Il resto è un'altra storia, e comincia dove finisce il bonifico. Ma prima mi dica lei, dottore, la sua ricognizione: perché una persona che cerca muri a secco fa tante domande su chi affitta cosa?
+> 그들 계좌에서 오고, 그건 말할 수 있소, 이체는 보이는 것이니까. 나머지는 다른 이야기고, 이체가 끝나는 곳에서 시작되지. 하지만 먼저 말해 보시오, 박사님. 마른 돌담을 찾는 사람이 누가 뭘 빌려주는지는 왜 이렇게 많이 묻소?
+NANDO: Signor Scalfo, e quei due dumper là dietro, quelli con le gomme nuove? Non sembrano fermi da molto: mi pare di vedere ancora il fango fresco sul pianale. Sono di quelli che vanno in giro con operatore, oppure no?
+> 스칼포 씨, 그리고 저 뒤쪽 타이어 새것인 덤프트럭 두 대는요? 오래 선 것 같지 않네요. 적재함에 아직 진흙이 젖어 있는 것 같고요. 운전자와 함께 나가는 것들입니까, 아니면 아닙니까?
+MIMMO: Quei due sono tornati stamattina dal cantiere e stasera ripartono. Vengono sempre a prenderli con un carrellone alle sei e mezza, e sul carrellone c'è sempre un autista diverso. Io firmo la riconsegna, lui firma il ritiro, e ci diamo la mano: i nomi, tra noi, non servono a niente.
+> 저 둘은 오늘 아침 현장에서 돌아왔고 오늘 저녁에 다시 나가요. 늘 6시 반에 트레일러로 가지러 오는데 트레일러 기사는 늘 달라요. 나는 반납에 서명하고 그는 인수에 서명하고 악수하오. 우리 사이에 이름은 아무 소용이 없소.
+LUCA: Anche questa la annoto come osservazione: «autisti diversi per lo stesso mezzo». Signor Scalfo, mi permetta di non portar via troppo del suo tempo: prima di parlare di fatture, c'è una cosa che vorrei dirle, perché sono una persona che preferisce la chiarezza alle sorprese.
+> 이것도 관찰로 적겠습니다. «같은 장비에 다른 운전자». 스칼포 씨, 시간을 너무 뺏지 않도록 송장 이야기 전에 드리고 싶은 말씀이 있습니다. 저는 놀라움보다 분명함을 좋아하는 사람이라서요.
+
+# SCENE 7 — LA PORTA DELL'UFFICIO
+LUCA: Ha ragione, signor Scalfo, la domanda è legittima e le rispondo con onestà. La ricognizione è vera, e mi interessano davvero i muri a secco. Ma lungo un tracciato in cui passano macchine di cento imprese, so che il danno più facile ai beni è quello delle ruote che passano dove non devono, e per capirlo devo sapere chi manda cosa.
+> 맞는 말씀입니다, 스칼포 씨. 질문은 정당하고 정직하게 대답하겠습니다. 답사는 진짜이고 마른 돌담에도 정말 관심이 있습니다. 하지만 백 개 회사의 기계가 지나가는 노선에서는 바퀴가 가서는 안 될 곳으로 지나가는 게 문화재에 가장 쉬운 피해이고, 그걸 알려면 누가 무엇을 보내는지 알아야 합니다.
+MIMMO: Una risposta onesta, e mezza. La mia domanda era un'altra: lei lavora per lo Stato? Perché io gli statali li riconosco dal modo in cui non scrivono nulla mentre ascoltano, e lei, dottore, non ha ancora tirato fuori un quaderno.
+> 정직한 대답이고, 반쪽이군. 내 질문은 다른 거였소. 당신은 국가를 위해 일하오? 나는 공무원을 알아보거든, 듣는 동안 아무것도 적지 않는 방식으로. 그런데 박사님은 아직 수첩을 꺼내지도 않았소.
+LUCA: Lavoro per un'istituzione dello Stato, sì, ma non sono un ispettore, non posso controllare i suoi libretti e non ho il potere di aprire un fascicolo. Questa è la verità intera, e se preferisce che io me ne vada, lo faccio adesso, senza nessuna rabbia, e senza dire a nessuno che sono stato qui.
+> 국가 기관을 위해 일하는 것은 맞지만 감독관이 아니고, 사장님의 서류를 검사할 수도 없고 사건을 열 권한도 없습니다. 이게 전부 사실이고, 제가 떠나길 원하시면 지금 화를 내지 않고 떠나겠습니다. 여기 왔다고 누구에게도 말하지 않고요.
+MIMMO: Non se ne vada. A modo suo lei è stato più onesto di quelli che mi telefonano con numero nascosto. Siedo, e anche voi: questa panca è dura ma ha sentito molte cose. Io ho vissuto mezza vita con una domanda in testa, e nessuno mi ha mai chiesto, in modo semplice, se avevo bisogno di dirla.
+> 가지 마시오. 당신 나름대로는 번호를 숨기고 전화하는 사람들보다 정직했소. 앉으시오, 두 분도 앉아요. 이 의자는 딱딱하지만 많은 말을 들었소. 나는 평생의 절반을 머릿속 질문 하나로 살았는데, 그걸 말할 필요가 있느냐고 단순하게 물어 준 사람이 없었소.
+NANDO: Signor Scalfo, io non sono né un funzionario né un dottore, sono solo uno che guida, e le dico una cosa da uomo che guida: quando uno ha una domanda in testa da tanto tempo, a volte la dice meglio a due sconosciuti che a un amico.
+> 스칼포 씨, 저는 공무원도 박사도 아니고 운전만 하는 사람인데, 운전하는 사람으로서 말씀드릴게요. 질문을 오래 머리에 담고 있으면 친구보다 낯선 두 사람에게 더 잘 말할 때가 있어요.
+MIMMO: Allora vi dico com'è. Noleggi Ionio non l'ho mai visto in faccia. Il contratto l'ho firmato in un bar, con un tizio mandato da un altro tizio, e il proprietario, a quanto dice la visura, si chiama Antonio Zappia. Un cugino, mi hanno detto, di uno che sta nel consiglio di Tirrena.
+> 그럼 사정을 말해 주겠소. 나는 놀레지 이오니오를 직접 본 적이 없소. 계약은 바에서 어떤 사람이 보낸 다른 사람과 했고, 등기 열람상 소유주 이름은 안토니오 참피아라고 하오. 티레나 이사회에 있는 사람의 사촌이라고 들었소.
+LUCA: Quindi la catena, per come me la racconta lei, è questa: Costruzioni Meridionali dà il lavoro a Tirrena Servizi, Tirrena Servizi prende le macchine da Noleggi Ionio, e Noleggi Ionio le prende da lei e da due o tre colleghi. E a Noleggi Ionio sta un cugino.
+> 그러니까 사장님 말씀대로라면 사슬은 이렇군요. 코스트루치오니 메리디오날리가 티레나 세르비치에 일을 주고, 티레나 세르비치는 놀레지 이오니오에서 기계를 가져오고, 놀레지 이오니오는 사장님과 동료 두세 명에게서 빌린다. 그리고 놀레지 이오니오에는 사촌이 있다.
+MIMMO: A quanto dice la visura, sì, e le cose le vedo anche dal piazzale: i miei mezzi arrivano al cantiere, e dopo tre giorni ci sono altri operai sopra, che non so da dove vengono. Io le macchine le affitto a freddo, ma a me dicono che il lavoro, laggiù, lo fanno a caldo.
+> 등기 열람에 따르면 그렇고, 야적장에서도 보이오. 내 장비가 현장에 가면 사흘 뒤에는 어디서 왔는지 모를 다른 일꾼들이 올라타 있소. 나는 장비를 «차갑게» 빌려주는데, 거기서는 «뜨겁게» 일한다고들 하더군.
+LUCA: Una distinzione che non è mia da giudicare, lo dico per chiarezza. Signor Scalfo, parliamo dei soldi, che sono la parte che mi interessa di più. Le dico solo come funziona di solito una catena: ogni livello trattiene una piccola parte e passa il resto, e quando la catena è lunga, il resto è molto piccolo.
+> 그 구분은 제가 판단할 일이 아닙니다, 분명히 해 두려고 말씀드려요. 스칼포 씨, 돈 이야기를 하죠, 제가 가장 관심 있는 부분입니다. 보통 사슬이 어떻게 돌아가는지만 말씀드리면, 각 단계가 작은 몫을 떼고 나머지를 넘기는데 사슬이 길면 나머지는 아주 작아집니다.
+MIMMO: Lo so, lo so bene. Per ogni cento che pagano a Noleggi Ionio, a me ne arriva molto meno, e a chi sta sopra la macchina ne arriva ancora meno. E l'ultimo, quello che porta il casco e suda, non lo vede nemmeno un euro con un nome sopra.
+> 잘 아오. 놀레지 이오니오에 백을 내면 내게 오는 건 훨씬 적고, 기계 위에 올라탄 사람에게 오는 건 더 적소. 그리고 맨 마지막, 안전모를 쓰고 땀 흘리는 사람은 이름이 적힌 한 푼도 못 보오.
+NANDO: Un euro senza nome, signor Scalfo. Intende che l'ultimo anello è pagato in contanti?
+> 이름 없는 한 푼이라니, 스칼포 씨. 마지막 고리는 현금으로 받는다는 뜻인가요?
+MIMMO: Io non ho detto contanti, ho detto che non ho mai visto passare un bonifico per chi sta sopra la mia macchina, e chi lavora a giornata di solito riceve la busta il sabato, dal caposquadra del furgone. Come lo chiamate, voi, quel punto? L'ultimo miglio?
+> 나는 현금이라고 하지 않았소. 내 기계 위에 올라탄 사람에게 가는 이체는 한 번도 못 봤다고 했지. 일당 일꾼은 보통 토요일에 승합차 우두머리에게서 봉투를 받소. 당신들은 그 지점을 뭐라고 부르오? 마지막 구간이오?
+LUCA: In certe discipline si chiama davvero così: l'ultimo miglio, il punto in cui il denaro cambia forma, da bonifico a busta. Lì i registri finiscono, e comincia la parte che solo un'autorità con i poteri giusti può guardare. Per questo non le chiedo nulla di scritto.
+> 어떤 분야에서는 정말 그렇게 부릅니다, 마지막 구간. 돈이 이체에서 봉투로 형태를 바꾸는 지점이죠. 거기서 장부가 끝나고, 적절한 권한을 가진 당국만 볼 수 있는 부분이 시작됩니다. 그래서 저는 문서로 아무것도 요구하지 않겠습니다.
+MIMMO: Eppure io le carte le ho. Vede, nel cassetto di quella scrivania c'è l'ultima fattura che ho emesso a Noleggi Ionio, e se vuole le leggo l'indirizzo, perché il mio ragioniere dice che nessun altro cliente mi ha mai dato un indirizzo così strano.
+> 그래도 나에게는 서류가 있소. 저 책상 서랍에 놀레지 이오니오에 마지막으로 발행한 송장이 있고, 원하시면 주소를 읽어 드리겠소. 우리 회계사 말로는 어떤 고객도 이렇게 이상한 주소를 준 적이 없다는군.
+LUCA: Non la tolga dal cassetto per darla a me, signor Scalfo, perché non potrei accettarla. La può leggere ad alta voce, se vuole: ciò che le sue orecchie e le mie sentono insieme è una conversazione, non un documento sequestrato.
+> 저에게 주려고 서랍에서 꺼내지는 마세요, 스칼포 씨. 받을 수가 없어서요. 원하시면 소리 내어 읽으셔도 됩니다. 사장님 귀와 제 귀가 함께 듣는 것은 대화이지 압수한 문서가 아니니까요.
+MIMMO: Allora ascolti. «Noleggi Ionio S.r.l., presso casella postale tremilatrecentodiciotto, sei-nove-zero-zero Lugano, Svizzera». L'ho letta cento volte. Le fatture mi dicono di spedirle lì, e il bonifico, poi, arriva dall'Italia, da un conto di una banca di Crotone.
+> 그럼 들으시오. «놀레지 이오니오 S.r.l., 사서함 3318, 6900 루가노, 스위스». 백 번은 읽었소. 송장은 거기로 보내라고 하고, 이체는 이탈리아에서, 크로토네 은행의 계좌에서 들어오오.
+NANDO: Signor Scalfo, mi scusi, io non capisco niente di fatture, ma capisco di numeri di telefono. A un indirizzo svizzero è mai capitato che rispondesse un telefono, o è sempre stato muto come una chiesa di lunedì?
+> 스칼포 씨, 실례하지만 저는 송장은 하나도 모르지만 전화번호는 압니다. 스위스 주소에서 전화를 받은 적이 있나요, 아니면 월요일의 성당처럼 늘 조용했나요?
+MIMMO: Una volta ho chiamato il numero in fondo alla fattura, perché un pagamento tardava, e ha risposto una voce registrata in tre lingue che mi diceva di scrivere. Ho scritto, e la risposta è arrivata in una settimana, da un indirizzo email nuovo, senza nome, solo «amministrazione».
+> 한번은 대금이 늦어서 송장 아래의 번호로 전화했더니 세 개 언어의 녹음 음성이 편지를 쓰라고 하더군. 편지를 썼고, 일주일 뒤 이름 없이 «경리»라고만 적힌 새 이메일 주소로 답이 왔소.
+MARIA: Scusate l'interruzione, ma questo lo segno subito: amministrazione, senza nome, indirizzo email nuovo a ogni risposta. È un altro tratto del pattern, e lo colloco in colonna gialla. Signor Scalfo, grazie, e le assicuro che stiamo ascoltando con attenzione, anche se io sono a Roma.
+> 끼어들어서 죄송하지만 이건 바로 적어 둘게요. 경리, 이름 없음, 답장마다 새 이메일 주소. 패턴의 또 다른 특징이고 노랑 칸에 넣습니다. 스칼포 씨, 감사합니다. 저는 로마에 있지만 주의 깊게 듣고 있다는 점은 확실히 말씀드려요.
+MIMMO: Roma, eh? Allora dite a Roma che gli uomini come me non vogliono medaglie, vogliono due cose: essere pagati e non finire sul giornale. Se si può fare l'una senza l'altra, io sono contento. Se invece bisogna scegliere, io scelgo di essere pagato, e non mi vergogno.
+> 로마에 계신다고? 그럼 로마에 전해 주시오. 나 같은 사람은 훈장을 원하지 않소, 두 가지를 원하지. 대금을 받는 것, 신문에 나오지 않는 것. 둘 중 하나만 되면 좋고, 고르라면 대금을 받는 쪽을 고르고 부끄럽지 않소.
+LUCA: Una casella postale a Lugano, per una società calabrese che affitta escavatori. Signor Scalfo, le faccio una sola domanda su questo, e può rifiutare: ha mai visto qualcuno di Noleggi Ionio venire a ritirare qualcosa nel suo ufficio, in nome di quell'indirizzo?
+> 칼라브리아 회사가 굴착기를 빌려주는데 사서함은 루가노라니. 스칼포 씨, 이것에 대해 질문 하나만 하겠습니다. 거절하셔도 됩니다. 그 주소로 놀레지 이오니오 사람이 사무실에 와서 뭔가 가져간 걸 본 적 있습니까?
+MIMMO: Mai. Mi pare di aver visto una volta un uomo in giacca, nel bar della stazione, che guardava questo piazzale come si guarda un campo prima di comprarlo. Ma non era lui, non so chi fosse, e non voglio inventare per farle piacere. Meglio un dubbio onesto che una certezza falsa.
+> 한 번도. 한번은 역 앞 바에서 재킷 입은 남자가 땅을 사기 전에 밭을 보듯 이 야적장을 바라보는 걸 본 것 같소. 하지만 그 사람이 그가 아니었고, 누군지도 모르고, 당신 기분 좋으라고 지어내고 싶지도 않소. 거짓 확신보다 정직한 의심이 낫지.
+LUCA: Ed è per questo che le credo. Ora le dico io una cosa, senza promesse: se un giorno qualcuno la convocherà in un ufficio a fare domande, non c'è nulla di sbagliato nel dire ciò che mi ha detto oggi. E se vuole parlare con chi ha il potere di ascoltare in forma ufficiale, io le dico a chi rivolgersi.
+> 그래서 믿습니다. 이제 약속은 없이 제가 하나 말씀드리죠. 언젠가 누가 사장님을 사무실로 불러 질문하더라도 오늘 저에게 하신 말씀을 그대로 하시는 것은 전혀 잘못이 아닙니다. 그리고 공식적으로 들어 줄 권한이 있는 곳에 말씀하고 싶으시면, 누구를 찾아가야 하는지 알려 드리겠습니다.
+MIMMO: Me lo dica un'altra volta. Oggi ho parlato abbastanza, e il caffè che vi ho offerto comincia a raffreddarsi, il che per un uomo che affitta a freddo è quasi poetico. Tornate quando volete, dottore, e portate l'autista: a lui quel giallo con il braccio lungo piace davvero.
+> 다음에 말해 주시오. 오늘은 충분히 말했고, 내가 낸 커피가 식기 시작하는데, «차갑게» 빌려주는 사람에게는 거의 시적이지. 언제든 오시오, 박사님, 운전사도 데려오시고. 그 팔 긴 노란 기계가 정말 마음에 든 모양이니.
+
+# SCENE 8 — IN MACCHINA, A VALLE
+NANDO: Posso parlare adesso? Perché per due ore ho tenuto la bocca chiusa, e io, a bocca chiusa troppo a lungo, mi viene il singhiozzo. Mi sono sembrati una bella coppia di pensieri: «Il finanziamento non si ferma» e «un euro senza nome». Dimmi che li hai scritti.
+> 이제 말해도 돼? 두 시간 동안 입을 닫고 있었는데 나는 입을 오래 닫으면 딸꾹질이 나. 두 문장이 멋진 한 쌍이었어. «할부금은 서지 않는다», «이름 없는 한 푼». 적어 뒀다고 말해 줘.
+LUCA: Li ho scritti, in forma neutra, come vuole Graziani: «Il titolare dichiara che i pagamenti a lui avvengono per bonifico; non gli risulta bonifico per gli operatori; a suo dire, i lavoratori giornalieri ricevono una busta il sabato». Tre frasi, una fonte, nessuna accusa. Adesso chiamo Roma.
+> 썼어, 그라치아니가 원하는 중립적인 형태로. «소유주는 자신에게 이체로 지급된다고 진술. 운전자에게 가는 이체는 알지 못함. 본인 말에 따르면 일당 일꾼은 토요일에 봉투를 받음.» 세 문장, 출처 하나, 비난은 없음. 이제 로마에 전화할게.
+MARIA: Siamo qui, in vivavoce, con Dario che ha già il quaderno aperto e un panino mezzo mangiato. Racconta pure, ma comincia dalla conclusione, perché noi qui abbiamo passato la mattina a disegnare e non vogliamo che l'arrosto ci distragga dal fumo.
+> 여기 스피커폰으로 연결돼 있어, 다리오는 수첩을 펴고 샌드위치를 반쯤 먹고 있어. 얘기해 줘, 결론부터. 우리는 아침 내내 그림만 그렸고 구이 때문에 연기를 놓치고 싶지 않아.
+LUCA: La conclusione è che la catena dichiarata è più corta di quella reale, e in mezzo ci sono due anelli che nessuna delle tre offerte descrive: un gruppo di lavoratori giornalieri con un caposquadra chiamato Saverio, e un'intera flotta di macchine che porta il nome di Noleggi Ionio, che a sua volta le prende in affitto da almeno tre piccoli proprietari.
+> 결론은 신고된 사슬이 실제 사슬보다 짧다는 겁니다. 중간에 세 입찰서가 어디에도 설명하지 않는 고리가 둘 있어요. 사베리오라는 우두머리가 이끄는 일당 일꾼 무리와, 놀레지 이오니오의 이름을 단 기계 무리인데, 그 회사는 또 적어도 세 명의 소규모 소유주에게서 임대합니다.
+DARIO: E sopra tutto c'è il parente: Antonio Zappia, cugino di un consigliere di Tirrena. Io guardo il quadro e mi viene in mente un piatto: tre cucchiai di sugo che sembrano diversi, ma stanno nella stessa pentola. Non so ancora quale sia la pentola, ma i cucchiai sono cugini.
+> 그리고 맨 위에 친척이 있죠. 티레나 이사의 사촌 안토니오 참피아. 그림을 보면 요리 하나가 떠올라요. 서로 다르게 보이는 소스 세 숟갈이 같은 냄비에 담겨 있는 거죠. 냄비가 뭔지는 모르지만 숟가락들은 사촌이에요.
+MARIA: Sono contenta della parola «cugino», ma la scrivo in giallo, non in rosso: dato di osservazione, fonte singola, da verificare nella visura della Camera di commercio e nel registro delle società. Una parentela non è un reato, ed è assai comune nei piccoli mondi di provincia. Però una parentela con un indirizzo svizzero è un'altra cosa.
+> «사촌»이라는 말은 반갑지만 빨강이 아니라 노랑으로 적을게. 관찰 자료, 단일 출처, 상공회의소 등기와 법인 등록부로 확인 필요. 친척 관계는 범죄가 아니고 작은 지방 사회에서는 아주 흔하지. 하지만 스위스 주소가 딸린 친척 관계는 다른 얘기야.
+DARIO: Ho già iniziato: Noleggi Ionio S.r.l., costituita un anno e mezzo fa, capitale minimo, sede legale in un paese della costa, sede operativa nessuna, e nelle poche fatture visibili nei bilanci degli altri, le dichiarazioni sono sempre a fine mese, sempre per importi tondi, sempre «per noli vari», senza ore, senza targhe.
+> 이미 시작했어요. 놀레지 이오니오 S.r.l., 1년 반 전에 설립, 최소 자본금, 법인 주소는 해안의 한 마을, 실제 사무소는 없고, 다른 회사 재무제표에서 보이는 몇 안 되는 송장은 항상 월말이고, 항상 딱 떨어지는 금액이고, 항상 «각종 임대»라고만 되어 있어요. 시간도 번호판도 없이요.
+MARIA: È il segno del pattern: la fattura vera ha ore, ha targhe, ha nomi di macchine, e il suo importo è strano, come un conto di ristorante. Quella tonda e senza dettagli somiglia piuttosto a un foglio che serve a spostare un totale, non a descrivere un lavoro. Però non lo dico come conclusione, lo dico come criterio.
+> 그게 패턴의 신호야. 진짜 송장은 시간, 번호판, 기계 이름이 있고 금액이 어색하지, 식당 계산서처럼. 딱 떨어지고 세부가 없는 건 일을 설명하기보다 합계를 옮기는 데 쓰는 종이에 가까워. 하지만 결론이 아니라 기준으로만 말하는 거야.
+NANDO: Posso aggiungere io, che sono quello senza laurea? Il caposquadra Saverio, quello del furgone bianco, e il bar di Carmine: tutti e tre li ho visti nello stesso arco di cinque ore, in un raggio di venti chilometri. È più comodo di una mappa, perché la mappa non beve il caffè.
+> 대학 안 나온 사람이 덧붙여도 될까? 흰 승합차의 우두머리 사베리오, 카르미네의 바. 이 셋을 5시간 안에 20킬로미터 반경에서 다 봤어. 지도보다 편해, 지도는 커피를 안 마시니까.
+LUCA: Lo sappiamo, Nando, e ti ringrazio per il pranzo e per la moka. Ora, Maria, fissiamo due cose: prima, un elenco di domande che passerò all'avvocato Graziani per una possibile richiesta formale a chi ha i poteri; seconda, nessun tentativo di avvicinare Zappia o Tirrena, né da me né dal gruppo.
+> 알아, 난도, 점심과 모카포트에 고마워. 이제 마리아, 두 가지를 정하자. 첫째, 권한 있는 곳에 공식 요청을 할 수 있도록 그라치아니 변호사에게 넘길 질문 목록. 둘째, 참피아와 티레나에는 나도 팀도 접근하지 않는다.
+NANDO: Posso dire una cosa di cuore, prima di rimetterci in strada? A me, oggi, ha colpito che nessuno ci ha detto una bugia grossa. Ci hanno detto mezze verità, e le mezze verità sono come i mezzi pomodori: se le metti insieme in padella, fanno un sugo intero.
+> 다시 길을 나서기 전에 진심으로 한마디 해도 될까? 오늘 나는 아무도 큰 거짓말을 하지 않았다는 데 놀랐어. 반쪽짜리 진실만 말했는데, 반쪽 토마토도 팬에 함께 넣으면 소스 한 접시가 되지.
+LUCA: Bella immagine, Nando, ma il sugo, come dice Graziani, lo cuoce il magistrato. Noi mettiamo in fila i pomodori. E adesso il mio compito è scrivere una nota di tre pagine, chiara, senza giudizi, che Maria poi correggerà con la sua matita rossa.
+> 멋진 비유야, 난도. 하지만 그라치아니 말대로 소스를 끓이는 건 검사야. 우리는 토마토를 줄 세울 뿐이지. 이제 내 임무는 판단 없이 분명하게 세 쪽짜리 메모를 쓰는 거고, 마리아가 빨간 연필로 고칠 거야.
+MARIA: Con piacere, e con una raccomandazione di forma: scrivi i fatti in presente, le fonti in passato, e le ipotesi con il condizionale. «Il titolare ha dichiarato», «risulta dalla visura», «potrebbe trattarsi». Sono tre modi di una stessa frase, e il lettore deve capire subito in quale dei tre stia leggendo.
+> 기꺼이, 형식에 대한 권고와 함께. 사실은 현재형으로, 출처는 과거형으로, 가설은 조건법으로 써. «소유주는 진술했다», «등기 열람상 확인된다», «~일 수 있다». 같은 문장을 쓰는 세 가지 방식이니 독자가 지금 그중 무엇을 읽는지 바로 알아야 해.
+DARIO: E io ci aggiungo un contorno: un grafico a barre dei mesi di fatturazione, con le fatture di Noleggi Ionio tutte negli ultimi giorni del mese. Quando un'attività ha sempre il fine mese come scadenza, a me sembra che l'orologio non sia quello di un cantiere, ma quello di un ufficio contabile.
+> 그리고 저는 곁들이로 월별 송장 막대그래프를 더할게요. 놀레지 이오니오 송장은 전부 월말 며칠에 몰려 있죠. 늘 월말이 기한인 활동이라면 시계가 공사장 시계가 아니라 회계 사무실 시계 같아요.
+
+# SCENE 9 — TELEFONATA A CASA [일상]
+TERESA: Luca, finalmente! Hai la voce stanca, e quando hai la voce stanca io mi preoccupo che tu non abbia mangiato, e se hai mangiato, che tu abbia mangiato male. Dimmi: oggi hai pranzato, o hai solo bevuto caffè in piedi?
+> 루카, 드디어! 목소리가 지쳤구나, 목소리가 지쳤을 때는 내가 네가 밥을 안 먹었을까, 먹었어도 잘못 먹었을까 걱정이 돼. 말해 봐, 오늘 점심은 먹었니, 아니면 서서 커피만 마셨니?
+LUCA: Ho pranzato benissimo, mamma, in un agriturismo sotto un fico, con delle fileja fatte a mano e un sugo di capra che, ti giuro, avrebbe fatto piangere zia Carolina. Ti ho anche preso della soppressata, ma papà non deve saperlo, altrimenti dice che lo tento.
+> 아주 잘 먹었어요, 엄마. 무화과나무 아래 농가 식당에서 손으로 민 필레야와 염소 소스를 먹었는데, 맹세코 카롤리나 이모도 울었을 거예요. 소프레사타도 사 왔는데 아빠는 몰라야 해요, 안 그러면 제가 유혹한다고 하실 테니까요.
+ALDO: Ho sentito la parola «soppressata»! Teresa, passami il telefono, passamelo, o io salto dalla sedia come Amleto. Luca, figlio mio, la tentazione è l'unico argomento che il teatro ha trattato meglio della morte: portala pure, la tua soppressata, ma la affetteremo con solennità e a fette sottili.
+> «소프레사타»라는 말을 들었어! 테레사, 전화기 줘, 줘요, 안 그러면 내가 햄릿처럼 의자에서 뛰어오를 거야. 루카, 내 아들아, 유혹은 극장이 죽음보다 더 잘 다룬 유일한 주제다. 가져오너라, 네 소프레사타를. 대신 엄숙하게, 얇게 썰어 먹자.
+TERESA: Aldo, non ti ho ancora dato il telefono, e il medico ti ha detto salumi una volta al mese, non due volte a settimana. Luca, dimmi piuttosto dove dormi, perché mi hai detto che sei in un posto con un nome complicato e io voglio sapere se il letto è pulito.
+> 알도, 아직 전화기 안 줬어요. 그리고 의사 선생님이 햄은 한 달에 한 번이라고 했지 주 두 번이라고 안 했어요. 루카, 그보다 어디서 자는지 말해 봐. 이름이 복잡한 곳이라고 했으니 침대가 깨끗한지 알고 싶구나.
+LUCA: È una pensione sulla costa, mamma, con le lenzuola che sanno di sole e una padrona che ci ha messo un'acqua e due mele sul comodino. Dormirò bene. Domani ho ancora una giornata di strada, e poi ci vediamo lunedì, perché martedì mattina devo essere a Roma.
+> 해안가의 작은 숙소예요, 엄마. 시트에서 햇볕 냄새가 나고 주인 아주머니가 협탁에 물 한 병과 사과 두 개를 놓아 주셨어요. 잘 잘 거예요. 내일도 하루 종일 길 위에 있고, 월요일에 봐요, 화요일 아침에는 로마에 있어야 하거든요.
+ALDO: Martedì: dunque lunedì, e quindi domenica, la domenica che precede... Teresa, ti dico che questo figlio ha il senso della scena, sa sempre dove è il suo ingresso. Un padre un po' si commuove, a sapere che il figlio conosce il suo ingresso.
+> 화요일이라, 그러니 월요일, 그러니 일요일, 그 앞의 일요일... 테레사, 이 아들은 장면 감각이 있어요, 자기 등장이 어디인지 늘 알아요. 아버지는 아들이 자기 등장 타이밍을 안다는 걸 알면 조금 감동하지.
+TERESA: Smettila di commuoverti e fai posto in tavola per domenica. Luca, la domenica a pranzo viene anche Marta con il pane, e io faccio la parmigiana, e tu mi devi dire se la preferisci con la mozzarella o con la scamorza, perché io decido io, ma mi piace sentirmelo chiedere.
+> 감동하지 말고 일요일 식탁에 자리나 만들어 둬요. 루카, 일요일 점심에는 마르타가 빵을 가지고 오고 나는 파르미자나를 할 거야. 모차렐라가 좋은지 스카모르차가 좋은지 말해 줘. 내가 정하지만 묻는 말은 듣고 싶거든.
+TERESA: Prima di salutarci, Luca: Camilla mi ha mandato un messaggio per dirmi che domenica porta lei il dolce. Io le ho risposto che il dolce lo faccio io, e lei mi ha risposto con una faccina. Una faccina non è una risposta, e io da una nuora voglio una risposta.
+> 끊기 전에, 루카. 카밀라가 일요일에 자기가 디저트를 가져오겠다고 문자를 보냈어. 내가 디저트는 내가 한다고 답했더니 웃는 얼굴 이모티콘으로 답하더구나. 이모티콘은 답이 아니고, 나는 며느리에게 답을 듣고 싶단다.
+LUCA: Mamma, Camilla ti sta rispondendo nel solo modo in cui si risponde a una suocera che ha già deciso. Porterà il dolce, tu farai il dolce, e domenica ce ne saranno due: nessuno si lamenterà, e mio padre li chiamerà «il primo atto» e «il secondo atto».
+> 엄마, 카밀라는 이미 결정한 시어머니에게 대답할 수 있는 유일한 방식으로 대답하는 거예요. 디저트는 카밀라가 가져오고 엄마도 만드니 일요일에는 두 개가 있을 거고, 아무도 불평하지 않고, 아빠는 «1막»과 «2막»이라 부르실 거예요.
+LUCA: Scamorza affumicata, mamma, senza dubbi, come l'hai fatta la prima volta che l'ho portata a Camilla. E adesso devo salutarvi, perché mi chiamano per una cosa di lavoro. Vi voglio bene, e mangiate anche per me.
+> 훈제 스카모르차요, 엄마, 의심 없이요. 카밀라를 처음 데려갔을 때 해 주신 그대로요. 이제 끊어야 해요, 일 때문에 부르는 전화가 와서요. 사랑해요, 저 대신 많이 드세요.
+ALDO: «Chi parte con un sorriso torna con una storia»: lo dice un copione che ho suggerito trent'anni fa e che nessuno ricorda. Buonanotte, Luca. Metti il telefono sul comodino, accanto alle mele, e sogna una parte con poche battute e un bel finale.
+> «웃으며 떠난 사람은 이야기를 가지고 돌아온다.» 30년 전에 내가 프롬프트를 넣었지만 아무도 기억 못 하는 대본의 대사다. 잘 자라, 루카. 전화기는 사과 옆 협탁에 놓고, 대사는 적고 결말이 좋은 역할을 꿈꾸려무나.
+
+# SCENE 10 — LA CASELLA, A TARDA SERA
+MARIA: Luca, scusa l'ora, ma volevo che tu avessi la fotografia completa prima di domani. Ho appena finito di incrociare tre cose: l'indirizzo letto da Scalfo, il dominio della società nei documenti camerali, e le fatture visibili nei bilanci di due piccoli fornitori. Le fatture di Noleggi Ionio, tutte, hanno lo stesso recapito: casella postale 3318, Lugano.
+> 루카, 늦은 시간에 미안해. 하지만 내일 전에 전체 그림을 네가 갖길 바랐어. 방금 세 가지를 교차 확인했어. 스칼포가 읽어 준 주소, 상공회의소 서류의 회사 정보, 그리고 두 소규모 공급업체 재무제표에서 보이는 송장들. 놀레지 이오니오의 송장은 전부 같은 수신처야. 루가노 사서함 3318.
+DARIO: E io ho una curiosità che non riesco a mangiare: una casella postale non ha un proprietario visibile, ha un abbonato. In Svizzera, a chiedere chi sia l'abbonato di una casella, nessun cittadino ha il diritto di saperlo. È come un cassetto con la targa di un altro.
+> 그리고 저는 삼킬 수 없는 호기심이 하나 있어요. 사서함에는 보이는 소유주가 없고 가입자가 있죠. 스위스에서 사서함의 가입자가 누구인지는 어떤 시민도 알 권리가 없어요. 남의 이름표가 붙은 서랍 같은 거죠.
+LUCA: Quindi la lettera con la fattura parte da un ufficio calabrese, attraversa le Alpi, e finisce in un cassetto a Lugano, mentre il pagamento torna da una banca di Crotone. Il denaro e la carta non fanno la stessa strada, e questo è il segno più chiaro di una catena costruita per separare.
+> 그러니까 송장이 든 편지는 칼라브리아의 사무실에서 출발해 알프스를 넘어 루가노의 서랍에 닿고, 대금은 크로토네의 은행에서 돌아오는 거네. 돈과 종이가 같은 길을 가지 않아, 그건 사슬이 분리를 위해 만들어졌다는 가장 분명한 신호야.
+MARIA: Il punto, però, è come lo diciamo. Noi non abbiamo il potere di sapere chi c'è dietro quella casella, e non lo avremo: con la Svizzera servono rogatorie, tempi lunghi e una richiesta ben motivata. Per ora possiamo dire solo che il recapito è svizzero, che sta in tutte le fatture visibili, e che nessuno dei fornitori l'ha mai vista aprire da qualcuno.
+> 문제는 어떻게 말하느냐야. 우리에게는 그 사서함 뒤에 누가 있는지 알 권한이 없고 앞으로도 없을 거야. 스위스에는 사법공조 요청, 긴 시간, 근거 있는 요청이 필요해. 지금은 수신처가 스위스이고, 보이는 모든 송장에 있으며, 어느 공급업체도 누가 그것을 여는 걸 본 적이 없다는 것만 말할 수 있어.
+LUCA: Ed è proprio questo il bello e il brutto della fine di una catena: l'ultimo anello, che in Calabria è una busta del sabato, e in Svizzera è un cassetto chiuso. Sono due porte in cui nessuno di noi può entrare, e però una sola persona ha la chiave di tutte e due.
+> 사슬의 끝이 가진 장점이자 단점이 바로 그거야. 마지막 고리가 칼라브리아에서는 토요일의 봉투이고, 스위스에서는 닫힌 서랍이지. 우리 중 누구도 들어갈 수 없는 두 개의 문인데, 두 문의 열쇠를 가진 사람은 단 한 명이야.
+DARIO: Qui mi viene un brivido che non è per la fame. Se la stessa casella compare anche in un'altra scatola grigia della mappa, per un'altra società di un altro RTI, allora il cassetto di Lugano non è più l'indirizzo di un cugino: è un punto di raccolta.
+> 여기서 배고픔 때문이 아닌 소름이 돋아요. 같은 사서함이 지도의 다른 회색 상자, 다른 RTI의 다른 회사에도 나온다면, 루가노의 서랍은 사촌의 주소가 아니라 집결 지점이에요.
+MARIA: Per questo domani mattina, prima di tutto, rileggo le offerte dei tre RTI cercando soltanto quel numero, e poi ogni altro recapito svizzero. Se lo trovo una seconda volta, avvertiamo Graziani e il dottor Carrera con una nota di tre righe, senza aggettivi, e senza il nome di nessuno.
+> 그래서 내일 아침 가장 먼저, 세 RTI의 입찰서에서 그 번호만 찾아 다시 읽고, 그다음 다른 스위스 수신처도 모두 찾아볼게. 두 번째로 나오면 형용사 없이, 이름 없이 세 줄짜리 메모로 그라치아니와 카레라 박사에게 알릴 거야.
+DARIO: Un'ultima nota di colore dal fronte delle carte: nelle visure, accanto a Noleggi Ionio, l'amministratore unico è una persona di ottantadue anni, che risulta tale da quando la società è stata fondata. Non dico niente, ma a ottantadue anni uno di solito guida l'escavatore dei nipoti, non una flotta.
+> 서류 전선에서 마지막 소소한 사항이에요. 등기에서 놀레지 이오니오 옆의 단독 이사는 82세인 사람이고 회사 설립 때부터 그렇게 되어 있어요. 아무 말도 안 하겠지만 82세에는 보통 손주의 굴착기를 몰지 선단을 몰지는 않죠.
+MARIA: È un'osservazione che non scrivo ancora, perché non voglio costruire una storia sulla data di nascita di una persona che non conosciamo. Però la tengo in una cartella con un nome neutro, «da riprendere», così domani, con la testa fresca, decido se merita una riga.
+> 아직 쓰지 않을 관찰이야. 우리가 모르는 사람의 생년월일 위에 이야기를 짓고 싶지 않으니까. 하지만 «다시 볼 것»이라는 중립적인 이름의 폴더에 넣어 둘게. 내일 맑은 머리로 한 줄 쓸 가치가 있는지 결정할 거야.
+LUCA: Perfetto. Segna come ultimo punto della giornata, in colonna gialla: «Casella postale 3318, Lugano, indicata da un fornitore come recapito delle fatture di Noleggi Ionio; fonte singola; da verificare». E scrivi accanto, in matita, una sola parola: «martedì». Sarà la parola che ci tiene svegli fino alla busta.
+> 좋아. 오늘 마지막 항목을 노랑 칸에 적어 줘. «루가노 사서함 3318, 한 공급업체가 놀레지 이오니오 송장의 수신처로 지목; 단일 출처; 확인 필요». 그 옆에 연필로 한 단어만 적어. «화요일». 봉투까지 우리를 깨어 있게 할 단어야.
+LUCA: Giusto così. Buonanotte a tutti, e Nando, il portone della pensione chiude alle dieci e mezza, ricordatelo: se ci siamo svegliati presto per la cava, domani ci svegliamo presto anche per la strada del ritorno, che non ha niente di romantico, ma è l'unica che ci porta a casa.
+> 그게 맞아. 모두 잘 자요. 그리고 난도, 숙소 대문은 10시 반에 닫으니 기억해. 채석장 때문에 일찍 일어났으니 내일은 돌아가는 길 때문에도 일찍 일어나야 해. 낭만적이진 않지만 우리를 집으로 데려다주는 유일한 길이야.
+
+# EXPRESSIONS
+la catena del dichiarato e la catena del cancello | 신고된 사슬과 정문의 사슬 | 서류의 하도급 vs 현장의 실제 인력·장비
+nolo a freddo / nolo a caldo | 운전자 없는 임대 / 운전자·연료 포함 임대 | 후자는 흔히 하도급으로 취급됨
+Se un'impresa lo chiama «fornitura» per evitare le regole | 회사가 규칙을 피하려고 «납품»이라 부른다면 | 법적 판단은 판사의 몫
+da verificare | 확인 필요 | 관찰을 결론으로 만들지 않는 말
+a quanto dice la visura | 등기 열람에 따르면 | 출처를 밝히는 표현
+non mi risulta | 제가 알기로는 아닙니다 | 확신 없이 부정할 때
+a monte / a valle | 상류 / 하류 | 사슬에서 위쪽과 아래쪽
+per conto di | ~를 대신하여, ~의 의뢰로 | 위임·하도급 관계
+la bolla di pesata | 계량표 | 채석장·자재 반출 기록
+il conto dedicato | 전용 계좌 | 공공 공사 지급 추적용
+tracciabile | 추적 가능한 | bonifico tracciabile
+a pagamento a sessanta giorni | 60일 후 지급 | 임대료 지급 조건
+la macchina sta ferma e il finanziamento no | 기계는 서 있어도 할부금은 서 있지 않다 | 소규모 소유주의 처지
+l'ultimo miglio | 마지막 구간 | 이체가 끝나고 현금 봉투가 시작되는 지점
+fatture tonde e senza dettagli | 딱 떨어지는 금액에 내역 없는 송장 | 송장 패턴의 경고 신호
+la casella postale | 사서함 | 수신처만 있고 보이는 소유주는 없음
+la rogatoria | 사법공조 요청 | 외국 자료를 얻는 공식 경로
+Meglio un dubbio onesto che una certezza falsa | 거짓 확신보다 정직한 의심이 낫다 | 증인 진술의 신뢰
+Il dubbio vince sul sopralluogo | 의심이 답사를 이긴다 | 안전 원칙
+chi lavora a giornata | 일당으로 일하는 사람 | 현금 지급이 자주 나타나는 층
