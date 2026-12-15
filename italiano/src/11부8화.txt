@@ -1,0 +1,361 @@
+# META
+part: 11
+ep: 8
+title_it: Le dodici firme
+title_ko: 열두 개의 서명
+subtitle: 8월 9일 월요일 로마 — 변호사가 가져온 봉인 봉투, 증거 보관 사슬 속의 개봉, «손·기록·맥락» 세 가지 검증 열쇠, 구내식당의 점심, 테스타의 필적 감식, 에바의 날짜 대조, 다리오의 통계, 열두 번째 이름의 이상 징후, 오염된 자료를 격리하는 규칙, 토디와의 저녁 전화, 그리고 밤에 도착한 1998년의 진정서
+level: A2 일상 + B1 서사 + B2 전문(명단 검증·필적과 기록의 교차 대조·오염 자료 탐지·무고한 사람의 보호)
+setting: 8월 9일(월) 09:00 로마 검찰청 카레라의 방 → 11:30 팔라초 지하 감식실 → 13:00 직원 식당 → 14:30 테스타의 실험대 → 16:00 에바의 자료실 → 17:30 다리오의 화이트보드 → 19:00 몬테포르테 집무실 → 21:00 루카의 집, 토디와 전화 → 22:10 카레라의 전화
+technique: 명단 검증과 오염 자료 탐지 — ① 개봉은 증거 보관 사슬 안에서, 사진부터 ② 세 개의 열쇠: 손(필적·필압·속도), 기록(날짜·직위·공문서), 맥락(누가 그 일을 할 수 있었나) ③ 아무도 두 번 똑같이 서명하지 않는다: 겹쳐 놓아도 완벽히 일치하면 베낀 것 ④ 통계는 증명이 아니라 «이상한 칸»을 가리킨다 ⑤ 하나의 가짜가 나머지를 가짜로 만들지 않는다: 오염된 항목은 격리하고 나머지는 각자의 증거로 선다 ⑥ 가짜가 지목한 무고한 사람은 공개 전에 먼저 보호한다 ⑦ 왜 하필 그 사람인가를 묻는다
+note: 8월 9일 월요일, 산비탈레의 변호사가 «열두 이름과 서명»이 든 봉투를 검찰청에 자진 제출하고, 팀은 필적·공문서 기록·통계·맥락의 네 갈래로 이름을 하나씩 검증합니다. 열한 명은 서로 다른 증거로 버티지만 한 사람의 서명은 너무 완벽해서 오히려 가짜로 드러나며, 팀은 오염된 자료를 격리하고 무고한 사람을 지키는 법을 실제 대화로 연습합니다. 모든 인물·기관·사건은 허구이며 실제 인물·단체와 무관하고, 폭력은 대화와 심리로만 다룹니다. 표현 초점: 검증 표현(reggere alla verifica, riscontro, fare quadrare i conti), 필적 표현(la pressione, il tratto, una firma calcata), 일상 표현(un primo bis, ne prendo ancora un po', mi passi il pane).
+next: 11부 9화(8월 12일 목요일): 가짜 이름은 우연이 아니었습니다. 루카는 열두 번째 서명의 주인을 조용히, 그리고 합법적인 방식으로 지켜야 하고, 그 사람을 지키는 일이 대통령이 정말로 두려워하는 것이 무엇인지 알려 줍니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번 시즌 본명으로 일함, 오늘은 목록을 의심하는 사람
+CARRERA | 카레라 검사 — 이번 사건의 검사, 신중하고 말이 적음
+GRAZIANI | 그라치아니 변호사 — AISE 법률 자문, 증거 보관 사슬과 제3자 보호를 챙김
+CASSOLA | 카솔라 변호사 — 산비탈레 박사의 개인 변호사, 이번 화에만 등장, 정중하고 조심스러움
+FOSSATI | 마르타 포사티 대위 — 내부 보안 담당, 오염 자료 격리 절차를 세움
+TESTA | 자코모 테스타 — 문서 감식 담당, 필적과 잉크를 읽는 사람
+EVA | 에바 란차 — 데이터·기록 분석, 날짜와 공문서를 교차 대조
+DARIO | 다리오 피오레 — 분석관, 음식 비유 중독, 통계 담당
+PINA | 피나 — 팔라초 직원 식당의 요리사, 이번 화에만 등장
+MONTEFORTE | 클렐리아 몬테포르테 박사 — AISE 국장, 루카와 서로 tu
+TERESA | 테레사 베네데티 — 루카의 어머니, 토디, 매일 «P» 문자
+ALDO | 알도 베네데티 — 루카의 아버지, 배우 출신 프롬프터
+
+# SCENE 1 — LA BUSTA DELL'AVVOCATO
+CARRERA: Buongiorno. L'avvocato Cassola è venuto stamattina alle otto e quaranta alla porta della Procura con una busta sigillata, e ha chiesto, con una cortesia che quasi mi ha messo in imbarazzo, che fosse protocollata alla presenza di un testimone. Prima di aprirla voglio che sia chiaro che nessuno di noi gliel'ha chiesta.
+> 좋은 아침입니다. 카솔라 변호사가 오늘 아침 8시 40분에 봉인된 봉투를 들고 검찰청 문 앞에 와서, 곤란할 만큼 정중하게 증인 앞에서 접수해 달라고 요청했습니다. 열기 전에 분명히 해 두겠습니다. 우리 중 누구도 그걸 요청하지 않았습니다.
+CASSOLA: Sono qui per un incarico preciso e breve, dottor Carrera. Il mio assistito, il dottor Sanvitale, mi ha chiesto di consegnare questa busta «come atto spontaneo», senza condizioni e senza nessuna richiesta in cambio. Mi ha detto anche di dirle che sa di non poter ottenere ricevute di gratitudine da questo ufficio, e che non le cerca.
+> 저는 정확하고 짧은 위임을 받아 왔습니다, 카레라 검사님. 제 의뢰인인 산비탈레 박사가 이 봉투를 «자발적 행위»로, 조건도 대가 요구도 없이 전달해 달라고 했습니다. 또 이 사무실에서 감사의 영수증 같은 건 받을 수 없다는 걸 알고 있고 그걸 구하지도 않는다고 전해 달라고 했습니다.
+CARRERA: Lo registro così: «atto spontaneo, ricevuto senza impegni». Avvocato, le dico una cosa che le ripeterei in qualunque aula. Il fatto che io riceva la busta non vuol dire che accetti una condizione, né che prometta un trattamento, né che consideri il suo assistito collaboratore. Riceve un ufficio, non una persona.
+> «자발적 행위, 약속 없이 접수»라고 기록하겠습니다. 변호사님, 어느 법정에서든 반복할 말씀을 드리죠. 제가 봉투를 받았다고 해서 조건을 수락한 것도, 처우를 약속한 것도, 의뢰인을 협조자로 본다는 것도 아닙니다. 받는 것은 한 사람이 아니라 하나의 기관입니다.
+CASSOLA: Il dottor Sanvitale sapeva che l'avrebbe detto, e mi ha chiesto di rispondere che è esattamente quello che si aspettava. Aggiungo una cosa mia, non sua: sono ventidue anni che lo assisto in questioni private, e non l'ho mai visto consegnare niente a nessuno. Non so che cosa ci sia là dentro, e le garantisco che non l'ho voluto sapere.
+> 산비탈레 박사님은 검사님이 그렇게 말할 줄 알았고, 정확히 기대한 대답이라고 전하라고 하셨습니다. 제 개인 의견도 덧붙입니다. 저는 22년 동안 그분의 사적인 일을 맡았지만 그분이 누구에게 뭘 건네는 걸 본 적이 없습니다. 안에 뭐가 있는지 모르고, 알고 싶지도 않았음을 보장합니다.
+GRAZIANI: Avvocato, mi permetta una domanda di procedura, e senza nessuna intenzione di metterla a disagio. La busta è stata sempre in suo possesso, dal momento in cui l'ha ricevuta dal dottor Sanvitale fino a stamattina, oppure è passata di mano? E chi l'ha sigillata?
+> 변호사님, 불편하게 해 드릴 의도 없이 절차에 관해 하나 여쭙겠습니다. 이 봉투는 산비탈레 박사님에게서 받은 순간부터 오늘 아침까지 줄곧 변호사님이 갖고 계셨습니까, 아니면 손을 거쳤습니까? 그리고 누가 봉인했습니까?
+CASSOLA: Me l'ha consegnata il dottore in persona venerdì sera, nel suo studio, già chiusa con la ceralacca verde. L'ho tenuta nella cassaforte del mio studio fino a stamattina, e non l'ha toccata nessuno, nemmeno la mia segretaria. Se vuole, scrivo tutto in una breve dichiarazione e la firmo davanti a lei.
+> 금요일 저녁 박사님이 직접 서재에서 이미 녹색 봉랍으로 봉한 걸 주셨습니다. 오늘 아침까지 제 사무실 금고에 두었고 비서를 포함해 아무도 손대지 않았습니다. 원하시면 짧은 진술서에 전부 적어 앞에서 서명하겠습니다.
+CARRERA: Lo faccia, la ringrazio, perché la catena è la prima cosa che un giudice chiederà. Dottor Benedetti, adesso lei è qui come osservatore, e vorrei una sola cosa: che non tocchi niente e che guardi tutto. La busta si apre sul tavolo, davanti alla telecamera, e ogni oggetto che esce viene fotografato prima di essere toccato.
+> 그렇게 해 주세요. 보관 사슬은 판사가 가장 먼저 물을 일입니다. 베네데티 박사, 지금은 관찰자로 와 있으니 하나만 부탁합니다. 아무것도 만지지 말고 전부 보세요. 봉투는 카메라 앞 탁자에서 열고, 나오는 물건은 손대기 전에 사진부터 찍습니다.
+LUCA: Va bene, dottore, e le dico che mi sta bene anche un'altra cosa: non voglio essere io a leggere per primo. Per tre settimane quest'uomo ha scelto per me la carta, la penna e l'ora, e stamattina mi piacerebbe che il primo a guardare fosse un occhio che non ha preso un tè nel suo giardino.
+> 알겠습니다, 검사님. 또 하나 마음에 드는 점이 있습니다. 제가 처음 읽는 사람이 되고 싶지 않아요. 3주 동안 이 사람이 제 대신 종이와 펜과 시간을 골랐으니, 오늘 아침만큼은 그의 정원에서 차를 마셔 본 적 없는 눈이 먼저 보면 좋겠어요.
+CARRERA: Allora apre Fossati, e io firmo il verbale. Marta, la ceralacca è integra? Segna l'ora, segna il colore e il disegno del sigillo, e controlla se sotto ci sia un'impronta. Una lanterna, un numero, un'iniziale: qualunque cosa, perché il Presidente scrive anche con la cera.
+> 그러면 포사티가 열고 저는 조서에 서명하겠습니다. 마르타, 봉랍은 온전합니까? 시각과 색, 인장 무늬를 적고 아래에 눌린 자국이 있는지 보세요. 등불이든 숫자든 머리글자든 무엇이든요. 대통령은 밀랍으로도 글을 쓰니까요.
+FOSSATI: Integra, dottore, e il sigillo è un cerchio con le tre onde, senza lanterna: l'hanno fatto con un anello, non con un timbro. Ore nove e dodici, ceralacca verde, nessuna rottura. Taglio il lembo laterale, non il sigillo, perché qualcuno, un giorno, vorrà riguardare anche quello.
+> 온전합니다, 검사님. 인장은 등불 없이 파도 세 줄의 원이고 도장이 아니라 반지로 찍었습니다. 9시 12분, 녹색 봉랍, 파손 없음. 봉인이 아니라 옆 덮개를 자르겠습니다. 언젠가 누군가 그것도 다시 보고 싶어 할 테니까요.
+CARRERA: Fotografa ogni passaggio, e leggi ad alta voce quello che esce, senza interpretare. Mi interessa la descrizione, non il giudizio, perché i giudizi si fanno con le mani pulite e a mente fredda.
+> 모든 단계를 촬영하고 나오는 것을 해석 없이 소리 내어 읽으세요. 저는 평가가 아니라 묘사를 원합니다. 평가는 손이 깨끗하고 머리가 식은 뒤에 하는 거니까요.
+FOSSATI: Dentro ci sono tredici elementi. Un foglio di carta color avorio, filigrana con la lanterna e le tre onde, scritto a mano a inchiostro blu, e dodici cartoncini della stessa carta, ciascuno con una riga e una firma. Il foglio comincia così: «Io, Adalberto Sanvitale, consegno spontaneamente i nomi che seguono, in ordine alfabetico».
+> 안에는 열세 점이 있습니다. 상아색 종이 한 장, 등불과 파도 세 줄 워터마크, 푸른 잉크의 손글씨. 그리고 같은 종이의 작은 카드 열두 장, 각각 한 줄과 서명이 있습니다. 종이는 이렇게 시작합니다. «나 아달베르토 산비탈레는 다음 이름들을 자발적으로 넘긴다, 알파벳 순으로.»
+GRAZIANI: In ordine alfabetico, quindi nessuno è il primo, e nessuno è l'ultimo. Mi sembra una scelta che il Presidente ha fatto con cura, perché un ordine di merito o di tempo sarebbe già un'accusa, e un ordine alfabetico, invece, è soltanto una cortesia. Segni la frase, dottoressa: è un modo di dire senza dire.
+> 알파벳 순, 즉 누구도 첫째가 아니고 누구도 마지막이 아니군요. 대통령이 공들여 한 선택 같습니다. 공로나 시간 순서는 이미 고발이 되지만 알파벳 순서는 그저 예의일 뿐이니까요. 그 문장을 적어 두세요, 대위. 말하지 않으면서 말하는 방식입니다.
+CARRERA: Concordo, e aggiungo una regola per oggi. Questi sono dodici nomi su carta, non dodici imputati, e non è nemmeno detto che siano dodici fatti. Io non voglio sentire la parola «colpevole» in nessuna stanza fino a quando una verifica indipendente, la nostra e non la sua, non avrà detto qualcosa di diverso.
+> 동의하고 오늘의 규칙을 하나 더하겠습니다. 이것은 종이 위의 열두 이름이지 열두 명의 피고인이 아니고, 열두 개의 사실이라는 보장도 없습니다. 그의 것이 아니라 우리의 독립된 검증이 다른 말을 해 줄 때까지 어느 방에서도 «유죄»라는 말을 듣고 싶지 않습니다.
+
+# SCENE 2 — LE TRE CHIAVI
+LUCA: Dottore, posso proporre un metodo, e lo propongo perché ho già visto come questo Presidente scrive? Non guardiamo la lista come un elenco di persone, ma come un documento che qualcuno ha preparato per essere creduto. Ogni riga ha tre chiavi, e ogni chiave si può girare senza di lui: la mano, il registro e il contesto.
+> 검사님, 방법을 하나 제안해도 될까요? 이 대통령이 글을 어떻게 쓰는지 이미 봤기 때문에 드리는 제안입니다. 이 목록을 사람들의 명단이 아니라 누군가 믿게 하려고 준비한 문서로 봅시다. 줄마다 열쇠가 세 개 있고 각 열쇠는 그 없이도 돌릴 수 있습니다. 손, 기록, 맥락입니다.
+CARRERA: Spiegale come se le dovessi insegnare a un praticante del primo anno. Sono abituato a ragionare su fascicoli, e mi piacciono i metodi che si lasciano scrivere in tre righe.
+> 1년 차 수습에게 가르치듯 설명해 주세요. 저는 서류철로 생각하는 데 익숙하고, 세 줄로 적을 수 있는 방법을 좋아합니다.
+LUCA: La mano è la firma: chi l'ha scritta, con che pressione, con che velocità, con che inchiostro. Il registro sono i documenti pubblici: una nomina, un trasferimento, una pensione, una data che si può trovare in una Gazzetta e non nella memoria di un vecchio. Il contesto è la domanda più semplice: quella persona, in quell'anno, poteva davvero fare quel favore?
+> 손은 서명입니다. 누가, 어떤 필압과 속도로, 어떤 잉크로 썼는가. 기록은 공문서입니다. 임명, 전보, 퇴직, 노인의 기억이 아니라 관보에서 찾을 수 있는 날짜죠. 맥락은 가장 단순한 질문입니다. 그 사람이 그 해에 정말로 그 호의를 베풀 수 있었는가.
+GRAZIANI: E ti dico perché il metodo regge in un'aula. Ciascuna chiave si appoggia a una fonte che il Presidente non controlla: un perito, un registro pubblico, una ricostruzione di funzioni. Se una riga passa soltanto una chiave, resta un indizio; se ne passa tre, comincia a somigliare a un fatto, ma io comunque non la chiamo prova prima di averla vista davanti a un giudice.
+> 법정에서도 왜 이 방법이 통하는지 말씀드리죠. 각 열쇠는 대통령이 통제하지 못하는 출처에 기댑니다. 감정인, 공공 기록, 직무의 재구성. 한 줄이 열쇠 하나만 통과하면 단서로 남고 셋을 통과하면 사실에 가까워지기 시작하지만, 저는 판사 앞에서 보기 전에는 그걸 증거라 부르지 않습니다.
+FOSSATI: Aggiungo la quarta cosa, che per me è la più importante, e che nessun metodo ti insegna. Una lista consegnata da un uomo che ha tutto da guadagnare dal modo in cui la leggiamo è un terreno minato: può contenere dodici verità, undici verità e una trappola, o una verità e undici trappole. Chiamo questo il rischio del dato avvelenato.
+> 네 번째를 더하겠습니다. 저에게는 가장 중요하고 어떤 방법도 가르쳐 주지 않는 것입니다. 우리가 읽는 방식으로 모든 걸 얻을 수 있는 사람이 건넨 목록은 지뢰밭입니다. 열두 개의 진실일 수도, 열한 개의 진실과 함정 하나일 수도, 진실 하나와 열한 개의 함정일 수도 있어요. 저는 이를 오염된 자료의 위험이라고 부릅니다.
+LUCA: Spiegalo, perché non tutti hanno avuto la fortuna di averti come professoressa.
+> 설명해 줘요. 모두가 당신을 교수로 만나는 행운을 가진 건 아니니까요.
+FOSSATI: Un dato avvelenato è vero abbastanza da essere creduto e falso abbastanza da fare male. Funziona in due modi. Nel primo, io lo prendo per buono e accuso un innocente: ho un danno vero e uno scandalo falso. Nel secondo, qualcuno dimostra più tardi che era falso, e usa quell'unico errore per dichiarare falso tutto il resto, e il caso crolla.
+> 오염된 자료는 믿길 만큼 사실이고 해를 끼칠 만큼 거짓입니다. 두 가지 방식으로 작동하죠. 첫째, 제가 그것을 곧이곧대로 받아들여 무고한 사람을 고발하면 진짜 피해와 가짜 스캔들이 생깁니다. 둘째, 나중에 누군가 그게 거짓임을 증명하고 그 하나의 오류로 나머지 전부를 거짓이라 선언하면 사건이 무너집니다.
+CARRERA: Ed è per questo che la mia regola, da oggi, è semplice: ogni nome si regge o cade da solo. Il giorno in cui uno solo dei dodici risultasse falso, non voglio che sia la lista a cadere, e non voglio nemmeno che sia lui a trascinare gli altri. Ogni riga avrà il suo fascicolo, la sua prova, il suo destino.
+> 그래서 오늘부터 제 규칙은 간단합니다. 모든 이름은 각자 서거나 넘어집니다. 열둘 중 하나만 거짓으로 밝혀지는 날, 목록이 무너지는 것도 그 하나가 나머지를 끌고 가는 것도 원치 않습니다. 줄마다 각자의 서류철과 증거와 운명이 있을 겁니다.
+LUCA: Una cosa che dico con una certa prudenza, dottore. La lista ha una forza strana, perché non chiede niente. Un'accusa, in genere, chiede di essere creduta; questa è una lista che aspetta, e un uomo che aspetta ha già deciso che cosa farà dopo, qualunque cosa decidiamo noi.
+> 약간 조심스럽게 말씀드리겠습니다, 검사님. 이 목록에는 이상한 힘이 있습니다. 아무것도 요구하지 않기 때문입니다. 보통 고발은 믿어 달라고 요구하는데 이건 기다리는 목록이고, 기다리는 사람은 우리가 무엇을 결정하든 그 뒤에 할 일을 이미 정해 두었다는 뜻입니다.
+CARRERA: È una buona osservazione, e la metto a verbale come ipotesi, non come fatto. Allora la divisione del lavoro è questa: Testa e Lanza lavorano separati, senza parlarsi fino a sera, ciascuno sulle dodici firme e sui dodici cartoncini. Dario produce una lettura statistica, Marta controlla il perimetro, e io mi occupo di un punto che per ora non dico.
+> 좋은 관찰이고, 사실이 아니라 가설로 조서에 넣겠습니다. 업무 분담은 이렇습니다. 테스타와 란차는 저녁까지 서로 말하지 않고 따로 열두 개의 서명과 열두 장의 카드를 맡습니다. 다리오는 통계적 해석을 만들고 마르타는 경계선을 점검하며, 저는 지금은 말하지 않을 한 가지를 맡겠습니다.
+GRAZIANI: Il punto che non dici, immagino, riguarda le persone dei cartoncini: chi, tra loro, sa di essere in una lista e chi no. Perché se uno di quei nomi appartiene a una persona che non ha mai saputo niente, la prima cosa da fare è che non lo sappia da una telefonata di un giornalista.
+> 말씀하지 않으신 점은 카드에 있는 사람들에 관한 것이겠죠. 그중 누가 자신이 목록에 올랐다는 걸 알고 누가 모르는지. 만약 이름 중 하나가 아무것도 모르던 사람이라면 가장 먼저 할 일은 그가 기자의 전화로 알게 되지 않도록 하는 것이니까요.
+CARRERA: Esatto, e non lo dico per cortesia ma per proporzione. Una persona che compare in una lista senza saperlo subisce un danno prima ancora che un fatto sia accertato. Per questo nessuno di voi pronuncia un nome fuori da questa stanza e fuori dal canale sicuro, e nei verbali useremo soltanto i numeri delle schede, da uno a dodici.
+> 맞습니다. 예의가 아니라 비례의 문제입니다. 목록에 자기도 모르게 오른 사람은 사실이 확인되기도 전에 피해를 입습니다. 그러니 누구도 이 방과 보안 채널 밖에서 이름을 입에 올리지 않고, 조서에는 카드 번호 1에서 12까지만 씁니다.
+LUCA: E a me, che per tre settimane ho dovuto cercare una persona dentro una voce, tocca la parte più difficile: non cercare di indovinare. Il mio mestiere, di solito, è prevedere; oggi il mio compito è aspettare che dodici cartoncini mi dicano chi sono.
+> 그리고 3주 동안 목소리 속에서 한 사람을 찾아야 했던 저에게는 가장 어려운 일이 남았네요. 추측하지 않는 것. 제 일은 보통 예측하는 건데 오늘의 일은 열두 장의 카드가 자기가 누구인지 말해 줄 때까지 기다리는 겁니다.
+CARRERA: Ci vediamo alle diciannove da Monteforte, e portate soltanto quello che potete difendere. Chi arriva con un'impressione resta fuori dalla porta, e chi arriva con un riscontro entra.
+> 19시에 몬테포르테 국장실에서 봅시다. 변호할 수 있는 것만 가져오세요. 인상을 가져오는 사람은 문밖에 남고, 대조 결과를 가져오는 사람은 들어옵니다.
+CARRERA: Un'ultima cosa, e la dico a Luca e a Marta insieme. Se durante il giorno vi capita di pensare a un nome come a un'idea nostra, scrivetelo in un foglio e portatelo a me. Meglio un foglio a mezzogiorno che una convinzione alle sette.
+> 마지막으로 루카와 마르타에게 함께 말합니다. 낮 동안 어떤 이름이 우리의 생각처럼 느껴지면 종이에 적어 저에게 가져오세요. 저녁 7시의 확신보다 정오의 종이 한 장이 낫습니다.
+
+# SCENE 3 — IL PRIMO BIS DI PINA [일상]
+PINA: Eccoli, i tre che non mangiano da stamattina. Oggi ho fatto i rigatoni alla gricia, con il guanciale che mi porta mio cognato da Amatrice, e vi avverto che non faccio mezze porzioni: o ve ne state zitti e mangiate, o ve ne andate a prendere un tramezzino al distributore, che è peggio.
+> 오늘 아침부터 아무것도 못 먹은 세 분이 오셨네요. 오늘은 그리차 리가토니를 했어요. 제 처남이 아마트리체에서 가져다준 구안찰레로요. 반 접시는 안 줍니다. 조용히 드시든가 자판기 샌드위치나 사러 가시든가 하세요. 그건 더 안 좋지만요.
+DARIO: Signora Pina, la sua gricia è l'unica cosa che mi fa credere nella giustizia. Prendo la porzione piena, il pane, e per cortesia un goccio d'olio sopra, che il guanciale ha bisogno di compagnia. Luca, tu non fai quella faccia: la faccia del «non ho fame» la fai da tre settimane, e a me preoccupa più del tuo silenzio.
+> 피나 아주머니, 아주머니의 그리차는 제가 정의를 믿게 하는 유일한 물건이에요. 가득 주세요. 빵도요. 그리고 기름 한 방울만 위에 올려 주세요. 구안찰레는 동무가 필요하니까요. 루카, 그런 얼굴 하지 마요. «배 안 고파» 하는 얼굴을 3주째 하는데 저는 당신 침묵보다 그게 더 걱정이에요.
+LUCA: Non è che non ho fame, è che stamattina ho guardato dodici cartoncini e mi è passata la voglia di fidarmi di qualunque cosa abbia un bordo dorato. Però dei rigatoni mi fido: a occhio, sono fatti con un pecorino che non ha mai dovuto spiegare che cosa sia.
+> 배가 안 고픈 게 아니라 오늘 아침 카드 열두 장을 봤더니 금테 두른 건 뭐든 믿고 싶은 마음이 사라졌어요. 하지만 리가토니는 믿어요. 눈으로 보기에 단 한 번도 자기가 뭔지 설명할 필요가 없었던 페코리노로 만들었네요.
+PINA: Lo dica a mio marito, che dopo quarant'anni ancora mi chiede se il sale l'ho messo o no. Dottor Benedetti, non so che cosa fate lì sotto, e non lo voglio sapere, ma una cosa la so: quando uno ha la faccia lunga e il piatto vuoto, c'è in ballo una persona, non una carta.
+> 제 남편에게 그 말을 해 주세요. 40년이 지나도 소금을 넣었는지 아닌지 묻는 사람이니까요. 베네데티 박사님, 저는 지하에서 무슨 일을 하시는지 모르고 알고 싶지도 않지만 한 가지는 알아요. 얼굴이 길고 접시가 비어 있으면 걸린 건 종이가 아니라 사람이라는 걸요.
+FOSSATI: La signora Pina è più brava di me a leggere un fascicolo, e le chiedo il permesso di rubarle la frase. Dario, passami il pane, e per favore non rovinare la gricia con una metafora: ieri hai paragonato un'indagine a una lasagna, e ancora non mi sono ripresa.
+> 피나 아주머니는 저보다 서류철을 잘 읽으시네요. 그 문장을 훔쳐도 될지 허락을 구합니다. 다리오, 빵 좀 줘. 그리고 제발 그리차를 비유로 망치지 마. 어제는 수사를 라자냐에 비유해서 아직도 회복 중이니까.
+DARIO: Ma la lasagna è un metodo, Marta! Hai strati, ciascuno con la sua funzione, e se un solo strato è sbagliato lo senti in bocca al terzo boccone. Oggi la mia metafora è la gricia: guanciale, pecorino, pepe, pasta. Quattro ingredienti, e se uno solo è finto, si sente subito.
+> 하지만 라자냐는 방법이에요, 마르타! 층마다 기능이 있고 한 층이 잘못되면 세 번째 입에서 느껴지잖아요. 오늘의 비유는 그리차예요. 구안찰레, 페코리노, 후추, 파스타. 재료 넷 중 하나만 가짜여도 바로 느껴지죠.
+LUCA: Che è un modo gastronomico di dire quello che Marta ha detto in aula: si assaggia la lista riga per riga. E il giorno in cui una riga ha un sapore diverso, la prima domanda non è «chi l'ha sbagliata», ma «chi aveva interesse a farmela mangiare».
+> 마르타가 회의에서 한 말을 미식 식으로 한 거네요. 목록을 줄마다 맛본다. 어느 날 한 줄에서 다른 맛이 나면 첫 질문은 «누가 틀렸는가»가 아니라 «누가 내게 그걸 먹이고 싶어 했는가»죠.
+PINA: Ne prendete ancora un po'? Ho un'altra teglia, e la zucchina in padella con la menta. Dottoressa, lei che mangia come un uccellino, lasci stare l'insalata, che l'insalata non ha mai risolto un omicidio.
+> 조금 더 드실래요? 팬에 볶은 애호박과 박하도 있어요. 새처럼 드시는 대위님, 샐러드는 그만두세요. 샐러드가 살인 사건을 해결한 적은 없으니까요.
+FOSSATI: Non so se un'insalata abbia mai risolto qualcosa, signora, ma la sua gricia mi ha già convinta a restare in servizio. Mi passi la menta, che la prendo, e le dico che stasera dormo meglio.
+> 샐러드가 뭘 해결한 적이 있는지는 모르겠지만 아주머니의 그리차는 이미 제가 근무를 계속하도록 설득했어요. 박하 주세요. 오늘 밤은 더 잘 잘 것 같네요.
+DARIO: Chiedo una cosa, e la chiedo mentre c'è ancora la pasta: se stasera uscisse un nome falso, chi lo dice per primo? Io no, perché dopo la pasta divento ottimista, e l'ottimismo è il peggior nemico del controllo.
+> 하나 물을게요. 아직 파스타가 있을 때 묻는 거예요. 오늘 저녁 가짜 이름이 나온다면 누가 먼저 말하죠? 저는 아니에요. 파스타를 먹고 나면 낙관적이 되는데 낙관은 검증의 최악의 적이니까요.
+LUCA: Chi lo trova per primo, e senza imbarazzo. Ecco la regola della tavola, Dario: nessuno è bravo perché ha ragione, ma perché dice quello che ha trovato anche quando contraddice la tesi del giorno prima. Pina, la gricia è un'ottima tesi, la confermo.
+> 처음 찾은 사람이 부끄러워하지 않고요. 식탁의 규칙이에요, 다리오. 옳아서 훌륭한 게 아니라 전날의 가설과 어긋나더라도 찾은 걸 말해서 훌륭한 겁니다. 피나, 그리차는 훌륭한 가설이니 제가 확인합니다.
+PINA: Lei è gentile, e allora le metto un secondo giro di rigatoni, e non si discute. Mi dia il piatto, dottore, e non mi risponda in latino: da me il latino si ferma alla porta, e l'italiano passa soltanto con il pane.
+> 친절하시네요. 그럼 리가토니 한 번 더 드릴게요. 토 달지 마세요. 접시 주세요, 박사님. 라틴어로 대답하지 마시고요. 제 식당에서 라틴어는 문 앞에서 멈추고 이탈리아어는 빵과 함께만 들어와요.
+DARIO: Signora, uno così non lo trova più in nessuna mensa di Stato. E per il caffè ci pensa Gino al piano di sopra, quello che è bravo quando è di buonumore e geniale quando è nervoso.
+> 아주머니, 이런 사람은 어떤 국가 식당에서도 못 찾아요. 커피는 위층의 지노가 맡아요. 기분 좋을 땐 잘하고 신경이 곤두설 땐 천재가 되는 그 사람요.
+FOSSATI: Allora andiamo, che alle due e mezza Testa ci aspetta con la lampada e un umore da perito. Grazie, signora, e se un giorno ci chiede che cosa c'era in una busta, le raccontiamo soltanto che c'era carta buona e inchiostro blu.
+> 그럼 갑시다. 2시 반에 테스타가 램프와 감정인의 기분으로 기다려요. 고맙습니다, 아주머니. 언젠가 봉투에 뭐가 있었는지 물으시면 좋은 종이와 푸른 잉크가 있었다고만 말씀드릴게요.
+PINA: Carta e inchiostro, e che Dio ci aiuti. Vada, dottor Benedetti, e lasci il piatto così com'è: lo lavo io, e lo faccio con una cura che a certi giudici non farebbe male imparare.
+> 종이와 잉크라, 하느님이 도와주시길. 가세요, 베네데티 박사님. 접시는 그냥 두세요. 제가 씻을게요. 어떤 판사들이 배워도 나쁘지 않을 정성으로요.
+
+# SCENE 4 — LA MANO
+TESTA: Prima di dire una parola chiedo una cosa a tutti: nessuno mi dica che cosa spera che io trovi. Un perito che sa che cosa si desidera da lui è già mezzo sbagliato. Ho dodici cartoncini, la lampada a luce radente, un microscopio e quarantadue anni di abitudine a dubitare delle mie stesse mani.
+> 한 마디 하기 전에 모두에게 부탁합니다. 제가 무엇을 찾길 바라는지 말하지 마세요. 자신에게 무엇이 기대되는지 아는 감정인은 이미 반쯤 틀린 겁니다. 카드 열두 장, 비스듬한 조명, 현미경, 그리고 제 손조차 의심해 온 42년의 습관이 있습니다.
+LUCA: Dimmi come lavori, Giacomo, e io non interrompo. Mi basta capire quale domanda fa una firma, e quale invece non può fare.
+> 어떻게 작업하는지 말해 줘요, 자코모. 끼어들지 않을게요. 서명이 어떤 질문에 답할 수 있고 어떤 질문에는 못 하는지만 이해하면 됩니다.
+TESTA: Una firma non dice chi sei, dice chi ha tenuto la penna, e anche questo con prudenza. Guardo tre cose: la pressione, cioè quanto la penna ha scavato la carta, la velocità, cioè se il tratto è fluido o se si ferma, e il ritmo, cioè le abitudini che uno non sa di avere. Quando una persona firma, la mano pensa meno della testa, e per questo tradisce meglio.
+> 서명은 당신이 누구인지가 아니라 누가 펜을 쥐었는지를 알려 주고, 그것도 조심스럽게만 알려 줍니다. 저는 세 가지를 봅니다. 펜이 종이를 얼마나 팠는지의 필압, 획이 매끄러운지 멈추는지의 속도, 스스로도 모르는 버릇인 리듬입니다. 사람이 서명할 때 손은 머리보다 덜 생각해서 더 잘 드러내죠.
+EVA: Io non sono qui, e comunque lo ripeto per i verbali: sto lavorando in un'altra stanza con i registri. Ma una frase di Giacomo me la devo prendere, perché la sento da quindici anni e mi piace ogni volta. Chi imita, imita la forma, e la forma si copia; il gesto, invece, no.
+> 저는 여기 없습니다. 그래도 조서를 위해 반복하자면 다른 방에서 기록으로 일하고 있어요. 하지만 자코모의 문장 하나는 가져가야겠네요. 15년째 듣는데 들을 때마다 마음에 들어요. 흉내 내는 사람은 모양을 흉내 내고 모양은 베낄 수 있어요. 하지만 몸짓은 베낄 수 없죠.
+TESTA: Le firme dei cartoncini sono dodici, scritte con la stessa penna a inchiostro blu, o almeno così sembra a occhio nudo. Al microscopio la storia è diversa: undici firme sono di undici mani, e ciascuna ha un suo modo di cominciare, di sollevarsi, di terminare. Una chiude con un taglio a destra, un'altra con un piccolo uncino, un'altra ancora fa un buco nell'asta della «d».
+> 카드의 서명은 열두 개이고 모두 같은 푸른 잉크 펜으로 쓴 듯 보입니다. 맨눈으로는요. 현미경으로 보면 이야기가 다릅니다. 열한 개의 서명은 열한 명의 손이고 각자 시작하고 들고 끝내는 방식이 있어요. 하나는 오른쪽으로 베어 내며 닫고 하나는 작은 갈고리로, 또 하나는 «d»의 세로획에 구멍을 냅니다.
+LUCA: Quindi undici non si somigliano tra loro, e questo è già un dato. Se le avesse scritte tutte il Presidente, o un suo aiutante, mi aspetterei una certa parentela.
+> 그러니까 열한 개는 서로 닮지 않았다는 거고 그것만으로도 자료가 되네요. 대통령이나 그의 조수가 전부 썼다면 어떤 친족 관계가 보여야 할 테니까요.
+TESTA: Esattamente, e vado oltre. Quelle undici firme hanno una cosa che nessun falsario conosce: la variabilità. Ho in mano, grazie al lavoro di ieri di Lanza e della Procura, anche gli esemplari pubblici di ognuno, firme apposte su decreti, delibere e verbali. Le sovrappongo con un programma che non fa sconti, e le undici firme sono simili ma non uguali: a ogni occasione, la persona è la stessa e il gesto è diverso.
+> 정확합니다. 더 나아가죠. 그 열한 개의 서명에는 위조범이 모르는 게 있습니다. 변이입니다. 어제 란차와 검찰청의 작업 덕분에 각 사람의 공적 견본, 즉 결정문과 의결서와 조서에 한 서명도 있습니다. 가차 없는 프로그램으로 겹쳐 보면 열한 서명은 비슷하지만 같지 않아요. 매번 사람은 같고 몸짓은 다릅니다.
+LUCA: Dammi la regola in una frase, che la devo ricordare quando sono stanco.
+> 지칠 때 기억해야 하니 규칙을 한 문장으로 줘요.
+TESTA: Nessuno firma due volte nello stesso modo, e se due firme coincidono fino all'ultimo capello, una delle due è una copia. È il principio più vecchio del mio mestiere. Una firma viva è una piccola famiglia di varianti, e una firma morta è una fotografia.
+> 아무도 같은 방식으로 두 번 서명하지 않으며, 두 서명이 머리카락 한 올까지 일치하면 둘 중 하나는 사본입니다. 제 일에서 가장 오래된 원리죠. 살아 있는 서명은 작은 변이들의 가족이고 죽은 서명은 사진입니다.
+FOSSATI: Quindi c'è una firma morta. Dillo con parole tue, Giacomo, e nessuno di noi si sposta dalla sedia.
+> 그러니 죽은 서명이 있다는 거군요. 당신 말로 말해 줘요, 자코모. 우리 중 누구도 의자에서 일어나지 않을게요.
+TESTA: Il cartoncino numero undici ha la firma più bella di tutte: pulita, regolare, con un tratto uniforme che somiglia a quello di un disegno. L'ho sovrapposta al suo esemplare pubblico, una firma su un verbale depositato nel novantasei, e le due coincidono, scusate il termine tecnico, fino al respiro. Non un millimetro di scarto, non una variazione di pressione.
+> 11번 카드의 서명이 가장 아름답습니다. 깨끗하고 규칙적이며 그림처럼 균일한 획이에요. 공적 견본, 즉 96년에 보관된 조서의 서명과 겹쳐 봤더니 둘이 숨결까지 일치합니다. 전문 용어를 용서하세요. 1밀리미터의 오차도, 필압의 변화도 없습니다.
+LUCA: Quindi qualcuno ha preso una firma vera, di quell'anno, e l'ha riportata sul cartoncino. Come si fa a riportarla?
+> 그러니 누군가 그해의 진짜 서명을 가져다 카드에 옮겼다는 거군요. 어떻게 옮기죠?
+TESTA: Si può ricalcare con una luce da sotto, e allora si vedono tremori e microsollevamenti nelle curve, oppure si può trasferire con un metodo più elegante. Qui c'è la prima ipotesi: al microscopio si vedono sollevamenti della penna proprio dove una mano vera non si solleva, e l'inchiostro si accumula agli inizi, dove chi ricalca si ferma un attimo. Una firma calcata, direbbe il mio vecchio maestro, ha paura.
+> 아래에서 불을 비춰 베낄 수도 있고 더 우아한 방법으로 옮길 수도 있습니다. 여기서는 첫 번째 가설입니다. 현미경으로 보면 진짜 손이라면 들지 않을 자리에서 펜이 들려 있고, 베끼는 사람이 잠깐 멈추는 시작 부분에 잉크가 고여 있어요. 제 옛 스승 말로는 베낀 서명은 겁을 먹고 있습니다.
+LUCA: Non mi basta una frase, anche se bella: dimmi con quale grado di certezza lo dici, e che cosa non posso concludere.
+> 아름답더라도 문장 하나로는 부족해요. 어느 정도의 확신으로 말하는지, 그리고 무엇은 결론 내릴 수 없는지 말해 줘요.
+TESTA: Lo dico con un grado alto, ma non assoluto. Posso concludere che la firma sul cartoncino undici non è stata tracciata liberamente dalla persona nel momento in cui il cartoncino è stato compilato. Non posso concludere chi l'abbia riportata, né quando, né se la persona sapesse o no. E non posso dire, e voglio che sia scritto, che quella persona sia innocente o colpevole di qualcosa.
+> 높은 정도로 말하지만 절대적이지는 않습니다. 11번 카드의 서명이 카드를 작성할 때 그 사람이 자유롭게 쓴 것이 아니라고는 결론 내릴 수 있습니다. 누가 옮겼는지, 언제인지, 그 사람이 알았는지는 결론 내릴 수 없고, 그 사람이 무고한지 유죄인지도 말할 수 없습니다. 이 점은 반드시 적어 주세요.
+GRAZIANI: Lo scrivo con le tue parole, Giacomo, perché saranno esattamente quelle che l'avvocato dell'altra parte vorrà ridurre. Registro: «Firma non genuina, grado di certezza alto, nessuna conclusione sull'autore della riproduzione né sulla persona indicata».
+> 당신 말 그대로 쓰겠습니다, 자코모. 상대편 변호사가 정확히 그 문장을 줄이고 싶어 할 테니까요. 기록합니다. «진정한 서명이 아님, 확신도 높음, 복제한 사람과 지목된 사람에 대한 결론 없음.»
+TESTA: Bene. E aggiungo che le altre undici non reggono soltanto perché sono vive: reggono anche per l'inchiostro. Sul cartoncino undici manca l'alone d'ossidazione che vedo sugli altri, quello che compare in un inchiostro ferrogallico dopo qualche anno. Gli altri undici sono vecchi di anni, e il solo che sembra fresco è proprio quello perfetto.
+> 좋습니다. 그리고 나머지 열한 개가 버티는 건 살아 있어서만이 아니라 잉크 때문이기도 합니다. 11번 카드에는 다른 카드에서 보이는, 몇 년 지나면 철 담즙 잉크에 생기는 산화 테두리가 없습니다. 다른 열한 개는 몇 년 묵었고 신선해 보이는 건 가장 완벽한 바로 그것뿐입니다.
+LUCA: Quindi la firma è troppo bella e l'inchiostro è troppo giovane. Giacomo, ti ringrazio, e chiedo un'ultima cosa: puoi lasciare la perizia chiusa fino a sera, prima di dire qual è il nome sul cartoncino undici?
+> 그러니 서명은 너무 아름답고 잉크는 너무 젊군요. 고마워요, 자코모. 마지막으로 하나 부탁해요. 11번 카드의 이름이 누구인지 말하기 전까지 저녁까지 감정서를 닫아 둘 수 있을까요?
+TESTA: Non ho nemmeno guardato il nome. Ho lavorato sui numeri delle schede, come ha ordinato il dottor Carrera, e ho scoperto per la prima volta in quarantadue anni che un numero è più facile da giudicare di un nome. Tenete questa idea, perché la sera ci sarà qualcuno che soffre molto per il nome sbagliato.
+> 이름은 쳐다보지도 않았습니다. 카레라 검사님의 지시대로 카드 번호로 작업했는데, 42년 만에 처음으로 번호가 이름보다 판단하기 쉽다는 걸 알았어요. 이 생각을 간직하세요. 저녁에 잘못된 이름 때문에 아주 괴로워할 누군가가 있을 테니까요.
+
+# SCENE 5 — I REGISTRI DI EVA
+EVA: Ti faccio entrare nella mia stanza senza telefoni perché oggi non voglio che nessuno mi telefoni. Qui ho i registri: la Gazzetta, gli annuari dei ruoli, le delibere pubblicate, i bollettini di promozione. Io non guardo le firme e non guardo i volti: guardo le date, e le date, a differenza della gente, non mentono per educazione.
+> 전화가 없는 내 방으로 들인 건 오늘은 아무도 나에게 전화하지 않았으면 해서야. 여기엔 기록이 있어. 관보, 직급 연감, 공표된 의결서, 승진 공보. 나는 서명도 얼굴도 안 봐. 날짜를 봐. 날짜는 사람들과 달리 예의상 거짓말하지 않거든.
+LUCA: Dimmi che cosa cerchi, perché io ho capito la regola di Giacomo, ma la tua è un'altra, e mi piace sapere come ragiona chi ha i registri.
+> 뭘 찾는지 말해 줘. 자코모의 규칙은 이해했는데 너의 규칙은 다르고, 기록을 가진 사람이 어떻게 생각하는지 알고 싶거든.
+EVA: Ogni cartoncino porta una data di mano del Presidente, scritta a matita sul retro con una piccola cifra: l'anno in cui, secondo lui, la persona ha ricevuto un favore o l'ha reso. Io prendo quell'anno e chiedo ai registri tre cose. Ricopriva allora un incarico? L'incarico poteva decidere quella cosa? E la persona era ancora in servizio?
+> 카드마다 대통령 손으로 뒷면에 연필로 쓴 작은 숫자의 연도가 있어. 그에 따르면 그 사람이 호의를 받거나 베푼 해야. 나는 그 연도를 가져가 기록에 세 가지를 물어. 그때 직책이 있었나? 그 직책이 그걸 결정할 수 있었나? 그리고 아직 재직 중이었나?
+LUCA: Sono le stesse domande del contesto, e vedo che le fai con la matita. Dammi un esempio senza nomi, per non rompere la regola del dottor Carrera.
+> 맥락의 질문과 같네요. 연필로 하는 걸 보니 대단하군요. 카레라 검사님의 규칙을 깨지 않도록 이름 없이 예를 들어 줘요.
+EVA: Scheda quattro: anno 2009, e nel 2009 quella persona dirigeva un ufficio che, secondo la Gazzetta, autorizzava proprio il tipo di atto che il Presidente descrive nella riga. Scheda sette: anno 2014, nomina al ruolo il quindici marzo, e la nota del Presidente dice «gratitudine, primavera». La primavera, in quel caso, comincia il ventuno, ma il conto torna.
+> 4번 카드는 2009년인데 2009년에 그 사람은 관보에 따르면 대통령이 줄에서 말한 바로 그 종류의 행위를 승인하는 부서를 이끌었어. 7번 카드는 2014년이고 3월 15일 직책에 임명됐는데 대통령의 메모는 «감사, 봄»이야. 이 경우 봄은 21일에 시작하지만 계산은 맞아.
+LUCA: Quindi nove su dodici, finora, fanno quadrare i conti. Non ti chiedo di dirmi di più, ma mi interessa una cosa: quelle schede dicono più di quanto potrebbe sapere un vecchio con la memoria?
+> 그러니 지금까지 열두 개 중 아홉 개는 계산이 맞는 거군요. 더 말하라고는 안 할게요. 하지만 궁금한 게 있어요. 그 카드들은 기억만 있는 노인이 알 수 있는 것보다 더 많이 말하나요?
+EVA: Dicono più di quanto direbbe la memoria, perché sono precise dove la memoria sbaglia. Un vecchio ricorda un nome e una gratitudine, ma raramente il giorno esatto di una nomina, e invece qui c'è il giorno, c'è l'incarico, c'è il passaggio di ruolo. Queste schede non le ha scritte la memoria: le ha scritte un archivio.
+> 기억이 말하는 것보다 더 말해. 기억이 틀리는 곳에서 정확하거든. 노인은 이름과 감사는 기억해도 임명의 정확한 날짜는 드물게 기억하는데 여기엔 날짜와 직책과 보직 변경이 있어. 이 카드들은 기억이 쓴 게 아니라 문서고가 쓴 거야.
+LUCA: E questo conferma la nostra ipotesi sul «libro»: non un diario sentimentale, ma una contabilità, tenuta con sistema, per anni.
+> 그건 «장부»에 대한 우리 가설을 확인해 주네요. 감상적인 일기가 아니라 수년 동안 체계 있게 기록한 회계라는 거죠.
+EVA: Sì, e adesso la parte che non ti farà piacere. Scheda undici: anno 2006, e la nota a matita dice «favore, una pratica smarrita e ritrovata». Ho cercato la persona nei ruoli pubblici. Quell'uomo è collocato a riposo dal primo aprile 2001. Nel 2006 non aveva più un ufficio, non aveva un timbro, non aveva un accesso.
+> 그래, 이제 마음에 안 들 부분이야. 11번 카드는 2006년이고 연필 메모는 «호의, 잃어버렸다가 찾은 서류»야. 공공 직급표에서 그 사람을 찾았어. 그 남자는 2001년 4월 1일부터 퇴직했어. 2006년에는 사무실도, 직인도, 접근 권한도 없었지.
+LUCA: Quindi la nota dice che nel 2006 ha fatto ritrovare una pratica, e nel 2006 non aveva più un posto da cui farlo. Eva, controlla due volte, perché è la stessa scheda di Giacomo.
+> 그러니 메모는 2006년에 서류를 찾아 줬다고 하는데 2006년에는 그럴 자리가 없었던 거군요. 에바, 두 번 확인해 줘요. 자코모가 본 바로 그 카드니까요.
+EVA: Controllato tre volte, e per non fidarmi di me stessa ho chiesto un riscontro in un registro che non uso mai, quello dei trattamenti di quiescenza. Stessa data, stesso nome, stessa cifra. Non è un errore del Presidente: un uomo che tiene una contabilità così precisa non sbaglia l'anno di una pensione.
+> 세 번 확인했고 나 자신을 믿지 않으려고 평소 쓰지 않는 기록, 즉 퇴직 급여 대장에서 대조를 요청했어. 같은 날짜, 같은 이름, 같은 금액이야. 대통령의 실수가 아니야. 이렇게 정확한 회계를 하는 사람이 연금 연도를 틀릴 리 없어.
+LUCA: Dici che l'errore è voluto, o che la scheda è stata aggiunta dopo?
+> 오류가 의도된 거라는 말인가요, 아니면 카드를 나중에 추가했다는 말인가요?
+EVA: Io dico soltanto quello che vedo, e quello che vedo è questo: undici schede hanno un incarico attivo nell'anno indicato, e una no. È un'incoerenza, e un'incoerenza non è ancora una spiegazione. Il lavoro di ogni analista, come mi diceva la mia prima responsabile, è fermarsi un passo prima del perché.
+> 나는 보이는 것만 말해. 보이는 건 이거야. 열한 장은 표시된 해에 현직이 있고 한 장은 없어. 모순이지만 모순이 아직 설명은 아니야. 내 첫 책임자가 늘 말했듯 분석가의 일은 «왜» 한 걸음 앞에서 멈추는 거야.
+LUCA: E io, che sono ansioso di natura, ti ringrazio di avermi fermato. Una cosa soltanto: la persona della scheda undici ha una pensione normale? Vive ancora? Ha famiglia? Non per cercarla, ma per sapere quanto è fragile quel che ci sta sopra.
+> 천성이 조급한 저를 멈춰 줘서 고마워요. 하나만요. 11번 카드의 사람은 평범한 연금을 받나요? 아직 살아 있나요? 가족은요? 찾으려는 게 아니라 그 위에 놓인 것이 얼마나 약한지 알려는 거예요.
+EVA: Pensione modesta, tre decenni di carriera pulita senza una sola nota di demerito, vive ancora a Roma in una casa popolare di quartiere, ha ottantadue anni, una moglie di ottanta e un figlio in un'altra città. Non ha beni intestati a parte la casa. Tutto questo l'ho preso da fonti pubbliche e dagli archivi che la Procura mi ha aperto, e non ho chiamato nessuno.
+> 소박한 연금, 징계 기록이 한 줄도 없는 30년의 깨끗한 경력, 아직 로마의 동네 서민 주택에 살고 82세에 80세 아내와 다른 도시에 사는 아들이 있어. 집 말고는 명의 재산이 없어. 이 모든 건 공개 출처와 검찰청이 열어 준 문서고에서 얻었고 아무에게도 전화하지 않았어.
+LUCA: Hai fatto bene, e lo dico con una certa stanchezza. Quando una lista ci porta a una persona che non ha mai avuto niente da dare, la domanda giusta non è «che cosa ha fatto», ma «perché proprio lei».
+> 잘했어요. 조금 지친 마음으로 말해요. 목록이 줄 게 전혀 없던 사람에게 우리를 데려갈 땐 맞는 질문은 «뭘 했는가»가 아니라 «왜 하필 그 사람인가»예요.
+EVA: Ecco, allora dividiamo il lavoro: io faccio un'ultima verifica sulle altre undici, perché un'incoerenza non deve diventare un'ossessione, e tu non pensare al numero undici fino a stasera. A volte la cosa più utile che si può fare per una scheda è lasciarla in pace per qualche ora.
+> 그럼 일을 나누자. 나는 나머지 열한 장을 마지막으로 검증할게. 모순이 집착이 되면 안 되니까. 너는 저녁까지 11번에 대해 생각하지 마. 카드에 해 줄 수 있는 가장 유용한 일은 때로 몇 시간 그냥 내버려 두는 거야.
+
+# SCENE 6 — LE STATISTICHE DI DARIO
+DARIO: Benvenuti al mio muro, signore e signori, e notate che ho usato dodici post-it colorati, perché la statistica, per essere creduta, deve essere anche bella. Premessa dichiarata: la statistica non dimostra niente. Indica dove guardare, come il cuoco che annusa la pentola prima di assaggiarla.
+> 제 벽에 오신 걸 환영합니다. 포스트잇을 열두 가지 색으로 썼는데 통계는 믿기려면 예뻐야 하니까요. 전제를 밝히죠. 통계는 아무것도 증명하지 않아요. 요리사가 맛보기 전에 냄비 냄새를 맡듯 어디를 봐야 할지 알려 줄 뿐입니다.
+MONTEFORTE: Dario, la premessa è eccellente, e ti ringrazio di averla fatta per prima. Ho ascoltato per trent'anni dei grafici che promettevano di dimostrare e che invece parlavano a nome di chi li aveva disegnati. Procedi pure, ma ogni volta che dici «dimostra», mi alzo e vado a bere un bicchiere d'acqua.
+> 다리오, 훌륭한 전제이고 먼저 말해 줘서 고마워. 30년 동안 증명하겠다고 약속하지만 사실은 그린 사람을 대신해 말하는 그래프를 들어 왔어. 계속해. 하지만 «증명한다»고 할 때마다 일어나서 물 한 잔 마시러 갈 거야.
+DARIO: Prometto di non dire mai «dimostra», direttrice, al massimo «suggerisce con una certa insistenza». Ho costruito una tabella con tre colonne per ciascuna scheda: l'anno della nota, il ruolo che la persona ricopriva allora, e quanti atti discrezionali, cioè scelte non obbligate, quel ruolo permetteva di firmare in quell'anno.
+> «증명한다»는 절대 안 하겠습니다, 국장님. 기껏해야 «꽤 끈질기게 시사한다»까지요. 카드마다 세 칸의 표를 만들었어요. 메모의 연도, 그때 그 사람이 맡은 직책, 그리고 그 직책이 그해에 서명할 수 있었던 재량적, 즉 의무가 아닌 선택의 행위 수.
+LUCA: Spiegalo come lo spiegheresti a tua nonna, perché non ho ancora preso il caffè delle tre.
+> 할머니께 설명하듯 설명해 줘요. 3시 커피를 아직 못 마셨거든요.
+DARIO: Mia nonna capirebbe bene: se una persona non può scegliere niente, non può fare favori. Un cassiere che cambia i soldi con la regola non fa favori, uno che decide le precedenze nella coda sì. Ora, undici persone su dodici avevano, nell'anno della nota, un ruolo con spazi di scelta reali, e per nove di loro lo spazio era ampio, di quelli dove una firma cambia la vita a qualcuno.
+> 할머니는 잘 이해하실 거예요. 아무것도 선택할 수 없는 사람은 호의를 베풀 수 없어요. 규정대로 돈을 바꿔 주는 창구 직원은 호의를 베풀지 않지만 줄의 우선순위를 정하는 사람은 베풀죠. 열한 명은 메모의 해에 실제로 선택의 여지가 있는 직책이 있었고, 그중 아홉 명은 한 번의 서명이 누군가의 삶을 바꿀 만큼 넓은 여지였어요.
+MONTEFORTE: E la dodicesima, o l'undicesima, comunque la voglia chiamare?
+> 그리고 열두 번째, 아니 열한 번째, 뭐라 부르든 그 사람은?
+DARIO: Ecco il mio post-it grigio: la scheda undici ha spazio di scelta uguale a zero, e questo non è un numero basso, è un numero impossibile. Nel 2006 quella persona non poteva scegliere nulla perché non c'era più nessun «lì» da cui scegliere. Diciamo che tra undici persone con un ruolo e una senza, la probabilità che sia un caso è una su qualche migliaio, e dico «qualche migliaio» per non farmi inseguire dal mio professore di statistica.
+> 여기 회색 포스트잇이 있어요. 11번 카드의 선택 여지는 0이고, 이건 낮은 수가 아니라 불가능한 수예요. 2006년에 그 사람은 선택할 수 있는 «그곳» 자체가 이미 없었으니까요. 직책이 있는 열한 명과 없는 한 명 사이에서 우연일 확률은 수천 분의 일쯤이라고 해 두죠. «수천»이라 하는 건 통계학 교수님이 쫓아오지 않게 하려는 거예요.
+FOSSATI: Quel numero, però, ha un limite, e voglio ricordarlo prima che qualcuno si entusiasmi. Una probabilità bassa dice che non è un caso, non che sia un complotto. Può essere un errore di trascrizione del Presidente, una scheda aggiunta da un amico, o una cosa pensata per essere trovata. La statistica, da sola, non sceglie tra queste.
+> 하지만 그 숫자에는 한계가 있고, 누군가 흥분하기 전에 짚고 싶어요. 낮은 확률은 우연이 아니라는 뜻이지 음모라는 뜻이 아니에요. 대통령의 옮겨 적기 실수일 수도, 친구가 보탠 카드일 수도, 찾아내라고 만든 것일 수도 있어요. 통계만으로는 그 사이를 고를 수 없어요.
+DARIO: Ricevuto, Marta, e ne ho un'altra, di statistica, che mi preoccupa di più. Ho contato le parole nelle note: le undici schede coerenti usano, come nota, frasi molto diverse l'una dall'altra, «un trasferimento che non sarebbe arrivato», «una commissione senza un voto contrario», «una pratica ritrovata». La scheda undici ha una frase piana, pulita, in ordine: sembra scritta per un cartello.
+> 알겠어요, 마르타. 그리고 저를 더 걱정시키는 다른 통계가 있어요. 메모의 단어를 세어 봤어요. 일관된 열한 장은 서로 아주 다른 문장을 써요. «오지 않았을 전보», «반대표 하나 없는 위원회», «다시 찾은 서류». 11번은 평평하고 깨끗하고 정돈된 문장이에요. 팻말에 쓰려고 쓴 것 같아요.
+LUCA: Dici che le note vere sono sporche e quelle false sono ordinate. Mi piace come principio, ma lo dico con cautela: lo hanno scritto anche i nostri falsari, quelli di luglio. Gli aggettivi erano sempre troppo giusti.
+> 진짜 메모는 지저분하고 가짜 메모는 정돈돼 있다는 말이군요. 원리로는 마음에 들지만 조심스럽게 말하죠. 7월의 그 위조범들도 그랬어요. 형용사가 늘 지나치게 알맞았어요.
+DARIO: Ed è per questo che l'ho messo come terzo indizio e non come prova. Quarta cosa, forse la più strana: ho provato a chiedermi che cosa uscirebbe se togliessi la scheda undici, e che cosa se la lasciassi. Con undici schede, la lista racconta una rete: istituzioni diverse, anni diversi, un solo fil rouge, la discrezionalità. Con dodici, racconta una rete più un uomo in più, che non fa parte del disegno.
+> 그래서 그걸 증거가 아니라 세 번째 단서로 놓았어요. 네 번째, 아마 가장 이상한 것. 11번을 빼면 무엇이 나오고 두면 무엇이 나올지 자문해 봤어요. 열한 장이면 목록은 네트워크를 이야기해요. 서로 다른 기관, 다른 연도, 하나의 붉은 실, 재량. 열두 장이면 네트워크에 도안에 속하지 않는 한 사람이 더해져요.
+MONTEFORTE: Quel «non fa parte del disegno» è la frase più interessante di tutta la giornata. Un uomo che prepara una lista ordinata non aggiunge per sbaglio una persona che non c'entra. Lo fa per un motivo, e il motivo, per me, vale più di qualunque firma.
+> 그 «도안에 속하지 않는다»는 오늘 하루 중 가장 흥미로운 문장이야. 정돈된 목록을 만드는 사람은 실수로 상관없는 사람을 더하지 않아. 이유가 있어서 하는 거고, 그 이유는 나에게는 어떤 서명보다 가치가 있어.
+LUCA: E penso di sapere quale rischio vede lui. Se noi prendiamo la scheda undici per vera, e la gettiamo sul tavolo di un giornalista, di un ministro o di un giudice, la scheda cade, e cade con tutta la nostra credibilità. Un solo nome falso diventa un martello nelle mani di chi vuole dire che abbiamo fabbricato tutto.
+> 그가 보는 위험이 뭔지 알 것 같아요. 우리가 11번 카드를 진짜로 받아들여 기자나 장관이나 판사의 탁자에 던지면 카드가 무너지고 우리의 신뢰도 같이 무너집니다. 가짜 이름 하나가 우리가 모든 걸 꾸며 냈다고 말하려는 사람 손의 망치가 되는 거죠.
+DARIO: È quello che faceva mia nonna con le nostre uova: ne metteva una guasta tra le dodici, e se qualcuno la rompeva nel piatto, tutti perdevano l'appetito per tutta la settimana. Una guasta, undici buone, e l'umore di tutta la casa avvelenato.
+> 제 할머니가 우리 달걀로 하던 거예요. 열두 개 중 상한 걸 하나 섞어 두고, 누가 그걸 접시에 깨면 모두가 일주일 내내 입맛을 잃었죠. 상한 하나, 좋은 열하나, 온 집안의 기분이 오염되는 거예요.
+MONTEFORTE: Nessun grafico, Dario, ha mai spiegato il rischio così bene, e mi sono già alzata due volte per l'acqua. Passiamo a Marta, perché adesso serve una procedura.
+> 어떤 그래프도 위험을 그렇게 잘 설명한 적이 없어, 다리오. 나는 이미 물을 마시러 두 번 일어났어. 이제 마르타에게 넘기자. 절차가 필요하니까.
+
+# SCENE 7 — IL DODICESIMO NOME
+FOSSATI: La procedura ha cinque passi, e li scrivo sulla lavagna in ordine, perché non voglio che stasera qualcuno decida con l'umore. Primo: isolare. Il cartoncino undici esce dal mazzo e va in una busta a parte, con un'etichetta senza nome. Secondo: non confermare, non smentire, con nessuno. Terzo: proteggere la persona prima di qualunque indagine su di lei.
+> 절차는 다섯 단계이고 순서대로 칠판에 적겠습니다. 오늘 저녁 누군가 기분으로 결정하는 걸 원치 않으니까요. 첫째, 격리. 11번 카드는 묶음에서 빼서 이름 없는 라벨의 별도 봉투에 넣습니다. 둘째, 누구에게도 확인도 부인도 하지 않습니다. 셋째, 그 사람에 대한 어떤 조사보다 먼저 그 사람을 보호합니다.
+MONTEFORTE: Fermati un secondo sul terzo punto, perché è quello che mi interessa. Che cosa vuol dire proteggere una persona che non sa di essere in pericolo, e per la quale non abbiamo alcuna prova di colpa?
+> 셋째에서 잠깐 멈춰. 그게 내 관심사야. 자기가 위험하다는 걸 모르고 유죄의 증거도 없는 사람을 보호한다는 게 무슨 뜻이지?
+FOSSATI: Vuol dire tre cose, direttrice. Primo, nessuno si presenta alla sua porta in modo maldestro, perché una visita di un ufficio pubblico, a un uomo di ottantadue anni, può diventare un'ansia che non finisce. Secondo, non cerchiamo nulla su di lui che lasci una traccia nei registri, per non diventare noi la fonte del danno. Terzo, costruiamo un piano per un contatto, se verrà, ma con una persona che lui sceglie.
+> 세 가지입니다, 국장님. 첫째, 아무도 서투르게 그의 문 앞에 나타나지 않습니다. 공공기관의 방문은 82세 남자에게 끝나지 않는 불안이 될 수 있으니까요. 둘째, 기록에 흔적을 남기는 어떤 조사도 하지 않아 우리가 피해의 원천이 되지 않습니다. 셋째, 접촉이 필요하다면 그가 고르는 사람과 함께하는 계획을 세웁니다.
+GRAZIANI: E il quarto passo è mio, perché è giuridico: la persona del cartoncino undici ha diritto a non essere nominata in nessun atto che possa uscire dal nostro perimetro. Chiedo al dottor Carrera di mettere a verbale che la scheda è «elemento di dubbia genuinità», con nome oscurato, e che la sua riservatezza è condizione dell'intero fascicolo.
+> 넷째 단계는 법률적이라 제 몫입니다. 11번 카드의 사람은 우리 경계 밖으로 나갈 수 있는 어떤 문서에도 이름이 오르지 않을 권리가 있습니다. 카레라 검사님께 카드가 «진정성이 의심되는 요소»이고 이름은 가려지며 그 비밀 보장이 사건 전체의 조건이라고 조서에 기록해 달라고 요청합니다.
+CARRERA: Lo registro, e la richiesta di Graziani mi ha già portato a una conclusione. Il quinto passo, Marta, qual è?
+> 기록하겠습니다. 그리고 그라치아니의 요청으로 이미 한 가지 결론에 이르렀습니다. 마르타, 다섯째 단계는 뭡니까?
+FOSSATI: Il quinto è la domanda che mi fa più paura e che per questo faccio per ultima: perché proprio lui? Una lista falsa si fa con un nome qualsiasi, un impiegato in pensione preso a caso da un annuario. Se il Presidente ha scelto questa persona, tra migliaia, ha scelto con una ragione. E la ragione, se la troviamo, ci dirà più di tutte le altre undici firme messe insieme.
+> 다섯째는 가장 두려운 질문이라 마지막에 합니다. 왜 하필 그 사람인가. 가짜 목록은 연감에서 아무나 골라 퇴직한 직원 한 명을 넣으면 됩니다. 대통령이 수천 명 중 이 사람을 골랐다면 이유가 있어서 고른 겁니다. 그 이유를 찾으면 나머지 열한 개 서명을 합친 것보다 더 많은 걸 알려 줄 겁니다.
+LUCA: E io, per una volta, mi sento in una posizione scomoda: questa persona è una vittima potenziale della nostra stessa indagine. Se avessimo mandato un giornalista, o una pattuglia, o qualcuno di troppo zelante, avremmo fatto proprio quello che il Presidente voleva. Mi dispiace di dire che l'ha fatto con un'eleganza spaventosa.
+> 그리고 저는 이번에는 불편한 입장이에요. 이 사람은 우리 수사 자체의 잠재적 피해자입니다. 기자나 순찰이나 너무 열성적인 누군가를 보냈다면 우리가 대통령이 원한 바로 그걸 했겠죠. 말하기 싫지만 그는 그걸 섬뜩한 우아함으로 해냈어요.
+CARRERA: Non lo dica come se fosse una sconfitta, dottor Benedetti. È una cosa che abbiamo visto in tempo. Un magistrato impara, nei primi anni, che gli errori non si contano da quando li si commette, ma da quando li si scopre. Noi lo abbiamo scoperto prima che lasciasse questa stanza.
+> 패배처럼 말하지 마세요, 베네데티 박사. 제때 알아본 일입니다. 판사는 초년에 오류는 저지른 때부터 세는 게 아니라 알아낸 때부터 센다는 걸 배웁니다. 우리는 그것이 이 방을 떠나기 전에 알아냈습니다.
+EVA: Un'ultima cosa, e la dico io, che sono quella dei registri. Anche il nome, nella scheda undici, ha un dettaglio: sul cartoncino c'è un cognome comune, ma nell'archivio ci sono tre persone di quella città con lo stesso cognome e la stessa iniziale. Il Presidente non ha sbagliato persona, ha scelto una persona con una traccia precisa, perché l'anno di nascita, sulla scheda, è giusto.
+> 마지막 하나는 기록 담당인 제가 말할게요. 11번 카드의 이름에도 디테일이 있어요. 카드에는 흔한 성이 있지만 문서고에는 같은 도시에 같은 성과 같은 머리글자를 가진 사람이 셋 있어요. 대통령은 사람을 착각한 게 아니라 정확한 흔적이 있는 사람을 골랐어요. 카드의 출생 연도가 맞으니까요.
+LUCA: Quindi non è un cognome gettato nel mucchio, ma uno scelto con un anno di nascita che nessuno inventa. Dobbiamo essere più chiari: non è un nome qualunque. È un uomo che il Presidente conosce, e che ha scelto di mettere in lista pur sapendo che non c'entra con i debiti.
+> 그러니 무더기에 던진 성이 아니라 아무도 지어내지 않을 출생 연도와 함께 고른 이름이군요. 더 분명히 해야 합니다. 아무 이름이 아니에요. 대통령이 아는 사람이고, 빚과 관련이 없음을 알면서도 목록에 넣기로 한 사람입니다.
+FOSSATI: Allora aggiungo un sesto passo, perché il quinto non basta. Se è un uomo che il Presidente conosce, deve esserci una storia fra loro, e quella storia sta in un archivio che non è nostro, ma che il dottor Carrera può interrogare con i mezzi che la legge gli concede. Chiedo a Carrera di aprire una ricerca nei registri della Procura, nei limiti, e senza che nessuno del nostro gruppo parli con lui.
+> 그럼 다섯째로는 부족하니 여섯째를 더합니다. 대통령이 아는 사람이라면 둘 사이에 이야기가 있어야 하고 그 이야기는 우리 것이 아니지만 카레라 검사님이 법이 허락한 수단으로 열람할 수 있는 문서고에 있습니다. 검사님께 한도 내에서 검찰청 기록을 조회해 달라고, 그리고 우리 그룹 누구도 그와 이야기하지 않는다는 조건을 요청합니다.
+CARRERA: Autorizzato. Farò io la ricerca, di persona, e stasera, perché in questo ufficio c'è un archivio che nessuno apre da una generazione e che conosce meglio di me i nomi vecchi. Se trovo qualcosa, vi chiamo, e non prima di aver letto due volte.
+> 허가합니다. 제가 직접, 오늘 저녁에 조회하겠습니다. 이 사무실에는 한 세대 동안 아무도 열지 않은 문서고가 있고 저보다 옛 이름을 더 잘 압니다. 무엇이든 찾으면 두 번 읽은 뒤에 전화하겠습니다.
+MONTEFORTE: Mentre il dottor Carrera cerca, io prendo una responsabilità che è mia: che questa conversazione resti nel perimetro. Niente messaggi, niente riassunti per l'ufficio di comunicazione, nemmeno un «a proposito» a pranzo con la ministra. Un nome salvo si perde con una frase sola.
+> 카레라 검사님이 찾는 동안 제 몫의 책임을 지겠습니다. 이 대화는 경계 안에 머문다. 메시지도, 홍보실 요약도, 장관과의 점심에서 «그런데 말이야» 한 마디도 없어요. 지켜 낸 이름은 한 문장으로 잃을 수 있습니다.
+LUCA: Una domanda che mi ronza in testa da un'ora. Se l'undicesimo fosse una trappola, e il Presidente sapesse che l'avremmo scoperta con le nostre tecniche, che cosa pensa che noi faremo adesso?
+> 한 시간 전부터 머릿속에서 맴도는 질문이 있어요. 11번이 함정이고 대통령이 우리가 우리 기술로 그걸 알아낼 줄 알았다면, 그는 우리가 지금 무엇을 할 거라고 생각할까요?
+FOSSATI: Penso che speri che ci mettiamo a cercare quell'uomo, e che nel cercarlo ci muoviamo dove lui può vederci. Ogni mossa di un ufficio pubblico lascia una traccia, e lui è uno che sa leggere le tracce. Per questo la nostra mossa deve essere l'unica che non sembra una mossa: una ricerca d'archivio, dentro casa, di notte.
+> 우리가 그 남자를 찾아 나서고 찾는 동안 그가 볼 수 있는 곳에서 움직이길 바랄 거예요. 공공기관의 모든 움직임은 흔적을 남기고 그는 흔적을 읽을 줄 아는 사람이에요. 그래서 우리의 움직임은 움직임처럼 보이지 않는 유일한 것이어야 합니다. 안에서, 밤에, 문서고를 조회하는 일.
+
+# SCENE 8 — IL PERIMETRO DEI DODICI
+MONTEFORTE: Riassumo per il verbale, e vi chiedo di fermarmi se dico una cosa che non avete detto voi. Sulla lista di dodici, undici schede hanno una firma viva, un incarico attivo nell'anno indicato e una discrezionalità reale. Una no. Su questo siamo d'accordo, e non c'è, per ora, nessun altro modo di leggere.
+> 조서를 위해 요약할게. 제가 하지 않은 말을 하면 멈춰 주세요. 열두 명의 목록에서 열한 장은 살아 있는 서명, 표시된 해의 현직, 실제 재량이 있어. 한 장은 없어. 여기엔 모두 동의하고 지금으로서는 달리 읽을 방법이 없어.
+LUCA: Aggiungo che le undici schede non sono state ancora trasformate in fatti. Un cartoncino con una firma e una nota è una dichiarazione di gratitudine, non un reato. Ogni scheda è un punto di partenza, e per ciascuna dobbiamo trovare la strada in un'altra fonte: un atto, una testimonianza, un movimento di denaro.
+> 열한 장이 아직 사실로 바뀐 건 아니라는 점을 덧붙이겠습니다. 서명과 메모가 있는 카드는 감사의 표현이지 범죄가 아닙니다. 카드마다 출발점이고 각각에 대해 다른 출처에서 길을 찾아야 해요. 행위, 증언, 자금의 움직임.
+GRAZIANI: E il lavoro lo facciamo con la regola dei due riscontri indipendenti. Nessuna scheda diventa un fascicolo di indagine se non ha almeno due fonti che il Presidente non possa aver preparato. Testa e Lanza sono una prima fonte, una seconda la dobbiamo trovare altrove, e non ci basta la cortesia di un testimone che conferma quello che gli diciamo.
+> 그 일은 독립된 두 개의 대조 규칙으로 합니다. 대통령이 준비할 수 없었던 출처가 최소 두 개 없으면 어떤 카드도 수사 서류철이 되지 않습니다. 테스타와 란차가 첫 출처이고 두 번째는 다른 곳에서 찾아야 하며, 우리가 말해 준 걸 확인해 주는 증인의 호의로는 충분하지 않습니다.
+MONTEFORTE: Concordo. E Luca, ti faccio la domanda che non fa nessuno, perché è scomoda e vera. Questa lista, oggi, è un successo o un problema?
+> 동의해. 그리고 루카, 아무도 하지 않는 질문을 할게. 불편하지만 진실한 질문이야. 이 목록은 오늘 성공이야, 문제야?
+LUCA: Tutti e due, ma in un ordine preciso. È un successo perché undici nomi reggono alla verifica, e questo ci dà un perimetro che prima non avevamo: la rete è reale, passa dentro istituzioni vere, e il Presidente non ha mentito sull'essenziale. È un problema perché ora sappiamo che mente nel dettaglio, e che mente con arte.
+> 둘 다예요. 하지만 순서가 정확합니다. 성공인 이유는 열한 이름이 검증을 버텨 우리가 갖지 못했던 경계가 생겼기 때문이에요. 네트워크는 실재하고 실제 기관 안을 지나며 대통령은 본질에 대해서는 거짓말하지 않았어요. 문제인 이유는 이제 그가 세부에서 거짓말을 하고, 기술적으로 한다는 걸 알기 때문입니다.
+MONTEFORTE: Mi interessa quella parola, «arte». Una bugia fatta con arte non è per avere un vantaggio, è per dire una cosa. Il Presidente non ha messo un nome falso per salvare un amico: lo ha messo per mandarci un messaggio, e il messaggio lo leggeremo soltanto quando sapremo chi è quell'uomo.
+> «기술»이라는 말이 흥미로워. 기술적인 거짓말은 이득을 얻으려는 게 아니라 말을 하려는 거야. 대통령은 친구를 구하려고 가짜 이름을 넣은 게 아니야. 우리에게 메시지를 보내려고 넣었고, 그 메시지는 그 남자가 누군지 알 때에야 읽을 수 있어.
+DARIO: Posso dire una cosa non scientifica? Il nome falso mi fa pensare a quando metti il sale nello zucchero: nessuno se ne accorge, e poi, al primo assaggio, uno capisce chi ha preparato la torta. Ci dice come lavora, e non è poco.
+> 비과학적인 말 하나 해도 될까요? 가짜 이름은 설탕에 소금을 넣는 것 같아요. 아무도 눈치채지 못하다가 첫맛에서 누가 케이크를 만들었는지 알게 되죠. 그가 어떻게 일하는지 알려 주고, 그건 적지 않아요.
+FOSSATI: Una proposta pratica per stasera. Nessuno di noi, a nessun titolo, cerca il nome della scheda undici in un motore di ricerca, in un registro, in un elenco telefonico. Non è paranoia: le ricerche lasciano un'impronta, e chi ha costruito questa trappola potrebbe avere un modo di sapere chi cerca che cosa. Lasciamo che sia il dottor Carrera, nel suo archivio chiuso, a fare la prima mossa.
+> 오늘 저녁을 위한 현실적 제안입니다. 우리 중 누구도 어떤 자격으로도 11번 카드의 이름을 검색 엔진이나 기록부나 전화번호부에서 찾지 않습니다. 편집증이 아닙니다. 검색은 흔적을 남기고 이 함정을 만든 사람이 누가 무엇을 찾는지 알 방법이 있을지도 모릅니다. 닫힌 문서고에서 카레라 검사님이 첫 수를 두게 합시다.
+GRAZIANI: E un'ultima precisazione giuridica, per tranquillità di tutti. Non esiste alcuna violazione nell'aver ricevuto la busta: l'ha consegnata un cittadino a una Procura. Non esiste alcun obbligo di rispondere al Presidente: non c'è stata una domanda. Esiste invece un obbligo nostro: non danneggiare una persona sulla base di un documento che sappiamo viziato.
+> 모두의 안심을 위한 마지막 법적 정리입니다. 봉투를 받은 것에는 어떤 위반도 없습니다. 한 시민이 검찰청에 제출한 것이니까요. 대통령에게 답할 의무도 없습니다. 질문이 없었으니까요. 반면 우리에게는 의무가 있습니다. 하자가 있음을 아는 문서에 근거해 한 사람에게 해를 끼치지 않을 것.
+LUCA: È una frase che vorrei appendere nella mensa, accanto al menu di Pina. Una cosa che mi è chiara da quando Giacomo ha detto «una firma morta ha paura»: il Presidente ci ha dato dodici firme per farci fare una scelta, e abbiamo il dovere di non sceglierla come voleva lui.
+> 피나의 메뉴 옆, 식당에 걸고 싶은 문장이에요. 자코모가 «죽은 서명은 겁을 먹는다»고 한 뒤로 분명해진 게 있어요. 대통령은 우리가 선택을 하도록 열두 서명을 줬고 우리는 그가 원한 방식으로 선택하지 않을 의무가 있습니다.
+MONTEFORTE: Allora la seduta è chiusa, e lascio a ciascuno un compito di silenzio. Luca, ti prego, va' a casa, mangia qualcosa che non abbia un'etichetta, e chiama i tuoi genitori. A Todi il pane si fa anche per i giorni in cui la lista non torna, e mi pare che questo sia uno di quelli.
+> 그럼 회의는 끝났고 각자에게 침묵의 과제를 줄게. 루카, 부탁이야. 집에 가서 라벨 없는 뭔가를 먹고 부모님께 전화해. 토디에서는 목록이 맞지 않는 날을 위해서도 빵을 굽는데 오늘이 그런 날 같아.
+LUCA: Lo farò, Clelia, e ti dico una cosa che non è per il verbale. Oggi ho avuto paura una sola volta, e non quando Fossati ha aperto la busta: quando Eva ha detto che l'uomo ha ottantadue anni e una moglie di ottanta. Io, da qualche parte, ho pensato che avremmo potuto arrivare da lui senza pensarci.
+> 그렇게 할게, 클렐리아. 조서에는 안 쓸 말이야. 오늘 무서웠던 건 딱 한 번이고 포사티가 봉투를 열 때가 아니라 에바가 82세 남자와 80세 아내를 말할 때였어. 어딘가에서 나는 생각 없이 그에게 가 버릴 수도 있었다고 생각했거든.
+MONTEFORTE: E per questo ti mando a casa, e non ti manderei con me. È una paura buona, Luca: è quella che ti fa fermare un passo prima. Buona sera, e cerca di dormire, che domani ci aspetta il giorno dopo di un giorno che non è finito.
+> 그래서 집에 보내는 거야. 나와 함께 보내지 않을 거고. 좋은 두려움이야, 루카. 한 걸음 앞에서 멈추게 하는 두려움이니까. 잘 가고 자도록 해. 내일은 끝나지 않은 하루의 다음 날이 기다리니까.
+
+# SCENE 9 — LA «P» E IL PANE [일상]
+LUCA: Ciao, mamma. Ho appena finito di lavare i piatti, e ho davanti una pasta che non è venuta bene perché ho pensato per tutto il tempo a una cosa che non posso raccontare. Dimmi della «P» di stamattina, che mi è arrivata presto e mi ha fatto sorridere.
+> 안녕, 엄마. 막 설거지를 끝냈고 앞에는 잘 안 된 파스타가 있어. 내내 말할 수 없는 걸 생각했거든. 오늘 아침 일찍 와서 웃게 해 준 «P» 이야기를 해 줘.
+TERESA: La «P» era di tuo padre, che quest'anno vuole fare il capo del pane. Ha messo nel testo anche una cosa che a me non piaceva, «P come Prompter», e io gli ho detto che il pane non è un teatro. Lui mi ha risposto con un verso che non ho capito, e poi ha fatto il pane più bello dell'anno, quindi ha vinto.
+> «P»는 올해 빵의 대장이 되고 싶은 네 아버지가 썼어. 내 마음에 안 드는 걸 문자에 넣었더라, «프롬프터의 P». 빵은 극장이 아니라고 했더니 내가 못 알아들은 시구로 대답하고는 올해 제일 예쁜 빵을 구웠어. 그러니 아버지가 이긴 거지.
+ALDO: Passami il telefono, Teresa, ché non è lecito parlare di me in terza persona quando sono nella stanza. Luca, figliolo, ho una battuta per te, e non te la dico per recitare, ma perché da quando abbiamo il telefono nel salotto non c'è più nessuno che mi interrompa nei momenti giusti.
+> 전화 줘, 테레사. 내가 방에 있는데 3인칭으로 말하는 건 허락 안 돼. 루카, 아들아, 너한테 할 대사가 있다. 연기하려는 게 아니라 거실에 전화가 생긴 뒤로 적절한 순간에 끼어들어 줄 사람이 없어서야.
+LUCA: Dimmela, papà, sono pronto. Ho avuto una giornata nella quale ho letto dodici nomi, e ne ho trovato uno solo che non tornava. Se hai una battuta che aiuti a vivere con quello che non torna, ti ascolto.
+> 말해 주세요, 아빠. 준비됐어요. 오늘 열두 이름을 읽었는데 맞지 않는 건 딱 하나였어요. 맞지 않는 것과 사는 법에 도움이 될 대사가 있다면 들을게요.
+ALDO: È di un suggeritore, quindi non è mia: «Quando uno degli attori dice la battuta sbagliata, il suggeritore non lo corregge subito. Aspetta mezzo respiro, perché a volte l'attore ha sbagliato apposta, e il pubblico deve ancora capire se è un errore o una scelta». Per trent'anni ho aspettato quel mezzo respiro, figliolo, e mi ha salvato più volte di quanto sappia.
+> 프롬프터의 말이라 내 말은 아니야. «배우가 틀린 대사를 말하면 프롬프터는 바로 고치지 않는다. 숨 반 번을 기다린다. 때로 배우가 일부러 틀렸고 관객은 그게 실수인지 선택인지 아직 모르니까.» 30년 동안 그 숨 반 번을 기다렸고, 아들아, 그게 나를 아는 것보다 더 많이 구했단다.
+LUCA: Mezzo respiro. È più o meno quello che mi ha detto oggi una collega in altre parole, ma tu l'hai detto meglio. A volte un nome sbagliato è una scelta di qualcun altro, e non vuole essere corretto subito: vuole essere guardato.
+> 숨 반 번. 오늘 동료가 다른 말로 비슷하게 말했는데 아빠가 더 잘 말하시네요. 틀린 이름은 때로 다른 사람의 선택이고 바로 고쳐지길 원하지 않고 바라봐지길 원하는 거죠.
+TERESA: Aldo, ridammi il telefono, che sta finendo il pane e ho una cosa da dire a Luca. Figlio mio, tu non mi racconti il lavoro e io non lo chiedo, ma dalla voce capisco quando una cosa riguarda una persona. Chi è, che hai in testa una persona e non una carta?
+> 알도, 전화 돌려줘. 빵이 다 되어 가고 루카에게 할 말이 있어. 아들아, 너는 일 얘기를 안 하고 나도 안 묻지만 목소리로 일이 사람에 관한 건지 알아. 종이가 아니라 사람을 머릿속에 둔 건 누구니?
+LUCA: Non posso dirtelo, mamma, e non perché non mi fido: perché è una persona che non sa ancora di essere nel mio lavoro, e voglio che quando lo saprà, se lo saprà, l'abbia saputo da qualcuno che lo rispetta. Posso dirti solo che è un uomo anziano, come papà, e che vorrei che nessuno lo trattasse male.
+> 말할 수 없어, 엄마. 못 믿어서가 아니라 그 사람이 아직 자기가 내 일 속에 있는지 모르고, 알게 된다면 그를 존중하는 사람에게서 알게 되길 바라서야. 아빠 같은 나이 든 남자라는 것만 말할 수 있어. 누구도 그를 함부로 대하지 않았으면 해.
+TERESA: Allora ti dico quello che dico al fornaio quando mi porta il pane duro: trattalo come se fosse tuo padre. E se hai bisogno di un modo per farlo, mandalo da noi, a Todi, e qui lo trattiamo noi, che di vecchi ne sappiamo.
+> 그럼 딱딱한 빵을 가져온 빵집 주인에게 하는 말을 해 줄게. 네 아버지처럼 대해. 그리고 방법이 필요하면 토디로 보내. 노인은 우리가 잘 아니까 여기서 우리가 대할게.
+LUCA: Lo terrò a mente, mamma. Domenica, per Ferragosto, vengo con il treno delle otto, e porto qualcosa di buono dal forno sotto il Palazzo. Se ti capita, tieni da parte un barattolo di quella marmellata di limoni, quella con la buccia, che mi manca già.
+> 기억해 둘게, 엄마. 일요일, 페라고스토에 8시 기차로 갈게. 팔라초 아래 빵집에서 맛있는 걸 가져갈게. 괜찮으면 껍질이 들어간 그 레몬 마멀레이드 한 병은 남겨 줘. 벌써 그리워.
+ALDO: Ho una sola raccomandazione, figliolo, e ti passo anche la mia benedizione teatrale. Quando c'è un pubblico che non conosci, entra in scena con una battuta semplice. Le battute complicate si dimenticano al primo applauso, e le semplici restano.
+> 아들아, 부탁은 하나뿐이고 연극식 축복도 같이 줄게. 모르는 관객이 있을 땐 단순한 대사로 무대에 들어서라. 복잡한 대사는 첫 박수에 잊히지만 단순한 대사는 남는다.
+TERESA: Basta, adesso mangia, che si fa freddo. La «P» di domani te la mando alle sette, e dentro ci sarà il pane, la salvia e la buona notte. Dormi, figlio mio, e ricordati che uno che si preoccupa per un uomo anziano non ha niente da farsi perdonare.
+> 그만하고 이제 먹어, 식어. 내일의 «P»는 7시에 보낼게. 빵과 세이지와 잘 자라는 말이 들어 있을 거야. 자렴, 아들. 나이 든 사람을 걱정하는 사람은 용서받을 게 없단다.
+LUCA: Buonanotte, mamma, buonanotte papà. Mi avete dato più oggi, senza saperlo, di una riunione di quattro ore. Salutatemi il pane, e il cane del vicino, e ditegli che sto arrivando.
+> 잘 자요, 엄마, 아빠. 두 분은 모르는 채 오늘 네 시간짜리 회의보다 더 많이 주셨어요. 빵과 이웃집 개에게 안부 전해 주시고 가고 있다고 말해 주세요.
+
+# SCENE 10 — L'ESPOSTO DEL NOVANTOTTO
+CARRERA: Sono le ventidue e dieci, e chiamo dal mio studio dopo aver letto due volte quello che sto per dirvi, come promesso. Siete in tre, vero? Luca, Marta e Graziani? Bene, perché quello che ho trovato lo voglio dire una volta sola e con la voce di chi non ci crede ancora.
+> 밤 10시 10분이고 약속대로 두 번 읽은 뒤 서재에서 전화합니다. 세 분 맞죠? 루카, 마르타, 그라치아니? 좋습니다. 찾은 것을 한 번만, 아직도 믿기지 않는 사람의 목소리로 말하고 싶으니까요.
+FOSSATI: Siamo qui, dottore, in vivavoce nella sala sicura, e nessuno dice una parola finché non ha finito. Registro l'ora: ventidue e dodici, e annoto che la chiamata proviene da una linea protetta.
+> 여기 있습니다, 검사님. 보안실에서 스피커폰이고 말씀이 끝날 때까지 아무도 말하지 않습니다. 시각을 기록합니다. 22시 12분, 보호 회선에서 온 통화임을 적습니다.
+CARRERA: Sono sceso nell'archivio del seminterrato, quello dei registri del millenovecentonovantotto e dintorni, che l'ufficio conserva in schedari di cartone. Ho cercato il nome della scheda undici, quello vero, che non pronuncio nemmeno qui: il cognome è breve, comincia con la «B», e nel registro esposti ho trovato due righe a suo nome.
+> 1998년 전후의 기록을 판지 서류함에 보관하는 지하 문서고에 내려갔습니다. 11번 카드의 이름, 진짜 이름을 찾았어요. 여기서도 발음하지 않겠습니다. 성은 짧고 «B»로 시작하며 진정서 대장에서 그의 이름으로 된 두 줄을 찾았습니다.
+LUCA: Due righe, in un registro di una Procura. Dottore, non mi dica che l'uomo era un imputato, perché non lo reggerei.
+> 검찰청 대장에 두 줄이라니요. 검사님, 그가 피의자였다고는 말하지 마세요. 견디지 못할 것 같아요.
+CARRERA: Non era un imputato. Era un cancelliere della Procura, in servizio per più di trent'anni, ed era il firmatario di un esposto, cioè di una segnalazione, spedito a fine novantotto al Procuratore e, in copia, a un organo di vigilanza della magistratura. La segnalazione riguardava il modo in cui erano stati assegnati alcuni procedimenti, per un periodo di pochi mesi, a un collegio di un tribunale di Roma.
+> 그는 피의자가 아니었습니다. 30년 넘게 근무한 검찰청 서기였고, 98년 말 검사장과 사본으로 사법부 감독 기관에 보낸 진정서, 즉 신고서의 서명자였습니다. 신고 내용은 몇 달 동안 로마 법원의 한 재판부에 몇몇 소송이 배당된 방식에 관한 것이었어요.
+GRAZIANI: Dimmi che il collegio aveva un presidente, Carrera, e non dirmi chi, perché sto già scrivendo la tua frase prima che tu la dica.
+> 그 재판부에 재판장이 있었다고 말해요, 카레라. 누구인지는 말하지 말고요. 말하기도 전에 이미 그 문장을 받아 적고 있으니까요.
+CARRERA: Il collegio aveva un consigliere che funzionava di fatto da presidente nelle udienze di quel periodo, e l'esposto lo indicava per nome, con una frase che ho riletto tre volte: «Si segnala l'opportunità di verificare l'assegnazione dei procedimenti presso il collegio presieduto di fatto dal consigliere Adalberto Sanvitale». L'esposto è stato archiviato nel marzo del novantanove, senza accertamenti.
+> 그 재판부에는 당시 변론에서 사실상 재판장 역할을 한 판사가 있었고, 진정서는 그를 이름으로 지목했습니다. 세 번 다시 읽은 문장입니다. «사실상 아달베르토 산비탈레 판사가 주재하는 재판부의 소송 배당을 확인할 필요성을 알린다.» 진정서는 99년 3월 아무런 확인 없이 종결되었습니다.
+FOSSATI: Quindi l'uomo del cartoncino undici è la persona che una volta ha segnalato il Presidente, e che per questo, ventinove anni dopo, è stato messo nella sua lista. Dottore, mi dica che non è una vendetta.
+> 그러니 11번 카드의 남자는 한때 대통령을 신고했던 사람이고 그래서 29년 뒤 그의 목록에 올랐군요. 검사님, 복수가 아니라고 말해 주세요.
+CARRERA: Non lo so, Marta, e non lo dirò finché non lo so. Può essere una vendetta, può essere un avvertimento, può essere l'unico modo che il Presidente ha trovato per fare l'unica cosa che non può dire: che c'è un uomo che lo ha visto da vicino e non è stato ascoltato. Una cosa so con certezza: se oggi avessimo bussato alla porta del signor Basso, lo avremmo trovato soltanto con la sua dignità e con una storia che nessuno gli ha mai chiesto.
+> 모르겠습니다, 마르타. 알기 전에는 말하지 않을 겁니다. 복수일 수도, 경고일 수도, 대통령이 할 수 없는 한 가지를 하려는 유일한 방법일 수도 있어요. 자기를 가까이서 보았지만 아무도 귀 기울이지 않은 한 남자가 있다는 것. 확실한 건 하나입니다. 오늘 바소 씨의 문을 두드렸다면 그의 존엄과 아무도 묻지 않은 이야기만 만났을 겁니다.
+LUCA: Basso. Il cancelliere si chiama Aurelio Basso, e adesso lo dico io, in una stanza protetta, tra noi, per l'ultima volta. Dottore, non è un nome nella lista del Presidente: è l'unico nome che non ha dato a nessuno, e l'ha messo tra quelli che dava a noi, e lo ha fatto con una firma che sapeva che avremmo smascherato.
+> 바소. 서기의 이름은 아우렐리오 바소이고, 지금 보호된 방에서 우리끼리 마지막으로 제가 말합니다. 검사님, 이건 대통령 목록의 이름이 아닙니다. 그가 누구에게도 준 적 없는 유일한 이름이고 우리에게 주는 이름 사이에 끼워 넣었으며, 우리가 들춰낼 줄 알았던 서명과 함께 넣은 겁니다.
+CARRERA: Non so se ha voluto che lo scoprissimo, o se ha voluto soltanto che lo cercassimo. In un caso o nell'altro, adesso c'è un uomo di ottantadue anni che ha una cosa che il Presidente teme, e che forse nemmeno lui sa di avere. Domani, alle nove, in questo ufficio, decidiamo come arrivare da lui con la mano più leggera che abbiamo.
+> 우리가 그걸 알아내길 바랐는지 찾기만 바랐는지는 모르겠습니다. 어느 쪽이든 지금 82세 남자가 대통령이 두려워하는 것을 갖고 있고, 아마 본인도 모를 겁니다. 내일 아침 9시에 이 사무실에서 가장 가벼운 손으로 그에게 다가갈 방법을 정합시다.
+LUCA: Dottore, un'ultima cosa, e la dico io perché ho visto troppe cose finire male con una frase detta in ritardo. Il Presidente ha detto «io le do la casa». Credo che stasera, per la prima volta, abbiamo capito dove tiene la porta.
+> 검사님, 마지막으로 하나. 늦게 한 말 때문에 너무 많은 일이 잘못되는 걸 봐서 제가 말합니다. 대통령은 «집을 드리겠다»고 했죠. 오늘 밤 처음으로 그가 문을 어디에 두는지 알게 된 것 같아요.
+
+# EXPRESSIONS
+reggere alla verifica | 검증을 견디다 | Undici nomi reggono alla verifica.
+fare quadrare i conti | 계산을 맞추다 | 날짜와 직책이 맞아떨어지다
+il dato avvelenato | 오염된 자료 | 믿길 만큼 진짜인 거짓
+un riscontro | 대조·확인 결과 | 독립된 출처가 같은 말을 한다
+la catena di custodia | 증거 보관 사슬 | 누가 언제 손댔는가를 기록
+atto spontaneo | 자발적 행위 | 요청이나 조건 없는 제출
+la pressione | 필압 | 펜이 종이를 누른 정도
+una firma calcata | 베낀 서명 | 겁먹은 듯 멈칫하는 획
+nessuno firma due volte allo stesso modo | 아무도 같은 방식으로 두 번 서명하지 않는다 | 변이는 살아 있는 손의 증거
+la discrezionalità | 재량 | 의무가 아닌 선택의 여지
+è una pista, non una prova | 단서이지 증거가 아니다 | 통계는 어디를 볼지만 알려 준다
+ogni nome si regge o cade da solo | 모든 이름은 각자 서거나 넘어진다 | 하나의 가짜가 나머지를 무너뜨리지 않게
+proteggere prima di indagare | 조사 전에 보호하다 | 무고한 사람 우선
+fermarsi un passo prima del perché | 「왜」 한 걸음 앞에서 멈추다 | 모순과 설명을 구분
+un primo bis | 한 번 더 | 리가토니 한 번 더
+ne prendete ancora un po'? | 조금 더 드실래요? | 식당 일상 표현
+mi passi il pane | 빵 좀 주세요 | 식탁 표현
+un esposto | 진정서·신고서 | 행정·사법 기관에 보내는 서면 신고
