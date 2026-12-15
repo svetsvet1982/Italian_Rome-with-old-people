@@ -1,0 +1,357 @@
+# META
+part: 4
+ep: 13
+title_it: La notte dei documenti
+title_ko: 문서의 밤
+subtitle: 12월 15일 화요일 18:00~12월 16일 06:15 — 테베레 강변 팔라초의 «지도 홀»에서 열세 번째 의자에 앉아 «귀» 노릇을 한 한 시간, 그리고 팔라초 작전실에서 합법적으로 확보한 공개 자료와 관찰 기록만으로 벽에 세운 시간표; 날짜끼리 맞춰 보고, 맞지 않는 이야기(모순)를 찾고, 색깔 카드와 A·B·C 등급을 붙이고, 우리 자신의 편향을 시험하는 밤
+level: A2 일상 + B1 서사 + B2 전문(타임라인·모순 탐지·출처 등급)
+setting: 로마 12월 15일 화요일 17:58 팔라초 사르토리오-베나치 «Sala dei Cartografi»(12석+13번째 의자) → 19:10 «Da Gigetto» 수플리 저녁 → 21:20 토디와 가족 통화 → 22:00 AISE 팔라초 작전실(시간표 벽) → 02:10 심야 빵집 코르네토 아침 → 03:00 다리오의 커피와 모순 목록 → 03:50 편향 점검 → 수요일 06:12 새벽
+technique: 타임라인·모순 탐지 — 서로 다른 출처의 날짜와 시각을 한 축에 올려 놓고 «맞지 않는 이야기»를 찾는 방법. ① 출처 코드(공개 문서·직접 관찰·타인의 진술·가설)를 색깔 카드로 구분 ② 줄(레인)마다 사건을 시간순 배치 ③ 연결마다 A·B·C 등급 ④ 모순은 먼저 «우리가 잘못 읽었나?»(시간대·템플릿·오기)부터 의심 ⑤ 확증 편향 점검: 날짜를 옮겨 보는 시험, 우연의 기준선, 악마의 변호인 ⑥ 합법적으로 얻은 것만 쓰고 출처 기록부를 남김
+note: 화요일 저녁 루카는 테이블의 «귀»로 한 시간 동안 아무것도 쓰지 않고 듣다가 «서명할 서류 폴더»가 놓이자 그라치아니가 정한 문장을 말하고 자리를 뜨고, 밤에는 팀이 공개 문서와 직접 관찰만으로 협의 마감일·산 크리스토포로 기금 입금일·초안 버전 날짜·테이블의 날짜를 한 벽에 놓고 안 맞는 이야기를 찾습니다. 모든 인물·기관·사건은 허구이며, 합법적으로 얻은 자료만 쓰는 방법을 연습하는 이야기입니다. 표현 초점: 날짜와 순서 말하기(prima / dopo / entro / a partire da), 「non torna」, 「da firmare per presa visione」, 가설과 근거를 구분하는 B2 표현.
+next: 4부 14화 «La contromossa»: 수요일 새벽, 정부 공개 사이트의 한 줄이 밤사이 바뀝니다. 상대가 팀의 관심을 눈치챘다면 이제부터 날아오는 «너무 잘 맞는 정보»는 선물일까, 함정일까? 팀은 역정보를 가려내는 법을 배웁니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 테이블의 열세 번째 의자(«귀»)에 앉은 뒤 서류가 놓이자 퇴장, 커피에 까다로움
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 건조한 위트, 밤샘 작업의 규칙 수호자
+DARIO | 다리오 피오레 — 분석관, 음식 비유 중독, 새벽 3시 커피 담당
+MARIA | 마리아 보르그 — 분석가, 출처·편향 점검 담당, 루카에게 tu
+CAMILLA | 카밀라 데 안젤리스 — 감정사, 색깔 카드와 날짜·필체 담당, 악마의 변호인 역
+NANDO | 난도 에스포지토 — 운전 담당(50, 나폴리 출신 전직 랠리 드라이버), 미신과 수다
+GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 출처 기록부와 합법의 선 담당
+SEGRETARIO | 테이블의 비서(이름 없음) — 정중하고 차가운 사회자 역
+FALCHI | 엔리코 팔키 — 재단 감사(60), 짧은 회색 수염과 반달 안경, 물만 마심, 테이블을 여는 사람
+RENZI | 토마소 렌치 — 에너지 시장 규제기관 도매시장국장(47), 마지막으로 도착
+VERBRUGGEN | 한스 베르브루겐 — 벨기에 로비스트, 말솜씨가 좋고 늘 웃음
+BASSANELLI | 엘레나 바사넬리 교수 — 재단 회장, 우아한 말투
+VANNI | 피에로 반니 변호사 — 재단 이사, 신중함
+GENTILI | 마우로 젠틸리 박사 — 은행 «Banca Tiberina» 담당자
+LORENZINI | 사라 로렌치니 변호사 — 규제·계약 전문 변호사
+LONGHI | 페데리코 롱기 몬시뇰 — 재단 사무총장 사제, 약속대로 «어리석은 질문»을 함
+JANSSENS | 피트 얀선스 — CESE 보증시장국, 브뤼셀에서 영상으로 참석(음성 지연)
+GIGETTO | 지제토 — «Da Gigetto» 로스티체리아 주인, 로마식 입담
+TERESA | 테레사 베네데티 — 69세, 루카의 어머니, 토디에서 전화로 «먹었니?»
+ALDO | 알도 베네데티 — 72세, 루카의 아버지, 은퇴한 극장 프롬프터
+
+# SCENE 1 — SALA DEI CARTOGRAFI: LA TREDICESIMA SEDIA
+SEGRETARIO: Dottor Benedetti, buonasera: sono il segretario del tavolo, e non le dirò il mio nome, perché qui i nomi si usano soltanto a cose finite. Il suo posto è quello sotto la carta del Tevere, contro il muro, con il cuscino rosso: non ha un tavolo davanti, soltanto una sedia, la tredicesima, come da invito.
+> 베네데티 박사님, 안녕하십니까. 저는 테이블의 비서이고 이름은 말씀드리지 않겠습니다. 여기서 이름은 일이 다 끝난 뒤에야 쓰기 때문입니다. 자리는 테베레 지도 아래 벽 쪽 붉은 쿠션 의자입니다. 앞에 탁자는 없고 의자만 있습니다. 초대장대로 열세 번째 의자입니다.
+LUCA: La ringrazio, a un ospite che deve soltanto ascoltare basta una sedia onesta. Mi permetta una domanda pratica, da uomo che odia aspettare: l'orologio sul camino è giusto?
+> 감사합니다. 듣기만 하는 손님에게는 정직한 의자 하나면 충분하죠. 기다리는 걸 싫어하는 사람으로서 실무적인 질문 하나 드려도 될까요? 벽난로 위 시계는 정확합니까?
+SEGRETARIO: Ritarda di quattro minuti da quando frequento questa sala, e nessuno ha il coraggio di sistemarlo, perché ritarda in modo regolare e qui la regolarità è considerata una virtù. Il suo orologio al polso, dottore, è più affidabile: gli ospiti arrivano per le sei, ma c'è sempre qualcuno che si fa trovare già seduto, e qualcuno che si fa aspettare.
+> 제가 이 홀에 다닌 뒤로 늘 사 분씩 늦는데 아무도 고칠 용기가 없습니다. 규칙적으로 늦기 때문이고, 여기서는 규칙성이 미덕으로 여겨지니까요. 박사님 손목시계가 더 믿을 만합니다. 손님들은 여섯 시에 맞춰 오지만 늘 이미 앉아 있는 사람이 있고, 기다리게 만드는 사람이 있습니다.
+FALCHI: Qui, dottore, l'acqua è di rubinetto ed è l'unica cosa del palazzo senza pedigree. Io sono arrivato alle cinque e cinquanta, perché ho sempre pensato che chi controlla i conti debba vedere entrare la gente, e non lasciarsi vedere mentre entra.
+> 박사님, 여기 물은 수돗물이고 이 궁에서 족보가 없는 유일한 것입니다. 저는 다섯 시 오십 분에 왔습니다. 회계를 보는 사람은 사람들이 들어오는 걸 봐야지, 들어오는 모습을 보여선 안 된다고 늘 생각했거든요.
+BASSANELLI: Benvenuto, dottore: la sala è fredda perché la caldaia è del Seicento, ma la compagnia, vedrà, scalda abbastanza. Se qualcuno le chiede perché lei sia qui senza parlare, risponda pure che ha il compito più antico del mondo, quello del testimone che non ha fretta.
+> 환영합니다, 박사님. 홀이 추운 건 보일러가 십칠 세기 것이어서지만, 보시면 사람들이 충분히 데워 줄 겁니다. 말도 없이 왜 여기 앉아 있느냐고 누가 물으면 세상에서 가장 오래된 임무, 서두르지 않는 증인의 임무라고 답하세요.
+LUCA: Grazie, professoressa: è un compito che mi riesce quando nessuno mi offre il caffè, perché devo concentrarmi per non desiderarlo. Posso solo chiedere se la posizione delle sedie è stabilita, o se qualcuno si siede dove capita?
+> 감사합니다, 교수님. 아무도 커피를 권하지 않을 때 잘 해내는 임무입니다. 커피를 바라지 않으려면 집중해야 하니까요. 의자 배치가 정해져 있는지, 아니면 아무 데나 앉는 건지 여쭤도 될까요?
+BASSANELLI: Le sedie sono dodici e il mazzo di posti è sempre lo stesso da anni: ognuno prende il suo senza guardare il cartoncino. Soltanto la sedia a capotavola è vuota, e vuota deve restare: non è per dimenticanza, è per rispetto, e chi ha il buon gusto di chiederlo, di norma, ha anche quello di non insistere.
+> 의자는 열두 개이고 자리는 몇 해째 같습니다. 다들 카드는 보지도 않고 제 자리에 앉아요. 상석 의자 하나만 비어 있는데 비어 있어야 합니다. 잊어서가 아니라 존중 때문이고, 그걸 물을 만큼 예의 바른 사람은 보통 더 캐묻지 않을 만큼도 예의 바르지요.
+VANNI: Buonasera a tutti, scusate se arrivo con il fiato corto: il portone, come sempre, apre quando vuole lui. Dottore, lei è l'ospite di cui parlava il segretario? Piacere, Vanni: sono quello che di solito legge i verbali, e questa sera, per fortuna, non ce n'è nessuno.
+> 모두 안녕하세요, 숨이 차서 미안합니다. 문이 늘 그렇듯 제멋대로 열려서요. 박사님이 비서가 말하던 손님이십니까? 반니입니다. 저는 보통 회의록을 읽는 사람인데 오늘 밤은 다행히 회의록이 없군요.
+LONGHI: Buonasera a tutti, e che la pace sia con questa sala, che ne ha viste di più strane. Mi siedo accanto a Elena, se non dispiace, perché alla mia età si preferisce vicino alla lampada, anche quando si ascolta soltanto.
+> 모두 안녕하세요. 더 이상한 것도 많이 본 이 홀에 평화가 있기를. 엘레나 옆에 앉겠습니다, 괜찮다면요. 제 나이에는 듣기만 할 때도 등불 가까이가 좋거든요.
+GENTILI: Gentili, Banca Tiberina: mi scuso per l'impermeabile bagnato, ma ho attraversato il ponte a piedi per liberare la testa. Se il dottor Benedetti ha freddo, il mio impermeabile resta bagnato ma è a sua disposizione, e la presa visione di un impermeabile non si firma.
+> 젠틸리, 티베리나 은행입니다. 젖은 비옷은 죄송합니다. 머리를 비우려고 다리를 걸어서 건넜거든요. 베네데티 박사님이 추우시면 비옷은 젖었지만 쓰셔도 좋아요. 비옷의 열람 확인은 서명하지 않아도 되니까요.
+VERBRUGGEN: Fontana o Benedetti, chi ascolta non ha cognome: sono contento di vedere che il mio invito a pranzo ha prodotto un frutto, anche se non pensavo che fosse un frutto così silenzioso. Mi dica solo se la tagliatella che le ho consigliato all'Orologio l'ha convinta.
+> 폰타나든 베네데티든 듣는 사람에게 성은 없지요. 제 점심 초대가 열매를 맺어서 기쁩니다. 이렇게 조용한 열매일 줄은 몰랐지만요. 오롤로조에서 권한 탈리아텔레는 마음에 드셨는지만 말씀해 주세요.
+LUCA: Era buona, dottor Verbruggen, e rifiutare il suo conto è stato più difficile che rifiutare i suoi cinquantamila euro. Stasera però il mio ruolo è soltanto ascoltare, quindi le prometto di non rispondere neppure alle domande sulla pasta.
+> 맛있었습니다, 베르브루겐 박사님. 계산을 거절하는 게 오만 유로를 거절하는 것보다 어려웠죠. 하지만 오늘 밤 제 역할은 듣는 것뿐이니, 파스타 질문에도 답하지 않겠다고 약속드립니다.
+JANSSENS: Buonasera da Bruxelles, mi sentite? Qui il ritardo è di mezzo secondo, quindi se rispondo dopo che avete già cambiato argomento, vi prego di considerarlo una virtù europea: pensiamo prima di parlare, e poi parliamo comunque.
+> 브뤼셀에서 안녕하세요, 들리십니까? 여기선 지연이 반 초라서, 제 대답이 여러분이 주제를 바꾼 뒤에 나가더라도 유럽적 미덕으로 봐 주세요. 먼저 생각하고 어차피 말하니까요.
+RENZI: Chiedo scusa, il Lungotevere a quest'ora è una confessione collettiva, e il portone dà solo ascolto a chi bussa con il giusto numero di dita. Vedo che il tavolo non è cominciato senza di me, segno che non era davvero cominciato.
+> 죄송합니다. 이 시간 테베레 강변은 집단 고해성사이고 문은 손가락 수를 맞게 두드리는 사람 말만 듣더군요. 제가 없이는 테이블이 시작되지 않았다니, 아직 진짜로 시작하지 않았다는 뜻이겠죠.
+FALCHI: Direttore, il tavolo è cominciato quando è entrato il primo di noi, e lei ha soltanto cambiato l'acustica. Ora che siamo tutti, dichiaro aperta la sera: tre punti, in ordine, lo stato delle regole, lo stato delle garanzie e la finestra, e una sola regola per tutti, che nessuno ha detto niente che non sia già pubblico o non lo diventerà presto.
+> 국장님, 테이블은 우리 중 첫 사람이 들어왔을 때 시작됐고 국장님은 음향만 바꾸셨습니다. 이제 모두 모였으니 저녁을 선언합니다. 순서대로 세 안건입니다. 규칙의 상태, 보증의 상태, 그리고 창. 규칙은 하나, 여기서 아무도 이미 공개됐거나 곧 공개될 것 말고는 말하지 않았다는 것입니다.
+
+# SCENE 2 — SALA DEI CARTOGRAFI: «REGOLE», «GARANZIE», «FINESTRA»
+RENZI: Comincio dalle regole, se mi consente la precedenza dell'ultimo arrivato: una buona regola non si impone, si lascia maturare, come un formaggio che nessuno ha messo in frigorifero. L'Autorità non scrive, riceve: riceve osservazioni, e un'osservazione ripetuta da tre voci diverse comincia a somigliare a un principio.
+> 규칙부터 시작하겠습니다. 마지막에 온 사람에게 우선권을 주신다면요. 좋은 규칙은 강요하는 게 아니라 숙성시키는 것이고, 냉장고에 넣지 않은 치즈 같은 겁니다. 기관은 쓰지 않고 받습니다. 의견을 받는데 서로 다른 세 목소리가 반복한 의견은 원칙처럼 보이기 시작하지요.
+LORENZINI: E io aggiungo la parte che non piace ai poeti: in diritto non si dice mai «eccezione», si dice «principio». L'eccezione si impugna, il principio si cita, e una norma che nasce come principio ha già vinto metà della causa prima di essere scritta.
+> 저는 시인들이 싫어할 부분을 더하겠습니다. 법에서는 절대 «예외»라고 하지 않고 «원칙»이라고 합니다. 예외는 다투고 원칙은 인용하지요. 원칙으로 태어난 규정은 쓰이기도 전에 소송의 절반을 이긴 겁니다.
+LONGHI: Mi perdoni, avvocata, forse la mia è una domanda sciocca, e le prometto di farne altre: «principio» di che cosa, esattamente? Se mi si chiede di sostenere un principio, vorrei sapere a chi serve quando il prezzo sale, e a chi quando scende.
+> 죄송합니다, 변호사님. 어리석은 질문일지 모르는데 앞으로도 몇 개 더 하겠다고 약속합니다. 정확히 무엇의 «원칙»입니까? 원칙을 지지해 달라는 요청을 받으면 가격이 오를 때 누구에게 도움이 되는지, 내릴 때는 누구에게 도움이 되는지 알고 싶습니다.
+FALCHI: Le risponderò con una frase da revisore, monsignore: serve a chi deve poter contare sui propri conti. Un investitore che sa di essere pagato, qualunque cosa accada alle regole, investe di più, e questo, alla fine, porta beneficio a tutti.
+> 감사 담당의 문장으로 답하겠습니다, 몬시뇰. 자기 회계를 믿을 수 있어야 하는 사람에게 도움이 됩니다. 규칙이 어떻게 바뀌어도 지급받는다는 걸 아는 투자자는 더 투자하고, 결국 모두에게 이익이 됩니다.
+LONGHI: Alla fine, dottor Falchi, è la frase che i poveri sentono più spesso: «alla fine». E chi paga la bolletta prima della fine, è incluso nel «tutti», oppure è una persona che aspetta in cortile?
+> 팔키 박사님, «결국»은 가난한 사람들이 가장 자주 듣는 말입니다. 끝나기 전에 전기요금을 내는 사람은 «모두»에 들어갑니까, 아니면 마당에서 기다리는 사람입니까?
+RENZI: È incluso indirettamente, monsignore, ed è un avverbio che la regolazione usa con rispetto. Se la stabilità dei pagamenti riduce il costo del capitale, il vantaggio, per costruzione, arriva a valle: lentamente, ma arriva.
+> 간접적으로 포함됩니다, 몬시뇰. 규제가 존중을 담아 쓰는 부사지요. 지급 안정성이 자본 비용을 줄이면 이익은 구조상 하류로 내려옵니다. 천천히, 그래도 옵니다.
+GENTILI: Passo alle garanzie, che sono la mia parte e la meno poetica. Una banca emette una lettera di garanzia solo se la regola intorno è stabile: se la regola può cambiare, il rischio costa di più, e un rischio che costa di più si paga con un tasso più alto, che qualcuno, prima o poi, ritrova nel conto.
+> 보증으로 넘어가겠습니다. 제 몫이고 가장 덜 시적인 부분입니다. 은행은 주변 규칙이 안정적일 때에만 보증서를 발행합니다. 규칙이 바뀔 수 있으면 위험이 더 비싸지고, 더 비싼 위험은 더 높은 금리로 치르며, 그 금리를 누군가는 언젠가 청구서에서 다시 만나지요.
+VERBRUGGEN: E qui la bellezza dell'architettura: se la garanzia è solida, la regola può essere leggera; se la regola è solida, la garanzia può essere gentile. Ho passato trent'anni a spiegare ai ministri che le due cose sono una sola cosa, e i ministri lo capiscono sempre, di solito il giorno dopo la scadenza.
+> 여기에 건축의 아름다움이 있지요. 보증이 단단하면 규칙은 가벼워도 되고 규칙이 단단하면 보증은 상냥해도 됩니다. 저는 삼십 년 동안 장관들에게 이 둘이 한 가지라고 설명했고 장관들은 늘 이해합니다. 보통 마감 다음 날에요.
+JANSSENS: Se posso intervenire con il mio mezzo secondo di ritardo: la bozza tecnica è matura e il consenso del gruppo di lavoro è il passo successivo. Le finestre di consultazione le fissa il programma di lavoro, che è pubblico, quindi non posso anticipare nulla, ma chi legge bene può capire la seconda settimana di gennaio.
+> 반 초 늦은 목소리로 끼어들어도 된다면, 기술 초안은 성숙했고 실무그룹 합의가 다음 단계입니다. 협의 창은 공개된 업무 프로그램이 정하므로 제가 앞서 말할 수는 없지만, 잘 읽는 사람은 일월 둘째 주를 짐작할 수 있습니다.
+VERBRUGGEN: Non chiediamo di anticipare, Piet, chiediamo di non essere sorpresi, che è un diritto più modesto e molto più utile. La finestra, signori, è quella tra l'apertura della prossima consultazione e la pubblicazione del calendario: dopo il calendario ogni cosa diventa urgente, e l'urgenza è il miglior alleato delle regole ben preparate.
+> 앞서 알려 달라는 게 아닙니다, 피트. 놀라지 않게 해 달라는 거지요. 더 소박하고 훨씬 쓸모 있는 권리입니다. 여러분, 창이란 다음 협의가 열리는 때와 달력이 공표되는 때 사이입니다. 달력이 나오면 모든 게 급해지고, 급함은 잘 준비된 규칙의 최고 동맹입니다.
+VANNI: Preciso, per prudenza di avvocato, che non stiamo parlando di decisioni ma di condizioni: nessuno qui impegna nessuno, e quello che arriverà sul tavolo è pura presa d'atto. Per questo un tavolo senza verbale non è un tavolo senza regole, è un tavolo in cui le regole stanno nella memoria di chi le ha scelte.
+> 변호사의 신중함으로 분명히 해 두겠는데 우리는 결정이 아니라 조건을 말하는 겁니다. 여기서 누구도 누구를 구속하지 않고 테이블에 오는 건 순수한 확인입니다. 그래서 회의록 없는 테이블은 규칙 없는 테이블이 아니라, 규칙을 고른 사람들의 기억 속에 규칙이 있는 테이블입니다.
+BASSANELLI: E nella memoria, caro Piero, ci sono anche le parole che non diciamo, che sono spesso più ordinate di quelle che diciamo. Come abbiamo concordato, il dottor Longhi porterà la voce di chi non è qui, e noi la ascolteremo con il rispetto che si deve a una piccola lanterna tra le foglie.
+> 기억 속에는요, 친애하는 피에로, 우리가 말하지 않는 단어들도 있고 그것들이 말한 단어들보다 더 정돈돼 있을 때가 많지요. 합의한 대로 롱기 박사가 여기 없는 이들의 목소리를 전하고, 우리는 나뭇잎 사이 작은 등불에 합당한 존중으로 들을 겁니다.
+LONGHI: Non so se ho una voce da portare, signori, ma una cosa ho imparato in tanti anni di mensa: chi ha fame sente la differenza tra «presto» e «subito». Quando dite «finestra», è una finestra che si apre per far entrare aria, oppure una che si chiude perché nessuno senta le grida?
+> 제가 전할 목소리가 있는지는 모르겠지만, 식당을 해 온 여러 해 동안 배운 게 하나 있습니다. 배고픈 사람은 «곧»과 «당장»의 차이를 압니다. 여러분이 «창»이라고 할 때, 공기를 들이려 여는 창입니까, 아니면 아무도 외침을 듣지 못하도록 닫는 창입니까?
+RENZI: Una finestra, monsignore, è solo un periodo in cui si può parlare con calma. Tra il dodici gennaio e il giorno in cui il calendario sarà pubblicato c'è il tempo giusto per scrivere bene le cose, e dopo, creda, c'è soltanto il tempo di firmarle.
+> 창이란 차분히 말할 수 있는 기간일 뿐입니다, 몬시뇰. 일월 십이일부터 달력이 공표되는 날까지가 일을 잘 쓰기에 알맞은 시간이고, 그 뒤에는 서명할 시간밖에 없습니다.
+LORENZINI: Direttore, la data la dice lei, e noi tutti abbiamo sentito che era «il dodici»: la ringrazio di averla resa pubblica con questa discrezione. Annoto per prudenza che il dodici gennaio è un martedì, e che i martedì hanno una buona reputazione presso le amministrazioni.
+> 국장님이 날짜를 말씀하셨고 우리 모두 «십이일»이라고 들었습니다. 이렇게 신중하게 공개해 주셔서 감사합니다. 신중하게 적어 두자면 일월 십이일은 화요일이고, 행정부는 화요일의 평판이 좋습니다.
+
+# SCENE 3 — SALA DEI CARTOGRAFI: LA SEDIA VUOTA E LA CARTELLA
+BASSANELLI: Il terzo punto è già in ordine, e posso permettermi un silenzio, che è la forma più elegante di accordo. Qualcuno vorrebbe aggiungere qualcosa a nome di chi dovrebbe sedere a capotavola, o preferiamo lasciare che la sedia parli da sola?
+> 세 번째 안건은 이미 정리돼 있으니 침묵을 허락해도 되겠습니다. 침묵은 가장 우아한 동의의 형태이지요. 상석에 앉아야 할 분을 대신해 덧붙일 분이 있습니까, 아니면 의자가 스스로 말하게 둘까요?
+VERBRUGGEN: Lasciamo che parli la sedia, Elena: è la più autorevole del tavolo e non si è mai contraddetta. Basta guardarla per ricordarsi che qualcuno, altrove, ha già letto quello che noi stiamo soltanto discutendo.
+> 의자가 말하게 둡시다, 엘레나. 테이블에서 가장 권위 있고 한 번도 자기 말을 뒤집은 적이 없으니까요. 바라만 봐도 우리가 논의 중인 걸 다른 곳의 누군가는 이미 읽었다는 걸 떠올리게 됩니다.
+FALCHI: Aggiungo, per correttezza di revisore, che una sedia vuota non si può citare in un documento e che, grazie al cielo, nessun documento di questa sera la cita. Passiamo alla cosa che il signor segretario ha preparato, e che ci riporta con i piedi sul pavimento.
+> 감사 담당으로서 정확을 기해 덧붙이면, 빈 의자는 문서에 인용할 수 없고 다행히 오늘 밤 어떤 문서도 그것을 인용하지 않습니다. 비서가 준비한 걸로 넘어가서 발이 바닥에 닿게 합시다.
+SEGRETARIO: Signori, signora, e dottor Benedetti: le cartelline verdi sono davanti a ciascuno di voi, con la nota di sintesi, versione quattro. Ogni copia è numerata e va firmata per presa visione, non come impegno, ma come prova che la nota è stata vista da chi doveva vederla.
+> 여러분, 부인, 그리고 베네데티 박사님. 녹색 폴더가 각자 앞에 놓여 있고 안에는 요약 노트 제4판이 있습니다. 모든 사본에 번호가 있고 열람 확인으로 서명해야 합니다. 약속이 아니라 봐야 할 사람이 봤다는 증거로서입니다.
+LONGHI: Posso leggere il frontespizio ad alta voce, signor segretario, o è vietato anche questo? Mi piace sapere che cosa sto per toccare: «da firmare per presa visione» è un'espressione che ho già visto sul retro di molte condanne.
+> 표지를 소리 내어 읽어도 됩니까, 비서님? 그것도 금지입니까? 만지기 전에 무엇인지 알고 싶습니다. «열람 확인으로 서명할 것»은 많은 유죄 판결 뒷면에서 본 표현입니다.
+SEGRETARIO: Può leggere tutto ad alta voce, monsignore, purché nessuno scriva niente. La cartellina del dottor Benedetti l'ho messa sulla sua sedia, perché anche l'ospite d'ascolto deve avere la sua copia, e non è un favore, è una condizione.
+> 소리 내어 다 읽으셔도 됩니다, 몬시뇰. 아무도 쓰지만 않으면요. 베네데티 박사님 폴더는 의자에 놓았습니다. 듣는 손님도 사본이 있어야 하는데, 호의가 아니라 조건입니다.
+LUCA: Signor segretario, mi permetta una chiarezza che le rende il lavoro più semplice: stasera il mio ruolo è soltanto ascoltare, e non posso né leggere né firmare nulla. Ritiro quindi la cartellina così com'è, chiusa, e la restituisco a lei con il numero rivolto verso l'alto, perché non si pensi che ne abbia visto più della copertina.
+> 비서님, 일을 더 쉽게 해 드릴 분명한 말씀을 하겠습니다. 오늘 밤 제 역할은 듣는 것뿐이고 저는 아무것도 읽거나 서명할 수 없습니다. 그래서 폴더를 닫힌 채로 돌려드립니다. 표지 이상은 못 봤다고 오해하지 않도록 번호가 위로 오게 돌려놓겠습니다.
+SEGRETARIO: Il tavolo prende nota della sua scelta, dottore, e la prende con la stessa cortesia con cui lei la fa. Dev'essere stato istruito da qualcuno che conosce le sedie del palazzo, perché la maggior parte degli ospiti firma e poi si informa.
+> 테이블은 박사님의 선택을 기록하며, 박사님이 하시는 것만큼 정중하게 받습니다. 이 궁의 의자들을 아는 사람에게 배우신 모양입니다. 대부분의 손님은 서명한 다음에 알아보거든요.
+SEGRETARIO: Lo accompagno alla porta, dottore, perché il portone, quando esce un ospite, bisogna aprirlo con due dita e non con tre. Il tavolo le farà sapere se avrà ancora bisogno dell'orecchio, e le assicuro che non sarà un invito scritto.
+> 문까지 모시겠습니다, 박사님. 손님이 나갈 때 문은 세 손가락이 아니라 두 손가락으로 열어야 하거든요. 테이블이 다시 귀가 필요하면 알려 드릴 텐데, 서면 초대는 아닐 거라고 약속드립니다.
+LUCA: Preferisco così, signor segretario: gli inviti scritti hanno la brutta abitudine di restare in tasca più a lungo di chi li ha ricevuti. La saluto, e lasci pure che il cane del palazzo mi guardi con rimprovero, perché ho firmato soltanto il registro dei visitatori.
+> 그게 좋습니다, 비서님. 서면 초대는 받은 사람보다 주머니에 더 오래 남는 나쁜 버릇이 있으니까요. 인사드립니다. 궁의 개가 나를 책망하듯 쳐다봐도 두세요. 제가 서명한 건 방문자 명부뿐이니까요.
+FALCHI: Un ospite d'ascolto che non firma è un ospite ordinato, e io, che passo la vita a distinguere le firme dai timbri, non posso che stimarlo. Segni pure, segretario, che il dottore è uscito alle sei e quaranta, e che la porta è stata aperta con il giusto numero di dita.
+> 서명하지 않는 청취 손님은 정돈된 손님입니다. 평생 서명과 도장을 구분하며 사는 제가 존경하지 않을 수 없군요. 비서님, 박사님이 여섯 시 사십 분에 나갔고 문이 맞는 손가락 수로 열렸다고 적으세요.
+VERBRUGGEN: Fontana o Benedetti, dottore, ci rivedremo: il mondo è piccolo come una sala con dodici sedie. Le auguro buona serata, e se qualcuno le chiede che cosa ha sentito, risponda con la verità più noiosa che conosce, perché è l'unica che nessuno prova a smentire.
+> 폰타나든 베네데티든 또 뵙겠습니다. 세상은 의자 열두 개의 홀만큼 작으니까요. 좋은 저녁 되세요. 무엇을 들었느냐고 누가 물으면 아는 가장 지루한 진실로 답하세요. 아무도 반박하려 하지 않는 유일한 진실이니까요.
+RENZI: Lasciatelo andare, Enrico, l'ascolto ha già fatto metà del lavoro per tutti noi. Mi auguro soltanto che il dottore, uscendo sul Lungotevere, capisca che questa sera nessuno ha detto una sola parola che non possa essere ripetuta in un'aula.
+> 보내 드리세요, 엔리코. 듣는 일이 우리 모두를 위해 이미 절반을 했습니다. 박사님이 강변으로 나가며 오늘 밤 법정에서 되풀이할 수 없는 말은 아무도 하지 않았다는 걸 이해하시길 바랄 뿐입니다.
+FALCHI: Annoto che la porta si è chiusa alle diciotto e quarantuno, secondo l'orologio del camino, e quindi alle diciotto e quarantacinque secondo il polso del dottore. Non per sospetto, per ordine: chi controlla i conti non perdona un orologio che sbaglia in modo irregolare.
+> 문이 벽난로 시계로 여섯 시 사십일 분에 닫혔고, 박사님 손목시계로는 여섯 시 사십오 분이라고 적습니다. 의심이 아니라 정리를 위해서입니다. 회계를 보는 사람은 불규칙하게 틀리는 시계를 용서하지 않거든요.
+LUCA: Buona serata a tutti, e grazie per la sedia: era la più onesta della sala. Monsignore, la prego, legga pure ad alta voce, come promesso: nessuno ha mai pagato un prezzo per aver letto bene.
+> 모두 좋은 저녁 보내세요, 의자 감사합니다. 홀에서 가장 정직한 의자였어요. 몬시뇰, 약속하신 대로 소리 내어 읽으세요. 잘 읽은 것 때문에 대가를 치른 사람은 없습니다.
+LONGHI: «Nota di sintesi, versione quattro: principio di certezza dei pagamenti per i servizi essenziali e per i periodi di particolare rilevanza istituzionale». Perdonate, signori: che cosa intendiamo per «periodi di particolare rilevanza istituzionale»? Sono i giorni in cui qualcuno fa il suo dovere, o i giorni in cui qualcuno non può essere disturbato?
+> «요약 노트 제4판, 필수 서비스와 특별히 제도적으로 중요한 기간을 위한 지급 확실성 원칙». 죄송합니다, 여러분. «특별히 제도적으로 중요한 기간»이란 무슨 뜻입니까? 누군가 임무를 다하는 날입니까, 아니면 누구도 방해받으면 안 되는 날입니까?
+
+# SCENE 4 — [일상] SUPPLÌ AL TELEFONO DA GIGETTO
+GIGETTO: Aò, finalmente un cliente che entra prima di cena e non dopo il dolce! Per tre di voi, anzi per cinque, supplì al telefono, carciofi alla romana, pizza bianca con la mortadella e una bottiglia che non vi dico di dove viene perché la cantina ha le orecchie.
+> 야, 드디어 저녁 전에 들어오는 손님이 있네, 디저트 뒤가 아니라! 세 분, 아니 다섯 분께 수플리 알 텔레포노, 로마식 아티초크, 모르타델라 피자 비앙카, 그리고 어디 것인지는 말 안 하는 병 하나. 지하 저장실에 귀가 있거든요.
+DARIO: Il supplì al telefono, per chi mangia l'italiano solo sul libro, è una crocchetta di riso con il ragù e la mozzarella dentro: la mozzarella fila come un filo del telefono quando lo si spezza. Dal punto di vista analitico, è un caso perfetto di timeline: riso, ragù, formaggio, ogni strato ha il suo orario.
+> 이탈리아어를 책으로만 먹는 분을 위해 설명하면, 수플리 알 텔레포노는 라구와 모차렐라가 들어 있는 쌀 크로켓이고 쪼갤 때 모차렐라가 전화선처럼 늘어나서 그런 이름입니다. 분석적으로는 완벽한 시간표 사례예요. 쌀, 라구, 치즈, 층마다 제 시간이 있죠.
+GIGETTO: Aò, spiegatemi voi che lavorate di cervello: perché la gente mangia il supplì dalla punta, e poi si lamenta che il ragù è finito prima della mozzarella? Si mangia a metà, come il Tevere: il fiume si capisce soltanto dal ponte.
+> 아니, 머리 쓰는 분들이 설명 좀 해 줘요. 왜 다들 수플리를 끝부터 먹고 라구가 모차렐라보다 먼저 없어졌다고 투덜대죠? 반쯤에서 먹는 거예요, 테베레처럼. 강은 다리 위에서만 이해되거든요.
+NANDO: Io mangio il primo supplì in silenzio, perché a Napoli si dice che chi parla durante il primo supplì rovina il secondo. E stasera, ve lo avviso, se nelle carte c'è un diciassette, io mi alzo e vado in macchina: il tredici è fortuna, il diciassette no.
+> 저는 첫 수플리를 조용히 먹습니다. 나폴리에선 첫 수플리 먹는 동안 말하는 사람이 두 번째를 망친다고 하거든요. 그리고 오늘 밤 서류에 십칠이 있으면 저는 일어나서 차로 갑니다. 십삼은 행운이고 십칠은 아니에요.
+CAMILLA: Nando, non ti agitare, il diciassette ce l'abbiamo già: l'articolo diciassette della bozza è proprio quello dei pagamenti protetti, e io lo guardo da dieci giorni senza che mi caschi nulla in testa. Prima però mangio, perché la carta si legge meglio con lo stomaco pieno.
+> 난도, 진정해요. 십칠은 이미 있어요. 초안 17조가 바로 보호 지급 조항이고 저는 열흘째 보는데 머리 위로 떨어진 건 없어요. 하지만 먼저 먹을게요. 종이는 배가 부르면 더 잘 읽히거든요.
+MARIA: Luca, siediti e mangia anche tu, ma prima ascoltami un minuto: la memoria di una sala si scolora più in fretta di un supplì freddo, e da quando sei uscito sono passati ventotto minuti. Ti chiedo solo le tre cose che la tua testa tiene ancora fresche: l'ordine di arrivo, chi ha parlato per primo, e le parole che hai sentito ripetere.
+> 루카, 앉아서 너도 먹어. 하지만 먼저 일 분만 들어 줘. 홀의 기억은 식은 수플리보다 빨리 바래고 네가 나온 지 이십팔 분이 지났어. 아직 신선한 세 가지만 말해 줘. 도착 순서, 누가 먼저 말했는지, 반복된 단어.
+LUCA: L'ordine l'ho scritto dentro la testa mentre scendevo le scale: Falchi alle diciassette e cinquanta, Bassanelli, Vanni, Longhi, Gentili, Lorenzini, Verbruggen, Janssens in video alle diciotto e sei, e per ultimo Renzi alle diciotto e nove, con il mio orologio. Ha parlato per primo Falchi, che ha aperto la sera con tre punti, e le parole ripetute sono state «principio», «stabile» e «finestra».
+> 순서는 계단을 내려오며 머릿속에 적었어. 다섯 시 오십 분 팔키, 바사넬리, 반니, 롱기, 젠틸리, 로렌치니, 베르브루겐, 여섯 시 육 분에 영상으로 얀선스, 마지막으로 내 시계로 여섯 시 구 분에 렌치. 먼저 말한 사람은 팔키로 세 안건으로 저녁을 열었고, 반복된 단어는 «원칙», «안정적», «창»이었어.
+DARIO: Chi arriva per ultimo sa già come finisce, diceva tuo padre a Bruxelles: stasera l'ultimo è Renzi, e io lo segno con un ponticello giallo, perché oggi ti ho promesso di mangiare e di non fare supposizioni a stomaco vuoto. Ma, Luca, dimmi una cosa: che cosa non è stato detto?
+> «마지막에 온 사람은 결말을 이미 안다»고 네 아버지가 브뤼셀 때 말씀하셨지. 오늘 밤 마지막은 렌치고, 나는 노란 작은 다리 표시를 붙여 둘게. 오늘 빈속으로 추측은 안 한다고 약속했으니까. 그런데 루카, 말해 줘. 뭐가 말해지지 않았어?
+LUCA: Quattro cose, e mi sono accorto delle assenze più in fretta che delle presenze. Nessuno ha pronunciato «pagamenti protetti», nessuno ha pronunciato «San Cristoforo», nessuno ha pronunciato la parola «Presidente», e in quaranta minuti di discorso sulla «finestra» nessuno ha detto «elezioni», anche se tutti dicevano «calendario» guardandosi.
+> 네 가지야. 있는 것보다 없는 것을 더 빨리 알아챘어. «보호 지급»을 말한 사람이 없고, «산 크리스토포로»를 말한 사람이 없고, «프레지덴테»란 단어를 말한 사람이 없고, «창»에 관한 사십 분 이야기 동안 아무도 «선거»라고 하지 않았어. 다들 «달력»이라고 하며 서로 쳐다봤지만.
+GIGETTO: Aò, e questi carciofi si mangiano caldi, non si fanno commenti! Chi lavora di notte deve mangiare come un romano di giorno: poco, bene, e senza fare domande al piatto, che non risponde.
+> 아니, 이 아티초크는 따뜻할 때 먹는 거지 평하는 게 아니라고요! 밤에 일하는 사람은 낮의 로마 사람처럼 먹어야 해요. 적게, 맛있게, 접시에 질문은 하지 말고. 접시는 대답 안 하니까.
+MARIA: Allora applichiamo la regola dell'assenza: una cosa che non viene detta non è una prova, è una domanda. La scriviamo sul cartoncino rosso come «non torna», e la lasciamo lì fino a quando troviamo una fonte aperta che la riempia.
+> 그럼 부재의 규칙을 적용하자. 말해지지 않은 건 증거가 아니라 질문이야. 빨간 카드에 «안 맞음»이라고 쓰고, 열린 출처가 채워 줄 때까지 그대로 둬.
+LUCA: D'accordo, e aggiungo la cosa che mi preoccupa di più e che non ho detto al tavolo: la cartellina era la «versione quattro». Dario, la nostra bozza arriva alla tre, e questa sera qualcuno ha parlato di una «quattro», che non è pubblica da nessuna parte.
+> 좋아. 그리고 테이블에선 말하지 않은, 제일 걱정되는 점을 더하자. 폴더가 «제4판»이었어. 다리오, 우리 초안은 3판까지인데 오늘 밤 누군가 어디에도 공개되지 않은 «4판»을 이야기했어.
+DARIO: Segno «v4» in rosso e lo lascio senza grado, perché l'unica fonte è l'orecchio del segretario, che è un orecchio nemico. E ora, Gigetto, un secondo giro di supplì: la lasagna di stasera sarà lunga, e una timeline non si costruisce con i carciofi soli.
+> «v4»를 빨간색으로 적고 등급은 비워 둘게. 유일한 출처가 비서의 귀인데 그건 적의 귀거든. 그리고 지제토, 수플리 한 번 더 부탁해요. 오늘 밤 라자냐가 길 거고 시간표는 아티초크만으로는 못 세워요.
+
+# SCENE 5 — [일상] UNA TELEFONATA A TODI
+TERESA: Pronto, Luca? Ho visto la tua chiamata persa e ho pensato «quando chiama alle nove e venti, o ha mangiato male, o non ha mangiato». Dimmi subito che hai mangiato, perché io, in cucina, ho un risotto che non si fa da solo.
+> 여보세요, 루카? 부재중 전화를 봤는데 «아홉 시 이십 분에 전화하면 잘 못 먹었거나 안 먹었거나다» 싶었어. 먹었다고 바로 말해라. 부엌에는 혼자서는 안 되는 리소토가 있거든.
+LUCA: Ho mangiato, mamma: supplì, carciofi e pizza bianca con la mortadella, da un amico che sa che la pasta non si commenta. Da voi come va con il tempo e con il gallo del vicino, è sempre puntuale alle sei?
+> 먹었어요, 엄마. 수플리와 아티초크, 모르타델라 피자 비앙카요. 파스타에 평을 달지 않는 걸 아는 친구네서요. 거긴 날씨와 이웃집 수탉은 어때요? 아직도 여섯 시 정각이에요?
+TERESA: Alle sei meno cinque, adesso: il gallo è passato all'ora legale anche d'inverno, e tuo padre dice che è l'unico di Todi che conosce il valore dell'anticipo. Non ti chiedo che cosa fai, ma ti chiedo se hai freddo, e mettimi il cappotto lungo, quello blu.
+> 이젠 여섯 시 오 분 전이야. 수탉이 겨울에도 서머타임을 쓰는데 네 아버지는 토디에서 앞당김의 가치를 아는 건 걔뿐이라고 해. 무슨 일 하는지는 안 묻지만 춥지는 않은지 물어볼게. 긴 외투 입어라, 파란 거.
+ALDO: Dammi il telefono, Teresa, è una scena che non si può recitare a metà. Luca, mi hai chiamato in un'ora strana, e a un uomo che ha suggerito per trent'anni le battute agli attori, le ore strane parlano chiaro: stasera sei entrato in una sala dove tutti sapevano la loro parte, tranne te.
+> 전화 줘, 테레사. 반만 연기할 수 있는 장면이 아니야. 루카, 이상한 시간에 전화했구나. 삼십 년 동안 배우들에게 대사를 불러 준 사람에게 이상한 시간은 분명히 말해. 오늘 밤 너는 모두가 제 역할을 아는 홀에 들어갔고 너만 몰랐지.
+LUCA: Papà, non posso dirti dov'ero, ma posso farti una domanda da teatrante: nella tua sala, chi arrivava per ultimo, l'attore o il macchinista? E chi sapeva già come finiva la serata?
+> 아빠, 어디 있었는지는 말 못 하지만 연극인에게 물을 수는 있어요. 아빠의 극장에서는 누가 마지막에 도착했어요, 배우였어요, 기계 담당이었어요? 그리고 그날 밤이 어떻게 끝날지 누가 이미 알았어요?
+ALDO: Arrivava per ultimo il primo attore, per diritto di grandezza, ma quello che sapeva sempre come finiva era il macchinista di scena, che aveva già pronto il sipario e la corda. Ricordati, figlio mio, che l'ultimo a entrare non è sempre il padrone della commedia: a volte è soltanto il primo a conoscere il biglietto del ritorno.
+> 마지막에 도착하는 건 주연이었어, 위대함의 권리로. 하지만 결말을 늘 아는 건 막과 줄을 이미 준비해 둔 무대 기계 담당이었지. 기억해라, 아들아. 마지막에 들어오는 사람이 늘 연극의 주인은 아니야. 때로는 돌아가는 표를 가장 먼저 아는 사람일 뿐이지.
+TERESA: Basta teatro, Aldo, il risotto si attacca. Luca, dimmi soltanto la frase di casa, così io vado a dormire tranquilla e tuo padre smette di fare le prove con il gallo.
+> 연극은 그만해요, 알도. 리소토가 눌어붙어요. 루카, 집안 문장만 말해 줘. 그래야 내가 안심하고 자고 네 아버지도 수탉과 리허설을 그만두지.
+LUCA: Il bis è sempre un'illusione, mamma, e per stasera va tutto normale: il lavoro è lungo ma pulito, e non devi preoccuparti di nessun «Sipario». Domani però potrei dormire in ufficio, quindi se vi arriva una «P» senza virgola, vuol dire che sto bene e che ho avuto troppo caffè.
+> «앙코르는 늘 환상이야», 엄마. 오늘 밤은 모두 정상이에요. 일은 길지만 깨끗하고 «시파리오» 걱정은 안 해도 돼요. 다만 내일은 사무실에서 잘 수도 있으니 쉼표 없는 «P»가 가면 잘 있다는 뜻이고 커피를 너무 마셨다는 뜻이에요.
+ALDO: Allora ti lascio con una battuta di un copione che non scriverò mai: «chi non firma, resta in piedi». Buonanotte, e salutami Dario, quello che mi chiama sempre «signor Aldo» con la voce di un cameriere ben educato.
+> 그럼 내가 절대 쓰지 않을 대본의 대사 하나를 남기마. «서명하지 않는 자는 서 있는다.» 잘 자라, 그리고 늘 «알도 씨»라고 잘 교육받은 웨이터 목소리로 부르는 다리오에게 안부 전해라.
+
+# SCENE 6 — LA SALA OPERATIVA: REGOLE DI UNA PARETE
+VITTORIA: Prima di toccare la parete, le regole, e le dico una sola volta: stanotte nessuno usa niente che non sia stato ottenuto alla luce del giorno. Documenti pubblici, registri aperti, pagine web che chiunque può leggere, e le cose che i nostri occhi e le nostre orecchie hanno visto senza forzare niente.
+> 벽을 만지기 전에 규칙을 딱 한 번 말하겠어요. 오늘 밤은 낮의 빛 속에서 얻은 것 말고는 아무도 쓰지 않아요. 공개 문서, 열린 등록부, 누구나 읽을 수 있는 웹페이지, 그리고 아무것도 억지로 열지 않고 우리 눈과 귀가 본 것.
+GRAZIANI: Aggiungo il mio compito, perché a mezzanotte comincia il mio turno: il registro di provenienza. Ogni cartoncino ha una sigla e una riga nel registro, con fonte, data di consultazione, chi l'ha letta e come; ciò che non ha riga nel registro non va sulla parete, ed è così che un muro diventa una prova e non una fantasia.
+> 제 일도 더하죠. 자정에 제 당번이 시작됩니다. 출처 기록부입니다. 모든 카드에 약호가 있고 기록부에 줄이 있어야 합니다. 출처, 열람일, 읽은 사람, 방법이 적혀야 하고, 기록부에 줄이 없는 건 벽에 못 붙입니다. 그래야 벽이 환상이 아니라 증거가 됩니다.
+CAMILLA: I colori li ho preparati io, perché i colori sono la mia vendetta contro la burocrazia. Azzurro per i documenti aperti, giallo per ciò che abbiamo osservato noi, arancione per ciò che hanno dichiarato altri, verde per le ipotesi, e rosso per ciò che non torna.
+> 색은 제가 준비했어요. 색은 관료제에 대한 제 복수거든요. 하늘색은 공개 문서, 노랑은 우리가 직접 관찰한 것, 주황은 타인이 진술한 것, 초록은 가설, 빨강은 안 맞는 것.
+DARIO: Io aggiungo il regolamento dei fili: filo blu per il tempo, filo rosso per ciò che non torna, filo bianco per la nostra ignoranza dichiarata, che è il filo più lungo della parete. Se un filo si spezza stanotte, lo riannodiamo e lo scriviamo nel registro, senza fare finta che non sia successo.
+> 저는 실의 규정을 더할게요. 파란 실은 시간, 빨간 실은 안 맞는 것, 흰 실은 우리의 공언된 무지, 벽에서 가장 긴 실이에요. 오늘 밤 실이 끊어지면 다시 묶고 기록부에 적어요. 아무 일 없었던 척하지 않고요.
+MARIA: E le lettere accanto a ogni filo: A per ciò che chiunque può verificare, B per ciò che è sostenuto da due fonti indipendenti o da una nostra osservazione diretta, C per memoria, inferenza e fonte singola. La regola, Luca, è che un filo non può avere una lettera migliore del suo anello più debole.
+> 그리고 연결마다 문자를 붙여요. A는 누구나 검증할 수 있는 것, B는 독립된 두 출처나 우리의 직접 관찰이 뒷받침하는 것, C는 기억, 추론, 단일 출처. 루카, 규칙은 연결이 가장 약한 고리보다 좋은 등급을 받을 수 없다는 거야.
+LUCA: Quindi se un'informazione parte da una fonte aperta, passa per una mia memoria e arriva a una conclusione, il filo vale C, anche se la fonte aperta è perfetta. Mi sembra una regola crudele ma onesta, come un buon caffè senza zucchero.
+> 그러니까 정보가 열린 출처에서 시작해 내 기억을 거쳐 결론에 닿으면 출처가 완벽해도 그 연결은 C라는 거네. 설탕 없는 좋은 커피처럼 가혹하지만 정직한 규칙이야.
+DARIO: E io ho organizzato la parete come una lasagna: quattro strati orizzontali, ognuno con le sue date, e tra gli strati i fili della béchamel che collegano le cose. Strato uno, le consultazioni pubbliche; strato due, le donazioni al Fondo San Cristoforo; strato tre, le versioni del testo; strato quattro, il tavolo.
+> 저는 벽을 라자냐처럼 짰어요. 가로 네 층이고 층마다 날짜가 있고, 층 사이를 베샤멜 같은 실이 이어 줘요. 일 층은 공개 협의, 이 층은 산 크리스토포로 기금 입금, 삼 층은 텍스트 판본, 사 층은 테이블.
+VITTORIA: Con una condizione che aggiungo io, da persona che ha visto troppe pareti belle e false: la parete serve a trovare ciò che non torna, non a dimostrare ciò che ci piace. Se alle quattro del mattino la parete ci dà ragione su tutto, ricominciamo da capo.
+> 제가 더하는 조건이 있어요. 예쁘고 거짓된 벽을 너무 많이 본 사람으로서요. 벽은 맞지 않는 걸 찾기 위한 것이지 우리가 좋아하는 걸 증명하기 위한 게 아니에요. 새벽 네 시에 벽이 모든 걸 우리 편으로 만들어 주면 처음부터 다시 시작합니다.
+GRAZIANI: Una nota di prudenza per il verbale: se il cartoncino riguarda una persona, scriviamo soltanto fatti pubblici e dichiarazioni sue, e nessun aggettivo. «Il dottor Falchi ha creato il file» è un fatto; «il dottor Falchi ha manovrato il file» è un giudizio, e i giudizi, a mezzanotte, si lasciano in guardaroba.
+> 기록을 위한 신중 한 줄입니다. 카드가 사람에 관한 것이면 공개된 사실과 그 사람의 진술만 쓰고 형용사는 쓰지 않습니다. «팔키 박사가 파일을 만들었다»는 사실이고 «팔키 박사가 파일을 조종했다»는 판단입니다. 판단은 자정에는 외투 보관소에 맡겨 둡니다.
+LUCA: Inizio io con le cose che ho visto, perché la memoria invecchia più in fretta dei documenti: ventisei cartoncini gialli, ognuno con l'ora, il luogo e la formula «ho visto» o «ho sentito», mai «ho capito». Se mi sfugge un «ho capito», Maria me lo strappa.
+> 제가 본 것부터 시작할게요. 기억은 문서보다 빨리 늙으니까요. 노란 카드 스물여섯 장, 각각 시각, 장소, 그리고 «봤다»나 «들었다»라는 문구이고 «이해했다»는 없어요. 제가 «이해했다»를 흘리면 마리아가 찢어요.
+
+# SCENE 7 — LA SALA OPERATIVA: STRATO PER STRATO
+DARIO: Strato uno, fonti azzurre, tutte A perché pubbliche: le consultazioni chiuse quest'anno sono sei, con le date che il portale riporta nero su bianco. Venti marzo, ventinove aprile, dodici giugno, diciassette luglio, cinque ottobre, che è la consultazione sulla versione due, e diciannove novembre.
+> 일 층, 하늘색 출처, 공개라 모두 A입니다. 올해 마감된 협의는 여섯 건이고 날짜는 포털에 검은 글씨로 써 있어요. 삼월 이십 일, 사월 이십구 일, 유월 십이 일, 칠월 십칠 일, 시월 오 일은 2판에 관한 협의고, 십일월 십구 일.
+NANDO: Scusate, la lettura del diciassette: se quell'articolo lo chiamate «l'articolo che sta davanti al sedici», io posso restare nella stanza. Altrimenti, vi lascio il cuore e vado a controllare le gomme, che è una delle poche cose che a quest'ora non mente.
+> 실례지만 십칠 읽기는요. 그 조항을 «십육 조 앞의 조항»이라고 부르면 저는 방에 있을 수 있어요. 아니면 마음을 두고 타이어를 보러 갈게요. 이 시간에 거짓말을 하지 않는 몇 안 되는 것이거든요.
+CAMILLA: Resta, Nando, e ti prometto che lo chiamiamo «sedici e uno»: sul cartoncino, la superstizione ha il diritto di cambiare il numero, ma non la data. A mezzanotte e quaranta, comunque, il portale era ancora in ordine.
+> 있어요, 난도. «십육 점 일»이라고 부를게요. 카드에서 미신은 숫자를 바꿀 권리가 있지만 날짜를 바꿀 권리는 없어요. 어쨌든 자정 사십 분에 포털은 아직 정상이었어요.
+CAMILLA: Strato due, il Libro dei donatori del Fondo San Cristoforo, che abbiamo visto con i nostri occhi nel Borgo: sette righe anonime, per un totale di ventottomilacinquecento euro. Questi cartoncini sono gialli, perché li abbiamo osservati noi, e le date del libro coincidono con sei delle sei consultazioni a meno di ventiquattro ore.
+> 이 층, 우리가 보르고에서 직접 본 산 크리스토포로 기금의 기부자 장부입니다. 익명 일곱 줄에 합계 이만팔천오백 유로예요. 우리가 관찰했으니 카드는 노랑이고, 장부 날짜는 여섯 협의 마감과 스물네 시간 이내로 여섯 건이 일치해요.
+VITTORIA: Fermati, Camilla, e dammi i numeri uno per uno, che stanotte nessuno ha il permesso di dire «circa». Sei donazioni su sette cadono entro un giorno dalla chiusura: quanto vale ciascuna e quanto vale quella che resta fuori?
+> 멈춰요, 카밀라. 하나씩 숫자를 줘요. 오늘 밤은 아무도 «대략»이라고 말할 수 없어요. 일곱 건 중 여섯 건이 마감 하루 안에 있는데, 각각 얼마이고 밖에 남은 건은 얼마죠?
+CAMILLA: Tremila il venti marzo, quattromilacinquecento il ventinove aprile, cinquemila il dodici giugno, quattromila il diciassette luglio, cinquemilacinquecento il cinque ottobre e tremila il diciannove novembre. Quella fuori è del ventotto settembre: tremilacinquecento euro, sei giorni prima della chiusura che il portale indica oggi.
+> 삼월 이십 일에 삼천, 사월 이십구 일에 사천오백, 유월 십이 일에 오천, 칠월 십칠 일에 사천, 시월 오 일에 오천오백, 십일월 십구 일에 삼천이에요. 밖에 있는 건 구월 이십팔 일 삼천오백 유로로, 오늘 포털에 표시된 마감보다 엿새 앞서요.
+DARIO: E qui entra la regola della seconda lettura: il portale oggi dice cinque ottobre, ma l'avviso di proroga è del ventiquattro settembre, e la chiusura originale era proprio il ventotto settembre. Quindi il settimo versamento non è fuori schema: segue la data originale, non quella prorogata, e lo segno in rosso come «non torna».
+> 여기서 두 번째 읽기 규칙이 나옵니다. 포털은 오늘 시월 오 일이라 하지만 연장 공고는 구월 이십사 일이고 원래 마감이 바로 구월 이십팔 일이었어요. 그러니 일곱 번째 입금은 도식 밖이 아니라 연장된 날이 아닌 원래 날짜를 따랐고, 빨간색 «안 맞음»으로 적어요.
+MARIA: Questo è un dettaglio che mi piace, perché cambia la domanda. Se qualcuno avesse reagito alla chiusura reale, avrebbe versato il cinque ottobre; se invece qualcuno ha seguito un calendario scritto in anticipo, il ventotto settembre è la prova che il calendario era più vecchio dell'avviso.
+> 마음에 드는 세부예요. 질문을 바꾸니까요. 실제 마감에 반응한 사람이면 시월 오 일에 입금했을 거고, 미리 적어 둔 달력을 따른 사람이면 구월 이십팔 일은 그 달력이 공고보다 오래됐다는 증거예요.
+GRAZIANI: Ma la parola «prova» no, Maria: la parete può dire «compatibile con», e basta. Un bonifico programmato non lo possiamo vedere, perché non apriamo conti e non chiediamo estratti a nessuno: possiamo soltanto scrivere che la data è compatibile con un ordine permanente, grado C.
+> 하지만 «증거»라는 말은 안 됩니다, 마리아. 벽은 «~와 양립 가능하다»까지만 말할 수 있어요. 예약 이체는 우리가 볼 수 없습니다. 계좌를 열지 않고 아무에게도 내역을 요구하지 않으니까요. 날짜가 정기 지급 지시와 양립 가능하다고 C등급으로 쓰는 것만 가능합니다.
+VITTORIA: Strato tre, Dario, e dimmi senza metafore di cibo: ho una gola che non sopporta la béchamel prima delle due di notte.
+> 삼 층, 다리오. 음식 비유 없이 말해 줘요. 새벽 두 시 전에는 베샤멜을 못 견디는 목이라서요.
+DARIO: Provo, direttrice, ma la tentazione è alta. Le versioni del testo: la bozza zero virgola nove è stata creata il dodici gennaio e modificata il tre febbraio, con campo autore «Falchi», C; la versione due è di ottobre; la tre è stata caricata il sette dicembre alle ventidue e quarantasette, A, dopo essere stata creata alle ventidue e trentuno.
+> 해 볼게요, 국장님. 유혹이 크지만요. 텍스트 판본입니다. 0.9 초안은 일월 십이 일에 만들어져 이월 삼 일에 수정됐고 작성자 칸이 «팔키», C. 2판은 시월, 3판은 십이월 칠 일 스물두 시 사십칠 분에 올라왔고 스물두 시 삼십일 분에 만들어졌어요, A.
+CAMILLA: E poi i cartoncini arancioni, dichiarazioni di terzi, che mi sembrano i più fragili: Longhi ha detto, in un colloquio volontario, di aver firmato la lettera di sostegno circa sei mesi fa; Janssens, questa sera, ha detto «seconda settimana di gennaio»; Renzi, ancora questa sera, ha detto «dal dodici gennaio al giorno in cui il calendario sarà pubblicato».
+> 그리고 주황색 카드, 제3자의 진술인데 가장 약해 보여요. 롱기는 자발적 면담에서 지지 서한에 약 육 개월 전 서명했다고 했고, 얀선스는 오늘 밤 «일월 둘째 주»라고 했고, 렌치도 오늘 밤 «일월 십이 일부터 달력이 공표되는 날까지»라고 했어요.
+LUCA: Il dodici gennaio è anche la data in cui è nata la bozza zero virgola nove, che era quella dell'anno che sta finendo. Non so che cosa significhi, ma ho imparato a dire «non so» in un posto dove tutti dicono «come sapete».
+> 일월 십이 일은 끝나 가는 올해 만들어진 0.9 초안이 태어난 날이기도 해. 무슨 뜻인지는 몰라. 하지만 모두가 «아시다시피»라고 하는 곳에서 «모른다»고 말하는 법을 배웠어.
+DARIO: Intanto, un fatto aperto, A: il programma di lavoro del CESE, aggiornato il nove dicembre, riporta «dal dodici gennaio, consultazione pubblica sul progetto di orientamento in materia di continuità delle forniture energetiche nei periodi elettorali», codice CESE/DGM/2027/0003, e nel comunicato governativo il calendario elettorale nazionale sarà pubblicato il venticinque febbraio.
+> 그동안의 공개 사실, A입니다. CESE 업무 프로그램이 십이월 구 일에 갱신됐는데 «일월 십이 일부터 선거 기간 에너지 공급 연속성에 관한 지침안 공개 협의», 코드 CESE/DGM/2027/0003이 적혀 있고, 정부 보도자료에 따르면 전국 선거 달력은 이월 이십오 일에 공표됩니다.
+VITTORIA: Quarantaquattro giorni tra l'apertura e il calendario, se i conti non sono sbagliati. Il tavolo ha una finestra e il programma pubblico ne ha due estremi: sono lo stesso intervallo, e nessuno a tavola ha pronunciato il verbo «votare».
+> 개시와 달력 사이 사십사 일이에요, 계산이 맞다면. 테이블에는 창이 있고 공개 프로그램에는 두 끝점이 있어요. 같은 구간이고, 테이블에서 아무도 «투표하다»라는 동사를 말하지 않았어요.
+MARIA: Qui mi fermo io: non è ancora un filo, è una coincidenza di date. La data di Janssens è B, perché due persone l'hanno detta, il programma è A, ma il collegamento «il tavolo parla delle elezioni» è C, perché nessuno ha detto la parola e noi la abbiamo aggiunta.
+> 여기서 내가 멈출게. 아직 연결이 아니라 날짜의 우연이야. 얀선스의 날짜는 두 사람이 말했으니 B, 프로그램은 A, 하지만 «테이블이 선거 이야기를 한다»는 연결은 C야. 아무도 그 단어를 말하지 않았고 우리가 덧붙였으니까.
+
+# SCENE 8 — [일상] CORNETTI DELLE DUE DEL MATTINO
+NANDO: Eccomi, eccomi, tenete le mani lontane dal sacchetto finché non lo apro! Ho battuto la città per tre forni, e il Forno di Settimio, a Testaccio, è l'unico aperto tutta la notte: sei cornetti alla crema, quattro alla marmellata e due vuoti, perché, dice il fornaio, i veri intenditori mangiano l'aria.
+> 왔어요, 왔어요! 제가 열 때까지 봉지에서 손 떼요! 도시의 빵집을 세 곳 돌았는데 테스타초의 세티모 빵집이 밤새 여는 유일한 곳이에요. 크림 코르네토 여섯, 잼 네 개, 속 없는 것 두 개요. 제빵사가 진짜 식도락가는 공기를 먹는다네요.
+DARIO: I due vuoti li prendo io, in nome della dieta, e poi li riempio con la crema degli altri. Brillante, vero? È l'unico metodo scientifico noto per mangiare un cornetto senza sentirsi in colpa e per tre ore avere zucchero.
+> 속 없는 두 개는 제가 먹을게요, 다이어트의 이름으로. 그리고 다른 코르네토의 크림으로 채우고요. 멋지죠? 죄책감 없이 코르네토를 먹고 세 시간 동안 설탕을 가지는 유일한 과학적 방법입니다.
+LUCA: Il cornetto è fresco, Nando, e per questo ti perdono tutto: la guida spericolata, la lista dei numeri sfortunati, e perfino il fatto che sei tornato senza il caffè. Dov'è, il caffè?
+> 코르네토가 신선해, 난도. 그래서 다 용서한다. 아슬아슬한 운전, 불운한 숫자 목록, 커피 없이 돌아온 것까지. 커피는 어디 있어?
+NANDO: Il caffè lo fa Dario, e io non c'entro: a Napoli diciamo che il caffè delle tre lo prepara chi vuole essere ricordato. Io, a quell'ora, sono come il gallo di tuo padre: mi fido soltanto di chi si alza prima del sole.
+> 커피는 다리오가 만들고 저는 상관없어요. 나폴리에선 세 시 커피는 기억되고 싶은 사람이 만든다고 해요. 저는 그 시간에 네 아버지의 수탉 같아서 해보다 먼저 일어나는 사람만 믿어요.
+CAMILLA: Mangiate piano, ragazzi, che le briciole sul tavolo vanno nel registro di provenienza: abbiamo già due cartoncini macchiati di crema, e quello del diciassette luglio sembra una Madonna con il Bambino di bottega. Almeno non è un olio da restaurare.
+> 천천히 먹어요, 여러분. 탁자 위 부스러기도 출처 기록부로 가요. 이미 크림이 묻은 카드가 두 장이고 칠월 십칠 일 카드는 공방 작품 성모자상 같아요. 적어도 복원할 유화는 아니네요.
+VITTORIA: Mangiate, ma ascoltate la regola delle due di notte: nessuno prende decisioni, e nessuno cambia colore a un cartoncino. Alle due il cervello vuole la storia più bella, e alle sei il mattino ci presenta il conto.
+> 먹되 새벽 두 시의 규칙을 들어요. 아무도 결정하지 않고 아무도 카드 색을 바꾸지 않아요. 두 시에 뇌는 가장 아름다운 이야기를 원하고 여섯 시에 아침이 청구서를 내밀어요.
+MARIA: Luca, ti vedo uguale a dodici ore fa, ma più curvo, come una virgola dopo un periodo lungo. Hai chiamato i tuoi genitori, hai mangiato, e adesso prendi il cornetto alla marmellata prima che Dario lo faccia sparire con una statistica.
+> 루카, 열두 시간 전과 똑같은데 더 굽어 보여. 긴 문장 뒤의 쉼표처럼. 부모님께 전화했고 먹었으니 이제 다리오가 통계로 없애 버리기 전에 잼 코르네토를 집어.
+LUCA: Prendo quello alla crema, Maria, perché stanotte la marmellata mi sembra troppo ottimista. Dico soltanto una cosa, e poi taccio: stasera, in sala, ho sentito che la parola più usata era «tempo», e nessuno ha detto «quanto».
+> 나는 크림으로 할게, 마리아. 오늘 밤 잼은 너무 낙관적으로 느껴져서. 한 가지만 말하고 입 다물게. 오늘 홀에서 가장 많이 쓰인 단어는 «시간»이었는데 아무도 «얼마나»는 말하지 않았어.
+DARIO: Grazie del consiglio, che segno subito sul cartoncino rosso accanto al «nessuno ha detto elezioni»: la parola «tempo» senza «quanto» è un po' come una pasta senza sale, e il sale lo troviamo con le date.
+> 조언 고마워요. «아무도 선거라고 말하지 않았다» 카드 옆에 바로 빨간색으로 적을게요. «얼마나» 없는 «시간»은 소금 없는 파스타 같고 소금은 날짜에서 찾으면 돼요.
+GRAZIANI: Lei mi permette, direttrice, di concludere il turno di mezzanotte con una nota: abbiamo trentuno cartoncini nel registro e nessuno con una fonte discutibile. Quando ne avremo cinquanta, vorrò vedere ancora una volta le righe di provenienza, a occhio e croce domattina alle otto.
+> 국장님, 자정 당번을 메모 하나로 마쳐도 될까요? 기록부에 카드 서른한 장이 있고 출처가 의심스러운 건 없습니다. 오십 장이 되면 출처 줄을 다시 보고 싶고, 대략 내일 아침 여덟 시쯤이겠죠.
+
+# SCENE 9 — LA SALA OPERATIVA: «NON TORNA»
+DARIO: Sono le tre, e il caffè lo faccio io perché la macchina è rotta dalle undici e io non mi fido dei distributori: ho trovato nel cassetto una moka di fortuna, un barattolo di miscela del ventidue e un cucchiaino che ha visto giorni migliori. Sentite il profumo? È l'odore di un fascicolo che bolle.
+> 세 시예요. 기계가 열한 시부터 고장이라 제가 만들어요. 자판기는 못 믿거든요. 서랍에서 비상용 모카포트와 이십이 년산 커피통, 좋은 시절을 본 티스푼을 찾았어요. 냄새 나시죠? 끓고 있는 서류철 냄새예요.
+NANDO: Ho assaggiato il suo caffè, e vi dico soltanto che a Napoli, per una cosa così, si fa una preghiera prima e un testamento dopo. Dario, tu sei un genio dei numeri, ma con la moka sei un pericolo pubblico.
+> 다리오 커피를 맛봤는데 이것만 말씀드릴게요. 나폴리에선 이런 건 마시기 전에 기도를 하고 마신 뒤에 유언을 합니다. 다리오, 너는 숫자의 천재지만 모카포트 앞에서는 공공의 위험이야.
+DARIO: Ricordate la mia regola: il caffè delle tre del mattino non si giudica, si sopporta, come una consultazione pubblica. In compenso, alla seconda tazza, comincia a sembrarmi che i supplì di stasera fossero un sogno, e che la timeline sia l'unica realtà.
+> 제 규칙을 기억하세요. 새벽 세 시 커피는 평가하는 게 아니라 견디는 겁니다, 공개 협의처럼. 대신 두 잔째가 되면 오늘 저녁 수플리가 꿈이었고 시간표만이 유일한 현실처럼 느껴져요.
+LUCA: Non è un caffè, Dario, è una dichiarazione d'intenti con retrogusto di bruciato. Lo bevo comunque, perché alle tre del mattino la cortesia è l'unica cosa che non invecchia, e perché Camilla ha già messo il terzo cartoncino rosso.
+> 이건 커피가 아니야, 다리오. 탄내 뒷맛이 있는 의향서야. 그래도 마실게. 새벽 세 시에 예의는 늙지 않는 유일한 거고 카밀라가 벌써 세 번째 빨간 카드를 붙였으니까.
+CAMILLA: Rosso numero uno: Renzi. Nando lo ha visto scendere dall'auto alle diciotto e quattro in vicolo, e tu, Luca, lo hai visto entrare in sala alle diciotto e nove con il tuo orologio, che, ricordiamolo, è giusto. Cinque minuti in corridoio, con chi?
+> 빨강 일 번, 렌치. 난도가 여섯 시 사 분에 골목에서 차에서 내리는 걸 봤고 루카, 너는 네 시계로 여섯 시 구 분에 홀에 들어오는 걸 봤어. 네 시계는 정확하다고 쳐요. 복도에서 오 분, 누구와?
+NANDO: Con il segretario, ve lo dico io: ho visto la luce accendersi al piano dell'androne mentre Renzi saliva, e un uomo in cappotto che apriva e chiudeva un portone senza fare rumore. A me, quando un portone non fa rumore, viene il mal di stomaco: i portoni onesti cigolano.
+> 비서와요, 제가 말하죠. 렌치가 올라갈 때 현관 층에 불이 켜지는 걸 봤고 코트 입은 남자가 소리 없이 문을 여닫는 것도 봤어요. 저는 문이 소리 없으면 배가 아파요. 정직한 문은 삐걱거리니까요.
+MARIA: Allora scriviamo soltanto quello che sappiamo: «Renzi, ore 18:04 in vicolo, ore 18:09 in sala; luce al piano dell'androne; uomo in cappotto». Il resto è un'ipotesi verde, e la lasciamo staccata dal filo.
+> 그럼 아는 것만 쓰자. «렌치, 18시 04분 골목, 18시 09분 홀. 현관 층 불빛. 코트 입은 남자.» 나머지는 초록 가설이고 실에서 떼어 둬.
+CAMILLA: Rosso numero due, la lettera di Longhi. Il registro pubblico degli osservatori riporta il deposito il ventuno ottobre; Longhi mi ha detto, anzi ha detto a Luca, di aver firmato circa sei mesi fa, cioè a giugno. Una lettera che nasce in giugno per sostenere un progetto che esiste soltanto da ottobre non sta in piedi.
+> 빨강 이 번, 롱기의 서한. 공개 옵서버 등록부에는 접수일이 십월 이십일 일로 나와 있고 롱기는 루카에게 약 육 개월 전, 곧 유월에 서명했다고 했어요. 유월에 쓰인 서한이 시월에야 존재하는 지침안을 지지한다는 건 말이 안 돼요.
+LUCA: Prima di gridare al complotto, Camilla, la spiegazione più semplice è che Longhi abbia firmato un foglio generico, o un foglio in bianco, e che qualcuno abbia aggiunto il testo dopo. Quello che mi inquieta non è l'inganno, è la facilità: «firmare ciò che mi preparano» è una frase che si fa in un secondo.
+> 음모라고 외치기 전에, 카밀라, 가장 단순한 설명은 롱기가 일반적인 종이나 백지에 서명했고 누군가 나중에 본문을 넣었다는 거야. 날 불안하게 하는 건 속임수가 아니라 그 쉬움이야. «준비해 주는 걸 서명하기»는 일 초면 하는 말이거든.
+DARIO: Rosso numero tre, e questo è il mio preferito perché è un enigma da pasticceria: le risposte numero ventisette, trentuno e trentaquattro, quelle di «Delcourt Maes & Associés», hanno un campo «data di creazione» del file PDF che dice le ventidue e nove del sette dicembre. La versione tre è stata creata alle ventidue e trentuno.
+> 빨강 삼 번, 제일 좋아하는 건데 제과점 수수께끼예요. «델쿠르 마에스 & 협력사» 명의 회신 27, 31, 34번 PDF의 «생성일» 칸이 십이월 칠 일 스물두 시 구 분이에요. 3판은 스물두 시 삼십일 분에 만들어졌죠.
+VITTORIA: Se sono creati prima, hanno scritto la risposta prima che il testo esistesse. Fermati: prima di innamorarti, quale ipotesi innocente c'è? Maria, tu domandi sempre la cosa che mi irrita e mi salva.
+> 먼저 만들어졌다면 텍스트가 존재하기도 전에 회신을 썼다는 뜻이에요. 멈춰요. 반하기 전에 순진한 가설은 뭐죠? 마리아, 늘 짜증 나지만 구해 주는 질문을 해 줘요.
+MARIA: Due ipotesi, e le scrivo accanto: H1, la risposta è stata scritta prima, quindi chi l'ha scritta conosceva il testo; H0, il file è stato salvato con nome partendo da un modello di un anno prima, e la data di creazione è rimasta quella del modello. Cosa distingue le due? Se H0 è vera, le risposte di altre consultazioni dello stesso studio hanno la stessa «data» di creazione.
+> 가설 두 개를 옆에 적을게. H1, 회신이 먼저 쓰였고 그래서 쓴 사람이 텍스트를 알았다. H0, 한 해 전 템플릿에서 «다른 이름으로 저장»해서 생성일이 템플릿의 것으로 남았다. 둘을 가르는 건? H0이 맞다면 같은 사무소의 다른 협의 회신에도 같은 생성 «시각»이 있을 거야.
+DARIO: Controllo subito sul portale pubblico: ecco, la risposta numero dodici del luglio, stesso studio, stessa sigla, data di creazione ventidue e nove, un altro giorno. Quindi H0 regge: è un modello riutilizzato, B, e il «prima del testo» sparisce, ma resta un fatto utile, cioè che lo studio usa lo stesso modello da mesi.
+> 바로 공개 포털에서 확인합니다. 칠월 회신 십이 번이 있네요. 같은 사무소, 같은 약호, 생성 시각 스물두 시 구 분, 다른 날이에요. 그러니 H0이 버팁니다. 재사용 템플릿이고 B예요. «텍스트보다 먼저»는 사라지지만 쓸모 있는 사실이 남죠. 사무소가 몇 달째 같은 템플릿을 쓴다는 것.
+VITTORIA: Bene, e ne traggo una regola: un rosso che si scioglie con una fonte aperta non è un fallimento, è un lavoro fatto. Ne restano due, il settimo versamento del ventotto settembre e la lettera di Longhi, che non si sciolgono, e per questo li scrivo in grande.
+> 좋아요. 규칙 하나를 끌어낼게요. 열린 출처로 녹는 빨강은 실패가 아니라 끝낸 일이에요. 남은 건 둘, 구월 이십팔 일의 일곱 번째 입금과 롱기의 서한이고 녹지 않으니 크게 적어요.
+GRAZIANI: Un'ultima precisazione, a quest'ora e con quel caffè: «H0» e «H1» sono ipotesi, non imputati. Prima dell'alba dobbiamo anche avere la riga di provenienza per le date del portale e per il comunicato del venticinque febbraio, perché è lì che si decide se la parete diventa una prova.
+> 이 시간에 그 커피로 마지막 정정을 하겠습니다. «H0»과 «H1»은 피고가 아니라 가설입니다. 새벽 전에 포털 날짜와 이월 이십오 일 보도자료의 출처 줄도 있어야 합니다. 벽이 증거가 되는지는 거기서 갈리니까요.
+
+# SCENE 10 — LA SALA OPERATIVA: IL DUBBIO SU DI NOI
+MARIA: Alle tre e cinquanta mi prendo io il turno scomodo: ci facciamo la domanda che di solito nessuno fa. Stiamo costruendo una storia perché abbiamo passato quaranta giorni a cercare gli architetti, e ci fa piacere trovarli? Chiamiamolo «rischio di conferma», e scriviamolo sul cartoncino verde numero uno.
+> 세 시 오십 분에 내가 불편한 당번을 맡을게. 보통 아무도 하지 않는 질문을 하자. 우리가 건축가를 찾느라 사십 일을 썼기 때문에 이야기를 만들고 있고 그걸 찾아서 기쁜 건 아닐까? «확증 위험»이라 부르고 초록 카드 일 번에 적자.
+LUCA: Comincio io, perché la parte più sospetta di me è quella che stasera si è lasciata lusingare: mi hanno dato una sedia con il mio nome, e una parte di me vuole che la stanza fosse pericolosa perché sono stato invitato. È la vanità del testimone, e ha un bell'aspetto quando viene a trovarti alle quattro del mattino.
+> 내가 먼저 할게. 내 안에서 가장 의심스러운 부분이 오늘 밤 우쭐해졌거든. 내 이름이 적힌 의자를 받았고 내가 초대받았으니 그 홀이 위험했기를 바라는 마음이 있어. 증인의 허영이고, 새벽 네 시에 찾아올 때는 꽤 멋져 보이지.
+CAMILLA: Allora faccio io l'avvocata del diavolo, ed è un ruolo che mi riesce senza trucco: tutto ciò che abbiamo è compatibile con una normale attività di lobby. Le donazioni seguono il calendario pubblico perché i donatori leggono i calendari pubblici, e il tavolo parla di finestra perché ogni lobbista parla di finestra. Dimostratemi il contrario.
+> 그럼 제가 악마의 변호인을 할게요. 분장 없이도 되는 역할이죠. 우리가 가진 건 모두 평범한 로비 활동과 양립 가능해요. 기부자들이 공개 달력을 읽으니 기부가 달력을 따르고, 로비스트라면 누구나 창을 말하니 테이블도 창을 말해요. 반대를 증명해 보세요.
+DARIO: Il contrario non lo dimostro, ma faccio il test dello spostamento, che è un nome tecnico per un gioco da bambini. Prendo le sette date delle donazioni e sposto tutte le chiusure delle consultazioni di dieci giorni avanti: se la coincidenza è reale, deve sparire; se è un trucco della nostra testa, resterà in piedi.
+> 반대는 증명 못 하지만 이동 시험을 해 볼게요. 어린애 놀이에 붙인 기술 용어예요. 일곱 입금 날짜를 두고 협의 마감을 모두 열흘 앞으로 옮겨요. 우연이 진짜면 사라져야 하고 우리 머리의 속임수면 그대로 서 있을 거예요.
+VITTORIA: Fallo con tre spostamenti diversi, e non con quello che ti piace: più dieci, meno quindici, più sessanta. E aggiungi una cosa che ha il sapore della noia: guarda se le donazioni, in generale, si addensano a fine mese, perché in quel caso il tuo «uno su un milione» è un bluff gentile.
+> 세 가지 다른 이동으로 해요, 좋아하는 하나로만 말고. 플러스 십, 마이너스 십오, 플러스 육십. 그리고 지루한 맛이 나는 걸 하나 더. 기부가 대체로 월말에 몰리는지 보세요. 그렇다면 당신의 «백만 분의 일»은 친절한 허세니까요.
+DARIO: Risultati, con la mano sul cuore e senza zucchero: le date delle donazioni sono il venti marzo, il ventinove aprile, il dodici giugno, il diciassette luglio, il ventotto settembre, il cinque ottobre, il diciannove novembre, e nessuna cade a fine mese, quindi niente effetto fiscale. Con più dieci, meno quindici e più sessanta, le coincidenze entro ventiquattro ore scendono da sei a zero, zero e uno.
+> 결과는 손을 가슴에 얹고 설탕 없이 말씀드립니다. 입금 날짜는 삼월 이십 일, 사월 이십구 일, 유월 십이 일, 칠월 십칠 일, 구월 이십팔 일, 시월 오 일, 십일월 십구 일이고 월말에 떨어지는 건 없으니 세금 효과는 없어요. 플러스 십, 마이너스 십오, 플러스 육십으로 옮기면 스물네 시간 이내 일치는 여섯에서 영, 영, 하나로 줄어요.
+MARIA: Quindi lo schema non è un'illusione della nostra voglia di trovarlo: il filo tra chiusure e donazioni è A sulle date, e C sull'intenzione. Ciò che non possiamo dire, e che segno in verde, è chi versa e perché, e che i donatori siano gli stessi che hanno scritto le risposte.
+> 그러니 이 패턴은 찾고 싶은 우리의 욕심이 만든 환상이 아니야. 마감과 입금 사이의 연결은 날짜로는 A이고 의도로는 C야. 우리가 말할 수 없는 건, 초록으로 적는데, 누가 왜 입금하는지, 그리고 기부자가 회신을 쓴 사람과 같은지야.
+LUCA: E la cosa più onesta che posso dire è che, se alle sei di stasera io fossi arrivato in sala con un'altra idea, forse avrei sentito un tavolo di persone gentili con un compito noioso. Il fatto che io abbia sentito il contrario dipende dalle parole che non sono state dette, e un'assenza è sempre una prova fragile.
+> 내가 할 수 있는 가장 정직한 말은 오늘 저녁 여섯 시에 다른 생각을 하고 홀에 들어갔다면 지루한 임무를 가진 친절한 사람들의 테이블을 들었을지도 모른다는 거야. 내가 반대로 들은 건 말해지지 않은 단어들 때문이고 부재는 늘 약한 증거야.
+CAMILLA: Allora aggiorno il mio cartoncino da avvocata: «le assenze fanno rumore soltanto a chi le cerca». E aggiungo una domanda per il grado C: se tra gennaio e febbraio compare una consultazione senza nessuna donazione, la nostra teoria muore? Spero di sì, perché una teoria che non può morire non è una teoria.
+> 그럼 변호인 카드를 갱신할게요. «부재는 찾는 사람에게만 소리를 낸다.» 그리고 C 등급 질문 하나. 일월과 이월 사이에 기부 없는 협의가 나타나면 우리 이론은 죽나요? 죽기를 바라요. 죽을 수 없는 이론은 이론이 아니니까요.
+MARIA: Per correttezza segno anche il nostro errore possibile di lettura: potremmo aver confuso la data del portale con quella dell'avviso, o l'ora locale con l'ora del server. Controlliamo i fusi, perché una differenza di un'ora è sufficiente per costruire un complotto da un orario sbagliato.
+> 정직을 위해 우리의 가능한 독해 오류도 적자. 포털 날짜와 공고 날짜를, 현지 시각과 서버 시각을 혼동했을 수 있어. 시간대를 확인하자. 한 시간 차이면 잘못된 시각으로 음모 하나쯤 충분히 세울 수 있으니까.
+DARIO: Controllato: i metadati del file sono in ora di Bruxelles, più uno rispetto a UTC, come il portale, e quindi i ventidue e nove non sono un fuso fantasma. Questa però è una buona notizia: significa che l'anomalia non nasce da un nostro errore di lettura, e che la nostra analisi, per una volta, non ha dovuto fingere nulla.
+> 확인했어요. 파일 메타데이터는 브뤼셀 시간으로 UTC보다 한 시간 앞이고 포털과 같아서 스물두 시 구 분은 유령 시간대가 아니에요. 그래도 좋은 소식입니다. 이상 징후가 우리의 독해 오류에서 나온 게 아니고 이번만큼은 분석이 아무것도 꾸밀 필요가 없었다는 뜻이니까요.
+VITTORIA: È la frase della notte, Camilla, e la scriviamo in alto: ciò che non può essere smentito non può essere nemmeno usato. Il filo tra donazioni e chiusure è «A sulle date, C sull'intenzione», quello tra tavolo e calendario è «B sulle date, C sul significato», e tutto il resto, per stanotte, resta appeso.
+> 오늘 밤의 문장이에요, 카밀라. 위에 적어요. 반박될 수 없는 건 쓸 수도 없습니다. 입금과 마감 사이는 «날짜 A, 의도 C», 테이블과 달력 사이는 «날짜 B, 의미 C», 나머지는 오늘 밤 걸어 둡니다.
+LUCA: Un'ultima voce al mio rosso personale, e poi vi lascio al caffè di Dario: la cartellina di stasera si chiamava «versione quattro», e noi non abbiamo mai visto la tre ufficiale cambiare a gennaio. Se esiste una quattro, è nata fuori dal portale, e questo, per me, è il pezzo più inquietante della parete.
+> 내 개인 빨강에 마지막 항목을 더하고 다리오의 커피에게 맡길게. 오늘 폴더 이름이 «제4판»이었고 우리는 공식 3판이 일월에 바뀌는 걸 본 적이 없어. 4판이 있다면 포털 밖에서 태어난 거고, 나에게는 이 벽에서 가장 불안한 조각이야.
+
+# SCENE 11 — LA SALA OPERATIVA: IL DODICI GENNAIO
+CAMILLA: Sono le cinque e quaranta, e io sono tornata a guardare la parete da lontano, come si fa con un dipinto. Le tre corsie ora si leggono: le chiusure, le donazioni e le versioni arrivano tutte da sinistra verso il dodici gennaio, come treni che si dirigono alla stessa stazione.
+> 다섯 시 사십 분이고 저는 그림을 볼 때처럼 멀리서 벽을 다시 봤어요. 세 개 줄이 이제 읽혀요. 마감, 입금, 판본이 모두 왼쪽에서 일월 십이 일을 향해 와요. 같은 역으로 가는 기차들처럼요.
+MARIA: Prima di salutarci, una cosa pratica, perché le cose pratiche tengono in piedi le notti lunghe: ogni cartoncino resta dove sta, con la fotografia della parete firmata da due persone. Chi la apre domani deve trovarla com'era alle cinque e quaranta, senza il nostro entusiasmo.
+> 헤어지기 전에 실무 한 가지. 실무가 긴 밤을 지탱하니까. 모든 카드는 그대로 두고 벽 사진에는 두 사람이 서명해요. 내일 여는 사람은 우리의 열정 없이 다섯 시 사십 분의 모습 그대로 찾아야 해요.
+DARIO: E il treno più veloce è quello del programma di lavoro: «dal dodici gennaio, consultazione sul progetto in materia di continuità delle forniture energetiche nei periodi elettorali». Quarantaquattro giorni dopo, il venticinque febbraio, il calendario elettorale nazionale esce, e la finestra del tavolo si chiude proprio in quel giorno.
+> 가장 빠른 열차는 업무 프로그램이에요. «일월 십이 일부터 선거 기간 에너지 공급 연속성 지침안 협의.» 사십사 일 뒤 이월 이십오 일 전국 선거 달력이 나오고 테이블의 창이 바로 그날 닫힙니다.
+VITTORIA: Dario, un'ultima riga di prudenza: quel «si chiude» è una frase del tavolo, non un fatto, e la sua lettera è B. Ma da stasera la nostra domanda cambia: non più «chi sono gli architetti», ma «che cosa vogliono costruire per la notte del voto».
+> 다리오, 신중한 마지막 줄을 부탁해요. «닫힌다»는 테이블의 문장이지 사실이 아니고 등급은 B입니다. 하지만 오늘 밤부터 우리 질문이 바뀌어요. «건축가들이 누구인가»가 아니라 «투표 밤을 위해 무엇을 지으려는가».
+LUCA: E io, che sono stato il solo a non firmare, ricordo la frase di Longhi: «periodi di particolare rilevanza istituzionale». Nessuno ha detto «elezioni», ma la lettera quattro dice «istituzionale», e la sera del voto, mi viene da pensare, cosa deve restare acceso: i seggi, i server, le centrali, le garanzie, i conti?
+> 서명하지 않은 유일한 사람인 나는 롱기의 문장을 기억해. «특별히 제도적으로 중요한 기간.» 아무도 «선거»라고 하지 않았지만 4판은 «제도적»이라고 해. 그리고 투표의 밤에 무엇이 켜져 있어야 하는지 생각이 나. 투표소, 서버, 발전소, 보증, 계산서?
+MARIA: Non rispondo, perché non ho la fonte, e la regola di stanotte è che ciò che non ha una riga nel registro non va sulla parete. Però posso scrivere in alto, in verde, la domanda che da oggi guida il lavoro: chi decide che cosa resta acceso la notte del voto, e chi viene pagato per tenerlo acceso?
+> 대답하지 않을게. 출처가 없고 오늘 밤 규칙은 기록부에 줄이 없는 건 벽에 못 붙인다는 거니까. 하지만 위쪽에 초록색으로 오늘부터 일을 이끌 질문은 적을 수 있어. 투표 밤에 무엇이 켜져 있을지 누가 정하고, 켜 두는 일은 누가 돈을 받는가?
+DARIO: Intanto vi dico una cosa che non è una domanda: alle sei e dodici ho ricaricato la pagina pubblica del programma di lavoro, quella che stasera avevo fotografato e firmato con il codice di controllo a mezzanotte e quaranta. La riga «dal dodici gennaio» ora dice «data da confermare».
+> 그동안 질문이 아닌 걸 하나 말씀드릴게요. 여섯 시 십이 분에 업무 프로그램 공개 페이지를 새로 고침했어요. 오늘 밤 자정 사십 분에 찍고 확인 코드를 남긴 바로 그 페이지요. «일월 십이 일부터» 줄이 지금은 «날짜 확정 예정»이에요.
+GRAZIANI: Quindi la nostra copia, con la riga di provenienza e l'ora, vale come A fino a quel momento, e dobbiamo registrare anche il cambiamento: «pagina modificata alle cinque e cinquantotto, secondo il log pubblico». Un cambiamento non dimostra nulla, ma conferma che qualcuno legge il portale quanto noi.
+> 그러니 출처 줄과 시각이 있는 우리 사본은 그 순간까지 A로 유효하고, 변경도 기록해야 합니다. «공개 로그에 따르면 다섯 시 오십팔 분 페이지 수정.» 변경은 아무것도 증명하지 않지만 누군가 우리만큼 포털을 읽는다는 건 확인해 줍니다.
+VITTORIA: Eppure il portale non cambia una data in una notte per distrazione. Se hanno capito che qualcuno ha messo il dito sulla finestra, da stamattina comincia un'altra partita, e ogni informazione troppo comoda che ci arriverà dovrà essere trattata come un regalo non richiesto.
+> 그런데 포털은 부주의로 하룻밤에 날짜를 바꾸지 않아요. 누군가 창에 손가락을 올렸다는 걸 눈치챘다면 오늘 아침부터 다른 판이 시작되고, 우리에게 오는 너무 편한 정보는 청하지 않은 선물로 다뤄야 해요.
+LUCA: Allora prima del caffè vero, che mi merito, dormiamo due ore e controlliamo il registro: dopo averlo fatto, prendiamo la prima informazione che ci sembrerà perfetta e la mettiamo in cima alla parete come sospetta. Io, intanto, mando a casa una «P» senza virgola.
+> 그럼 내가 누릴 자격이 있는 진짜 커피 전에 두 시간 자고 기록부를 점검하자. 그런 다음 우리에게 완벽해 보일 첫 정보를 벽 꼭대기에 의심 대상으로 붙이는 거야. 나는 그동안 집에 쉼표 없는 «P»를 보낼게.
+
+# EXPRESSIONS
+da firmare per presa visione | 열람 확인으로 서명할 것 | 약속·동의가 아니라 «봤다»는 증거라는 서류 문구
+Chi arriva per ultimo sa già come finisce. | 마지막에 오는 사람은 결말을 이미 안다. | 알도의 극장 속담, 도착 순서를 읽는 단서
+la finestra si apre / si chiude | 창이 열린다 / 닫힌다 | 협의·논의가 가능한 기간을 비유적으로 말하는 표현
+una cosa non torna | 뭔가 맞지 않는다 | 모순 카드(빨강)를 부를 때 쓰는 핵심 표현
+nero su bianco | 검은 글씨로 흰 종이에, 명백히 문서로 | 공개 포털에 날짜가 명시돼 있다는 뜻
+non sta in piedi | 말이 안 된다, 성립하지 않는다 | 유월 서명과 시월 협의처럼 시간이 안 맞을 때
+a occhio e croce | 대략, 어림잡아 | «circa»보다 구어적
+fare l'avvocato del diavolo | 악마의 변호인 노릇을 하다 | 반대 가설을 일부러 세워 우리 편향을 시험함
+il test dello spostamento | 이동 시험 | 날짜를 옮겨도 패턴이 남는지 보는 확증 편향 점검
+essere compatibile con... | ~와 양립 가능하다 | 증거가 아니라 «가능성»만 말하는 법적·분석적 표현
+registro di provenienza | 출처 기록부 | 합법적으로 얻은 자료만 쓰는 장치
+entro ventiquattro ore | 스물네 시간 이내 | 마감 후 입금 같은 시간 범위 표현
+a monte / a valle | 상류 / 하류 | 렌치의 «이익은 하류로 내려온다» 같은 흐름 비유
+la prova fragile | 약한 증거 | 부재(말해지지 않은 것)는 증거가 아니라 질문
+Ciò che non può essere smentito non può essere nemmeno usato. | 반박될 수 없는 것은 쓸 수도 없다. | 가설 검증의 원칙
+supplì al telefono | 전화선처럼 늘어나는 수플리 | 로마식 쌀 크로켓, 모차렐라가 전화선처럼 늘어남
