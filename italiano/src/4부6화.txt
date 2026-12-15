@@ -1,0 +1,271 @@
+# META
+part: 4
+ep: 6
+title_it: La commissione
+title_ko: 위원회
+subtitle: 브뤼셀 공청회장에서 «초안이 어떻게 여행하는가»를 따라가는 문서 흐름 추적 기술 — 초안·부속서·공개 의견서·투명성 등록부, «누가 펜을 쥐었나», 회의록의 패턴, 참조 목록, 버전 코드와 파일 메타데이터(공개 문서만), 방청석 읽기, 수정안 제출 시각, «누가 마지막에 도착하는가»
+level: A2 일상 + B1 서사 + B2 전문(공청회 절차·공개 문서 추적·등급 표기)
+setting: 브뤼셀 CESE 청사 입구와 방청 등록 → 방청석(2층 갤러리) → 공청회장(얀선스의 발언과 통역 부스) → 복도에서 읽는 부속서 → 마롤 구역 카페의 점심(스토엠프·홍합) → 투명성 등록부와 공개 의견서 대조(호텔 방에서 다리오·마리아와 통화) → 마르틴과 오후 커피 → 알도와 저녁 통화 → 한밤 파일 속성에서 발견한 이름
+technique: 문서 흐름 추적 — 하나의 규정 초안이 초안→공개 의견수렴→부속서→수정안→표결로 이동하는 길을 공개 문서만으로 따라간다. 의견서의 문장 습관을 비교하고, 투명성 등록부로 의견서 제출자와 로비 관계를 확인하고, 회의록의 발언 순서·«수신: 참조» 목록·버전 코드(예: v2→v3)·제출 시각을 읽는다. 파일 속성(작성자·작성일)은 공식 사이트에서 내려받은 공개 파일에서만 보고, 우연(서식 파일·다른 사람의 이름)이라는 대안 설명을 항상 함께 적는다. 방청석에서는 누가 누구 옆에 앉고 누가 마지막에 들어오는지를 사실로만 기록한다.
+note: 루카와 카밀라는 브뤼셀의 CESE «보증·시장 국» 공청회를 방청하며, 초안 17조 «pagamenti protetti»에 붙은 부속서의 문장이 가스 계약 14.3조의 말투와 닮았다는 것을 알아챕니다. 팀은 공개 의견서, 투명성 등록부, 제출 시각, 파일 메타데이터를 따라 «누가 펜을 쥐었나»를 추적하고, 한 변호사 사무소와 로비스트 페르브뤼헌과 이어진 연구소에 닿지만 닮음은 증거가 아니라 가설(C 등급)로만 적습니다. 등장하는 모든 인물과 기관은 허구이며 실제와 무관합니다. 표현 초점: 순서·과정 말하기(prima, poi, infine / a monte, a valle), 가능성 표현(potrebbe essere, sembra che + 접속법), 정중한 이의와 정정(Mi permetta di precisare...).
+next: 4부 7화 «La bozza»: 루카와 카밀라는 초안 v2와 v3를 나란히 놓고 한 문장씩 비교(redline)합니다. 표결 전날 밤 사이에 사라진 단어, 늘어난 쉼표, 그리고 «una sola frase» 속에 숨은 면책 조항을 찾는 텍스트 포렌식의 밤이 시작됩니다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 브뤼셀에서는 «루카 폰타나, 피에트라 비바 복원 재단 이사»(공개 방청 등록자)
+CAMILLA | 카밀라 데 안젤리스 — 감정사, 문장의 «필체»와 서식의 흔적을 읽는 눈, 이번엔 «기술 고문»으로 동행
+MARTINE | 마르틴 — 브뤼셀에 사는 픽서 겸 통역·번역가, 이탈리아계 벨기에인(할머니는 아브루초 출신), 프랑스어·네덜란드어·이탈리아어에 능통, 부스 농담의 달인
+JANSSENS | 피에트 얀선스 — CESE «보증·시장 국» 국장급, 공청회 발언자, 정중하고 느리게 말하는 플랑드르 출신
+NATHALIE | 나탈리 드위트 — 페르브뤼헌 사무소 비서, 방청석에 앉아 필기하는 사람
+BRIGITTE | 브리지트 — CESE 청사 방청 등록 담당 안내원
+ODETTE | 오데트 — 마롤 구역 카페 «Chez Odette»의 주인, 스토엠프 담당
+DARIO | 다리오 피오레 — 분석관, 로마 사무실에서 원격 지원, 파일 속성 담당
+MARIA | 마리아 보르그 — 분석가, 로마에서 등록부와 의견서 목록 대조 담당
+ALDO | 알도 베네데티 — 72세, 루카의 아버지, 은퇴한 극장 프롬프터(suggeritore)
+TERESA | 테레사 베네데티 — 69세, 루카의 어머니, 토디에서 전화 곁에 있음
+
+# SCENE 1 — LA FILA ALL'INGRESSO DEL PALAZZO
+MARTINE: Buongiorno a tutti e due, e benvenuti alla fila più educata d'Europa: qui nessuno spinge, tutti sospirano in tre lingue. Il palazzo del CESE ha una porta per i funzionari, una per i giornalisti e una per il pubblico, e ovviamente la nostra è quella con il metal detector più lento.
+> 두 분 모두 좋은 아침이에요. 유럽에서 가장 예의 바른 줄에 오신 걸 환영합니다. 여기선 아무도 밀지 않고 모두 세 가지 언어로 한숨만 쉬어요. CESE 청사엔 공무원용 문, 기자용 문, 일반인용 문이 있는데 당연히 우리 문의 검색대가 제일 느려요.
+LUCA: Dopo ventidue minuti in piedi, ammetto che il fascino della fila mi sfugge. Camilla, dammi il passaporto e il foglio della registrazione, e ricordiamoci chi siamo oggi: io sono Luca Fontana, osservatore per la Fondazione Pietra Viva, e tu sei la mia consulente tecnica.
+> 22분을 서 있었더니 줄의 매력이 잘 이해가 안 돼요. 카밀라, 여권이랑 등록 서류 줘. 그리고 오늘 우리가 누군지 기억하자. 나는 피에트라 비바 재단의 참관인 루카 폰타나이고, 너는 내 기술 고문이야.
+CAMILLA: Tecnica, ma senza il camice: lo lascio al laboratorio e porto solo la matita, che è il mio unico strumento davvero invisibile. Martine, ho letto che l'udienza si svolge in «sala Aurélia» e che il pubblico siede sulla galleria: da lì si vede tutto, o quasi tutto?
+> 기술 고문이지만 가운은 없이요. 실험실에 두고 가장 눈에 띄지 않는 도구인 연필만 가져왔어요. 마르틴, 공청회가 «아우렐리아 홀»에서 열리고 일반인은 갤러리에 앉는다고 읽었는데, 거기서 모든 게 보이나요, 아니면 거의 다?
+MARTINE: Si vede quasi tutto, e si sente tutto, perché la galleria è sopra le cabine degli interpreti. Il vantaggio è che vedete chi entra; lo svantaggio è che sentite anche l'interprete francese ridere, quando l'oratore dice «a breve», che a Bruxelles significa tra tre trimestri.
+> 거의 다 보이고 전부 들려요. 갤러리가 통역사 부스 위에 있거든요. 장점은 누가 들어오는지 보인다는 것, 단점은 연사가 «곧»이라고 할 때 프랑스어 통역사가 웃는 소리도 들린다는 거예요. 브뤼셀에서 «곧»은 세 분기 뒤라는 뜻이니까요.
+BRIGITTE: Buongiorno, signori, i vostri documenti, per favore. Il signor Fontana, Fondazione Pietra Viva, osservatore: sì, il nome è sulla lista. La signora De Angelis è accreditata come accompagnatrice tecnica, quindi nessuna registrazione audio o video e telefoni in modalità silenziosa, altrimenti li custodiamo noi.
+> 안녕하세요, 신분증을 보여 주세요. 폰타나 씨, 피에트라 비바 재단 참관인, 네, 명단에 이름이 있습니다. 데 안젤리스 씨는 기술 동행인으로 등록돼 있으니 녹음·녹화는 일절 안 되고 휴대폰은 무음으로 하세요. 그러지 않으면 저희가 보관합니다.
+LUCA: Perfettamente chiaro, grazie. Posso chiederle una cosa pratica? Il materiale distribuito all'ingresso, i fascicoli sul tavolo vicino alla porta, possiamo prenderlo oppure è solo per le delegazioni?
+> 아주 분명히 알겠습니다, 감사합니다. 실무적인 걸 하나 여쭤도 될까요? 입구 옆 탁자에 놓인 배포 자료는 가져가도 되나요, 아니면 대표단 전용인가요?
+BRIGITTE: Il fascicolo verde è pubblico e potete prenderne una copia ciascuno: contiene l'ordine del giorno, la lista degli oratori e il testo del progetto di regolamento nella versione tre. Quello grigio, invece, è per i delegati, e le assicuro che non sono mai riuscita a capire perché si chiami «grigio» e non «riservato».
+> 초록색 자료집은 공개용이라 한 부씩 가져가셔도 됩니다. 안건, 발언자 명단, 규정안 3판 본문이 들어 있어요. 회색은 대표단용인데, 왜 «기밀»이 아니라 «회색»이라 부르는지 저는 아직도 모르겠어요.
+CAMILLA: Il fascicolo verde, versione tre: la prendo io. Guarda, Luca, in basso a destra, il codice è CESE/DGM/2026/0417, v3: lo copio subito sul quaderno, perché i codici di versione sono le impronte digitali dei documenti.
+> 초록 자료집, 3판이네요. 제가 받을게요. 봐, 루카. 오른쪽 아래에 코드가 CESE/DGM/2026/0417, v3라고 적혀 있어. 지금 바로 수첩에 베껴 둘게. 버전 코드는 문서의 지문이니까.
+MARTINE: Bravissima, un'impronta digitale dice già chi ha toccato la carta e in che ordine. Fate una cosa, però: non scrivete niente sul fascicolo stesso, usate il quaderno, perché a volte l'addetta alla sala controlla che il materiale pubblico esca pulito, come lo abbiamo ricevuto.
+> 아주 좋아요. 지문은 이미 누가 종이를 만졌고 어떤 순서였는지 말해 주죠. 하지만 자료집에는 아무것도 쓰지 마시고 수첩을 쓰세요. 가끔 홀 담당자가 공개 자료가 받은 그대로 깨끗하게 나가는지 확인하거든요.
+
+# SCENE 2 — LA GALLERIA: LEGGERE IL PUBBLICO
+LUCA: Prima regola della galleria, Camilla: non scegliamo il posto migliore, scegliamo quello da cui si vede la porta di servizio e la fila dei delegati. Qui, al terzo posto dalla ringhiera, abbiamo la vista sull'ingresso dell'aula e, in diagonale, sulla prima fila riservata ai relatori.
+> 갤러리 첫째 규칙이야, 카밀라. 가장 좋은 자리가 아니라 서비스 문과 대표단 줄이 보이는 자리를 고르는 거야. 난간에서 세 번째 자리면 홀 입구가 보이고 대각선으로 발언자 첫 줄도 보여.
+CAMILLA: Ho messo il quaderno sulle ginocchia e ho tracciato quattro colonne: «chi», «dove siede», «con chi», «a che ora». Alle nove e cinquantadue sono entrati tre uomini in grigio che si sono seduti nella terza fila a sinistra senza guardare nessuno: lobbisti, probabilmente, oppure funzionari annoiati, ma sono due colonne diverse.
+> 무릎에 수첩을 놓고 네 칸을 그렸어. «누구», «어디에 앉나», «누구와», «몇 시에». 9시 52분에 회색 정장 남자 세 명이 아무도 안 쳐다보고 왼쪽 세 번째 줄에 앉았어. 아마 로비스트거나 지루한 공무원인데, 그건 서로 다른 칸이야.
+MARTINE: Vi do una dritta locale: chi ha il badge verde con il bordo giallo è un rappresentante di interessi iscritto al registro di trasparenza, mentre quello bianco è la stampa. Guardate laggiù, seconda fila a destra: la signora con la sciarpa blu è Nathalie Dewit, la segretaria dello studio Verbruggen.
+> 현지 팁을 드릴게요. 노란 테두리가 있는 초록 배지는 투명성 등록부에 등록된 이익대표이고 흰색은 언론이에요. 저기 오른쪽 둘째 줄, 파란 스카프의 여성이 나탈리 드위트, 페르브뤼헌 사무소 비서예요.
+LUCA: Nathalie Dewit, la stessa che ho visto al convegno di Roma con il tailleur grigio e il telefono sempre rovesciato sul tavolo. Qui non c'è Verbruggen, e questo, per me, è già un dato: una segretaria a una udienza pubblica significa che qualcuno vuole il verbale, ma non vuole essere visto a prenderlo.
+> 로마 학회에서 회색 투피스에 휴대폰을 늘 엎어 놓던 그 나탈리 드위트군요. 여기엔 페르브뤼헌이 없는데 그것만으로도 정보예요. 공청회에 비서가 와 있다는 건 누군가 기록은 원하지만 가져가는 모습은 보이고 싶지 않다는 뜻이니까.
+CAMILLA: Attenzione a non trasformare il dato in una conclusione: «nessun Verbruggen» può voler dire cento cose, dal raffreddore a una riunione migliore. Lo scrivo in colonna B, osservazione diretta, e nella casella «che cosa non so» metto: «dov'è lui, e perché lei sì».
+> 사실을 결론으로 바꾸지 않게 조심해. «페르브뤼헌 없음»은 감기부터 더 좋은 회의까지 수없이 많은 뜻이 될 수 있어. B 칸에 직접 관찰로 적고, «모르는 것» 칸에 «그는 어디 있고 왜 그녀만 왔는가»라고 적을게.
+MARTINE: Un'altra regola del pubblico belga: l'ora di arrivo conta più del posto. Chi entra primo vuole essere visto da tutti; chi entra a metà vuole parlare con qualcuno; e chi arriva per ultimo, quando la porta sta già chiudendosi, di solito è quello che il resto della sala stava aspettando.
+> 벨기에 방청객의 또 다른 규칙이에요. 자리보다 도착 시각이 더 중요해요. 처음 들어오는 사람은 모두에게 보이고 싶어서, 중간에 들어오는 사람은 누군가와 말하고 싶어서, 문이 닫힐 때쯤 마지막에 도착하는 사람은 보통 나머지 사람들이 기다리던 사람이에요.
+LUCA: «Chi arriva per ultimo»: lo dico anche per il lavoro di documento, Martine, perché in molti contratti la firma più importante arriva sempre alla fine, sull'ultima riga, quando tutti gli altri hanno già sistemato la loro. È una regola che ho imparato a Palermo e a Baku, e non ho ancora trovato un'eccezione.
+> «마지막에 도착하는 사람.» 문서 일에서도 그래요, 마르틴. 많은 계약에서 가장 중요한 서명은 늘 맨 마지막 줄에, 다른 모두가 자기 몫을 정리한 뒤에 와요. 팔레르모와 바쿠에서 배운 규칙인데 아직 예외를 찾지 못했어요.
+CAMILLA: Alle dieci meno un minuto: ecco il presidente di seduta, un funzionario con gli occhiali sulla fronte, e poi Piet Janssens, che sistema le cartelle come se disponesse delle posate per una cena. Ha le mani calme e la voce bassa: dalla galleria sembra uno che non ha mai alzato il tono, nemmeno al telefono.
+> 10시 1분 전, 의장석에 안경을 이마에 올린 공무원이 앉았고 이어 피에트 얀선스가 만찬 식기를 놓듯 서류철을 정리해. 손이 차분하고 목소리가 낮아. 갤러리에서 보면 전화로도 언성을 높인 적 없는 사람 같아.
+MARTINE: Janssens è fiammingo, di Gand, e parla italiano passabile, ma in aula userà inglese e francese per non dare l'impressione di favorire un Paese. Mettetevi le cuffie sul canale uno, che è l'italiano: c'è una mia collega in cabina, Hélène, la migliore, e non perdona mai una congiunzione sbagliata.
+> 얀선스는 헨트 출신 플랑드르인이고 이탈리아어를 그럭저럭 하지만 법정에선 특정 나라를 편든다는 인상을 피하려고 영어와 프랑스어를 쓸 거예요. 헤드폰은 1번 채널, 이탈리아어에 맞추세요. 제 동료 엘렌이 부스에 있는데 최고예요. 접속사 하나 틀린 것도 용서하지 않죠.
+
+# SCENE 3 — L'UDIENZA: «PAGAMENTI PROTETTI»
+JANSSENS: Signore e signori, vi ringrazio di essere venuti. Il progetto di regolamento sulle garanzie di pagamento nei contratti di fornitura di lungo periodo è alla sua terza versione, e oggi presenterò le modifiche principali, in particolare quelle all'articolo diciassette, dedicato ai cosiddetti «pagamenti protetti».
+> 여러분, 와 주셔서 감사합니다. 장기 공급 계약의 지급 보증에 관한 규정안은 이제 세 번째 판이고, 오늘은 주요 변경 사항, 특히 이른바 «보호 지급»을 다루는 17조의 수정을 설명하겠습니다.
+LUCA: Camilla, hai sentito? «Pagamenti protetti» è la parola che aveva il contratto di Sanfilippo al venticinquesimo articolo: la stessa espressione, nella stessa lingua, ma qui scritta come se fosse una cosa nuova e innocente. Questa non è una coincidenza di vocabolario, o almeno non ancora.
+> 카밀라, 들었어? «보호 지급»은 산필리포 계약 25조에 있던 표현이야. 같은 표현이 같은 언어로, 여기선 새롭고 순진한 것처럼 쓰여 있어. 어휘의 우연은 아니야, 적어도 아직은 아니라고 말하지 못하겠어.
+CAMILLA: Piano: le parole tecniche viaggiano, si copiano nei manuali e nelle conferenze, e «pagamenti protetti» potrebbe essere un'espressione di mercato come un'altra. Segno la fonte e il minuto, le dieci e quattro, e andiamo avanti: la domanda giusta non è «chi ha usato la parola», ma «chi ha scritto la frase intorno alla parola».
+> 천천히. 기술 용어는 여행을 하고, 교본과 학회에서 복사되기도 해. «보호 지급»도 흔한 시장 용어일 수 있어. 출처와 분을 적을게, 10시 4분. 그리고 계속 가자. 맞는 질문은 «누가 그 단어를 썼나»가 아니라 «누가 그 단어 주변의 문장을 썼나»야.
+JANSSENS: L'articolo diciassette stabilisce che i pagamenti dovuti in forza di contratti di fornitura già in essere, qualificati come protetti, non siano toccati da modifiche normative successive, in nome della certezza del diritto e della fiducia degli investitori. Le condizioni tipo e la lista dei casi coperti sono contenute nell'allegato C, depositato ieri sera alle ventidue e quarantasette.
+> 17조는 이미 체결된 공급 계약에서 보호 지급으로 규정된 지급이 이후 법 개정의 영향을 받지 않는다고 정하고, 이는 법적 안정성과 투자자의 신뢰를 위한 것입니다. 표준 조건과 적용 사례 목록은 어젯밤 22시 47분에 제출된 부속서 C에 담겨 있습니다.
+MARTINE: Ve l'avevo detto che qui l'ora è sempre una confessione: «depositato ieri alle ventidue e quarantasette», dopo la chiusura degli uffici, quindi senza che nessuno avesse il tempo di leggerlo prima di stamattina. A Bruxelles i colpi di scena arrivano quasi sempre di sera, come la nebbia.
+> 여기선 시각이 늘 고백이라고 했죠. «어젯밤 22시 47분 제출», 즉 업무 종료 후라 오늘 아침 전에 읽을 시간이 아무에게도 없었다는 거예요. 브뤼셀에서 반전은 거의 늘 저녁에 와요. 안개처럼요.
+HÉLÈNE: Scusate, qui è la cabina italiana: la collega francese ha appena detto «par exemple», e io ho sentito «per esempio» ma anche un sospiro. Ricordo agli ascoltatori che l'interprete non risponde del contenuto del discorso, come il fornaio non risponde del colesterolo.
+> 실례합니다, 이탈리아어 부스입니다. 프랑스어 동료가 방금 «par exemple»라고 했고 저는 «예를 들어»라고 들었지만 한숨도 들렸습니다. 통역사는 연설 내용에 책임지지 않는다는 점을 청취자께 알려 드립니다. 빵집이 콜레스테롤에 책임지지 않는 것과 같아요.
+CAMILLA: Hélène è fantastica, ma ha ragione più di quanto creda: anche noi trasmettiamo solo quello che c'è, e non rispondiamo del colesterolo. Mi piace pensare che una cabina sia un luogo dove una frase viene presa, smontata e rimontata in un'altra lingua; un po' come un laboratorio, solo con i microfoni al posto del bisturi.
+> 엘렌은 훌륭해요. 그리고 본인이 아는 것보다 더 맞는 말을 했어요. 우리도 있는 것만 전하고 콜레스테롤엔 책임지지 않으니까요. 부부스는 문장을 받아 분해하고 다른 언어로 재조립하는 곳이에요. 실험실과 닮았는데 메스 대신 마이크가 있죠.
+JANSSENS: Il testo dell'allegato C, che trovate al punto tre del fascicolo verde, precisa che «gli importi dovuti a titolo di servizi di intermediazione e coordinamento, comunque denominati, restano dovuti indipendentemente dalle quantità effettivamente consegnate e dalle variazioni normative intervenute». Si tratta, vorrei sottolinearlo, di una clausola di tutela per tutte le parti.
+> 초록 자료집 3번에 있는 부속서 C 본문은 «중개 및 조정 서비스의 대가로 지급되는 금액은 명칭을 불문하고 실제 인도된 물량과 이후의 법령 변경과 관계없이 계속 지급된다»고 정합니다. 강조하자면 이는 모든 당사자를 위한 보호 조항입니다.
+LUCA: «Comunque denominati» e «indipendentemente dalle quantità effettivamente consegnate»: Camilla, queste due formule le ho davanti agli occhi da settimane, nel punto quattordici virgola tre del contratto di Sanfilippo. Non uguali parola per parola, ma con la stessa spina dorsale, e con lo stesso odore.
+> «명칭을 불문하고»와 «실제 인도 물량과 관계없이». 카밀라, 이 두 표현을 몇 주째 산필리포 계약 14.3조에서 보고 있어. 글자 그대로 같진 않지만 뼈대가 같고 냄새도 같아.
+CAMILLA: Anche io. Nel quattordici virgola tre c'era «a titolo di compenso per servizi di coordinamento e intermediazione, comunque denominati, a prescindere dalle quantità consegnate»: stesso ritmo, stessa virgola prima di «comunque», stesso «ivi inclusi» più avanti. Lo annoto come «somiglianza di stile», grado C, finché non troviamo un nome da mettere sotto la mano.
+> 저도요. 14.3조엔 «조정·중개 서비스 보수로, 명칭을 불문하고, 인도 물량과 무관하게»라고 돼 있었어. 같은 리듬, «comunque» 앞의 같은 쉼표, 뒤쪽의 같은 «ivi inclusi». «문체의 유사성», C 등급으로 적어 둘게. 손 밑에 둘 이름을 찾을 때까지.
+
+# SCENE 4 — LA PAUSA E L'ALLEGATO
+MARTINE: Pausa di venti minuti, e il vero lavoro comincia qui, nel corridoio, dove tutti fingono di cercare il caffè. Ecco le tre cose che farei adesso: leggere l'allegato con calma, guardare chi parla con Janssens, e notare chi non si avvicina a lui, perché a volte il silenzio è più preciso di un saluto.
+> 20분 휴식이고, 진짜 일은 모두가 커피를 찾는 척하는 복도에서 시작돼요. 저라면 지금 세 가지를 해요. 부속서를 차분히 읽고, 누가 얀선스에게 말을 거는지 보고, 누가 다가가지 않는지 알아채는 거예요. 침묵이 인사보다 정확할 때가 있거든요.
+LUCA: Prendo i caffè alla macchina: lo faccio perché da quaranta minuti ho voglia di un espresso vero e perché ho il sospetto che questa macchina abbia una filosofia diversa dalla mia. Camilla, intanto tu leggi l'allegato C da capo, partendo dalla fine, che è dove di solito si nascondono le cose.
+> 제가 기계에서 커피를 뽑을게요. 40분 전부터 진짜 에스프레소가 마시고 싶었고 이 기계는 저와 철학이 다를 거라고 의심하기 때문이죠. 카밀라, 그동안 부속서 C를 끝에서부터 다시 읽어 줘. 보통 거기에 뭔가 숨어 있으니까.
+CAMILLA: Ho finito: l'allegato è lungo undici pagine, ma la parte interessante è l'ultima, «Disposizioni finali e transitorie», punto nove. Dice che i soggetti che abbiano «prestato storicamente servizi di coordinamento» continuano a beneficiare delle condizioni tipo fino alla loro naturale scadenza: cioè i vecchi, e solo i vecchi.
+> 다 읽었어. 부속서는 11쪽이고 흥미로운 곳은 마지막, «최종 및 경과 규정» 9항이야. «과거에 조정 서비스를 제공한» 주체는 표준 조건의 혜택을 만기까지 계속 받는다고 돼 있어. 즉 오래된 쪽, 오직 오래된 쪽만이야.
+LUCA: «Storicamente»: è un avverbio con un profumo di casa, come una cucina che non si cambia mai. Un regolamento europeo moderno non parla di «storia» per dieci righe, a meno che qualcuno voglia proteggere non una regola, ma un elenco di nomi che esiste già.
+> «역사적으로». 집 냄새가 나는 부사네. 절대 바뀌지 않는 부엌처럼. 현대적인 유럽 규정이 열 줄을 «역사»로 말하진 않아. 누군가 규칙이 아니라 이미 존재하는 이름의 목록을 보호하고 싶지 않다면.
+CAMILLA: Qui devo contraddirti un po', per onestà: «storicamente» potrebbe tutelare anche i piccoli operatori già presenti sul mercato, e allora la clausola sarebbe quasi ragionevole. Il test è semplice: se i beneficiari sono molti e diversi, è politica industriale; se sono pochi e con lo stesso intermediario, è un'altra cosa.
+> 정직하게 말하면 조금 반박할게. «역사적으로»는 이미 시장에 있던 소규모 사업자도 보호할 수 있고 그렇다면 조항은 거의 합리적이야. 시험은 간단해. 수혜자가 많고 다양하면 산업 정책이고, 적으면서 같은 중개인을 쓰면 다른 문제야.
+LUCA: Quel test lo facciamo con i documenti pubblici, non con il sospetto. Il percorso, Martine, lo spiego io in tre parole: «a monte» cerchiamo chi ha chiesto le parole, «in mezzo» chi le ha scritte, «a valle» chi le ha messe nella sala. Tre fermate della stessa linea.
+> 그 시험은 의심이 아니라 공개 문서로 해요. 마르틴, 경로는 제가 세 마디로 설명할게요. «상류»에선 누가 그 단어를 요구했는지, «중간»에선 누가 썼는지, «하류»에선 누가 그것을 이 방에 넣었는지 찾아요. 같은 노선의 세 정거장이죠.
+MARTINE: Molto bene, e vi dico dove si trovano le fermate: a monte c'è il sito delle consultazioni pubbliche, dove ogni risposta ricevuta è pubblicata con il nome di chi l'ha inviata; in mezzo c'è il registro di trasparenza, che dice chi rappresenta chi; e a valle ci sono i verbali, con le liste «per conoscenza».
+> 아주 좋아요. 정거장 위치를 알려 드릴게요. 상류엔 공개 의견수렴 사이트가 있어서 받은 의견서 하나하나가 보낸 사람 이름과 함께 게시돼요. 중간엔 누가 누구를 대표하는지 알려 주는 투명성 등록부가 있고, 하류엔 «참조» 목록이 달린 회의록이 있죠.
+JANSSENS: Scusate, signori: mi sembra di conoscerla. Lei è il signor Fontana, della Fondazione Pietra Viva, vero? Il dottor Verbruggen mi ha parlato di lei con simpatia, e mi ha detto che le piace farsi spiegare le cose per bene. Se vuole, posso aiutarla a orientarsi, ma purtroppo ho solo tre minuti.
+> 실례합니다, 어디서 뵌 것 같네요. 피에트라 비바 재단의 폰타나 씨 맞죠? 페르브뤼헌 박사님이 호감을 갖고 말씀하시더군요. 일을 제대로 설명받는 걸 좋아하신다고요. 원하시면 안내해 드릴 수 있는데 아쉽게도 3분밖에 없습니다.
+LUCA: Molto gentile, dottor Janssens, e la ringrazio: ho una sola domanda, onesta e breve. L'allegato C, depositato ieri sera, ha avuto una consultazione pubblica o è stato aggiunto dopo la chiusura delle risposte, per semplificare l'esame in aula?
+> 감사합니다, 얀선스 박사님. 질문은 하나, 정직하고 짧게 드릴게요. 어젯밤 제출된 부속서 C는 공개 의견수렴을 거쳤나요, 아니면 의견 접수가 끝난 뒤 심의를 단순화하려고 추가된 건가요?
+JANSSENS: Domanda precisa, e la risposta è precisa: il testo base dell'allegato è stato oggetto di consultazione pubblica la primavera scorsa, ma questa versione è stata consolidata dagli uffici sulla base dei contributi ricevuti. Per i dettagli le consiglio di leggere il documento di sintesi delle risposte, che è pubblico e che trova sul nostro sito.
+> 정확한 질문이고 답도 정확합니다. 부속서의 기본 텍스트는 지난봄 공개 의견수렴을 거쳤지만, 이 판은 접수된 의견을 토대로 부서가 통합한 것입니다. 자세한 건 우리 사이트에 있는 공개 의견 요약 문서를 읽어 보세요.
+
+# SCENE 5 — [일상] PRANZO ALLE MAROLLES
+ODETTE: Benvenuti da Odette, signori, e sedetevi dove volete: qui nessun tavolo è riservato, a parte quello del cane del macellaio. Oggi abbiamo lo stoemp con le salsicce, le cozze con le patatine, e una zuppa di porri che mia madre chiamerebbe «medicina».
+> 오데트 집에 오신 걸 환영해요. 아무 데나 앉으세요. 여기엔 정육점 개 탁자 말고는 예약석이 없어요. 오늘은 소시지를 곁들인 스토엠프, 감자튀김을 곁들인 홍합, 그리고 우리 엄마가 «약»이라 부를 부추 수프가 있어요.
+LUCA: Per me lo stoemp, con le salsicce, e un bicchiere d'acqua: gli ultimi tre giorni di caffè belga mi hanno insegnato l'umiltà. Camilla prende le cozze, perché sostiene che nessuno possa dirsi serio, a Bruxelles, se non ne ha mangiate un chilo in un pomeriggio.
+> 저는 소시지를 곁들인 스토엠프에 물 한 잔이요. 지난 사흘간의 벨기에 커피가 제게 겸손을 가르쳐 줬거든요. 카밀라는 홍합이에요. 브뤼셀에서 한 오후에 1킬로를 못 먹으면 진지하다 할 수 없다고 주장하니까요.
+CAMILLA: E dico di più: le cozze si mangiano con la conchiglia vuota usata come pinza, è una tecnica da laboratorio. Odette, scusi la curiosità: lo stoemp quanto è antico? Mia nonna faceva una purea di patate e verdure che somiglia moltissimo, e sono quasi emozionata.
+> 더 말하자면, 홍합은 빈 껍데기를 집게처럼 써서 먹어요. 실험실 기술이죠. 오데트, 궁금해서 그러는데 스토엠프는 얼마나 오래된 음식인가요? 우리 할머니도 감자와 채소를 으깬 것을 만들어 주셨는데 아주 비슷해서 조금 감동했어요.
+ODETTE: È un piatto da povera gente, signora: patate schiacciate con carote, porri, o cavolo, cambia secondo l'orto e secondo il mese. Il segreto è la noce di burro e un pizzico di noce moscata, ma lo dico solo a chi ordina il secondo giro di birra.
+> 가난한 사람들의 음식이에요. 으깬 감자에 당근, 부추, 또는 양배추를 섞고 텃밭과 계절에 따라 달라요. 비밀은 버터 한 덩이와 육두구 한 꼬집인데, 맥주 두 번째 잔을 시키는 분께만 알려 드려요.
+MARTINE: Io non vi ho invitati qui per mangiare, ma devo ammetterlo: lo stoemp di Odette è la ragione per cui non ho mai accettato un lavoro a Strasburgo. Allora, mentre aspettiamo, vi racconto la prima regola dei documenti: ogni testo ha un viaggio, e il viaggio lascia sempre briciole, come le patatine sul tavolo.
+> 먹으려고 모신 건 아니지만 인정할게요. 오데트의 스토엠프는 제가 스트라스부르 일자리를 한 번도 받아들이지 않은 이유예요. 기다리는 동안 문서의 첫째 규칙을 이야기할게요. 모든 텍스트는 여행을 하고, 여행은 테이블 위의 감자튀김처럼 늘 부스러기를 남겨요.
+LUCA: Le briciole, nell'ordine: la bozza interna, la bozza circolata «per conoscenza», la consultazione pubblica, le risposte, il documento di sintesi, gli emendamenti, il testo consolidato e il voto. In ogni passaggio c'è un'ora, un nome, un codice e, se siamo fortunati, una lista di destinatari.
+> 부스러기를 순서대로 보면 내부 초안, «참조»로 돌려 본 초안, 공개 의견수렴, 의견서, 요약 문서, 수정안, 통합본, 표결이에요. 각 단계엔 시각, 이름, 코드, 운이 좋으면 수신자 목록이 있어요.
+MARTINE: Esatto, e vi do un trucco della professione: il documento ufficiale racconta la versione finale della storia, ma la lista dei destinatari racconta chi la conosceva prima. In inglese si dice «who was in the loop», in italiano diciamo «chi era in copia», e in fiammingo diciamo semplicemente «chi era invitato a pranzo».
+> 맞아요. 직업의 요령을 하나 알려 드릴게요. 공식 문서는 이야기의 최종판을 들려주지만, 수신자 목록은 누가 그 이야기를 먼저 알았는지 알려 줘요. 영어로는 «who was in the loop», 이탈리아어로는 «chi era in copia», 플랑드르어로는 그냥 «누가 점심에 초대됐나»라고 하죠.
+ODETTE: Ecco lo stoemp, ecco le cozze, e attenzione al piatto: scotta, e non sono responsabile di chi si brucia parlando di segreti. Due birre per i signori, un'acqua per il signore delle norme della caffeina, e il conto lo fate alla fine, senza fretta.
+> 스토엠프 나왔어요, 홍합도 나왔고요. 접시 조심하세요. 뜨거워요. 비밀 이야기를 하다 델 사람은 제 책임이 아니에요. 신사분들께는 맥주 둘, 카페인 규칙을 지키는 신사분께는 물 한 잔이에요. 계산은 천천히 마지막에 하세요.
+CAMILLA: Quindi, il piano per il pomeriggio, mentre le cozze si raffreddano: uno, scaricare dal sito pubblico i documenti nelle versioni originali; due, confrontare i nomi dei contribuenti alla consultazione con il registro di trasparenza; tre, guardare i metadati dei file, ma solo quelli pubblicati ufficialmente.
+> 홍합이 식는 동안 오후 계획이에요. 하나, 공개 사이트에서 문서를 원본 그대로 내려받기. 둘, 의견수렴 제출자 이름을 투명성 등록부와 대조하기. 셋, 파일 속성을 보되 공식적으로 게시된 것만 보기.
+LUCA: Sì, e ripetiamo per iscritto il limite: nessun accesso a sistemi, nessun file chiesto sotto falso nome, nessun contatto con persone interne per ottenere documenti. Solo ciò che chiunque, con una connessione e della pazienza, potrebbe scaricare. Graziani lo ha scritto in maiuscolo nella mail.
+> 한도를 서면으로 다시 확인하자. 시스템 접근 없음, 거짓 이름으로 요청한 파일 없음, 문서를 얻으려는 내부자 접촉 없음. 연결과 인내심만 있으면 누구나 내려받을 수 있는 것만. 그라치아니가 메일에 대문자로 썼어.
+MARTINE: Mi piace questa disciplina: a Bruxelles molti informatori finiscono nei guai non perché mentono, ma perché prendono troppo. Chi conosce la differenza tra «pubblico» e «accessibile» vive più a lungo, come le cozze mangiate subito e il pesce dimenticato in una borsa.
+> 이 규율이 마음에 들어요. 브뤼셀에서 많은 정보원이 곤란해지는 건 거짓말해서가 아니라 너무 많이 가져가서예요. «공개»와 «접근 가능»의 차이를 아는 사람이 더 오래 살아요. 바로 먹은 홍합과 가방에 잊힌 생선처럼요.
+
+# SCENE 6 — IL REGISTRO E LE RISPOSTE
+DARIO: Eccomi, collegato dalla stanza degli archivi con un bicchiere di prosecco virtuale, perché oggi si brinda ai dati pubblici. Ho scaricato il sito delle consultazioni: la bozza dell'allegato C è stata pubblicata a marzo, le risposte sono 143, e il documento di sintesi le raggruppa in nove temi.
+> 저 왔어요. 기록실에서 가상 프로세코 한 잔과 함께 접속했어요. 오늘은 공개 데이터를 위해 건배하니까요. 의견수렴 사이트를 내려받았는데 부속서 C 초안은 3월에 게시됐고, 의견서는 143건이며 요약 문서가 아홉 개 주제로 묶었어요.
+MARIA: E io ho incrociato i nomi con il registro di trasparenza: 143 risposte, 61 da associazioni, 38 da imprese, 22 da studi legali e società di consulenza, 14 da enti di ricerca e 8 da persone fisiche. Sotto «studi legali» ho trovato una cosa che mi ha fatto alzare le sopracciglia.
+> 저는 이름을 투명성 등록부와 교차했어요. 의견서 143건 중 협회 61, 기업 38, 법률 사무소와 컨설팅 22, 연구 기관 14, 개인 8이에요. «법률 사무소» 항목에서 눈썹이 올라가는 걸 하나 찾았어요.
+LUCA: Dimmi tutto, Maria, ma con le colonne: fatto, fonte, grado, e una spiegazione innocente. Non voglio scoprire una cospirazione prima di aver controllato l'ortografia di un cognome.
+> 전부 말해 줘, 마리아. 하지만 칸을 나눠서. 사실, 출처, 등급, 그리고 결백한 설명. 성 철자도 확인하기 전에 음모를 발견하고 싶지는 않거든.
+MARIA: Fatto: uno studio legale di Bruxelles, «Delcourt Maes & Associés», ha inviato tre risposte in quattro giorni, a nome di tre clienti diversi, tutte con la stessa struttura e perfino la stessa frase finale. Fonte: il sito delle consultazioni, risposte numero 27, 31 e 34. Grado: A, perché il fatto è pubblico e verificabile da chiunque.
+> 사실은 이래요. 브뤼셀의 «Delcourt Maes & Associés» 법률 사무소가 나흘 동안 서로 다른 세 의뢰인 이름으로 의견서 세 건을 냈는데 구조가 똑같고 마지막 문장까지 같아요. 출처는 의견수렴 사이트의 27·31·34번 의견서예요. 등급은 A예요. 공개되어 있고 누구나 확인할 수 있으니까요.
+DARIO: Ho letto le tre risposte a voce alta nella stanza, con la voce di un attore, e ti garantisco che suonano come tre copie dello stesso spartito. In tutte c'è la formula «comunque denominati, indipendentemente dalle quantità consegnate», e in tutte c'è la stessa strana preferenza per «storicamente». Alla terza, ho cominciato a sentire un'orchestra.
+> 방에서 배우 목소리로 세 의견서를 소리 내 읽었는데 같은 악보의 사본 세 부처럼 들려요. 세 건 모두 «명칭을 불문하고, 인도 물량과 무관하게»라는 공식이 있고 전부 «역사적으로»를 이상하게 좋아해요. 세 번째에선 오케스트라가 들리기 시작했어요.
+CAMILLA: Un orchestra non dimostra un direttore, Dario: anche studenti della stessa università scrivono con lo stesso accento. Però tre risposte in quattro giorni, per clienti diversi, con la stessa frase finale, sono un pattern, e i pattern si segnano in colonna B, con un asterisco.
+> 오케스트라가 지휘자를 증명하진 않아, 다리오. 같은 대학 학생들도 같은 억양으로 쓰잖아. 하지만 서로 다른 의뢰인에 나흘 사이 세 건, 같은 끝 문장이면 패턴이야. 패턴은 별표를 달아 B 칸에 적어.
+MARIA: Seconda cosa: nel registro di trasparenza, Delcourt Maes dichiara tra i clienti un'associazione, «Forum Lambermont per la Stabilità dei Mercati», un think-tank che a sua volta ha tra i membri del comitato consultivo «Verbruggen & Partner». Grado B: il registro è pubblico, ma il legame dipende da come lo si legge.
+> 둘째로 투명성 등록부에서 Delcourt Maes는 고객 중 «Forum Lambermont per la Stabilità dei Mercati»라는 협회를 신고했는데, 이 싱크탱크는 자문위원회 구성원으로 «Verbruggen & Partner»를 두고 있어요. B 등급이에요. 등록부는 공개지만 연결은 읽기 나름이니까요.
+LUCA: Quindi: un testo in cui compaiono le parole del contratto, tre risposte dello stesso studio, un think-tank con Verbruggen nel comitato. Ancora non c'è una mano, ci sono tre possibili mani: lo studio, il think-tank, il lobbista, e potrebbero essere la stessa mano o tre diverse.
+> 그러니까 계약서의 표현이 들어간 텍스트, 같은 사무소의 의견서 세 건, 위원회에 페르브뤼헌이 있는 싱크탱크예요. 아직 손은 없고 가능한 손이 셋 있어요. 사무소, 싱크탱크, 로비스트. 같은 손일 수도, 세 개의 다른 손일 수도 있어요.
+DARIO: E poi c'è l'orario: le tre risposte sono state caricate alle 23:12, alle 23:15 e alle 23:19 della stessa sera, dallo stesso indirizzo di sistema, secondo il registro pubblico delle ricevute. Tre clienti diversi che, in sette minuti, decidono di scrivere quasi la stessa cosa: sarebbe un bel miracolo, o un bel copia-incolla.
+> 그리고 시각이 있어요. 공개된 접수 기록에 따르면 세 의견서는 같은 날 저녁 23:12, 23:15, 23:19에 같은 시스템 주소에서 올라왔어요. 서로 다른 세 의뢰인이 7분 안에 거의 같은 글을 쓰기로 결정했다면 멋진 기적이거나 멋진 복사·붙여넣기겠죠.
+MARIA: Ricordate la regola: nessuna accusa a un nome. Scriviamo: «tre risposte, stesso studio, stessi tempi e stessa struttura; spiegazione innocente: lo studio redige per tutti i clienti partendo da un modello interno». È una pratica normale, e dobbiamo dirlo noi per primi, prima che lo dica qualcun altro.
+> 규칙을 기억하세요. 이름에 대한 비난은 없어요. «세 의견서, 같은 사무소, 같은 시각과 구조. 결백한 설명: 사무소가 모든 의뢰인을 위해 내부 서식으로 작성한다.» 이건 정상적인 관행이고, 다른 누가 말하기 전에 우리가 먼저 말해야 해요.
+LUCA: Perfetto, e aggiungiamo la domanda che cambia il grado: «chi ha scritto il modello?». Se il modello è dello studio, restiamo in C; se il modello è passato da un altro, forse arriviamo a B. Dario, hai il codice della versione zero virgola nove della bozza pubblica?
+> 좋아. 그리고 등급을 바꾸는 질문을 추가하자. «서식은 누가 썼나?» 서식이 사무소 것이면 C에 머물고, 다른 곳에서 건네졌다면 B까지 갈 수도 있어. 다리오, 공개 초안 0.9판의 코드가 있어?
+
+# SCENE 7 — [일상] CAFFÈ CON MARTINE
+MARTINE: Ecco il caffè: ve lo avevo promesso «come in Italia», e vi chiedo scusa in anticipo per la schiuma. A Bruxelles il caffè è una bevanda lunga, tiepida e piena di buone intenzioni, mentre l'espresso vero è una leggenda che si racconta ai bambini.
+> 약속한 대로 «이탈리아식» 커피예요. 거품은 미리 사과드릴게요. 브뤼셀의 커피는 길고 미지근하고 선의로 가득한 음료예요. 진짜 에스프레소는 아이들에게 들려주는 전설이죠.
+LUCA: Lo assaggio con la dignità del naufrago. Non è terribile, è soltanto tiepido, come una promessa fatta a mezza voce; e il barista, almeno, non mi ha chiesto «con o senza latte» con quell'aria di sfida. Martine, ti posso dare del tu, o in Belgio il tu arriva soltanto dopo la seconda birra?
+> 난파자의 품위로 맛볼게요. 끔찍하진 않고 그냥 미지근해요. 작은 소리로 한 약속처럼요. 그리고 적어도 바리스타가 도전적인 표정으로 «우유 넣을까요, 뺄까요»라고 묻지 않았네요. 마르틴, 말 편하게 해도 될까요, 아니면 벨기에에서 «너»는 두 번째 맥주 뒤에 오나요?
+MARTINE: Mi permetta di precisare: il tu arriva alla seconda birra, ma il Lei resta in vigore fino a quando si è condiviso un chilo di cozze, e noi ne abbiamo condivise mezzo. Quindi, per oggi, restiamo al Lei, con affetto, e ne riparliamo dopo il dolce.
+> 정정할게요. «너»는 두 번째 맥주에 오지만 «Lei»는 홍합 1킬로를 나눠 먹을 때까지 유효해요. 우린 반 킬로 나눴으니까요. 그러니 오늘은 애정을 담아 «Lei»로 지내고, 디저트 뒤에 다시 얘기해요.
+CAMILLA: Accettato senza discussione, e ti ringrazio per la precisione. Martine, mi è venuta una curiosità professionale: lei che traduce e interpreta, quando legge un testo, riconosce la «mano» di chi lo ha scritto, come io riconosco un pennello da una pennellata?
+> 반박 없이 받아들일게요. 정확해서 고마워요. 마르틴, 직업적 호기심이 생겼어요. 번역하고 통역하는 분은 글을 읽을 때 제가 붓질에서 붓을 알아보듯 쓴 사람의 «손»을 알아보나요?
+MARTINE: Spesso sì, ma con prudenza. Ogni autore ha tre abitudini: la lunghezza delle frasi, i connettori che preferisce, e i piccoli errori che ripete senza accorgersene. Se un testo è scritto da un comitato, il carattere dell'autore sparisce; se è scritto da una persona sola, anche quando firmano in dieci, l'abitudine sopravvive.
+> 자주 그래요, 하지만 신중하게요. 저자마다 세 가지 습관이 있어요. 문장의 길이, 좋아하는 접속어, 무심코 반복하는 작은 실수예요. 위원회가 쓴 글은 저자의 성격이 사라지고, 한 사람이 쓴 글은 열 명이 서명해도 습관이 살아남아요.
+LUCA: Questo è il punto, e lo chiamo «chi tiene la penna»: in ogni documento a più mani, ce n'è una che scrive davvero, mentre le altre commentano, spuntano e firmano. Per trovarla bisogna confrontare testi che non sono stati scritti per lo stesso scopo: una clausola, una risposta, un allegato.
+> 그게 핵심이에요. 저는 그걸 «누가 펜을 쥐었나»라고 불러요. 여러 손이 닿은 모든 문서엔 진짜로 쓰는 손이 하나 있고 나머지는 논평하고 체크하고 서명하죠. 그 손을 찾으려면 같은 목적으로 쓰이지 않은 텍스트를 비교해야 해요. 조항, 의견서, 부속서 같은 것들요.
+MARTINE: E io aggiungo la regola del mio mestiere: la penna si riconosce dall'errore, più che dalla bellezza. In una traduzione, chi controlla la terminologia cambia continuamente i termini; chi scrive sempre «comunque denominati», con la stessa virgola, ha una penna che ricorda una cosa antica.
+> 제 직업의 규칙을 덧붙일게요. 펜은 아름다움보다 실수로 알아봐요. 번역에서 용어를 점검하는 사람은 용어를 계속 바꾸지만, 늘 같은 쉼표로 «comunque denominati»를 쓰는 사람의 펜은 오래된 무언가를 기억하고 있어요.
+CAMILLA: «Una penna che ricorda una cosa antica»: bella formula, e va in colonna C. Non possiamo dire chi sia, possiamo dire che la sua grammatica sembra cresciuta in un tipo di scrittura giuridica italiana, forse vecchia scuola, con quel «ivi inclusi» e quel «ove occorra».
+> «오래된 무언가를 기억하는 펜.» 아름다운 표현이고 C 칸에 들어가요. 누군지는 말할 수 없고, 문법이 이탈리아 법률 문장의 한 전통, 아마 옛 학파에서 자란 것 같다고만 말할 수 있어요. «ivi inclusi»와 «ove occorra» 같은 표현 때문에요.
+MARTINE: E lì le dico una cosa che sa una traduttrice: un francese o un fiammingo che scrivono in inglese per un regolamento non scrivono «ove occorra»: lo traducono da un'altra lingua. L'impronta italiana in un testo inglese si sente come una cipolla in una pasticceria, qualcuno dice «ma è buonissima», e qualcun altro dice «ma da dove viene?».
+> 번역가로서 하나 말씀드릴게요. 프랑스어나 플랑드르어 사용자가 규정을 영어로 쓸 땐 «ove occorra» 같은 표현을 쓰지 않아요. 다른 언어에서 옮긴 거예요. 영어 텍스트 속 이탈리아어 흔적은 제과점의 양파처럼 느껴져요. 누구는 «맛있는데요»라고 하고 누구는 «이게 어디서 왔죠?»라고 하죠.
+LUCA: Mi basta questo per oggi, e lo scrivo in colonna: «traccia linguistica italiana in un testo di origine belga, ipotesi C, spiegazione innocente: traduzione da un testo italiano per ragioni pratiche». Martine, ti sei guadagnata il dolce, e credo anche un posto fisso nella nostra squadra, se Vittoria me lo concede.
+> 오늘은 이걸로 충분해요. 칸에 적을게요. «벨기에 기원 텍스트의 이탈리아어 언어적 흔적, 가설 C, 결백한 설명: 실무상 이유로 이탈리아어 텍스트를 번역함». 마르틴, 디저트를 번 거예요. 비토리아가 허락한다면 우리 팀의 고정석도요.
+
+# SCENE 8 — LA PENNA: DALL'ORA ALLA MANO
+DARIO: Ti rispondo subito alla domanda di prima: il documento di consultazione preliminare, versione zero virgola nove, è pubblicato sul sito del CESE dallo scorso febbraio, ed è scaricabile da chiunque. Ho aperto le proprietà del file, quelle che ogni lettore PDF mostra a chi preme il tasto giusto, e ti racconto cosa ho visto.
+> 아까 질문에 바로 답할게요. 예비 의견수렴 문서 0.9판은 지난 2월부터 CESE 사이트에 게시돼 있고 누구나 내려받을 수 있어요. 어떤 PDF 뷰어든 올바른 버튼을 누르면 보여 주는 파일 속성을 열어 봤는데, 뭘 봤는지 말해 줄게요.
+LUCA: Aspetta, prima i limiti, perché un metadato è come un cassetto aperto in una casa che non è la nostra. Lo guardiamo solo se il file è pubblico, se lo abbiamo scaricato dal sito ufficiale, e se scriviamo accanto a ogni dato la spiegazione innocente: modello di documento, computer prestato, nome di una collaboratrice.
+> 잠깐, 먼저 한도부터. 메타데이터는 우리 집이 아닌 집의 열린 서랍 같아. 파일이 공개이고 공식 사이트에서 내려받았을 때만 보고, 데이터마다 결백한 설명을 곁에 적어야 해. 문서 서식, 빌린 컴퓨터, 동료의 이름 같은 것들 말이야.
+DARIO: Ricevuto, e quelle spiegazioni le scrivo già in anticipo. Il file di febbraio ha il titolo giusto, la data di creazione del dodici gennaio, e nel campo «autore», al posto di un ufficio, c'è un cognome: «FALCHI». In maiuscolo, senza nome, senza ente.
+> 알겠어요. 그 설명들은 미리 적어 두고 있어요. 2월 파일은 제목이 맞고 작성일이 1월 12일이며 «작성자» 칸엔 부서 대신 성이 하나 있어요. «FALCHI». 대문자로, 이름도 기관도 없이요.
+CAMILLA: «Falchi»: lo stesso cognome del dottor Enrico Falchi, revisore della Fondazione Oltretevere, e del «E. Falchi» del Comitato d'onore del 1993. Non lo urlerei: Falchi è un cognome diffusissimo in Italia, ed è possibile che il campo sia rimasto pieno da un modello di documento che un'altra persona, a un'altra epoca, ha usato.
+> «Falchi». 오트레테베레 재단 감사 엔리코 팔키 박사와 1993년 명예위원회의 «E. Falchi»와 같은 성이야. 소리치진 않겠어. 팔키는 이탈리아에서 아주 흔한 성이고 다른 사람이 다른 시기에 쓰던 문서 서식에서 칸이 그대로 남았을 수도 있으니까.
+MARIA: Allora controllo: il documento ufficiale, versione tre, depositato ieri sera, ha nel campo autore «CESE-DGM», quindi un ufficio. La versione due, di ottobre, ha «Segretariato DGM». Solo la zero virgola nove, di febbraio, ha «FALCHI», e nessuna delle altre versioni ha un nome proprio. Fatto verificabile, grado A; interpretazione, grado C.
+> 확인해 볼게요. 어젯밤 제출된 공식 3판은 작성자 칸이 «CESE-DGM», 즉 부서예요. 10월의 2판은 «Segretariato DGM»이고요. 2월의 0.9판만 «FALCHI»이고 다른 어느 판에도 개인 이름이 없어요. 확인 가능한 사실은 A, 해석은 C 등급이에요.
+LUCA: Ripetimi la formula, Maria, perché la voglio sentire a voce alta, come in aula: che cosa sappiamo, che cosa non sappiamo, e che cosa ci farebbe cambiare idea. Io non porto un cognome al capo come se fosse una prova.
+> 공식을 다시 말해 줘, 마리아. 법정에서처럼 소리 내어 듣고 싶어. 우리가 아는 것, 모르는 것, 그리고 생각을 바꿀 만한 것. 나는 성 하나를 증거인 양 상관에게 가져가지 않을 거야.
+MARIA: Sappiamo: un file pubblico di febbraio ha un campo autore con la parola «FALCHI». Non sappiamo: se sia una persona, un modello di documento, un nome di prova, o un nome di un traduttore. Ci farebbe cambiare idea: trovare la stessa parola in tutti i file del 2025 dello stesso ufficio, oppure un nome Falchi tra i funzionari del CESE.
+> 아는 것은 2월의 공개 파일 작성자 칸에 «FALCHI»라는 단어가 있다는 것. 모르는 것은 그게 사람인지, 문서 서식인지, 시험용 이름인지, 번역가 이름인지. 생각을 바꿀 것은 같은 부서의 2025년 모든 파일에서 같은 단어를 찾거나, CESE 공무원 중에 팔키라는 이름이 있는 것이에요.
+DARIO: Faccio subito la verifica con i file del 2025 del sito: ho scaricato quarantadue documenti dello stesso ufficio, e in quarantuno c'è il campo «CESE-DGM» oppure «Segretariato DGM». Quarantuno su quarantadue, Luca, quindi quel «FALCHI» è l'unico nome proprio su quarantadue.
+> 사이트의 2025년 파일로 바로 확인했어요. 같은 부서 문서 42개를 내려받았는데 41개에는 «CESE-DGM» 또는 «Segretariato DGM»이 있어요. 42개 중 41개예요, 루카. 즉 «FALCHI»는 42개 중 유일한 개인 이름이에요.
+CAMILLA: E io faccio l'avvocato del diavolo: un solo file fuori schema può indicare un errore di impostazione, il file di un consulente esterno caricato direttamente, oppure un documento convertito da un programma diverso. Non dimentichiamo che chi ha tenuto la penna di una bozza preliminare può essere un esperto esterno consultato, del tutto legittimo.
+> 저는 악마의 변호인을 할게요. 틀을 벗어난 파일 하나는 설정 오류, 외부 컨설턴트의 파일을 그대로 올린 것, 다른 프로그램으로 변환한 문서일 수 있어요. 예비 초안의 펜을 쥔 사람이 자문을 받은 외부 전문가일 수 있고 그건 전혀 합법적이라는 점도 잊지 말고요.
+LUCA: Esatto, ed è per questo che la mia riga finale dice così: «Il campo autore di un file pubblico di febbraio contiene la parola FALCHI; ipotesi C: un collegamento con il revisore della Fondazione; spiegazioni alternative: errore di modello, cognome comune, consulente esterno». Niente di più, nemmeno una virgola in più.
+> 맞아요, 그래서 제 마지막 줄은 이렇게 쓰여요. «2월 공개 파일 작성자 칸에 FALCHI라는 단어가 있음. 가설 C: 재단 감사와의 연결. 대안 설명: 서식 오류, 흔한 성, 외부 컨설턴트.» 그 이상은 쉼표 하나도 더 안 붙여요.
+
+# SCENE 9 — [일상] TELEFONATA CON ALDO
+ALDO: Pronto, pronto! Qui il teatro dei Benedetti, in diretta da Todi, con il gallo come orchestra e la mamma come direttore di scena. Luca, figlio mio, sei vivo? Ti sento come attraverso una tenda di velluto, ma è la voce di un uomo che ha mangiato male.
+> 여보세요, 여보세요! 토디에서 생중계하는 베네데티 극장입니다. 수탉이 오케스트라고 엄마가 무대 감독이에요. 루카, 내 아들, 살아 있니? 벨벳 커튼 너머로 듣는 것 같구나. 그것도 잘못 먹은 사람의 목소리로.
+LUCA: Papà, ho mangiato benissimo: stoemp di patate con salsicce, in un bar delle Marolles. È un piatto di povera gente, e ti garantisco che molti banchieri lo invidierebbero. Il caffè, invece, qui lo servono tiepido e con un sorriso mesto, come un attore che ha dimenticato la battuta.
+> 아빠, 아주 잘 먹었어요. 마롤 구역 카페에서 소시지를 곁들인 감자 스토엠프요. 가난한 사람들의 음식인데 은행가 상당수가 부러워할 거예요. 커피는 이곳에서 미지근하게 슬픈 미소와 함께 나오는데, 대사를 잊은 배우 같아요.
+TERESA: Luca, tesoro, non farmi stare in pensiero: hai mangiato anche un po' di verdura? Qui ho fatto la minestra di cavolo, ma senza il pane duro non è la stessa. Ricordati il maglione e la sciarpa, a Bruxelles piove sempre, me lo ha detto la signora Lucia della cartoleria che c'è stata nel '98.
+> 루카, 얘야, 걱정시키지 마. 채소도 좀 먹었니? 여기선 양배추 수프를 끓였는데 딱딱한 빵이 없으니 같은 맛이 안 나. 스웨터와 스카프를 챙겨라. 브뤼셀은 늘 비가 온다고 98년에 다녀온 문구점 루치아 아주머니가 말해 줬어.
+ALDO: Teresa, lascia che il ragazzo parli: ha uno dei suoi sguardi da copione. Luca, hai la voce di uno che cerca un nome. Dimmi, senza dire niente che non puoi dirmi: che lavoro è, questo? Perché io so riconoscere un uomo che ha davanti un manoscritto con più mani sopra.
+> 테레사, 아이가 말하게 둬. 대본 보는 눈을 하고 있어. 루카, 이름을 찾는 사람의 목소리구나. 말 못 할 건 말하지 말고 말해 보렴. 이게 무슨 일이냐? 여러 손이 얹힌 원고를 앞에 둔 사람은 내가 알아보거든.
+LUCA: Non posso dirti niente di preciso, ma posso farti una domanda da suggeritore: in una compagnia, quando un copione ha tante mani, chi tiene davvero la penna? L'autore che firma, il capocomico che taglia, o il suggeritore che segna a matita le battute giuste?
+> 정확히 말할 순 없지만 프롬프터에게 질문 하나 할게요. 극단에서 대본에 여러 손이 닿았을 때 진짜 펜은 누가 쥐나요? 서명하는 작가, 자르는 단장, 아니면 연필로 맞는 대사를 표시하는 프롬프터요?
+ALDO: Ah, finalmente una domanda da palcoscenico! Il copione ufficiale lo firma l'autore, ma la mano che lo tiene in vita è la matita del suggeritore, perché è l'unico che sa quali battute sono state cambiate la sera prima, e da chi. Il capocomico taglia, l'autore protesta, io segno tutto sul margine.
+> 아, 드디어 무대다운 질문이구나! 공식 대본엔 작가가 서명하지만 그걸 살아 있게 하는 손은 프롬프터의 연필이다. 전날 밤 어떤 대사가 누구 때문에 바뀌었는지 아는 유일한 사람이니까. 단장은 자르고 작가는 항의하고 나는 모든 걸 여백에 적지.
+TERESA: Aldo, per favore, non iniziare a spiegare tutto il teatro adesso: il ragazzo ha detto che ha mangiato lo stoemp e che c'è la pioggia. Luca, è tutto a posto? Domani mattina ti aspetto con la «P», e se non la mandi alle otto, chiamo io Vittoria.
+> 알도, 제발 지금 극장 전체를 설명하기 시작하지 마요. 애가 스토엠프를 먹었고 비가 온다고 했잖아요. 루카, 다 괜찮니? 내일 아침 «P»를 기다린다. 8시까지 안 보내면 내가 비토리아한테 전화할 거다.
+ALDO: E aggiungo, figlio, un segreto del mestiere che il vecchio Quirino mi insegnò: l'ultimo a entrare in sala, la sera della prima, non è mai l'attore, è sempre quello che ha pagato per la rappresentazione. Chi arriva per ultimo sa già come finisce, e per questo non ha fretta di sedersi.
+> 그리고 얘야, 옛 퀴리노가 가르쳐 준 직업의 비밀을 덧붙이마. 초연의 밤 객석에 맨 마지막으로 들어오는 사람은 배우가 아니라 늘 공연 값을 낸 사람이야. 마지막에 도착하는 사람은 결말을 이미 알아서 서둘러 앉지 않는다.
+LUCA: Papà, mi hai appena dato la frase di oggi, e la scrivo sul quaderno con la data: «chi arriva per ultimo sa già come finisce». Terrò a mente anche la tua matita sul margine: i margini di un documento sono più onesti del titolo.
+> 아빠, 오늘의 문장을 방금 주셨어요. 날짜와 함께 수첩에 적을게요. «마지막에 도착하는 사람은 결말을 이미 안다.» 여백에 둔 아빠의 연필도 기억할게요. 문서의 여백이 제목보다 더 정직하니까요.
+TERESA: Va bene, ma adesso basta con le frasi da copertina: mangia, dormi, e non dare confidenza agli sconosciuti che ti offrono il caffè. Ti voglio bene, Luca, e il gallo ti saluta, perché stasera si è sentito in dovere di cantare, anche se il sole è tramontato da due ore.
+> 좋아, 하지만 이제 표지 같은 문장은 그만. 먹고 자고, 커피를 사 주는 낯선 사람에겐 친절히 굴지 마라. 사랑한다, 루카. 수탉이 인사한단다. 해가 진 지 두 시간이 지났는데도 오늘 밤 노래해야 한다고 느꼈나 봐.
+ALDO: Un'ultima battuta, figlio, e poi ti lascio al tuo copione: «Il bis è sempre un'illusione», e la penna, quando è antica, dà sempre una firma curva. Buonanotte, dal tuo suggeritore in pensione, con la matita dietro l'orecchio e un cuore pieno di fieno.
+> 마지막 대사다, 얘야. 그러고는 네 대본에 맡기마. «앙코르는 늘 환상이다.» 그리고 펜이 오래된 것이면 늘 굽은 서명을 남기지. 연필을 귀 뒤에 꽂고 건초 같은 마음을 가진 은퇴한 프롬프터가 보낸다. 잘 자라.
+
+# SCENE 10 — LA NOTTE: IL CAMPO «AUTORE»
+CAMILLA: Sono le undici e dieci, e abbiamo sul tavolo tre cose: l'allegato C, le tre risposte dello studio Delcourt Maes, e un file di febbraio con un solo cognome nel campo autore. Prima di dormire, facciamo il riassunto del giorno, come Dario ci ha insegnato, con tre colonne, una per grado.
+> 지금 11시 10분이고 탁자 위엔 세 가지가 있어. 부속서 C, Delcourt Maes 사무소의 의견서 세 건, 작성자 칸에 성 하나만 있는 2월 파일. 자기 전에 다리오가 가르쳐 준 대로 등급별 세 칸으로 하루를 요약하자.
+LUCA: Colonna A, fatti verificabili: l'allegato C è stato depositato alle 22:47, il giorno prima dell'udienza; le tre risposte dello studio sono arrivate in sette minuti con la stessa struttura; il file di febbraio ha «FALCHI» come autore. Colonna B: lo studio è tra i fornitori di un think-tank con Verbruggen nel comitato; Nathalie Dewit era in sala, Verbruggen no.
+> A 칸, 확인 가능한 사실. 부속서 C는 공청회 전날 22:47에 제출됐고, 사무소의 의견서 세 건은 같은 구조로 7분 안에 도착했고, 2월 파일의 작성자는 «FALCHI». B 칸, 사무소가 위원회에 페르브뤼헌이 있는 싱크탱크의 거래처이고 나탈리 드위트는 방에 있었고 페르브뤼헌은 없었다.
+CAMILLA: Colonna C, ipotesi: la somiglianza dell'allegato con il quattordici virgola tre; l'ipotesi che il modello di scrittura sia passato dallo studio al CESE; e il possibile legame tra «FALCHI» e Enrico Falchi. E accanto a ciascuna, una spiegazione innocente, scritta con la stessa cura di una diagnosi.
+> C 칸, 가설. 부속서가 14.3조와 닮았다는 점, 글쓰기 서식이 사무소에서 CESE로 건너갔다는 가설, 그리고 «FALCHI»와 엔리코 팔키 사이의 가능한 연결. 각각 옆에는 결백한 설명을 진단서처럼 정성 들여 적어.
+MARIA: Vi ricordo anche cosa non sappiamo, perché è la colonna più lunga: non sappiamo chi ha creato il file di febbraio, non sappiamo se Janssens abbia mai visto la versione zero virgola nove, e non sappiamo se qualcuno degli uffici abbia chiesto il testo a uno studio esterno.
+> 모르는 것도 상기시킬게요. 가장 긴 칸이니까요. 2월 파일을 누가 만들었는지, 얀선스가 0.9판을 본 적이 있는지, 부서 누군가가 외부 사무소에 텍스트를 요청했는지 우리는 몰라요.
+DARIO: E ho un'ultima cosa, non sulla mano, ma sul tempo: se mettiamo le date in fila, la versione zero virgola nove è di gennaio, la consultazione di marzo, le risposte dello studio di marzo, la versione due di ottobre e la tre di ieri. La frase «storicamente» compare già a gennaio, prima di tutte le risposte: lo ha scritto qualcuno a monte, non a valle.
+> 마지막으로 손이 아니라 시간에 대한 것이 있어요. 날짜를 줄 세우면 0.9판은 1월, 의견수렴은 3월, 사무소 의견서는 3월, 2판은 10월, 3판은 어제예요. «역사적으로»라는 표현은 모든 의견서보다 먼저 1월에 이미 나와요. 누군가 하류가 아니라 상류에서 쓴 거예요.
+CAMILLA: Questo, Dario, cambia il verso della freccia: se «storicamente» c'è già a gennaio, le risposte dello studio non hanno scritto l'allegato, hanno ripetuto una frase già presente, come un coro che entra dopo il solista. La penna sta a monte, e chi la tiene ha lavorato prima della consultazione.
+> 다리오, 그건 화살표의 방향을 바꿔요. «역사적으로»가 이미 1월에 있다면 사무소의 의견서가 부속서를 쓴 게 아니라 이미 있던 문장을 반복한 거예요. 독창자 뒤에 들어오는 합창처럼요. 펜은 상류에 있고, 그걸 쥔 사람은 의견수렴 전에 작업했어요.
+LUCA: E quindi la domanda di domani non è più «chi ha risposto», ma «chi ha scritto la frase prima che qualcuno rispondesse». Se il campo «FALCHI» è una vera traccia, ci porta a un nome già incontrato a Roma; se è un errore di modello, ci riporta al punto di partenza e abbiamo comunque imparato a non cadere in una trappola elegante.
+> 그러니 내일의 질문은 더 이상 «누가 답했나»가 아니라 «누가 아무도 답하기 전에 그 문장을 썼나»예요. «FALCHI» 칸이 진짜 흔적이면 로마에서 이미 만난 이름으로 이어지고, 서식 오류라면 출발점으로 돌아오겠지만 우아한 덫에 빠지지 않는 법은 어쨌든 배운 거예요.
+MARIA: Annoto la regola di prudenza per Vittoria: «Un nome in un campo di metadati non è una firma». Può essere un nome, un modello o un errore, e va trattato come una domanda, non come una risposta. Se domani il grado sale, lo faremo salire con documenti pubblici, e non con un'intuizione.
+> 비토리아를 위해 신중 규칙을 적어 둘게요. «메타데이터 칸의 이름은 서명이 아니다.» 이름일 수도, 서식일 수도, 오류일 수도 있으니 답이 아니라 질문으로 다뤄야 해요. 내일 등급이 오른다면 직관이 아니라 공개 문서로 올릴 거예요.
+LUCA: Sono d'accordo, e aggiungo una cosa che non mi piace ammettere: quando un cognome mi corrisponde come un guanto, divento sospettoso di me stesso. Chiudiamo la giornata: Dario, preparate per domani le versioni due e tre dell'articolo diciassette, con una riga per volta, come due partiture sovrapposte.
+> 동의해요. 인정하기 싫은 걸 하나 덧붙이면, 성이 장갑처럼 딱 맞을 때 저는 제 자신을 의심하게 돼요. 오늘은 마무리해요. 다리오, 내일을 위해 17조 2판과 3판을 한 줄씩 겹친 두 악보처럼 준비해 줘.
+CAMILLA: E io porto le matite, e il cappotto della pazienza: domani si legge una frase alla volta. Luca, a proposito: hai notato che Nathalie Dewit, all'uscita dalla sala, non ha preso l'ascensore ma le scale, e ha camminato verso la porta di servizio con un fascicolo grigio, uno di quelli per i delegati?
+> 저는 연필과 인내의 외투를 가져올게요. 내일은 한 번에 한 문장씩 읽어요. 그나저나 루카, 나탈리 드위트가 홀을 나가면서 엘리베이터 대신 계단으로 서비스 문까지 걸어갔고 대표단용 회색 자료집을 들고 있었던 걸 봤어?
+LUCA: L'ho vista, e l'ho scritto in colonna B con l'ora: le dodici e trentasei. Un fascicolo grigio in mano a una segretaria esterna non è una prova, è un'ombra, e le ombre, come ci insegna Aldo, si segnano con la matita sul margine, per cancellarle volentieri se la luce cambia.
+> 봤어요. 시각과 함께 B 칸에 적었어요, 12시 36분. 외부 비서의 손에 든 회색 자료집은 증거가 아니라 그림자예요. 알도가 가르쳐 준 대로 그림자는 빛이 바뀌면 기꺼이 지울 수 있게 여백에 연필로 적죠.
+DARIO: Ultima notizia della sera, e poi vi lascio dormire: ho appena confrontato il file di febbraio con la versione due, e il carattere del testo, il tipo di numerazione dei commi e perfino il modo di scrivere le date sono diversi, come se fossero stati scritti da due penne. Domani vi do il confronto riga per riga.
+> 오늘 밤 마지막 소식이에요. 그러고 나서 주무시게 할게요. 방금 2월 파일을 2판과 비교했는데 글꼴, 조항 번호 방식, 날짜 쓰는 방식까지 달라요. 마치 두 개의 펜이 쓴 것처럼요. 내일 줄 단위 비교를 드릴게요.
+LUCA: Grazie, Dario, e buonanotte a tutti: domani si apre «La bozza», e sono curioso di scoprire se due versioni dello stesso articolo si assomigliano come due fratelli o come due sconosciuti. Camilla, la luce: io spengo, tu guarda il campo «autore» ancora una volta, ma dalla parte del sonno.
+> 고마워 다리오, 모두 잘 자요. 내일 «초안»이 열려요. 같은 조항의 두 판이 형제처럼 닮았는지 낯선 사람처럼 다른지 궁금하네요. 카밀라, 불은 내가 끌게. 너는 «작성자» 칸을 한 번 더 보되 잠 쪽에서 봐.
+
+# EXPRESSIONS
+Mi permetta di precisare. | 정정(보충)해도 될까요? | 정중하게 이의를 달 때
+chi tiene la penna | 누가 펜을 쥐었나(실제로 쓰는 사람) | 여러 손이 닿은 문서의 실제 저자
+a monte / a valle | 상류에서 / 하류에서 | 흐름의 앞쪽과 뒤쪽
+chi era in copia | 누가 참조에 있었나 | «per conoscenza» 목록
+comunque denominati | 명칭을 불문하고 | 계약·규정 문장의 단골 표현
+indipendentemente dalle quantità consegnate | 실제 인도 물량과 관계없이 | 가스 계약 14.3조 말투
+depositato ieri sera alle ventidue e quarantasette | 어젯밤 22시 47분에 제출됨 | 시각이 곧 고백이라는 규칙
+Chi arriva per ultimo sa già come finisce. | 마지막에 도착하는 사람은 이미 결말을 안다. | 알도의 극장 속담
+una somiglianza di stile, grado C | 문체의 유사성, C 등급 | 가설을 낮은 등급으로 표기
+spiegazione innocente | 결백한 설명 | 의심 옆에 반드시 쓰는 대안
+Che cosa non so | 내가 모르는 것 | 결론을 막는 칸
+Un nome in un campo di metadati non è una firma. | 메타데이터 칸의 이름은 서명이 아니다. | 파일 속성에 대한 신중 규칙
+Il documento ufficiale racconta la versione finale; la lista dei destinatari racconta chi la conosceva prima. | 공식 문서는 최종판을, 수신자 목록은 누가 먼저 알았는지를 말해 준다. | 문서 흐름 추적의 핵심
+Domanda breve, onesta. | 짧고 정직한 질문 | 공개 자리에서 던지는 질문의 규칙
+nessuna registrazione audio o video | 녹음·녹화 일절 금지 | 방청 규칙
+la regola dell'ora | 시각의 규칙 | 제출·도착 시각을 사실로 기록
+Cambia il verso della freccia. | 화살표의 방향을 바꾼다. | 가설의 인과 방향이 뒤집힐 때
