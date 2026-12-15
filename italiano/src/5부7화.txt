@@ -38,8 +38,8 @@ GIORGIA: Registro, righe, colonne... io non voglio sapere che lavoro fate, ma da
 DARIO: Noi lavoriamo in un ufficio di statistica, Giorgia, quindi per definizione contiamo le cose che gli altri preferiscono non contare. Oggi, per esempio, contiamo quante volte una persona ha scritto il proprio nome in modo diverso, e ti assicuro che è più divertente di quanto sembri.
 > 우리는 통계 사무실에서 일해, 조르자. 그러니 정의상 다른 사람들이 세지 않으려는 것들을 세지. 오늘은 예를 들어 한 사람이 자기 이름을 몇 번이나 다르게 썼는지 세는데, 보기보다 훨씬 재미있다고 장담해.
 
-MARIA: Il punto, però, è che nel registro la stessa società può comparire come «Golfo Energia S.r.l.», come «Golfo En. srl» e perfino come «Società Golfo Energia» con due spazi dopo la «G». Per un computer sono tre aziende diverse, per un'analista sono un solo mal di testa.
-> 하지만 문제는 등록부에서 같은 회사가 «골포 에네르지아 S.r.l.», «골포 에네르지아 srl», 심지어 «G» 뒤에 공백이 두 칸 있는 «소치에타 골포 에네르지아»로도 나온다는 거야. 컴퓨터에게는 세 회사지만 분석가에게는 두통 하나야.
+MARIA: Il punto, però, è che nel registro la stessa società può comparire come «Golfo Energia S.p.A.», come «Golfo En. srl» e perfino come «Società Golfo Energia» con due spazi dopo la «G». Per un computer sono tre aziende diverse, per un'analista sono un solo mal di testa.
+> 하지만 문제는 등록부에서 같은 회사가 «골포 에네르지아 S.p.A.», «골포 에네르지아 srl», 심지어 «G» 뒤에 공백이 두 칸 있는 «소치에타 골포 에네르지아»로도 나온다는 거야. 컴퓨터에게는 세 회사지만 분석가에게는 두통 하나야.
 
 GIORGIA: Ah, come i clienti che ordinano «un caffè» e poi «un espresso» e poi «un nero» e tutti e tre sono lo stesso signore del tavolo sei. Io li metto nello stesso scontrino da dieci anni e non ho mai sbagliato.
 > 아, 「커피 한 잔」 하고 「에스프레소」 하고 「검은 거」를 시키는데 셋 다 여섯 번 테이블 아저씨인 손님들 같네요. 저는 십 년째 그걸 한 영수증에 묶는데 한 번도 안 틀렸어요.
@@ -124,17 +124,17 @@ DARIO: Ed ecco il comportamento strano numero uno, che ho trovato mentre cercavo
 MARIA: Questo si chiama frazionamento: una somma grande divisa in tante piccole per restare sotto una soglia. Però attenzione, potrebbe anche essere un'azienda i cui dipendenti sostengono insieme un candidato amico. Segno in rosso soltanto la parola «da spiegare».
 > 이걸 분할 기부라고 해. 큰 금액을 작은 여럿으로 나눠 기준선 아래에 머무는 거지. 하지만 직원들이 함께 친구 후보를 후원하는 회사일 수도 있어. 나는 «설명 필요»라는 말만 빨간색으로 표시할게.
 
-DARIO: Perfetto, e adesso la parte che mi emoziona più di una carbonara: il nome «Golfo Energia S.r.l.». Compare nel Registro per venticinquemila euro a Lista Meridiana e per trentamila euro alla Fondazione Orizzonte Nazionale, la fondazione del Patto Nazionale, e tutte e due le righe portano la stessa data, venerdì dieci gennaio.
-> 완벽해. 이제 카르보나라보다 더 나를 설레게 하는 부분이야. «골포 에네르지아 S.r.l.»이라는 이름. 등록부에는 리스타 메리디오날레에 2만 5천 유로, 파토 나치오날레의 재단인 «폰다치오네 오리존테 나치오날레»에 3만 유로로 올라 있고 두 줄 모두 날짜가 같아, 1월 10일 금요일.
+DARIO: Perfetto, e adesso la parte che mi emoziona più di una carbonara: il nome «Golfo Energia S.p.A.». Compare nel Registro per venticinquemila euro a Lista Meridiana e per trentamila euro alla Fondazione Orizzonte Nazionale, la fondazione del Patto Nazionale, e tutte e due le righe portano la stessa data, venerdì dieci gennaio.
+> 완벽해. 이제 카르보나라보다 더 나를 설레게 하는 부분이야. «골포 에네르지아 S.p.A.»이라는 이름. 등록부에는 리스타 메리디오날레에 2만 5천 유로, 파토 나치오날레의 재단인 «폰다치오네 오리존테 나치오날레»에 3만 유로로 올라 있고 두 줄 모두 날짜가 같아, 1월 10일 금요일.
 
 MARIA: E in Alleanza Civica Golfo Energia non c'è, il che combacia con quello che ci ha raccontato Luca da Napoli: un'offerta di quarantamila euro, fatta tramite un'associazione, che Russo non ha accettato. Due partiti l'hanno preso, uno l'ha rifiutato: il rifiuto è un dato, esattamente come l'assegno.
 > 그리고 알레안차 치비카에는 골포 에네르지아가 없어. 루카가 나폴리에서 알려 준 것과 맞아. 한 협회를 통한 4만 유로 제안을 루소가 받지 않았다는. 두 정당은 받았고 한 곳은 거절했어. 거절은 수표처럼 하나의 데이터야.
 
-DARIO: Allora scrivo il campo indirizzo: Golfo Energia S.r.l., sede legale in via dei Bottai ventuno, Pozzuoli. Lo stesso indirizzo dell'Associazione Amici del Golfo di cui ci parlò Luca dopo il concerto nel chiostro. Due fonti, quindi una riga gialla, e il mio stomaco fa un piccolo applauso.
-> 그럼 주소 칸을 쓸게. 골포 에네르지아 S.r.l., 본사는 포추올리 비아 데이 보타이 21번지. 루카가 회랑 콘서트 뒤에 말한 «아미치 델 골포» 협회와 같은 주소야. 출처 두 개라서 노란 줄이고, 내 위장이 작게 박수를 쳐.
+DARIO: Allora scrivo il campo indirizzo: Golfo Energia S.p.A., sede legale a Napoli, via Santa Lucia. E per il registro e per i conti depositati dell'Associazione Amici del Golfo di cui ci parlò Luca dopo il concerto nel chiostro, è anche la società che la sostiene. Due fonti, quindi una riga gialla, e il mio stomaco fa un piccolo applauso.
+> 그럼 주소 칸을 쓸게. 골포 에네르지아 S.p.A., 본사는 나폴리 비아 산타 루치아. 그리고 등록부와, 루카가 회랑 콘서트 뒤에 말한 «아미치 델 골포» 협회의 제출된 결산서에 따르면 이 회사가 그 협회의 후원사이기도 해. 출처 두 개라서 노란 줄이고, 내 위장이 작게 박수를 쳐.
 
-MARIA: Non applaudire ancora: stesso indirizzo non è stessa persona. Può essere un ufficio con quindici società, il tipico «indirizzo domiciliatario». Serve una terza fonte indipendente, e la cerco nel Registro delle imprese, dove sono depositati i bilanci e i nomi dei revisori.
-> 아직 박수 치지 마. 같은 주소가 같은 사람은 아니야. 회사 열다섯 개가 든 사무실, 흔한 «주소 대행지»일 수도 있어. 독립된 세 번째 출처가 필요하고, 결산서와 감사인 이름이 제출되는 기업 등기부에서 찾을게.
+MARIA: Non applaudire ancora: un nome in due elenchi non è un legame. Può essere una sponsorizzazione banale, di quelle che si fanno a decine. Serve una terza fonte indipendente, e la cerco nel Registro delle imprese, dove sono depositati i bilanci e i nomi dei revisori.
+> 아직 박수 치지 마. 두 목록에 같은 이름이 있다고 연결은 아니야. 흔하디흔한 후원일 수도 있어. 독립된 세 번째 출처가 필요하고, 결산서와 감사인 이름이 제출되는 기업 등기부에서 찾을게.
 
 DARIO: Brava, e intanto io preparo il foglio per Camilla, perché mi ha chiesto un elenco con tutti i beni d'arte dichiarati dai parlamentari del Patto Nazionale e di Lista Meridiana. Se la mia tabella è una cucina, lei è la sommelier che dice quanto vale davvero la bottiglia.
 > 잘했어. 그동안 나는 카밀라를 위한 표를 준비할게. 파토 나치오날레와 리스타 메리디오날레 의원들이 신고한 모든 미술품 목록을 부탁했거든. 내 표가 주방이라면 카밀라는 병이 실제로 얼마인지 말해 주는 소믈리에야.
@@ -158,8 +158,8 @@ NERINA: E l'ho capito subito, io. Qui non si nasconde niente: il pecorino è sul
 VITTORIA: Adesso che Nerina è andata in cucina, il pranzo è ufficialmente una riunione. Dario, dammi la fotografia in tre frasi e senza metafore gastronomiche, se riesci a resistere fino al primo piatto.
 > 네리나 씨가 주방으로 가셨으니 이제 점심은 공식적으로 회의입니다. 다리오, 사진 같은 요약을 세 문장으로, 음식 비유 없이 말해 봐요. 첫 접시가 나올 때까지 참을 수 있다면요.
 
-DARIO: Ci provo. Prima: ci sono quattro pagamenti, tutti del dieci gennaio, da ventiquattro ore dopo la scadenza delle osservazioni sulla bozza, che erano venerdì alle diciotto. Seconda: ricevono i soldi Lista Meridiana e la fondazione del Patto, mai Alleanza Civica. Terza: uno dei donatori ha lo stesso indirizzo di un'associazione che ha offerto soldi a Russo. Non ho usato nessuna metafora.
-> 해 볼게요. 첫째, 지급은 네 건이고 전부 1월 10일, 초안 의견서 마감 뒤 24시간 안입니다. 마감은 전날인 목요일 18시였어요. 둘째, 돈을 받은 쪽은 리스타 메리디오날레와 파토의 재단이고 알레안차 치비카는 한 번도 아니에요. 셋째, 기부자 중 하나의 주소가 루소에게 돈을 제안한 협회와 같아요. 비유는 하나도 안 썼어요.
+DARIO: Ci provo. Prima: ci sono quattro pagamenti, tutti del dieci gennaio, da ventiquattro ore dopo la scadenza delle osservazioni sulla bozza, che erano venerdì alle diciotto. Seconda: ricevono i soldi Lista Meridiana e la fondazione del Patto, mai Alleanza Civica. Terza: uno dei donatori risulta sostenitore di un'associazione che ha offerto soldi a Russo. Non ho usato nessuna metafora.
+> 해 볼게요. 첫째, 지급은 네 건이고 전부 1월 10일, 초안 의견서 마감 뒤 24시간 안입니다. 마감은 전날인 목요일 18시였어요. 둘째, 돈을 받은 쪽은 리스타 메리디오날레와 파토의 재단이고 알레안차 치비카는 한 번도 아니에요. 셋째, 기부자 중 하나가 루소에게 돈을 제안한 협회의 후원사로 나와요. 비유는 하나도 안 썼어요.
 
 VITTORIA: Hai usato «venerdì alle diciotto» e invece era giovedì: fai attenzione, perché nell'analisi di un termine un giorno di errore cambia tutta la lettura. Nove gennaio giovedì, ore diciotto, dieci gennaio venerdì, versamenti: due giorni consecutivi, e il secondo è quello che ci interessa.
 > «금요일 18시»라고 했는데 목요일이었어요. 조심해요, 기한 분석에서는 하루 오류가 해석 전체를 바꿉니다. 1월 9일 목요일 18시 마감, 1월 10일 금요일 입금. 연이은 이틀이고 우리가 관심 있는 건 둘째 날이에요.
@@ -235,8 +235,8 @@ DARIO: Luca, siamo tutti qui in viva voce, io, Maria e Camilla, con Vittoria che
 LUCA: Golfo Energia. È un nome che a Napoli ho sentito solo una volta e di sfuggita: Lorenzo Abate, la sera del concerto, ha parlato di una «società sostenitrice» senza dirne il nome, e io non gliel'ho chiesto, perché in quel momento chiedere sarebbe stato un modo di prendere. Adesso mi dici che il nome sta in un registro che chiunque può leggere?
 > 골포 에네르지아. 나폴리에서 딱 한 번 스치듯 들은 이름이에요. 콘서트 날 로렌초 아바테가 «후원 회사»라고만 말했고 이름은 안 밝혔는데, 저는 그때 묻지 않았어요. 그 순간 묻는 건 빼앗는 방식이었을 테니까요. 지금 그 이름이 누구나 읽을 수 있는 등록부에 있다는 거예요?
 
-MARIA: Sì, e c'è un altro dettaglio: la sede legale è in via dei Bottai ventuno, a Pozzuoli, lo stesso indirizzo dell'Associazione Amici del Golfo. Due fonti, la riga è gialla; ci manca la terza. Tu, Luca, hai qualcosa che sia pubblico e che confermi il legame tra la società e l'associazione?
-> 네, 그리고 세부 사항이 하나 더 있어요. 본사가 포추올리 비아 데이 보타이 21번지이고 아미치 델 골포 협회와 같은 주소예요. 출처 둘이니 줄은 노랑이고 세 번째가 모자라요. 루카, 회사와 협회의 연결을 확인해 줄 공개된 무언가가 있어요?
+MARIA: Sì, e c'è un altro dettaglio: la sede legale è a Napoli, via Santa Lucia, e la società risulta sostenitrice dell'Associazione Amici del Golfo, secondo il registro e i conti depositati. Due fonti, la riga è gialla; ci manca la terza. Tu, Luca, hai qualcosa che sia pubblico e che confermi il legame tra la società e l'associazione?
+> 네, 그리고 세부 사항이 하나 더 있어요. 본사는 나폴리 비아 산타 루치아이고, 등록부와 제출된 결산서에 따르면 아미치 델 골포 협회의 후원사로 나와요. 출처 둘이니 줄은 노랑이고 세 번째가 모자라요. 루카, 회사와 협회의 연결을 확인해 줄 공개된 무언가가 있어요?
 
 LUCA: Una cosa sola e prudente: l'Associazione ha depositato lo statuto e il bilancio dell'anno scorso presso la Camera di commercio, e io lo so perché Abate mi aveva dato la targhetta della sede, non i documenti. Il bilancio è pubblico, e un tuo collega potrebbe leggere se tra i sostenitori c'è un'unica società. Io non chiedo più niente a lui; non lo uso come fonte, lo proteggo come persona.
 > 하나뿐이고 신중한 거예요. 협회가 지난해 정관과 결산서를 상공회의소에 제출했고, 제가 아는 건 아바테가 서류가 아니라 사무실 문패만 알려 줬기 때문이에요. 결산서는 공개 문서라서 동료분이 후원자 중 단일 회사가 있는지 읽을 수 있어요. 저는 그에게 더 묻지 않아요. 출처로 쓰지 않고 사람으로서 보호해요.
@@ -281,8 +281,8 @@ DARIO: Buongiorno, martedì quattro febbraio, sono le sette e quaranta e ho una 
 MARIA: E io ho fatto lo stesso al contrario, partendo dal revisore. Il Registro dei revisori è pubblico, e un nome noto come quello del dottor Falchi, il sindaco unico della fondazione di dicembre, ha una pagina con l'elenco delle società che ha revisionato negli ultimi cinque anni, quarantuno in tutto.
 > 나는 반대로 했어. 감사인에서 출발해서. 감사인 등록부는 공개이고 12월 재단의 단독 감사 팔키 박사 같은 이름은 최근 5년간 감사한 회사 목록이 있는 페이지가 있어. 모두 마흔한 곳이야.
 
-DARIO: E tra quelle quarantuno c'è Golfo Energia S.r.l., c'è Tirrena Servizi S.p.A. e c'è Edilmare S.r.l. Tre società donatrici su sette, tutte e tre con Falchi come revisore unico. Le quattro somme del dieci gennaio sono venticinquemila e trentamila di Golfo, diciottomila di Tirrena e dodicimila di Edilmare, per un totale di ottantacinquemila euro.
-> 그 마흔한 곳 중에 골포 에네르지아 S.r.l.이 있고 티레나 세르비치 S.p.A.가 있고 에딜마레 S.r.l.이 있어. 기부 회사 일곱 중 셋이 모두 팔키가 단독 감사야. 1월 10일의 네 금액은 골포 2만 5천과 3만, 티레나 1만 8천, 에딜마레 1만 2천으로 합계 8만 5천 유로야.
+DARIO: E tra quelle quarantuno c'è Golfo Energia S.p.A., c'è Tirrena Servizi S.p.A. e c'è Edilmare S.r.l. Tre società donatrici su sette, tutte e tre con Falchi come revisore unico. Le quattro somme del dieci gennaio sono venticinquemila e trentamila di Golfo, diciottomila di Tirrena e dodicimila di Edilmare, per un totale di ottantacinquemila euro.
+> 그 마흔한 곳 중에 골포 에네르지아 S.p.A.이 있고 티레나 세르비치 S.p.A.가 있고 에딜마레 S.r.l.이 있어. 기부 회사 일곱 중 셋이 모두 팔키가 단독 감사야. 1월 10일의 네 금액은 골포 2만 5천과 3만, 티레나 1만 8천, 에딜마레 1만 2천으로 합계 8만 5천 유로야.
 
 MARIA: Fermo un secondo: ottantacinquemila euro sono una cifra piccola rispetto al denaro che circola in una campagna, e un revisore con quarantuno clienti ha una probabilità ragionevole di avere tre donatori tra i clienti, se la regione ha poche imprese energetiche medie. Questa è l'alternativa innocente numero uno, e la scrivo.
 > 잠깐만. 8만 5천 유로는 캠페인에서 도는 돈에 비하면 작은 금액이고, 지역에 중견 에너지 기업이 적다면 고객 마흔한 곳인 감사인이 기부자 셋을 고객으로 가질 확률은 합리적이야. 이게 첫째 순진한 대안이고, 적어 둘게.
@@ -299,8 +299,8 @@ MARIA: Sono d'accordo, e la scrivo con le tre fonti, una per ognuna. Fonte uno, 
 DARIO: E con questo la riga di Golfo Energia diventa verde: nome, indirizzo e revisore concordano in tre fonti, e la stessa società ha dato a due partiti diversi nello stesso giorno. Quello che è ancora grigio è il perché, e il legame con l'Associazione Amici del Golfo, che dipende dal bilancio depositato.
 > 그러면 골포 에네르지아 줄은 초록이 돼요. 이름, 주소, 감사인이 세 출처에서 일치하고 같은 회사가 같은 날 서로 다른 두 정당에 줬어요. 여전히 회색인 건 이유, 그리고 아미치 델 골포 협회와의 연결인데 그건 제출된 결산서에 달려 있어요.
 
-MARIA: Il bilancio dell'Associazione l'ho scaricato dalla Camera di commercio alle sei e dodici di stamattina, pagando una visura da quattro euro e cinquanta, e ho una cosa da dirvi con precisione. Alla voce «proventi da soci sostenitori» c'è una sola società, Golfo Energia S.r.l., per sessantamila euro su novantaduemila di entrate totali.
-> 협회 결산서는 오늘 아침 6시 12분에 상공회의소에서 받았어요. 열람료 4.5유로를 내고요. 정확히 말할 게 있어요. «후원 회원 수입» 항목에 회사가 하나뿐이고 골포 에네르지아 S.r.l.이 총수입 9만 2천 중 6만이에요.
+MARIA: Il bilancio dell'Associazione l'ho scaricato dalla Camera di commercio alle sei e dodici di stamattina, pagando una visura da quattro euro e cinquanta, e ho una cosa da dirvi con precisione. Alla voce «proventi da soci sostenitori» c'è una sola società, Golfo Energia S.p.A., per sessantamila euro su novantaduemila di entrate totali.
+> 협회 결산서는 오늘 아침 6시 12분에 상공회의소에서 받았어요. 열람료 4.5유로를 내고요. 정확히 말할 게 있어요. «후원 회원 수입» 항목에 회사가 하나뿐이고 골포 에네르지아 S.p.A.이 총수입 9만 2천 중 6만이에요.
 
 DARIO: Sessantamila su novantaduemila, che è esattamente quello che Luca ci aveva riferito dalle parole di Abate: novantaduemila euro di entrate e una sola società sostenitrice che copre la maggior parte. Il cerchio si chiude, e per una volta con documenti, non con confidenze.
 > 9만 2천 중 6만, 루카가 아바테의 말에서 전한 바로 그대로예요. 9만 2천 유로 수입과 대부분을 채우는 단일 후원 회사. 원이 닫혔고, 이번에는 비밀 이야기가 아니라 문서로요.
