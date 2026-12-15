@@ -271,3 +271,24 @@
 - 13화(4/14~18): Luca·Camilla 4/14 밀라노 복귀, Santa Marta 재단 정리(4/15 서명), 4/16 10:25 기차→로마 13:40, Palazzo 회의 15:30. Nina는 3/27(금) 밀라노 검찰에서 진술(Landolfi 입회), 보호 조치(AISE는 모름); Verlato 사건은 밀라노 검찰 수사 중; 갤러리 «per allestimento» 4/20까지 휴업. 4/15 익명 카드(호텔): 대출 장부는 자택 보관. 허위정보 파도: 4/16 11:47 시작, 토요일 밤 214계정(187개는 4/1–14 개설), 정점 시간당 1,900, «contributo» 철자 한 t 오류; 위조 «lettera di Elisa Russo»(1/8자, 4만 유로 감사, «non necessario dichiararlo», 옛 로고·«Ricostruire Insieme!»·«Prof.ssa» 오류). 토요일 23:59:59 전 계정 동시 중단(«qualcuno sa leggere un orologio»). 침묵기간 4/17~18. Nando 회색 밴 «viola».
 - 14화(4/19~20): 나폴리 단일선거구 Russo 398표 차 당선(540개 투표소 중 538 개표). 전국 04:40: Patto Nazionale 31.2%, Alleanza Civica 25.1%, Lista Meridiana 19.4%. 4/20 02:10 Abate 문자: Amici del Golfo가 4/19 23:40에 4만 유로 송금, 서한 «con l'intesa che l'incontro già proposto abbia luogo entro trenta giorni»; Russo에게 미보고. Luca 답신 02:18(Ilardi 상담, 원본 보존). 결정 로그 1~2, 1-bis(08:30), 03:52 Carrera 깨우지 않음. Venturi 07:30 은행 계좌 영장 요청 예정. 05:30 Carrera: Verlato 4/20 00:40 가방 2개로 via Fiori Chiari 뒷문 출발, 00:45 전화 꺼짐, GdF 06:30 갤러리 서고 압수수색(상자 4개, «opera/valore obiettivo» 2열 표, 로마 감정인 인장·서명 없음). 4/27 09:00 Palazzo 회의.
 - 15화(4/26~27): 4/26 토디 부활절 후 점심(Easter 4/12, Teresa의 pizza di Pasqua, 양고기, Marta의 colomba); Camilla·Luca 성벽 산책. 4/27 09:00 브리핑 Monteforte·Carrera·Venturi·Graziani: Dario의 4층 «lasagna»(strumenti·veicoli·abilitatori·beneficiari), Maria의 11일 파란 실 타임라인, «il dito comune»(Falchi·갈고리·«costruttori»), 입증/징후/추정(녹/황/적), «mandato»의 세 얼굴(위임·선거 위임·영장); 질문 «chi ha conferito l'incarico?». La Casa는 서명하지 않고 위임한다(Falchi, Longhi, Nina, Verlato, «Pellerito»…). 저녁 Ottavina 식당. 6부 후크: 녹색 공개 폴더 입찰 «Autostrada del Sole Basso»(공고 4/14, 약 19억 유로, 응찰 5/29), 협약안 12.3(p.9) «soggetti che abbiano storicamente prestato servizi di coordinamento», p.14 «Accordo di mandato collettivo speciale con rappresentanza»(RTI 1 mandataria+6 mandanti), p.22 Arch. AURELIO CANTARINI(설계·감독·준공검사 3역, 로마·루가노), 익명 쪽지 «L'architetto del Presidente è pronto a firmare. Non dico di più, finché non so chi ascolta». 수요일 아침 전 개봉 금지, Carrera는 화요일 stazione appaltante에 공식 요청.
+(5부 14화 정정: 밀라노 검찰의 Verlato 수사는 Nina의 3/27 진술 후 이미 진행 중. 4/20 밤의 새 소식은 서고 압수수색 결정(04:50 서명, GdF 06:30)과 Verlato 00:40 출국. 5부 13화: 갤러리는 4/20까지 휴업. 5부 12화 Torre Bianca 합계 178,000: 9번 92,000·17번 35,000·22번 51,000; 14번 148,000은 paddle 302 Sartorio 단독.)
+
+## 6부 «Appalti d'oro» (황금 입찰) — 로마·칼라브리아·루가노 — 15화 — 공공조달·인프라 — 난이도 B1~B2
+후크: 5부 15화 말 폴더. 입찰 «Autostrada del Sole Basso»(약 19억 유로, 응찰 5/29), 협약안 12.3 «soggetti che abbiano storicamente prestato servizi di coordinamento», RTI 1 mandataria+6 mandanti, Arch. AURELIO CANTARINI(설계·감독·준공검사 3역; 로마·루가노). 익명 쪽지 «L'architetto del Presidente è pronto a firmare…». 가상 기관: «Stazione Appaltante Autostrade del Mezzogiorno S.p.A. (SAAM)», 감독기구 «Autorità di Vigilanza sugli Appalti (AVA)», 응찰 컨소시엄 «RTI Sole Basso» 등. 모든 인물·기업 가상. 팀 고정. 새 인물(안): RUP(책임자) Ing. ROBERTO MANCINI(SAAM 책임자, 50대, 성실), 내부 공익제보 가능자 Dott.ssa VALENTINA ORSINI(SAAM 법무 과장), 건설사 «Costruzioni Meridionali S.p.A.» 대표 FERDINANDO LAUDADIO, Ing. Cantarini(60대, 루가노 스튜디오). 시간표(고정): 응찰마감 5/29(금), ep1 5/4(월), ep2 5/5~6, ep3 5/12, ep4 5/14, ep5 5/19, ep6 5/21, ep7 5/26, ep8 5/29, ep9 6/3, ep10 6/8~9(칼라브리아 현장), ep11 6/15, ep12 6/22, ep13 6/29(루가노), ep14 7/6, ep15 7/10. 2부의 «Calcestruzzo» CL-0417 협력자 Vaccari 관련 계약 건과 연결 가능(2부 말 후크 참조).
+| 화 | 제목 | 무대 | 줄거리 | 첩보 기술 |
+|---|---|---|---|---|
+| 1 | Il bando (공고) | 로마 | 공고문·협약안·부속서 정독, 쪽지의 진위 평가. | 공고문 정독과 쪽지 평가 |
+| 2 | Il registro dei partecipanti (참가자 명부) | 로마 | 사전 질의·참가 신청 명부에서 컨소시엄 윤곽. | 경쟁자 지도 |
+| 3 | Il sopralluogo (현장 설명회) | 칼라브리아 | 필수 현장 답사 설명회 참석, 참석자 관찰. | 공식 설명회 관찰 |
+| 4 | L'ingegnere (기술자) | 로마 | RUP Mancini 접촉, 공식 절차 안에서 질의. | 공무원 면담의 한계 |
+| 5 | Le varianti (변경) | 로마 | 설계 변경·추가 공사 조항의 숨은 이익. | 변경계약 구조 분석 |
+| 6 | Il subappalto (하도급) | 로마·칼라브리아 | 하도급 사슬과 인력·장비 흐름. | 하도급 사슬 추적 |
+| 7 | La busta (봉투) | 로마 | 응찰 봉투·전자 제출 로그, 마감 직전 움직임. | 마감 직전 패턴 관찰 |
+| 8 | L'apertura delle buste (개찰) | 로마 | 개찰 참관, 낙찰 가격과 편차. | 개찰 참관과 가격 편차 읽기 |
+| 9 | L'anomalia (이상) | 로마 | 이상 저가 심사와 가격 분석. | 이상 입찰 판별 |
+| 10 | Il cantiere (공사 현장) | 칼라브리아 | 현장 방문, 장비·인력의 실제 상태 점검. | 현장 실사 |
+| 11 | L'informatore (제보자) | 로마 | SAAM 내부 제보자 Orsini 평가, 보호. | 내부 제보자 보호 |
+| 12 | Il collaudo (준공검사) | 로마 | 설계·감독·준공 3역 겸임의 이해충돌. | 이해충돌 구조 식별 |
+| 13 | Lugano (루가노) | 루가노 | 스위스 스튜디오·신탁 방문(합법 범위), 국경 너머 서류. | 국제 사법공조의 한계 |
+| 14 | Il ricorso (이의신청) | 로마 | 탈락 업체의 이의, 법원 절차에서 드러나는 사실. | 소송 기록 활용 |
+| 15 | L'architetto del Presidente (대통령의 건축가) | 로마 | Cantarini 신원과 «Presidente» 연결 가설, 7부 연결(Il Giardino Nero). | 가설 검증과 한계 |
