@@ -1,0 +1,352 @@
+# META
+part: 2
+ep: 3
+title_it: Sabbia e silicio
+title_ko: 모래와 규소
+subtitle: 위장 전화 — 그럴듯한 역할, 해롭지 않은 질문, 넘지 않는 선, 그리고 깨끗한 퇴장
+level: A2 일상 + B1 서사 + B2 전문(위장 전화·윤리의 선)
+setting: 토리노 (AISE 임시 사무실 → 아뇰로티 델 플린 식당 → 키바소 인근 모래 채취장 구내식당 → 밤)
+technique: 위장 전화(프리텍스팅) — 그럴듯한 역할 고르기, 사연 대본 짜기, 비밀번호나 비밀이 아닌 절차에 관한 해롭지 않은 질문으로 답 얻기, 허구 속 윤리·법의 선(AISE는 권한 안에서만 움직이며 경찰·판사를 사칭하지 않음), 리허설, 녹음 규칙, 퇴장 멘트
+note: 토리노 임시 사무실에서 루카와 마리아가 사바우다 시멘티 구매부, 바카리의 경리, 모래 채취장, 그리고 운송업체에 차례로 전화를 건다. 위장 전화는 «누구나 낯선 사람에게 해 줄 만한 절차»를 묻는 기술이며, 비밀번호·개인정보·권한 사칭은 선 밖이라는 점을 비토리아가 직접 보여 준다. 모든 인물·기관·사건은 허구이다. 표현 초점: 전화로 신분과 용건을 밝히는 표현, 정중하게 되묻고 거절하는 표현, 식당에서 주문하고 음식을 권하는 표현.
+next: 2부 4화 «Il subappalto»(하청): 운송업체 직원이 무심코 흘린 «패션 에이전시 부인»의 정기 주문 이야기를 들고 루카는 서류를 편다. 건설 현장 하청이 세 겹으로 쌓인 구조와 현금이 움직이는 길을, 이번에는 전화가 아니라 장부와 영수증으로 따라간다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 이번 화의 주 전화 담당
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 선을 지키는 사람
+DARIO | 다리오 피오레 — 분석관, 이어폰으로 코칭하는 담당
+MARIA | 마리아 보르그 — 몰타 출신 증인이자 팀 합류자, 이번 화에 처음 전화 위장을 맡음
+BERTOLA | 베르톨라 부인 — 사바우다 시멘티 교환 직원, 수다가 많음
+GALLINO | 갈리노 — 사바우다 시멘티 구매 담당
+BOSIO | 보시오 — 바카리 회사의 경리 담당
+FAUSTO | 파우스토 — 키바소 인근 모래 채취장의 사무 직원
+ORNELLA | 오르넬라 — 운송업체 «Valsusa Spedizioni»의 접수 직원
+TERESA | 테레사 베네데티 — 루카의 어머니, 비테르보에서 전화로 등장
+ALDO | 알도 베네데티 — 루카의 아버지, 전화로 등장
+OSTE | 식당 주인 — 토리노 트라토리아의 주인
+
+# SCENE 1 — IL PRETESTO È UN VESTITO
+VITTORIA: Benvenuti nella nostra stanza di Torino: tre scrivanie, un bollitore che fischia e una finestra su un cortile dove una signora stende le lenzuola con una disciplina quasi militare. Dario ha attaccato alla parete i cartoncini che ieri ci hanno portato fin qui: Cartago Silicon a Tunisi, un importatore di cemento, una società fantasma e un'azionista dell'Agenzia Lumière.
+> 토리노 우리 사무실에 온 걸 환영해. 책상 셋, 휘파람 소리 나는 주전자, 그리고 한 아주머니가 거의 군대식 규율로 시트를 너는 안뜰 쪽 창문. 다리오가 어제 우리를 여기까지 데려온 카드들을 벽에 붙여 놨어. 튀니스의 카르타고 실리콘, 시멘트 수입업자, 유령 회사, 그리고 뤼미에르 에이전시의 주주야.
+DARIO: E io li ho messi in ordine come le tartine di un buffet: a sinistra il pane, cioè la sabbia e il cemento, a destra il salmone, cioè i chip. Il problema è che nessuno dei due piatti ci dice chi li porta in tavola. Per saperlo dobbiamo fare quello che fa qualunque cliente educato: chiedere.
+> 저는 뷔페의 카나페처럼 순서대로 놓았어요. 왼쪽은 빵, 그러니까 모래와 시멘트, 오른쪽은 연어, 그러니까 칩이에요. 문제는 어느 쪽 접시도 누가 식탁에 올리는지 알려 주지 않는다는 거죠. 알려면 예의 바른 손님이 하는 일을 하면 돼요. 물어보는 거예요.
+LUCA: Detta così sembra facile, ma io odio il telefono, soprattutto quando devo fingere di non odiarlo. Ci sono tre numeri da chiamare: gli acquisti di Sabauda Cementi, la contabilità di Vaccari e una cava di sabbia vicino a Chivasso. Voglio sapere chi ordina le miscele in più fatturate come «additivi speciali», e voglio capire se le casse dei chip viaggiano con gli stessi spedizionieri dei sacchi di cemento.
+> 그렇게 말하면 쉬워 보이지만 나는 전화가 싫어. 특히 싫지 않은 척해야 할 때는 더 그래. 걸 번호가 셋이야. 사바우다 시멘티 구매부, 바카리 경리, 키바소 근처 모래 채취장. 나는 «특수 첨가제»로 청구된 추가 배합을 누가 주문하는지 알고 싶고, 칩 상자가 시멘트 포대와 같은 운송업체로 가는지도 알고 싶어.
+VITTORIA: Questa tecnica si chiama pretesto, in inglese pretexting, e la prima cosa che devo dirvi è che non è magia. Un pretesto è un vestito: scegli un ruolo che nessuno si stupisce di sentire al telefono, gli dai un motivo noioso per chiamare, e poi fai una domanda così piccola che rispondere sembra più comodo che rifiutare.
+> 이 기술을 구실, 영어로는 프리텍스팅이라고 해. 먼저 말해 둘 것은 이게 마법이 아니라는 거야. 구실은 옷이야. 전화로 들어도 아무도 놀라지 않을 역할을 고르고, 지루한 전화 이유를 붙이고, 대답하는 쪽이 거절하는 것보다 편해 보일 만큼 작은 질문을 하는 거지.
+MARIA: Posso dire una cosa, signora Corsini? Io sono molto brava a dire la verità, e per questo ho paura di essere pessima a dire una bugia. Quando ho dovuto raccontare a un poliziotto di Malta che non sapevo dove fosse lo zio, mi sono messa a sudare anche le orecchie.
+> 한 가지 말씀드려도 될까요, 코르시니 국장님? 저는 사실을 말하는 건 아주 잘하는데 그래서 거짓말은 엉망일까 봐 걱정이에요. 몰타 경찰에게 삼촌이 어디 계신지 모른다고 말해야 했을 때는 귀에서까지 땀이 났어요.
+VITTORIA: Per questo ti ho scelta, Maria: chi sua dalle orecchie capisce subito dove stanno i limiti. Ricordate la regola dei tre pezzi: un ruolo credibile, una ragione banale e una domanda a cui un impiegato risponderebbe a chiunque. Se uno dei tre pezzi pesa troppo, il vestito si vede.
+> 그래서 너를 골랐어, 마리아. 귀에서 땀이 나는 사람은 한계가 어디인지 금방 알아. 세 조각 규칙을 기억해. 믿을 만한 역할, 평범한 이유, 그리고 직원이라면 누구에게나 답해 줄 질문. 세 조각 중 하나라도 무거우면 옷이 티가 나.
+DARIO: E io aggiungo la regola del sale: i dettagli veri servono come il sale. Se dici che chiami da Bologna, scegli un cognome che a Bologna esiste; se dici che il camion ritarda, guarda prima davvero il traffico sulla tangenziale. Un pizzico di vero rende credibile tutto il resto, e troppo sale rovina l'intero piatto.
+> 그리고 저는 소금 규칙을 보태요. 진짜 세부 사항은 소금 같아요. 볼로냐에서 건다고 하면 볼로냐에 실제로 있는 성을 고르고, 트럭이 늦는다고 하면 먼저 순환도로 교통을 정말로 봐 두세요. 한 꼬집의 진실이 나머지를 믿게 만들고, 소금이 너무 많으면 요리 전체를 망치죠.
+LUCA: Quindi il mio ruolo non può essere quello di un eroe che salva la città, perché nessun eroe chiama un ufficio acquisti alle dieci del mattino. Può essere un autista, un cliente, un fornitore che deve confermare una consegna, cioè una persona stanca che vuole solo chiudere la pratica.
+> 그러니까 내 역할은 도시를 구하는 영웅일 수 없겠네. 아침 열 시에 구매부에 전화하는 영웅은 없으니까. 운전기사, 고객, 납품을 확인해야 하는 공급업체, 그러니까 서류만 빨리 끝내고 싶은 피곤한 사람이면 되겠지.
+VITTORIA: Esattamente: più la persona è noiosa, meglio funziona. E non cerchiamo mai ciò che è segreto, cerchiamo ciò che è procedura: a che ora ritirate, chi firma il buono, quale ufficio conferma l'ordine. Le procedure le conoscono tutti, i segreti li custodiscono pochi, e chi chiede un segreto al telefono suona come un ladro.
+> 정확해. 사람이 지루할수록 더 잘 통해. 그리고 우리는 비밀이 아니라 절차를 찾아. 몇 시에 가져가는지, 누가 전표에 서명하는지, 어느 부서가 주문을 확인하는지. 절차는 모두가 알고 비밀은 소수만 지키니까, 전화로 비밀을 묻는 사람은 도둑처럼 들려.
+
+# SCENE 2 — [일상] AGNOLOTTI DEL PLIN DA MAMMA RINA
+OSTE: Accomodatevi, accomodatevi, ho il tavolo vicino alla finestra che è il più tranquillo: chi parla di lavoro qui non disturba nessuno, perché la finestra dà sul muro. Oggi abbiamo gli agnolotti del plin al burro e salvia, e se qualcuno mi dice che vuole il ragù io faccio finta di non aver sentito.
+> 앉으세요, 앉으세요. 창가에 가장 조용한 자리가 있어요. 여기서 일 얘기를 해도 아무도 방해가 안 되죠. 창이 벽을 향해 있거든요. 오늘은 버터와 세이지를 넣은 아뇰로티 델 플린이 있어요. 누가 라구를 달라고 하면 못 들은 척할 겁니다.
+DARIO: Il plin, signori, è il gesto del pizzicotto: la pasta si chiude con due dita, e il nome viene da lì. È la prova che un piatto piemontese può essere insieme umile e perfetto, come una telefonata ben fatta. Prendo il vitello tonnato prima, perché se devo fingere di essere un altro stasera voglio almeno cominciare da me stesso.
+> 플린은 꼬집는 동작이에요. 반죽을 두 손가락으로 오므려 닫는데 이름이 거기서 왔죠. 소박하면서도 완벽한 피에몬테 요리가 가능하다는 증거예요. 잘 건 전화처럼요. 저는 먼저 비텔로 토나토를 먹을게요. 오늘 저녁 다른 사람인 척해야 한다면 적어도 나 자신으로 시작하고 싶거든요.
+LUCA: Per me gli agnolotti e un bicchiere di Dolcetto, ma piccolo, perché devo avere la voce limpida domani mattina. Maria, tu cosa prendi? E se mi dici che non hai fame io chiamo il medico, perché chi sta per fare la prima telefonata della sua vita falsa ha bisogno di un piatto grande.
+> 나는 아뇰로티와 돌체토 한 잔, 작은 걸로. 내일 아침 목소리가 맑아야 하니까. 마리아, 너는 뭘 먹을래요? 배고프지 않다고 하면 의사를 부를 겁니다. 처음으로 가짜 전화를 하려는 사람에겐 큰 접시가 필요하니까요.
+MARIA: Allora prendo gli agnolotti anche io, con la salvia, ma senza il vino, perché con l'accento che ho, se bevo, domani la gente penserà che chiamo da un'altra isola. A Malta mia nonna diceva che la pasta ripiena porta pazienza, e stasera ne ho bisogno più del pane.
+> 그럼 저도 세이지 넣은 아뇰로티로 할게요. 와인은 빼고요. 제 억양에 술까지 마시면 내일 사람들이 다른 섬에서 전화하는 줄 알 거예요. 몰타에서 할머니는 속을 채운 파스타가 인내를 가져온다고 하셨는데, 오늘 저녁엔 빵보다 그게 더 필요해요.
+OSTE: Brava signorina, nel plin c'è tutta la pazienza del mondo: ci vuole mezz'ora per fare il ripieno e due minuti per finirlo, e questo vale anche per i guai. E per la signora, che ha l'aria di una che ha dormito poco, le porto una fetta di tomino con la bagna cauda, offerta dalla casa.
+> 훌륭하세요, 아가씨. 플린에는 세상의 모든 인내가 들어 있어요. 소를 만드는 데 삼십 분, 먹는 데 이 분. 골칫거리도 마찬가지죠. 그리고 잠을 못 주무신 듯한 부인께는 바냐 카우다를 곁들인 토미노 한 조각을 서비스로 드릴게요.
+VITTORIA: Grazie, è molto gentile, e prendo volentieri: la bagna cauda è l'unico discorso che a Torino prende il posto della politica. Ma ora, per rispettare la nostra regola del pranzo, parliamo solo di agnolotti fino a che il piatto non è arrivato; il resto è per dopo.
+> 감사합니다, 정말 친절하시네요. 기꺼이 받을게요. 바냐 카우다는 토리노에서 정치 이야기를 대신하는 유일한 대화거든요. 그런데 점심 규칙을 지키기 위해 접시가 올 때까지는 아뇰로티 이야기만 하겠어요. 나머지는 나중에요.
+DARIO: Regola rispettata, e allora ne approfitto per un'osservazione gastronomica: l'agnolotto è un telefono. Dentro c'è un ripieno che nessuno vede, fuori una pasta sottile che finge di essere semplice, e se la chiudi male si apre nel brodo. Signora Maria, il suo accento è la salvia: poca, e profuma.
+> 규칙 준수입니다. 그러니 미식 관찰을 하나 해도 되겠네요. 아뇰로티는 전화예요. 안에는 아무도 못 보는 소가 있고, 겉에는 단순한 척하는 얇은 반죽이 있고, 잘못 닫으면 국물에서 터지죠. 마리아 씨, 당신의 억양은 세이지예요. 조금이면 향이 좋아요.
+MARIA: Dario, con tutto il rispetto, se continua a paragonare le mie vocali a un'erba aromatica io comincio a parlare solo in maltese. E poi vi avviso: quando sono nervosa dico «certo» dieci volte, e qualcuno una volta mi ha chiesto se facevo la cantante.
+> 다리오 씨, 존경하지만 제 모음을 자꾸 향신료에 비유하시면 저는 몰타어로만 말하겠어요. 그리고 미리 말해 두는데, 긴장하면 «물론이죠»를 열 번 말해요. 한번은 누가 저더러 가수냐고 물은 적도 있어요.
+VITTORIA: Allora lo trasformiamo in una virtù: il tuo personaggio sarà una persona che dice «certo» molto spesso, una impiegata gentile con troppa voglia di essere utile. Il difetto che non puoi nascondere si trasforma in tratto del personaggio, e a quel punto smetti di nasconderlo e comincia a servirti.
+> 그럼 그걸 장점으로 바꾸자. 네 인물은 «물론이죠»를 아주 자주 말하는 사람, 도움이 되고 싶어 안달 난 친절한 직원이야. 숨길 수 없는 결점이 인물의 특징이 되면 숨기기를 멈추고 오히려 도움을 받게 돼.
+LUCA: Io brindo con l'acqua e il Dolcetto piccolo: a chi sa chiudere un agnolotto e a chi sa chiudere una telefonata, che sono due arti molto vicine. Dario, tu non fare quella faccia, la regola del pranzo vale anche per i complimenti: non si parla di lavoro prima del dolce.
+> 나는 물과 작은 돌체토 잔으로 건배할게요. 아뇰로티를 닫을 줄 아는 사람과 전화를 끊을 줄 아는 사람에게요. 두 기술은 아주 가깝죠. 다리오, 그런 얼굴 하지 마. 점심 규칙은 칭찬에도 적용돼. 디저트 전에는 일 얘기를 안 해.
+DARIO: Ho obbedito, e infatti sto parlando del bonet: un budino al cacao con gli amaretti che a Torino chiude il pasto come un notaio chiude un atto. Ne ordino uno per me e uno per la signora Maria, così, se domani suda dalle orecchie, ha almeno il cioccolato dalla sua parte.
+> 순종했어요. 그래서 보네 얘기를 하는 거예요. 아마레티를 넣은 코코아 푸딩인데 토리노에서 공증인이 증서를 닫듯 식사를 닫아 주죠. 저와 마리아 씨 몫으로 두 개 시킬게요. 내일 귀에서 땀이 나더라도 초콜릿은 편이 되어 줄 테니까요.
+OSTE: Due bonet in arrivo, e dica alla signorina che nel mio locale nessuno ha mai sudato davanti a un dolce. Poi, se il conto le sembra alto, ricordi che il burro piemontese è un amico che non si paga mai abbastanza. Buon appetito a tutti, e che la pasta vi sia leggera.
+> 보네 두 개 나갑니다. 아가씨께 말씀해 주세요, 제 가게에서 디저트 앞에서 땀 흘린 사람은 없다고요. 그리고 계산서가 높아 보이면 피에몬테 버터는 아무리 값을 치러도 모자라는 친구라는 걸 기억하세요. 모두 맛있게 드시고 파스타가 가볍게 내려가길 바랍니다.
+MARIA: Questa è la prima volta in tre mesi che mangio senza guardare la porta, e voglio dirvelo prima di dimenticarlo. Grazie per avermi portata a questo tavolo con la finestra sul muro: da oggi, i muri mi sembrano più amichevoli.
+> 석 달 만에 처음으로 문을 쳐다보지 않고 식사하고 있어요. 잊기 전에 말씀드리고 싶었어요. 벽을 향한 창이 있는 이 식탁으로 데려와 주셔서 감사해요. 오늘부터 벽이 더 다정해 보여요.
+
+# SCENE 3 — DOVE PASSA LA LINEA
+VITTORIA: Prima di alzare una cornetta voglio che la linea sia chiara, e ve la dico adesso, mentre c'è ancora il caffè. Primo: l'AISE lavora dentro la sua autorità, e la nostra autorità non comprende il distintivo di un poliziotto, la toga di un giudice, il timbro di un ufficiale giudiziario o il numero verde di una banca.
+> 수화기를 들기 전에 선이 분명했으면 해. 커피가 아직 있을 때 말할게. 첫째, AISE는 자신의 권한 안에서만 일해. 우리 권한에는 경찰 배지도, 판사의 법복도, 집행관의 직인도, 은행 고객센터 번호도 들어 있지 않아.
+LUCA: Dunque se un impiegato mi chiede «ma lei chi è per chiedermi queste cose?», io non posso rispondere «sono della finanza» per accelerare le cose, neanche se sono sicuro che sia per una buona causa. Lo dico perché ho conosciuto colleghi che si sono bruciati da soli con una frase di tre parole.
+> 그러니까 직원이 «당신이 누구라고 이런 걸 묻죠?»라고 물어도, 일을 빨리 하려고 «재무경찰입니다»라고 대답하면 안 되겠죠. 좋은 목적이라고 확신해도요. 세 단어짜리 말 한마디로 스스로 무너진 동료들을 알기 때문에 하는 말이에요.
+VITTORIA: Giusto, e il secondo punto è la tua stessa frase al contrario: non si mente mai su un'autorità pubblica, perché quella bugia non è un vestito, è una frode, ed è un reato. Un fornitore, un cliente, un dipendente di un'altra azienda sono ruoli privati e plausibili; un funzionario no, perché la persona che ti ascolta ti obbedirebbe per paura, non per cortesia.
+> 맞아. 둘째 항목은 네 말을 뒤집은 거야. 공적 권한에 대해서는 절대 거짓말하지 않아. 그건 옷이 아니라 사기이고 범죄야. 공급업체, 고객, 다른 회사 직원은 사적이고 그럴듯한 역할이야. 공무원은 아니야. 듣는 사람이 정중함이 아니라 두려움 때문에 따르게 될 테니까.
+MARIA: E il terzo punto riguarda cosa chiediamo, vero? Non chiediamo mai una password, un codice, un numero di conto, un indirizzo di casa, un documento di una persona. Mi pare di aver capito che se la risposta potrebbe fare del male a qualcuno, o se la persona dovrebbe sentirsi in colpa a darla, allora è sbagliata la domanda.
+> 셋째는 무엇을 묻느냐에 관한 거죠? 비밀번호, 코드, 계좌번호, 집 주소, 개인 서류는 절대 묻지 않는다. 제가 이해하기로는 대답이 누군가에게 해가 될 수 있거나 대답하는 사람이 죄책감을 느껴야 한다면 질문이 틀린 거예요.
+VITTORIA: Hai capito più di quanto credi, e questa è la differenza tra noi e un truffatore al telefono. Il truffatore vuole un segreto da vendere, noi vogliamo un'abitudine da documentare: il camion passa il martedì, la fattura la firma l'ufficio tre, l'ordine arriva con un codice interno. Questi sono fatti di procedura, non confidenze.
+> 생각보다 잘 이해했어. 이게 우리와 전화 사기꾼의 차이야. 사기꾼은 팔아넘길 비밀을 원하고, 우리는 기록할 습관을 원해. 트럭은 화요일에 오고, 청구서는 3과가 서명하고, 주문은 내부 코드와 함께 온다. 이건 절차에 관한 사실이지 고백이 아니야.
+DARIO: Posso portare un caso dalla cucina? Se io chiamo un ristorante e chiedo a che ora si fa il turno della cena, nessuno si offende; se chiedo il numero del cellulare dello chef, tutti si irrigidiscono. L'orario è un fatto pubblico, il numero è un pezzo di persona, e il nostro lavoro sta tutto nel capire quale dei due sto chiedendo.
+> 주방에서 사례를 하나 가져와도 될까요? 식당에 전화해서 저녁 영업이 몇 시에 시작하느냐고 물으면 아무도 기분 나빠하지 않아요. 그런데 요리사의 휴대폰 번호를 물으면 모두 굳어요. 시간은 공개된 사실이고 번호는 사람의 일부예요. 우리 일은 이 둘 중 어느 쪽을 묻는지 아는 데 달려 있어요.
+LUCA: Resta la questione della registrazione, perché quando si parla di chiamate la gente si preoccupa subito. Se registro una telefonata in cui io stesso parlo, per me è lecito; ma senza l'autorizzazione giusta, per una squadra come la nostra, anche questo diventa un rischio, e io non voglio che il lavoro di un mese cada per un dettaglio di forma.
+> 녹음 문제도 남았죠. 통화 얘기만 나오면 다들 걱정하니까요. 내가 직접 말하는 통화를 녹음하는 건 나한테는 합법이지만, 정당한 허가 없이는 우리 같은 팀에겐 그것도 위험이 되고, 형식 문제 하나 때문에 한 달 치 일이 무너지는 건 싫어요.
+VITTORIA: Ho chiesto e ottenuto l'autorizzazione scritta della dottoressa Anselmi: registriamo soltanto le chiamate dove uno di noi partecipa, con un registro che dice data, numero, ruolo e motivo. Le parti private, per esempio se qualcuno comincia a parlare della salute di sua madre, le cancelliamo e lo scriviamo a verbale. Nessuna registrazione esce dal fascicolo, e nessuna viene mai usata per far pressione su chi ha risposto.
+> 안셀미 검사님의 서면 허가를 요청해서 받았어. 우리 중 한 명이 통화에 참여한 전화만 녹음하고, 날짜·번호·역할·이유를 적은 기록부를 남겨. 사적인 부분, 예를 들어 누가 어머니의 건강 이야기를 시작하면 지우고 조서에 적어. 녹음은 어떤 것도 서류철 밖으로 나가지 않고, 전화를 받은 사람에게 압박을 주는 데 쓰지도 않아.
+DARIO: E sulla registrazione propongo un gesto semplice: prima di ogni chiamata ci diciamo a voce alta data, ruolo e motivo, come un cuoco che legge la ricetta prima di accendere il fuoco. Se qualcosa va storto, almeno il verbale ricorda che avevamo le mani pulite.
+> 녹음에 관해 간단한 의식을 제안해요. 매 통화 전에 날짜, 역할, 이유를 소리 내어 말하는 거예요. 불을 켜기 전에 요리법을 읽는 요리사처럼요. 뭔가 틀어져도 적어도 조서가 우리 손이 깨끗했다는 걸 기억해 줄 거예요.
+VITTORIA: Approvato, ed è la mia riga preferita del metodo: la cosa più professionale in un mestiere come il nostro è mostrare il proprio lavoro. Chi si nasconde dietro la tecnica ha già perso la ragione per cui la usa, mentre chi la mostra può permettersi di sbagliare e di correggersi in pubblico.
+> 승인해, 방법에서 내가 제일 좋아하는 줄이야. 우리 같은 직업에서 가장 전문적인 건 자기 일을 드러내는 거야. 기술 뒤에 숨는 사람은 이미 기술을 쓰는 이유를 잃었고, 드러내는 사람은 틀려도 공개적으로 고칠 수 있어.
+
+# SCENE 4 — PROVE GENERALI CON L'ACCENTO SBAGLIATO
+DARIO: Prove generali. Luca, tu sei un signore di mezza età con un brutto carattere che vende pompe per calcestruzzo, e io sono la centralinista della Sabauda: «Sabauda Cementi, buongiorno, con chi parlo?». Vai, e cerca di non sembrare un uomo che ha appena perso il treno.
+> 총연습이에요. 루카, 당신은 콘크리트 펌프를 파는 성격 나쁜 중년 신사고, 저는 사바우다의 교환원이에요. «사바우다 시멘티입니다, 안녕하세요, 누구시죠?» 시작하세요. 방금 기차를 놓친 남자처럼 들리지는 마시고요.
+LUCA: Buongiorno, sono Tosetti di «Autopompe Rivoli», chiamo per la consegna di giovedì prossimo, e le chiedo scusa in anticipo se sbaglio interno. Il mio responsabile mi ha dato un numero e un nome, ma io il nome l'ho scritto male, e mi sembra di ricordare che fosse Gallo, o Gallina, o qualcosa con un volatile.
+> 안녕하세요, «리볼리 자동 펌프»의 토세티입니다. 다음 주 목요일 납품 건으로 전화드렸고, 내선을 잘못 눌렀다면 미리 사과드립니다. 제 담당자가 번호와 이름을 줬는데 이름을 잘못 적었어요. 갈로였나 갈리나였나, 새와 관련된 이름이었던 것 같아요.
+DARIO: Troppo lungo e troppo simpatico: nessun uomo che vende pompe chiama per fare spirito. Tieni il tono di uno che ha tre telefonate in fila e due caffè da bere. Il fatto che tu sbagli il nome è un buon dettaglio, perché fa domandare alla persona «che nome cercava?», e a quel punto il nome te lo dà lei.
+> 너무 길고 너무 친절해요. 펌프 파는 남자는 농담하려고 전화하지 않아요. 전화 세 통이 줄줄이 있고 마셔야 할 커피가 두 잔인 사람의 톤을 유지하세요. 이름을 틀린다는 건 좋은 디테일이에요. 상대가 «무슨 이름을 찾으세요?»라고 되묻게 되고, 그러면 이름은 그쪽이 줄 테니까요.
+MARIA: Io invece sono Doreen, impiegata di una ditta di logistica con sede a Marsaxlokk, e non capisco bene come funziona il vostro sistema di bolle. La mia capa mi ha mandato a chiamare e dice che sono la persona più paziente dell'ufficio, ma credo che lo dica perché non sono capace di dire di no.
+> 저는 마르사슬로크에 본사를 둔 물류 회사 직원 도린이고요, 이쪽 운송장 체계가 어떻게 돌아가는지 잘 몰라요. 상사가 전화해 보라고 했고 제가 사무실에서 제일 인내심이 많다고 하시는데, 거절을 못 하니까 그러시는 것 같아요.
+VITTORIA: Brava, ma ti fermo subito: «Marsaxlokk» è un posto vero e specifico, e se qualcuno conosce un cugino che lavora lì ti chiederà com'è andata la festa del pesce. Scegli un nome più vago, «una ditta di logistica con sede a Malta», e non aggiungere ciò che non ti serve. Ogni dettaglio inutile è un amo che qualcuno può prendere.
+> 잘했어, 하지만 바로 멈출게. «마르사슬로크»는 실제로 있는 구체적인 장소야. 거기서 일하는 사촌이 있는 사람이 생선 축제는 어땠느냐고 물을 수 있어. 더 막연한 이름, «몰타에 본사를 둔 물류 회사»를 고르고 필요 없는 건 덧붙이지 마. 쓸데없는 디테일 하나하나가 누군가 물 수 있는 낚싯바늘이야.
+LUCA: E io dico che l'accento di Maria è il nostro migliore alleato: nessuno sospetta di una persona che ha un accento strano, tutti la scambiano per un'estranea gentile. Se un'impiegata di Malta chiede due volte lo stesso numero, l'interlocutore pensa a un problema di lingua, non a un'indagine.
+> 그리고 마리아의 억양은 우리의 최고 동맹이라고 생각해요. 억양이 이상한 사람을 의심하는 사람은 없고, 다들 친절한 외국인으로 보니까요. 몰타 직원이 같은 번호를 두 번 물으면 상대는 수사가 아니라 언어 문제라고 생각하죠.
+DARIO: Una nota tecnica per Maria, ed è la regola dell'uscita: prima di chiamare devi sapere come chiudere. Le uscite buone sono tre. «Perfetto, grazie, ho tutto quello che mi serve», la più pulita; «Mi scusi, mi squilla l'altra linea», per interrompere; e «La richiamo io, così non le faccio perdere tempo», quando senti che la domanda è troppo.
+> 마리아를 위한 기술 노트인데 퇴장 규칙이에요. 걸기 전에 어떻게 끊을지 알아야 해요. 좋은 퇴장은 세 가지예요. 가장 깔끔한 «완벽해요, 감사합니다, 필요한 건 다 얻었어요», 끊어야 할 때 쓰는 «죄송해요, 다른 전화가 울려요», 그리고 질문이 너무 지나쳤다고 느낄 때의 «제가 다시 걸게요, 시간을 뺏지 않도록요».
+MARIA: E se l'altro mi chiede il numero dell'azienda per richiamarmi? Questa è la domanda che mi fa paura, perché non posso inventarlo e non posso dire il numero della nostra stanza. Mi piacerebbe sapere cosa ha fatto Luca in simili situazioni, quando era giovane e ancora nervoso.
+> 그런데 상대가 다시 전화하겠다며 회사 번호를 물으면요? 이게 제일 무서워요. 지어낼 수도 없고 우리 사무실 번호를 말할 수도 없으니까요. 루카 씨는 젊고 아직 긴장하던 시절에 이런 상황에서 어떻게 하셨는지 궁금해요.
+LUCA: Ho detto la verità ridotta: «Siamo sempre in giro con i cellulari, la richiamo io tra un'ora, va bene?». Non è una bugia, è una soluzione noiosa, e la noia è la miglior copertura che conosco. Dario ti mette un auricolare, io ti faccio un cenno con la mano, e se tutto va storto semplicemente chiudi con «mi squilla l'altra linea».
+> 줄인 진실을 말했어요. «저희는 늘 휴대폰으로 돌아다녀서요, 제가 한 시간 뒤에 다시 걸어도 될까요?» 거짓말이 아니라 지루한 해결책이고, 지루함은 내가 아는 최고의 위장이에요. 다리오가 이어폰을 달아 주고 내가 손짓을 하고, 다 틀어지면 그냥 «다른 전화가 울려서요»라고 끊으면 돼요.
+VITTORIA: Un'ultima cosa sul tono, poi vi lascio andare. Parlate un po' più lentamente di come parlereste davvero: la lentezza non ispira sospetto, ispira pazienza. E sorridete mentre parlate, perché il sorriso si sente nella voce anche quando l'altro è a chilometri di distanza.
+> 톤에 관해 마지막 하나만, 그다음엔 보내 줄게. 실제로 말하는 속도보다 약간 천천히 말해. 느림은 의심이 아니라 인내를 불러일으켜. 그리고 말하면서 웃어. 상대가 수 킬로미터 떨어져 있어도 웃음은 목소리에서 들리니까.
+LUCA: Provo l'altro registro, quello del cliente nervoso: «Pronto, senta, non so con chi parlo, ma ho un problema con la fattura e non ho tempo». Ecco, già questa frase mi dà fastidio, e quindi è credibile; la sentiremmo tutti mille volte al giorno.
+> 다른 톤을 해 볼게요. 신경질적인 고객 톤으로요. «여보세요, 누구랑 통화하는지는 모르지만 청구서에 문제가 있고 시간이 없어요.» 이 문장만으로도 짜증이 나요. 그래서 그럴듯하죠. 우리 모두 하루에 천 번은 들을 말이니까요.
+DARIO: Funziona, ma non esagerare con la voce: se alzi il tono perdi il vantaggio della noia. E poi sei di Roma, non di Torino, quindi tieni le vocali strette; ieri, mentre provavi, ti è uscito un «anvedi» che avrebbe fatto sorridere anche un portiere.
+> 통하지만 목소리를 과장하지는 마세요. 톤을 올리면 지루함의 이점을 잃어요. 그리고 당신은 토리노가 아니라 로마 사람이니 모음을 좁게 하세요. 어제 연습할 때 «안베디»가 튀어나왔는데 문지기도 웃었을 거예요.
+MARIA: Io invece ieri mi è scappato un «ħabib» che non c'entrava niente con il cemento, e mi sono messa a ridere da sola nel corridoio. Se succede domani, mi nascondo dietro la tosse e dico che ho una gola di fine ottobre.
+> 저는 어제 시멘트와 아무 상관없는 «하비브»가 튀어나와서 복도에서 혼자 웃었어요. 내일 그런 일이 생기면 기침 뒤에 숨어서 십월 말의 목이라고 말할게요.
+VITTORIA: Va benissimo, perché la verità è che un errore detto con calma diventa un colore. Se lasci cadere una parola straniera, non la raccogli subito: sorridi e continui, e l'altro penserà che sei una persona piena di mondo e non una persona piena di bugie.
+> 아주 좋아. 사실 침착하게 말한 실수는 하나의 색깔이 돼. 외국어가 툭 떨어져도 바로 주워 담지 마. 미소 짓고 계속해. 그러면 상대는 거짓으로 가득한 사람이 아니라 세상 경험이 많은 사람이라고 생각해.
+
+# SCENE 5 — LA SIGNORA BERTOLA VUOLE SAPERE TUTTO
+LUCA: Buongiorno, sono Tosetti di «Autopompe Rivoli», mi scusi il disturbo. Sto cercando il signor Gallo, o Gallina, comunque qualcuno degli acquisti che si occupa di una consegna per giovedì prossimo. Mi hanno dato un nome che non è scritto bene, e lei sa com'è, il foglio passa di mano in mano e alla fine l'inchiostro vince sull'uomo.
+> 안녕하세요, «리볼리 자동 펌프»의 토세티입니다, 방해해서 죄송합니다. 갈로 씨나 갈리나 씨를 찾고 있어요. 어쨌든 다음 주 목요일 납품을 맡은 구매부 담당자요. 이름이 잘못 적힌 채로 받았거든요. 아시다시피 종이가 손에서 손으로 넘어가다 보면 결국 잉크가 사람을 이기죠.
+BERTOLA: Ah, il signor Gallino, certo, quello degli acquisti, ma lei non è del Torinese, vero? Lo sento dalla voce, ha un'aria di Biella, o forse di Novara. Io ho una cugina a Novara, si chiama Pierina, ha sposato uno che faceva il fabbro, e adesso, poveretta, ha un problema alla spalla che le impedisce di impastare.
+> 아, 갈리노 씨요, 물론이죠, 구매부 분이에요. 그런데 토리노 분은 아니시죠? 목소리에서 비엘라, 아니면 노바라 느낌이 나요. 저는 노바라에 사촌이 있는데 이름이 피에리나이고 대장장이였던 남자와 결혼했어요. 그런데 지금은 불쌍하게도 어깨가 아파서 반죽을 못 해요.
+LUCA: Mi dispiace molto per sua cugina, e le auguro una pronta guarigione della spalla. Sono di Bologna, in realtà, ma lavoro in zona da tanti anni; potrebbe passarmi il signor Gallino, o dirmi almeno se oggi è in ufficio? Altrimenti richiamo nel pomeriggio, non voglio farle perdere la mattina.
+> 사촌분 일은 정말 안타깝고 어깨가 빨리 낫기를 바랍니다. 사실 저는 볼로냐 사람인데 이 지역에서 일한 지 오래됐어요. 갈리노 씨를 연결해 주시거나 오늘 사무실에 계신지만이라도 알려 주시겠어요? 아니면 오후에 다시 걸게요. 오전을 허비하게 하고 싶지 않아서요.
+BERTOLA: Ma si figuri, io qui sono sola fino alle undici, e la vita di una centralinista è fatta di tre cose: voci, caffè e silenzio. Lei come si chiama di nome? Perché io dei Tosetti ne conosco uno, Armando, che aveva la pasticceria in via Nizza, ma credo che lei non sia suo parente, no?
+> 별말씀을요, 열한 시까지 여기 혼자 있어요. 교환원의 삶은 목소리, 커피, 침묵 세 가지로 이뤄져 있죠. 이름은 뭐예요? 제가 아는 토세티 중에 아르만도가 있는데 니차 거리에서 제과점을 했어요. 그분 친척은 아니시죠?
+DARIO: Luca, la vecchia via d'uscita è la sincerità noiosa: non rispondere alla domanda sul nome di battesimo, ma ridai la parola alla signora. Se inventi un parente adesso, la storia diventa un film di cui non conosci il finale.
+> 루카, 옛 퇴장 방식은 지루한 정직이에요. 세례명 질문에는 답하지 말고 부인에게 말을 돌려주세요. 지금 친척을 지어내면 이야기는 결말을 모르는 영화가 돼요.
+LUCA: Purtroppo non sono parente dei Tosetti di via Nizza, signora, ma se mi dice che la pasticceria era buona io le credo sulla parola. Intanto, il signor Gallino: lo trovo oggi o preferisce che io lasci un messaggio? Le prometto che non glielo faccio scrivere, glielo detto io lentamente.
+> 안타깝게도 니차 거리 토세티 가문과 친척은 아닙니다, 부인. 하지만 제과점이 맛있었다고 하시면 그 말을 믿겠습니다. 그런데 갈리노 씨는 오늘 뵐 수 있을까요, 아니면 메모를 남길까요? 직접 쓰시게 하지 않고 제가 천천히 불러 드리겠습니다.
+BERTOLA: Lei è un gentiluomo, e allora le passo subito, ma le dico una cosa da amica: Gallino quando risponde è un orso, quindi cominci con una scusa, che gli orsi si calmano con le scuse. Un momento solo, ecco, squilla. Dica pure di Bertola che l'ha mandata.
+> 정말 신사시네요. 바로 연결해 드릴게요. 그런데 친구로서 한마디 해요. 갈리노 씨는 전화 받을 때 곰이니까 사과로 시작하세요. 곰은 사과에 누그러지거든요. 잠깐만요, 울리네요. 베르톨라가 보냈다고 하세요.
+GALLINO: Gallino, acquisti. Chi parla, e per cosa? Ho un camion fermo e una riunione fra cinque minuti, quindi sia sintetico.
+> 갈리노, 구매부입니다. 누구시고 용건은요? 트럭이 한 대 서 있고 오 분 뒤에 회의가 있으니 간단히 해 주세요.
+LUCA: Mi scusi, signor Gallino, sono Tosetti di «Autopompe Rivoli» e sarò rapido. Giovedì ritiriamo il getto per il vostro cantiere, e il mio capo mi ha chiesto di verificare chi conferma gli ordini delle miscele supplementari. Voglio evitare che ci arrivi una richiesta che non abbiamo in carico, cioè una seconda fattura per lo stesso giro.
+> 실례합니다, 갈리노 씨, «리볼리 자동 펌프»의 토세티입니다. 간단히 말씀드릴게요. 목요일에 귀사 현장 타설 건을 받는데, 제 상사가 추가 배합 주문을 누가 확인하는지 확인하라고 했습니다. 우리가 맡지 않은 요청이 오는 걸 피하고 싶어서요. 같은 운행에 두 번째 청구서가 오는 경우 말이죠.
+GALLINO: Le miscele extra le conferma la direzione tecnica con un codice interno che comincia con «AS», additivi speciali, e poi la fattura passa all'amministrazione di Subalpina Appalti, non alla nostra. Non so altro, io registro solo l'ordine, e non ho mai visto un additivo speciale con i miei occhi. Posso dirle che il codice arriva sempre di martedì mattina, firmato «Vaccari» o da chi per lui.
+> 추가 배합은 기술 이사실이 «AS», 즉 특수 첨가제로 시작하는 내부 코드로 확인하고, 청구서는 우리가 아니라 수발피나 아팔티 경리로 넘어가요. 저는 더 모릅니다. 주문만 기록하지 첨가제를 눈으로 본 적은 없어요. 코드가 항상 화요일 아침에 온다는 건 말할 수 있어요. «바카리» 혹은 그 대리인이 서명해서요.
+LUCA: Perfetto, mi ha tolto un dubbio grosso e le ho rubato solo un minuto. Dunque martedì mattina, codice «AS», e fattura a Subalpina: se qualcuno chiama da parte nostra e dice altro, so che sbaglia. La ringrazio, e mi scusi ancora per il disturbo, l'orso salutava con garbo la signora Bertola.
+> 완벽합니다. 큰 의문을 풀어 주셨고 일 분밖에 뺏지 않았네요. 그러니까 화요일 아침, «AS» 코드, 청구서는 수발피나로. 우리 쪽에서 누군가 다른 말을 하면 틀린 거군요. 감사합니다, 방해해서 다시 한번 죄송합니다. 곰은 베르톨라 부인에게 정중히 인사한다고 전해 주세요.
+DARIO: Chiamata chiusa in quattro minuti e dieci. Ricapitolo per il registro: martedì mattina, codice «AS», conferma dalla direzione tecnica con firma di Vaccari o delegato, fattura a Subalpina. Luca, la tua uscita era elegante, e il tocco dell'orso è stato l'unico dettaglio che non avevo previsto, ma che ha funzionato come il pepe sul burro.
+> 통화 종료, 사 분 십 초. 기록을 위해 정리할게요. 화요일 아침, 코드 AS, 바카리 또는 대리인 서명으로 기술 이사실 확인, 청구서는 수발피나로. 루카, 퇴장이 우아했어요. 곰 한마디는 예상하지 못한 유일한 디테일인데 버터 위 후추처럼 잘 통했어요.
+VITTORIA: Dall'altra stanza, per il registro: la signora Bertola ha raccontato la storia della cugina, di una pasticceria e di un dolore alla spalla, e noi non useremo nessun di questi dettagli. Luca, hai fatto bene a ridarle la parola, perché sentirsi ascoltata le dà più piacere di qualsiasi risposta.
+> 옆방에서, 기록을 위해 말할게. 베르톨라 부인은 사촌, 제과점, 어깨 통증 이야기를 했고 우리는 그중 어떤 디테일도 쓰지 않을 거야. 루카, 말을 돌려준 건 잘했어. 자기 말을 들어 준다는 느낌이 어떤 대답보다 그녀를 기쁘게 하니까.
+LUCA: Confesso che ho provato un attimo di vergogna quando mi ha parlato della spalla, perché quella donna è stata gentile, e io le ho mentito sulla provenienza e sul cognome. Dimmi, Vittoria, come si convive con questo senso di colpa, se si lavora tutta la vita con la voce degli altri?
+> 고백하자면 어깨 이야기를 들었을 때 순간 부끄러웠어요. 그분은 친절했는데 나는 출신과 성에 대해 거짓말을 했으니까요. 말해 줘, 비토리아. 평생 남의 목소리로 일하면 이 죄책감과 어떻게 같이 살아?
+VITTORIA: Non si convive, si regola. Quel disagio è la bussola che ti dice quanto sei lontano dalla linea: se un giorno non lo senti più, mettiti in malattia per una settimana. E nel frattempo ricordati che la signora Bertola ha avuto la sua mattina, qualcuno che l'ha ascoltata e nessun danno.
+> 같이 사는 게 아니라 조절하는 거야. 그 불편함은 네가 선에서 얼마나 멀어졌는지 알려 주는 나침반이야. 어느 날 그걸 느끼지 못하게 되면 일주일 병가를 내. 그동안 베르톨라 부인은 자기 아침을 얻었다는 걸 기억해. 누군가가 들어 줬고 해는 없었어.
+DARIO: E io propongo di mandarle un mazzo di violette, in forma anonima ma onesta, con scritto «per la signora che risponde sempre con garbo». Non è un pretesto, è una gentilezza, e le due cose possono convivere sulla stessa scrivania, come il caffè e lo zucchero.
+> 그리고 제 제안은 제비꽃 한 다발을 익명이지만 정직하게 보내는 거예요. «늘 정중하게 전화를 받으시는 분께»라고 써서요. 구실이 아니라 친절이고 두 가지는 커피와 설탕처럼 같은 책상에 공존할 수 있어요.
+
+# SCENE 6 — IL VETO DI VITTORIA
+DARIO: Adesso la contabilità di Vaccari. Ho un'idea comoda, e vi prego di non guardarmi male: telefono alla signora Bosio e dico che sono della banca. Una banca, un sistema automatico che ha un problema, e nel giro di tre minuti lei mi detta l'IBAN della società e magari anche il nome di chi autorizza i bonifici.
+> 이제 바카리의 경리예요. 편한 아이디어가 있는데 제발 이상하게 보지 마세요. 보시오 부인에게 은행이라고 전화하는 거예요. 은행, 문제가 생긴 자동 시스템, 그러면 삼 분 안에 회사 IBAN을 불러 주고 이체를 승인하는 사람 이름까지 알려 줄지도 몰라요.
+VITTORIA: No, Dario, e lo dico senza alzare la voce perché è la lezione più importante di oggi. Quella telefonata passa la linea in tre punti: ti spacci per un istituto che non sei, chiedi un dato che nessun cliente dovrebbe dare per telefono, e ti rivolgi a una persona a cui poi sarà difficile fidarsi di una vera chiamata della banca. Non si fa, e non c'è nessun motivo che la renda accettabile.
+> 안 돼, 다리오. 그리고 오늘 가장 중요한 수업이라 소리 지르지 않고 말할게. 그 전화는 선을 세 군데에서 넘어. 네가 아닌 기관을 사칭하고, 고객이 전화로 절대 줘선 안 되는 정보를 요구하고, 나중에 진짜 은행 전화를 믿기 어렵게 만들 사람에게 접근하지. 해선 안 돼. 그걸 받아들일 수 있게 만드는 이유는 없어.
+DARIO: Capito, e mi vergogno un poco, perché la mia idea sembrava solo veloce. Avevo pensato che in fondo non facevo male a nessuno, ma è proprio questo che dicono tutti quelli che poi lo fanno. Ritiro la proposta, e la sostituisco con una domanda su un'etichetta, che ha il vantaggio di essere innocua.
+> 알겠어요. 조금 부끄럽네요. 제 아이디어는 그저 빠르게만 보였거든요. 결국 아무에게도 해가 안 된다고 생각했는데, 나중에 실제로 그 짓을 하는 사람들이 다 그렇게 말하죠. 제안은 철회하고 라벨에 관한 질문으로 대체할게요. 해롭지 않다는 장점이 있죠.
+VITTORIA: Ottimo, e per aiutarti ti faccio una domanda test che puoi usare ogni volta: «Se la persona lo scoprisse domani, mi darebbe ragione o si sentirebbe tradita?». Se un cliente vero potrebbe farti la stessa domanda, allora la tua è onesta; se invece la risposta ti costa vergogna, torna indietro e cambia ruolo.
+> 좋아. 도움이 되도록 매번 쓸 수 있는 시험 질문을 하나 줄게. «그 사람이 내일 이걸 알게 되면 내가 맞다고 해 줄까, 배신당했다고 느낄까?» 진짜 고객이 같은 질문을 할 수 있다면 네 질문은 정직한 거야. 대답이 부끄러움을 부른다면 돌아가서 역할을 바꿔.
+LUCA: Aggiungo una regola che mi ha insegnato il vecchio capo del Nucleo: la copertura più sicura è quella che puoi spiegare a tua madre. Se mia madre sentisse la registrazione e non capisse perché ho detto una cosa, il mio personaggio è sbagliato. E mia madre, vi assicuro, è un giudice molto più severo di un tribunale.
+> 문화재 수사단의 옛 상관이 가르쳐 준 규칙을 하나 보탤게요. 가장 안전한 위장은 어머니께 설명할 수 있는 위장이에요. 어머니가 녹음을 듣고 내가 왜 그 말을 했는지 이해하지 못하신다면 내 인물이 틀린 거죠. 장담하는데, 어머니는 법정보다 훨씬 엄한 재판관이에요.
+MARIA: Allora io posso fare la telefonata alla contabilità come impiegata di una ditta di trasporti, che ha una fattura da inviare e non trova il reparto giusto. Non voglio sapere nessun numero di conto, solo quale ufficio riceve i documenti di spedizione per gli ordini «AS». È una domanda da impiegata stanca, e quindi mi viene bene.
+> 그럼 제가 운송 회사 직원으로 경리에 전화할 수 있어요. 보낼 청구서가 있는데 맞는 부서를 못 찾는 사람으로요. 계좌번호는 필요 없고 «AS» 주문의 운송 서류를 어느 부서가 받는지만 알면 돼요. 지친 직원의 질문이라 저에게 잘 맞아요.
+VITTORIA: Ecco, vedi? Hai appena trasformato un'idea cattiva di Dario in una buona: stesso obiettivo, cioè arrivare all'ufficio che tocca le carte, ma niente nome di banca e niente dati personali. Questa è la differenza tra un lavoro da professionisti e un'ansia vestita da astuzia.
+> 봐, 이거야. 방금 다리오의 나쁜 아이디어를 좋은 아이디어로 바꿨어. 목표는 같아. 서류를 만지는 부서에 닿는 것. 하지만 은행 이름도 개인 정보도 없어. 이게 전문가의 일과 꾀로 포장한 불안의 차이야.
+DARIO: Prendo nota: da oggi il mio titolo è «Dario, cuoco, stoviglie sporche e idee veloci». Ma mi consolo: la nostra signora Corsini ha appena inventato la salsa di controllo, quella che si assaggia prima di servire. Chiamata autorizzata?
+> 메모할게요. 오늘부터 제 직함은 «다리오, 요리사, 더러운 그릇과 성급한 아이디어»예요. 하지만 위안이 되는 게, 코르시니 국장님이 방금 내놓기 전에 맛보는 검수 소스를 발명하셨네요. 전화는 허가인가요?
+VITTORIA: Autorizzata, con una condizione: se la signora Bosio comincia a parlare di numeri o di persone, ti fermi e ci pensiamo. Maria, sei pronta? Alla prima esitazione di Luca, o di Dario, o mia, chiudi con una frase educata e non ti giustifichi. Chi si giustifica troppo, al telefono, sembra aver paura.
+> 허가해. 조건이 있어. 보시오 부인이 숫자나 사람 이야기를 시작하면 멈추고 같이 생각하자. 마리아, 준비됐어? 루카나 다리오나 내가 조금이라도 주저하면 정중한 말로 끊고 변명하지 마. 전화에서 너무 변명하는 사람은 겁먹은 걸로 보이거든.
+
+# SCENE 7 — DOREEN DA MALTA CHIAMA LA CONTABILITÀ
+MARIA: Buongiorno, sono Doreen di una ditta di logistica con sede a Malta. Mi scusi molto, certo, ho un problema di cui mi vergogno: devo mandare una fattura di trasporto per una consegna di cemento, e nel sistema trovo tre indirizzi, tre uffici e nessuno risponde. Certo, certo, può aiutarmi lei?
+> 안녕하세요, 몰타에 본사를 둔 물류 회사의 도린입니다. 정말 죄송해요, 부끄러운 문제가 있어서요. 시멘트 납품 운송 청구서를 보내야 하는데 시스템에 주소 셋, 부서 셋이 있고 아무도 답하지 않아요. 물론이죠, 물론이죠, 도와주실 수 있을까요?
+BOSIO: Dice «certo» tante volte, signora, ma capisco, i nostri uffici hanno cambiato sede a settembre e il sito web non l'hanno aggiornato. Di che cantiere si tratta? E che tipo di ordine è, di quelli normali o di quelli che hanno il codice con le lettere?
+> «물론이죠»를 참 많이 말씀하시네요, 부인. 이해는 해요. 저희 사무실이 9월에 이사했는데 웹사이트를 안 고쳤어요. 어느 현장 건이에요? 그리고 무슨 주문이죠, 보통 주문이에요, 아니면 글자 코드가 붙은 거요?
+DARIO: Piano, Maria, ti ha offerto un'apertura enorme, ma non la prendere tutta insieme. Tieni la voce lenta, rispondi «credo di quelli con il codice» e poi aggiungi una cosa banale, per esempio che la bolla ha un bollino. Lei riempirà il silenzio con l'informazione che ci serve.
+> 천천히, 마리아. 아주 큰 틈을 줬지만 한꺼번에 잡지 마세요. 목소리를 느리게 하고 «코드가 붙은 것 같아요»라고 답한 다음 평범한 걸 하나 덧붙이세요. 예를 들어 운송장에 스티커가 있다고요. 그러면 상대가 침묵을 우리가 필요한 정보로 채울 거예요.
+MARIA: Credo che sia di quelli con il codice, certo, quelli con le lettere davanti: sulla bolla c'è un bollino giallo e la scritta «AS». Mi dice un po' confusa il mio capo di mandare tutto all'ufficio giusto, ma io non so quale sia, e non voglio sbagliare. Lei, per cortesia, quale ufficio riceve queste bolle?
+> 코드가 붙은 것 같아요, 물론이죠, 앞에 글자가 있는 거요. 운송장에 노란 스티커가 있고 «AS»라고 쓰여 있어요. 상사가 맞는 부서로 전부 보내라고 하셨는데 저는 어디인지 모르겠고, 틀리고 싶지 않아요. 죄송하지만 이런 운송장은 어느 부서가 받나요?
+BOSIO: Quelle le prende direttamente la dottoressa Rinaldi, che fa i controlli di cantiere, e non passano dal protocollo come le altre. Ma se vuole il mio consiglio, le mandi anche per conoscenza all'indirizzo generale della contabilità, perché capita che la dottoressa sia in ferie e le bolle rimangano in una cartella che nessuno apre.
+> 그건 현장 점검을 하는 리날디 박사가 직접 받아요. 다른 것들처럼 문서 접수를 거치지 않아요. 제 조언을 구하신다면 경리 대표 주소에도 참조로 보내세요. 박사가 휴가인 때가 있고 그러면 운송장이 아무도 열지 않는 폴더에 남거든요.
+MARIA: Grazie mille, davvero, è molto gentile. Una cosa per mia curiosità, poi non la disturbo più: per un ordine normale la bolla va allo stesso ufficio? Perché ho due cartelle, una con il bollino e una senza, e non vorrei confondermi con i colori, che io sui colori sono un disastro.
+> 정말 감사합니다, 아주 친절하세요. 제 호기심으로 하나만 더 여쭙고 더는 방해하지 않을게요. 일반 주문의 운송장도 같은 부서로 가나요? 스티커가 있는 폴더와 없는 폴더가 두 개인데 색깔이 헷갈리면 안 되어서요. 저는 색깔에 약하거든요.
+BOSIO: No, i normali vanno al protocollo, mentre quelli «AS» la dottoressa Rinaldi li controlla personalmente, e i pagamenti li fa sempre il signor Vaccari di suo pugno. Ma questo, per carità, lo dico solo perché lei è una persona educata, e le chiedo di non ripeterlo a nessuno.
+> 아니요, 일반 주문은 문서 접수로 가고 «AS»는 리날디 박사가 직접 점검해요. 그리고 결제는 항상 바카리 씨가 직접 해요. 하지만 이건 부인이 예의 바르시니까 말씀드리는 거고 아무에게도 반복하지 말아 주세요.
+DARIO: Qui stai arrivando su un terreno scivoloso: il «di suo pugno» è un'informazione che lei non avrebbe dovuto dire. Non insistere, non chiedere altro sui pagamenti, e usa una delle uscite. Meglio chiudere sul gusto buono che sul retrogusto.
+> 여기서부터 미끄러운 땅이에요. «직접»이라는 건 상대가 말하지 말았어야 할 정보예요. 더 파고들지 말고 결제에 관해 더 묻지 말고 퇴장 문구 중 하나를 쓰세요. 뒷맛보다 좋은 맛으로 끝내는 게 낫죠.
+MARIA: Non lo ripeto a nessuno, certo, e la ringrazio di cuore: ho tutto ciò che mi serve per mandare le bolle nel posto giusto. Mi scusi, mi squilla l'altra linea, la saluto con tanta gratitudine, e le auguro una bellissima giornata e un autunno senza influenza.
+> 아무에게도 반복하지 않아요, 물론이죠, 진심으로 감사합니다. 운송장을 맞는 곳에 보낼 정보를 다 얻었어요. 죄송해요, 다른 전화가 울려서요. 깊은 감사의 마음으로 인사드리고, 아름다운 하루와 독감 없는 가을을 기원합니다.
+VITTORIA: Brava, Maria, hai chiuso con la frase giusta al momento giusto, e questo vale più di dieci domande buone. Una cosa però la segno nel registro: la signora Bosio ha detto qualcosa che pensava di aver detto in confidenza. Lo annoto come fatto di procedura, ma non lo useremo contro di lei, e non la chiameremo più con la stessa voce.
+> 잘했어, 마리아. 적절한 순간에 적절한 말로 끊었고 그건 좋은 질문 열 개보다 값져. 하지만 하나는 기록부에 적을 거야. 보시오 부인은 비밀로 말한다고 생각한 걸 말했어. 절차에 관한 사실로 기록하되 그녀에게 불리하게 쓰지 않을 거고, 같은 목소리로 다시 전화하지도 않을 거야.
+MARIA: Mi sono accorta che mi tremavano le mani solo dopo aver riattaccato, e adesso ho la sensazione di avere corso la maratona del tè. Ma sa una cosa? Mi è piaciuto, e questo mi spaventa un po', perché fare finta è meno brutto di quanto pensassi.
+> 끊고 나서야 손이 떨렸다는 걸 알았고 지금은 차 마라톤을 뛴 것 같아요. 그런데 그거 아세요? 재미있었어요. 그게 조금 무서워요. 연기하는 게 생각보다 나쁘지 않았거든요.
+LUCA: Quella paura è un buon segno, Maria. Quelli che mi hanno preoccupato in vent'anni non erano gli spaventati, ma quelli a cui piaceva troppo. Finché ti viene il dubbio, sei dalla parte giusta della linea, e questo vale anche per me.
+> 그 두려움은 좋은 신호예요, 마리아. 이십 년 동안 나를 걱정하게 한 사람들은 겁먹은 사람이 아니라 너무 좋아한 사람들이었어요. 의심이 드는 한 당신은 선의 올바른 쪽에 있고, 그건 나도 마찬가지예요.
+LUCA: Dalla mia stanza ti sento benissimo, Maria, e ti dico una cosa: la tua voce ha un ritmo che io non riesco a imitare. Dici «certo» e la gente si rilassa, dici «mi scusi» e la gente si sente importante, e questo, in un ufficio contabilità, vale più di un mandato.
+> 내 방에서도 아주 잘 들려요, 마리아. 말해 줄게요. 당신 목소리에는 내가 흉내 낼 수 없는 리듬이 있어요. «물론이죠»라고 하면 사람들이 긴장을 풀고 «죄송해요»라고 하면 중요한 사람이 된 느낌을 받아요. 경리 사무실에서는 그게 영장보다 값져요.
+MARIA: Allora la prossima volta mi dai un caffè migliore, perché da quando sono arrivata a Torino bevo una cosa nera che non ha il coraggio di chiamarsi espresso. E ti confesso che dopo la chiamata ho voluto richiamare la signora Bosio per dirle che non doveva preoccuparsi, ma poi ho capito che sarebbe stato peggio.
+> 그럼 다음엔 더 좋은 커피를 줘요. 토리노에 온 뒤로 에스프레소라고 부를 용기도 없는 검은 것을 마시고 있어요. 그리고 통화 뒤에 보시오 부인에게 걱정하지 말라고 다시 전화하고 싶었는데 그러면 더 나쁘겠다는 걸 깨달았어요.
+DARIO: Bravissima a capirlo, perché richiamare per rassicurare è l'errore del principiante: la persona non sapeva di essere stata ascoltata, e tu la renderesti cosciente. Si chiude e basta, e il silenzio è la forma più gentile di rispetto per chi ha risposto.
+> 그걸 이해한 게 대단해요. 안심시키려고 다시 전화하는 건 초보의 실수예요. 그 사람은 자신이 이용당했다는 걸 몰랐는데 당신이 그걸 알게 만들 테니까요. 그냥 끝내야 하고, 침묵은 대답해 준 사람에게 보이는 가장 다정한 존중이에요.
+VITTORIA: Segnati questo, perché è il cuore del mestiere: la discrezione non è fingere che non sia successo niente, è lasciare che una persona continui la sua giornata senza peso. Se riusciamo a farlo, il nostro lavoro ha un senso; se non ci riusciamo, siamo solo rumore.
+> 이걸 적어 둬. 일의 핵심이야. 신중함은 아무 일도 없었던 척하는 게 아니라 한 사람이 짐 없이 하루를 이어가게 두는 거야. 우리가 그럴 수 있다면 일에 의미가 있고 아니라면 우리는 소음일 뿐이야.
+
+# SCENE 8 — [일상] LA MENSA DELLA CAVA
+FAUSTO: Allora lei è quello della telefonata di ieri, il signor Tosetti, che cercava sabbia fine per i prefabbricati. Venga, venga, che alle dodici e mezza qui si mangia, e chi parla con la bocca vuota in questo posto non è creduto. Oggi abbiamo risotto con le rane e salamini, e mi dispiace se le sembra pesante, ma i camionisti vogliono sostanza.
+> 그럼 어제 전화하신 토세티 씨군요. 프리캐스트용 고운 모래를 찾으시던. 오세요, 오세요. 열두 시 반에는 여기서 밥을 먹고, 입을 비우고 말하는 사람은 여기서 안 믿어요. 오늘은 개구리 리조또와 살라미니예요. 무겁게 느끼시면 죄송하지만 트럭 기사들은 든든한 걸 원해서요.
+LUCA: Le rane no, grazie, ma accetto volentieri i salamini e un po' di pane, perché la sabbia mi mette sempre appetito. Ieri al telefono mi ha detto che la cava vende anche quarzo molto puro, e io da un mese cerco un fornitore che non mi dia sacchi bagnati, perché con l'umidità i miei getti si rovinano.
+> 개구리는 사양하고 살라미니와 빵은 기꺼이 받을게요. 모래는 항상 식욕을 돋우거든요. 어제 전화로 이 채취장에서 아주 순수한 석영도 판다고 하셨죠. 저는 한 달째 젖은 포대를 안 주는 공급업체를 찾고 있어요. 습기 때문에 제 타설이 망가지거든요.
+FAUSTO: I big-bag di quarzo li chiudiamo nel capannone, e non ne vendo molti a gente come lei, perché la maggior parte va a un cliente fisso: tre pallet al mese, caricati sempre insieme ai camion del cemento della Sabauda, quando c'è il giro del terzo giovedì. Non so a cosa gli serva, forse a vetro o a ceramica, ma il peso è giusto.
+> 석영 빅백은 창고에서 포장하는데 선생님 같은 분께는 많이 안 팔아요. 대부분은 고정 고객에게 가거든요. 매달 팔레트 세 개, 항상 셋째 목요일 순환 때 사바우다 시멘트 트럭과 같이 실어요. 어디 쓰는지는 몰라요. 유리나 세라믹일 수도 있죠. 무게는 정확해요.
+DARIO: Luca, nell'auricolare ho un brivido: «terzo giovedì», «tre pallet», «quarzo puro» è la ricetta dei wafer. Il silicio nasce dalla sabbia di quarzo, e se un cliente fisso lo carica con i camion di cemento, il cemento è la copertura. Ma non fargli vedere che hai capito, chiedi solo come si organizza il carico.
+> 루카, 이어폰에서 소름이 돋았어요. «셋째 목요일», «팔레트 세 개», «순수 석영»은 웨이퍼의 레시피예요. 규소는 석영 모래에서 나오고, 고정 고객이 시멘트 트럭과 함께 싣는다면 시멘트는 위장이에요. 하지만 이해했다는 티는 내지 마시고 적재가 어떻게 조직되는지만 물으세요.
+LUCA: Terzo giovedì, interessante: io, per quanto mi riguarda, ho bisogno di un carico regolare e preciso, e sarebbe comodo poter partire con un camion già programmato. Dunque il vostro cliente fisso gestisce il trasporto per conto suo, oppure c'è uno spedizioniere che fa da punto di raccolta?
+> 셋째 목요일, 흥미롭네요. 저로서는 정기적이고 정확한 적재가 필요해서 이미 짜인 트럭으로 출발할 수 있으면 편할 거예요. 그럼 고정 고객이 운송을 직접 관리하나요, 아니면 집하 지점 역할을 하는 운송업체가 있나요?
+FAUSTO: C'è una ditta della Val di Susa, la Valsusa Spedizioni, che ritira tutto e poi smista: cemento, big-bag e, mi hanno detto una volta, anche casse di legno con roba delicata. Io non le vedo mai, perché le caricano nel loro deposito dopo che il mio camion è passato. Ma se vuole provare con loro, chieda di Ornella, che è quella che sa tutto.
+> 수사 계곡의 «발수사 운송»이라는 회사가 전부 가져가서 분류해요. 시멘트, 빅백, 그리고 한번 들은 바로는 섬세한 물건이 든 나무 상자도요. 저는 그걸 본 적 없어요. 제 트럭이 지나간 뒤 그쪽 창고에서 싣거든요. 그쪽에 시도해 보시려면 오르넬라를 찾으세요. 모든 걸 아는 사람이에요.
+LUCA: Ornella della Valsusa, la annoto, e la ringrazio per il consiglio più che per i salamini. Mi permetta però una domanda sul pranzo: com'è che qui si mangia così bene? Nelle cave dove sono stato di solito la mensa è un forno a microonde e un tavolo di plastica.
+> 수사 계곡의 오르넬라, 적어 둘게요. 살라미니보다 조언에 더 감사드립니다. 그런데 식사에 대해 하나 물어봐도 될까요? 여기는 왜 이렇게 잘 먹죠? 제가 가 본 채취장의 구내식당은 보통 전자레인지와 플라스틱 탁자였거든요.
+FAUSTO: Perché la cuoca è mia suocera, e lei ha deciso che chi lavora la terra deve mangiare come chi la coltiva. Se mi fa il piacere di prenderne un secondo, c'è anche il bollito con la bagnetto verde, e ho il sospetto che lei sia uno che apprezza. Mi sbaglio?
+> 요리사가 제 장모님이라서요. 땅을 일구는 사람은 땅을 가꾸는 사람처럼 먹어야 한다고 결정하셨죠. 괜찮으시다면 두 번째 요리도 드세요. 삶은 고기에 녹색 소스도 있는데 선생님은 좋아하실 분 같아요. 제가 틀렸나요?
+LUCA: Non si sbaglia: prendo il bollito, e prendo anche un bicchiere d'acqua, perché oggi si guida. Le dico una cosa da cliente: un fornitore che dà da mangiare prima di vendere mi ha già convinto. Mi lascia il suo biglietto con il numero della cava e l'orario del carico, così posso decidere con calma?
+> 안 틀렸어요. 삶은 고기를 먹겠습니다. 오늘은 운전해야 하니 물 한 잔도요. 고객으로서 한마디 하면 팔기 전에 먹이는 공급업체는 이미 저를 설득한 겁니다. 천천히 결정할 수 있게 채취장 번호와 적재 시간이 적힌 명함을 주시겠어요?
+FAUSTO: Eccolo, e se torna giovedì prossimo le faccio assaggiare la torta di nocciole che fa mia suocera, la fanno solo per chi ordina più di un camion. La saluto con la mano sporca di sabbia, ma il cuore, glielo giuro, è lavato.
+> 여기 있습니다. 다음 주 목요일에 다시 오시면 장모님이 만드는 헤이즐넛 케이크를 맛보게 해 드릴게요. 트럭 한 대 넘게 주문하는 사람에게만 내거든요. 모래 묻은 손으로 인사드리지만 마음만은 맹세코 깨끗합니다.
+DARIO: Annoto per il registro: quarzo, tre pallet al mese, terzo giovedì, caricati con i camion Sabauda, ritiro da Valsusa Spedizioni, contatto Ornella. La mensa vince su tutti gli interrogatori del mondo, perché nessuno mente a stomaco pieno. O almeno non sul bollito.
+> 기록을 위해 적어 둘게요. 석영, 매달 팔레트 세 개, 셋째 목요일, 사바우다 트럭과 함께 적재, 발수사 운송 회수, 연락처는 오르넬라. 구내식당은 세상의 모든 신문을 이겨요. 배부른 사람은 거짓말을 안 하니까요. 적어도 삶은 고기 앞에서는요.
+FAUSTO: Mi scusi se glielo dico, ma lei ha una faccia da ingegnere più che da venditore di pompe: guarda la sabbia come la guarderebbe uno che ci deve costruire un castello. Se è un'impressione sbagliata mi dica pure, perché io la smentisco volentieri con un altro mestolo di risotto.
+> 이런 말씀 죄송하지만 펌프 판매원보다 엔지니어 얼굴이세요. 모래를 성이라도 지을 사람처럼 바라보세요. 제 착각이면 말씀하세요. 리조또 한 국자 더 드리며 기꺼이 철회하겠습니다.
+LUCA: Fa questo effetto la sabbia, e le dico la verità: da ragazzo costruivo castelli sul litorale di Ostia, e mio padre mi diceva sempre che il difetto di un castello sta nella prima onda. Mi dia pure il mestolo, ma uno piccolo, perché il bollito è già un'impresa.
+> 모래가 그런 효과를 내죠. 사실을 말씀드리면 어릴 때 오스티아 해변에서 성을 쌓았고 아버지는 성의 결함은 첫 파도에 있다고 늘 말씀하셨어요. 국자는 주세요, 작은 걸로요. 삶은 고기만으로도 벌써 큰일이라서요.
+FAUSTO: Suo padre è un saggio. Anch'io ne ho uno, e mi dice che chi lavora la cava capisce due cose: che la terra non è mai uguale e che i clienti, invece, sono uguali dappertutto. Per questo qui nessuno ci frega: se uno ordina troppo, ci insospettiamo, e se uno ordina troppo poco, ci offendiamo.
+> 아버님은 현명하시네요. 저도 아버지가 있는데 채취장에서 일하면 두 가지를 안다고 하세요. 땅은 절대 같지 않고, 고객은 반대로 어디서나 같다는 거요. 그래서 여기서는 아무도 우리를 속이지 못해요. 너무 많이 주문하면 의심하고 너무 적게 주문하면 기분이 상하니까요.
+DARIO: Luca, per il verbale: la frase «se uno ordina troppo, ci insospettiamo» è un'informazione sull'abitudine dell'impresa e non su una persona. Se vuoi, restringi il giro: chiedigli, come per caso, se il cliente fisso del quarzo ha mai ordinato in più, senza fare nomi.
+> 루카, 조서를 위해 말해요. «너무 많이 주문하면 의심한다»는 말은 사람이 아니라 업체 관행에 관한 정보예요. 원하면 범위를 좁히세요. 이름은 말하지 않고 우연인 듯 고정 고객이 석영을 더 주문한 적이 있는지 물어보세요.
+
+# SCENE 9 — ORNELLA E LE CASSE GIALLE
+MARIA: Buongiorno, sono Doreen della ditta di logistica maltese, e le chiedo scusa in anticipo perché la mia domanda è molto semplice e molto stupida. Mi hanno detto di chiamare Ornella, perché nessuno sa come funzionano i carichi misti tra Torino e Genova meglio di lei. Certo, è lei, vero?
+> 안녕하세요, 몰타 물류 회사의 도린입니다. 질문이 아주 단순하고 아주 바보 같아서 미리 사과드려요. 토리노와 제노바 사이의 혼재 화물이 어떻게 돌아가는지 오르넬라 씨보다 잘 아는 사람이 없다고 해서 전화하라고 들었어요. 물론이죠, 본인이시죠?
+ORNELLA: Sono io, signorina, e le dico che non sono la migliore, sono l'unica che non è andata in ferie. Dica, che cosa le serve? Ho una collega che sta sempre al telefono con la fidanzata, e un camion che mi aspetta in cortile con l'autista che mangia le focacce.
+> 저예요, 아가씨. 제가 최고는 아니고 휴가를 안 간 유일한 사람이에요. 말씀하세요, 뭐가 필요하세요? 동료는 늘 여자친구랑 통화 중이고 안뜰에선 기사가 포카치아를 먹으며 트럭과 함께 저를 기다리고 있어요.
+DARIO: Brava la chiamata e brava la voce, ma ricordati i tre pezzi: ruolo, ragione banale, domanda piccola. Tu devi sapere solo quando parte il container da Genova per Tunisi, e per chiedere devi farlo sembrare un problema tuo, di orari, di nave, di coincidenze.
+> 전화도 목소리도 좋아요. 하지만 세 조각을 기억하세요. 역할, 평범한 이유, 작은 질문. 당신이 알아야 할 건 제노바에서 튀니스로 가는 컨테이너가 언제 출발하는지뿐이에요. 물으려면 일정, 선박, 연결 같은 당신 자신의 문제처럼 보이게 하세요.
+MARIA: Allora, mi hanno detto che voi caricate sulla nave per Tunisi con scadenza il giovedì, e il mio ufficio sta organizzando un trasporto parallelo che deve partire il giorno dopo il vostro. Non voglio incrociare le nostre casse con le vostre, e per questo le chiedo: il vostro carico di giovedì prossimo, parte da Genova a che ora?
+> 그러니까 귀사가 목요일 마감으로 튀니스행 배에 싣는다고 들었고, 저희 사무실은 귀사 다음 날 출발해야 하는 병행 운송을 짜고 있어요. 우리 상자와 귀사 상자가 겹치지 않았으면 해서 여쭙는데, 다음 주 목요일 귀사 화물은 제노바에서 몇 시에 출발하나요?
+ORNELLA: Giovedì prossimo, certo: il camion parte da qui alle quattro del pomeriggio, arriva a Genova Voltri alle sette, e la nave per Radès salpa alle ventitré. Quindi la sua spedizione deve essere lì prima di mezzogiorno di venerdì, se vuole la nave del sabato. Ma lei che tipo di merce ha, che le dico se c'è posto?
+> 다음 주 목요일, 물론이죠. 트럭은 여기서 오후 네 시에 출발해서 제노바 볼트리에 일곱 시에 도착하고 라데스행 배는 밤 열한 시에 출항해요. 그러니 토요일 배를 원하시면 화물은 금요일 정오 전에 거기 있어야 해요. 그런데 어떤 화물이에요? 자리가 있는지 말씀드릴게요.
+MARIA: Sono pallet di ceramica, credo, e anche qualche cassa di legno con l'etichetta, ma non so dire altro, perché io sono quella che compila i moduli, non quella che apre le scatole. A proposito di casse: mi hanno detto che voi ne portate di grandi, di legno, con un'etichetta gialla. Sono quelle che occupano due posti?
+> 세라믹 팔레트일 거예요. 그리고 라벨이 붙은 나무 상자도 몇 개 있고요. 그 이상은 몰라요. 저는 서류를 쓰는 사람이지 상자를 여는 사람이 아니거든요. 상자 얘기가 나왔으니 말인데, 귀사는 노란 라벨이 붙은 큰 나무 상자를 싣는다고 들었어요. 그게 자리를 두 개 차지하는 것들인가요?
+ORNELLA: Le casse gialle, sì, sono sempre quelle: «CS-14», quattro al mese, da un metro e venti, e non si possono impilare perché dentro c'è roba delicata. Le portiamo noi con un furgone climatizzato, e non le tocca nessuno, il cliente vuole la firma di consegna sul retro del bancale. Non è un cliente complicato, anzi, paga sempre in anticipo.
+> 노란 상자, 네, 늘 같은 거예요. «CS-14», 한 달에 네 개, 1미터 20센티미터짜리고 안에 섬세한 물건이 있어서 쌓을 수 없어요. 저희가 에어컨 달린 밴으로 싣고 아무도 안 만져요. 고객은 팔레트 뒤에 인수 서명을 원하고요. 까다로운 고객은 아니에요. 오히려 항상 선불로 내요.
+LUCA: Dario, abbiamo l'etichetta e la sigla: «CS» come Cartago Silicon, e «CS-14» come codice di cassa. Non ti emozionare, ma segnalo per il registro; Maria, ora devi solo chiudere con calma, magari con una frase che non lasci un buco.
+> 다리오, 라벨과 약호가 나왔어. «CS»는 카르타고 실리콘이고 «CS-14»는 상자 코드야. 흥분하지 말고 기록부에만 적어 둬. 마리아, 이제 차분히 끝내기만 하면 돼요. 빈틈을 남기지 않는 문장으로요.
+MARIA: Ma che meraviglia, grazie, signora Ornella, mi ha risparmiato una settimana di telefonate. Un'ultima cosa, e poi la lascio al suo camion: chi ritira le casse gialle in magazzino, il vostro cliente stesso o un incaricato? Perché devo decidere se preparare un'etichetta di ritiro separata, ed è un dettaglio che l'ufficio mi fa sempre dimenticare.
+> 정말 훌륭해요, 감사합니다, 오르넬라 씨. 일주일 치 전화를 아껴 주셨어요. 마지막 하나만 여쭙고 트럭에 돌려보내 드릴게요. 노란 상자는 창고에서 누가 가져가나요, 고객 본인인가요 대리인인가요? 별도의 수령 라벨을 준비해야 하는지 결정해야 해서요. 사무실에서 늘 잊게 만드는 세부 사항이거든요.
+ORNELLA: Ma certo, e poi ride il cielo, perché a ritirarle viene sempre la signora dell'agenzia di moda, quella elegante con il cappotto color cammello: ha un ordine fisso ogni mese, sempre le stesse quattro casse, e firma «Lumière» sul modulo con una grafia che sembra un ricamo. Io le dico «buongiorno, signora», e lei mi risponde con un sorriso e due caffè in un bicchierino.
+> 물론이죠, 하늘이 웃겠어요. 가져가는 건 항상 패션 에이전시 부인이거든요. 낙타색 코트를 입은 우아한 분이요. 매달 고정 주문이고 늘 같은 상자 네 개이고, 서류에 «뤼미에르»라고 자수 같은 글씨로 서명해요. 제가 «안녕하세요, 부인» 하면 미소와 작은 컵에 담은 커피 두 잔으로 답하죠.
+MARIA: Un'agenzia di moda, che bello, e che combinazione: così tanta eleganza vicino al cemento. Grazie ancora, signora Ornella, mi ha dato tutto quello che mi serve, e le prometto che la prossima volta chiamo con una domanda un po' più intelligente. Mi squilla l'altra linea, le auguro una buonissima giornata.
+> 패션 에이전시라니 근사하네요. 시멘트 옆에 그런 우아함이라니 우연도 참. 다시 한번 감사합니다, 오르넬라 씨. 필요한 걸 다 주셨어요. 다음에는 조금 더 똑똑한 질문으로 전화드린다고 약속할게요. 다른 전화가 울려서 이만, 좋은 하루 되세요.
+DARIO: Non respiro, e il registro dice «sedici e ventidue»: durata sei minuti e quaranta. Bravissima, Maria, e adesso mi alzo e vi dico quello che tutti stiamo pensando in silenzio: la signora dell'agenzia di moda ritira ogni mese le stesse quattro casse di chip insieme ai sacchi di cemento. Il cerchio ha il suo punto d'incrocio, e si chiama Lumière.
+> 숨을 못 쉬겠어요. 기록부에 «16시 22분», 통화 시간 육 분 사십 초예요. 정말 잘했어요, 마리아. 그리고 일어서서 우리 모두가 속으로 생각하는 걸 말할게요. 패션 에이전시 부인이 매달 시멘트 포대와 함께 칩 상자 네 개를 가져가요. 원이 만나는 교차점이 생겼고 그 이름은 뤼미에르예요.
+LUCA: Non corriamo, perché è un indizio e non una prova: una signora con un cappotto non è un reato, e noi siamo qui per documentare, non per accusare. Però adesso so chi invitare a un caffè senza fingere di essere nessuno.
+> 서두르지 맙시다. 이건 증거가 아니라 단서예요. 코트를 입은 부인은 범죄가 아니고 우리는 기소가 아니라 기록하러 왔어요. 하지만 이제 아무도 아닌 척하지 않고 커피에 초대할 사람이 누군지 알겠어요.
+ORNELLA: Lei ha una voce simpatica, signorina Doreen, e io la voglio premiare: se nei prossimi mesi le serve di mandare qualcosa a Tunisi, le tengo un posto sulla nave, anche in alta stagione. Io qui faccio di tutto, dalla bolla al tè, e quando ci sono clienti gentili mi sento una principessa del cartone.
+> 목소리가 호감 가네요, 도린 아가씨. 상을 드리고 싶어요. 앞으로 튀니스로 뭔가 보내셔야 하면 성수기에도 배에 자리를 하나 잡아 둘게요. 여기서는 운송장부터 차까지 다 해요. 친절한 고객이 있으면 골판지 공주가 된 기분이에요.
+MARIA: Che gentile, e la ringrazio con tutto il cuore: non succede spesso che una persona sconosciuta mi tratti con tanto garbo. La prego, non si preoccupi di tenermi un posto, perché se la mia capa cambia idea io divento la responsabile del disordine. Mi basta sapere che il vostro camion parte giovedì.
+> 정말 친절하세요, 진심으로 감사합니다. 모르는 사람이 저를 그렇게 정중하게 대하는 일은 흔치 않아요. 자리를 잡아 두는 건 걱정 마세요. 상사가 마음을 바꾸면 제가 혼란의 책임자가 되니까요. 귀사 트럭이 목요일에 출발한다는 것만 알면 충분해요.
+DARIO: Attenta: la tua frase di prima, quella sui colori, era perfetta, ma adesso hai fatto una cosa che i veri professionisti evitano: hai parlato di «capa» e di «disordine» davanti a una sconosciuta. Meno storia personale, più sobrietà, e poi usa una delle tue uscite.
+> 조심하세요. 아까 색깔에 관한 문장은 완벽했는데 지금은 진짜 전문가가 피하는 일을 했어요. 낯선 사람 앞에서 «상사», «혼란» 이야기를 했죠. 개인 이야기는 줄이고 간결하게, 그리고 퇴장 문구 중 하나를 쓰세요.
+MARIA: Hai ragione, e ti ringrazio per lo schiaffetto gentile. Mi riprendo subito: è vero che quando una persona mi sorride io comincio a raccontare la mia vita, e Luca mi ha avvisato che questo è il difetto che ho in comune con la signora Bertola. Meno male che nella linea c'è Dario.
+> 맞아요, 다정한 한 대 감사해요. 바로 정신 차릴게요. 누가 웃어 주면 제 삶을 이야기하기 시작하는 건 사실이고, 루카가 이게 베르톨라 부인과 제가 공유하는 결점이라고 알려 줬어요. 선 위에 다리오가 있어서 다행이에요.
+
+# SCENE 10 — IL REGISTRO E LE LACRIME DEL CAFFÈ
+VITTORIA: Rileggiamo insieme il registro, perché un pretesto che non si può rileggere è una cosa che hai fatto senza metodo. Quattro chiamate, quattro ruoli, nessuna autorità pubblica evocata, nessun dato personale chiesto: ho un solo appunto, Luca, per la chiamata a Bertola, dove il nome sbagliato era una trappola per te stesso.
+> 기록부를 같이 다시 읽자. 다시 읽을 수 없는 구실은 방법 없이 한 일이야. 전화 네 통, 역할 넷, 공적 권한 언급 없음, 개인 정보 요구 없음. 루카, 지적할 건 하나야. 베르톨라와의 통화에서 틀린 이름은 너 자신을 향한 함정이었어.
+LUCA: Lo accetto, ma in mia difesa dico che ha funzionato proprio perché era un po' stupido: nessuno diffida di un uomo che sbaglia un nome. La prossima volta lo tengo, ma con un'uscita pronta, perché la signora voleva la mia storia di vita e io stavo per raccontarle anche la mia infanzia.
+> 받아들이겠어요. 다만 변명하자면 조금 어리석었기 때문에 통했어요. 이름을 틀리는 사람을 아무도 경계하지 않으니까요. 다음엔 퇴장을 준비해 두고 유지할게요. 부인이 내 인생 이야기를 원했고 저는 유년기까지 말할 뻔했거든요.
+DARIO: Il bilancio tecnico: da Gallino sappiamo che le miscele «AS» vengono confermate di martedì e fatturate a Subalpina; da Bosio che le bolle passano alla dottoressa Rinaldi e che Vaccari paga di suo pugno; da Fausto che tre pallet di quarzo al mese partono con i camion Sabauda; da Ornella che Valsusa carica quattro casse CS-14 e che il giovedì prossimo, alle sedici, parte il camion per Genova.
+> 기술적 결산이에요. 갈리노에게서 «AS» 배합이 화요일에 확인되고 수발피나에 청구된다는 걸 알았어요. 보시오에게서 운송장이 리날디 박사에게 가고 바카리가 직접 결제한다는 걸. 파우스토에게서 매달 석영 팔레트 세 개가 사바우다 트럭과 함께 나간다는 걸. 오르넬라에게서 발수사가 CS-14 상자 네 개를 싣고 다음 주 목요일 열여섯 시에 트럭이 제노바로 출발한다는 걸요.
+VITTORIA: E c'è una cosa che non va dimenticata: la signora Bosio ha lasciato sfuggire un'informazione che non avrebbe dovuto. Abbiamo promesso di non usarla contro di lei, e manterremo la promessa. Questo è il secondo lato dell'etica del pretesto: dopo che hai preso quello che ti serviva, devi lasciare la persona nelle stesse condizioni in cui l'hai trovata.
+> 그리고 잊지 말 일이 하나 있어. 보시오 부인은 말하지 말았어야 할 정보를 흘렸어. 그녀에게 불리하게 쓰지 않겠다고 약속했고 약속을 지킬 거야. 이게 구실의 윤리의 두 번째 면이야. 필요한 걸 얻은 뒤에는 그 사람을 처음 만났을 때와 같은 상태로 남겨 둬야 해.
+MARIA: Da quando ho riattaccato non riesco a smettere di pensare a Ornella, che mi ha offerto un caffè immaginario e due sorrisi. Non vorrei che per colpa mia perdesse il lavoro. Possiamo fare qualcosa perché il suo nome non entri mai nel fascicolo come fonte, ma solo come «funzionaria di spedizioni, ruolo operativo»?
+> 끊은 뒤로 오르넬라 생각이 멈추질 않아요. 가상의 커피와 미소 두 번을 주셨어요. 저 때문에 일자리를 잃으면 안 돼요. 그녀의 이름이 출처로 서류철에 오르지 않고 «운송 직원, 실무 역할»로만 기록되게 할 수 있을까요?
+VITTORIA: Sì, e sono contenta che tu l'abbia chiesto prima di me: nel fascicolo scriveremo soltanto i ruoli, e quando la dottoressa Anselmi dovrà procedere con gli atti, lo farà con strumenti formali e da una porta ufficiale. Il pretesto non sostituisce il mandato, serve solo a capire dove bussare.
+> 응, 네가 나보다 먼저 물어봐 줘서 기뻐. 서류철에는 역할만 적고 안셀미 검사가 절차를 진행해야 할 때는 공식 도구와 공식 문으로 할 거야. 구실은 영장을 대신하지 않아. 어디를 두드려야 하는지 알게 해 줄 뿐이야.
+LUCA: Quindi riassumo, perché la parola «Lumière» mi gira in testa come una mosca: giovedì prossimo, ore sedici, il camion di Valsusa parte con quattro casse CS-14 e i sacchi di cemento verso Genova Voltri; la nave per Radès salpa alle ventitré. E la signora dell'agenzia di moda ritira ogni mese le stesse casse.
+> 그러니 정리하겠어요. «뤼미에르»라는 단어가 파리처럼 머릿속을 돌아서요. 다음 주 목요일 열여섯 시에 발수사 트럭이 CS-14 상자 네 개와 시멘트 포대를 싣고 제노바 볼트리로 출발하고, 라데스행 배는 스물세 시에 출항해요. 그리고 패션 에이전시 부인이 매달 같은 상자를 가져가요.
+VITTORIA: E io ti dico cosa non facciamo: non andiamo da lei, non le telefoniamo, non la seguiamo fino a casa. Questa è la verità che separa un lavoro tranquillo da una sciocchezza grande: se un indizio ci conduce a una persona, noi andiamo a capire la rete che la sorregge, non la persona stessa. Un cappotto color cammello non fa una colpevole.
+> 그리고 우리가 하지 않을 것을 말할게. 그녀를 찾아가지 않고, 전화하지 않고, 집까지 쫓아가지 않아. 이게 차분한 일과 큰 어리석음을 가르는 진실이야. 단서가 한 사람에게 이어지면 우리는 그 사람 자체가 아니라 그 사람을 받치는 망을 이해하러 가. 낙타색 코트가 죄인을 만들지 않아.
+DARIO: Bene, e adesso la parte che amo di più: cena. Dopo quattro telefonate e una mensa di cava io propongo un piatto che non abbia segreti. Pasta al pomodoro, due foglie di basilico e un bicchiere, e domani, quando si apre il dossier, sarò più lucido di un wafer.
+> 좋아요, 이제 제가 제일 좋아하는 부분입니다. 저녁이죠. 전화 네 통과 채취장 구내식당 뒤라 비밀 없는 요리를 제안해요. 토마토 파스타, 바질 두 장, 와인 한 잔. 내일 서류를 열 때는 웨이퍼보다 더 맑을 거예요.
+LUCA: Prima di chiudere la serata un'osservazione su di me: quando ho sentito «signora dell'agenzia di moda» ho avuto un'illuminazione e una resistenza. L'illuminazione è che il quadro si completa, la resistenza è che mi piacerebbe tanto che fosse solo una coincidenza, e conosco abbastanza bene me stesso per sapere che questo è un segnale d'allarme.
+> 저녁을 끝내기 전에 나에 관해 한 가지 관찰이에요. «패션 에이전시 부인»을 들었을 때 깨달음과 저항이 동시에 왔어요. 깨달음은 그림이 완성된다는 것이고, 저항은 제발 우연이었으면 하는 마음이에요. 나는 나 자신을 충분히 알아서 이게 경보 신호라는 걸 알아요.
+VITTORIA: Hai fatto ciò che avevamo imparato dalle ultime settimane: hai detto ad alta voce quello che volevi credere, e così ti sei separato da lui. Metti nella colonna «da verificare» anche la tua impressione, accanto al nome Lumière, e domani cerchiamo documenti che non dipendano da una telefonata.
+> 지난 몇 주 동안 배운 걸 했네. 믿고 싶은 것을 소리 내어 말했고 그래서 그것에서 떨어져 나왔어. 네 인상도 «검증할 것» 칸에 뤼미에르라는 이름 옆에 적어 둬. 내일은 전화에 의존하지 않는 서류를 찾자.
+MARIA: Posso chiedere, per favore, un'ultima cosa? Se la signora Ornella dovesse un giorno scoprire che io non ero Doreen, che cosa le dirà qualcuno? Vorrei che sapesse che non ho preso niente che fosse suo, e che il suo garbo mi ha fatto bene.
+> 마지막으로 하나 부탁해도 될까요? 오르넬라 씨가 언젠가 제가 도린이 아니라는 걸 알게 되면 누가 그녀에게 뭐라고 말하게 될까요? 그녀의 것을 아무것도 가져가지 않았고 그분의 정중함이 제게 좋았다는 걸 알았으면 해요.
+VITTORIA: Se accadrà, e spero di no, sarò io a dirglielo con il mio nome vero e con una scusa scritta. Questa è l'altra metà della regola: chi ha il coraggio di usare un pretesto deve avere anche il coraggio di rispondere per esso. Adesso vai a cena, che sono quasi le nove e Dario ha già fatto bollire l'acqua.
+> 그런 일이 생긴다면, 그러지 않기를 바라지만, 내가 진짜 이름으로 서면 사과와 함께 말할 거야. 이게 규칙의 나머지 절반이야. 구실을 쓸 용기가 있는 사람은 그것에 책임질 용기도 있어야 해. 이제 저녁 먹으러 가. 거의 아홉 시고 다리오는 벌써 물을 끓였어.
+
+# SCENE 11 — [일상] UNA TELEFONATA A VITERBO
+TERESA: Pronto, Luca? Ti sento strano, hai la voce di uno che ha parlato tutto il giorno ma non con quelli giusti. Sei a Torino, mi ha detto Aldo, e io ti ho preparato nella testa un pacco da spedire: non puoi rifiutarlo, è una focaccia e una confettura di albicocche.
+> 여보세요, 루카? 목소리가 이상하구나. 하루 종일 말했지만 맞는 사람들하고는 말하지 못한 사람 목소리야. 토리노에 있다고 아버지가 그러더라. 머릿속으로 보낼 소포를 하나 싸 놨어. 거절하면 안 돼. 포카치아와 살구 잼이야.
+LUCA: Mamma, io non rifiuto mai una focaccia, ma non mandare niente a Torino: sto in una stanza con tre persone e un bollitore, e il postino mi vedrebbe come un uomo con troppe scatole. Piuttosto dimmi come state tu e papà, e se quel signore dell'agriturismo ha smesso di chiamare Aldo «maestro».
+> 엄마, 나는 포카치아를 절대 거절하지 않지만 토리노로는 아무것도 보내지 마세요. 나는 세 사람과 주전자가 있는 방에 있고, 집배원이 보면 상자가 너무 많은 남자로 볼 거예요. 그보다 엄마와 아빠가 어떤지 말해 줘요. 그 아그리투리스모 주인이 아직도 아빠를 «마에스트로»라고 부르는지도요.
+TERESA: Ma certo che lo chiama maestro, e tuo padre ha imparato ad accettare, perché da quando siamo qui declama i versi della Commedia alle galline. Ieri ha detto, con tutto il fiato: «Il mondo è un palcoscenico, e noi siamo qui per le prove!». Una gallina è svenuta, ma credo fosse per il caldo.
+> 당연히 마에스트로라고 부르지, 그리고 네 아버지는 받아들이는 법을 배웠어. 여기 온 뒤로 암탉들에게 신곡 구절을 낭송하거든. 어제는 숨을 가득 담아 이렇게 말했어. «세상은 무대이고, 우리는 연습하러 여기 있다!» 암탉 한 마리가 기절했는데 더위 때문이었을 거야.
+ALDO: Dammi il telefono, Teresa, che il pubblico non si lascia senza il finale! Luca, figlio mio, ho sentito dire che in questi giorni ti muovi sotto falso nome e dietro una voce non tua, e io, che per trent'anni ho suggerito le battute agli altri senza farmi vedere, ti dico una cosa: la voce di un personaggio non è mai una menzogna se dietro di essa c'è un testo onesto.
+> 전화 줘, 테레사. 관객은 결말 없이 두지 않는 법이야! 루카, 내 아들아. 요즘 네가 가명으로, 네 것이 아닌 목소리로 움직인다고 들었다. 서른 해 동안 남들에게 보이지 않게 대사를 불러 준 내가 한마디 하마. 인물의 목소리는 그 뒤에 정직한 대본이 있다면 거짓이 아니란다.
+LUCA: Papà, è quasi esattamente quello che ci ha detto oggi la mia capa, con meno barba e più burocrazia. Ho pensato al tuo suggeritore: lui sta nella buca e dice la battuta ma non si prende l'applauso. Oggi un'amica ha fatto una telefonata come attrice, e dopo ha detto che le era piaciuto, e ne aveva un po' paura.
+> 아빠, 우리 국장님이 오늘 해 준 말과 거의 똑같아요. 수염은 적고 관료주의는 더 많지만요. 아빠의 프롬프터가 생각났어요. 그는 박스 안에서 대사를 알려 주지만 박수는 받지 않죠. 오늘 한 친구가 배우로서 전화를 했는데 끝나고 재미있었다고, 그리고 조금 무섭다고 했어요.
+ALDO: Quella paura è la migliore recensione che esista, perché chi non ha paura recita per sé, e chi ce l'ha recita per il pubblico. Dille che la saluta un vecchio suggeritore che ha mandato a memoria più battute di quante abbia mangiato pasti. E dille di non strafare mai: il sipario cala sempre quando l'attore è ancora in piedi.
+> 그 두려움은 존재하는 최고의 평론이야. 두렵지 않은 사람은 자기를 위해 연기하고 두려운 사람은 관객을 위해 연기하거든. 먹은 끼니보다 외운 대사가 더 많은 늙은 프롬프터가 인사한다고 전해라. 그리고 과하게 하지 말라고 해. 막은 배우가 아직 서 있을 때 내리는 법이야.
+TERESA: Ora ridammi il telefono, Aldo, che mi devi aiutare con le melanzane. Luca, mangia bene e dormi: non parlare con la bocca piena di segreti, che ti si inacidiscono. Il tuo ritorno, appena puoi, per un pranzo vero; sai che io non sono capace di perdonare una sedia vuota.
+> 이제 전화 돌려줘요, 알도. 가지 요리 좀 도와줘야 해요. 루카, 잘 먹고 자거라. 비밀로 가득한 입으로 말하지 마라, 시어져 버리니까. 시간 나면 진짜 점심 먹으러 돌아와. 알다시피 나는 빈 의자는 용서를 못 해.
+LUCA: Mamma, papà, vi voglio bene, e vi prometto una cosa: il giorno in cui finisce questa storia mi siedo al tavolo e mangio quello che volete voi, senza telefono e senza nomi falsi. Salutatemi le galline. Quella che è svenuta, ditele che almeno ha avuto un pubblico.
+> 엄마, 아빠, 사랑해요. 그리고 약속 하나 할게요. 이 이야기가 끝나는 날 식탁에 앉아서 가짜 이름도 전화도 없이 두 분이 원하는 걸 먹을게요. 암탉들에게 안부 전해 주세요. 기절한 녀석한테는 적어도 관객은 있었다고 말해 주세요.
+VITTORIA: Luca, mentre sei in piedi vicino alla finestra, ti dico l'ultima cosa del giorno: domani mattina, prima delle otto, un caffè vero e una sola riga di compito. Chiedi a Dario di ripassarti il dossier del subappalto, perché la signora della moda non è soltanto una cliente: è la porta che apre su tutta una casa, e le case, a quanto pare, hanno tre piani.
+> 루카, 창가에 서 있는 김에 오늘의 마지막 말을 할게. 내일 아침 여덟 시 전에 진짜 커피와 한 줄짜리 숙제. 다리오에게 하청 서류철을 다시 설명해 달라고 해. 패션 부인은 단순한 고객이 아니라 집 전체로 열리는 문이야. 그리고 그 집은 보아하니 3층이야.
+ALDO: E ricorda, figlio mio, che l'ultima battuta non è mai l'ultima: il suggeritore la sussurra, l'attore la dice, e solo il pubblico decide se era quella giusta. Nel vostro caso il pubblico sarà un magistrato, e speriamo che non si addormenti prima del secondo atto.
+> 그리고 기억해라, 아들아. 마지막 대사는 결코 마지막이 아니란다. 프롬프터가 속삭이고 배우가 말하고 맞는 대사였는지는 관객만 결정하지. 너희의 경우 관객은 검사일 텐데 2막 전에 졸지 않기를 바라자.
+LUCA: Papà, ti prometto che se si addormenta lo sveglio io con una battuta tua. Adesso chiudo, che il bollitore sta fischiando e Dario mi guarda come se fosse l'ora di una pasta. Un abbraccio a tutti e due, e un bacio alla gallina svenuta.
+> 아빠, 졸면 아빠의 대사로 내가 깨울게요. 이제 끊을게요. 주전자가 울고 다리오가 파스타 시간이라는 듯 쳐다봐요. 두 분께 포옹을, 기절한 암탉에게는 입맞춤을 전해 주세요.
+
+# EXPRESSIONS
+Sono Tosetti di «Autopompe Rivoli», chiamo per... | 리볼리 자동 펌프의 토세티입니다, ~건으로 전화드렸어요 | 전화로 신분과 용건을 밝히기
+Mi scusi il disturbo. | 방해해서 죄송합니다. | 정중한 전화 시작
+Mi squilla l'altra linea. | 다른 전화가 울려서요. | 깨끗한 퇴장 멘트
+Perfetto, grazie, ho tutto quello che mi serve. | 완벽해요, 감사합니다, 필요한 건 다 얻었어요. | 가장 깔끔한 퇴장
+La richiamo io, così non le faccio perdere tempo. | 제가 다시 걸게요, 시간을 뺏지 않도록요. | 질문이 지나쳤을 때
+un ruolo credibile, una ragione banale, una domanda piccola | 믿을 만한 역할, 평범한 이유, 작은 질문 | 세 조각 규칙
+Non chiediamo un segreto, chiediamo una procedura. | 우리는 비밀이 아니라 절차를 묻는다. | 위장 전화의 핵심
+Se lo scoprisse domani, mi darebbe ragione o si sentirebbe tradita? | 내일 알게 되면 내가 맞다고 할까, 배신당했다고 느낄까? | 윤리 시험 질문
+la copertura che puoi spiegare a tua madre | 어머니께 설명할 수 있는 위장 | 비교적 안전한 기준
+Non si mente mai su un'autorità pubblica. | 공적 권한에 대해서는 절대 거짓말하지 않는다. | 허구 속 AISE의 선
+Il pretesto non sostituisce il mandato. | 구실은 영장을 대신하지 않는다. | 법적 한계
+Accomodatevi, accomodatevi. | 앉으세요, 앉으세요. | 식당에서 손님 맞이
+Prendo gli agnolotti con la salvia, ma senza il vino. | 세이지를 넣은 아뇰로티로 할게요, 와인은 빼고요. | 주문하기
+Le rane no, grazie, ma accetto volentieri i salamini. | 개구리는 사양하고 살라미니는 기꺼이 받겠습니다. | 정중하게 거절하고 받기
+Chi parla con la bocca vuota... | 입을 비우고 말하는 사람은... | 구내식당 유머
+Dica pure di Bertola che l'ha mandata. | 베르톨라가 보냈다고 하세요. | 전화로 소개 받기
+È un indizio, non una prova. | 단서이지 증거가 아니다. | 신중한 평가
