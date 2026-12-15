@@ -1,0 +1,351 @@
+# META
+part: 4
+ep: 2
+title_it: La mappa del potere
+title_ko: 권력 지도
+subtitle: 관계 지도(링크 분석) — 공개 자료만으로 노드와 엣지 그리기, 증거 등급(A·B·C)에 따른 선 굵기, 확증 편향 피하기, 분리 단계(degrees of separation), 지도 보여 주는 법, 개인정보와 법적 한계
+level: A2 일상 + B1 서사 + B2 전문(기업 등기·이사회 의사록·재단 이사회·증거 등급·개인정보)
+setting: 로마 팔라초 3층의 빈 벽 → 테스타초 시장 노점 점심 → 등기부·의사록·학회 프로그램 수집 → 로마·브뤼셀·오트레테베레 세 개의 원 → 증거 등급과 선 굵기 → «악마의 변호인» 시간 → 갈바니 가설 → 법무 책임자의 개인정보 수업 → 금요일 저녁 아페리티보 → 일요일 저녁 가족 통화와 학회 프로그램 갱신
+technique: 관계 지도(링크 분석) — 사람·기관·주소·문서를 점(노드), 그들 사이의 확인된 관계를 선(엣지)으로 그린다. 모든 선에는 출처·날짜·등급(A 공개 문서, B 단일 증언·기사, C 추론·동명이인 가능성)이 붙고, 선 굵기는 증거, 색은 관계의 종류, 점선은 가설을 뜻한다. 같은 행사에 있었다는 것과 돈·직책·서명으로 묶인 것을 구분하고, 반증 선도 그려 확증 편향을 막으며, 공유 주소가 사무실 단지인지 확인하고, 최종 지도는 내부용과 공유용으로 나누어 개인정보 최소화 원칙을 지킨다.
+note: 팀은 «Roma, Bruxelles, Oltretevere»라는 세 단어를 들고 10일 뒤 로마에서 열릴 에너지 안정 학회 전에 공개 자료만으로 이해관계자 지도를 만든다. 핵심은 선마다 출처와 등급을 붙이고, 반대 증거를 일부러 찾고, 가설은 점선으로 남기며, 사생활과 법의 선을 지키는 것이다. 이야기는 전부 허구이며 등장하는 기관·회사·인물은 실제와 무관하다. 표현 초점: 근거와 등급 말하기(Chi lo dice? Con quale fonte?, Un conto è esserci, un altro è essere legati), 가설 표현(Mi sembra più prudente, Se non sbaglio), 시장·식탁 표현(Ti metto un po' di...).
+next: 4부 3화 «Il convegno»: 학회 날, 루카는 문화재단 대표 자격으로 로마의 호텔 회의장에 들어선다. 지도에서 점선으로만 이어졌던 세 개의 원이 한 테이블에 앉고, 루카의 손에는 명함 한 장이 쥐어진다. 행사 침투와 명함 수집의 하루가 시작된다.
+
+# CAST
+LUCA | 루카 베네데티 — AISE 요원, 지도에서 «문서가 아닌 사람»을 찾는 사람
+CAMILLA | 카밀라 데 안젤리스 — 44세, 복원·감정 전문가, 미술 시장 인맥의 안내자
+DARIO | 다리오 피오레 — 분석관, 선 하나마다 음식 비유를 붙이는 지도 제작자
+MARIA | 마리아 보르그 — 분석가, «악마의 변호인» 역을 맡은 몰타 출신 사무장
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 10일 뒤의 학회를 겨냥한 지휘자
+GRAZIANI | 변호사 그라치아니 — AISE 법무 책임자, 개인정보와 합법성의 문지기
+OTTAVIO | 오타비오 — 테스타초 시장 노점 주인, 시장의 모든 사람과 두 단계 안에 있는 사람
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 극장 프롬프터
+TERESA | 테레사 베네데티 — 루카의 어머니, 일요일 점심 담당
+MARTA | 마르타 베네데티 — 루카의 여동생, 테스타초 제과점 주인
+
+# SCENE 1 — LA PARETE VUOTA
+VITTORIA: Buongiorno a tutti. Il biglietto con la firma a uncino è da una settimana sul tavolo di Graziani, ma una firma non è un indirizzo, e tre parole come Roma, Bruxelles e Oltretevere non fanno ancora una pianta. Però abbiamo una data: giovedì ventisei novembre, tra dieci giorni, qui a Roma si apre il «Convegno sulla Stabilità degli Approvvigionamenti», e se il tavolo riservato esiste, qualcuno ci sarà seduto accanto.
+> 모두 좋은 아침이에요. 갈고리 서명이 든 쪽지는 일주일째 그라치아니의 책상 위에 있지만, 서명은 주소가 아니고 로마·브뤼셀·오트레테베레 세 단어도 아직 도면은 못 됩니다. 그래도 날짜가 있어요. 10일 뒤인 11월 26일 목요일, 로마에서 «공급 안정 학회»가 열리고, 비공개 테이블이 있다면 그날 누군가는 그 옆에 앉아 있을 거예요.
+DARIO: E io ho portato i maritozzi, perché le grandi indagini del lunedì si fanno con la panna sulle labbra. Guardate questa parete bianca, tre metri per due, una tela vergine che aspetta di diventare una mappa del potere: non una mappa del tesoro, perché il tesoro non lo cerchiamo, cerchiamo chi ha disegnato il percorso per arrivarci.
+> 그리고 전 마리토초를 가져왔어요. 월요일의 큰 수사는 입술에 생크림을 묻히고 하는 법이니까요. 이 흰 벽 좀 보세요, 3미터에 2미터, 권력 지도가 되길 기다리는 빈 캔버스예요. 보물 지도는 아니에요. 보물을 찾는 게 아니라 거기로 가는 길을 그린 사람을 찾는 거니까요.
+LUCA: Prima di tirare righe sul muro, voglio capire che cosa intendiamo con «mappa». Se disegniamo tutto quello che troviamo, otteniamo un piatto di spaghetti, e uno spaghetto lungo dieci metri non spiega niente a nessuno. Una mappa serve a rispondere a una domanda: chi parla con chi, e con quale prova?
+> 벽에 선을 긋기 전에 «지도»가 뭘 뜻하는지부터 정하고 싶어. 찾은 걸 전부 그리면 스파게티 접시가 되고, 10미터짜리 면발은 아무에게도 아무것도 설명해 주지 않아. 지도는 질문에 답하려고 있는 거야. 누가 누구와 이야기하고, 어떤 증거로 그렇게 말할 수 있는가.
+CAMILLA: Nel mio mestiere è la stessa cosa, Luca. Quando ricostruisco la storia di un quadro, la provenienza è una catena: gallerista, collezionista, casa d'aste, perito, museo. Ogni anello ha un documento oppure ha una voce, e un anello senza carta si segna a matita. Ho visto cadere interi cataloghi per un passaggio che «tutti sapevano» e che nessuno aveva mai firmato.
+> 내 일도 똑같아, 루카. 그림의 내력을 복원할 때 출처는 하나의 사슬이야. 화랑 주인, 수집가, 경매회사, 감정인, 박물관. 고리마다 문서가 있거나 소문이 있고, 서류 없는 고리는 연필로 표시해. 모두가 안다고 했지만 아무도 서명한 적 없는 한 단계 때문에 도록 전체가 무너지는 걸 본 적도 있어.
+MARIA: In termini semplici: ogni punto è un nodo, una persona, una società, un indirizzo o un documento, e ogni linea tra due punti è un arco, che in inglese si dice «edge». Lo schema è questo: chi, con chi, in quale modo, secondo quale fonte, in quale data. Se manca anche solo un pezzo di questa frase, la linea non si disegna.
+> 쉽게 말하면 이래요. 점 하나하나가 노드예요. 사람, 회사, 주소, 문서가 될 수 있죠. 두 점 사이의 선은 아르코, 영어로는 «엣지»라고 해요. 구조는 이거예요. 누가, 누구와, 어떤 방식으로, 어떤 출처에 따라, 언제. 이 문장에서 한 조각이라도 빠지면 선은 그리지 않아요.
+DARIO: Quindi una linea è una frase completa, con soggetto, verbo e complemento di fonte. Mi piace, è la grammatica della pasta: farina, acqua e uovo, e se togli l'uovo non è tagliatella, è una promessa. Ma vorrei capire quali ingredienti ci permettono di cominciare senza toccare niente di segreto.
+> 그러니까 선은 주어, 동사, 출처 보어까지 갖춘 완전한 문장이군요. 마음에 들어요, 파스타 문법이에요. 밀가루, 물, 달걀이고 달걀을 빼면 탈리아텔레가 아니라 약속일 뿐이죠. 그런데 비밀에 손대지 않고 시작할 수 있는 재료가 뭔지 알고 싶어요.
+VITTORIA: Fonti aperte, e basta: il registro delle imprese, i verbali dei consigli di amministrazione quando sono pubblicati, i bilanci delle fondazioni, i programmi dei convegni, le lettere aperte con i firmatari, gli indirizzi delle sedi legali. Niente telefoni, niente pedinamenti, niente favori chiesti a un amico in un ufficio. Se un'informazione non la può leggere un cittadino curioso con un computer e una buona pazienza, qui non entra.
+> 공개 자료만 씁니다. 기업 등기부, 공개된 이사회 의사록, 재단 결산서, 학회 프로그램, 서명자가 있는 공개서한, 법인 소재지 주소. 전화 감청도 미행도 사무실 친구에게 부탁하는 일도 없어요. 컴퓨터와 인내심만 있는 호기심 많은 시민이 읽을 수 없는 정보라면 여기엔 들어오지 않아요.
+LUCA: E quando due persone compaiono nello stesso posto, non mettiamo subito la linea spessa. Un conto è esserci, un altro è essere legati: due uomini nella stessa sala possono non essersi mai parlato, e due uomini in due città diverse possono dividersi la stessa società da vent'anni.
+> 그리고 두 사람이 같은 자리에 나타났다고 바로 굵은 선을 긋지는 않아. 거기 있었다는 것과 묶여 있다는 건 달라. 같은 홀에 있어도 한 번도 말 안 섞었을 수 있고, 다른 도시에 살아도 20년째 같은 회사를 나눠 가졌을 수 있어.
+GRAZIANI: Aggiungo la regola che mi riguarda: ogni cosa che mettete sul muro deve avere una finalità scritta, e il muro stesso è un documento. Se tra sei mesi qualcuno ci chiede perché Tizio compare in questa mappa, voglio una frase pronta che cominci con «perché» e non con «perché sembrava utile».
+> 제가 맡은 규칙도 하나 더할게. 벽에 붙이는 건 전부 목적이 문서로 적혀 있어야 하고 벽 자체가 하나의 문서야. 반년 뒤 누가 왜 티초가 이 지도에 있느냐고 물으면 «쓸모 있어 보여서»가 아니라 «왜냐하면»으로 시작하는 문장이 준비되어 있어야 해.
+CAMILLA: Io posso già scrivere la prima legenda con tre simboli: un quadrato per le persone, un rombo per le società e le fondazioni, un cerchio per i luoghi e gli indirizzi. Così chi guarda da due metri capisce subito di che cosa si parla, e non deve leggere le etichette per sapere se un nome è un uomo o una banca.
+> 첫 번째 범례는 내가 만들 수 있어. 세 가지 기호로 하자. 사각형은 사람, 마름모는 회사와 재단, 원은 장소와 주소. 그러면 2미터 밖에서 보는 사람도 라벨을 읽지 않고 이름이 사람인지 은행인지 바로 알 거야.
+DARIO: E il colore è mio. Rosso per i soldi, blu per i ruoli e le cariche, verde per le firme e i documenti, giallo per le semplici presenze negli eventi. Così il giallo si vedrà subito: se la mappa diventa tutta gialla, abbiamo disegnato un calendario degli inviti, non una rete di potere.
+> 색깔은 제 담당이에요. 돈은 빨강, 역할과 직책은 파랑, 서명과 문서는 초록, 단순한 행사 참석은 노랑. 그러면 노랑이 바로 눈에 띄겠죠. 지도가 온통 노랗다면 우리가 그린 건 권력망이 아니라 초대장 달력이에요.
+VITTORIA: Benissimo. Una cosa ancora: non cerchiamo colpevoli, cerchiamo percorsi. Il nostro compito è mostrare dove le decisioni passano e dove si fermano, e lasciare ai magistrati la parola «responsabili». Mettete la data di oggi su ogni foglio, perché una mappa senza data è una fotografia senza anno.
+> 좋아요. 한 가지 더. 우리는 범인을 찾는 게 아니라 경로를 찾아요. 결정이 어디를 지나고 어디서 멈추는지 보이는 게 우리 일이고, «책임자»라는 단어는 검사들에게 맡깁니다. 모든 종이에 오늘 날짜를 적어요. 날짜 없는 지도는 연도 없는 사진이니까요.
+MARIA: Allora comincio con il registro delle imprese e con la lista dei relatori. Dario, tu prendi le fondazioni e i bilanci, e io ti lascio i verbali, perché ho il vizio di leggere anche le note a piè di pagina. A mezzogiorno confrontiamo gli elenchi, così non facciamo due volte lo stesso lavoro.
+> 그럼 저는 기업 등기부와 연사 명단부터 시작할게요. 다리오는 재단과 결산서를 맡고, 의사록은 제가 가져갈게요. 각주까지 읽는 버릇이 있거든요. 정오에 목록을 비교하면 같은 일을 두 번 하지 않아도 돼요.
+LUCA: Perfetto. E a mezzogiorno non ci vedete in questa stanza: a mezzogiorno ci vedete a pranzo, dove si parla meglio e si taglia male. Dario, ti avverto, se arrivi con un'altra teoria sulla mappa come ricetta di cucina, la offro al primo che passa.
+> 좋아. 그리고 정오엔 이 방에서 보지 않을 거야. 점심 먹으러 갈 거니까. 말은 거기서 더 잘 풀리고 칼질은 더 서툴지. 다리오, 경고하는데 또 지도를 요리법에 비유하는 이론을 들고 오면 처음 지나가는 사람에게 줘 버릴 거야.
+
+# SCENE 2 — [일상] PRANZO AL MERCATO DI TESTACCIO
+DARIO: Signori, eccoci al banco di Ottavio, il tempio del panino con il lesso e la salsa verde. Una mappa del potere è come la carbonara: pochi ingredienti, niente panna, e se aggiungi quello che non c'è, la rovini. Ottavio, per me un panino con la coda alla vaccinara e un supplì, e ti prego, fammi la faccia di chi è in dieta.
+> 여러분, 오타비오의 노점에 도착했습니다. 삶은 고기에 살사 베르데를 얹은 빵의 성전이죠. 권력 지도는 카르보나라 같아요. 재료는 적고 생크림은 없고, 없는 걸 더하면 망치거든요. 오타비오, 전 소꼬리 찜 빵 하나에 수플리 하나요. 그리고 제발 다이어트 중인 사람 얼굴로 담아 주세요.
+OTTAVIO: Per te, Dario, la faccia di chi è in dieta ce l'ho sempre pronta, ma il supplì viene fuori con la mozzarella che fila, e quella non si discute. Signora, per lei? E questo signore silenzioso, non l'ho già visto? Ma certo, lei è il fratello di Marta, quella dei maritozzi! Marta mi vende il pane la domenica, e sua cognata fa le uova a mia moglie.
+> 다리오한테는 다이어트 얼굴을 늘 준비해 두죠. 그래도 수플리는 모차렐라가 쭉 늘어나게 나가요, 그건 협상이 안 돼요. 부인께서는요? 그리고 이 말 없는 신사분, 어디서 뵙지 않았나? 아, 마르타 오빠시군요, 마리토초 만드는 그 마르타! 마르타가 일요일마다 제게 빵을 팔고, 그 집 올케가 제 아내에게 달걀을 대 줘요.
+LUCA: Buongiorno, Ottavio. Mi tolga una curiosità: se lei conosce Marta, e Marta conosce mezzo quartiere, quante persone ci sono tra lei e il sindaco di Roma? Lo chiedo per ragioni scientifiche.
+> 안녕하세요, 오타비오 씨. 궁금한 게 있는데요. 당신이 마르타를 알고 마르타가 동네 절반을 안다면, 당신과 로마 시장 사이에는 몇 사람이 있을까요? 학술적인 이유로 묻는 겁니다.
+OTTAVIO: Due, forse tre. Qui a Testaccio si dice che tra due persone qualsiasi ci sono due gradi, e il terzo è sempre mia suocera. Io conosco il fornaio, il fornaio conosce l'assessore del municipio, e l'assessore conosce il sindaco perché gli ha rubato il parcheggio per anni. Ecco, le metto un po' di puntarelle con le acciughe, che sono di stagione.
+> 둘, 많아야 셋이죠. 여기 테스타초에선 아무나 둘 사이에 두 단계가 있다고 하고, 세 번째는 늘 제 장모예요. 저는 빵집 주인을 알고, 빵집 주인은 구청 담당 의원을 알고, 의원은 시장을 알아요. 몇 년째 시장 주차 자리를 훔쳐서요. 자, 제철인 푼타렐레에 안초비 조금 올려 드릴게요.
+CAMILLA: Il signor Ottavio ha spiegato in trenta secondi i gradi di separazione. Nel mondo dell'arte è lo stesso, ma peggio: tra un restauratore di Palermo e un gallerista di Londra bastano due passaggi, perché tutti vendono, comprano e fanno periti alle stesse sette case d'asta. Per questo una rete corta non prova niente: in certi ambienti sono tutti vicini a tutti.
+> 오타비오 씨가 30초 만에 «분리 단계»를 설명해 주셨네요. 미술계도 같은데 더 심해요. 팔레르모의 복원가와 런던의 화랑 주인 사이엔 두 단계면 충분하거든요. 모두 같은 일곱 군데 경매회사에서 팔고 사고 감정하니까요. 그래서 짧은 연결은 아무것도 증명하지 못해요. 어떤 세계에선 모두가 모두와 가까워요.
+MARIA: Ecco il punto che volevo dire dopo il pranzo, e Camilla l'ha già servito. A Malta, per esempio, tra me e un ministro ci sono due persone, e una è mia zia, quindi il grado non conta, conta che cosa corre dentro la linea. Se corrono soldi, firme e decisioni, la linea pesa. Se corrono saluti e caffè, la linea è un'abitudine.
+> 점심 뒤에 하려던 말인데 카밀라가 먼저 차려 줬네요. 몰타에서는 저와 장관 사이에 두 사람이 있는데 한 명이 제 이모예요. 그러니 단계 수는 중요하지 않고, 선 안에 무엇이 흐르는지가 중요해요. 돈과 서명과 결정이 흐르면 선은 무겁고, 인사와 커피가 흐르면 그냥 습관이에요.
+DARIO: Quindi i gradi di separazione sono come il sale: tutti ce l'hanno in cucina, e quello che conta è quanto ne metti e dove. Maria, mi passi il tovagliolo? Ottavio, questo supplì è una scheda di analisi: crosta, riso, ragù, mozzarella. Quattro nodi e tre archi, e il filo è l'unica cosa che non si può disegnare con la matita.
+> 그러니까 분리 단계는 소금이랑 같아요. 부엌마다 있고 중요한 건 얼마나 어디에 넣느냐죠. 마리아, 냅킨 좀 줄래요? 오타비오, 이 수플리는 분석 카드예요. 겉튀김, 쌀, 라구, 모차렐라. 네 개의 노드에 세 개의 엣지, 그리고 늘어나는 실은 연필로는 못 그리는 유일한 것이죠.
+LUCA: Dario, il tuo supplì lo studio dopo, ora mangio il mio in pace. Piuttosto, Camilla, una domanda che non c'entra con il panino: le fondazioni di beneficenza che fanno aste d'arte, in che modo si possono leggere come rete?
+> 다리오, 네 수플리 연구는 나중에 하고 지금은 내 걸 조용히 먹을게. 그보다 카밀라, 빵과 관계없는 질문 하나. 자선 미술 경매를 하는 재단은 어떻게 하나의 관계망으로 읽을 수 있어?
+CAMILLA: Il catalogo di un'asta di beneficenza è un regalo: elenca i donatori, la casa d'aste che batte i lotti, il perito che ha stimato le opere e a volte anche il comitato d'onore. Quattro tipi di nodi gratis. Se un quadro donato viene stimato molto sopra il mercato, la stima è un ponte, perché il valore fiscale passa dal donatore alla fondazione senza che nessuno veda il denaro.
+> 자선 경매 도록은 선물이에요. 기증자, 낙찰을 진행하는 경매회사, 작품을 평가한 감정인, 때로는 명예 위원회까지 나와 있어요. 공짜로 네 종류의 노드가 생기죠. 기증된 그림이 시세보다 훨씬 높게 평가되면 그 평가가 다리 역할을 해요. 아무도 돈을 보지 못하는 사이에 세제상의 가치가 기증자에서 재단으로 넘어가니까요.
+MARIA: Questo ci ricorda Palermo, il quadro del Commendatore e le stime gonfiate. Ma attenzione, il fatto che una struttura assomigli a un'altra è una trappola. Se oggi cerchiamo le stesse figure di tre mesi fa, le troveremo, perché la mente ama le storie già scritte.
+> 팔레르모, 코멘다토레의 그림, 부풀려진 평가가 떠오르네요. 하지만 조심해야 해요. 한 구조가 다른 구조를 닮았다는 건 함정이에요. 오늘 석 달 전과 같은 인물을 찾기 시작하면 찾게 될 거예요. 마음은 이미 쓰인 이야기를 좋아하니까요.
+OTTAVIO: Signori, se parlate di storie già scritte, vi do un consiglio da uno che vende panini da quarant'anni: quando qualcuno mi dice che «tutti dicono» che il mio lesso è il migliore, io chiedo sempre chi sono questi tutti. Di solito sono due clienti e mia madre. Ti metto un po' di salsa verde in più, ragazzo, hai l'aria di chi deve ancora pensare.
+> 이미 쓰인 이야기를 말씀하시니 40년 동안 빵을 판 사람으로서 한마디 드리죠. 누가 «다들 우리 삶은 고기가 최고라고 해요»라고 하면 저는 늘 그 «다들»이 누군지 물어요. 보통은 단골 둘이랑 우리 어머니예요. 총각, 살사 베르데 좀 더 얹어 줄게. 아직 생각할 게 남은 얼굴이야.
+LUCA: Ottavio, ha appena riassunto il nostro corso in una riga. Chi lo dice? Con quale fonte? Dario, scrivilo sul muro in grande.
+> 오타비오 씨가 방금 우리 수업을 한 줄로 요약하셨네요. 누가 그렇게 말하나? 어떤 출처로? 다리오, 이걸 벽에 크게 적어 둬.
+DARIO: Lo scrivo con il pennarello rosso, sotto la mia teoria della carbonara. Nel frattempo dividiamoci il dolce: Marta ha mandato due maritozzi per Luca, e Ottavio dice che li ha portati lui, ma io ho visto il fornaio e la bicicletta, quindi la linea è una A con una piccola nota.
+> 제 카르보나라 이론 밑에 빨간 펜으로 적을게요. 그동안 디저트를 나눠요. 마르타가 루카에게 마리토초 두 개를 보냈고 오타비오는 자기가 가져왔다고 하지만, 제가 빵집 주인과 자전거를 봤으니 그 선은 작은 메모가 붙은 A예요.
+CAMILLA: Il fatto che tu abbia visto la bicicletta non rende la tua fonte diretta più forte della parola di Ottavio. Ma ammetto che il suo maritozzo è migliore del tuo. Luca, tua sorella lavora con la panna come altri lavorano con la penna.
+> 자전거를 직접 봤다고 해서 네 직접 관찰이 오타비오 씨 말보다 강해지는 건 아니야. 그래도 그분 마리토초가 네 것보다 낫다는 건 인정할게. 루카, 네 동생은 다른 사람들이 펜으로 일하듯 생크림으로 일하는구나.
+LUCA: Le dirò che l'ha detto lei, così sabato mi fa pagare di meno. Torniamo su, che la parete bianca non si riempie da sola.
+> 카밀라가 그렇게 말했다고 전할게. 그럼 토요일에 값을 덜 받을지도 모르지. 올라가자, 흰 벽은 저절로 채워지지 않아.
+
+# SCENE 3 — NODI E ARCHI
+MARIA: Primo bilancio del pomeriggio sulle fonti. Ho scaricato le visure camerali di sette società e ho trovato per ognuna sede, capitale, amministratori, sindaci e soci. Ho segnato sulla scheda la data di consultazione e l'indirizzo della pagina, perché un registro cambia ogni settimana, e quello che oggi è un fatto domani può essere una cancellazione.
+> 오후 첫 중간 점검이에요. 회사 일곱 곳의 등기 사항 증명서를 받아서 각각 소재지, 자본금, 이사, 감사, 주주를 확인했어요. 열람한 날짜와 페이지 주소를 카드에 적어 뒀어요. 등기부는 매주 바뀌어서 오늘의 사실이 내일은 말소 기록일 수도 있으니까요.
+DARIO: Io invece ho aperto i bilanci della Fondazione Oltretevere per le Opere di Carità, gli ultimi tre anni. È un bilancio da brava famiglia: entrate per donazioni, uscite per mense e ospedali, e una nota integrativa dove, in carattere piccolo, ci sono i nomi dei donatori sopra i cinquantamila euro. Il carattere piccolo è dove vive la verità, come nelle lasagne.
+> 저는 오트레테베레 자선사업 재단의 최근 3년 결산서를 열어 봤어요. 착한 집안 같은 결산서예요. 수입은 기부금, 지출은 급식소와 병원, 그리고 보충 설명서에 작은 글씨로 5만 유로 이상 기부자 이름이 있어요. 작은 글씨에 진실이 살죠, 라자냐처럼요.
+VITTORIA: Dario, ti prego, non tutte le tue frasi devono finire in cucina. Che cosa abbiamo sul lato romano? L'Autorità per i Mercati Energetici è un ente pubblico, e dei suoi funzionari conosciamo i curriculum e gli incarichi dichiarati. Dimmi quali sono i nodi.
+> 다리오, 부탁인데 네 문장이 전부 부엌에서 끝날 필요는 없어. 로마 쪽엔 뭐가 있지? 에너지 시장 감독청은 공공기관이니 직원들 이력과 신고된 직책은 알 수 있어. 노드가 뭔지 말해 봐.
+MARIA: Il primo nodo è il dottor Tommaso Renzi, direttore della Direzione Mercati all'Ingrosso, quarantasette anni. Nel sito dell'Autorità è elencato come responsabile delle consultazioni sulle garanzie di pagamento. Il suo curriculum, pubblicato come obbligo di trasparenza, dice che dal duemilaotto al duemilaquattordici è stato consulente di un istituto di studi, l'Istituto Meridiano per l'Economia Energetica.
+> 첫 번째 노드는 도매시장국장 토마소 렌치 박사, 47세예요. 감독청 사이트엔 지급보증에 관한 의견수렴 담당자로 올라 있어요. 투명성 의무로 공개된 이력서에는 2008년부터 2014년까지 연구소 «메리디아노 에너지경제 연구소» 자문위원이었다고 나와요.
+LUCA: Segna l'Istituto Meridiano come rombo, e accanto a Renzi un arco blu, ruolo, grado A, perché è il suo curriculum ufficiale. Non scrivere «amico di» o «vicino a»: scrivi la funzione e le date, come se dovessi spiegarlo a un giudice che non conosce nessuno dei due.
+> 메리디아노 연구소는 마름모로 표시하고, 렌치 옆에 파란 선을 그어 줘. 역할이고 등급은 A야, 공식 이력서니까. «친구»나 «가깝다» 같은 말은 쓰지 마. 두 사람 다 모르는 판사에게 설명하듯 직무와 기간만 적어.
+DARIO: Fatto. Poi c'è Bruxelles: il Consiglio Europeo per la Stabilità Energetica, il CESE, che ha una Direzione Garanzie e Mercato. Il CESE pubblica le agende delle audizioni e l'elenco dei portatori di interesse registrati. Lì compare «Verbruggen & Partner», consulenza di affari pubblici, sede a Bruxelles, rappresentante registrato il dottor Hans Verbruggen.
+> 다음은 브뤼셀이에요. 유럽 에너지 안정 위원회, CESE에는 보증·시장 총국이 있어요. CESE는 청문회 의제와 등록된 이해관계자 명단을 공개하고요. 거기에 «페르브뤼헨 앤드 파트너»가 있어요. 공공 업무 컨설팅이고 본사는 브뤼셀, 등록 대표는 한스 페르브뤼헨 박사예요.
+MARIA: E per Verbruggen ci sono due cose utili: il registro dei lobbisti dichiara che nel bilancio dell'anno scorso la società ha dichiarato clienti nel settore dell'energia, e il registro belga delle imprese mostra che esiste una controllata italiana, Verbruggen & Partner Italia S.r.l., con sede a Roma.
+> 페르브뤼헨에 대해 쓸 만한 건 두 가지예요. 로비스트 등록부에는 작년 결산에 에너지 분야 고객이 신고되어 있고, 벨기에 기업 등기부에는 로마에 본사를 둔 이탈리아 자회사 «페르브뤼헨 앤드 파트너 이탈리아 유한회사»가 있어요.
+LUCA: Quindi il ponte tra Bruxelles e Roma non è un'intuizione, è una visura. Disegna una linea verde, documento, grado A, tra Verbruggen e la società italiana. Poi l'indirizzo della società italiana: lo mettiamo come cerchio, e vediamo chi altro abita lì.
+> 그러니 브뤼셀과 로마 사이의 다리는 직감이 아니라 등기부 열람 기록이야. 페르브뤼헨과 이탈리아 회사 사이에 초록 선, 문서, A등급으로 그려. 그다음 이탈리아 회사의 주소를 원으로 그리고 거기 또 누가 있는지 보자.
+DARIO: L'indirizzo è via Crescenzio, interno nove, ed è lo stesso che compare come sede amministrativa della Fondazione Oltretevere. Una sola via, due nomi. Se non sbaglio, la mia frittata è già servita: è l'indirizzo comune, la prova di una relazione tra il lobbista e la fondazione.
+> 주소는 크레셴치오 거리 9호예요. 오트레테베레 재단의 행정 사무소로 나오는 주소와 같아요. 한 거리에 두 이름이죠. 제가 틀리지 않았다면 제 프리타타는 벌써 나왔어요. 공통 주소, 로비스트와 재단의 관계를 보여 주는 증거예요.
+MARIA: Fermati un attimo, Dario. «Prova» è una parola grossa. Prima controlliamo che cosa sia quell'indirizzo, perché ho visto passare lo stesso civico in altre quattro visure, e un indirizzo così non è un ufficio, è un palazzo.
+> 잠깐만요, 다리오. «증거»는 너무 큰 말이에요. 먼저 그 주소가 뭔지 확인해요. 같은 번지가 다른 등기 네 건에도 나오는 걸 봤거든요. 그런 주소는 사무실이 아니라 건물 하나예요.
+CAMILLA: Ti do una mano con l'esperienza di quando affitto uno studio: gli indirizzi come interno nove sono quasi sempre un centro servizi, con una segretaria, una sala riunioni e cento targhette sul citofono. Il mio laboratorio nuovo ha ricevuto la posta di una società di import di tè per sei mesi.
+> 스튜디오를 임대해 본 경험으로 거들게. «9호» 같은 주소는 거의 항상 비즈니스 센터야. 비서 한 명, 회의실 하나, 인터폰에 수백 개 명판. 내 새 작업실에는 차 수입회사 우편물이 여섯 달이나 왔어.
+DARIO: Ahi. Allora la mia frittata resta nel piatto, almeno per ora. Metto la linea gialla tratteggiata, grado C, «stesso indirizzo, da verificare se centro servizi», e segno nella scheda che non è ancora una relazione. Un indirizzo condiviso senza verifica del contesto è un'etichetta, non un legame.
+> 아이고. 그럼 제 프리타타는 일단 접시에 남아 있네요. 노랑 점선, C등급으로 «같은 주소, 비즈니스 센터인지 확인 필요»라고 적어 둘게요. 아직 관계가 아니라고 카드에도 적고요. 맥락을 확인하지 않은 공유 주소는 라벨일 뿐 유대가 아니에요.
+VITTORIA: Bravo. È la prima volta che Dario toglie un pezzo dal piatto invece di aggiungerlo. Lo annoto: una linea ritirata è un risultato, come una linea nuova, e vale una cena, ma non domani sera.
+> 잘했어. 다리오가 접시에 더하지 않고 덜어 낸 건 처음이네. 적어 둘게. 철회한 선도 새 선만큼 성과야. 저녁 한 끼 값은 하지만 내일 저녁은 아니야.
+LUCA: Prima di chiudere la giornata, una regola pratica: ogni nodo nuovo riceve un numero, e ogni linea porta i numeri dei due nodi che unisce più la lettera del grado. «Quattro, nove, A» si legge in due secondi, e chi verrà dopo di noi capirà da dove arriva ogni cosa senza dover chiedere a uno di noi che cosa intendevamo.
+> 하루를 마치기 전에 실용적인 규칙 하나. 새 노드마다 번호를 매기고, 선마다 연결하는 두 노드의 번호와 등급 글자를 적어. «4, 9, A»는 2초면 읽히고, 우리 뒤에 오는 사람이 우리에게 무슨 뜻이었냐고 묻지 않고도 출처를 알 수 있어.
+MARIA: Faccio io la tabella, con quattro colonne: numero, nome, perché è nella mappa e fonte. Domani mattina la stampo, perché ho notato che la gente critica più volentieri un foglio di carta che uno schermo, e io voglio che ci scrivano sopra con la penna in mano.
+> 표는 제가 만들게요. 번호, 이름, 지도에 있는 이유, 출처의 네 칸으로요. 내일 아침 인쇄할게요. 사람들은 화면보다 종이를 더 기꺼이 비판하더라고요. 저는 다들 펜을 들고 거기에 써 주길 바라요.
+
+# SCENE 4 — ROMA, BRUXELLES, OLTRETEVERE
+DARIO: Martedì mattina, parete aggiornata, tre colori e tre cerchi: a sinistra Roma, al centro Bruxelles, a destra Oltretevere. Da lontano sembrano tre frittelle che non si toccano. Il guaio è che ogni frittella ha qualche filo che sporge, e i fili che sporgono sono i nomi che ritornano.
+> 화요일 아침, 벽을 갱신했어요. 세 가지 색과 세 개의 원이에요. 왼쪽이 로마, 가운데가 브뤼셀, 오른쪽이 오트레테베레. 멀리서 보면 서로 닿지 않는 튀김 세 개 같죠. 문제는 튀김마다 삐져나온 실이 있다는 거예요. 그 실이 바로 반복해서 나오는 이름들이에요.
+MARIA: Partiamo dal cerchio romano, perché è il più pulito. L'Autorità per i Mercati Energetici ha un ciclo ripetuto di consultazioni sulle garanzie di pagamento, quattro in tre anni. Per ogni consultazione ci sono un documento di apertura, una lista di soggetti che hanno risposto e un verbale dell'audizione. Sono tutti pubblici, e in ognuno ritrovo gli stessi relatori.
+> 로마 원부터 시작해요. 가장 깔끔하거든요. 에너지 시장 감독청은 지급보증에 관한 의견수렴을 3년간 네 번 했어요. 각 의견수렴마다 개시 문서, 답변한 주체 명단, 청문회 의사록이 있고 모두 공개돼요. 그리고 모든 문서에 같은 발표자들이 다시 나와요.
+LUCA: Dimmi i nomi. Non voglio un'impressione, voglio tre persone con le date.
+> 이름을 말해 줘. 인상이 아니라 날짜가 붙은 사람 세 명이 필요해.
+MARIA: Primo nome: la professoressa Elena Bassanelli, economista, università romana. Compare come relatrice in tutte e quattro le audizioni, e come consigliera della Fondazione Oltretevere nella nota integrativa dell'anno scorso. Secondo nome: l'avvocato Piero Vanni, studio legale in centro, co-firmatario di una lettera aperta sulla «continuità dei pagamenti essenziali» pubblicata sul sito di un'associazione di imprese.
+> 첫 번째 이름은 엘레나 바사넬리 교수, 로마 소재 대학의 경제학자예요. 네 번의 청문회에 모두 발표자로 나오고, 작년 보충 설명서에서는 오트레테베레 재단 이사로도 나와요. 두 번째 이름은 피에로 반니 변호사, 도심의 법무법인 소속이고 기업 협회 사이트에 올라온 «필수 대금의 연속성»에 관한 공개서한의 공동 서명자예요.
+DARIO: E il terzo nome è il mio preferito, perché è un commercialista e ha l'aria di una persona che non scrive mai nei cataloghi. Dottor Enrico Falchi: revisore dei conti della Fondazione, amministratore non esecutivo di Verbruggen & Partner Italia, e sindaco di due società donatrici. Una persona sola che sta in tre posti, come un cameriere in un giorno di Pasqua.
+> 세 번째 이름은 제 최애예요. 회계사인데 도록에는 절대 글을 안 쓸 것 같은 분이거든요. 엔리코 팔키 박사는 재단의 감사이고, 페르브뤼헨 이탈리아의 비상임 이사이고, 기부 회사 두 곳의 감사예요. 한 사람이 세 자리에 있어요, 부활절에 웨이터 한 명이 세 테이블 보듯이요.
+CAMILLA: Qui devo fare l'avvocato del dubbio: un revisore dei conti è per mestiere in più consigli, e un economista è per mestiere in più comitati. Se tutti e tre fossero soltanto professionisti molto richiesti, non avremmo nessuna anomalia, ma solo tre curriculum pieni.
+> 여기서 난 의심의 변호인을 맡을게. 회계 감사는 직업상 여러 이사회에 있고 경제학자는 직업상 여러 위원회에 있어. 세 사람이 그냥 수요가 많은 전문가일 뿐이라면 이상 징후는 없고 이력서만 빽빽한 거야.
+LUCA: Giusta obiezione, e per questo non li chiamiamo «gli architetti». Li chiamiamo «tre nomi ricorrenti». La differenza si vede in una domanda: che cosa passa tra loro e tra i cerchi? Se passano soltanto competenze, non c'è niente. Se passano soldi e decisioni, allora la parete diventa interessante.
+> 맞는 반론이야. 그래서 우리는 이들을 «건축가들»이라고 부르지 않아. «반복 출현 이름 셋»이라고 불러. 차이는 질문 하나로 드러나. 이들 사이와 원들 사이에 무엇이 흐르는가. 전문성만 흐르면 아무것도 없어. 돈과 결정이 흐르면 그때 이 벽이 흥미로워져.
+DARIO: E qui entra la mia torta migliore. Ho incrociato i bilanci della Fondazione con le date delle quattro consultazioni. Le tre donazioni più grandi degli ultimi tre anni, ognuna sopra i duecentomila euro, sono arrivate dalla Tirrena Reti, dalla Adriatica Stoccaggi e dalla Nordsee Terminals, e ognuna è stata versata tra trenta e quarantacinque giorni prima di una consultazione.
+> 여기서 제 최고의 케이크가 나옵니다. 재단 결산서를 네 번의 의견수렴 날짜와 교차해 봤어요. 최근 3년 동안 가장 큰 기부 세 건은 각각 20만 유로가 넘고, 티레나 레티, 아드리아티카 스토카지, 노르트제 터미널스에서 왔어요. 그리고 하나하나가 의견수렴 30일에서 45일 전에 입금됐어요.
+MARIA: Tre casi non fanno una regola, fanno una domanda. Io ne ho contate venti, di donazioni, in tre anni, e sei cadono dentro una di queste finestre di quindici giorni. Le finestre coprono circa un quinto dell'anno, quindi ne aspetteremmo quattro per caso: sei è più di quattro, ma non è una prova, e la parola giusta è «coincidenza da verificare».
+> 세 건은 규칙이 아니라 질문이에요. 3년간 기부는 스무 건이고, 그중 여섯 건이 이 15일짜리 창 안에 들어가요. 창은 1년의 약 5분의 1이니 우연이면 네 건쯤 예상하죠. 여섯은 넷보다 많지만 증거는 아니고, 정확한 말은 «확인할 우연»이에요.
+DARIO: D'accordo, la torta si abbassa, ma io resto sulla dimensione delle tre donazioni. Perché i primi tre donatori non sono la panetteria del quartiere: sono tre società che hanno interessi diretti nelle garanzie di pagamento, e le loro donazioni piccole sono invece sparse nell'anno, senza nessun disegno.
+> 알겠어요, 케이크는 가라앉았지만 큰 세 건은 계속 짚을래요. 이 세 기부자는 동네 빵집이 아니에요. 지급보증에 직접 이해관계가 있는 회사 셋이고, 작은 기부들은 1년 내내 흩어져 있어서 아무 패턴이 없어요.
+VITTORIA: Questo lo segno come ipotesi di lavoro, con la nota «campione piccolo». Come lo disegniamo? Una linea tratteggiata rossa dalle tre società alla Fondazione, con la scritta «donazione», e una seconda tratteggiata dalla Fondazione all'Autorità, con la scritta «possibile influenza, non dimostrata».
+> 이건 «표본이 작음»이라는 메모를 붙여 작업 가설로 적어 둘게요. 어떻게 그리죠? 세 회사에서 재단으로 가는 빨간 점선에 «기부», 재단에서 감독청으로 가는 두 번째 점선에 «영향 가능성, 입증되지 않음»이라고 쓰면 됩니다.
+CAMILLA: Io ho una piccola aggiunta dal mio mondo. Il catalogo dell'ultima asta di beneficenza della Fondazione, quella di San Martino, ha trentaquattro lotti donati e tutti stimati da un solo perito, il professor Brancato di Palermo, quello che due anni fa aveva giudicato autentico il ritratto di Sanfilippo. Mi viene da ridere, ma ho la mano ferma: segna anche lui, grado A, perché il suo nome sta in ogni scheda.
+> 내 세계에서 나온 작은 보탬이 있어. 재단의 최근 자선 경매, 산 마르티노 경매 도록에는 기증 작품이 서른네 점인데 전부 한 명의 감정인, 팔레르모의 브란카토 교수가 평가했어. 2년 전 산필리포의 초상화를 진품이라고 판정한 그 사람이야. 웃음이 나지만 손은 안 떨려. 그 사람도 표시해 줘, A등급이야. 그의 이름이 모든 카드에 있으니까.
+LUCA: Ricordo la sua colomba pasquale. Mettilo, ma con una nota: stesso perito non vuol dire stessa regia. Un perito molto comodo può servire dieci fondazioni senza sapere niente delle altre nove.
+> 부활절 비둘기빵 이야기가 기억나는군. 표시하되 메모를 붙여. 같은 감정인이라고 같은 연출자는 아니야. 아주 편한 감정인은 나머지 아홉 곳을 하나도 모른 채 열 개 재단에 쓰일 수 있어.
+
+# SCENE 5 — IL PESO DELLE PROVE
+MARIA: Passiamo ai pesi. Il nostro sistema ha tre livelli: la A è una linea che chiunque può controllare in un registro, un bilancio, un verbale o un programma pubblicato. La B è una linea sostenuta da una sola fonte, un articolo di giornale o un'intervista, di cui non possiamo controllare l'origine. La C è un'inferenza nostra, un nome simile, un indirizzo da verificare, una coincidenza di date.
+> 이제 무게로 넘어가요. 우리 체계는 세 등급이에요. A는 누구나 등기부, 결산서, 의사록, 공개된 프로그램에서 확인할 수 있는 선이에요. B는 신문 기사나 인터뷰처럼 출처를 확인할 수 없는 단일 자료가 받치는 선이고요. C는 우리의 추론이에요. 비슷한 이름, 확인할 주소, 날짜의 우연 같은 것들이요.
+DARIO: E io li traduco in grafica, che è l'unica parte del lavoro in cui mi lasciano sbagliare con serenità. A è una linea spessa e continua, B è una linea media, C è una linea sottile tratteggiata. Il colore dice il tipo di legame, lo spessore dice quanto siamo sicuri. Due caratteristiche sulla stessa linea, e nessuno confonde più la sostanza con la prova.
+> 그리고 전 이걸 도식으로 옮겨요. 이 일에서 마음 편히 틀려도 되는 유일한 부분이죠. A는 굵은 실선, B는 중간 굵기, C는 가는 점선이에요. 색은 관계의 종류를 말하고 굵기는 우리가 얼마나 확신하는지를 말해요. 한 선에 두 가지 특성이 있으니 이제 내용과 증거를 혼동하는 사람은 없어요.
+LUCA: Aggiungo il terzo asse, il più importante e il più dimenticato: l'importanza della relazione. Una linea può essere certa e povera, come due professori che parlano nello stesso convegno, oppure incerta e ricca, come un pagamento che qualcuno ha visto soltanto una volta. Non devi mai mescolare «quanto è certo» e «quanto conta».
+> 세 번째 축을 더할게. 가장 중요하고 가장 자주 잊히는 축이야. 관계의 중요도. 선은 확실하지만 가난할 수 있어. 같은 학회에서 이야기한 두 교수처럼. 반대로 불확실하지만 풍부할 수도 있어. 누군가 한 번만 본 지급처럼. «얼마나 확실한가»와 «얼마나 중요한가»를 절대 섞지 마.
+CAMILLA: Nel mio mondo lo chiamiamo stato di conservazione e importanza storica: un dipinto in condizioni pessime può essere un capolavoro, e un'opera perfetta può essere insignificante. Mi sembra più prudente ragionare su due colonne, certezza e peso, che con un voto solo.
+> 내 세계에서는 보존 상태와 역사적 중요성이라고 불러. 상태가 최악이어도 걸작일 수 있고, 완벽해도 의미 없는 작품일 수 있어. 점수 하나보다 확실성과 무게, 두 칸으로 생각하는 게 더 신중해 보여.
+VITTORIA: Applicate subito a un esempio vero. Prendiamo la linea Renzi–Bassanelli. Che cosa abbiamo?
+> 바로 진짜 사례에 적용해 봐요. 렌치와 바사넬리 사이의 선을 봅시다. 우린 뭘 가지고 있죠?
+MARIA: Tre programmi pubblici in cui i due sono co-relatori, nel duemilaventi, nel ventidue e nel ventiquattro, e un verbale dove Bassanelli ringrazia «il dottor Renzi per l'invito». Certezza A, perché è nei documenti, ma peso basso, perché una collega che ringrazia un funzionario in un'audizione non dimostra una relazione personale.
+> 2020년, 22년, 24년의 공개 프로그램 세 건에서 두 사람은 공동 발표자이고, 의사록에는 바사넬리가 «렌치 박사님의 초대에 감사드린다»고 말한 대목이 있어요. 문서에 있으니 확실성은 A지만 무게는 낮아요. 공식 청문회에서 동료가 공무원에게 감사했다고 개인적 관계가 입증되진 않으니까요.
+DARIO: Poi la linea Bassanelli–Fondazione. Nota integrativa dell'ultimo bilancio, pagina trentuno: «Consiglio di amministrazione: Mons. Federico Longhi, segretario generale; prof.ssa Elena Bassanelli; avv. Piero Vanni; dott. Enrico Falchi, revisore». Grado A, peso alto, perché è un ruolo con una firma.
+> 그다음 바사넬리와 재단 사이의 선이에요. 최근 결산서 보충 설명서 31쪽에 이렇게 나와요. «이사회 사무총장 페데리코 롱기 몬시뇰, 엘레나 바사넬리 교수, 피에로 반니 변호사, 감사 엔리코 팔키 박사». A등급이고 무게는 높아요. 서명이 달린 직책이니까요.
+LUCA: Quindi il primo risultato forte non sta tra Roma e Oltretevere, sta dentro Oltretevere: tre dei nostri tre nomi ricorrenti sono nel consiglio della Fondazione che il monsignore dirige. Fino a qui sono dati, non teorie.
+> 그러니 첫 번째 강한 결과는 로마와 오트레테베레 사이가 아니라 오트레테베레 안에 있어. 반복해서 나오는 우리 세 이름이 몬시뇰이 이끄는 재단 이사회에 다 있다는 거야. 여기까지는 이론이 아니라 자료야.
+MARIA: E la linea Bassanelli–Verbruggen? La professoressa è indicata come «senior adviser» nella pagina dell'organigramma di Verbruggen & Partner Bruxelles. Ma la pagina non ha data, e la copia archiviata dal sito mostra che «senior adviser» è stato aggiunto nel marzo scorso. Io la metto in B, perché la fonte è una sola e non datata con certezza.
+> 그럼 바사넬리와 페르브뤼헨 사이의 선은요? 교수는 페르브뤼헨 앤드 파트너 브뤼셀의 조직도 페이지에 «시니어 어드바이저»로 나와요. 그런데 페이지에 날짜가 없고, 사이트 보관본을 보면 «시니어 어드바이저»는 지난 3월에 추가됐어요. 출처가 하나뿐이고 날짜도 불분명하니 B로 둘게요.
+DARIO: E io mi sento in dovere di essere onesto: la mia linea preferita, quella delle tre donazioni, la declasso a C con la sigla «ipotesi». Mi fa male come quando cade una crostata, ma è meglio che cada qui che davanti al magistrato.
+> 그리고 정직하게 말해야겠죠. 제가 제일 아끼는 선, 세 건의 기부 선은 «가설» 표시를 달아 C로 내릴게요. 파이가 떨어질 때처럼 아프지만 검사 앞에서 떨어지는 것보다 여기서 떨어지는 편이 나아요.
+GRAZIANI: Mi piace che qualcuno abbassi il proprio voto da solo. Un'ultima regola: ogni linea deve poter essere cancellata in cinque minuti da chi non l'ha disegnata. Se solo l'autore sa da dove viene una linea, quella linea non è un'analisi, è una convinzione.
+> 누군가 스스로 자기 점수를 내리는 건 보기 좋아. 마지막 규칙. 모든 선은 그린 사람이 아닌 다른 사람이 5분 안에 지울 수 있어야 해. 선의 출처를 그린 사람만 안다면 그 선은 분석이 아니라 신념이야.
+LUCA: Ottimo. Allora ricapitoliamo il peso in una riga per chi guarderà la mappa da dieci metri: più la linea è spessa, più è controllabile. Più è tratteggiata, più è un'ipotesi. Dario, scrivilo nell'angolo in basso, accanto alla data.
+> 좋아. 그럼 열 걸음 밖에서 지도를 볼 사람을 위해 한 줄로 정리하자. 선이 굵을수록 확인하기 쉽고, 점선일수록 가설이야. 다리오, 오른쪽 아래 날짜 옆에 적어 둬.
+
+# SCENE 6 — L'AVVOCATO DEL DIAVOLO
+MARIA: Mercoledì mattina, e comincia il mio turno preferito: faccio l'avvocato del diavolo. La regola è semplice: per ogni linea che abbiamo disegnato, io devo cercare almeno una linea che la contraddica, oppure un'altra spiegazione che non richieda nessun tavolo segreto.
+> 수요일 아침이에요. 제가 제일 좋아하는 차례가 시작돼요. 악마의 변호인 역할이요. 규칙은 간단해요. 우리가 그린 선마다 그것에 모순되는 선을 하나 이상 찾거나 비밀 테이블이 필요 없는 다른 설명을 찾아야 해요.
+DARIO: E io sono l'imputato, come ogni mercoledì: l'unica persona nella stanza che ha già in testa il finale. Maria mi guarda come mia nonna guarda la pasta che scuoce, e ha ragione, perché la mente sa fare una cosa bellissima e pericolosa: cerca solo le cose che le danno ragione.
+> 그리고 전 피고인이에요, 수요일마다 그렇듯이. 이 방에서 결말을 벌써 머릿속에 둔 유일한 사람이죠. 마리아는 할머니가 면이 퍼지는 걸 볼 때처럼 저를 봐요. 맞는 말이에요. 마음은 아름답고 위험한 일을 하나 해요. 자기가 옳다는 것만 찾는다는 거예요.
+LUCA: Si chiama bias di conferma. Se sono convinto che il tavolo ci sia, ogni donazione puntuale mi sembra un segnale, ogni nome ripetuto una cospirazione e ogni silenzio una prova. Un buon analista si accorge di quando la mappa comincia a piacergli troppo.
+> 확증 편향이라고 해. 테이블이 있다고 확신하면 정확한 시기의 기부는 신호로 보이고, 반복되는 이름은 음모로 보이고, 침묵은 증거로 보여. 좋은 분석가는 지도가 너무 마음에 들기 시작하는 순간을 알아차려.
+MARIA: Allora vi propongo tre prove di controllo. La prima: scegliere un funzionario dell'Autorità a caso, uno che non c'entra niente, e vedere se ha lo stesso numero di legami con consulenti, fondazioni e convegni. La seconda: disegnare le stesse reti per una consultazione su un altro tema, diciamo le tariffe idriche. La terza: scrivere che cosa dovremmo trovare se la nostra ipotesi fosse falsa.
+> 그럼 대조 시험 세 가지를 제안해요. 첫째, 상관없는 감독청 직원을 무작위로 하나 골라서 컨설턴트, 재단, 학회와의 연결 수가 같은지 보기. 둘째, 다른 주제, 예를 들어 수도 요금 의견수렴에서도 같은 망을 그려 보기. 셋째, 우리 가설이 틀렸다면 무엇이 보여야 하는지 적기.
+CAMILLA: La terza è la mia preferita, e la chiamiamo in restauro «la prova del fuoco spento». Prima di dire che un quadro è falso, scrivo che cosa vedrei se fosse autentico, e poi vado a cercarlo. Se non lo trovo, il dubbio resta, ma se non l'ho mai scritto prima, mi fido di me stessa troppo presto.
+> 셋째는 내가 제일 좋아해. 복원에서는 «불 꺼진 시험»이라고 불러. 그림이 가짜라고 말하기 전에 진품이라면 무엇이 보일지 적어 두고 그걸 찾으러 가. 못 찾으면 의심이 남지만, 미리 적어 두지 않았다면 나는 나 자신을 너무 일찍 믿는 거야.
+LUCA: Facciamolo subito. Falsificabile, come dicono i filosofi: che cosa vedremmo se Dario avesse torto?
+> 지금 바로 하자. 철학자들이 말하듯 반증 가능해야 해. 다리오가 틀렸다면 우리는 무엇을 보게 될까?
+DARIO: Vedremmo che le donazioni delle tre società avvengono tutto l'anno senza legame con le consultazioni. Vedremmo che altre società, concorrenti o estranee al settore, donano alla Fondazione con la stessa puntualità. E vedremmo che Falchi, Vanni e Bassanelli stanno in decine di altri consigli, senza nessun interesse comune con questo tema.
+> 세 회사의 기부가 의견수렴과 무관하게 1년 내내 이뤄지는 걸 보겠죠. 경쟁사나 업계 밖 회사들도 같은 시기에 재단에 기부하는 걸 보겠고요. 그리고 팔키, 반니, 바사넬리가 이 주제와 아무 공통 이해도 없는 수십 개의 다른 이사회에 있는 걸 보겠죠.
+MARIA: Ho già cominciato. Primo risultato: ho controllato otto donatori sotto i cinquantamila euro. Quattro hanno pagato in finestre pre-consultazione, quattro no. È una statistica ridicola, ma contraddice il tuo racconto «tutti pagano prima dei tavoli». Linea nuova: «donazioni non correlate», grado A, color grigio. La mappa deve avere anche le linee che spengono l'ipotesi.
+> 벌써 시작했어요. 첫 결과예요. 5만 유로 미만 기부자 여덟 곳을 확인했는데, 네 곳은 의견수렴 전 창 안에서 냈고 네 곳은 아니에요. 우스운 통계지만 «모두 테이블 전에 낸다»는 네 이야기와 어긋나요. 새 선은 «무관한 기부», A등급, 회색이에요. 지도엔 가설을 꺼 버리는 선도 있어야 해요.
+DARIO: Mi hai appena tolto un pezzo di tiramisù, e devo ammettere che il piatto è più sano. Quindi, la mia frase ufficiale cambia: da «le grandi donazioni arrivano prima delle consultazioni» a «le tre più grandi donazioni sono precedute da una consultazione entro quarantacinque giorni, ma il campione è piccolo e ci sono controesempi».
+> 방금 제 티라미수 한 조각을 가져가셨네요. 인정해요, 접시가 더 건강해졌어요. 그럼 제 공식 문장이 바뀌어요. «큰 기부는 의견수렴 전에 도착한다»에서 «가장 큰 세 건은 45일 안에 의견수렴이 뒤따르지만 표본이 작고 반례가 있다»로요.
+GRAZIANI: Questa frase si può difendere davanti a chiunque. L'altra non si poteva difendere neanche davanti a mia suocera. E mi piace che il controesempio compaia nella frase, non in un'appendice: se il lettore deve cercarlo, lo troverà solo quando è già convinto.
+> 이 문장은 누구 앞에서도 방어할 수 있어. 앞의 문장은 내 장모님 앞에서도 못 했을 거야. 반례가 부록이 아니라 문장 안에 있는 것도 마음에 들어. 독자가 찾아야 한다면 이미 확신한 다음에야 찾을 테니까.
+VITTORIA: Ho una domanda per la seconda prova di Maria: le tariffe idriche. A noi serve un confronto vero, e non voglio che sia troppo comodo. Maria, scegli un tema che non conosciamo, uno su cui non abbiamo nessuna preferenza.
+> 마리아의 두 번째 시험에 질문이 있어요. 수도 요금이요. 진짜 비교가 필요하고 너무 편한 비교는 싫어요. 마리아, 우리가 모르는 주제, 아무 선호도 없는 주제를 골라요.
+MARIA: Scelgo le tariffe dei rifiuti, perché è un tema noioso e pieno di consulenti. Se le stesse tre persone compaiono lì con lo stesso peso, allora il problema non è il tavolo energetico, è che a Roma c'è un gruppetto che fa tutti i convegni, e questo cambierebbe tutta la mappa.
+> 폐기물 요금을 고를게요. 지루하고 컨설턴트가 가득한 주제거든요. 같은 세 사람이 거기서도 같은 비중으로 나온다면 문제는 에너지 테이블이 아니라 로마에 모든 학회를 도는 작은 무리가 있다는 거고, 그러면 지도 전체가 달라지겠죠.
+DARIO: Posso almeno tenere una piccola linea gialla per il piacere di guardarla? Giuro che non la userò mai in un rapporto, la tengo solo come si tiene una foto della nonna nel portafoglio, con affetto e senza conseguenze.
+> 그래도 보는 즐거움으로 작은 노랑 선 하나는 남겨 둬도 될까요? 보고서에는 절대 안 쓴다고 맹세해요. 지갑 속 할머니 사진처럼 애정만 있고 결과는 없는 방식으로 갖고 있을게요.
+MARIA: Puoi tenerla, ma in un file a parte con il nome «scarti». Il cestino dei dubbi è utile: ci tornerai se una nuova prova la riporterà in vita, e saprai di non averla persa per distrazione. Nel frattempo, la mappa che mostriamo ha solo le linee che reggono.
+> 둘 수는 있어요. 대신 «폐기분»이라는 이름의 별도 파일에요. 의심의 휴지통은 쓸모가 있어요. 새 증거가 되살리면 돌아올 수 있고, 부주의로 잃은 게 아니란 걸 알게 되니까요. 그동안 우리가 보여 주는 지도엔 버티는 선만 있어요.
+LUCA: Perfetto. Domani mattina mi dici il risultato, e in quella sede decidiamo se tenere le linee o ritirarle. Ricordate: tenere una linea scomoda è disciplina, ritirarla senza lamentarsi è eleganza.
+> 좋아. 내일 아침 결과를 알려 줘. 그 자리에서 선을 유지할지 철회할지 정하자. 기억해 둬. 불편한 선을 유지하는 건 규율이고, 불평 없이 철회하는 건 우아함이야.
+
+# SCENE 7 — L'IPOTESI GALVANI
+CAMILLA: Luca, posso rubarti dieci minuti prima dell'ora di cena? Ho trovato una cosa nel catalogo di un'asta di beneficenza di trent'anni fa. L'ho digitalizzata alla biblioteca di storia dell'arte, tra le pagine scansionate dell'archivio di una vecchia fondazione. Il programma di una serata di gala, il millenovecentonovantatré, con un «Comitato d'onore».
+> 루카, 저녁 시간 전에 10분만 훔쳐도 될까? 30년 전 자선 경매 도록에서 발견한 게 있어. 미술사 도서관의 옛 재단 문서고에 스캔된 페이지 중에서 찾았어. 1993년 갈라 만찬 프로그램인데 «명예 위원회»가 있어.
+LUCA: Millenovecentonovantatré, come la filigrana della busta che ci è arrivata con la firma a uncino: una lanterna e tre onde. Dimmi pure che nel comitato c'è il nome che sto aspettando da sette giorni.
+> 1993년이라면 갈고리 서명이 든 봉투의 워터마크, 랜턴과 물결 세 개와 같은 해군. 그 위원회에 내가 이레 동안 기다린 이름이 있다고 말해 줘.
+CAMILLA: C'è scritto «avv. O. Galvani». Una sigla e un cognome, senza nome per esteso. Il programma elenca altri otto nomi, tra cui un giovane commercialista, «E. Falchi», quando Falchi aveva circa trent'anni. Una cosa che mi ha colpita è che il programma riporta come beneficiaria un'opera pia che oggi ha lo stesso indirizzo della Fondazione Oltretevere.
+> «O. 갈바니 변호사»라고 적혀 있어. 약자와 성뿐이고 이름은 풀어 쓰지 않았어. 프로그램에는 다른 이름이 여덟 개 더 있고, 그중에 젊은 회계사 «E. 팔키»가 있어. 팔키가 서른 살쯤이었을 때야. 놀라운 건, 수혜 단체가 지금 오트레테베레 재단과 같은 주소를 쓰는 자선 단체라는 거야.
+LUCA: Fermiamoci con calma. «O. Galvani» è una sigla, e di avvocati con quella sigla a Roma ne troviamo forse tre. Falchi lo conosciamo solo perché lo vediamo oggi, l'indirizzo è un'altra cosa che ho imparato a guardare con sospetto, e il programma è un documento a stampa senza firma. Quanta certezza ci dà tutto questo?
+> 차분히 멈추자. «O. 갈바니»는 약자일 뿐이고 로마에 그 약자를 쓰는 변호사는 아마 셋쯤 찾을 거야. 팔키는 오늘의 모습으로만 알고, 주소는 내가 의심하며 보는 법을 배운 대상이고, 프로그램은 서명 없는 인쇄물이야. 이 모든 게 얼마나 확신을 줄까?
+CAMILLA: Poca. Per me sta in C, con una nota: «Nome compatibile con avv. Ottone Galvani, da verificare». Il fatto che Aldo abbia riconosciuto il cappotto blu e che la ricevuta di Palermo avesse la stessa firma a uncino sono due indizi, ma tra loro non fanno ancora una linea. Un indizio più un indizio non è una prova, è un sospetto con un compagno.
+> 별로 안 줘. 내 판단으론 C야. «오토네 갈바니 변호사와 부합하는 이름, 확인 필요»라는 메모를 붙여서. 알도가 푸른 코트를 알아본 것과 팔레르모 영수증에 같은 갈고리 서명이 있었다는 건 단서 둘이지만, 둘이 합쳐도 아직 선이 못 돼. 단서 하나 더하기 단서 하나는 증거가 아니라 동행이 생긴 의심일 뿐이야.
+LUCA: Esattamente. Quindi sulla parete Galvani entra come ipotesi, un rombo vuoto con il bordo tratteggiato, e due linee sottili tratteggiate: una verso la Fondazione, grado C, e una verso Falchi, grado C. Sotto il nome scriviamo: «Ipotesi. Non confermato. Non usare in sede esterna».
+> 정확해. 그러니 벽에서 갈바니는 가설로 들어가. 점선 테두리의 빈 마름모로 그리고, 가는 점선 둘을 이어. 하나는 재단으로, 등급 C. 다른 하나는 팔키로, 등급 C. 이름 밑에는 이렇게 적자. «가설. 미확인. 외부에 쓰지 말 것.»
+CAMILLA: Mi fa piacere vederti così prudente. Quando ho visto «O. Galvani» ho sentito la stessa cosa che sento davanti a un quadro che vorrei fosse autentico: la voglia di dire sì. Ho fatto una cosa piccola ma utile: ho scritto in matita sul margine «prova contraria: dove sarebbe Galvani, se non c'entrasse?»
+> 네가 이렇게 신중해서 기뻐. «O. 갈바니»를 봤을 때 진품이길 바라는 그림 앞에서 느끼는 것과 똑같은 걸 느꼈어. 그렇다고 말하고 싶은 마음. 작고 유용한 일을 하나 했어. 여백에 연필로 이렇게 썼어. «반증. 갈바니가 무관하다면 어디에 있어야 하는가?»
+LUCA: Domanda perfetta. Se Galvani fosse davvero il disegnatore, dovremmo trovare il suo nome vicino a documenti di regole: pareri, statuti, atti notarili sui meccanismi di garanzia. Se il suo nome compare solo in cene di beneficenza, allora è un uomo anziano a cui piacciono le cene.
+> 완벽한 질문이야. 갈바니가 정말 설계자라면 규칙 문서 근처에서 그의 이름을 찾아야 해. 의견서, 정관, 보증 구조에 관한 공증 문서. 이름이 자선 만찬에만 나온다면 그냥 만찬을 좋아하는 노인이야.
+CAMILLA: E poi c'è il tema dei gradi di separazione. Tra Galvani e Renzi, secondo il disegno attuale, ci sono due passaggi: Galvani–Falchi–Verbruggen e poi Renzi, ma con due linee tratteggiate e una gialla. Un cammino lungo che passa per tre linee deboli è un cammino molto debole.
+> 그리고 분리 단계 문제도 있어. 지금 도식으로는 갈바니와 렌치 사이에 두 단계가 있어. 갈바니, 팔키, 페르브뤼헨, 그다음 렌치인데, 점선 둘과 노란 선 하나야. 약한 선 셋을 지나는 긴 경로는 매우 약한 경로야.
+LUCA: La regola che usiamo è semplice: la forza di un cammino è quella del suo anello più debole. Se tre sono A e uno è C, il cammino è C. Se qualcuno mi dice «sono a due passi dal ministro», io rispondo con una domanda: due passi di che tipo, e con quale fonte? Lo stesso vale per noi.
+> 우리가 쓰는 규칙은 간단해. 경로의 힘은 가장 약한 고리의 힘이야. 셋이 A이고 하나가 C라면 경로는 C야. 누가 «장관과 두 걸음 거리예요»라고 하면 난 이렇게 되물어. 어떤 종류의 두 걸음이고 어떤 출처인가. 우리에게도 마찬가지야.
+CAMILLA: Capito. Mi segno la tua frase per la lezione che ho promesso agli studenti del master di conservazione. Se non ti dispiace, sul mio quaderno diventa: «la catena è debole come l'anello che nessuno ha firmato». Poi cena? Io pago, tu scegli il posto, e promettiamo di non parlare di Galvani fino al caffè.
+> 알겠어. 보존 석사 과정 학생들과 약속한 수업에 네 말을 적어 둘게. 괜찮다면 내 노트에는 이렇게 쓸게. «사슬은 아무도 서명하지 않은 고리만큼 약하다.» 그럼 저녁? 내가 낼 테니 장소는 네가 골라, 그리고 커피 때까지는 갈바니 이야기를 하지 않기로 약속하자.
+LUCA: Accetto, ma scelgo io il caffè e ne beviamo uno solo, perché due caffè dopo cena sono già un'ipotesi. Andiamo da Ottavio: il banco è chiuso, ma la sorella del fornaio ha la chiave del bar accanto.
+> 받아들일게. 대신 커피는 내가 고르고 한 잔만 마시자. 저녁 먹고 두 잔은 벌써 가설이거든. 오타비오한테 가자. 노점은 닫았지만 빵집 주인 누나가 옆 바 열쇠를 갖고 있어.
+
+# SCENE 8 — I LIMITI: PRIVACY E LEGGE
+GRAZIANI: Giovedì, ore nove, la lezione che nessuno aspetta e tutti devono ascoltare. Ho rivisto la parete e mi fermo su tre punti: che cosa avete preso, da dove l'avete preso e che cosa ne farete. Se una di queste tre risposte vi imbarazza, il problema non è la mappa, è il metodo.
+> 목요일 9시, 아무도 기다리지 않지만 모두가 들어야 하는 수업이에요. 벽을 다시 보고 세 가지에서 멈췄어. 무엇을 가져왔는가, 어디에서 가져왔는가, 그걸로 무엇을 할 것인가. 이 세 대답 중 하나라도 민망하다면 문제는 지도가 아니라 방법이야.
+DARIO: Avvocato, se posso, io le ho tutte e tre pronte: ho preso nomi e cariche, dai registri e dai bilanci pubblici, per costruire una rete di relazioni professionali. Mi permetto di chiederLe soltanto che cosa si fa quando un dato è pubblico ma riguarda una persona privata.
+> 변호사님, 괜찮으시다면 세 대답을 다 준비했어요. 이름과 직책을 공개 등기부와 결산서에서 가져왔고, 직업적 관계망을 만들기 위해서예요. 하나만 여쭙고 싶어요. 자료는 공개되어 있지만 사인에 관한 것일 때는 어떻게 해야 하나요?
+GRAZIANI: Bella domanda, e la risposta è la parola più noiosa del diritto europeo: proporzionalità. Che un dato sia pubblico non significa che sia usabile senza limiti. Per i dati personali valgono finalità, minimizzazione e conservazione: raccogliamo soltanto ciò che serve allo scopo scritto, lo teniamo per il tempo necessario e poi lo cancelliamo.
+> 좋은 질문이야. 답은 유럽법에서 가장 지루한 단어, 비례성이야. 자료가 공개라고 해서 제한 없이 쓸 수 있다는 뜻은 아니야. 개인정보에는 목적, 최소화, 보존 기간이 적용돼. 적힌 목적에 필요한 것만 모으고, 필요한 기간만 보관하고, 그다음엔 지우는 거야.
+MARIA: In pratica, per i nostri nodi, che cosa significa? Perché io ho trovato l'indirizzo di casa di due persone nella visura, e ho trovato i nomi dei figli di Renzi in un articolo di un giornale locale sulla maturità.
+> 우리 노드로 치면 실제로 무슨 뜻이죠? 등기 열람에서 두 사람의 집 주소를 봤고, 지역 신문의 수능 기사에서 렌치의 자녀 이름도 찾았거든요.
+GRAZIANI: Gli indirizzi di casa non entrano nella mappa, a meno che siano la sede legale di una società e rilevino per il quesito. I figli, i familiari e le persone fuori dal fatto non entrano mai, nemmeno in nota. Un articolo sulla maturità di un ragazzo è una cosa che non avete visto, e che vi chiedo di cancellare dagli appunti stasera stessa.
+> 집 주소는 법인 소재지이면서 질문과 관련이 있지 않은 한 지도에 들어가지 않아. 자녀, 가족, 사건 밖의 사람은 주석에도 절대 넣지 않아. 수험생 아들 기사는 보지 않은 거야. 오늘 밤 안에 메모에서 지워 달라고 부탁해.
+LUCA: E le fonti? Per esempio, se un dossier trapelato sulle donazioni di quella fondazione girasse in rete, o un elenco trapelato di clienti di Verbruggen & Partner. Anche lì la regola è la stessa?
+> 출처는요? 예를 들어 그 재단의 기부에 관한 유출된 서류가 인터넷에 돌거나, 페르브뤼헨 앤드 파트너 고객이 유출된 명단이 있다면요? 거기도 같은 규칙인가요?
+GRAZIANI: No, lì la regola è più dura: i dati rubati o trapelati non entrano. Non perché siano falsi, ma perché la loro origine è un reato, e chi li usa diventa parte della catena. Non apriamo archivi violati, non entriamo in profili chiusi, non usiamo un finto nome per fare amicizia a qualcuno in rete, e non chiediamo a un collega di una banca di «controllare una cosa».
+> 아니, 거기선 규칙이 더 엄격해. 도난당하거나 유출된 자료는 쓰지 않아. 거짓이라서가 아니라 출처가 범죄이고, 쓰는 사람이 그 사슬의 일부가 되기 때문이야. 침해된 문서고를 열지 않고, 비공개 계정에 들어가지 않고, 가명으로 누군가에게 접근해 친구가 되지 않고, 은행 동료에게 «뭐 하나만 확인해 줘»라고 부탁하지도 않아.
+VITTORIA: Ricordate che il passaggio all'attività sul campo, come nel convegno di giovedì prossimo, è un'altra autorizzazione, e per quella ci sarà un'altra riunione. Qui parliamo soltanto di carta. Graziani, la diffamazione: una mappa dove accanto a un nome c'è la parola «lobbista» può diventare un'accusa se esce dalla stanza.
+> 다음 주 목요일 학회 같은 현장 활동으로 넘어가는 건 또 다른 허가이고 다른 회의가 필요해요. 여기선 서류만 말합니다. 그라치아니, 명예훼손은요? 이름 옆에 «로비스트»라고 쓰인 지도는 방 밖으로 나가면 고발이 될 수 있어요.
+GRAZIANI: Giusto. Per questo faremo due versioni della stessa mappa. La versione interna ha tutti i nodi, le note, i gradi e le ipotesi; ci lavora solo chi ha un motivo per farlo. La versione condivisibile, con la procura o con l'agenzia partner, ha soltanto linee A con le fonti riportate, e sostituisce le parole cariche con parole neutre: «amministratore», non «burattinaio».
+> 맞아. 그래서 같은 지도를 두 버전으로 만들 거야. 내부 버전은 모든 노드, 메모, 등급, 가설이 있고 이유가 있는 사람만 작업해. 검찰이나 협력 기관과 공유하는 버전은 출처가 적힌 A등급 선만 있고, 자극적인 단어는 중립적인 단어로 바꿔. «꼭두각시 조종자» 말고 «이사»라고 쓰는 거야.
+DARIO: E io ho una proposta per la legenda del file condiviso: in alto, in carattere grande, «Le relazioni rappresentate non implicano responsabilità». Così nessuno confonde una linea tra due nomi con un capo d'accusa.
+> 공유 파일의 범례에 제안이 있어요. 위쪽에 큰 글씨로 «표현된 관계는 책임을 의미하지 않는다»라고 쓰는 거예요. 그러면 두 이름 사이의 선을 기소 항목으로 오해하는 사람이 없을 거예요.
+GRAZIANI: Aggiungila, e aggiungi anche la data di raccolta, perché se tra tre mesi un amministratore si dimette, la tua mappa non deve apparire come una bugia: deve apparire come una fotografia di un giorno. E tenete un registro delle fonti: titolo, indirizzo, data di consultazione e, quando serve, una copia archiviata, perché chi controlla deve poter ripercorrere il vostro cammino.
+> 추가해. 수집 날짜도 넣어. 석 달 뒤 이사가 사임하더라도 네 지도가 거짓말처럼 보이면 안 되고 하루치 사진처럼 보여야 해. 그리고 출처 기록부를 유지해. 제목, 주소, 열람일, 필요하면 보관 사본까지. 확인하는 사람이 너희 경로를 되짚을 수 있어야 하니까.
+LUCA: Per quanto tempo teniamo tutto questo? Ho visto fascicoli di analisi sopravvivere ai loro autori, ai pensionamenti e anche a due traslochi, e ogni volta mi sono chiesto chi li stesse ancora leggendo.
+> 이걸 얼마나 보관하죠? 분석 파일이 작성자, 은퇴, 이사 두 번보다 오래 살아남는 걸 봤어요. 그때마다 지금도 누가 읽고 있을까 궁금했고요.
+GRAZIANI: Fino alla chiusura della pratica, con una revisione ogni novanta giorni: a ogni scadenza qualcuno firma che il dato serve ancora, oppure lo cancella. Quello che non serve più alla finalità scritta non lo archiviamo «per sicurezza», perché la sicurezza dei dati inutili è la prima forma di rischio.
+> 사건 종결 때까지, 그리고 90일마다 검토해. 만기마다 누군가 자료가 아직 필요하다고 서명하거나 지워. 적힌 목적에 더 쓸모 없는 건 «안전을 위해» 보관하지 않아. 쓸모없는 자료의 안전이야말로 위험의 첫 형태니까.
+MARIA: Mi sembra più prudente anche scrivere nella scheda perché una persona è nella mappa: «responsabile delle consultazioni», «consigliere della Fondazione». Così se un giorno qualcuno chiede perché c'è il professor Brancato, abbiamo una frase pronta, e la frase è scritta nel momento in cui abbiamo deciso di inserirlo.
+> 카드에 각 사람이 지도에 있는 이유도 적는 게 더 신중해 보여요. «의견수렴 담당자», «재단 이사». 그러면 언젠가 누가 브란카토 교수가 왜 있느냐고 물을 때 문장이 준비되어 있고, 그 문장은 그를 넣기로 한 순간에 쓰인 거니까요.
+GRAZIANI: Brava. Chi scrive il perché prima, non lo inventa dopo. Un'ultima cosa: la mappa non vi autorizza a fare niente. Non è un mandato, non è un'indagine, non è una scusa per chiamare «per curiosità» una segretaria. Se la mappa diventa il motivo per superare un limite, la strappo io con le mie mani.
+> 잘했어. 이유를 먼저 쓰는 사람은 나중에 지어내지 않아. 마지막으로, 지도는 너희에게 아무것도 허락하지 않아. 영장도 수사도 아니고, «궁금해서» 비서에게 전화할 핑계도 아니야. 지도가 선을 넘는 이유가 된다면 내가 직접 손으로 찢을 거야.
+
+# SCENE 9 — [일상] APERITIVO IN VIA DEL MOLO
+DARIO: Venerdì sera, la settimana è finita e il mio lavoro più duro comincia adesso: scegliere che cosa bere. Questo bar della Garbatella ha un bancone di marmo e una cameriera che sembra la zia di tutti, e il suo spritz arriva con olive, patatine e una pizzetta che farebbe piangere un critico. Cameriera, una bruschetta in più, per carità.
+> 금요일 저녁입니다. 한 주가 끝났고 제 가장 어려운 일이 이제 시작돼요. 뭘 마실지 고르는 일이죠. 가르바텔라의 이 바는 대리석 카운터가 있고 모든 사람의 이모처럼 보이는 종업원이 있어요. 스프리츠는 올리브, 감자칩, 평론가도 울릴 피체타와 함께 나와요. 종업원 아주머니, 브루스케타 하나만 더 부탁드려요.
+CAMILLA: Io prendo un bicchiere di bianco e un paio di olive, che il mio laboratorio in settimana mi ha insegnato a rispettare la sobrietà. Luca, tu sei strano stasera: hai ordinato un Campari soda, e sorridi. Sono quasi dieci giorni che non ti vedo sorridere senza che ci sia un caffè nei paraggi.
+> 난 화이트 와인 한 잔과 올리브 몇 개. 이번 주 작업실이 검소함을 존중하는 법을 가르쳐 줬거든. 루카, 오늘 저녁엔 이상해. 캄파리 소다를 시켰고 웃고 있어. 근처에 커피가 없는데 네가 웃는 걸 본 지 거의 열흘 만이야.
+LUCA: Sorrido perché la parete è chiusa. Quarantatré nodi, sessantadue linee, di cui trentuno A. È la prima volta in questo lavoro che ho lasciato un muro con più certezze dichiarate che speranze. Maria, tu hai la faccia di chi ha ancora una critica da fare.
+> 벽이 마무리돼서 웃는 거야. 노드 43개, 선 62개, 그중 31개가 A야. 이 일을 하며 벽에 희망보다 밝혀진 확실성이 더 많은 건 처음이야. 마리아, 아직 비판 하나가 남은 얼굴이네.
+MARIA: Una sola, e piccola: la mappa è corretta, ma se la guardo da due metri non capisco quale sia la storia. Sono tutti gli ingredienti, e manca il piatto. Per chi non ha trascorso cinque giorni a disegnarla, la mappa è un labirinto, e la cosa più difficile non è costruirla, è mostrarla.
+> 하나만, 작은 거예요. 지도는 정확한데 2미터 밖에서 보면 이야기가 뭔지 모르겠어요. 재료는 다 있는데 요리가 없어요. 닷새 동안 그린 적 없는 사람에게는 이 지도가 미로예요. 가장 어려운 건 만드는 게 아니라 보여 주는 거예요.
+DARIO: Qui ti fermo, perché è il mio terreno. Una buona mappa ha una domanda nel titolo, tipo «Chi decide le garanzie di pagamento?», e non «La rete dei cattivi». Poi ha pochi nodi grandi e molti piccoli, così lo sguardo va dove deve andare, e una legenda con quattro simboli e non quaranta.
+> 여기서 끼어들게요, 제 영역이라서요. 좋은 지도는 제목에 질문이 있어요. «지급보증은 누가 결정하는가?» 같은 거요. «악당들의 망»이 아니라요. 그리고 큰 노드는 적고 작은 노드는 많아서 시선이 가야 할 곳으로 가고, 범례는 마흔 개가 아니라 네 개의 기호만 있어요.
+CAMILLA: Aggiungo il punto di vista di chi espone quadri: la didascalia. Sotto la mappa serve una frase di una riga che dica che cosa si vede e che cosa non si vede. Una cosa come: «Sono rappresentate le relazioni documentate tra otto persone e tre organizzazioni; non è dimostrato che i fatti siano collegati». Se manca quella frase, chi guarda aggiunge la sua.
+> 그림을 전시하는 사람의 관점에서 하나 더. 캡션이에요. 지도 밑에 무엇이 보이고 무엇이 보이지 않는지 말하는 한 줄이 필요해요. 예를 들면 이래요. «여덟 명과 세 조직 사이의 문서로 확인된 관계를 표시했으며, 사실들이 서로 연결되어 있다는 점은 입증되지 않았다.» 그 문장이 없으면 보는 사람이 자기 문장을 더해요.
+LUCA: E io direi che la prova è chiedere a qualcuno di spiegarla in trenta secondi, senza guardare la parete. Stasera facciamolo con Maria: la leggo come se fossi il Direttore e tu devi dirmi chi sono gli attori, che cosa sta succedendo e che cosa non sappiamo.
+> 그리고 난 시험이 있다고 봐. 벽을 보지 않고 30초 안에 설명해 보라고 시키는 거야. 오늘 저녁 마리아와 해 보자. 내가 국장인 것처럼 읽고, 너는 등장인물이 누구고 무슨 일이 일어나고 있으며 우리가 모르는 게 뭔지 말해야 해.
+MARIA: Va bene. A Roma c'è un'Autorità che decide le regole sulle garanzie di pagamento; a Bruxelles c'è un consiglio con una direzione che discute le stesse regole; nella città del Vaticano, anzi, accanto, a Oltretevere, c'è una fondazione di carità che riceve donazioni da società del settore. Tre persone siedono nel consiglio della Fondazione, e due di esse compaiono anche altrove, in Authority e in una società di consulenza.
+> 좋아요. 로마에는 지급보증 규칙을 결정하는 감독청이 있어요. 브뤼셀에는 같은 규칙을 논의하는 위원회와 총국이 있고요. 바티칸 도시, 정확히는 그 옆 오트레테베레에는 업계 회사들에게서 기부를 받는 자선 재단이 있어요. 재단 이사회에 세 사람이 있고 그중 둘은 감독청과 컨설팅 회사 같은 다른 곳에도 나와요.
+LUCA: Quasi bene, ma nella tua frase ho sentito un verbo di troppo: «decide», «discute», «riceve». Sono verbi della mappa, e li abbiamo sostenuti con documenti. Però «siedono» e «compaiono» sono verbi diversi: il primo è un ruolo, il secondo una presenza. Se mescoli le due parole, il Direttore capisce una rete che noi non abbiamo disegnato.
+> 거의 좋아, 그런데 네 문장에서 동사 하나가 과했어. «결정한다», «논의한다», «받는다»는 지도의 동사이고 문서로 뒷받침돼. 하지만 «앉아 있다»와 «나타난다»는 달라. 앞은 역할이고 뒤는 출현이야. 두 말을 섞으면 국장은 우리가 그리지 않은 망을 이해하게 돼.
+DARIO: Bravo Luca, io avrei lasciato correre solo perché il suo spritz si stava scaldando. Cameriera, ancora una pizzetta, grazie. E per finire, una cosa sul colore: non usate il rosso per le linee che non sono provate. Il rosso grida, e noi vogliamo che la mappa parli sottovoce.
+> 잘했어요, 루카. 전 마리아의 스프리츠가 미지근해져서 그냥 넘어갔을 거예요. 아주머니, 피체타 하나 더 부탁드려요. 마지막으로 색 이야기를 하나 할게요. 입증되지 않은 선에는 빨강을 쓰지 마세요. 빨강은 소리를 지르고, 우리는 지도가 낮은 목소리로 말하길 바라니까요.
+VITTORIA: Mi sono unita da due minuti e ho già sentito quattro buone regole. Brindiamo a una parete che ha più domande che accuse. Alla vostra, e ricordate che martedì prossimo nessuno di voi resterà a casa a pensare ai nodi: dalle dieci del mattino saremo tutti nella sala dell'hotel, e il tavolo è già preparato.
+> 2분 전에 합류했는데 벌써 좋은 규칙을 넷이나 들었네요. 비난보다 질문이 더 많은 벽을 위해 건배해요. 여러분을 위하여. 그리고 기억해요. 다음 주 화요일에 노드를 생각하며 집에 있을 사람은 없어요. 오전 10시부터 모두 호텔 회의장에 있고 테이블은 이미 차려져 있어요.
+CAMILLA: Hai detto martedì, Vittoria, ma il convegno è giovedì. Se ci tieni a non perdere nessuno, correggi.
+> 화요일이라고 했는데 학회는 목요일이에요, 비토리아. 아무도 놓치고 싶지 않다면 정정하세요.
+VITTORIA: Giovedì, naturalmente, ed è il segno che la settimana è lunga. Brindiamo comunque: all'ordine, ai dubbi e ai nodi che non sono ancora linee.
+> 물론 목요일이죠. 한 주가 길었다는 증거예요. 어쨌든 건배해요. 질서와 의심, 그리고 아직 선이 되지 못한 노드를 위하여.
+
+# SCENE 10 — [일상] TELEFONATA DI FAMIGLIA
+TERESA: Pronto, Luca? Finalmente. Sono le nove di domenica sera e tu non sei venuto a pranzo, e io ho fatto le lasagne, le tue, con il ragù che si schiaccia con il cucchiaio. Tuo padre ha mangiato la tua porzione e la sua, e ora ha il mal di stomaco e la citazione pronta.
+> 여보세요, 루카? 드디어 받네. 일요일 저녁 9시인데 너는 점심에 안 왔고, 나는 네 라자냐를 만들었어. 숟가락으로 눌러지는 라구로. 네 아버지가 네 몫이랑 당신 몫을 다 먹고 지금 배탈이 났는데 인용문까지 준비해 두셨단다.
+ALDO: «Essere o non essere, questo è il dilemma», e oggi la risposta era: mangiare o non mangiare, purtroppo ho mangiato. Luca, figlio mio, tua madre dice che lavori troppo, io dico che lavori nel modo giusto, cioè in silenzio, e ti ho riservato un angolo di casa dove nessuno ti suggerisce, perché sei sempre stato il solo attore che non ha bisogno del suggeritore.
+> «있느냐 없느냐, 그것이 문제로다.» 오늘의 답은 먹느냐 안 먹느냐였고 아쉽게도 먹었다. 루카, 아들아, 네 엄마는 네가 너무 일한다고 하고 나는 네가 올바르게, 즉 조용히 일한다고 한다. 그래서 집 안에 네 자리를 하나 남겨 뒀지. 아무도 대사를 불러 주지 않는 자리야. 너는 프롬프터가 필요 없는 유일한 배우니까.
+LUCA: Papà, ti ho detto mille volte che non sono un attore. Mamma, scusa per il pranzo, sono stato quattro giorni dietro una parete bianca, e sabato ho dormito dodici ore. Appena posso, torno e mangio la teglia intera. Giuro che non è una promessa da attore.
+> 아빠, 제가 배우가 아니라고 천 번은 말했잖아요. 엄마, 점심 못 간 건 죄송해요. 나흘 동안 흰 벽 앞에 있었고 토요일엔 열두 시간을 잤어요. 가능해지면 바로 가서 팬 하나를 통째로 먹을게요. 배우의 약속이 아니라고 맹세해요.
+TERESA: Mangia un po' meglio, Luca, ti metto un po' di ragù nel contenitore e te lo porta Marta domani mattina con i maritozzi. Dimmi almeno che cosa c'era su questo muro bianco. Uno scherzo? Un quadro? Hai cominciato a dipingere come tuo padre quando faceva il suggeritore e voleva diventare scenografo?
+> 좀 제대로 먹어, 루카. 용기에 라구를 조금 담아 둘 테니 내일 아침 마르타가 마리토초랑 같이 가져다줄 거야. 적어도 그 흰 벽에 뭐가 있었는지만 말해 보렴. 농담이니? 그림이니? 네 아버지가 프롬프터 하면서 무대 미술가가 되고 싶어 했던 것처럼 그림이라도 시작한 거야?
+LUCA: Era una specie di grande albero genealogico, mamma, ma di persone che non sono parenti. Si disegnano le persone, si tirano le linee, e ogni linea vuole una ragione. Non è una cosa segreta: è come quando tu ricostruisci chi è il cugino della moglie del fornaio.
+> 큰 가계도 같은 거예요, 엄마. 그런데 친척이 아닌 사람들의 가계도요. 사람을 그리고 선을 긋고, 선마다 이유가 필요해요. 비밀스러운 일이 아니에요. 엄마가 빵집 주인 부인의 사촌이 누구인지 따져 보는 것과 같아요.
+MARTA: Ti ho sentito dalla cucina, e confermo: la mamma lo fa tutti i giorni al mercato. Una volta ha scoperto che il nostro nuovo fornitore era il nipote di una signora che aveva litigato con la zia Nina nel settantotto. Ho tenuto il fornitore, ma ho tolto la zia dalla lista degli inviti.
+> 주방에서 다 들었어. 인정해, 엄마는 매일 시장에서 그걸 해. 한 번은 우리 새 납품업자가 1978년에 니나 이모와 다툰 어떤 부인의 조카라는 걸 알아냈지. 납품업자는 유지했지만 이모는 초대 명단에서 뺐어.
+TERESA: Vedi, Marta, ecco perché la tua parente non invitata continua a salutarmi con la mano da lontano: a me i legami li ricordo, anche i brutti. Luca, a Natale in tavola sarete in nove, con Tina, con Don Pino che forse scende da Palermo e con i due vicini del terzo piano, e per i vicini voglio due tagli diversi di arrosto.
+> 봐라, 마르타. 그래서 초대하지 않은 네 친척이 멀리서 계속 내게 손을 흔드는 거야. 나는 인연을 다 기억하거든, 나쁜 것까지. 루카, 크리스마스 식탁엔 아홉 명이 앉을 거야. 티나, 어쩌면 팔레르모에서 올라올 돈 피노, 3층 이웃 둘까지. 이웃들을 위해 구이는 두 가지 부위로 준비할 거란다.
+LUCA: Nove, ma se il numero resta dispari è un bel segno: significa che c'è sempre uno che porta il dolce. Mamma, segna anche Tina nella lista dei nomi, che per lei farò una mappa speciale: «Tina e i suoi cugini in tre teatri», con linee spesse e senza ipotesi.
+> 아홉이면 홀수라서 좋은 징조예요. 늘 디저트를 가져오는 사람이 하나 있다는 뜻이니까요. 엄마, 티나도 명단에 적으세요. 티나를 위해선 특별한 지도를 만들게요. «세 극장에 있는 티나의 사촌들», 굵은 선만 있고 가설은 없는 걸로요.
+ALDO: In teatro si chiama «il copione dei parenti»: se in una commedia un conte è cugino di un notaio, tutto il secondo atto ha un'altra musica. Io, per esempio, ho una mappa nella testa: ricordi la signora Tina, che veste tutti? Ecco, lei sa chi è cugino di chi in tre teatri e due ospedali, e non ha mai scritto niente su un muro.
+> 극장에선 «친척 대본»이라고 해요. 희극에서 백작이 공증인의 사촌이면 2막 전체의 음악이 달라지거든요. 나도 머릿속에 지도가 있다. 모두를 입히는 티나 아주머니를 기억하니? 그분은 세 극장과 두 병원에서 누가 누구의 사촌인지 알지만 벽에 한 줄도 적은 적이 없어.
+LUCA: Vedi, papà, hai appena spiegato la parte difficile: chi lo sa a memoria deve poterlo dire anche con una prova. Quando Tina dice «è cugino», io chiedo «chi te l'ha detto, e quando». Ma se mi dai la lista dei teatri, io la metto in un nodo.
+> 보세요, 아빠. 어려운 부분을 방금 설명하셨어요. 기억으로 아는 사람도 증거를 들어 말할 수 있어야 한다는 거요. 티나가 «사촌이야»라고 하면 저는 «누가 말했고 언제?»라고 물어요. 하지만 극장 목록을 주신다면 노드 하나에 넣을게요.
+TERESA: E adesso basta con le mappe. Ti ho raccolto un pezzo di crostata, la ricotta di Ottavio e due carciofi alla giudia, e Marta ti porta tutto. Mi raccomando, riposati, che giovedì hai quella cosa importante.
+> 이제 지도 얘기는 그만. 크로스타타 한 조각, 오타비오네 리코타, 카르초피 알라 주디아 두 개를 챙겨 놨어. 마르타가 다 가져다줄 거야. 꼭 쉬어. 목요일에 중요한 일이 있다며.
+LUCA: Come lo sai, mamma? Non ti ho detto che giovedì c'è qualcosa di importante.
+> 엄마가 어떻게 알아요? 목요일에 중요한 일이 있다고 말한 적 없는데요.
+TERESA: Me l'hanno detto i tuoi occhi: una madre ha una mappa più antica di qualsiasi parete. Il tuo sorriso a pranzo di venerdì, la tua faccia oggi, tutto quadra. E poi Dario ha chiesto a Marta due ore fa un vassoio di dolci per «un convegno». Uno dei tuoi mi ha tradito con la crema pasticciera.
+> 네 눈이 말해 줬지. 엄마의 지도는 어떤 벽보다 오래됐단다. 금요일 점심 때 네 웃음, 오늘 네 얼굴, 모든 게 맞아떨어져. 게다가 두 시간 전에 다리오가 마르타에게 «학회»에 쓸 디저트 쟁반을 주문했거든. 네 동료 하나가 커스터드 크림 때문에 나를 배신했구나.
+MARTA: Il vassoio è per l'ufficio, non per il convegno, mamma. E Luca, non guardare me: io ho solo preso l'ordine, senza fare nessun collegamento. Se fai due più due da sola, è problema tuo.
+> 쟁반은 사무실용이지 학회용이 아니야, 엄마. 그리고 루카, 날 쳐다보지 마. 난 주문만 받았지 아무 연결도 안 했어. 혼자 둘 더하기 둘을 하는 건 엄마 문제야.
+ALDO: E qui, figlio mio, tua sorella ha detto una frase degna del terzo atto: «due più due, da sola». Chi disegna le linee senza prove ha già scritto il finale. Buonanotte, Luca. Riposa, che domani il sipario è ancora chiuso e giovedì si apre.
+> 그리고 여기서 네 동생이 3막에 어울리는 대사를 했구나. «둘 더하기 둘, 혼자서.» 증거 없이 선을 긋는 사람은 이미 결말을 써 버린 거란다. 잘 자, 루카. 쉬어라. 내일은 아직 막이 닫혀 있고 목요일에 열려.
+LUCA: Buonanotte a tutti, e mamma, grazie del ragù. Ti prometto che giovedì sera ti racconto qualcosa, anche se è una cosa vuota di nomi. Un abbraccio a papà e un altro a Marta, che mi ha già mandato un messaggio con scritto «tua madre è peggio di un servizio segreto».
+> 모두 잘 자요. 엄마, 라구 고마워요. 목요일 저녁에 뭔가 이야기해 드릴게요. 이름이 없는 이야기라도요. 아빠께 포옹을, 마르타에게도 한 번 더요. 벌써 «엄마는 정보기관보다 무서워»라고 문자를 보냈네요.
+DARIO: Luca, scusa l'ora, ma ho un messaggio che non può aspettare. Alle ventidue e quaranta sul sito del convegno è comparso il programma aggiornato: la tavola rotonda di giovedì pomeriggio, «Garanzie, continuità, fiducia», con moderatrice la professoressa Bassanelli, ospite d'apertura il dottor Renzi, intervento centrale di Hans Verbruggen e, per il saluto finale, monsignor Longhi.
+> 루카, 늦은 시간에 미안하지만 기다릴 수 없는 메시지가 있어요. 22시 40분에 학회 사이트에 갱신된 프로그램이 올라왔어요. 목요일 오후 원탁회의 «보증, 연속성, 신뢰»에 진행자는 바사넬리 교수, 개막 초청 연사는 렌치 박사, 중심 발표는 한스 페르브뤼헨, 마무리 인사는 롱기 몬시뇰이에요.
+LUCA: Quattro nomi, tre circoli e un solo palco. Leggimi la riga sotto il programma: chi c'è nel tavolo di cena dopo la tavola rotonda?
+> 이름 넷, 원 셋, 무대 하나. 프로그램 밑줄을 읽어 줘. 원탁회의 뒤 만찬 테이블에는 누가 있어?
+DARIO: Cena a inviti, «tavolo riservato di preparazione», dodici posti, nessun elenco pubblico. Tutto quello che nei nostri sessantadue archi era tratteggiato, giovedì sera sta seduto allo stesso tavolo, a mangiare. E se mi permetti la battuta, il vero antipasto del convegno siamo noi.
+> 초대 만찬, «준비를 위한 예약 테이블», 열두 자리, 공개 명단은 없어요. 우리 선 62개 중 점선이던 모든 것이 목요일 저녁 같은 테이블에 앉아서 식사를 해요. 농담 한마디만 하자면, 학회의 진짜 전채는 우리예요.
+LUCA: Domani mattina, alle otto, tutta la squadra, e porta la mappa pulita, senza il giallo e senza la teoria della carbonara. Questa volta la mappa si ferma, e andiamo a guardare i nodi in faccia.
+> 내일 아침 8시에 팀 전원 모여. 노랑 선도 카르보나라 이론도 뺀 깨끗한 지도를 가져와. 이번엔 지도가 멈추고 우리가 노드의 얼굴을 직접 보러 가는 거야.
+
+# EXPRESSIONS
+Chi lo dice? Con quale fonte? | 누가 그렇게 말하나? 어떤 출처로? | 주장 앞에서 묻는 기본 질문
+Un conto è esserci, un altro è essere legati. | 거기 있는 것과 묶여 있는 것은 별개다. | 같은 행사 출석과 실제 관계의 구분
+chi, con chi, in quale modo, secondo quale fonte, in quale data | 누가, 누구와, 어떤 방식으로, 어떤 출처로, 언제 | 엣지를 한 문장으로 쓰는 공식
+fonti aperte | 공개 출처 | 합법적 정보 수집의 범위
+gradi di separazione | 분리 단계 | 사람 사이의 연결 단계 수
+bias di conferma | 확증 편향 | 자기 가설을 지지하는 것만 찾는 경향
+Tre casi non fanno una regola, fanno una domanda. | 세 건은 규칙이 아니라 질문이다. | 작은 표본에 대한 경고
+coincidenza da verificare | 확인할 우연 | 가설과 결론 사이의 표현
+Mi sembra più prudente... | ~하는 편이 더 신중해 보입니다 | 의견을 부드럽게 제안
+Se non sbaglio, | 제가 틀리지 않았다면, | 가설을 말할 때의 완충 표현
+campione piccolo | 작은 표본 | 통계적 한계를 밝히는 메모
+una linea ritirata | 철회한 선 | 분석에서 선을 지우는 일도 성과
+la forza di un cammino è quella del suo anello più debole | 경로의 힘은 가장 약한 고리의 힘이다 | 약한 연결이 섞인 경로의 평가
+finalità, minimizzazione e conservazione | 목적, 최소화, 보존 | 개인정보 처리의 세 원칙
+Le relazioni rappresentate non implicano responsabilità. | 표현된 관계는 책임을 의미하지 않는다. | 공유용 지도의 면책 문구
+Ti metto un po' di salsa verde in più. | 살사 베르데를 좀 더 얹어 줄게. | 시장 노점 주인의 인심
+Mangia un po' meglio. | 좀 제대로 먹어라. | 어머니식 식사 걱정
+tavolo riservato di preparazione | 준비를 위한 예약 테이블 | 4부의 핵심 이미지
