@@ -1,0 +1,474 @@
+# META
+part: 5
+ep: 7
+title_it: Le liste
+title_ko: 명부
+subtitle: 2월 3일 월요일~4일 화요일 — 새벽 7시 팔라초 앞 카페, 기부자 등록부 1,847줄, 세 개의 출처 규칙, 테스타초 점심, 재산공개서 속 «적당히 싼» 그림들, 나폴리에서 온 루카의 전화, «골포 에네르지아»가 두 정당에 낸 돈, 그리고 밀라노 «스투디오 베를라토»의 «무상 대여 작품»
+level: A2 일상 + B1 서사 + B2 전문(공개 재무정보 분석)
+setting: 로마 2월 3일(월) 07:00 팔라초 앞 카페 «바 아우로라» → 08:30 회의실 → 10:00 분석실 → 13:15 테스타초 «트라토리아 네리나» → 15:00 카밀라 실험실 → 18:10 루카 전화(나폴리) → 2월 4일(화) 07:40 분석실 → 10:30 그라치아니 → 19:00 알도 전화 → 21:10 분석실
+technique: 공개 재무정보 분석 — 후보·정당·재단이 법에 따라 공개한 문서(재산공개서, 정당·재단 재무보고서, 기부자 등록부)만으로 «누가·얼마를·언제·누구에게»를 표로 만든다. 규칙 셋: ① 사실은 서로 독립된 출처 세 곳에서 확인되기 전에는 가설이다, ② 이름·주소·날짜를 정규화해서 맞춰 본다(표기 변형, 같은 주소, 같은 날), ③ 법정 기준선(공개 의무 금액) 바로 아래에 몰린 금액과 사건 직후 24시간에 몰린 날짜는 설명이 필요한 패턴이지 증거가 아니다.
+note: 로마에 남은 다리오·마리아·카밀라는 법이 공개하라고 정한 문서만으로 기부자 등록부와 재산공개서를 대조하고, 그라치아니에게서 법정 기준선과 사용 한계를 배우며, 나폴리의 루카와 전화로 정보를 맞춰 봅니다. 모든 정당·재단·기업·인물·법 조항은 허구이며 실제와 무관합니다. 표현 초점: 숫자와 날짜 말하기(per un totale di, entro ventiquattro ore), 확인과 가설 구분(risulta, a quanto pare, è da verificare), 출처 세기(la regola dei tre).
+next: 5부 8화: 2월 10일 월요일 17시, 루카는 로마에서 «파토 나치오날레»의 의원 안드레아 벨리니를 공식 면담합니다. 질문을 어떻게 준비하고, 무엇을 묻지 않아야 하며, 면담 한 시간 동안 무엇을 읽어야 하는지가 시작됩니다.
+
+# CAST
+DARIO | 다리오 피오레 — 분석관, 등록부를 표로 만들고 음식 비유를 쏟아냄
+MARIA | 마리아 보르그 — 분석가, 이름과 날짜를 정규화하고 출처 등급을 매김
+CAMILLA | 카밀라 데 안젤리스 — 감정사, 재산공개서 속 미술품 신고가를 시장 감각으로 비교함
+GRAZIANI | 그라치아니 변호사 — 법무 책임자, 법정 기준선과 공개 문서 사용 한계를 설명함
+VITTORIA | 비토리아 코르시니 — AISE 작전국장, 점심 식탁에서 진짜 지시를 내림
+LUCA | 루카 베네데티(위장 신분 «루카 마리니») — 나폴리에서 전화로 보고함
+ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터, 전화로 극장식 조언을 함
+TERESA | 테레사 베네데티 — 루카의 어머니, 전화 뒤에서 일요일 점심을 챙김
+GIORGIA | 조르자 — 팔라초 앞 카페 «바 아우로라»의 바리스타(이번 화 한정)
+NERINA | 네리나 — 테스타초 트라토리아 주인(70대, 이번 화 한정)
+
+# SCENE 1 — IL CAFFÈ DELLE SETTE [일상]
+GIORGIA: Buongiorno, ragazzi! Sono le sette in punto e voi due siete già qui con la faccia di chi ha dormito poco: due cappuccini, un caffè lungo per la signorina e un cornetto alla crema per il signore, giusto? Oggi la crema è fatta da me, quindi se non vi piace vi prego di mentire con dignità.
+> 안녕하세요, 두 분! 정각 일곱 시인데 벌써 잠 못 잔 얼굴로 와 계시네요. 카푸치노 둘, 아가씨 몫으로 룽고 하나, 신사분 몫으로 크림 코르네토 하나, 맞죠? 오늘 크림은 제가 직접 만들었으니 맛이 없으면 품위 있게 거짓말해 주세요.
+
+DARIO: Giorgia, tu mi leggi nel pensiero e nella glicemia: alla crema, caldo, e se hai ancora un cornetto all'albicocca tienilo da parte per Maria, che stamattina ha bisogno di zucchero come un foglio di calcolo ha bisogno di colonne. Io intanto ti giuro che la tua crema è meglio della mia, e la mia è già buona.
+> 조르자, 너는 내 생각과 혈당까지 읽는구나. 크림, 따뜻하게, 살구 코르네토가 남았으면 마리아 몫으로 빼 둬. 오늘 아침 마리아한테는 스프레드시트에 열이 필요한 만큼 설탕이 필요하거든. 네 크림이 내 것보다 낫다고 맹세할게, 내 것도 이미 훌륭하지만.
+
+MARIA: Io ho bisogno soprattutto di silenzio, Dario, perché venerdì sera è uscito il nuovo Registro dei contributi e io ho passato il fine settimana con un file di milleottocentoquarantasette righe che mi guardava dallo schermo come un cane che vuole uscire. Tre colonne vuote mi fanno meno paura di mille righe piene.
+> 나는 무엇보다 조용함이 필요해, 다리오. 금요일 저녁에 새 기부 등록부가 나왔고, 나는 주말 내내 1,847줄짜리 파일과 보냈거든. 산책 나가고 싶은 개처럼 화면에서 나를 쳐다보더라. 빈 칸 세 개가 가득 찬 천 줄보다 덜 무서워.
+
+GIORGIA: Registro, righe, colonne... io non voglio sapere che lavoro fate, ma da quando venite qui ho capito una cosa: chi lavora con i numeri beve il caffè in silenzio e chi lavora con le parole lo beve parlando. Voi due, stranamente, fate tutte e due le cose.
+> 등록부, 줄, 칸... 두 분이 무슨 일을 하는지 알고 싶진 않지만, 여기 오시고 나서 한 가지는 알았어요. 숫자 다루는 사람은 조용히 커피를 마시고 말 다루는 사람은 떠들면서 마셔요. 두 분은 이상하게도 둘 다 하시네요.
+
+DARIO: Noi lavoriamo in un ufficio di statistica, Giorgia, quindi per definizione contiamo le cose che gli altri preferiscono non contare. Oggi, per esempio, contiamo quante volte una persona ha scritto il proprio nome in modo diverso, e ti assicuro che è più divertente di quanto sembri.
+> 우리는 통계 사무실에서 일해, 조르자. 그러니 정의상 다른 사람들이 세지 않으려는 것들을 세지. 오늘은 예를 들어 한 사람이 자기 이름을 몇 번이나 다르게 썼는지 세는데, 보기보다 훨씬 재미있다고 장담해.
+
+MARIA: Il punto, però, è che nel registro la stessa società può comparire come «Golfo Energia S.r.l.», come «Golfo En. srl» e perfino come «Società Golfo Energia» con due spazi dopo la «G». Per un computer sono tre aziende diverse, per un'analista sono un solo mal di testa.
+> 하지만 문제는 등록부에서 같은 회사가 «골포 에네르지아 S.r.l.», «골포 에네르지아 srl», 심지어 «G» 뒤에 공백이 두 칸 있는 «소치에타 골포 에네르지아»로도 나온다는 거야. 컴퓨터에게는 세 회사지만 분석가에게는 두통 하나야.
+
+GIORGIA: Ah, come i clienti che ordinano «un caffè» e poi «un espresso» e poi «un nero» e tutti e tre sono lo stesso signore del tavolo sei. Io li metto nello stesso scontrino da dieci anni e non ho mai sbagliato.
+> 아, 「커피 한 잔」 하고 「에스프레소」 하고 「검은 거」를 시키는데 셋 다 여섯 번 테이블 아저씨인 손님들 같네요. 저는 십 년째 그걸 한 영수증에 묶는데 한 번도 안 틀렸어요.
+
+DARIO: Giorgia, hai appena descritto la normalizzazione dei dati meglio di un manuale: stesso signore, stesso tavolo, scontrini diversi. Se un giorno ti stufi del bar, ho un posto per te nel mio gruppo, con il caffè gratis e la crema fatta da te.
+> 조르자, 방금 교과서보다 더 잘 데이터 정규화를 설명했어. 같은 아저씨, 같은 테이블, 다른 영수증. 언제 바에 질리면 우리 팀에 자리가 있어. 커피는 공짜고 크림은 네가 만들고.
+
+MARIA: Ci siamo, il cornetto è finito e il mio caffè è già freddo, quindi significa che siamo in ritardo. Giorgia, segna tutto a mio nome come sempre, e domani se vedi arrivare un uomo con la valigetta del computer e l'aria stanca, è un collega che torna da Napoli: dagli un caffè doppio e non fargli domande.
+> 다 됐네, 코르네토는 끝났고 내 커피는 벌써 식었으니 우리가 늦었다는 뜻이야. 조르자, 평소처럼 내 이름으로 달아 놔. 그리고 내일 컴퓨터 가방을 들고 피곤한 얼굴로 오는 남자가 보이면 나폴리에서 돌아온 동료니까, 더블 커피를 주고 질문은 하지 마.
+
+GIORGIA: Napoli? Allora gli faccio anche il caffè con la schiuma di zucchero, come lo fanno loro, e gli lascio il bicchierino d'acqua. Andate pure, e portate rispetto ai vostri numeri: sono l'unica cosa che non vi risponde male la mattina.
+> 나폴리요? 그럼 그분들 식으로 설탕 거품을 얹은 커피도 만들고 물 한 잔도 곁들일게요. 가세요, 그리고 숫자들한테 예의 차리세요. 아침에 말대꾸 안 하는 건 걔네뿐이니까요.
+
+DARIO: Un'ultima cosa prima di salire: la regola della giornata la scrivo qui sul tovagliolino, così se la perdiamo possiamo sempre recuperarla dal cestino. «Un'informazione non è un fatto finché non la vedi in tre posti diversi». Chi la dimentica paga il caffè a tutti.
+> 올라가기 전에 하나만: 오늘의 규칙을 여기 냅킨에 적을게, 잃어버려도 쓰레기통에서 건질 수 있게. «정보는 서로 다른 세 곳에서 보기 전에는 사실이 아니다.» 잊는 사람이 모두에게 커피를 사는 거야.
+
+MARIA: Accetto la regola e la perfeziono: tre posti diversi e indipendenti, perché un'informazione copiata tre volte dalla stessa fonte è un'eco, non una conferma. Da oggi il tuo tovagliolino è un documento del Servizio, quindi non buttarlo dopo.
+> 그 규칙을 받아들이고 다듬을게. 서로 다르고 독립적인 세 곳이야. 같은 출처에서 세 번 베낀 정보는 확인이 아니라 메아리니까. 오늘부터 네 냅킨은 국의 문서야, 그러니 나중에 버리지 마.
+
+# SCENE 2 — LA REGOLA DEI TRE E LE SOGLIE
+VITTORIA: Buongiorno a tutti, sono le otto e trenta e questa volta non c'è nessuna cartella da annusare: abbiamo davanti solo carta che chiunque, per legge, può leggere. È la parte più bella e la più pericolosa del nostro mestiere, perché quello che è pubblico sembra sempre innocente.
+> 다들 좋은 아침입니다. 지금 여덟 시 반인데 이번에는 냄새 맡아 볼 폴더가 없어요. 우리 앞에는 법적으로 누구나 읽을 수 있는 종이뿐입니다. 이게 우리 직업에서 가장 아름다우면서 가장 위험한 부분이에요, 공개된 것은 언제나 순해 보이니까요.
+
+GRAZIANI: Comincio io, per fissare i paletti prima che qualcuno si entusiasmi. La legge sulla trasparenza dei contributi politici, che naturalmente qui chiamo con il suo nome di fantasia, stabilisce tre soglie: sopra cinquecento euro il destinatario deve conservare il nome del donatore, sopra tremila euro il nome va pubblicato nel Registro entro trenta giorni, e sopra centomila euro all'anno per donatore la contribuzione è vietata.
+> 흥분하는 사람이 나오기 전에 제가 먼저 선을 긋겠습니다. 정치 기부 투명성법(여기서는 물론 허구의 이름으로 부릅니다)은 세 기준선을 정합니다. 500유로 초과는 수령자가 기부자 이름을 보관하고, 3천 유로 초과는 30일 안에 등록부에 이름을 공개하며, 기부자 1인당 연 10만 유로 초과는 금지입니다.
+
+DARIO: Quindi tremila euro sono la porta del Registro: sotto la soglia nessuno vede il nome, sopra tutti lo vedono. Per me è come l'etichetta del pane in vetrina: se il fornaio infila il prezzo giusto sotto il pane, la gente lo legge, se lo mette dietro, la gente indovina.
+> 그러니까 3천 유로는 등록부의 문턱이군요. 그 아래는 이름이 안 보이고 그 위는 모두가 봅니다. 저한테는 진열대 빵의 가격표 같아요. 제빵사가 빵 밑에 가격을 제대로 끼워 두면 사람들이 읽고, 뒤에 숨기면 추측하죠.
+
+GRAZIANI: Bella immagine, ma aggiungo la parte che non piace ai fornai. Le erogazioni in natura, cioè beni o servizi, devono essere valutate e registrate come i contributi in denaro; però per i comodati, cioè i prestiti d'uso gratuiti, la legge chiede soltanto una descrizione e una durata, non il valore. È una lacuna nota e per ora non è un reato.
+> 좋은 비유지만 제빵사들이 싫어할 부분을 덧붙이겠습니다. 현물 기부, 즉 물건이나 서비스는 금전 기부처럼 평가해서 등록해야 합니다. 하지만 무상 대여인 코모다토에 대해서는 법이 설명과 기간만 요구할 뿐 가치는 요구하지 않습니다. 알려진 공백이고 지금은 범죄가 아닙니다.
+
+MARIA: Sono d'accordo, e per questo propongo di non partire dai nomi ma dal metodo. Ogni riga della nostra tabella avrà sei campi: chi dà, quanto, quando, a chi, tramite chi e fonte. Se il campo «fonte» è vuoto, la riga non esiste, e se è una sola, la riga resta grigia.
+> 동의합니다. 그래서 이름이 아니라 방법에서 시작하자고 제안해요. 표의 각 줄에는 여섯 칸이 있어요. 누가 주는지, 얼마인지, 언제인지, 누구에게인지, 누구를 통해인지, 출처. «출처» 칸이 비면 그 줄은 존재하지 않고, 하나뿐이면 회색으로 남아요.
+
+VITTORIA: Grigia, bene. Due fonti sono gialle e tre fonti indipendenti sono verdi; ma attenzione: verde significa che il fatto è solido, non che il significato sia chiaro. Un donatore generoso è un donatore generoso, finché qualcuno non mostra perché ha dato proprio quel giorno.
+> 회색, 좋아요. 출처 두 개는 노랑, 독립된 세 개는 초록입니다. 하지만 주의하세요, 초록은 사실이 단단하다는 뜻이지 의미가 분명하다는 뜻이 아니에요. 관대한 기부자는 누군가가 왜 하필 그날 냈는지 보여 주기 전까지는 그냥 관대한 기부자입니다.
+
+CAMILLA: Io entro dalla porta laterale, se mi permettete. Le dichiarazioni patrimoniali di chi ricopre cariche pubbliche contengono anche le opere d'arte ricevute in dono, con una descrizione e un valore dichiarato; e se c'è una cosa che so fare è dire a occhio quando un valore dichiarato odora di bugia gentile.
+> 괜찮다면 저는 옆문으로 들어갈게요. 공직자의 재산공개서에는 선물로 받은 미술품도 설명과 신고가로 들어 있어요. 그리고 제가 확실히 할 줄 아는 게 있다면, 신고가가 상냥한 거짓말 냄새를 풍기는지 눈대중으로 말하는 거예요.
+
+GRAZIANI: Mi serve però una precisazione sui limiti, e la chiedo per iscritto. Possiamo usare soltanto documenti che la legge rende pubblici o che chiunque può chiedere; niente accessi a banche dati riservate, niente pretesti telefonici per farci dare un estratto conto, e nessuna richiesta a un funzionario di «sbirciare» un registro non pubblicato. Chi viola questo patto lo dice a me, non a un giornale.
+> 하지만 한계에 대해 서면으로 정리해 둘 게 있습니다. 법이 공개하게 했거나 누구나 청구할 수 있는 문서만 쓸 수 있습니다. 비공개 데이터베이스 접근도, 계좌 내역을 받아 내려는 전화 핑계도, 미공개 등록부를 «슬쩍 보여 달라»는 공무원 부탁도 안 됩니다. 이 약속을 어기는 사람은 신문이 아니라 저에게 말하세요.
+
+DARIO: Ricevuto, e prometto che l'unico pretesto telefonico che userò oggi sarà per ordinare il pranzo. Detto questo, la mia prima ipotesi è semplice: se qualcuno vuole far arrivare soldi a più partiti senza un nome troppo evidente, userà una società, un'associazione e magari una fondazione, tutte diverse e tutte con la stessa mano dietro.
+> 알겠습니다. 그리고 오늘 제가 쓸 전화 핑계는 점심 주문뿐이라고 약속합니다. 그러고 나서 제 첫 가설은 간단해요. 누가 눈에 띄는 이름 없이 여러 정당에 돈을 보내고 싶다면 회사, 협회, 어쩌면 재단을 쓸 거예요. 전부 다르게 보이지만 뒤에 같은 손이 있는.
+
+MARIA: Un'ipotesi ragionevole, e quindi pericolosa: la verità non è ragionevole per principio. Per questo io metto accanto a ogni riga la colonna «alternativa innocente». Se non riesco a scrivere nemmeno una spiegazione banale, la riga merita attenzione; se ne scrivo tre, la lascio stare.
+> 합리적인 가설이라서 위험해요. 진실은 원칙적으로 합리적이지 않으니까요. 그래서 저는 각 줄 옆에 «순진한 대안» 칸을 둬요. 평범한 설명을 하나도 쓸 수 없으면 그 줄은 주목할 만하고, 셋을 쓸 수 있으면 놔둬요.
+
+VITTORIA: Perfetto. Obiettivo di oggi: tabella dei contributi sopra soglia, con i soli dati pubblici, divisa per tre destinatari, Alleanza Civica, Lista Meridiana e Patto Nazionale, più la sua fondazione. Domani sera il verde, il giallo e il grigio devono essere chiari, e a pranzo, Dario, mi porti dove si mangia bene e si parla piano.
+> 완벽해요. 오늘의 목표는 공개 자료만으로 기준선 초과 기부 표를 만드는 것, 수령자는 알레안차 치비카, 리스타 메리디오날레, 파토 나치오날레와 그 재단 셋으로 나눕니다. 내일 저녁까지 초록, 노랑, 회색이 분명해야 하고, 다리오, 점심은 잘 먹고 조용히 말할 수 있는 데로 데려가요.
+
+DARIO: Allora Testaccio, e non c'è da discutere: la trattoria di Nerina ha il soffitto basso, i tavoli lontani l'uno dall'altro e una coda alla vaccinara che fa dimenticare a un analista perfino la propria password. Prenoto per le tredici e quindici a nome «ufficio statistiche».
+> 그럼 테스타초죠, 논쟁의 여지가 없어요. 네리나 아주머니 트라토리아는 천장이 낮고 테이블이 서로 멀고 코다 알라 바치나라가 분석관에게 비밀번호까지 잊게 만들거든요. 13시 15분에 «통계 사무실» 이름으로 예약할게요.
+
+# SCENE 3 — IL FOGLIO DI CALCOLO
+MARIA: Cominciamo dal grosso: milleottocentoquarantasette righe, sessantaquattro destinatari, ma noi ne teniamo quattro. Filtro sul nome del destinatario, ordino per data e tolgo tutte le righe sotto tremila euro, che nel Registro non dovrebbero nemmeno esserci ma qualcuno le mette lo stesso per eccesso di zelo.
+> 큰 것부터 시작하자. 1,847줄에 수령자 64곳인데 우리는 넷만 남겨. 수령자 이름으로 거르고 날짜순으로 정렬하고, 3천 유로 미만 줄은 다 빼. 등록부에 있을 이유가 없지만 누군가 과잉 열의로 넣어 두거든.
+
+DARIO: Perfetto, e mentre tu filtri io faccio la cosa noiosa che salva l'indagine: una colonna con il nome normalizzato. Tolgo punti, tolgo «S.r.l.», tolgo «S.p.A.», metto tutto in minuscolo e confronto gli indirizzi. Il nome può cambiare cento volte, l'indirizzo di solito no.
+> 좋아. 네가 거르는 동안 나는 수사를 구하는 지루한 일을 할게. 정규화한 이름 칸이야. 마침표를 지우고, «S.r.l.»과 «S.p.A.»를 지우고, 전부 소문자로 바꾸고 주소를 비교해. 이름은 백 번 바뀌어도 주소는 보통 안 바뀌어.
+
+MARIA: Ecco il primo risultato: i contributi sopra soglia sono quarantuno per Patto Nazionale e la sua fondazione, trentatré per Lista Meridiana e soltanto nove per Alleanza Civica, che ha un'unica voce grande, un imprenditore edile in pensione con cinquemila euro. È già una fotografia dei rapporti di forza.
+> 첫 결과야. 기준선 초과 기부는 파토 나치오날레와 그 재단이 41건, 리스타 메리디오날레가 33건, 알레안차 치비카는 겨우 9건이고 큰 항목은 은퇴한 건설업자의 5천 유로 하나뿐이야. 이미 힘의 비율을 찍은 사진이지.
+
+DARIO: Una fotografia che racconta due cose: chi ha più amici e chi ha più amici silenziosi. Adesso cerco i nomi che compaiono in più di un destinatario, perché chi paga un solo partito ha una passione, chi ne paga due ha una strategia.
+> 두 가지를 말해 주는 사진이야. 누가 친구가 더 많은지, 누가 조용한 친구가 더 많은지. 이제 두 수령자 이상에 나타나는 이름을 찾을게. 정당 하나만 후원하는 사람은 열정이 있는 거고, 둘을 후원하는 사람은 전략이 있는 거야.
+
+MARIA: Attenzione al verbo: «strategia» è già un'interpretazione, scrivi «doppio destinatario» e basta. Se la riga resta, la interpretiamo con tre fonti; se la interpretiamo prima, rischiamo di trovare quello che abbiamo deciso di cercare.
+> 동사를 조심해. «전략»은 이미 해석이야. «이중 수령자»라고만 써. 줄이 남으면 세 개의 출처로 해석하자. 먼저 해석하면 우리가 찾기로 정한 것을 찾게 될 위험이 있어.
+
+DARIO: Hai ragione e mi correggo: «doppio destinatario». Ecco, sono diciannove nomi, di cui undici sono privati cittadini con importi piccoli e plausibili, sette sono società e uno è un'associazione. Dei sette, cinque pagano due partiti diversi nella stessa settimana.
+> 맞아, 고칠게. «이중 수령자». 이름은 열아홉 개야. 열한 명은 소액이고 그럴듯한 개인, 일곱은 회사, 하나는 협회야. 일곱 중 다섯이 같은 주에 서로 다른 두 정당에 내.
+
+MARIA: Mettili in giallo, ma non ancora in verde. E controlla i totali: se il totale dei contributi sopra soglia dei sette è inferiore a centomila euro per ciascuno, sono tutti nel limite di legge, quindi non c'è nulla di vietato. L'illegalità non è il nostro unico criterio; lo è il comportamento strano.
+> 노랑으로 두고 아직 초록은 아니야. 그리고 합계를 확인해. 일곱 곳 각각의 기준선 초과 합계가 10만 유로 미만이면 모두 법정 한도 안이니 금지된 건 없어. 불법이 우리의 유일한 기준은 아니고, 이상한 행동이 기준이야.
+
+DARIO: Ed ecco il comportamento strano numero uno, che ho trovato mentre cercavo un'altra cosa, come sempre: nove contributi da duemilanovecentocinquanta euro a Lista Meridiana in un solo giorno, da nove persone diverse, tutte con lo stesso indirizzo di lavoro. Sono cinquanta euro sotto la soglia dei tremila.
+> 이상한 행동 첫째, 늘 그렇듯 다른 걸 찾다가 발견했어. 리스타 메리디오날레에 하루 동안 2,950유로짜리 기부가 아홉 건, 서로 다른 아홉 명이 냈는데 전부 같은 직장 주소야. 3천 기준선보다 딱 50유로 아래지.
+
+MARIA: Questo si chiama frazionamento: una somma grande divisa in tante piccole per restare sotto una soglia. Però attenzione, potrebbe anche essere un'azienda i cui dipendenti sostengono insieme un candidato amico. Segno in rosso soltanto la parola «da spiegare».
+> 이걸 분할 기부라고 해. 큰 금액을 작은 여럿으로 나눠 기준선 아래에 머무는 거지. 하지만 직원들이 함께 친구 후보를 후원하는 회사일 수도 있어. 나는 «설명 필요»라는 말만 빨간색으로 표시할게.
+
+DARIO: Perfetto, e adesso la parte che mi emoziona più di una carbonara: il nome «Golfo Energia S.r.l.». Compare nel Registro per venticinquemila euro a Lista Meridiana e per trentamila euro alla Fondazione Orizzonte Nazionale, la fondazione del Patto Nazionale, e tutte e due le righe portano la stessa data, venerdì dieci gennaio.
+> 완벽해. 이제 카르보나라보다 더 나를 설레게 하는 부분이야. «골포 에네르지아 S.r.l.»이라는 이름. 등록부에는 리스타 메리디오날레에 2만 5천 유로, 파토 나치오날레의 재단인 «폰다치오네 오리존테 나치오날레»에 3만 유로로 올라 있고 두 줄 모두 날짜가 같아, 1월 10일 금요일.
+
+MARIA: E in Alleanza Civica Golfo Energia non c'è, il che combacia con quello che ci ha raccontato Luca da Napoli: un'offerta di quarantamila euro, fatta tramite un'associazione, che Russo non ha accettato. Due partiti l'hanno preso, uno l'ha rifiutato: il rifiuto è un dato, esattamente come l'assegno.
+> 그리고 알레안차 치비카에는 골포 에네르지아가 없어. 루카가 나폴리에서 알려 준 것과 맞아. 한 협회를 통한 4만 유로 제안을 루소가 받지 않았다는. 두 정당은 받았고 한 곳은 거절했어. 거절은 수표처럼 하나의 데이터야.
+
+DARIO: Allora scrivo il campo indirizzo: Golfo Energia S.r.l., sede legale in via dei Bottai ventuno, Pozzuoli. Lo stesso indirizzo dell'Associazione Amici del Golfo di cui ci parlò Luca dopo il concerto nel chiostro. Due fonti, quindi una riga gialla, e il mio stomaco fa un piccolo applauso.
+> 그럼 주소 칸을 쓸게. 골포 에네르지아 S.r.l., 본사는 포추올리 비아 데이 보타이 21번지. 루카가 회랑 콘서트 뒤에 말한 «아미치 델 골포» 협회와 같은 주소야. 출처 두 개라서 노란 줄이고, 내 위장이 작게 박수를 쳐.
+
+MARIA: Non applaudire ancora: stesso indirizzo non è stessa persona. Può essere un ufficio con quindici società, il tipico «indirizzo domiciliatario». Serve una terza fonte indipendente, e la cerco nel Registro delle imprese, dove sono depositati i bilanci e i nomi dei revisori.
+> 아직 박수 치지 마. 같은 주소가 같은 사람은 아니야. 회사 열다섯 개가 든 사무실, 흔한 «주소 대행지»일 수도 있어. 독립된 세 번째 출처가 필요하고, 결산서와 감사인 이름이 제출되는 기업 등기부에서 찾을게.
+
+DARIO: Brava, e intanto io preparo il foglio per Camilla, perché mi ha chiesto un elenco con tutti i beni d'arte dichiarati dai parlamentari del Patto Nazionale e di Lista Meridiana. Se la mia tabella è una cucina, lei è la sommelier che dice quanto vale davvero la bottiglia.
+> 잘했어. 그동안 나는 카밀라를 위한 표를 준비할게. 파토 나치오날레와 리스타 메리디오날레 의원들이 신고한 모든 미술품 목록을 부탁했거든. 내 표가 주방이라면 카밀라는 병이 실제로 얼마인지 말해 주는 소믈리에야.
+
+# SCENE 4 — PRANZO A TESTACCIO [일상]
+NERINA: Benvenuti, benvenuti! Il tavolo in fondo, quello vicino al muro, come ha detto il ragazzo al telefono: l'ufficio statistiche ha sempre bisogno di silenzio e di una sedia con lo schienale alto. Oggi c'è la coda alla vaccinara, i rigatoni con la pajata e, per chi ha il coraggio, la trippa alla romana.
+> 어서 오세요, 어서요! 안쪽 벽 옆 테이블입니다, 전화로 그 청년이 말한 대로요. 통계 사무실은 늘 조용함과 등받이 높은 의자가 필요하죠. 오늘은 코다 알라 바치나라, 파야타 리가토니, 용기 있는 분께는 로마식 트리파가 있어요.
+
+VITTORIA: Nerina, lei è un tesoro nazionale e io lo dico a ragion veduta: dopo quarant'anni a Testaccio lei è l'unica persona che sa quando una cliente vuole ordinare e quando vuole soltanto essere lasciata in pace. Per me la coda, e un bicchiere d'acqua senza ghiaccio.
+> 네리나 씨는 국가적 보물이에요, 근거가 있어서 하는 말이에요. 테스타초에서 사십 년을 보내고 나서 손님이 주문하고 싶은지 그냥 내버려 두길 바라는지 아는 유일한 분이죠. 저는 코다 주시고, 얼음 없는 물 한 잔 주세요.
+
+DARIO: Per me rigatoni con la pajata e poi la trippa, perché oggi sono un analista affamato e ho bisogno di un secondo che mi tenga su fino a sera. Maria prende la cacio e pepe come un giuramento, e Camilla, quando arriva, la trippa senza la menta, che la menta è per i teatri, non per i piatti.
+> 저는 파야타 리가토니, 그다음 트리파요. 오늘의 저는 배고픈 분석관이라 저녁까지 버텨 줄 두 번째 요리가 필요하거든요. 마리아는 맹세하듯 카초 에 페페를 시킬 거고, 카밀라는 오면 민트 없는 트리파요. 민트는 극장에 어울리지 접시에는 아니니까요.
+
+CAMILLA: Eccomi, scusate il ritardo: ho passato un'ora con la lente su un fregio di tre centimetri e quando alzo gli occhi mi sembra che il mondo sia enorme. Nerina, per me niente menta nella trippa, per favore, e un po' di pecorino a parte, che la Fondazione Pietra Viva ormai mi ha fatto passare la pazienza per i sapori nascosti.
+> 저 왔어요, 늦어서 미안해요. 3센티미터짜리 장식 띠를 돋보기로 한 시간 보다가 고개를 들면 세상이 거대해 보여요. 네리나 씨, 저는 트리파에 민트 빼 주시고 페코리노는 따로 주세요. 피에트라 비바 재단 일 이후로 숨은 맛에 대한 인내심이 바닥났어요.
+
+NERINA: E l'ho capito subito, io. Qui non si nasconde niente: il pecorino è sul tavolo, il pepe è nel macinino e il conto lo faccio io a fine pranzo con la penna sul block-notes. Se c'è qualcosa di più semplice di così, ditemelo, e io mi cambio mestiere.
+> 저는 바로 알아챘어요. 여긴 아무것도 숨기지 않아요. 페코리노는 테이블 위에, 후추는 분쇄기 안에, 계산은 점심 끝에 제가 메모장에 펜으로 해요. 이보다 간단한 게 있으면 말해 주세요, 직업을 바꿀 테니.
+
+VITTORIA: Adesso che Nerina è andata in cucina, il pranzo è ufficialmente una riunione. Dario, dammi la fotografia in tre frasi e senza metafore gastronomiche, se riesci a resistere fino al primo piatto.
+> 네리나 씨가 주방으로 가셨으니 이제 점심은 공식적으로 회의입니다. 다리오, 사진 같은 요약을 세 문장으로, 음식 비유 없이 말해 봐요. 첫 접시가 나올 때까지 참을 수 있다면요.
+
+DARIO: Ci provo. Prima: ci sono quattro pagamenti, tutti del dieci gennaio, da ventiquattro ore dopo la scadenza delle osservazioni sulla bozza, che erano venerdì alle diciotto. Seconda: ricevono i soldi Lista Meridiana e la fondazione del Patto, mai Alleanza Civica. Terza: uno dei donatori ha lo stesso indirizzo di un'associazione che ha offerto soldi a Russo. Non ho usato nessuna metafora.
+> 해 볼게요. 첫째, 지급은 네 건이고 전부 1월 10일, 초안 의견서 마감 뒤 24시간 안입니다. 마감은 전날인 목요일 18시였어요. 둘째, 돈을 받은 쪽은 리스타 메리디오날레와 파토의 재단이고 알레안차 치비카는 한 번도 아니에요. 셋째, 기부자 중 하나의 주소가 루소에게 돈을 제안한 협회와 같아요. 비유는 하나도 안 썼어요.
+
+VITTORIA: Hai usato «venerdì alle diciotto» e invece era giovedì: fai attenzione, perché nell'analisi di un termine un giorno di errore cambia tutta la lettura. Nove gennaio giovedì, ore diciotto, dieci gennaio venerdì, versamenti: due giorni consecutivi, e il secondo è quello che ci interessa.
+> «금요일 18시»라고 했는데 목요일이었어요. 조심해요, 기한 분석에서는 하루 오류가 해석 전체를 바꿉니다. 1월 9일 목요일 18시 마감, 1월 10일 금요일 입금. 연이은 이틀이고 우리가 관심 있는 건 둘째 날이에요.
+
+DARIO: Mea culpa, mi autodenuncio e pago il caffè. Il termine era giovedì nove alle diciotto; i quattro versamenti sono tutti del giorno dopo, quindi entro ventiquattro ore dalla chiusura. Il paragone con San Cristoforo è inevitabile, anche se qui le somme sono più basse e i nomi non sono anonimi.
+> 내 잘못이야, 자수하고 커피를 살게요. 마감은 9일 목요일 18시였고 네 건의 입금은 모두 다음 날이라 마감 후 24시간 안입니다. 산 크리스토포로와의 비교는 피할 수 없어요, 여기는 금액이 더 낮고 이름이 익명이 아니지만요.
+
+MARIA: Il paragone è utile solo come domanda, non come risposta: nel caso San Cristoforo c'erano sette donazioni anonime in ventiquattro ore, qui sono quattro nominative, e il Registro è pubblico per legge. Chi vuole nascondersi non firma con il proprio nome nel registro che tutti possono leggere.
+> 그 비교는 질문으로만 유용하고 답으로는 아니야. 산 크리스토포로 때는 24시간에 익명 기부 일곱 건이었고 여기는 기명 네 건이며 등록부는 법적으로 공개되어 있어. 숨고 싶은 사람은 모두가 읽는 등록부에 자기 이름으로 서명하지 않아.
+
+VITTORIA: Oppure sì, se la logica è «ti mostro il nome perché ormai è normale». La trasparenza serve anche come camuffamento, quando il nome è già dentro una sequenza che sembra un'abitudine. Mangiamo, e dopo il secondo Camilla ci racconta come le opere d'arte entrano nei patrimoni dei politici.
+> 아니면 그럴 수도 있죠, «이름을 보여 줄게, 이제 흔한 일이니까»라는 논리라면요. 투명성은 이름이 이미 습관처럼 보이는 연속 속에 있을 때 위장으로도 쓰입니다. 먹읍시다, 둘째 접시 뒤에 카밀라가 미술품이 정치인들의 재산에 어떻게 들어가는지 알려 줄 거예요.
+
+NERINA: Ecco le coda alla vaccinara, i rigatoni con la pajata e la cacio e pepe, e attenzione che i piatti scottano come le voci in un quartiere piccolo. Dopo, per farmi perdonare il conto, c'è una fetta di crostata di visciole che è della mia nipote, ma che io firmo con il mio nome.
+> 코다 알라 바치나라, 파야타 리가토니, 카초 에 페페 나왔어요. 작은 동네의 소문처럼 접시가 뜨거우니 조심하세요. 계산을 용서받으려고 후식으로 비샤올레 크로스타타 한 조각이 있어요, 손녀가 만들었지만 제 이름으로 서명하죠.
+
+DARIO: Nerina, ho una domanda da professionista: se sua nipote fa la crostata e lei la firma, in un registro dei contributi come lo scriveremmo? Donatore, nipote; destinatario, tavolo sei; valore, un sorriso. Mi sa che la nostra legge non lo prevede.
+> 네리나 씨, 전문가로서 질문이에요. 손녀가 크로스타타를 만들고 아주머니가 서명하면 기부 등록부에는 어떻게 적을까요? 기부자 손녀, 수령자 여섯 번 테이블, 가치는 미소. 우리 법은 그걸 예상하지 않았을 것 같아요.
+
+# SCENE 5 — LE OPERE NELLE DICHIARAZIONI
+CAMILLA: Eccomi nel mio laboratorio, con un tavolo largo, una luce a sinistra e ventitré dichiarazioni patrimoniali stampate in carta comune: non è la mia materia preferita, ma ogni documento ha una grana, e questa carta ha la grana dell'abitudine. Cominciamo da una regola: un'opera dichiarata a un prezzo troppo preciso è sospetta quanto un'opera dichiarata a un prezzo troppo tondo.
+> 여기는 제 실험실, 넓은 탁자와 왼쪽 조명, 일반 종이에 인쇄한 재산공개서 스물세 부예요. 제 전공은 아니지만 모든 문서에는 결이 있고 이 종이에는 습관의 결이 있어요. 규칙 하나로 시작하죠. 너무 정확한 가격으로 신고된 작품은 너무 둥근 가격으로 신고된 작품만큼 수상해요.
+
+DARIO: Ecco il primo risultato del mio filtro, Camilla: su ventitré parlamentari tra Patto Nazionale e Lista Meridiana, nove dichiarano opere d'arte ricevute in dono, per un totale di quattordici opere. Sono quasi tutte «dipinto a olio» o «stampa d'autore», con la sigla «dono ricevuto da amico», senza nome del donatore.
+> 카밀라, 내 필터의 첫 결과야. 파토 나치오날레와 리스타 메리디오날레 의원 스물셋 중 아홉 명이 선물받은 미술품을 신고했고 모두 열네 점이야. 거의 다 «유화»나 «작가 판화»이고 «친구에게서 받은 선물»이라는 표기뿐 기부자 이름은 없어.
+
+CAMILLA: Chiaro, e adesso guardiamo i valori: quattromilaottocento, quattromilanovecentocinquanta, quattromilanovecento, quattromilasettecento... Sono quasi tutte sotto cinquemila euro. La soglia per indicare il nome del donatore, per i doni agli eletti, è cinquemila, giusto, avvocato?
+> 알겠어요, 이제 값을 보죠. 4,800, 4,950, 4,900, 4,700... 거의 다 5천 유로 미만이네요. 선출직에게 준 선물에서 기부자 이름을 밝혀야 하는 기준선이 5천이죠, 변호사님?
+
+GRAZIANI: Esatto, e per completezza: il dono ricevuto da un eletto di valore superiore a cinquemila euro richiede il nome del donatore; sotto, basta indicare «dono». Quindi un'opera dichiarata a quattromilanovecentocinquanta euro è perfettamente legale e anonima, nel senso più tecnico dell'espressione.
+> 맞습니다. 정확히 말하면 선출직이 받은 5천 유로 초과 선물은 기부자 이름이 필요하고 그 미만은 «선물»이라고만 쓰면 됩니다. 그러니 4,950유로로 신고된 작품은 가장 기술적인 의미에서 완벽히 합법이고 익명입니다.
+
+CAMILLA: Allora il mio lavoro è dire se il valore dichiarato è onesto. Prendo tre esempi: il «paesaggio lombardo, olio su tela, fine Ottocento» dichiarato a quattromilanovecento euro, la «natura morta, scuola napoletana» a quattromilaottocento, e la «veduta di lago» a quattromilasettecento. Dalle descrizioni, e dai formati, io li stimo tra i duemila e i tremila euro, perché sono mercato da galleria di provincia, non da casa d'aste.
+> 그럼 제 일은 신고가가 정직한지 말하는 거죠. 세 예를 들게요. 4,900유로로 신고된 «롬바르디아 풍경, 19세기 말 캔버스 유화», 4,800유로의 «정물, 나폴리파», 4,700유로의 «호수 풍경». 설명과 크기로 보면 저는 2천에서 3천 유로로 봐요, 경매소가 아니라 지방 화랑 시장 수준이니까요.
+
+DARIO: Quindi l'opera è dichiarata più cara di quanto vale, e non più economica. Strano: in genere chi nasconde qualcosa abbassa il prezzo per non farsi notare, e non lo alza fino a un soffio dalla soglia.
+> 그럼 작품이 가치보다 비싸게 신고됐다는 거네, 싸게가 아니라. 이상하다. 보통 뭔가 숨기는 사람은 눈에 띄지 않으려고 값을 낮추지 기준선 바로 앞까지 올리지는 않잖아.
+
+CAMILLA: Proprio qui sta la bellezza di questa cosa: se un dono vale duemila e lo dichiari a quasi cinquemila, il suo donatore ha «regalato» al politico un valore di ricevuta più alto della realtà. Il donatore, o chi organizza, può usare l'opera per giustificare un contributo che altrove dovrebbe comparire come denaro, oppure per ottenere un beneficio fiscale. Non lo dico come accusa, lo dico come domanda: chi ha prodotto la perizia?
+> 바로 여기가 이 일의 묘미예요. 2천짜리 선물을 거의 5천으로 신고했다면 기부자가 정치인에게 현실보다 높은 영수증 가치를 «선물»한 셈이죠. 기부자나 기획자는 다른 곳에서는 돈으로 나타나야 할 기부를 정당화하거나 세금 혜택을 얻는 데 작품을 쓸 수 있어요. 비난이 아니라 질문으로 말하는데, 감정서는 누가 썼나요?
+
+MARIA: Ottima domanda, e nelle dichiarazioni c'è una colonna «riferimento di stima» che per sette opere su quattordici rimanda a un documento con la sigla «SV/…», seguita da un numero e da un anno. Sette volte la stessa sigla, mai un nome per esteso.
+> 아주 좋은 질문이에요. 재산공개서에는 «추정 참조» 칸이 있는데 열네 점 중 일곱 점이 «SV/…» 약호, 그 뒤에 번호와 연도가 붙은 문서를 가리켜요. 같은 약호가 일곱 번 나오지만 풀네임은 한 번도 없어요.
+
+CAMILLA: «SV» potrebbe essere qualunque cosa: Società Valutazioni, Studio Valeri, San Vitale... Non ci faccio sopra un castello. Però le sigle di perizia, quando sono interne a una galleria, hanno quasi sempre il numero progressivo di inventario, e io vorrei vedere come salgono, perché la numerazione racconta quante opere passano in un anno.
+> «SV»는 무엇이든 될 수 있죠. 평가 회사, 발레리 사무소, 산 비탈레... 그 위에 성을 쌓진 않을게요. 하지만 화랑 내부 감정 약호는 거의 항상 일련번호가 재고 번호라서, 번호가 어떻게 올라가는지 보고 싶어요. 번호는 일 년에 작품이 몇 점 지나가는지 말해 주니까요.
+
+DARIO: Ecco i numeri: SV/2023/118, SV/2023/131, SV/2024/009, SV/2024/014, SV/2024/022, SV/2024/027, SV/2024/031. Quindi nel 2024 la stessa numerazione sale da nove a trentuno in pochi mesi, con le opere che finiscono in dichiarazioni diverse, a partiti diversi.
+> 번호는 이래. SV/2023/118, SV/2023/131, SV/2024/009, SV/2024/014, SV/2024/022, SV/2024/027, SV/2024/031. 그러니까 2024년에 같은 번호 체계가 몇 달 사이에 9에서 31까지 올라가고, 그 작품들이 서로 다른 정당의 서로 다른 공개서에 들어가.
+
+CAMILLA: Questo è un dato da tenere. Lo scrivo sulla lavagna con un cartellino azzurro, «documento pubblico», e sotto uno verde, «ipotesi»: una galleria o un mediatore che fornisce opere e perizie a esponenti di più partiti. Non so ancora quale, ma ho un'idea di dove sarebbe il suo indirizzo: in una città dove le gallerie stanno in fila su pietre irregolari, e le insegne sono piccole per far sentire grandi chi entra.
+> 이건 간직할 자료예요. 칠판에 파란 카드 «공개 문서»로 쓰고 아래에 초록 «가설»을 붙일게요. 여러 정당 인사에게 작품과 감정서를 대는 화랑이나 중개인. 아직 어느 곳인지는 모르지만 주소가 어디일지 짐작은 가요. 화랑이 울퉁불퉁한 돌길에 줄지어 있고 간판이 작아서 들어가는 사람이 크게 느껴지는 도시요.
+
+MARIA: Non nominare le pietre prima del tempo, Camilla, o Dario comincia a parlare di aperitivo milanese e perdiamo il pomeriggio. Scrivo accanto all'ipotesi la regola: «una sigla non è un nome, un nome non è un ruolo, un ruolo non è una colpa».
+> 때가 오기 전에 돌길 얘기는 하지 마, 카밀라. 다리오가 밀라노 아페리티보 이야기를 시작하면 오후를 날려. 가설 옆에 규칙을 적어 둘게. «약호는 이름이 아니고, 이름은 역할이 아니며, 역할은 죄가 아니다.»
+
+DARIO: Camilla, mi spieghi perché la soglia dei cinquemila euro per i doni agli eletti non è la stessa dei tremila dei contributi ai partiti? A me sembra che una legge con due numeri diversi sia come una ricetta con due cotture: prima o poi qualcuno sceglie quella più comoda.
+> 카밀라, 선출직 선물의 5천 유로 기준선이 정당 기부의 3천 유로와 왜 다른지 설명해 줄래요? 숫자가 둘인 법은 조리법이 둘인 레시피 같아요. 언젠가 누군가는 더 편한 쪽을 고르죠.
+
+GRAZIANI: Perché sono due capitoli scritti in anni diversi da due commissioni diverse, e nessuno ha mai avuto il coraggio di uniformarli. Per un analista il disordine di una norma è una miniera: ogni differenza tra due soglie è un posto dove la gente impara a camminare.
+> 서로 다른 해에 서로 다른 위원회가 쓴 두 장이고 누구도 통일할 용기를 낸 적이 없기 때문입니다. 분석관에게 규범의 무질서는 광산이에요. 두 기준선 사이의 모든 차이는 사람들이 걷는 법을 배우는 자리입니다.
+
+CAMILLA: Allora segno anche la differenza tra le due soglie in una nota a margine, e domani preparo per la tabella una colonna «distanza dalla soglia»: se più di metà delle opere sta entro il dieci per cento sotto il limite, la statistica diventerà un fatto, anche senza sapere chi ha dipinto cosa.
+> 그럼 두 기준선의 차이를 여백 메모로 적고 내일 표에 «기준선까지의 거리» 칸을 준비할게요. 작품의 절반 이상이 한도 아래 10퍼센트 안에 있으면 누가 무엇을 그렸는지 몰라도 통계가 사실이 될 거예요.
+
+# SCENE 6 — LA TELEFONATA DA NAPOLI
+LUCA: Pronto, sono io, scusate se chiamo con il rumore di fondo, ma sono sul lungomare con il vento che porta via metà delle frasi e l'altra metà me la restituisce con il sale. Sono le sei e dieci di lunedì: avete mangiato, immagino, e vi ho lasciato abbastanza lavoro per non annoiarvi.
+> 여보세요, 접니다. 배경 소음이 있어서 미안한데 바닷가 길에서 바람이 문장 절반을 날리고 나머지 절반은 소금을 묻혀 돌려주네요. 월요일 여섯 시 십 분입니다. 아마 다들 점심을 먹었겠고 심심하지 않을 만큼 일을 남겨 두고 왔죠.
+
+DARIO: Luca, siamo tutti qui in viva voce, io, Maria e Camilla, con Vittoria che ascolta in silenzio come una buona suocera. Abbiamo mangiato la coda alla vaccinara da Nerina, ti abbiamo pensato durante il dolce, e abbiamo una sorpresa: il nome Golfo Energia sta in due registri dei contributi, quello di Lista Meridiana e quello della fondazione del Patto.
+> 루카, 우리 모두 스피커폰으로 듣고 있어요. 저, 마리아, 카밀라, 그리고 좋은 시어머니처럼 조용히 듣는 비토리아까지요. 네리나 식당에서 코다 알라 바치나라를 먹었고 디저트 때 루카를 생각했어요. 깜짝 소식이 있는데 골포 에네르지아라는 이름이 리스타 메리디오날레와 파토 재단의 기부 등록부 두 곳에 있어요.
+
+LUCA: Golfo Energia. È un nome che a Napoli ho sentito solo una volta e di sfuggita: Lorenzo Abate, la sera del concerto, ha parlato di una «società sostenitrice» senza dirne il nome, e io non gliel'ho chiesto, perché in quel momento chiedere sarebbe stato un modo di prendere. Adesso mi dici che il nome sta in un registro che chiunque può leggere?
+> 골포 에네르지아. 나폴리에서 딱 한 번 스치듯 들은 이름이에요. 콘서트 날 로렌초 아바테가 «후원 회사»라고만 말했고 이름은 안 밝혔는데, 저는 그때 묻지 않았어요. 그 순간 묻는 건 빼앗는 방식이었을 테니까요. 지금 그 이름이 누구나 읽을 수 있는 등록부에 있다는 거예요?
+
+MARIA: Sì, e c'è un altro dettaglio: la sede legale è in via dei Bottai ventuno, a Pozzuoli, lo stesso indirizzo dell'Associazione Amici del Golfo. Due fonti, la riga è gialla; ci manca la terza. Tu, Luca, hai qualcosa che sia pubblico e che confermi il legame tra la società e l'associazione?
+> 네, 그리고 세부 사항이 하나 더 있어요. 본사가 포추올리 비아 데이 보타이 21번지이고 아미치 델 골포 협회와 같은 주소예요. 출처 둘이니 줄은 노랑이고 세 번째가 모자라요. 루카, 회사와 협회의 연결을 확인해 줄 공개된 무언가가 있어요?
+
+LUCA: Una cosa sola e prudente: l'Associazione ha depositato lo statuto e il bilancio dell'anno scorso presso la Camera di commercio, e io lo so perché Abate mi aveva dato la targhetta della sede, non i documenti. Il bilancio è pubblico, e un tuo collega potrebbe leggere se tra i sostenitori c'è un'unica società. Io non chiedo più niente a lui; non lo uso come fonte, lo proteggo come persona.
+> 하나뿐이고 신중한 거예요. 협회가 지난해 정관과 결산서를 상공회의소에 제출했고, 제가 아는 건 아바테가 서류가 아니라 사무실 문패만 알려 줬기 때문이에요. 결산서는 공개 문서라서 동료분이 후원자 중 단일 회사가 있는지 읽을 수 있어요. 저는 그에게 더 묻지 않아요. 출처로 쓰지 않고 사람으로서 보호해요.
+
+GRAZIANI: Lo dico per il verbale, perché la tua frase è corretta: Abate non è una fonte, è una persona che ti ha detto di avere un problema. La società e l'associazione sono altra cosa e li leggiamo dalle carte pubbliche. Se un giorno Abate vorrà dirti il nome, lo scriverai come «dichiarazione spontanea», non come «ottenuta».
+> 기록을 위해 말하는데 네 문장이 옳아요. 아바테는 출처가 아니라 문제가 있다고 말한 사람이에요. 회사와 협회는 별개이고 우리는 공개 문서에서 읽습니다. 언젠가 아바테가 이름을 말하고 싶어 하면 «취득»이 아니라 «자발적 진술»로 적으세요.
+
+LUCA: Perfetto, e c'è altro dal mio fronte: ho incontrato Di Meglio per un caffè e per la seconda volta mi ha ricordato che lui scrive soltanto quello che può dimostrare. Gli ho detto di non pubblicare nessun nome, per ora, e lui ha risposto che se arrivano tre documenti pubblici lo farà con piacere. Ha una regola dei tre anche lui, e questa mi è piaciuta.
+> 완벽해요. 제 쪽에서 더 있어요. 디 메글리오와 커피를 마셨는데 그는 증명할 수 있는 것만 쓴다고 두 번째로 말했어요. 지금은 이름을 싣지 말라고 했더니, 공개 문서 세 개가 오면 기꺼이 하겠대요. 그에게도 세 가지 규칙이 있고, 이게 마음에 들었어요.
+
+VITTORIA: Sono Vittoria. Luca, due cose. Primo: la sera del diciassette hai rifiutato la busta, e Tessitore ti ha dato il biglietto con la riga a mano. Secondo: lunedì dieci febbraio alle diciassette dovresti essere da Bellini. Hai già fatto la telefonata di conferma con la parola in codice?
+> 비토리아예요. 루카, 두 가지. 첫째, 17일 저녁에 봉투를 거절했고 테시토레가 손으로 쓴 줄이 있는 명함을 줬죠. 둘째, 2월 10일 월요일 17시에 벨리니 의원 앞에 있어야 해요. 암호가 든 확인 전화는 했나요?
+
+LUCA: L'ho fatta oggi alle cinque e quaranta dalla hall dell'hotel, con il telefono di servizio. Ho detto soltanto «Sono l'amico di Napoli, confermo lunedì dieci alle diciassette», e Tessitore ha risposto «Perfetto, vi aspettiamo» e ha chiuso, senza una parola di più. Il suo silenzio è stato più educato del mio discorso.
+> 오늘 다섯 시 사십 분에 호텔 로비에서 업무용 전화로 했어요. «나폴리의 친구입니다, 10일 월요일 17시를 확인합니다»라고만 했고 테시토레는 «좋습니다, 기다리겠습니다»라고 하고 끊었어요. 한마디도 더 없이요. 그의 침묵이 제 말보다 더 예의 바르더군요.
+
+DARIO: Luca, un dettaglio da analista: se l'amico di Napoli è un codice, chi ha dato il codice a te può averlo dato anche ad altri. Quindi, finché non sappiamo quante persone lo usano, la parola è un identificativo, non una prova che sei tu.
+> 루카, 분석관 입장에서 한 가지. «나폴리의 친구»가 암호라면 그것을 루카에게 준 사람이 다른 사람에게도 줬을 수 있어요. 그러니 몇 명이 쓰는지 모르는 동안 그 말은 식별자일 뿐 루카라는 증거가 아니에요.
+
+LUCA: Lo so, e per questo ti aggiungo un dato: il suo tono era lo stesso di quando mi ha dato il biglietto, né più freddo né più caldo. Se avessero sospettato qualcosa, la persona che risponde cambia mai tono prima delle parole. Ma sono sensazioni, non prove, e tu mi hai insegnato a scrivere la differenza.
+> 알아요, 그래서 하나 더 말할게요. 그의 어조는 명함을 줄 때와 같았고 더 차갑지도 따뜻하지도 않았어요. 뭔가 의심했다면 대답하는 사람은 말보다 먼저 어조가 바뀌죠. 하지만 그건 느낌이지 증거가 아니고, 그 차이를 쓰는 법은 루카 씨가 가르쳐 줬잖아요.
+
+CAMILLA: Luca, hai mangiato qualcosa? Dalla voce sembra che tu abbia mangiato soltanto vento e un caffè al banco. Torna in hotel, fatti portare un piatto caldo, e domani, prima di chiamare, apri la finestra: la sera si vede meglio con la finestra aperta, anche se fuori è freddo.
+> 루카, 뭐 좀 먹었어요? 목소리를 들으면 바람과 카운터 커피밖에 안 먹은 것 같아요. 호텔로 돌아가서 따뜻한 접시를 가져다 달라고 하고, 내일 전화하기 전에 창문을 열어요. 바깥이 추워도 창문을 열면 저녁이 더 잘 보여요.
+
+LUCA: Obbedisco, ma con una condizione: se Dario ordina qualcosa di strano per festeggiare la tabella, mi mandi una foto. E, per chiudere, rimango qui fino a giovedì; Nando guida da Napoli, Tina torna a Roma con i vestiti per la mia prossima faccia. Buonanotte, e abbiate cura dei numeri.
+> 따르겠어요, 조건이 하나 있지만요. 다리오가 표를 축하하려고 이상한 걸 주문하면 사진을 보내 줘요. 마무리로, 저는 목요일까지 여기 있어요. 난도가 나폴리에서 운전하고, 티나는 제 다음 얼굴을 위한 옷을 가지고 로마로 돌아가요. 잘 자요, 숫자들을 잘 돌봐 주세요.
+
+VITTORIA: Prima di chiudere questa chiamata, Luca, una domanda che non è una pratica ma una curiosità: come sta l'hotel di Chiaia? A Napoli di solito un hotel si giudica da due cose, la colazione e il portiere di notte, e io mi fido di tutti e due.
+> 이 통화를 끝내기 전에, 루카, 업무가 아니라 호기심으로 묻는데 키아이아 호텔은 어때요? 나폴리에서 호텔은 보통 아침 식사와 야간 직원 두 가지로 평가하고 저는 둘 다 믿거든요.
+
+LUCA: La colazione è una sfogliatella calda con il caffè, e Aniello di notte mi apre la porta e mi chiede se ho trovato quello che cercavo, con la discrezione di chi sa che non gli risponderò. Mi sta simpatico, e mi sta anche addosso, come ogni portiere di Napoli che vuole bene a un ospite.
+> 아침은 따뜻한 스폴리아텔라와 커피이고, 밤에는 아니엘로가 문을 열어 주며 찾던 걸 찾았냐고 묻는데, 제가 대답하지 않을 줄 아는 사람의 신중함으로 물어요. 마음에 들고, 나폴리의 모든 문지기처럼 손님을 아껴서 곁에 붙어 있기도 해요.
+
+DARIO: Allora, per chiudere con un brindisi di caffè, domani sera la nota è pronta e io me la porto in trattoria, con la scusa che la carta deve respirare. Luca, fai il bravo, non farti offrire sospesi da nessuno, e se Assunta ti dà una brioche, mangiala anche per me.
+> 그럼 커피로 건배하며 마치자면, 내일 저녁 메모가 준비되고 저는 종이가 숨 쉬어야 한다는 핑계로 식당에 들고 갈게요. 루카, 얌전히 지내고 누가 «소스페조»를 사 주게 하지 말고, 아순타가 브리오슈를 주면 저 몫까지 먹어요.
+
+# SCENE 7 — I REVISORI DI FALCHI
+DARIO: Buongiorno, martedì quattro febbraio, sono le sette e quaranta e ho una notizia che voglio dare con calma. Ho passato la sera con il Registro dei revisori e il Registro delle imprese, e ho fatto una cosa che sembra stupida: ho cercato, per ognuna delle sette società donatrici, chi firma la revisione del bilancio.
+> 좋은 아침입니다, 2월 4일 화요일 일곱 시 사십 분이고, 차분히 전하고 싶은 소식이 있어요. 저는 저녁 내내 감사인 등록부와 기업 등기부를 봤고 바보 같아 보이는 일을 했어요. 기부 회사 일곱 곳 각각의 결산서 감사에 누가 서명하는지 찾아봤어요.
+
+MARIA: E io ho fatto lo stesso al contrario, partendo dal revisore. Il Registro dei revisori è pubblico, e un nome noto come quello del dottor Falchi, il sindaco unico della fondazione di dicembre, ha una pagina con l'elenco delle società che ha revisionato negli ultimi cinque anni, quarantuno in tutto.
+> 나는 반대로 했어. 감사인에서 출발해서. 감사인 등록부는 공개이고 12월 재단의 단독 감사 팔키 박사 같은 이름은 최근 5년간 감사한 회사 목록이 있는 페이지가 있어. 모두 마흔한 곳이야.
+
+DARIO: E tra quelle quarantuno c'è Golfo Energia S.r.l., c'è Tirrena Servizi S.p.A. e c'è Edilmare S.r.l. Tre società donatrici su sette, tutte e tre con Falchi come revisore unico. Le quattro somme del dieci gennaio sono venticinquemila e trentamila di Golfo, diciottomila di Tirrena e dodicimila di Edilmare, per un totale di ottantacinquemila euro.
+> 그 마흔한 곳 중에 골포 에네르지아 S.r.l.이 있고 티레나 세르비치 S.p.A.가 있고 에딜마레 S.r.l.이 있어. 기부 회사 일곱 중 셋이 모두 팔키가 단독 감사야. 1월 10일의 네 금액은 골포 2만 5천과 3만, 티레나 1만 8천, 에딜마레 1만 2천으로 합계 8만 5천 유로야.
+
+MARIA: Fermo un secondo: ottantacinquemila euro sono una cifra piccola rispetto al denaro che circola in una campagna, e un revisore con quarantuno clienti ha una probabilità ragionevole di avere tre donatori tra i clienti, se la regione ha poche imprese energetiche medie. Questa è l'alternativa innocente numero uno, e la scrivo.
+> 잠깐만. 8만 5천 유로는 캠페인에서 도는 돈에 비하면 작은 금액이고, 지역에 중견 에너지 기업이 적다면 고객 마흔한 곳인 감사인이 기부자 셋을 고객으로 가질 확률은 합리적이야. 이게 첫째 순진한 대안이고, 적어 둘게.
+
+DARIO: Giusta cautela, ma guarda l'altra colonna: delle quarantuno società, quelle che hanno fatto contributi politici sopra soglia nel Registro sono solo tre. Le altre trentotto, che sono in gran parte aziende locali di logistica e costruzioni, non compaiono mai. Il tre su quarantuno è una cosa strana, ma non è ancora una prova.
+> 신중함은 옳지만 다른 칸을 봐. 마흔한 곳 중 등록부에서 기준선 초과 정치 기부를 한 회사는 셋뿐이야. 나머지 서른여덟은 대부분 물류와 건설 지역 기업이고 한 번도 안 나와. 41분의 3은 이상한 일이지만 아직 증거는 아니야.
+
+VITTORIA: Sono qui e ascolto. Mettiamolo in ordine. Primo: tre società con lo stesso revisore. Secondo: quattro versamenti in ventiquattro ore dalla chiusura delle osservazioni su una bozza che riguarda le forniture energetiche. Terzo: due destinatari su tre. Ogni punto da solo è una curiosità, tutti e tre insieme sono un modello.
+> 저 여기서 듣고 있어요. 순서대로 정리합시다. 첫째, 같은 감사인을 둔 회사 셋. 둘째, 에너지 공급 관련 초안에 대한 의견서 마감 뒤 24시간 안의 입금 네 건. 셋째, 세 수령자 중 둘. 각 점은 혼자서는 호기심이고 셋이 모이면 모형입니다.
+
+MARIA: Sono d'accordo, e la scrivo con le tre fonti, una per ognuna. Fonte uno, il Registro dei contributi, per le somme e le date. Fonte due, il Registro dei revisori, per i nomi dei revisori. Fonte tre, il Registro delle imprese, per gli indirizzi e le cariche. Sono tre archivi indipendenti, gestiti da tre enti diversi.
+> 동의하고, 각각 하나씩 세 개의 출처로 적을게요. 출처 하나, 금액과 날짜는 기부 등록부. 출처 둘, 감사인 이름은 감사인 등록부. 출처 셋, 주소와 직책은 기업 등기부. 서로 다른 세 기관이 운영하는 독립된 세 문서고예요.
+
+DARIO: E con questo la riga di Golfo Energia diventa verde: nome, indirizzo e revisore concordano in tre fonti, e la stessa società ha dato a due partiti diversi nello stesso giorno. Quello che è ancora grigio è il perché, e il legame con l'Associazione Amici del Golfo, che dipende dal bilancio depositato.
+> 그러면 골포 에네르지아 줄은 초록이 돼요. 이름, 주소, 감사인이 세 출처에서 일치하고 같은 회사가 같은 날 서로 다른 두 정당에 줬어요. 여전히 회색인 건 이유, 그리고 아미치 델 골포 협회와의 연결인데 그건 제출된 결산서에 달려 있어요.
+
+MARIA: Il bilancio dell'Associazione l'ho scaricato dalla Camera di commercio alle sei e dodici di stamattina, pagando una visura da quattro euro e cinquanta, e ho una cosa da dirvi con precisione. Alla voce «proventi da soci sostenitori» c'è una sola società, Golfo Energia S.r.l., per sessantamila euro su novantaduemila di entrate totali.
+> 협회 결산서는 오늘 아침 6시 12분에 상공회의소에서 받았어요. 열람료 4.5유로를 내고요. 정확히 말할 게 있어요. «후원 회원 수입» 항목에 회사가 하나뿐이고 골포 에네르지아 S.r.l.이 총수입 9만 2천 중 6만이에요.
+
+DARIO: Sessantamila su novantaduemila, che è esattamente quello che Luca ci aveva riferito dalle parole di Abate: novantaduemila euro di entrate e una sola società sostenitrice che copre la maggior parte. Il cerchio si chiude, e per una volta con documenti, non con confidenze.
+> 9만 2천 중 6만, 루카가 아바테의 말에서 전한 바로 그대로예요. 9만 2천 유로 수입과 대부분을 채우는 단일 후원 회사. 원이 닫혔고, 이번에는 비밀 이야기가 아니라 문서로요.
+
+VITTORIA: Con calma. Il fatto verde è questo: Golfo Energia finanzia l'Associazione per sessantamila euro, e nello stesso mese versa denaro a due partiti. Il fatto che l'Associazione abbia offerto quarantamila euro a Russo, con una condizione, lo sappiamo da Abate e rimane una dichiarazione spontanea. Chi riporta il fatto deve tenere separate le due colonne.
+> 차분히 합시다. 초록인 사실은 이겁니다. 골포 에네르지아가 협회에 6만 유로를 대고, 같은 달 두 정당에 돈을 냅니다. 협회가 루소에게 조건부로 4만 유로를 제안했다는 건 아바테에게서 알았고 자발적 진술로 남습니다. 사실을 보고하는 사람은 두 칸을 분리해야 합니다.
+
+DARIO: Quindi nella nota scrivo due paragrafi: «risulta dai registri» e «è stato riferito». Una cosa in più: con questi dati la mia colonna dei tempi diventa un diagramma, e il grafico mostra una piccola montagna il dieci gennaio e una pianura per tutto il resto del mese.
+> 그러니 메모에 두 문단을 쓸게요. «등록부에 따르면»과 «전해진 바로는». 하나 더, 이 자료로 시간 칸이 도표가 되는데 그래프는 1월 10일에 작은 산이 서고 그달 나머지는 평야예요.
+
+CAMILLA: Una cosa da aggiungere al quadro generale, prima che qualcuno la dimentichi. Nelle due dichiarazioni di Lista Meridiana la descrizione è «dipinto a olio, scuola lombarda», e nelle tre del Patto Nazionale «veduta, scuola lombarda». Quando ripeti la stessa scuola, quasi sempre ripeti anche la fornitura, perché chi vende ha un magazzino, non un'immaginazione.
+> 전체 그림에 덧붙일 게 하나 있어요, 누가 잊기 전에요. 리스타 메리디오날레의 공개서 둘에는 «유화, 롬바르디아파», 파토 나치오날레의 셋에는 «풍경, 롬바르디아파»라고 되어 있어요. 같은 유파가 반복되면 거의 언제나 공급처도 반복돼요. 파는 사람에게는 상상력이 아니라 창고가 있으니까요.
+
+DARIO: Mi piace come lo dici: il magazzino che sostituisce l'immaginazione. Lo metto nella nota senza la metafora, che Graziani ci ha vietato, ma lo penso lo stesso, e spero che una domenica a tavola me lo si perdoni.
+> 네가 말하는 방식이 마음에 들어. 상상력을 대신하는 창고라니. 메모에는 은유 없이 넣을게. 그라치아니가 금지했으니까. 하지만 속으로는 생각하고, 어느 일요일 식탁에서 용서받길 바라.
+
+GRAZIANI: Vi perdono tutto tranne l'ordine dei fatti sbagliato. Controllate ancora una volta le date e i numeri nella tabella finale, perché a me basta un solo errore di cifra per far dire a chiunque che tutto il resto è costruito sulla sabbia.
+> 저는 사실의 순서가 틀린 것만 빼고 모두 용서합니다. 최종 표의 날짜와 숫자를 한 번 더 확인하세요. 숫자 하나만 틀려도 누구나 나머지가 모래 위에 지어졌다고 말할 수 있으니까요.
+
+# SCENE 8 — LA REGOLA DEI TRE, PRATICATA
+GRAZIANI: Prima di mandare la nota a chiunque, mi sono fatto dare la bozza e ho tre osservazioni. Prima: tutti i documenti che citate devono avere l'indicazione esatta della fonte, della data di consultazione e dell'importo della visura, perché a nessuno piace sentirsi dire «l'ho letto da qualche parte». Seconda: nella nota non compaiono aggettivi, solo fatti numerati.
+> 누구에게든 메모를 보내기 전에 초안을 받아 봤는데 의견이 셋입니다. 첫째, 인용한 모든 문서에는 정확한 출처, 열람 날짜, 열람료 금액이 있어야 합니다. «어디선가 읽었다»는 말은 아무도 듣기 좋아하지 않으니까요. 둘째, 메모에는 형용사 없이 번호 붙은 사실만 들어갑니다.
+
+MARIA: Capito. Quindi scrivo «versamento di venticinquemila euro» e non «generoso versamento», «due giorni dopo» e non «subito dopo», e per ogni riga la fonte tra parentesi quadre, con la data di accesso: tre colonne di fatti, nessuna di aggettivi.
+> 알겠습니다. 그러니 «관대한 입금»이 아니라 «2만 5천 유로 입금», «곧바로 뒤에»가 아니라 «이틀 뒤에»라고 쓰고 모든 줄에 대괄호로 출처와 접근 날짜를 붙일게요. 사실 세 칸, 형용사 칸은 없음.
+
+GRAZIANI: Terza osservazione, la più importante: non dobbiamo scrivere il motivo. «Perché» è una parola per i giudici e per i giornalisti coraggiosi, non per un'analisi preliminare. Scrivete l'ipotesi in un documento separato con la dicitura «ipotesi di lavoro», e firmatelo con due nomi, in modo che ci sia chi risponde se qualcuno la cita fuori contesto.
+> 셋째, 가장 중요한 것은 동기를 쓰지 말라는 겁니다. «왜»는 판사와 용감한 기자를 위한 말이지 예비 분석을 위한 말이 아닙니다. 가설은 «작업 가설»이라는 표기와 함께 별도 문서에 쓰고, 누군가 맥락 없이 인용하면 답할 사람이 있도록 두 사람의 이름으로 서명하세요.
+
+DARIO: Avvocato, una domanda pratica: se un giornalista come Di Meglio ci chiede i tre documenti pubblici, possiamo dargli i numeri di protocollo dei registri e dirgli dove si scaricano, o è già una forma di collaborazione troppo avanzata?
+> 변호사님, 실무 질문이에요. 디 메글리오 같은 기자가 공개 문서 세 개를 요청하면 등록부 번호와 내려받는 곳을 알려 줘도 되나요, 아니면 이미 너무 나간 협력인가요?
+
+GRAZIANI: Se è davvero pubblico, un giornalista lo può trovare da solo: noi possiamo indicargli il registro, non fornirgli la nostra tabella. La differenza è tra dire «guarda nella cartella pubblica del Collegio» e consegnare un file che porta le nostre ricerche. La prima è un suggerimento, la seconda un'operazione, e le operazioni passano per il mio ufficio e per Vittoria.
+> 정말 공개된 것이라면 기자는 혼자서도 찾을 수 있습니다. 우리는 그에게 등록부를 알려 줄 수 있어도 우리 표를 줄 수는 없습니다. «위원회 공개 폴더를 보세요»라고 말하는 것과 우리 조사가 담긴 파일을 건네는 것의 차이입니다. 앞은 제안이고 뒤는 작전이며, 작전은 제 사무실과 비토리아를 거칩니다.
+
+VITTORIA: Quindi per ora la nota resta interna e Luca la riceve stasera per conoscenza. Giovedì, quando torna, deciderà se e come parlarne a Di Meglio con Graziani presente. Nel frattempo nessuna parola con nessuno su Golfo Energia, nemmeno con i tuoi genitori, Dario.
+> 그러니 지금은 메모를 내부에 두고 루카는 오늘 저녁 참조로 받습니다. 목요일에 돌아오면 그라치아니가 참석한 가운데 디 메글리오와 이 얘기를 할지, 어떻게 할지 결정하겠죠. 그동안 골포 에네르지아에 대해서는 누구와도 한마디도 하지 마요, 다리오, 부모님께도요.
+
+DARIO: Vittoria, i miei genitori credono che io lavori nel catasto e che l'unica cosa che calcolo ogni giorno sia la metratura di un salotto. Ma se tocchi il punto debole del mio stomaco, io posso diventare muto come un baccalà dopo tre giorni di ammollo.
+> 비토리아, 우리 부모님은 제가 지적도 사무소에서 일하고 매일 거실 평수만 계산한다고 믿으세요. 하지만 제 위장의 약한 부분을 건드리시면 저는 사흘 불린 바칼라처럼 말이 없어질 수 있어요.
+
+MARIA: Una precisazione sulla colonna del tempo: scrivo anche che il registro è aggiornato al quindici gennaio, quindi non vediamo ancora i contributi dopo la cena di Posillipo, quella del diciassette. Tra venti giorni usciranno nuove righe, e io le aspetto come si aspetta il prossimo episodio di una serie.
+> 시간 칸에 대해 하나 덧붙일게요. 등록부는 1월 15일까지 갱신된 것이라 17일 포실리포 만찬 이후의 기부는 아직 안 보여요. 20일쯤 뒤 새 줄이 나올 텐데, 연속극의 다음 회를 기다리듯 기다려요.
+
+CAMILLA: Una nota dal laboratorio, mi permetto: sulle opere d'arte dichiarate ho una frase prudente da proporre per la relazione. «In sette casi su quattordici il valore dichiarato è superiore del trenta-cinquanta per cento alla stima di mercato, e in sette casi su quattordici il riferimento di perizia è il medesimo codice interno». Non dico altro, e i fatti parlano da soli.
+> 실험실에서 한마디 하자면, 보고서에 제안할 신중한 문장이 있어요. «열네 건 중 일곱 건에서 신고가가 시장 추정보다 30에서 50퍼센트 높고, 열네 건 중 일곱 건에서 감정 참조가 같은 내부 코드이다.» 더는 말하지 않고 사실이 스스로 말하게 둬요.
+
+GRAZIANI: Ottima formulazione, ma «in sette casi su quattordici» deve avere la fonte per ciascuno dei casi, con il nome della dichiarazione, la data di pubblicazione e il numero di pagina. E soprattutto, Camilla, scrivi che la tua è una stima visiva e non una perizia giurata; se qualcuno la chiama «accusa» io voglio poter rispondere «è una valutazione a occhio di un'esperta».
+> 훌륭한 문장이지만 «열네 건 중 일곱 건»에는 각 건마다 공개서 이름, 공개 날짜, 쪽수가 붙은 출처가 필요합니다. 그리고 카밀라, 가장 중요한 건 당신의 것이 선서한 감정이 아니라 육안 추정이라고 적는 거예요. 누가 «고발»이라고 부르면 «전문가의 눈대중 평가»라고 답하고 싶으니까요.
+
+CAMILLA: Lo scrivo in grassetto, anche se per tutta la vita ho odiato i grassetti nelle perizie, perché sono la voce di chi non è sicuro. Ma stavolta è la voce di chi vuole essere preciso, e c'è una bella differenza.
+> 굵은 글씨로 쓸게요. 평생 감정서의 굵은 글씨를 싫어했는데, 확신 없는 사람의 목소리니까요. 하지만 이번에는 정확하려는 사람의 목소리이고 그건 큰 차이예요.
+
+VITTORIA: Brava. E ricordate la regola di Monteforte: «nel dubbio, si torna alla stanza». Questo lavoro è solo stanza: scrivania, schermo, carta e caffè, e per questo è il lavoro più sicuro che abbiamo. Teniamolo così finché la carta non ci chiede di uscire.
+> 잘했어요. 그리고 몬테포르테의 규칙을 기억해요. «의심스러우면 방으로 돌아간다.» 이 일은 방뿐이에요. 책상, 화면, 종이, 커피. 그래서 우리가 가진 가장 안전한 일이죠. 종이가 우리에게 나가라고 요구할 때까지 이대로 둡시다.
+
+# SCENE 9 — LA TELEFONATA DI ALDO [일상]
+ALDO: Pronto, pronto, chi risponde? Ah, Dario, il ragazzo del risotto! Sono Aldo, prompter in pensione, e chiamo da un telefono fisso perché il telefonino di mia moglie è dentro la scatola di biscotti e la scatola è sul letto. Mi è stato detto che oggi hai passato la giornata sui numeri, come un attore che impara una parte di sole battute.
+> 여보세요, 누구세요? 아, 다리오, 리조토 청년! 저는 은퇴한 프롬프터 알도예요. 집 전화로 걸어요, 아내 휴대폰이 과자 상자 속에 있고 상자는 침대 위에 있어서요. 오늘 하루 숫자와 보냈다고 들었어요. 대사만 있는 배역을 외우는 배우처럼.
+
+DARIO: Signor Aldo, che piacere sentirla! Sì, è esattamente così: ho una parte fatta soltanto di battute, nessuna scena, nessuna entrata, e il mio compito è capire in che ordine vanno dette. Se vuole sapere come sto, le dico che mi manca il tavolo delle domeniche e la crostata di Marta.
+> 알도 선생님, 목소리를 들으니 기쁩니다! 네, 정확히 그래요. 대사만 있는 배역이고 장면도 등장도 없고 제 임무는 그것들을 어떤 순서로 말해야 하는지 알아내는 거예요. 안부를 물으신다면, 일요일 식탁과 마르타의 크로스타타가 그립습니다.
+
+ALDO: Allora ascolta un vecchio che ha vissuto quarant'anni dentro una buca di legno. Il copione è pieno di battute, ma nessuno le sa dire tutte nell'ordine giusto, ed è per questo che esiste il suggeritore. Un elenco di nomi non è una scena: lo diventa quando qualcuno sussurra a chi tocca parlare e quando.
+> 그럼 나무 칸막이 안에서 사십 년을 산 노인의 말을 들어요. 대본은 대사로 가득하지만 누구도 올바른 순서로 다 말하지 못하고 그래서 프롬프터가 있어요. 이름 목록은 장면이 아니에요. 누군가 누구 차례인지, 언제인지 속삭일 때 장면이 되죠.
+
+DARIO: Mi sembra la miglior definizione di analista che abbia mai sentito. Io sono il suggeritore dei registri: sussurro che il dieci gennaio, tra le sei di sera del giovedì e il venerdì, quattro firme entrano in scena senza che nessuno le abbia chiamate. Ma io non dico la battuta, la indico soltanto.
+> 지금까지 들은 분석관의 정의 중 최고예요. 저는 등록부들의 프롬프터이고 1월 9일 목요일 저녁 여섯 시부터 금요일 사이에 아무도 부르지 않은 서명 네 개가 등장한다고 속삭여요. 하지만 대사를 말하지는 않고 가리킬 뿐이에요.
+
+ALDO: Bravo, e ricorda anche l'altra regola del mestiere: il suggeritore non sbaglia mai, perché se lo fa tutta la compagnia cade con lui. Se non sei sicuro della parola, aspetta mezzo secondo e guarda la pagina; il pubblico perdona una pausa, non perdona una battuta falsa.
+> 잘했어요, 그리고 직업의 다른 규칙도 기억해요. 프롬프터는 절대 틀리지 않아요, 틀리면 극단 전체가 같이 넘어지니까요. 단어가 확실하지 않으면 반 초 기다리고 페이지를 봐요. 관객은 쉼은 용서해도 거짓 대사는 용서하지 않아요.
+
+TERESA: Aldo, passami il telefono, sento la voce di Dario e voglio sapere se mangia. Dario, tesoro, hai pranzato? Domenica ti aspetto con Marta e le sue crostate, e porta tua madre se vuole, che ho fatto troppo sugo e preferisco condividerlo che buttarlo.
+> 알도, 전화 이리 줘요, 다리오 목소리가 들리니 먹고 있는지 묻고 싶어요. 다리오, 얘야, 점심은 먹었니? 일요일에 마르타와 크로스타타와 함께 기다릴게, 네 어머니도 원하시면 모셔 와. 소스를 너무 많이 만들어서 버리느니 나누는 게 낫거든.
+
+DARIO: Signora Teresa, ho mangiato la coda alla vaccinara a Testaccio con i colleghi, e adesso la mia fame è emotiva, non fisica: mi manca il sugo della domenica, non il cibo. Domenica porto il vino e prometto di non parlare di lavoro, tranne quando mi chiede come va Luca.
+> 테레사 어머님, 동료들과 테스타초에서 코다 알라 바치나라를 먹었고 지금 제 배고픔은 신체가 아니라 감정이에요. 음식이 아니라 일요일 소스가 그리워요. 일요일에는 와인을 가져가고 루카가 어떤지 물으실 때 말고는 일 얘기를 하지 않겠다고 약속해요.
+
+TERESA: Luca sta bene, mi ha detto così e io gli credo, perché quando mente al telefono mi risponde troppo in fretta. Ma ti prego, dagli un panino con la frittata quando torna: da Napoli tornano sempre con lo stomaco di chi ha mangiato bene e ha dormito male.
+> 루카는 잘 있다고 했고 믿어요. 전화로 거짓말할 때는 너무 빨리 대답하거든요. 하지만 돌아오면 프리타타 샌드위치를 줘요. 나폴리에서는 늘 잘 먹고 잘 못 잔 사람의 배로 돌아오니까.
+
+ALDO: Dario, un'ultima cosa, e te la dico da vecchio teatrante: quando in scena entra un personaggio molto elegante con un regalo in mano, il pubblico guarda il regalo. Ma noi della buca guardiamo le mani di chi lo porge, perché è lì che si capisce se il gesto è spontaneo o provato dieci volte.
+> 다리오, 마지막으로 늙은 연극인으로서 말할게요. 무대에 아주 우아한 인물이 선물을 들고 들어오면 관객은 선물을 봐요. 하지만 칸막이 속의 우리는 건네는 손을 봐요. 몸짓이 자연스러운지 열 번 연습한 건지 거기서 알거든요.
+
+DARIO: Signor Aldo, mi sa che ha appena riassunto in due frasi la mia giornata. Domani le racconto, in forma vaga, di una bella donazione che era ripetuta troppe volte per essere spontanea. Buonanotte a lei e a Teresa, e saluti a Todi, se per caso qualcuno la ascolta.
+> 알도 선생님, 방금 제 하루를 두 문장으로 요약하셨어요. 내일 모호한 형태로 말씀드릴게요, 너무 여러 번 반복돼서 자발적일 수 없었던 멋진 기부 이야기를요. 두 분 편히 주무세요, 그리고 혹시 누가 듣고 있다면 토디에도 안부를 전해요.
+
+ALDO: Buonanotte, ragazzo. E ricorda: quando il sipario si alza, la cosa più importante non è la prima battuta, ma quella che nessuno ha ancora pronunciato. Il silenzio, in scena, è quasi sempre il punto più eloquente.
+> 잘 자요, 청년. 그리고 기억해요. 막이 오를 때 중요한 건 첫 대사가 아니라 아직 아무도 말하지 않은 대사예요. 무대에서 침묵은 거의 언제나 가장 웅변적인 지점이에요.
+
+MARIA: Prima di salutarci, Aldo ha ragione e io lo dico con un po' di invidia: il suggeritore guarda la pagina mentre tutti guardano il palco. Noi abbiamo guardato la pagina per due giorni, e il palco, quando si alzerà il sipario, sarà fatto di nomi che non conosciamo ancora.
+> 헤어지기 전에, 알도 씨가 옳아요. 조금 부럽게 말하는데, 프롬프터는 모두가 무대를 볼 때 페이지를 봐요. 우리는 이틀 동안 페이지를 봤고, 막이 오를 때 무대는 우리가 아직 모르는 이름들로 채워질 거예요.
+
+# SCENE 10 — IL COMODATO
+MARIA: Ho rimesso mano al Registro prima di andare a casa, perché Aldo mi ha messo in testa il silenzio e io non so resistere a una riga mancante. Ho filtrato per «erogazioni in natura», e dentro le quarantuno righe del Patto Nazionale e della fondazione ce n'è una che non avevo mai guardato, perché il campo «valore» è vuoto.
+> 집에 가기 전에 등록부에 다시 손댔어. 알도 씨가 내 머릿속에 침묵을 심었고 나는 빠진 줄을 못 견디거든. «현물 기부»로 걸렀더니 파토 나치오날레와 재단의 41줄 안에 한 번도 안 본 줄이 하나 있어, «가치» 칸이 비어 있기 때문이야.
+
+DARIO: Sono le nove e dieci di sera, io sto finendo un panino con la mortadella e sono pronto a tutto. Leggimela, per favore, con calma, e con il tono di Aldo se riesci.
+> 저녁 아홉 시 십 분이고 나는 모르타델라 샌드위치를 마저 먹는 중이고 뭐든 들을 준비가 됐어. 읽어 줘, 차분하게, 가능하면 알도 씨의 어조로.
+
+MARIA: «Destinatario: Fondazione Orizzonte Nazionale. Natura: erogazione in natura. Descrizione: un'opera d'arte in comodato d'uso gratuito, olio su tela, formato circa centoventi per novanta, esposta nella sede della fondazione. Durata: ventiquattro mesi, rinnovabili. Valore: non indicato. Donatore: Studio Verlato S.r.l., Milano, via Fiori Chiari». Data di registrazione: quattordici gennaio.
+> «수령자: 폰다치오네 오리존테 나치오날레. 성격: 현물 기부. 설명: 무상 사용 대여 미술품 하나, 캔버스 유화, 크기 약 120×90, 재단 사무실에 전시. 기간: 24개월, 갱신 가능. 가치: 표시 없음. 기부자: 스투디오 베를라토 S.r.l., 밀라노, 비아 피오리 키아리.» 등록일은 1월 14일이야.
+
+CAMILLA: Fermi tutti, è la via giusta e il nome giusto, ed è lo stesso che Tessitore ha lasciato cadere a Posillipo senza completarlo: «un gallerista di Brera». Via Fiori Chiari è una stradina a pochi passi dalla Pinacoteca, con le gallerie che aprono dopo le undici e chiudono per l'aperitivo, e dove il vino si beve in piedi sui sampietrini.
+> 모두 멈춰요, 길도 이름도 맞아요. 테시토레가 포실리포에서 끝까지 말하지 않고 흘린 바로 그 «브레라의 갤러리스트»예요. 비아 피오리 키아리는 피나코테카에서 몇 걸음 떨어진 작은 골목이고 화랑들이 열한 시 이후에 열어 아페리티보를 위해 닫으며 사람들이 돌길 위에 서서 와인을 마셔요.
+
+DARIO: Chiariamo cosa significa, per i non esperti di arte come me: un comodato significa che l'opera non viene donata, rimane di proprietà della galleria, ma può essere tenuta e mostrata gratuitamente. Quindi la fondazione ha un quadro di valore ignoto in sede, e la legge non chiede di dirne il valore.
+> 미술을 모르는 사람 입장에서 의미를 정리하자. 코모다토는 작품을 기증하는 게 아니라 소유권은 화랑에 남고 무료로 보유하고 전시할 수 있다는 뜻이야. 그러니 재단은 가치를 모르는 그림을 사무실에 두고 있고 법은 그 가치를 말하라고 요구하지 않아.
+
+CAMILLA: Esatto, e lo trovo elegantissimo, nel senso peggiore del termine. Con un comodato non c'è nessuna cifra da registrare, nessuna tassa di donazione, nessuna prova di prezzo. Il dipinto può valere cinquemila euro o cinquecentomila; se un giorno un acquirente lo compra, la fondazione e la galleria possono ricostruire il rapporto in qualsiasi direzione.
+> 맞아요, 그리고 가장 나쁜 의미로 아주 우아하다고 생각해요. 코모다토는 기록할 금액도, 증여세도, 가격 증거도 없어요. 그림은 5천 유로일 수도 50만 유로일 수도 있고, 언젠가 구매자가 사면 재단과 화랑은 관계를 어느 방향으로든 재구성할 수 있어요.
+
+MARIA: Per rispetto della regola scrivo soltanto quello che è verde: la riga esiste nel Registro, l'indirizzo e il nome della galleria sono nel Registro delle imprese, e la descrizione dell'opera è tra i documenti pubblicati dalla fondazione. Tre fonti, tre colonne, nessuna accusa.
+> 규칙에 대한 존중으로 초록인 것만 적을게. 줄은 등록부에 있고, 화랑 이름과 주소는 기업 등기부에 있고, 작품 설명은 재단이 공개한 문서에 있어. 출처 셋, 칸 셋, 고발은 없어.
+
+DARIO: E aggiungi una cosa grigia che mi tormenta: la sigla SV delle perizie. «SV» come «Studio Verlato». Non lo scrivo come fatto, ma sette perizie con SV tra le dichiarazioni degli eletti e un comodato di un'opera con lo stesso nome nel registro della fondazione mi sembrano due fili dello stesso gomitolo.
+> 그리고 나를 괴롭히는 회색 항목을 하나 더해. 감정서 약호 SV. «스투디오 베를라토»의 SV. 사실로 쓰진 않지만, 선출직 공개서의 SV 감정 일곱 건과 재단 등록부의 같은 이름이 달린 작품 대여는 같은 실타래의 두 올 같아.
+
+CAMILLA: Lo scrivo io come ipotesi di lavoro firmata Camilla e Dario: «È possibile che la sigla SV rimandi a Studio Verlato; da verificare con documenti pubblici dell'azienda». Se è così, domani voglio telefonare a un collega di Milano, un perito che conosce il mercato di Brera, e chiedere in generale come funzionano i comodati tra galleria e fondazioni.
+> 제가 카밀라와 다리오의 서명이 있는 작업 가설로 쓸게요. «SV 약호가 스투디오 베를라토를 가리킬 가능성이 있으며 해당 회사의 공개 문서로 확인해야 한다.» 그렇다면 내일 밀라노의 동료 감정사에게 전화해 브레라 시장을 아는 사람에게 화랑과 재단 사이의 코모다토가 일반적으로 어떻게 돌아가는지 묻고 싶어요.
+
+MARIA: Domani no: prima passa dal Servizio e dalla dottoressa Corsini, e Graziani mi ha già detto che una telefonata a un perito di Milano su un caso specifico è un'operazione. Se la fai in forma generale, senza nomi, e per un tuo interesse professionale, e se la scrivi nel registro, forse sì. Domani chiediamo.
+> 내일은 안 돼요. 먼저 국과 코르시니 국장님을 거쳐야 하고, 그라치아니가 이미 특정 사건에 관해 밀라노 감정사에게 전화하는 건 작전이라고 했어요. 일반적인 형태로 이름 없이, 본인의 전문적 관심으로 하고 기록부에 쓰면 어쩌면 가능하죠. 내일 물어봐요.
+
+DARIO: Una cosa positiva: oggi, con documenti che avrebbe potuto leggere chiunque, abbiamo trovato quattro versamenti nello stesso giorno, tre revisori uguali, un'associazione con una sola società sostenitrice e un quadro senza valore in una fondazione di partito. E non abbiamo toccato un telefono con malizia né una serratura con un cacciavite.
+> 긍정적인 점이 하나 있어요. 오늘 누구나 읽을 수 있는 문서로 같은 날의 입금 네 건, 같은 감사인 셋, 후원 회사가 하나뿐인 협회, 정당 재단의 가치 없는 그림을 찾았어요. 그리고 악의로 전화기를 건드리지도, 드라이버로 자물쇠를 건드리지도 않았어요.
+
+MARIA: Per questo sono contenta, ma ho paura che il comodato sia solo l'inizio della pagina. Una galleria che presta quadri a una fondazione e fornisce perizie a più eletti non è un fatto, è un meccanismo, e i meccanismi hanno sempre un altro ingranaggio che gira in una stanza senza finestre.
+> 그래서 기쁘지만 코모다토가 그 페이지의 시작일 뿐일까 봐 걱정이야. 재단에 그림을 빌려주고 여러 선출직에게 감정서를 대는 화랑은 사실이 아니라 기계 장치이고, 기계에는 늘 창 없는 방에서 돌아가는 또 다른 톱니가 있어.
+
+CAMILLA: E in quella stanza c'è probabilmente una scrivania con una lampada, un registro di inventario e un signore con un bel nome che parla piano e sorride molto. Non lo conosco, ma conosco il suo mestiere: far diventare un oggetto un valore senza che nessuno debba dire il numero ad alta voce.
+> 그 방에는 아마 램프가 놓인 책상, 재고 장부, 멋진 이름을 가진 신사가 조용히 말하며 많이 웃고 있겠죠. 저는 그를 모르지만 그의 직업은 알아요. 아무도 숫자를 소리 내어 말하지 않아도 물건이 가치가 되게 만드는 일이에요.
+
+DARIO: Camilla, fammi una domanda da profano: se uno stesso dipinto passasse da una galleria a una fondazione, poi a una banca e poi a un privato, ogni passaggio sarebbe un'occasione per cambiargli il prezzo senza spostarlo di un centimetro dal suo chiodo?
+> 카밀라, 문외한으로서 묻는데, 같은 그림이 화랑에서 재단으로, 은행으로, 개인에게 넘어간다면 매번 못에서 1센티미터도 움직이지 않고 가격을 바꿀 기회가 되나요?
+
+CAMILLA: Sì, ed è il principio della cosa. Un quadro non ha un prezzo, ha una storia di prezzi, e la storia la scrivono le carte che lo accompagnano: perizia, esposizione, provenienza. A Brera, tra la via Fiori Chiari e la via Madonnina, ci sono botteghe dove la provenienza di un quadro si ricama come un colletto.
+> 네, 그게 핵심이에요. 그림에는 가격이 없고 가격의 역사가 있으며, 그 역사는 따라붙는 서류, 즉 감정서, 전시, 출처가 써요. 브레라의 비아 피오리 키아리와 비아 마돈니나 사이에는 그림의 출처를 옷깃처럼 수놓는 가게들이 있어요.
+
+MARIA: Allora il comodato è un chiodo vuoto su una parete che diventa pieno senza che nessuno scriva la cifra. Mi viene da scriverlo con la matita, non con la penna, perché è un'ipotesi che ha ancora bisogno di documenti.
+> 그럼 코모다토는 아무도 금액을 쓰지 않은 채 채워지는 벽의 빈 못이네. 펜이 아니라 연필로 쓰고 싶어져. 아직 문서가 필요한 가설이니까.
+
+VITTORIA: Sono Vittoria e vi ho ascoltati dalla porta, perché ho una brutta abitudine: arrivare quando qualcuno sta per dire la frase giusta. La nota di oggi va a Luca per conoscenza, ma la riga del comodato la voglio sul mio tavolo domattina alle sette, con le tre fonti e la fotografia della pagina del Registro stampata.
+> 비토리아예요. 문 앞에서 듣고 있었어요, 누군가 올바른 문장을 말하려는 순간에 도착하는 나쁜 버릇이 있어서요. 오늘 메모는 루카에게 참조로 가고 코모다토 줄은 내일 아침 일곱 시에 제 책상에 올려 주세요, 출처 셋과 등록부 페이지 인쇄 사진까지.
+
+DARIO: Alle sette? Vittoria, c'è il bar di Giorgia che apre alle sei e mezza: porto io i cornetti, e porto anche il tovagliolino con la regola dei tre, che io ho conservato nel portafoglio come una reliquia.
+> 일곱 시요? 비토리아, 조르자의 바가 여섯 시 반에 열어요. 제가 코르네토를 가져오고, 세 개 규칙이 적힌 냅킨도 가져올게요. 성물처럼 지갑에 보관했거든요.
+
+VITTORIA: Perfetto, e mettete in chiaro la frase che Luca ripeterà a Bellini il dieci: il motto della cartella non può esserlo, ma la domanda sì. Perché un'opera d'arte senza prezzo entra nella fondazione di un partito proprio il quattordici gennaio, tre giorni prima della cena di Posillipo? Per ora, la risposta è un quadro appeso a una parete e un cartellino che non dice niente.
+> 완벽해요, 그리고 루카가 10일에 벨리니에게 반복할 문장을 분명히 해 둬요. 폴더의 좌우명은 안 되지만 질문은 됩니다. 왜 가격 없는 미술품이 하필 1월 14일, 포실리포 만찬 사흘 전에 정당 재단에 들어갈까요? 지금으로서는 답이 벽에 걸린 그림 하나와 아무 말도 하지 않는 작은 표지판입니다.
+
+# EXPRESSIONS
+Registro dei contributi | 기부 등록부 | 법에 따라 공개되는 명부
+sopra soglia | 기준선 초과 | 3천 유로 초과 공개
+frazionamento | 분할 기부 | 기준선 아래로 쪼개기
+doppio destinatario | 이중 수령자 | 한 기부자가 두 정당에
+entro ventiquattro ore | 24시간 이내에 | 시간 패턴 서술
+per un totale di | 합계 ~ | 금액 합산 표현
+la regola dei tre | 세 개의 규칙 | 독립된 출처 세 곳
+un'eco, non una conferma | 확인이 아니라 메아리 | 같은 출처 복사
+alternativa innocente | 순진한 대안 | 반대 설명 칸
+risulta dai registri | 등록부에 따르면 | 사실 문체
+è stato riferito | 전해진 바로는 | 출처 구분
+dichiarazione spontanea | 자발적 진술 | 취득과 구분
+ipotesi di lavoro | 작업 가설 | 사실과 분리
+stima a occhio | 눈대중 추정 | 감정사의 한계 표시
+un'opera d'arte in comodato d'uso gratuito | 무상 대여 미술품 | 후크
+erogazione in natura | 현물 기부 | 평가 의무
+valore non indicato | 가치 표시 없음 | 법의 공백
+stesso indirizzo non è stessa persona | 같은 주소가 같은 사람은 아니다 | 대조의 한계
+nel dubbio, si torna alla stanza | 의심스러우면 방으로 돌아간다 | 몬테포르테 규칙
