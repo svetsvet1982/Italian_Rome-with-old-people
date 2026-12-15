@@ -70,3 +70,33 @@
 - 10화: 월요일 08:00 비토리아가 티켓 전달. 화요일 연락선 «Lampuka»(Linea Maltese del Sud, 발레타 09:00→포잘로 약 10:30), 위장 «Lorenzo Basile»(커피머신 영업). 쌍둥이 소품: Pasticceria Cassar(라바트) 파스티치 상자 2개(빨간 리본, 12개). 접선어 «Sono buoni quelli alla ricotta?» / «Meglio quelli ai piselli, sono più onesti», 중단 신호=왼쪽 귀 만지기, 타이밍=«din-don», «uno-e-due». 9화 미끼가 통해 베이지팀은 치비타베키아 Bar Darsena, 배에는 이어폰 남자(«Cuffiette», 가명 «Marco», 제노바 억양 «belin»)뿐. 4~6쪽(2012~2024) 원본은 공증인의 사자 인장 프레스 속 빈 받침에 숨겨져 있었음; 수녀 Suor Ignazia의 기도서로 전달. 해독: «A.F.»=Anselmo Ferrante(은행 지점장), «P.R.»=Pietro Randazzo(도선사). «E.M.» 미해독(벨라 메모 «Chiedere»). 2024 마지막 행 «San Nicola 14, nuova banchina crociere, E.M.»; 입찰 봉투 3주 뒤 개봉. 마리아는 몰타에 남기로 함; 이웃 Gatt 부인 전화: 음디나 집 침입, 커튼 활짝(위험 신호), 사자 인장 프레스 도난. 이모 Rita는 고조 섬. 루카·마리아 Lei.
 - 11화: 수→목 밤 23:10–00:55, 법원(GIP) 결정문 Calì가 다음날 08:00 수령. 루카는 법원 권한 «consulente tecnico»; 로 부에는 maresciallo capo. 야간 경비 교대 01:00 (후임 «Nenè», 매제는 Galvani Mare 계약이 있던 항만보안 회사 컨설턴트). 기록보관소 via dei Cantieri. Rosaria(54)의 아버지 Calogero Parisi(36년 근무, 2005 은퇴, 2012 사망) 개인 상자에 2004.9.14 복사본: «Verbali della gara 109/98… L'originale lo ha preso G.»; 대출표 서명 «G.»(거꾸로 선 등불 g). 경비 Gaspare(31년). 조명: 45도 냉광 2개 + 10도 사광, 회색 카드 5400K, 249장 촬영. 1998.7.14 심사: Torriani-Lagorio 91, Galvani Mare 88, Nuova Rada 72. 위원장 Ing. Sciortino(약 10년 전 사망), 법률 자문 «E.»+판독불가 곡선(M 비슷, 미확정), 17쪽에 파란 펜으로 지운 «ING. F. LAGORIO, COMPONENTE»(이해충돌). SD 봉인본은 로 부에에게, 사본은 루카. Ragioniere는 전날 저녁 18:30–19:22 «revisore dei conti»로 방문(먼지 줄 사라짐), 카드: «…i conti si fanno in due… R.». 로 부에 경고어 «caffè». 비토리아: 로마로 첫 비행기.
 - 12화: 장소 Osteria dei Tre Archi(via del Boschetto, 몬티, 주인 Sandro). Pisani 변호사 Silvestri, 검사 dott.ssa Anselmi 초청. Pisani(약 1971생)는 2003.10.14부터 Galvani Mare·Fondo Stella del Mare 장부. 마에스트로 본 적 없음; 매년 9월 마지막 토요일 흰 봉투 두 줄 «Il conto è giusto/sbagliato». 기금: 70% 선원 가족, 30% 운영비와 «tre consulenze»: «L.O.»(Orsini 법률), «S.R.»(예인선 회사), «E.»(신탁 계좌, 이름 모름 «consulenza giuridica, riservata»). «Presidente»의 편지: 옛 종이, 잉크 색이 해마다 바뀜, «quando presiedeva ancora un collegio»(전직 판사?는 열린 가능성). 마지막 화요일 저녁 기록보관소 방문 인정(«Verifica se il novantotto è ancora al suo posto. Non toccare niente»). 2011년 영수증 재검토(진한 잉크). 크로스타타 세 입 먹음. 끝: «Il Maestro non punisce i nemici, punisce gli amici». 마리아 무응답, 마지막 문자 «Sono a Mdina, la tenda è a metà», 위치는 발레타 Strada Mercanti. 비토리아: 첫 비행기로 몰타.
+
+### 13~15화 확정 사항 (1부 종료)
+- 13화: 몰타 경찰 Ispettore Josef Attard(연락 협정; 처음 Lei, 끝에 tu), 요원 Sofia Debono(미끼, 마리아의 빨간 코트·초록 스카프). 빵집 주인 Lino(«Pastizzi caldi», 뒷문이 공증인 사무실 안뜰과 연결). 마리아는 안뜰 »여덟 번째 의자«(공증인 안락의자) 속에 숨음; «tenda a metà» 문자는 의도적 미끼; 휴대폰은 옛 동전전화 부스에 방치. 밤 11시 남자 목소리 협박 «restituisca ciò che non è suo…». 봉인 편지: 초록 밀랍 + 작은 사자 인장, «Da aprire solo se E.M. compare». PACE 경로(기본·대체·비상·긴급), 마리아는 린노 앞치마로 탈출 → 고조 → 순찰정으로 포잘로. 이모 Rita 이름은 어떤 기록에도 올리지 않는다는 조건. 마리아는 로마 안전가옥 증인. «Cuffiette»는 약 20분 억류 후 석방. 루카는 10월 발레타 전화 조언자 기억을 애써 외면.
+- 14화: 금요일. 편지는 다음날 09:00 개봉(증인 비토리아·다리오, 조서·봉인 사진). 비토리아의 시험: «검찰은 마에스트로가 갈바니라고 본다» 가설 → 다리오 통과(필적 먼저), 로 부에 즉시 채택, 루카는 돈 필리포 이론에 빠져 E. 위원회 문서를 «rumore»에 둠. 규칙: «ovvio»라고 말한 사람이 커피 산다. 두 «G.»: 갈바니=큰 장식 대문자, 마에스트로=거꾸로 선 등불 g(꼬리에 작은 갈고리). 약호 21행 해독: V×1(1994), «G.»×1(3행, 마에스트로 표식), T.L.×4(1998·2001·2005·2009), G.M.×2(2003·2013), N.R.×2(2000·2013), S.R.×2(2006·2017), P.R.×2, A.F.×2(2011·2019), L.O.×2(2015·2021), F.L.×1(1999 Francesco Lagorio), I.S.×1(2002 Sciortino), E.M.×1(2024). 2011 적외선 글자=«A.F.»의 F(갈바니 마레 주변인 삭제 가설 H3). 위원회 «E.»와 기금 «E.»는 점선 연결(열쇠 둘, 약함). 모르는 것: 1998~2003 기금 장부 담당. 가장 약한 고리=은행가 Ferrante. 돈 필리포는 주변 노드로 배제. 끝: 벽의 카드 «consulente — chiedere consiglio»(루카 필체, 발레타 데드드롭 전날 날짜, 3건 유출 연결) → 루카가 4화의 조언자 목소리 떠올림.
+- 15화(시즌 피날레): 편지 개봉 08:40 Palazzo, 증인 다리오와 AISE 법무 책임자 Avv. Graziani. 편지: «E.M.»=Ettore Marinelli, 전직 판사·1998 위원회 외부 법률 자문; 2011년 공개 판결문 서명과 명단 필적 대조. 루카는 24세부터 마리넬리의 문화재 수사단 도제(오르비에토 촛대 사건), 루카→Lei, 마리넬리→tu. 비토리아가 루카를 E.M. 건 작전 역할에서 공식 배제. 검사 Anselmi 허가 하에 대화 녹음(참여자 녹음), 안전어 «Sipario», 다리오 30m 밖 개통선, 부호 «il sale è poco / troppo». 만찬: 마지막 토요일 9월, 프라티 움베르티노 건물. 아내 Livia(초록 깃털 모자), 가정부 Assunta(21시 퇴근), 고양이 Cassio, 1987 모카포트, garofolato와 tonnarelli cacio e pepe. 알도와 극장 11번 박스 목요일 인연(초록 넥타이, 깃털). 마리넬리는 «assolti dal tempo» 3인칭 이야기, 자백 없음, 9월 말에 두 줄을 공개적으로 씀: 1993 등불-파도 종이, 아버지의 잉크, «Il conto è giusto»를 줄 긋고 «Il conto è sbagliato»만 남김, 수신자 피사니(왼손으로 주소). «Salutami Aldo e Teresa, ovunque siano»; «il Maestro punisce gli amici»를 부인하며 인용. 루카는 체포 안 함. 단독 마에스트로인지는 열려 있음. 끝: 마리넬리의 «Sabauda Cementi»(토리노 시멘트, 장부에 «troppe righe in blu») 언급 + 비토리아의 새 파일 «Chip e cemento». 마리아는 다음날 08:00 회의 합류.
+
+## 2부 «Chip e cemento» (칩과 시멘트) — 밀라노·토리노·튀니스 — 18화 — 난이도 B1 중심 (일상 A2~B1 · 서사 B1 · 전문 B2)
+후크: 산업 스파이와 건설 하청 마피아 자금(기존 줄거리 1~6화) + 증강: 밀라노 «Agenzia Lumière»(모델 에이전시)의 출연료 명목 현금 세탁(7~18화). 시즌말: 하청 회사 대표가 AISE 협력자로 등록돼 있다는 반전; 지네브라는 증인으로 돌아섬.
+추가 인물: BRUNO VACCARI(56, Subalpina Appalti 대표·시멘트 하청 사장), SABAUDA CEMENTI(토리노 시멘트 회사), NODO QUARZO(토리노 반도체 설계 회사, 칩 설계 유출 피해), ELENA ROTA(38, Nodo Quarzo 보안 책임자), ALBERTO PASCHI(60, Agenzia Lumière 대표 — 기획서의 '알도 파스키'는 알도 베네데티와 화자명이 겹쳐 ALBERTO로 변경), GINEVRA (28 모델, 에이전시에 빚), FRANCESCA (24 모델, 피해자·훗날 증인), TUNISIA 연락관 NABIL HAMDI(46, 튀니스 정보기관 연락관, 허구), DOTT.SSA ANSELMI(검사). 마리넬리 판사는 2부에서 루카와 점심 장면으로 재등장(14화). 연속성: 1부 설정 유지(마리아 증인/알도·테레사 비테르보).
+성 상담·사적 영상 같은 것은 협박 수단으로만 대사·심리로 언급하고 미화·묘사하지 않음(피해자 시점 반복). 모델·공무원 등 성인.
+| 화 | 제목 | 무대 | 줄거리 | 첩보 기술 |
+|---|---|---|---|---|
+| 1 | Il cantiere di Torino (토리노 공사장) | 토리노 | 사브아다 시멘트 공사장에서 콘크리트 품질 이상과 현금 인출. 루카 팀 본격 합류. | 정지 감시(앗포스타멘토) |
+| 2 | Il chip che non c'è (없는 칩) | 밀라노 | Nodo Quarzo 설계 유출. 엘레나 로타의 의뢰. 유출 경로 추적. | 공개자료 조사(OSINT·등기부) |
+| 3 | Sabbia e silicio (모래와 규소) | 토리노 | 하청 구조에서 건설과 반도체 이중 사업 연결. | 위장 전화(프리텍스팅) |
+| 4 | Il subappalto (하청) | 토리노·밀라노 | 3단 하청, 현금 이동. | 자금 흐름 추적 |
+| 5 | Tunisi, prima tappa (튀니스 첫 기착) | 튀니스 | 외국 파트너 서비스와 협력. 시멘트 수출 서류. | 해외 작전·연락관 협업 |
+| 6 | Il caffè di Rue de Marseille | 튀니스 | 현지 출처 접선. 금전 경로 단서. | 정보원 관리(소스 핸들링) |
+| 7 | Agenzia Lumière | 밀라노 | 모델 출연료 명목의 이상한 현금 흐름 발견. | 이상 징후 분석 |
+| 8 | La festa a Brera (브레라의 파티) | 밀라노 | 파티 장소·인물 관찰, 공무원·시의원 접대. | 은밀한 촬영과 얼굴 기록 |
+| 9 | Ginevra | 밀라노 | 지네브라 첫 접촉, 빚과 침묵. | 접근과 라포 형성 |
+| 10 | Il lavaggio (세탁) | 밀라노 | 출연료→급여→껍데기 회사 세탁 구조 도식화. | 세탁 유형 분석 |
+| 11 | Il tavolo dei funzionari (공무원 식탁) | 밀라노 | 접대받은 공무원의 약점 확보 구조. | 증거 관리(연속성 chain of custody) |
+| 12 | Il ricatto (협박) | 밀라노 | 약점 협박 수법과 대응. | 구획화와 방어 |
+| 13 | La trappola dolce (달콤한 덫) | 밀라노 | 지네브라가 루카의 의도를 알아채고 역이용 시도, 그러나 감정이 흔들림. | 적대적 접근 인식 |
+| 14 | Il pranzo con il giudice (판사와의 점심) | 로마 | 마리넬리 판사와 점심. 사건 정보에 대한 태도. | 진술 분석 |
+| 15 | La crepa (균열) | 밀라노 | 지네브라의 균열과 이중 플레이. | 이중 정보원 관리 |
+| 16 | Francesca | 밀라노 | 프란체스카 보호·증인화. | 위험 평가와 증인 보호 |
+| 17 | La notte della deposizione (진술의 밤) | 밀라노 | 증언 준비, 에이전시 압박. | 증언 보전 |
+| 18 | Registrato (등록됨) | 로마·밀라노 | 하청 사장이 AISE 협력자로 등록돼 있다는 반전. 지네브라 증인 귀환. | 내부 정보원 검증(방첩 기초) |
