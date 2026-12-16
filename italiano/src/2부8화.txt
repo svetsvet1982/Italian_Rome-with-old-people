@@ -5,8 +5,8 @@ title_it: La festa a Brera
 title_ko: 브레라의 파티
 subtitle: 은밀한 촬영과 얼굴 기록 — 허가 범위, 카메라와 구도, 연사와 단사, 얼굴 기록 카드, 망보기, 데이터 위생과 삭제
 level: A2 일상 + B1 서사 + B2 전문(촬영의 법적 한계·얼굴 기록·개인정보 보호)
-setting: 밀라노 (저녁 식당 → 택시 → 브레라 아틀리에의 파티 → 외투 보관소 → 뷔페 → 기둥 뒤 → 복도 → 새벽 밴과 커피)
-technique: 은밀한 촬영과 얼굴 기록 — 검사 안셀미의 허가 범위(반공개 장소, 초대라는 정당한 자격, 사적 공간 촬영 금지), 평범한 휴대폰이라는 카메라 선택, 렌즈를 보지 않는 법, 연사와 단사, 이름 추정·역할·동행자·시각을 적는 얼굴 기록 카드와 시간표, 망보기, 전화기의 별명, 공개 자료로만 하는 얼굴 대조, 관련 없는 얼굴의 삭제(설계 단계부터의 개인정보 보호)
+setting: 밀라노 (저녁 식당 → 택시 → 브레라 아틀리에의 파티 → 외투 보관소 → 뷔페 → 호스티스의 끈질긴 접대 공세 → 기둥 뒤 → 복도 → 새벽 밴과 커피)
+technique: 은밀한 촬영과 얼굴 기록, 접대 유인(허니팟)에 대한 대응 — 선물→빚→지렛대의 단계를 알아보고 선물·사적 공간·번호를 모두 거절하며 공개적으로 머물고 사후에 기록하는 법; 검사 안셀미의 허가 범위(반공개 장소, 초대라는 정당한 자격, 사적 공간 촬영 금지), 평범한 휴대폰이라는 카메라 선택, 렌즈를 보지 않는 법, 연사와 단사, 이름 추정·역할·동행자·시각을 적는 얼굴 기록 카드와 시간표, 망보기, 전화기의 별명, 공개 자료로만 하는 얼굴 대조, 관련 없는 얼굴의 삭제(설계 단계부터의 개인정보 보호)
 note: 루카는 토리노 «스튜디오 체니시오»의 컨설턴트 루카 베르나르디로서 파스키의 초대를 받아 토요일 밤 브레라 아틀리에의 파티에 공개적으로 들어가고, 마리아와 다리오는 근처 밴에서 이어폰으로 돕는다. 은밀한 촬영은 몰래 훔치는 기술이 아니라, 허가받은 범위 안에서 «누가 누구와 있었는가»만 남기고 나머지는 지우는 절제의 기술이다. 모든 인물·기관·사건은 허구이며 실제 수사 방식과 다를 수 있다. 표현 초점: 식당에서 주문하는 표현, 택시에서 잡담하는 표현, 외투 보관소와 뷔페에서 나누는 인사말, 파티에서 소개하고 건배하는 표현.
 next: 2부 9화 «Ginevra»: 복도에서 «다시 한 번 이런 손님이 오면 내 빚을 안 갚아 줄 거야»라는 말을 들은 루카를 지네브라가 보았다. 지워진 얼굴과 지워지지 않은 한 문장을 들고, 팀은 처음으로 지네브라에게 다가가는 방법, 즉 압박하지 않고 신뢰를 쌓는 접근과 라포 형성을 고민한다.
 
@@ -22,6 +22,7 @@ BRAMBILLA | 스테파노 브람빌라 — Nodo Quarzo 대표, 파티 손님, 호
 PASCHI | 알베르토 파스키 — 60세, 아젠치아 뤼미에르 대표, 파티의 주인 역
 ZANARDI | 피에로 자나르디 — Nodo Quarzo 구매 이사, 십이월 명단에서 베르나르디를 알아본 의심 많고 공손한 사람
 GINEVRA | 지네브라 — 28세 모델, 이날은 파티의 안주인 역을 맡음
+VERONICA | 베로니카 살라 — 31세, 베로나 출신 에이전시 호스티스, 파스키가 «베르나르디»를 맡기고 대화로 끈질기게 접대 유인을 하는 위트 있고 지친 사람
 FRANCESCA | 프란체스카 — 24세 모델, 화장실에 숨어서 우는 사람
 ILIR | 일리르 — 케이터링 웨이터, 칸놀리 쟁반을 든 청년
 BARISTA | 바 담당 — 뷔페 바의 바텐더, 현금 결제를 보고 있음
@@ -234,7 +235,129 @@ LUCA: Allora vado, e le lascio un consiglio che vale quanto un cannolo: se qualc
 GINEVRA: Non so se capisco che cosa intende, dottore, ma lo scriverò dove nessuno guarda. Mi ricordi, per favore, di non farlo diventare un debito.
 > 무슨 뜻인지 다 이해한 건 아닌데 아무도 안 보는 곳에 적어 둘게요. 박사님, 그게 빚이 되지 않게 해 달라고 부탁드려요.
 
-# SCENE 8 — IL CONTO IN CONTANTI
+# SCENE 8 — L'OSPITE INSISTENTE
+VERONICA: Eccolo qui, il signore dell'acqua frizzante: ti guardo dal fondo della sala da dieci minuti e hai rifiutato due bicchieri di vino, un cioccolatino e il sorriso di Ginevra, che qui è un record. Mi chiamo Veronica, Veronica Sala, e il signor Paschi mi ha chiesto di occuparmi del dottor Bernardi, quindi da adesso, se non ti dispiace, il dottor Bernardi è mio.
+> 여기 계셨네요, 탄산수의 신사분. 십 분 전부터 홀 안쪽에서 보고 있었는데, 포도주 두 잔과 초콜릿 하나와 지네브라의 미소까지 거절하셨죠. 여기서는 신기록이에요. 저는 베로니카, 베로니카 살라예요. 파스키 씨가 베르나르디 박사님을 맡아 달라고 하셨으니, 이제부터 괜찮으시다면 베르나르디 박사님은 제 담당이에요.
+LUCA: Buonasera, signora Sala, mi sento un po' come un pacco consegnato a domicilio, ma almeno il mittente ha buon gusto. Sono Luca Bernardi, e per l'acqua frizzante ho una scusa seria: lunedì mattina devo presentare dei numeri a Torino e preferisco arrivarci con la testa libera.
+> 안녕하세요, 살라 부인. 집으로 배달된 소포가 된 기분이지만 적어도 발송인은 취향이 좋네요. 루카 베르나르디입니다. 탄산수에는 진지한 핑계가 있어요. 월요일 아침 토리노에서 숫자를 발표해야 해서 머리를 맑게 해서 가고 싶거든요.
+VERONICA: Lunedì è lontano, e il sabato sera di Brera è qui: senti le campane di San Marco? No, scherzo, sono i bicchieri. Dammi del tu, ti prego, il Lei mi fa sentire una commercialista in tailleur grigio, e tu hai la faccia di uno che ascolta, che in questa sala è merce rara: che cosa fai di preciso, quando non stai rifiutando i cioccolatini?
+> 월요일은 멀고 브레라의 토요일 밤은 여기 있죠. 산 마르코의 종소리 들려요? 아니, 농담이고 잔 부딪치는 소리예요. 말 놓으세요, 제발요. 높임말을 들으면 회색 정장을 입은 경리 같아져요. 당신은 들어 주는 얼굴을 하고 있는데 이 홀에서는 귀한 물건이에요. 초콜릿을 거절하지 않을 때는 정확히 무슨 일을 하세요?
+LUCA: Faccio il consulente di comunicazione: aiuto le aziende a dire in tre righe quello che non sono riuscite a dire in trenta pagine. Il tu me lo tengo da parte ancora un po', se permette, perché a Torino la confidenza si scalda piano, come il burro: se la si mette sul fuoco troppo presto, si brucia.
+> 커뮤니케이션 컨설턴트입니다. 기업이 서른 쪽으로도 못 한 말을 세 줄로 하게 도와주죠. 말 놓는 건 괜찮으시다면 조금 더 아껴 두겠습니다. 토리노에서는 친밀함을 버터처럼 천천히 데우거든요. 너무 일찍 불에 올리면 타 버려요.
+VERONICA: Una persona che sa dire tutto in tre righe: a me servirebbe, io in tre righe riesco a dire soltanto «no, grazie» e «subito, signore». Allora facciamo una cosa comoda: ti accompagno al tavolo che ho riservato, un tavolino per due vicino alla finestra sulla via, con una candela, dove si sente persino il rumore dei sampietrini quando passa il tram.
+> 모든 걸 세 줄로 말할 줄 아는 사람이라니 저한테 필요하겠네요. 저는 세 줄로 «싫어요»와 «바로 갑니다, 손님»밖에 못 하거든요. 그럼 편한 걸 하죠. 제가 잡아 둔 탁자로 모실게요. 길가 창문 옆 두 사람용 작은 탁자인데 촛불이 있고 전차가 지나가면 포석 소리까지 들려요.
+LUCA: È un'offerta molto elegante, ma il posto migliore, per me, è dove vedo la sala e la sala vede me: resto qui, tra il buffet e le colonne, con i miei cannoli. Se vuole sedersi, ci sono degli sgabelli proprio qui accanto, e l'illuminazione è la stessa dei tavoli, solo senza la candela.
+> 아주 우아한 제안이지만 제게 가장 좋은 자리는 제가 홀을 보고 홀도 저를 보는 곳입니다. 뷔페와 기둥 사이 여기에 칸놀리와 함께 있겠습니다. 앉고 싶으시면 바로 옆에 의자가 있어요. 조명은 탁자와 똑같고 촛불만 없죠.
+VERONICA: Timido! Lo dicevo io, gli uomini che rifiutano una candela hanno sempre paura della cera. Almeno un bicchiere vero lascia che te lo offra, e non un'acqua: il barista lo segna sul conto della casa, tu non devi nemmeno ringraziare, e io faccio bella figura con il signor Paschi.
+> 수줍음쟁이! 제가 말했잖아요, 촛불을 거절하는 남자는 늘 촛농을 무서워한다고요. 적어도 진짜 잔 하나는 대접하게 해 주세요. 물 말고요. 바텐더가 집 앞으로 적어 두니 고마워하실 필요도 없고, 저는 파스키 씨 앞에서 체면이 서고요.
+LUCA: Le dico grazie per l'intenzione, ma un bicchiere in omaggio non esiste: esiste un bicchiere di cui qualcuno si ricorderà. Per stasera ringrazio per ciò che ho già ricevuto, cioè l'invito, e per il resto mi arrangio con il mio bicchiere d'acqua.
+> 마음은 고맙지만 공짜 잔은 없습니다. 누군가 기억하게 될 잔이 있을 뿐이죠. 오늘 밤은 이미 받은 것, 즉 초대에 감사하고 나머지는 제 물 잔으로 해결하겠습니다.
+DARIO: Luca, parlo piano: primo gradino della scala, il dono. Il bicchiere offerto è un amo piccolissimo, e ti basta rifiutare con garbo e senza una spiegazione lunga, perché ogni spiegazione in più è una porta lasciata socchiusa. Hai già fatto bene la prima metà.
+> 루카, 작게 말할게. 사다리의 첫 계단은 선물이야. 권하는 잔은 아주 작은 낚싯바늘이고, 길게 설명하지 말고 정중하게 거절하면 돼. 설명이 하나 더 붙을 때마다 문이 살짝 열리거든. 전반부는 이미 잘했어.
+VERONICA: Rifiuti la candela, il vino, il tavolo, e a me fai sentire una cameriera che ha sbagliato sala. Sai che a fine serata mi chiedono com'è andata con Bernardi? E io che dico? Che il dottore è un muro con la cravatta, e che il muro ha mangiato tre cannoli?
+> 촛불도 포도주도 탁자도 거절하시니 저는 홀을 잘못 찾은 종업원이 된 기분이에요. 밤이 끝나면 베르나르디와는 어땠느냐고 물어볼 텐데 뭐라고 해요? 박사님은 넥타이 맨 벽이고 그 벽이 칸놀리를 세 개 먹었다고요?
+LUCA: Dica pure che il dottore era contentissimo, che ha ammirato l'organizzazione e che ha mangiato i cannoli con grande rispetto: è la verità, e non c'è bisogno di aggiungere altro. Non voglio metterla nei guai, Veronica, e se serve un testimone della mia cortesia, chiami la signora Pierina del guardaroba, che mi ha già dato il numero centotrentadue e la sua benedizione.
+> 박사님은 아주 만족했고 조직력에 감탄했으며 칸놀리를 크게 존중하며 먹었다고 하세요. 그게 사실이고 더 덧붙일 필요도 없어요. 곤란하게 만들고 싶지 않아요, 베로니카. 제 정중함의 증인이 필요하면 외투 보관소의 피에리나 부인을 부르세요. 제게 백삼십이 번 번호표와 축복을 주셨거든요.
+VERONICA: Un risultato, mi chiedono: non una serata, un risultato. Qui c'è un'agenda con le righe, e io sono una riga, e non è un'immagine, è contabilità. Ma basta così, parliamo di te: da dove vieni di preciso, e in che albergo dormi? Se è lontano, ti consiglio una suite qui vicino, a dieci minuti a piedi, ad un prezzo da amici.
+> 결과를 달라고 해요. 저녁이 아니라 결과를요. 여기엔 줄이 쳐진 일정표가 있고 제가 그 줄 하나인데, 비유가 아니라 회계예요. 하지만 그만하고 당신 이야기를 해요. 정확히 어디서 오셨고 어느 호텔에서 주무세요? 멀면 걸어서 십 분 거리의 스위트룸을 추천할게요. 친구 가격으로요.
+LUCA: Vengo da Torino, e dove dormo è una di quelle informazioni che tengo come i vecchi tengono il portafoglio: nella tasca interna, senza un motivo per tirarla fuori. Ma l'idea della suite a prezzo da amici la trovo una bellissima frase, e per questo la lascio dov'è.
+> 토리노에서 왔고, 어디서 자는지는 노인들이 지갑을 간직하듯 안주머니에 넣어 두는 정보입니다. 꺼낼 이유가 없으니까요. 하지만 친구 가격 스위트룸이라는 문장은 아주 멋져요. 그래서 그냥 그 자리에 두겠습니다.
+VERONICA: Allora cambiamo programma. Dopo la festa c'è una cosa tra pochi amici in un locale di via Madonnina, dieci persone, musica piano, gente interessante: un assessore, un architetto, anche il signor Brambilla di Nodo Quarzo. Se ti vedono lì, il tuo studio di Torino fa un salto che con tre anni di e-mail non fa.
+> 그럼 계획을 바꿔요. 파티가 끝나면 마돈니나 거리의 가게에서 소수 친구끼리 모임이 있어요. 열 명, 조용한 음악, 흥미로운 사람들이고요. 의원님, 건축가, 노도 콰르초의 브람빌라 씨도 와요. 거기서 보이면 당신의 토리노 사무소는 삼 년간 이메일을 보내도 못 이룰 도약을 하게 돼요.
+LUCA: I salti, nel mio mestiere, sono la parte che fa male quando si atterra. Preferisco lavorare con chi si presenta alla luce del giorno: se il signor Brambilla vuole parlare con me, il mio studio è aperto dal lunedì al venerdì, e la mia carta da visita sa dove andare.
+> 제 직업에서 도약은 착지할 때 아픈 부분입니다. 저는 대낮에 모습을 드러내는 사람과 일하는 쪽이 좋아요. 브람빌라 씨가 저와 이야기하고 싶으면 제 사무소는 월요일부터 금요일까지 열려 있고 제 명함은 갈 곳을 알아요.
+VERONICA: Ho parlato bene di te al signor Paschi, sai? Gli ho detto che eri una persona seria. Io ho fatto un favore a te, e adesso mi sembra giusto che tu ne faccia uno a me: dammi il tuo numero di cellulare, così domani ti scrivo due righe carine e il signor Paschi vede che ho lavorato.
+> 파스키 씨에게 당신 칭찬을 했어요, 아세요? 진지한 분이라고요. 제가 당신에게 호의를 베풀었으니 이제 당신도 제게 하나 베푸는 게 공평해 보여요. 휴대전화 번호를 주세요. 그러면 내일 예쁜 두 줄을 보낼 테고 파스키 씨는 제가 일했다는 걸 보겠죠.
+MARIA: Luca, secondo gradino: il debito. Prima ti regalano un bicchiere o una parola, poi ti fanno sentire in credito verso di loro, e infine il favore reciproco diventa un conto da pagare. La risposta che le dai ora è quella che conta più delle altre.
+> 루카, 두 번째 계단은 빚이야. 먼저 잔이나 말을 선물하고, 그다음에 네가 그들에게 빚졌다는 느낌을 주고, 마지막에는 서로 주고받는 호의가 갚아야 할 계산서가 돼. 지금 네가 하는 대답이 다른 어떤 것보다 중요해.
+LUCA: Il suo favore lo apprezzo, ma un favore che si paga con un numero di telefono costa più di un numero di telefono. Se il signor Paschi vuole il mio recapito, ha l'indirizzo dello studio; il resto è privato, come il suo, immagino: me lo darebbe, il suo numero personale?
+> 호의는 고맙지만 전화번호로 갚는 호의는 전화번호보다 비쌉니다. 파스키 씨가 제 연락처를 원하면 사무소 주소가 있어요. 나머지는 사적이고, 당신 것도 그럴 것 같은데요. 당신은 개인 번호를 주시겠어요?
+VERONICA: Il mio numero ce l'ha l'agenzia, e il mio telefono lo guardano loro più di me: un punto per te, dottore, questa me l'ero meritata. Bene, allora la mia ultima offerta seria: c'è un amico, non ti dico il nome, che saprebbe aiutarti con le licenze, i permessi, uno che parla bene con il Comune. Non ti chiede niente, vuole solo conoscerti: sesto piano, c'è una saletta tranquilla con due poltrone, dieci minuti.
+> 제 번호는 에이전시가 갖고 있고 제 전화기는 저보다 그들이 더 들여다봐요. 박사님이 일 점 땄네요, 이건 제가 자초했어요. 좋아요, 그럼 진지한 마지막 제안이에요. 이름은 말하지 않겠지만 허가와 인가를 도와줄 친구가 있어요. 시청과 말이 잘 통하는 사람이죠. 아무것도 요구하지 않고 그저 당신을 알고 싶어 해요. 육 층에 조용한 살레타가 있고 안락의자 두 개에 십 분이면 돼요.
+LUCA: Sesto piano, saletta, un amico che non chiede niente: in comunicazione lo chiamiamo «un invito senza testimoni», e il mio mestiere mi ha insegnato che le richieste che non costano niente sono sempre le più care. Se l'amico vuole conoscermi, ci presentiamo giù in sala, davanti a tutti, con un bicchiere d'acqua per ciascuno.
+> 육 층, 살레타, 아무것도 요구하지 않는 친구. 커뮤니케이션 업계에서는 그걸 «증인 없는 초대»라고 부르고, 아무것도 안 드는 요청이 늘 가장 비싸다는 걸 제 직업이 가르쳐 줬어요. 그 친구가 저를 알고 싶으면 아래 홀에서 모두가 보는 앞에서 물 한 잔씩 들고 인사하죠.
+DARIO: Terzo gradino, la leva: la saletta è uno spazio privato, e per la dottoressa Anselmi lì non si entra, non si fotografa e non si registra. Hai risposto nel modo giusto, pubblico o niente. Non spiegare perché, e non offendere nessuno.
+> 세 번째 계단은 지렛대야. 살레타는 사적 공간이고 안셀미 검사님 기준으로는 거기 들어가지도, 찍지도, 녹음하지도 않아. 올바르게 대답했어, 공개적이거나 아니거나. 이유를 설명하지 말고 아무도 모욕하지 마.
+VERONICA: Che paura che hai della luce, o forse del buio: non sai nemmeno di quale hai paura. Dai, sono tre minuti, ti accompagno io e ti riporto io, giuro. E se non vieni, io salgo da sola e dico che non hai voluto, e a me tocca una serata senza premio: sai, qui il premio è la parte della paga che fa respirare.
+> 빛이 무서운 건지 어둠이 무서운 건지, 어느 쪽이 무서운지도 모르시네요. 이러지 말고 삼 분이면 돼요. 제가 모시고 가서 제가 데려다 놓을게요, 맹세해요. 안 오시면 저 혼자 올라가서 박사님이 원치 않았다고 말하고, 저는 보너스 없는 밤을 보내요. 여기서 보너스는 월급 중에 숨통을 틔워 주는 부분이거든요.
+LUCA: Mi dispiace sinceramente per il premio, e glielo dico senza ironia. Ma non salirò: né adesso né fra mezz'ora, nemmeno se il sesto piano avesse un ascensore d'oro. Le offro invece un caffè al bancone a fine serata, pagato da me, davanti a tutti: è l'unico debito che sono disposto a contrarre, perché si paga alla luce del sole.
+> 보너스 얘기는 진심으로 유감이고 비꼬는 게 아닙니다. 하지만 올라가지 않겠습니다. 지금도, 삼십 분 뒤에도, 육 층에 황금 승강기가 있어도요. 대신 파티가 끝나면 카운터에서 모두 보는 앞에서 제가 내는 커피를 대접하겠습니다. 제가 질 수 있는 유일한 빚이에요. 대낮처럼 투명하게 갚으니까요.
+VERONICA: Un caffè al bancone, come se fossi tua cugina di Verona. Sono veronese, lo sai? A Verona ci sono due tipi di uomini: quelli che parlano di Giulietta e quelli che scappano dal balcone. Di che tipo sei tu? E per chi lavori davvero, oltre allo studio? Uno così attento non fa il consulente soltanto per la comunicazione.
+> 카운터의 커피라니, 제가 당신의 베로나 사촌인 것처럼요. 저 베로나 사람인데 아세요? 베로나에는 두 부류의 남자가 있어요. 줄리엣 이야기를 하는 남자와 발코니에서 도망치는 남자요. 당신은 어느 쪽이에요? 그리고 사무소 말고 진짜로는 누구를 위해 일하세요? 이렇게 눈썰미 있는 사람이 커뮤니케이션 컨설턴트만 하지는 않을 텐데요.
+LUCA: Di Verona parlo volentieri: l'Arena, il Brolo, il risotto all'Amarone. Quanto ai due tipi, parlo di Giulietta ma senza alzarmi dal tavolo, che è il mio modo di non scappare. Per chi lavoro davvero? Per lo studio e per chi paga la fattura, come tutti: il resto è fantasia, e a Brera la fantasia costa più del vino.
+> 베로나 이야기는 기꺼이 하죠. 아레나, 브롤로, 아마로네 리조또요. 두 부류로 치면 저는 자리에서 일어나지 않고 줄리엣 이야기를 합니다. 그게 제가 도망치지 않는 방식이에요. 진짜로 누구를 위해 일하느냐고요? 모두처럼 사무소와 송장을 결제하는 사람을 위해서요. 나머지는 상상이고 브레라에서 상상은 포도주보다 비쌉니다.
+VERONICA: Allora una cosa piccola, piccolissima: il signor Zanardi ha detto al signor Paschi che ti ha già visto da qualche parte. Raccontami che cosa vi siete detti, e io non lo ridico a nessuno, è una promessa. Il signor Paschi lo sa sempre, comunque, e preferisce saperlo da te.
+> 그럼 아주 작은 걸 하나요. 자나르디 씨가 파스키 씨에게 당신을 어디선가 본 적이 있다고 했대요. 두 분이 무슨 말을 했는지 말해 주세요. 아무에게도 다시 말하지 않을게요, 약속해요. 어차피 파스키 씨는 늘 알게 되고, 당신에게서 듣는 쪽을 더 좋아해요.
+LUCA: Il signor Zanardi mi ha chiesto due volte perché sono qui, e due volte ho risposto che sono venuto per una cena di marzo e per un buon buffet. Se il signor Paschi vuole il resto, glielo racconto io davanti a lui, perché i racconti di seconda mano si deformano come il pane di ieri, e non vorrei che Veronica ci rimettesse.
+> 자나르디 씨는 제가 왜 왔는지 두 번 물었고, 두 번 다 삼월의 만찬과 좋은 뷔페를 위해 왔다고 답했습니다. 파스키 씨가 나머지를 원하면 그분 앞에서 제가 직접 이야기하겠습니다. 전해 들은 이야기는 어제 빵처럼 모양이 변하고, 베로니카가 손해 보는 건 원치 않으니까요.
+VERONICA: Sai qual è la cosa buffa? Ho trentuno anni, sono di Verona, e fingo di essere felice per mestiere. Tu sei la prima persona stasera che non mi tratta come un bicchiere da riempire, e per questo mi dispiace insistere. Ma se torno senza il tuo numero, non è un'avventura che finisce male: è una riga in più nella mia colonna, e quella colonna è già lunga.
+> 웃긴 게 뭔지 아세요? 저는 서른한 살이고 베로나 출신인데 직업적으로 행복한 척을 해요. 오늘 밤 저를 채워야 할 잔처럼 대하지 않은 사람은 당신이 처음이라서 더 졸라서 미안해요. 하지만 번호 없이 돌아가면 모험이 나쁘게 끝나는 게 아니라 제 칸에 줄 하나가 늘어나요. 그 칸은 이미 길고요.
+LUCA: Le credo, e proprio per questo non le do il mio numero: non voglio diventare una riga nella sua colonna. Se vuole una cosa vera da portare al signor Paschi, dica che il dottor Bernardi è cortese, mangia volentieri e tiene gli affari alla luce del sole. Non è un no a lei, è un no al sistema, e se un giorno vorrà parlare di quella colonna, lo faccia in un posto dove tutti possano vederla.
+> 믿어요. 그래서 제 번호를 주지 않는 겁니다. 당신 칸의 줄이 되고 싶지 않아서요. 파스키 씨에게 가져갈 진짜 말이 필요하면, 베르나르디 박사는 정중하고 맛있게 먹고 사업을 대낮에 한다고 전하세요. 당신에 대한 거절이 아니라 체계에 대한 거절이에요. 언젠가 그 칸에 대해 말하고 싶어지면 모두가 볼 수 있는 곳에서 하세요.
+MARIA: Luca, va bene, ma attento: il tono compassionevole è la seconda maniglia della leva. Lei sa che sei una persona gentile e prova a usare la gentilezza come una porta. Resta cortese ma non diventare confidente, e non promettere protezione a nessuno: non possiamo farlo stasera. Segno l'ora, sono le ventuno e quattordici.
+> 루카, 좋아. 하지만 조심해. 연민 어린 말투는 지렛대의 두 번째 손잡이야. 그녀는 네가 친절한 사람이라는 걸 알고 그 친절을 문으로 쓰려 해. 정중하되 속내를 털어놓지 말고, 누구에게도 보호를 약속하지 마. 오늘 밤은 그럴 수 없어. 시각은 적어 둘게, 21시 14분이야.
+VERONICA: Allora una foto insieme, una sola, per l'agenzia: noi due sorridenti vicino al buffet, e poi scegli tu, tavolo, bicchiere o saletta. E già che ci sei, dammi il tuo telefono, ti salvo il mio numero, così sai che non sono una che sparisce dopo mezzanotte.
+> 그럼 사진 한 장만 같이 찍어요, 에이전시용으로요. 뷔페 옆에서 웃는 우리 둘이요. 그다음엔 탁자든 잔이든 살레타든 고르세요. 그리고 이왕이면 전화기를 주세요. 제 번호를 저장해 드릴게요. 자정 넘어 사라지는 사람이 아니란 걸 아시도록요.
+LUCA: Niente foto: le foto di un consulente con una signora a una festa diventano presto un allegato, e gli allegati hanno la brutta abitudine di arrivare a chi non c'entra. E il telefono resta in tasca, perché è un regalo di mia zia Ada e lei vuole che a tavola riposi. Il suo numero lo tenga lei: se il mio studio dovrà scriverle, lo farà tramite il signor Paschi.
+> 사진은 사양합니다. 파티에서 컨설턴트가 숙녀와 찍은 사진은 곧 첨부 파일이 되고, 첨부 파일은 상관없는 사람에게 도착하는 고약한 버릇이 있어요. 전화기는 주머니에 있습니다. 이모 아다가 선물하신 거고 식사 때는 쉬게 하라고 하셔서요. 당신 번호는 당신이 가지세요. 제 사무소가 연락해야 하면 파스키 씨를 통해서 하겠습니다.
+VERONICA: Sei il cliente più cortese e più impossibile che abbia incontrato. Almeno dammi del tu, se non vuoi darmi altro: così, se il signor Paschi ci guarda, sembra che andiamo d'accordo, e io respiro per una sera.
+> 제가 만난 손님 중 가장 정중하고 가장 불가능한 분이에요. 다른 건 안 주시더라도 말이라도 놓아 주세요. 파스키 씨가 보면 우리가 잘 통하는 것처럼 보일 테고 저는 오늘 밤 숨 좀 쉴 수 있게 돼요.
+LUCA: Il tu te lo concedo, Veronica, ora che il Lei ha fatto il suo dovere di sentinella. Ma attenzione: il tu non cambia nessuna risposta, è soltanto più corto. E ti dico una cosa vera: la tua ultima frase è stata la prima di questa sera che non mi chiedeva niente.
+> 말 놓는 건 허락할게, 베로니카. 이제 높임말은 보초 임무를 다했으니까. 하지만 주의해, 말을 놓아도 대답은 하나도 바뀌지 않아. 그냥 더 짧을 뿐이야. 그리고 진짜 하나 말해 줄게. 네 마지막 문장은 오늘 저녁 처음으로 내게 아무것도 요구하지 않았어.
+VERONICA: Va bene, mettiamola sul semplice: a mezzanotte la festa si spegne e fuori fa un freddo che spacca le pietre, come dice Pierina. C'è un'auto con l'autista che porta a casa gli ospiti importanti, e tu sei un ospite importante: ti faccio accompagnare fino all'albergo, qualunque sia, senza che tu debba dirmi niente. Basta che mi dica solo la via.
+> 좋아요, 단순하게 가요. 자정이 되면 파티가 끝나고 밖은 피에리나 말대로 돌도 쪼갤 추위예요. 중요한 손님들을 집까지 데려다주는 기사 딸린 차가 있는데 당신은 중요한 손님이니 호텔까지 모셔다 드릴게요. 아무 말 안 하셔도 돼요. 길 이름만 말해 주세요.
+LUCA: «Senza dirmi niente, solo la via» è una frase che dura due secondi e resta nei registri di un autista per due anni. Ho le mie gambe, un tassista di Brera che racconta di sua suocera e un telefono che chiama un'auto bianca quando serve. Per il freddo ho la sciarpa, e per la strada ho la prudenza.
+> «아무 말 안 하셔도 돼요, 길 이름만»은 이 초 걸리는 문장인데 기사의 장부에는 이 년 남아요. 저에게는 제 다리와 시어머니 이야기를 하는 브레라의 택시 기사, 필요하면 흰 차를 부르는 전화기가 있어요. 추위에는 목도리가 있고 길에는 조심성이 있고요.
+VERONICA: Allora dimmi una cosa vera su di te, una sola, e smetto di fare il vigile. Hai una moglie che ti aspetta, dei figli, un cane, una casa con la vista sulla Mole? Un uomo che rifiuta tutto di solito rifiuta per qualcuno: dimmi per chi, e io ti lascio in pace.
+> 그럼 당신에 대한 진짜 하나만 말해 줘요, 딱 하나. 그러면 교통순경 노릇은 그만둘게요. 기다리는 아내가 있어요? 자식이나 개나 몰레 탑이 보이는 집이요? 모든 걸 거절하는 남자는 보통 누군가를 위해 거절하죠. 누구를 위해서인지 말해 주면 조용히 둘게요.
+LUCA: Una cosa vera posso dirla, perché è innocua: da bambino mi hanno insegnato che l'ospite educato non porta a casa niente che non sia stato apparecchiato per lui. Chi ci sia o non ci sia ad aspettarmi è la parte che tengo nella tasca interna, insieme all'albergo, e non è per sfiducia nei confronti tua: è per rispetto di chi non è qui a difendersi.
+> 해롭지 않은 진짜 하나는 말할 수 있어요. 어릴 때 예의 바른 손님은 자기를 위해 차려지지 않은 건 집에 가져가지 않는다고 배웠어요. 누가 저를 기다리는지 아닌지는 호텔과 함께 안주머니에 넣어 두는 부분이고, 당신을 못 믿어서가 아니에요. 여기서 스스로를 지킬 수 없는 사람에 대한 존중이에요.
+DARIO: Bene, e annota il metodo: ti ha chiesto di scegliere tra due piccole confidenze per ottenerne una grande. Una famiglia, un indirizzo, un nome: sono le monete più piccole della moneta grossa. Hai dato un proverbio e basta, e un proverbio non si tradisce.
+> 좋아, 방법을 적어 둬. 큰 비밀 하나를 얻으려고 작은 속내 둘 중 하나를 고르게 한 거야. 가족, 주소, 이름은 큰돈의 가장 작은 잔돈이야. 넌 속담 하나만 줬고 속담은 배신당하지 않아.
+VERONICA: Come sei difficile. Guarda, ti dico una cosa che non dovrei: l'agenzia ha un regalo per gli ospiti che si comportano bene. Un buono per un fine settimana in un albergo sul lago, due notti, massaggi e cena, già pagato. Non devi firmare niente e non devi dire grazie: io lo metto nella tasca della tua giacca, e se un giorno vuoi usarlo, mi scrivi.
+> 참 까다로우시네요. 하면 안 되는 말인데, 에이전시는 점잖게 행동한 손님을 위한 선물이 있어요. 호숫가 호텔 주말 이용권으로 이 박에 마사지와 저녁까지 이미 결제됐죠. 서명도 필요 없고 고맙다고 할 필요도 없어요. 제가 당신 재킷 주머니에 넣어 둘 테니 쓰고 싶으면 나중에 연락 주세요.
+LUCA: La prego di non farlo, Veronica, perché sono molto bravo a restituire le cose nel momento giusto, e il momento giusto sarebbe subito. Un buono già pagato è una domanda travestita da regalo, e io rispondo alle domande a voce, non con una tasca. Se vuole dare un premio a un ospite educato, regali il buono a chi l'ha preparato, la persona che ha messo la ricotta nei cannoli.
+> 그러지 마세요, 베로니카. 저는 물건을 제때 돌려주는 데 아주 능해서 그 제때는 지금 바로예요. 이미 결제된 이용권은 선물로 위장한 질문이고 저는 질문에 주머니가 아니라 말로 대답합니다. 점잖은 손님에게 상을 주고 싶다면 이용권은 칸놀리에 리코타를 채운 사람에게 주세요.
+VERONICA: Mi hai fatto ridere, e non succedeva da una settimana, quindi la risposta vale doppio. Ma ascolta, il signor Paschi è lassù e chiede di te: vorrebbe brindare con te, solo con te, prima del brindisi di tutti, perché dice che un uomo che rifiuta le candele merita il vino più vecchio. Non vorrai farlo aspettare, è una persona che si offende per un niente e ricorda tutto.
+> 웃겼어요. 일주일 만이라 대답의 값이 두 배예요. 그런데 들어 봐요, 파스키 씨가 위에서 당신을 찾아요. 모두의 건배 전에 당신하고만 건배하고 싶대요. 촛불을 거절하는 남자는 가장 오래된 포도주를 받을 자격이 있다면서요. 기다리게 하고 싶진 않죠? 사소한 일에도 상처받고 전부 기억하는 사람이에요.
+LUCA: Sono onorato, e il signor Paschi mi vedrà tra poco, perché ha detto lui stesso che brinderà in sala, davanti a tutti, e io alzerò il bicchiere d'acqua volentieri. Se si offende perché non salgo, mi dispiace e glielo dirò con calma: preferisco un'offesa detta in una sala piena a un favore ricevuto in una stanza vuota.
+> 영광이고, 파스키 씨와는 곧 만나요. 본인이 홀에서 모두 앞에서 건배하겠다고 했으니 저는 물 잔을 기꺼이 들겠습니다. 제가 올라가지 않아서 서운해하신다면 안타깝고 차분히 말씀드리겠습니다. 빈 방에서 받는 호의보다 가득 찬 홀에서 하는 서운함이 낫습니다.
+MARIA: Luca, adesso la leva usa il nome del capo: «si offende, ricorda tutto». È il momento in cui la maggior parte degli ospiti cede, perché la paura di un uomo più forte batte la prudenza. Tu hai già il copione, quindi ripeti la tua frase senza alzare la voce, e non cambiare mai versione.
+> 루카, 이제 지렛대가 우두머리의 이름을 써. «서운해한다, 전부 기억한다». 대부분의 손님이 여기서 무너져, 더 강한 사람에 대한 두려움이 조심성을 이기니까. 넌 이미 대본이 있으니 목소리를 높이지 말고 같은 문장을 반복해, 절대 말을 바꾸지 마.
+VERONICA: Sai che sei il primo che mi risponde così? Gli altri si spaventano o si lasciano convincere, tu fai il contabile del tuo no, e io non so più dove ho sbagliato la prima domanda. Allora cambio strada: Ginevra ti ha parlato a lungo, vicino ai cannoli. Che cosa ti ha detto? Il signor Paschi mi ha chiesto di chiedertelo, e io, ti giuro, lo faccio solo perché me l'ha chiesto.
+> 저한테 이렇게 대답한 사람은 당신이 처음이에요. 다른 사람들은 겁먹거나 설득당하는데 당신은 거절의 회계원이라서 첫 질문부터 어디서 틀렸는지 모르겠어요. 그럼 길을 바꿔서, 지네브라가 칸놀리 옆에서 오래 말을 했죠. 뭐라고 하던가요? 파스키 씨가 물어보라고 했고 맹세컨대 그가 시켜서만 하는 거예요.
+LUCA: La signora Ginevra mi ha portato un bicchiere d'acqua e mi ha detto che il vino della casa è buono, tutto qui, e le ho chiesto se voleva un cannolo. Se qualcuno cerca di capire che cosa dice una collega a un ospite, il modo più semplice è chiederlo a lei, con rispetto, non a me, e comunque io non ho raccolto niente da riferire.
+> 지네브라 부인은 물 한 잔을 가져다주며 이 집 포도주가 좋다고 했어요, 그게 전부입니다. 저는 칸놀리를 드시겠느냐고 물었고요. 동료가 손님에게 뭐라고 했는지 알고 싶으면 가장 쉬운 방법은 저가 아니라 본인에게 존중을 담아 물어보는 거고, 어쨌든 저는 전할 만한 걸 모으지 않았습니다.
+VERONICA: Tutto qui, certo. Ma poi sei rimasto a parlarle quattro minuti, e quattro minuti per un bicchiere d'acqua sono un'ora. Dimmi almeno se ti è sembrata triste: le ragazze tristi sono un problema, per l'agenzia, e io potrei aiutarla, se sapessi che cosa le pesa. Dammi solo una parola.
+> 그게 전부겠죠. 그런데 사 분이나 말했고, 물 한 잔에 사 분이면 한 시간이에요. 슬퍼 보였는지만이라도 말해 주세요. 슬픈 아가씨들은 에이전시의 문제인데 뭐가 무거운지 알면 제가 도울 수도 있어요. 한 단어만 줘요.
+LUCA: La parola è «cortese», e le assicuro che è l'unica che userei per la signora Ginevra davanti a chiunque. Se sapessi di una persona che pesa a un'altra, non lo dirò mai a chi me lo chiede per un incarico: quando si tratta delle persone, le parole sono come le chiavi, e io le restituisco soltanto a chi le ha date.
+> 그 단어는 «정중함»이고 누구 앞에서든 지네브라 부인에 대해 쓸 유일한 단어예요. 누가 누구에게 무겁게 얹혀 있는지 안다 해도 임무 때문에 묻는 사람에게는 절대 말하지 않을 거예요. 사람에 대한 말은 열쇠 같아서 준 사람에게만 돌려줍니다.
+DARIO: Segna questo punto sul registro: quando ti chiedono delle colleghe, la domanda è un controllo, non un interesse. È un test su quanto tu sia disposto a riferire, e un uomo che riferisce sulle altre ragazze riferirà un giorno su di te. Hai dato una parola vuota, e per un test è la risposta giusta.
+> 기록부에 이 점을 표시해. 동료들에 대해 물을 때 그 질문은 관심이 아니라 검증이야. 네가 얼마나 전하려 하는지 보는 시험이고, 다른 아가씨들에 대해 전하는 남자는 언젠가 너에 대해서도 전해. 넌 빈 단어를 줬고 시험엔 그게 정답이야.
+VERONICA: Va bene, hai vinto il primo tempo, ma c'è un secondo tempo, e io non sono una che molla. Facciamo un patto leggero: non vieni di sopra, non vieni al locale, non mi dai il numero, ma domani a pranzo ci vediamo in un posto pubblico, un ristorante di Brera, alle una. Un pranzo, davanti a tutti, tu paghi per te e io per me, e così nessuno ha debiti con nessuno.
+> 좋아요, 전반전은 당신이 이겼지만 후반전이 있고 저는 포기하는 사람이 아니에요. 가벼운 약속을 해요. 위로도 안 가고 모임에도 안 가고 번호도 안 주되, 내일 점심에 공개된 곳에서 만나요. 브레라 식당에서 한 시에요. 모두가 보는 앞에서 점심 한 번, 각자 계산하면 아무도 아무에게 빚이 없어요.
+LUCA: L'idea è furba, perché propone esattamente la mia regola: pubblico e ognuno paga il suo. Ma domani a pranzo sono già a Torino, e se prendo un impegno che non posso mantenere, comincio a dover una cosa a qualcuno, che è proprio il debito che sto evitando. Se il signor Paschi organizza un incontro d'affari, lo faccia con lo studio, per iscritto, e in quel caso ci saranno anche i miei colleghi.
+> 영리한 생각이에요. 제 규칙 그대로니까요, 공개적이고 각자 계산하기. 하지만 내일 점심에 저는 이미 토리노에 있고, 지킬 수 없는 약속을 하면 누군가에게 뭔가를 빚지기 시작하는데 그게 제가 피하는 빚이에요. 파스키 씨가 사업 모임을 마련한다면 사무소와 서면으로 하세요. 그러면 제 동료들도 함께할 겁니다.
+VERONICA: Un invito per iscritto, con i tuoi colleghi: sei più difficile di un notaio. Dimmi una cosa, e giuro che non lo racconto a nessuno: ti ha mandato qualcuno a guardare la festa? Perché i consulenti di comunicazione non fanno le domande che fai tu ai camerieri e non guardano le colonne come le guardi tu.
+> 서면 초대에 동료까지, 공증인보다 어렵네요. 하나만 말해 줘요, 누구에게도 말 안 한다고 맹세해요. 누가 당신을 보내 파티를 지켜보라고 했나요? 커뮤니케이션 컨설턴트는 당신처럼 웨이터에게 질문하지 않고 기둥을 그렇게 쳐다보지도 않거든요.
+LUCA: Le colonne di questo atelier sono molto belle, Veronica, e un uomo che lavora con le parole guarda volentieri le cose che non parlano. Nessuno mi ha mandato a guardare: sono qui perché il signor Paschi mi ha invitato e perché un buffet ben fatto mi mette di buon umore. Se avessi un segreto, non lo racconterei a una persona che mi ha appena detto di dover riferire tutto.
+> 이 아틀리에의 기둥은 아주 아름다워요, 베로니카. 말로 일하는 사람은 말하지 않는 것들을 기꺼이 보죠. 저를 보내 지켜보게 한 사람은 없어요. 파스키 씨가 초대했고 잘 차린 뷔페가 기분을 좋게 해서 온 겁니다. 비밀이 있다 해도 방금 전부 보고해야 한다고 말한 사람에게는 이야기하지 않겠죠.
+VERONICA: Touché, e due punti per te: questa me l'ero meritata. Sai, nella mia agenzia c'è un detto: «un uomo che non vuole niente è un uomo che ha già qualcosa». Io penso che tu non sia un uomo che non vuole niente, ma uno che vuole una cosa che io non ti posso dare. Sbaglio?
+> 일격이네요, 당신이 이 점 땄어요. 이건 제가 자초했어요. 우리 에이전시에는 이런 말이 있어요. «아무것도 원하지 않는 남자는 이미 뭔가를 가진 남자다.» 저는 당신이 아무것도 원하지 않는 사람이 아니라 제가 줄 수 없는 걸 원하는 사람이라고 생각해요. 틀렸나요?
+LUCA: Forse, e sarebbe una bella fine per questa conversazione, perché il fatto che lei non possa darmelo la rende la persona meno pericolosa della sala. Quello che voglio stasera è semplice: un buon cannolo, una buona stretta di mano e una serata finita in modo pulito. Il resto lo lascio a chi ha più fame di me.
+> 어쩌면요. 그리고 그게 이 대화의 좋은 끝일 거예요. 당신이 줄 수 없다는 사실이 당신을 홀에서 가장 덜 위험한 사람으로 만드니까요. 오늘 밤 제가 원하는 건 단순해요. 맛있는 칸놀리, 좋은 악수, 깨끗하게 끝나는 저녁이요. 나머지는 저보다 더 허기진 사람에게 맡깁니다.
+VERONICA: Ultimo tentativo, onesto: se cambi idea, la saletta è al sesto piano, l'ascensore in fondo a sinistra, e io sto vicino alla colonna fino a mezzanotte. Non cambierai idea, lo so, e infatti non te lo dico per convincerti: te lo dico perché se non sono io a insistere, sarà qualcun altro, e meno stanco di me.
+> 마지막 시도인데 솔직하게요. 마음이 바뀌면 살레타는 육 층이고 엘리베이터는 왼쪽 안쪽이에요. 저는 자정까지 기둥 근처에 있을게요. 마음 안 바뀔 거 알아요. 그래서 설득하려고 말하는 게 아니에요. 제가 안 졸라 대면 다른 누군가가 하게 될 거고, 그 사람은 저보다 덜 지쳤을 테니까요.
+LUCA: Allora ti lascio il consiglio di prima in versione breve: mangia qualcosa. Ai padroni di casa sarà vietato davanti agli ospiti, ma agli esseri umani no, e dietro la colonna non guarda nessuno. Buona serata, Veronica, e grazie per l'onestà: l'ultima parte me la tengo.
+> 그럼 아까의 조언을 짧게 남길게. 뭐라도 먹어. 집주인은 손님 앞에서 먹는 게 금지겠지만 사람에게까지 금지는 아니고, 기둥 뒤는 아무도 안 보니까. 좋은 밤 보내, 베로니카. 솔직해 줘서 고마워. 마지막 부분은 간직할게.
+MARIA: Luca, in dodici minuti hai visto la scala completa: il dono, che era il tavolo e il bicchiere; il debito, che era il favore e il numero; la leva, che era l'amico, la saletta, il premio e la vergogna. Ti ha chiesto sette cose: il tavolo, il bicchiere, l'albergo, il numero, il lavoro vero, la foto e il telefono, e il sesto piano come ottava. Non ne hai dato nessuna, e quello che hai detto stava già sul biglietto da visita.
+> 루카, 십이 분 만에 전체 사다리를 봤어. 선물은 탁자와 잔, 빚은 호의와 번호, 지렛대는 친구와 살레타와 보너스와 수치심이었어. 일곱 가지를 물었지, 탁자, 잔, 호텔, 번호, 진짜 일, 사진, 전화기, 그리고 여덟 번째로 육 층까지. 넌 하나도 주지 않았고 말한 건 이미 명함에 있던 것뿐이야.
+DARIO: E noi dal furgone abbiamo solo ascoltato: nessuna registrazione, nessuna foto, e nessuna scheda per Veronica, perché è una persona in servizio e non un bersaglio. Nel registro scriviamo che la conversazione si è svolta in sala aperta, e che il sesto piano non è stato visitato, come da decisione della dottoressa Anselmi.
+> 그리고 우린 밴에서 듣기만 했어. 녹음도 사진도 없고 베로니카의 카드도 없어. 그녀는 표적이 아니라 일하는 사람이니까. 기록부에는 대화가 열린 홀에서 이루어졌고 육 층은 방문하지 않았다고 적을게. 안셀미 검사님의 결정문대로야.
+LUCA: Annoto anche io, a voce: ventuno e quattordici, ventuno e ventisei, Veronica Sala, hostess dell'agenzia, nome dichiarato da lei. Richieste: tavolo riservato, bicchiere, dopofesta in via Madonnina, numero, albergo, foto, telefono, saletta al sesto piano con «un amico». Risposte: nessuna accettata, nessun dato nuovo. La regola in tre parole è dono, debito, leva, e quando senti il dono, ricorda che il conto sta già arrivando.
+> 저도 구두로 적어 둘게. 21시 14분부터 21시 26분, 베로니카 살라, 에이전시 호스티스, 이름은 본인이 밝힘. 요청: 예약 탁자, 잔, 마돈니나 거리 뒤풀이, 번호, 호텔, 사진, 전화기, «친구»가 있는 육 층 살레타. 답: 수락한 것 없음, 새로 준 정보 없음. 규칙은 세 단어야, 선물, 빚, 지렛대. 선물을 느끼면 계산서가 이미 오고 있다는 걸 기억해.
+
+# SCENE 9 — IL CONTO IN CONTANTI
 BARISTA: Cosa le servo, dottore, un analcolico alla pesca o un'acqua con il limone? E se cerca il whisky, si sieda al bancone, che quello al tavolo degli ospiti lo porta la signorina con il vassoio.
 > 뭘 드릴까요, 박사님, 복숭아 무알코올이나 레몬 물이요? 위스키를 찾으시면 카운터에 앉으세요. 손님 탁자 쪽 위스키는 쟁반을 든 아가씨가 가져가거든요.
 LUCA: Un'acqua con il limone, grazie, e lasci pure il ghiaccio, perché il ghiaccio è la sola cosa di questa sala che non si lamenta. Mi sembra una serata ben organizzata: ci sono tre baristi e la fila scorre.
@@ -264,7 +387,7 @@ DARIO: E aggiungo la regola dell'«uno e uno»: una fotografia di prova e una di
 BARISTA: Ecco la sua acqua con il limone, dottore, e se vuole un consiglio, l'ultimo bicchiere della serata è sempre il più costoso. Si goda il brindisi, che fra poco il signor Paschi sale sulla pedana.
 > 레몬 물 나왔습니다, 박사님. 조언하자면 저녁의 마지막 잔이 늘 가장 비쌉니다. 건배를 즐기세요. 곧 파스키 씨가 단상에 올라갈 거예요.
 
-# SCENE 9 — IL BRINDISI
+# SCENE 10 — IL BRINDISI
 PASCHI: Amici miei, un minuto di silenzio e poi di applausi, perché il silenzio è l'unica lingua che tutti gli invitati di Brera parlano bene. Vi ringrazio di essere qui, nella mia casa che è un po' anche la vostra, tra ospiti che sono amici, e amici che sono come famiglia.
 > 친구 여러분, 일 분만 조용히 해 주시고 그다음에 박수를 부탁합니다. 침묵은 브레라의 모든 손님이 잘하는 유일한 언어니까요. 이곳에 와 주셔서 감사합니다. 제 집이면서 조금은 여러분의 집이고, 손님이 친구이며 친구가 가족 같은 자리입니다.
 PASCHI: Alzo il calice a ciò che ci tiene uniti, e che nessun contratto può scrivere: all'amicizia e alla discrezione! Perché una buona serata è come una buona torta, non si vedono mai gli ingredienti, si sente soltanto che tutto funziona.
@@ -292,7 +415,7 @@ MARIA: Luca, la sua voce era tesa: ti ha chiesto due volte che cosa ci fai qui, 
 LUCA: La zia Ada ha perso gli occhiali per dieci minuti, e quindi nessuna foto fino a nuovo ordine. Un'ultima passeggiata, un ultimo cannolo, e poi il cappotto, che con il suo numero centotrentadue mi porta fortuna, almeno se credo alla signora Pierina.
 > 에이다 이모가 십 분 동안 안경을 잃어버렸어. 새 지시 전까지 촬영은 없어. 마지막으로 한 바퀴, 칸놀리 하나 더, 그리고 외투를 찾을게. 백삼십이 번이니 행운이 올 거야. 피에리나 부인의 말이 맞다면.
 
-# SCENE 10 — LA PORTA DEL CORRIDOIO
+# SCENE 11 — LA PORTA DEL CORRIDOIO
 LUCA: Sto andando verso il guardaroba per il corridoio di destra, e dal fondo a sinistra, dove non dovrei guardare, arriva un rumore che non è musica: una porta chiusa a chiave e qualcuno che piange piano. Resto sul mio lato del corridoio, con il telefono nella tasca e le mani vuote, come ha chiesto la dottoressa.
 > 오른쪽 복도로 외투 보관소를 향해 가는 중인데, 보면 안 되는 왼쪽 안쪽에서 음악이 아닌 소리가 들려. 열쇠로 잠긴 문과 조용히 우는 사람이야. 검사님이 말한 대로 전화기는 주머니에 넣고 손은 빈 채로 내 쪽 복도에 있을 거야.
 FRANCESCA: Non esco, non esco, non ci torno là dentro, non adesso. Lasciatemi un minuto da sola, vi prego, solo un minuto, e poi dico che avevo mal di testa.
@@ -314,7 +437,7 @@ LUCA: Non mi volto, ma lascio qui una frase da portare via: se qualcuno ti dice 
 GINEVRA: Sua madre non c'entra, dottore, e io non so di che cosa parla. Ma ho visto la sua faccia quando ho detto la frase del debito, e una faccia così non la dimentico, anche se da stasera ho molto da dimenticare.
 > 어머니는 상관없어요, 박사님, 무슨 말씀인지 모르겠어요. 하지만 빚에 대한 문장을 했을 때 당신의 얼굴을 봤어요. 그런 얼굴은 잊지 못해요. 오늘 밤부터 잊을 것이 많아졌지만요.
 
-# SCENE 11 — [일상] IL CAFFÈ DOPO LA FESTA
+# SCENE 12 — [일상] IL CAFFÈ DOPO LA FESTA
 MARIA: Entra, Luca, e chiudi lo sportello: il furgone ha il riscaldamento e due caffè in thermos del bar all'angolo, uno amaro per te e uno con quattro zollette per Dario, che dice che lo zucchero è una forma di memoria.
 > 들어와, 루카. 문을 닫아. 밴에 히터가 있고 모퉁이 바의 보온병 커피가 두 잔 있어. 하나는 네 쓴 커피, 하나는 설탕 네 개 든 다리오 거야. 다리오는 설탕이 기억의 한 형태라고 하거든.
 LUCA: Grazie, Maria, il caffè è l'unico atto di giustizia di questa notte. Stanotte ho mangiato un cannolo intero, ne ho rifiutato un altro per solidarietà, e ho sentito una frase in un corridoio che avrei preferito non sentire.
@@ -345,6 +468,15 @@ LUCA: Una ragazza che ha visto la mia faccia mentre ascoltavo una frase che non 
 > 내가 들으면 안 되는 문장을 듣던 얼굴을 본 아가씨고, 자신의 문장이 문밖으로 나갔다는 걸 아는 사람이야. 존재한 적 없는 그녀의 사진은 지우고 더 이상 지울 수 없는 그녀의 문장은 기억하자. 커피를 마저 마시자. 그리고 기억해. 아직 찾아야 할 외투 백삼십이 번이 남았어.
 
 # EXPRESSIONS
+Dammi del tu, il Lei mi fa sentire vecchia. | 말 놓으세요, 높임말은 저를 늙게 해요. | 말 놓기 권유
+Un bicchiere in omaggio non esiste. | 공짜 잔은 없다. | 선물 거절
+Un invito senza testimoni. | 증인 없는 초대. | 사적 자리 경계
+Pubblico o niente. | 공개적이거나 아니거나. | 유인 대응 원칙
+Dono, debito, leva. | 선물, 빚, 지렛대. | 유인의 세 단계
+Non è un no a lei, è un no al sistema. | 당신에 대한 거절이 아니라 체계에 대한 거절. | 정중한 거절
+Il suo numero lo tenga lei. | 당신 번호는 당신이 가지세요. | 연락처 거절
+Dica che il dottore è cortese e mangia volentieri. | 박사는 정중하고 맛있게 먹는다고 전하세요. | 대신 전할 말
+Sesto piano, una saletta tranquilla, dieci minuti. | 육 층의 조용한 살레타, 십 분. | 접대 유인
 Il tavolo in fondo è il più tranquillo. | 안쪽 자리가 제일 조용합니다. | 식당에서 자리 권하기
 Il tassametro è acceso. | 미터기는 켜져 있습니다. | 택시 요금
 Tenga pure il resto. | 거스름돈은 가지세요. | 택시·식당에서
