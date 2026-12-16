@@ -5,9 +5,9 @@ title_it: Il tavolo dei funzionari
 title_ko: 공무원 식탁
 subtitle: 증거 관리(연속성, chain of custody) — 라벨, 누가·언제·어디서 기록, 봉인 봉투, 해시값, 2인 인수인계, 보관, 사본과 원본, 증거 능력을 잃게 하는 것, 안전한 이송, «정리»하지 않는 이유, 보존과 삭제 기록
 level: A2 일상 + B1 서사 + B2 전문(증거 관리·접대와 약점의 구조)
-setting: 밀라노 (검찰청 앞 바, 브레라 빵집의 크루아상 → 검사 안셀미의 면담실 → 검찰청 구내식당 → 9번 트램 → AISE 별관 → 브레라 via Madonnina의 저녁 바)
-technique: 증거 관리(연속성) — 증인이 건넨 휴대폰·수첩·상품권에 번호와 라벨을 붙이고, 촬영하고, 봉인 봉투에 넣고, 누가·언제·어디서·왜를 기록부에 적고, 두 사람이 서명한다. 사본은 비트 단위로 만들어 해시값을 맞추고, 원본은 봉인한 채 보관한다. 원본은 줄이거나 고치거나 이름을 바꾸거나 «정리»하지 않는다. 사슬에 빈칸이 있거나 보관이 허술하면 증거는 증거 능력을 잃는다. 불필요한 사진은 삭제 기록과 함께 지우고, 보관분은 해시와 보존 기한을 기록한다.
-note: 파스키의 접대를 받아 온 ASL 허가 담당 공무원 신치아 레오니가 변호사를 통해 검사 안셀미에게 자진 출석하고, 루카는 질문하지 않고 지켜보기만 한다. 증거 관리는 «누가 만졌는가»를 한 줄도 비우지 않는 기술이며, 접대가 선물에서 빚으로, 빚에서 지렛대로 바뀌는 구조도 이 과정에서 드러난다. 모든 인물·기관·사건은 허구이며, 실제 증거 수집은 반드시 검사의 결정과 법적 절차 안에서만 이루어진다. 표현 초점: 기록·확인·인수인계 표현(«Lo scriva tale e quale», «chi l'ha toccato», «Firmo sul lembo», «Non le prometto niente che non sia in mio potere»)과 구내식당·트램의 일상 대화.
+setting: 밀라노 (검찰청 앞 바, 브레라 빵집의 크루아상 → 검사 안셀미의 면담실 → 검찰청 구내식당 → 9번 트램 → AISE 별관(레오니의 음성 메모 청취) → 브레라 via Madonnina의 저녁 바)
+technique: 증거 관리(연속성)와 «유도 사다리»(선물→빚→지렛대) — 식탁에서 모델이 칭찬·«그냥 식사»·«이해해 주는 친구»·주말 제안·조카 부탁·죄책감과 압박·«싫다»를 수줍음으로 바꿔 말하기·고립·흘린 정보 기록을 차례로 쌓고, 빨간 가죽 장부(날짜·이름·호의·답례)에 적는 과정을 음성 메모로 본다. 증거 관리는 증인이 건넨 휴대폰·수첩·상품권에 번호와 라벨을 붙이고, 촬영하고, 봉인 봉투에 넣고, 누가·언제·어디서·왜를 기록부에 적고, 두 사람이 서명한다. 사본은 비트 단위로 만들어 해시값을 맞추고, 원본은 봉인한 채 보관한다. 원본은 줄이거나 고치거나 이름을 바꾸거나 «정리»하지 않는다. 사슬에 빈칸이 있거나 보관이 허술하면 증거는 증거 능력을 잃는다. 불필요한 사진은 삭제 기록과 함께 지우고, 보관분은 해시와 보존 기한을 기록한다.
+note: 파스키의 접대를 받아 온 ASL 허가 담당 공무원 신치아 레오니가 변호사를 통해 검사 안셀미에게 자진 출석하고, 루카는 질문하지 않고 지켜보기만 한다. 증거 관리는 «누가 만졌는가»를 한 줄도 비우지 않는 기술이며, 레오니의 음성 메모에서는 호스티스 로렌차가 시청 간부 브리비오를 칭찬·«그냥 식사»·주말·조카 부탁·죄책감으로 천천히 끌어당기는 유도 사다리(선물→빚→지렛대, 빨간 장부 기록)가 길게 드러난다. 모든 인물·기관·사건은 허구이며, 실제 증거 수집은 반드시 검사의 결정과 법적 절차 안에서만 이루어진다. 표현 초점: 기록·확인·인수인계 표현(«Lo scriva tale e quale», «chi l'ha toccato», «Firmo sul lembo», «Non le prometto niente che non sia in mio potere»)과 구내식당·트램의 일상 대화.
 next: 2부 12화 «Il ricatto»: 레오니의 직장 휴대폰에 만테가차 의원이 «내일 커피나 한잔, 우리 둘에게 관계된 일이 있어»라고 연락해 온다. «서랍» 속 자료가 실제로 협박에 쓰일 때 어떤 수법이 되는지, 그리고 정보를 칸막이로 나눠 방어하는 법을 배운다.
 
 # CAST
@@ -20,6 +20,8 @@ DARIO | 다리오 피오레 — 분석관, 음식 비유 중독, 증거 키트 �
 MARIA | 마리아 보르그 — 팔라초 분석가·통역, 꼼꼼하고 질서를 좋아함
 VITTORIA | 비토리아 코르시니 — AISE 작전국장, 전화로 등장
 TERESA | 테레사 베네데티 — 루카의 어머니, 비테르보 농가 민박에서 전화함
+LORENZA | 로렌차 페라리 — 29세, 밀라노 출신 에이전시 호스티스, 실용적이고 능숙하지만 목소리에 불편함이 스친다(음성 메모 속 인물)
+BRIVIO | 에르네스토 브리비오 — 56세, 밀라노 시청 상업·공공업소 담당 부서장, 지치고 허영심 있는 이혼남(음성 메모 속 인물)
 NELLA | 넬라 — 검찰청 구내식당의 요리사, 수다쟁이이며 모두에게 두 번째 접시를 권함
 
 # SCENE 1 — [일상] COLAZIONE DAVANTI AL TRIBUNALE
@@ -318,7 +320,167 @@ MARIA: Per quanto riguarda il trasporto, abbiamo consegnato R-1, R-2 e R-3 al de
 ANSELMI: Bene, e adesso una cosa che non vuole la procedura ma la prudenza: la signora Leoni è tornata a casa, e il suo telefono di lavoro, che non è sequestrato, deve restare acceso e normale. Non cambi abitudini, non risponda a nessuno con parole diverse dal solito, e telefoni all'avvocato prima di qualunque incontro.
 > 이제 절차가 아니라 신중함이 요구하는 것입니다. 레오니 씨는 집에 갔고 압수되지 않은 업무용 휴대폰은 켜 두고 평소처럼 두어야 합니다. 습관을 바꾸지 말고 평소와 다른 말로 아무에게도 답하지 말고, 어떤 만남이든 하기 전에 변호사에게 전화해야 합니다.
 
-# SCENE 10 — IL CAFFÈ DEL CASSETTO
+# SCENE 10 — LA NOTA VOCALE DI AL PONTILE
+DARIO: Alle diciassette e quaranta apriamo la copia di lavoro, quella verde, con Rizzo che scrive e Maria che controlla l'impronta. Nel telefono c'è un file che la signora Leoni ha segnalato all'avvocato: «Nota vocale, giovedì 14 maggio, ventuno e tre, quarantuno minuti», registrato durante una cena al «Pontile» e mai cancellato.
+> 17시 40분에 작업용 사본, 즉 초록 사본을 엽니다. 리초가 기록하고 마리아가 해시를 확인합니다. 휴대폰 안에 레오니 씨가 변호사에게 알려 준 파일이 있습니다. «음성 메모, 5월 14일 목요일 21시 3분, 41분», «일 폰티레» 식사 중에 녹음되었고 한 번도 지워지지 않았습니다.
+RIZZO: Per il registro: il file è nella copia verde, l'originale è chiuso nella busta numero zero-quattro-otto-due-uno-tre-nove, e l'ascolto avviene con l'autorizzazione orale della dottoressa Anselmi, confermata per iscritto domattina. La signora era una partecipante a quel tavolo, quindi la liceità della registrazione la valuta la dottoressa, non noi.
+> 기록용으로 말씀드립니다. 파일은 초록 사본에 있고 원본은 0482139번 봉투에 봉인되어 있으며, 청취는 안셀미 검사님의 구두 승인으로 진행하고 내일 아침 서면으로 확인합니다. 그분은 그 식탁의 참석자였으니 녹음이 적법한지는 우리가 아니라 검사님이 판단하십니다.
+MARIA: Mi ha spiegato l'avvocato che dopo la proposta di marzo la signora accendeva il registratore a ogni cena, «per ricordarmi com'era andata davvero», e lo teneva in borsa, sulla sedia accanto. Quella sera, dice, il suo taxi tardava e gli altri erano al banco per il caffè, quindi sul tavolo sono rimasti in tre: lei, in fondo, e due persone che parlavano come se fossero sole.
+> 변호사 말로는 3월 제안 뒤부터 레오니 씨는 «정말 어땠는지 기억하려고» 식사마다 녹음기를 켜서 옆 의자의 가방에 넣어 두었다고 합니다. 그날은 택시가 늦고 다른 사람들은 커피를 마시러 바에 가 있어서, 식탁에는 그분이 끝자리에, 그리고 마치 둘뿐인 것처럼 이야기하는 두 사람이 남았다고 해요.
+LUCA: Io non faccio domande e non tocco nulla, ma permettetemi di dire che ascoltare una cena di qualche mese fa è come aprire un frigorifero che qualcuno ha dimenticato: bisogna sapere che cosa si cerca. Dario, premi il tasto, e che parli il nastro.
+> 저는 질문도 안 하고 아무것도 만지지 않겠지만, 몇 달 전 저녁 식사를 듣는 건 누가 잊어버린 냉장고를 여는 것과 같다는 말은 하고 싶습니다. 무엇을 찾는지 알아야 해요. 다리오, 버튼을 눌러. 테이프가 말하게 하자.
+LORENZA: Allora, dottor Brivio, mi dica la verità: lei si sente sempre così, o questa sera è stanco per una ragione speciale? Perché dalla porta mi è sembrato che portasse il peso di tutto il Comune sulle spalle, e le giuro che stava benissimo anche così, con quella giacca grigia.
+> 그럼 브리비오 박사님, 사실대로 말씀해 주세요. 늘 이렇게 느끼시나요, 아니면 오늘 밤은 특별한 이유로 피곤하신가요? 문에서 보니 시청 전체를 어깨에 짊어지고 계신 것 같았는데, 맹세코 그 회색 재킷 차림으로도 아주 근사하셨어요.
+BRIVIO: Mi chiami Ernesto, per favore, perché «dottor Brivio» lo sento già dalle otto e mezza del mattino. Stanco sì, è vero, ma lei è la prima persona in tutta la settimana che mi chiede come sto prima di chiedermi una firma.
+> 에르네스토라고 불러 주세요. «브리비오 박사님»은 아침 8시 반부터 이미 지겹도록 듣거든요. 피곤한 건 맞습니다. 그런데 이번 주에 서명부터 요구하기 전에 제 안부를 먼저 물어 준 사람은 당신이 처음이에요.
+LORENZA: Io non le chiedo nessuna firma, ho soltanto un bicchiere di vino bianco e un tavolo vuoto, perché gli altri sono scappati al caffè come studenti. Mi chiamo Lorenza, Lorenza Ferrari, e se non le dispiace mi siedo qui, così non devo urlare sopra il rumore dei Navigli.
+> 저는 서명을 요구하지 않아요. 화이트 와인 한 잔과 빈 식탁이 있을 뿐이죠. 다들 학생처럼 커피 마시러 달아났으니까요. 저는 로렌차, 로렌차 페라리예요. 괜찮으시면 여기 앉을게요. 나빌리의 소음 너머로 소리 지르지 않아도 되게요.
+BRIVIO: Si sieda, si sieda, anche perché il rumore dell'acqua e delle biciclette mi sta sfinendo. Lei è di qui, vero? Si sente dall'accento, quello milanese che non vuole fare scena.
+> 앉으세요, 앉아요. 물소리와 자전거 소리 때문에 저도 지치던 참이었어요. 이곳 사람이죠? 억양에서 티가 나요, 잘난 척하지 않는 밀라노 억양이요.
+LORENZA: Milanese di Greco, per la precisione, ventinove anni, una madre che ancora mi chiama «cara la mia lavoratrice» e una casa vicino all'Orto Botanico dove pago troppo per una cucina da bambola. E lei, Ernesto, di che cosa si occupa quando non porta il Comune sulle spalle?
+> 정확히는 그레코 동네 밀라노 사람이에요. 스물아홉 살이고, 아직도 저를 «우리 일꾼 아가씨»라고 부르시는 어머니가 있고, 오르토 보타니코 근처에 인형 부엌이나 다름없는 집에 너무 비싼 월세를 내며 살아요. 에르네스토 씨는요? 시청을 어깨에 짊어지지 않을 때는 무슨 일을 하세요?
+BRIVIO: Dirigo il Settore Commercio e Pubblici Esercizi, che è un titolo lungo per dire che passo le giornate a decidere quanti tavolini può mettere un bar sul marciapiede. Una vita affascinante, come vede.
+> 상업·공공업소 담당 부서를 맡고 있어요. 바가 인도에 테이블을 몇 개 내놓을 수 있는지 정하며 하루를 보낸다는 말을 거창하게 한 거죠. 보시다시피 매력적인 인생입니다.
+LORENZA: Ma è una vita molto importante, e non lo dico per gentilezza: senza di lei, mezza Milano non berrebbe l'aperitivo all'aperto. Giuro che non sto esagerando, lo diceva anche il signor Paschi poco fa, che lei è uno dei pochi che sanno come funzionano davvero le cose.
+> 하지만 아주 중요한 일이에요. 인사치레가 아니에요. 당신이 없으면 밀라노 절반은 야외에서 아페리티보를 못 마실 테니까요. 과장이 아니에요. 조금 전 파스키 씨도 당신이 일이 실제로 어떻게 돌아가는지 아는 몇 안 되는 사람이라고 했어요.
+BRIVIO: Paschi esagera sempre, è il suo mestiere, e io lo so benissimo. Però da lei, devo dire, un complimento suona diverso: sembra che se lo pensi davvero.
+> 파스키는 늘 과장하죠. 그게 직업이고, 나도 그걸 잘 알아요. 그래도 당신 입에서 나오는 칭찬은 다르게 들리는군요. 정말로 그렇게 생각하는 것 같아요.
+LORENZA: Me lo ricordo perché ho una regola, ed è che i complimenti falsi li dimentico subito. Posso darti del tu? Con il «lei» mi sembra di essere dal dentista.
+> 저한테 규칙이 있어서 기억해요. 가짜 칭찬은 금방 잊어버린다는 거예요. 말 놓아도 될까요? «Lei»로 말하면 치과에 온 기분이라서요.
+BRIVIO: Va bene, va bene, diamoci del tu, che alla mia età è un regalo. Quando mi sono separato, quattro anni fa, ho dovuto imparare di nuovo anche a cenare con qualcuno senza controllare l'orologio.
+> 좋아요, 좋아요. 말을 놓읍시다. 내 나이에는 선물 같은 일이네요. 4년 전 이혼한 뒤로는 누군가와 시계를 확인하지 않고 저녁 먹는 법을 다시 배워야 했어요.
+LORENZA: Quattro anni sono tanti, e si vede che ci hai pensato molto, perché quando parli di lei abbassi la voce. Come si chiama, tua moglie?
+> 4년이면 길죠. 많이 생각하신 게 보여요. 그분 얘기를 할 땐 목소리가 낮아지거든요. 부인 이름이 뭐였어요?
+BRIVIO: Paola, e non è una brutta storia, è solo una storia finita. Lei ha detto che io vivo con il telefono e i fascicoli, e aveva ragione: un uomo che torna a casa e legge le pratiche a letto non è un marito, è un archivio.
+> 파올라예요. 나쁜 이야기는 아니고 그냥 끝난 이야기입니다. 그녀는 내가 휴대폰과 서류철과 산다고 했는데 맞는 말이었어요. 집에 와서 침대에서 서류를 읽는 남자는 남편이 아니라 문서보관소예요.
+LORENZA: Ernesto, scusa, ma non dire cose così, perché poi mi tocca difenderti da te stesso. Dammi retta: uno che a cinquantasei anni ha ancora questo portamento e questo orologio, e che sa come si porta un cappotto, non è un archivio, è un uomo che nessuno ha ringraziato abbastanza.
+> 에르네스토, 미안하지만 그런 말 하지 마세요. 그러면 제가 당신에게서 당신을 변호해야 하잖아요. 제 말 들어요. 쉰여섯인데도 이런 자세에 이런 시계, 외투를 입을 줄 아는 사람은 문서보관소가 아니라 아무도 충분히 고마워하지 않은 사람이에요.
+BRIVIO: L'orologio è un regalo di mio padre, e detto tra noi lo porto anche per vanità: a Brera, dove vado la domenica a fare il giro delle gallerie, nessuno guarda i polsini, ma io sì.
+> 시계는 아버지가 주신 선물인데 솔직히 허영심에서도 차고 다닙니다. 일요일마다 갤러리를 돌러 가는 브레라에서는 아무도 소맷부리를 안 보지만, 나는 봐요.
+LORENZA: Via Fiori Chiari, via Madonnina, un caffè al banco e il giornale sotto il braccio: lo vedo benissimo, Ernesto, sembri uscito da un film in bianco e nero. Sai che cosa ti dico? Sei un uomo che merita un tavolo tranquillo, non un tavolo dove ti fanno sentire un numero.
+> 피오리 키아리 거리, 마돈니나 거리, 바에서 커피 한 잔에 겨드랑이엔 신문 한 부. 눈에 선해요, 에르네스토. 흑백영화에서 나온 사람 같아요. 있잖아요, 당신은 번호 취급받는 식탁이 아니라 조용한 식탁이 어울리는 사람이에요.
+BRIVIO: Questo tavolo non è male, anzi, lo trovo piacevole. Posso confessarti che stasera sono venuto quasi a malincuore, perché ho il Comune che mi aspetta domani con tre pratiche ferme, e questa gente che mi invita a cena non sa che cosa significhi essere sempre quello che dice di no.
+> 이 식탁은 나쁘지 않아요. 오히려 마음에 들어요. 솔직히 오늘은 마지못해 왔어요. 내일 시청에서 멈춰 있는 서류 세 건이 날 기다리는데, 항상 안 된다고 말하는 쪽이 된다는 게 어떤 건지 이 초대하는 사람들은 모르니까요.
+LORENZA: Non parliamo di lavoro, ti prego, almeno per dieci minuti, perché stasera sei un invitato e non un funzionario. È solo una cena, Ernesto, un tavolo e due persone che si parlano: non ti costa niente e non ti obbliga a niente.
+> 제발 일 이야기는 하지 말아요. 딱 10분만요. 오늘 밤 당신은 공무원이 아니라 손님이니까요. 그냥 식사예요, 에르네스토. 식탁 하나와 이야기하는 두 사람이죠. 돈도 안 들고 의무도 없어요.
+BRIVIO: Hai ragione, sì, è solo una cena. Ordino un amaro per me e un altro per te, se non ti offende.
+> 맞아요, 그냥 식사죠. 나는 아마로를 시킬게요. 당신 것도 하나 시켜도 될까요, 기분 나쁘지 않다면.
+LORENZA: Mi offende soltanto che tu non l'abbia ordinato prima. Dimmi una cosa, e rispondi sincero: quando è stata l'ultima volta che hai preso un fine settimana tutto per te, senza telefono e senza fascicoli, solo con il sole e un lago davanti?
+> 기분 나쁜 건 당신이 먼저 시키지 않은 것뿐이에요. 하나만 솔직히 말해 줘요. 마지막으로 전화도 서류도 없이 햇빛과 호수만 앞에 두고 주말을 온전히 자기 것으로 보낸 게 언제예요?
+BRIVIO: Non me lo ricordo, e già questo dovrebbe farmi riflettere. L'estate scorsa ho passato due sabati sul divano a guardare il ciclismo, e non lo dico con orgoglio.
+> 기억이 안 나요. 그것만으로도 생각해 볼 만하군요. 지난여름엔 토요일 두 번을 소파에 앉아 사이클 경기만 봤습니다. 자랑스럽게 하는 말은 아니에요.
+LORENZA: Allora ho un'idea, ed è soltanto un'idea, quindi non devi rispondere subito. Conosco una villa sul lago Maggiore, «Villa Ginestra», con la spa, il giardino e una terrazza dove la sera non si sente nemmeno un clacson: l'agenzia ha un accordo e ogni tanto liberiamo una camera per una persona che lavora troppo.
+> 그럼 생각이 하나 있어요. 그냥 생각일 뿐이라 바로 답할 필요 없어요. 마조레 호수에 «빌라 지네스트라»라는 별장이 있어요. 스파와 정원이 있고 저녁엔 경적 소리 하나 안 들리는 테라스가 있죠. 에이전시가 제휴를 맺고 있어서 너무 일하는 사람을 위해 가끔 객실 하나를 비워 둬요.
+BRIVIO: Una camera? Ma no, Lorenza, grazie, non potrei mai accettare una cosa simile. Io sono un pubblico dipendente, e a queste cose sto attento, lo sai.
+> 객실이요? 아니, 로렌차, 고맙지만 그런 건 받을 수 없어요. 난 공무원이고 이런 일은 조심하는데, 당신도 알잖아요.
+LORENZA: Ernesto, non è una cosa, è un weekend. E poi lo vedo che dici «no» con la bocca e «forse» con gli occhi: lo chiamo pudore, e a me il pudore piace, soprattutto in un uomo che di solito comanda lui.
+> 에르네스토, 그건 «물건»이 아니라 주말이에요. 게다가 입으로는 «싫다», 눈으로는 «혹시»라고 말하는 게 보여요. 저는 그걸 수줍음이라고 불러요. 평소 자기가 이끄는 남자의 수줍음이 전 좋아요.
+BRIVIO: Non è pudore, è prudenza. Le regole sui regali, sai, sono precise, e un biglietto di ringraziamento è una cosa, una camera con spa è un'altra.
+> 수줍음이 아니라 신중함이에요. 선물에 관한 규정이 분명하잖아요. 감사 카드와 스파 딸린 객실은 다른 이야기죠.
+LORENZA: Certo, e infatti nessuno ti sta regalando niente: una camera libera non è un regalo, è un posto vuoto che altrimenti resterebbe vuoto. Ma se preferisci stare in casa a guardare il ciclismo, dimmelo, e non ne parliamo più: mi dispiacerebbe soltanto che un uomo come te passasse un'altra estate da solo.
+> 물론이죠. 그래서 아무도 당신에게 아무것도 선물하지 않아요. 빈 객실은 선물이 아니라 그냥 두면 비어 있을 자리일 뿐이에요. 그래도 집에서 사이클 경기나 보는 게 낫다면 말해요, 더는 말 안 할게요. 당신 같은 사람이 또 한 번의 여름을 혼자 보낸다면 마음이 아프긴 하겠지만요.
+BRIVIO: Mi stai prendendo in giro, o mi stai dicendo che sono patetico?
+> 지금 놀리는 겁니까, 아니면 내가 한심하다고 말하는 겁니까?
+LORENZA: Ti sto dicendo che sei una persona gentile e che nessuno si preoccupa per te, e questa è una cosa che mi fa arrabbiare. Non mi guardare così, non è pietà, è soltanto che certe sere mi sembra ingiusto: tu tieni in piedi un settore intero e ti ringraziano con un timbro.
+> 당신이 친절한 사람인데 아무도 당신을 신경 쓰지 않는다고 말하는 거예요. 그게 저를 화나게 해요. 그렇게 보지 마요. 동정이 아니에요. 어떤 밤엔 그냥 불공평해 보여서요. 당신은 한 부서를 떠받치는데 사람들은 도장 하나로 고마워하잖아요.
+BRIVIO: Un timbro, già, hai detto bene. Qualche volta mi chiedo se qualcuno, domani, si accorgerebbe che non ci sono.
+> 도장이라, 맞는 말이에요. 가끔 내가 내일 없어져도 누가 알아차릴까 싶을 때가 있어요.
+LORENZA: Io me ne accorgerei, e lo dico sul serio, anche se ci conosciamo da un'ora. Ecco, ora ho detto troppo, e tu hai quell'aria di chi sta per cambiare discorso: vuoi cambiare discorso?
+> 저는 알아차릴 거예요. 진심이에요, 우리가 안 지 한 시간밖에 안 됐어도요. 아, 이제 말이 너무 나갔네요. 당신은 화제를 바꾸려는 표정이고요. 바꾸고 싶어요?
+BRIVIO: No, in realtà no. Posso dirti una cosa che non dico a nessuno? Ho un nipote, Matteo, il figlio di mia sorella, ventisei anni, laureato in organizzazione di eventi con centodieci, e da due anni fa il cameriere a ore perché nessuno lo prende.
+> 아니, 사실 아니에요. 아무에게도 안 하는 얘기를 하나 해도 될까요? 조카 마테오가 있어요. 누나의 아들인데 스물여섯 살에 이벤트 기획 전공으로 110점 만점에 졸업했는데, 아무도 안 받아 줘서 2년째 시간제 웨이터를 합니다.
+LORENZA: Centodieci e cameriere a ore: è un delitto, e lo dico con il cuore. Che cosa vorrebbe fare, Matteo?
+> 110점인데 시간제 웨이터라니 범죄예요, 진심으로요. 마테오는 뭘 하고 싶어 해요?
+BRIVIO: Quello che ha studiato: gli eventi, la logistica, le sedie al posto giusto. Sua madre non dorme la notte, e io mi sento in colpa perché ho una poltrona e non so a chi chiedere un favore.
+> 공부한 걸 하고 싶어 하죠. 이벤트, 물류, 의자를 제자리에 놓는 일이요. 누나는 밤에 잠을 못 자고, 나는 안락의자 하나 갖고 있으면서 누구에게 부탁해야 할지 몰라 죄책감이 들어요.
+LORENZA: Ma Ernesto, ci sono io, e c'è una società come la «Lumière Eventi» che cerca sempre un ragazzo in gamba per uno stage retribuito. Non ti prometto niente, sia chiaro, ma una telefonata la posso fare io domani mattina, e se il ragazzo è bravo si sistema da solo.
+> 에르네스토, 제가 있잖아요. «뤼미에르 이벤티» 같은 회사는 늘 똑똑한 젊은이를 유급 인턴으로 찾아요. 약속은 못 해요, 분명히 해 둘게요. 하지만 내일 아침에 제가 전화 한 통은 할 수 있고, 청년이 괜찮으면 알아서 자리를 잡을 거예요.
+BRIVIO: Lorenza, no, per carità, queste cose non si fanno. Se qualcuno scopre che ho chiesto un posto per un parente a un'agenzia che ha a che fare con il mio ufficio, io sono finito.
+> 로렌차, 아니, 제발, 그런 건 하면 안 돼요. 내 부서와 관계된 에이전시에 친척의 자리를 부탁했다고 누가 알면 난 끝장이에요.
+LORENZA: Ma tu non hai chiesto niente, l'ho proposto io, e io non lavoro per il tuo ufficio. Matteo manderebbe il suo curriculum come mille altri ragazzi, e se lo scelgono lo scelgono perché è bravo: qual è il problema, la tua timidezza?
+> 당신은 아무것도 부탁하지 않았어요. 제가 제안한 거죠. 저는 당신 부서와 일하지 않고요. 마테오는 다른 천 명의 청년처럼 이력서를 보낼 뿐이고, 뽑힌다면 잘해서 뽑히는 거예요. 뭐가 문제죠, 당신의 소심함이에요?
+BRIVIO: Non è timidezza, è senso della misura. Mi sembra di approfittare di una persona che conosco da un'ora e che è stata gentile con me.
+> 소심함이 아니라 분별력입니다. 한 시간 전에 알게 된, 나에게 잘해 준 사람을 이용하는 것 같아서요.
+LORENZA: Allora vuol dire che sono io a chiederti un favore: lasciami fare una cosa bella per qualcuno. Sai quanto è raro, nel mio lavoro, poter dire «ho aiutato un ragazzo»? Se mi dici di no, per me è come se mi dicessi che non ti fidi.
+> 그럼 부탁하는 쪽은 저예요. 누군가를 위해 좋은 일을 하게 해 줘요. 제 일에서 «내가 한 청년을 도왔다»고 말할 수 있는 일이 얼마나 드문지 알아요? 싫다고 하면 저를 못 믿는다는 말로 들려요.
+BRIVIO: Non è questo, non dirlo. Va bene, fammi pensare: puoi dire al signor Paschi di mandarmi due righe sulla società, nome, indirizzo e persona di contatto? Poi decido io se il ragazzo scrive o no.
+> 그건 아니에요, 그렇게 말하지 마요. 알았어요, 생각해 보죠. 파스키 씨에게 그 회사에 관해 몇 줄 보내 달라고 해 줄 수 있어요? 이름, 주소, 연락 담당자요. 그다음에 청년이 쓸지 말지는 내가 정할게요.
+LORENZA: Certo, due righe, nome, indirizzo e persona di contatto, semplicissimo. E vedi che quando ti fidi di me la serata va meglio: ti si è già rilassata la mano sul bicchiere.
+> 물론이죠. 두 줄, 이름과 주소와 연락 담당자, 아주 간단해요. 봐요, 저를 믿으면 저녁이 더 좋아져요. 벌써 잔을 쥔 손이 풀렸는걸요.
+BRIVIO: Mi si è rilassata perché l'amaro è buono, non per altro. A proposito, mi stavi dicendo di Villa Ginestra: non ho capito se è un posto per due, o per uno.
+> 아마로가 맛있어서 풀린 거지 다른 이유는 아니에요. 그건 그렇고, 빌라 지네스트라 얘기를 하던 중이었는데, 한 사람용인지 두 사람용인지 이해를 못 했어요.
+LORENZA: Per uno, se vuoi stare solo, o per due, se un amico ti viene a trovare a pranzo. Ci vai il venerdì pomeriggio e torni la domenica sera, e ti lasciano al banco una chiave, un accappatoio e il buonumore: tu non devi firmare niente.
+> 혼자 있고 싶으면 한 사람, 친구가 점심에 놀러 오면 두 사람이에요. 금요일 오후에 가서 일요일 저녁에 돌아오고, 프런트에서 열쇠와 가운과 좋은 기분을 맡겨 둬요. 서명할 건 없어요.
+BRIVIO: Il buonumore lo porto io. Però devo guardare l'agenda: giugno è un mese pesante, perché l'undici c'è la commissione per i dehors e le occupazioni di suolo pubblico, e io la presiedo.
+> 좋은 기분은 내가 가져가죠. 다만 일정을 봐야 해요. 6월은 빡빡하거든요. 11일에 야외 테이블과 공공용지 점용 위원회가 있는데 내가 의장입니다.
+LORENZA: Mi hai detto una cosa preziosa senza accorgertene: allora il weekend giusto è quello dopo, il dodici, il tredici e il quattordici, quando hai già tolto il peso dalla scrivania. Ma non mi interessa la commissione, giuro, mi interessa che tu ti riposi.
+> 무심코 아주 값진 걸 말해 줬네요. 그럼 맞는 주말은 그다음인 12일, 13일, 14일이겠어요. 책상의 짐을 이미 내려놓은 뒤니까요. 하지만 위원회엔 관심 없어요, 맹세해요. 저는 당신이 쉬는 게 중요해요.
+BRIVIO: Ma figurati, la commissione è noiosa. C'è una pratica di via Gorizia, un locale sul Naviglio che chiede un dehors doppio, e per la verità l'istruttoria è già pronta con parere favorevole: manca soltanto la mia firma.
+> 무슨, 위원회는 지루해요. 고리치아 거리 건이 있긴 해요. 나빌리에 있는 가게가 야외 테이블을 두 배로 신청했는데, 사실 심사는 이미 끝나 호의적 의견도 나왔고 내 서명만 남았어요.
+LORENZA: Non dirmi niente, Ernesto, che non sono affari miei, e ti dico subito che non voglio saperne. Io vorrei solo vederti con un asciugamano bianco, una sedia a sdraio e il lago che fa quel rumore che fa l'acqua quando nessuno ti chiama.
+> 아무 말도 하지 말아요, 에르네스토. 제 일이 아니고, 알고 싶지도 않다고 바로 말해 둘게요. 저는 하얀 수건과 선베드, 아무도 부르지 않을 때 물이 내는 그 소리를 내는 호수에 있는 당신을 보고 싶을 뿐이에요.
+BRIVIO: Mi stai convincendo, e non riesco a spiegarmi come. Mi sembra una cosa troppo bella.
+> 날 설득하고 있어요. 어떻게 하는지 모르겠지만요. 너무 좋은 일 같아서요.
+LORENZA: Le cose belle sembrano sempre troppo belle, quando non ci sei abituato. Ecco, adesso fai la faccia di quello che sta per dire «no, però», e io lo so perché ti conosco già: lo dici a tutti, ma per te lo fai più forte.
+> 좋은 일은 익숙하지 않으면 늘 너무 좋아 보이죠. 지금 «아니, 하지만»이라고 말하려는 표정이네요. 알아요, 이미 알겠거든요. 다들한테 그러지만 당신은 더 세게 하죠.
+BRIVIO: «No, però»: è proprio quella la frase che sto per dire. Se vado, pago almeno la cena, e tu non dici niente al signor Paschi, né a nessun altro: voglio che sia una cosa nostra.
+> «아니, 하지만», 정확히 그 말을 하려던 참이에요. 내가 간다면 적어도 저녁값은 낼게요. 그리고 파스키 씨에게도 다른 누구에게도 말하지 않는 걸로. 우리 둘만의 일이었으면 해요.
+LORENZA: Pagare? Ma tra amici non si tiene il conto, Ernesto: è la regola della casa, e se la rompi dispiaci a tutti. E poi mi pare un peccato nascondere una cosa bella, ma se vuoi che resti tra noi, resta tra noi.
+> 계산이요? 친구 사이엔 계산하지 않아요, 에르네스토. 이 집 규칙이에요, 깨면 모두가 서운해해요. 좋은 걸 숨기는 건 아깝지만 둘 사이에 두고 싶다면 그렇게 해요.
+BRIVIO: Resta tra noi, allora, e lo dico seriamente. Mi sento un ragazzo, e ho la stessa paura di quando a quindici anni dicevo ai miei genitori che uscivo a studiare.
+> 그럼 우리 둘만의 일로 하죠. 진지하게 하는 말입니다. 열다섯 살 때 부모님께 공부하러 나간다고 말하던 때와 같은 두려움이 드는 소년이 된 기분이에요.
+LORENZA: Hai un sorriso più giovane di quanto pensi. Allora siamo d'accordo: venerdì dodici giugno, dalle quindici alla domenica sera, e io ti mando le indicazioni in un messaggio privato, non su quello del Comune.
+> 생각보다 훨씬 젊은 미소를 가졌어요. 그럼 합의됐죠. 6월 12일 금요일 15시부터 일요일 저녁까지요. 약도는 시청 번호 말고 개인 메시지로 보낼게요.
+BRIVIO: Sì, meglio sul numero personale. Non so come ringraziarti.
+> 네, 개인 번호가 낫겠어요. 어떻게 고마워해야 할지 모르겠네요.
+LORENZA: Non devi, davvero, e se proprio vuoi fare qualcosa, la prossima volta che Paschi ti chiama rispondi. Non perché lui lo meriti, ma perché a lui dispiace molto quando una persona gentile non risponde, e poi se la prende con me.
+> 그럴 필요 없어요, 정말로요. 굳이 뭘 하고 싶다면 다음에 파스키 씨가 전화하면 받아 주세요. 그 사람이 받을 만해서가 아니라 친절한 사람이 전화를 안 받으면 그가 많이 서운해하고, 그러면 저한테 화풀이를 하거든요.
+BRIVIO: Con te? E perché, scusa?
+> 나한테? 왜요?
+LORENZA: Perché a me affida le persone che gli stanno a cuore, e ogni tanto gli sembra che io non sia abbastanza convincente. Non è niente, è il lavoro, e tu non devi preoccuparti.
+> 그가 마음에 두는 사람들을 저한테 맡기는데, 가끔 제가 충분히 설득력이 없다고 느끼거든요. 별일 아니에요, 일이잖아요. 걱정하지 마세요.
+BRIVIO: Mi dispiace, non volevo metterti in difficoltà. Dimmi che cosa posso fare per ricambiare.
+> 미안해요, 곤란하게 만들려던 건 아닌데. 보답으로 내가 뭘 하면 되는지 말해 줘요.
+LORENZA: Per ora nulla, Ernesto, davvero nulla: ci pensiamo più avanti, quando sarà il momento giusto e non ci sarà fretta. Intanto ricordati che stasera hai detto sì a un fine settimana e a un'amica, e non a una pratica.
+> 지금은 아무것도 없어요, 에르네스토, 정말로요. 서두를 일 없이 때가 되면 그때 생각해요. 대신 오늘 밤 당신이 한 건 서류가 아니라 주말과 친구에게 «네»라고 한 거라는 걸 기억해 둬요.
+BRIVIO: Una buona frase, la ricorderò. Ora devo andare, perché il mio taxi mi aspetta e la mattina arriva sempre troppo presto; mi hai fatto passare una serata che non facevo da anni.
+> 좋은 말이네요, 기억해 두죠. 이제 가야겠어요. 택시가 기다리고 아침은 늘 너무 일찍 오니까요. 몇 년 만에 이런 저녁을 보냈습니다.
+LORENZA: Anch'io, e non lo dico per cortesia. Buonanotte, Ernesto, e sorridi un po' domani a quelle tre pratiche ferme, che non hanno nessuna colpa.
+> 저도요, 인사치레가 아니에요. 안녕히 가세요, 에르네스토. 내일 멈춰 있는 그 서류 세 건에 좀 웃어 주세요. 걔네는 아무 잘못 없으니까요.
+LEONI: Io vado, Lorenza, il mio taxi è sotto il ponte. Grazie per l'acqua, e scusate se ho occupato l'angolo tutta la sera con la borsa sulle ginocchia.
+> 저는 갈게요, 로렌차. 택시가 다리 아래에 있어요. 물 고마웠어요. 가방을 무릎에 얹고 저녁 내내 구석을 차지해서 미안해요.
+LORENZA: Aspetta, Cinzia, un minuto solo, che devo scrivere due righe prima di dimenticarle. Tanto lo sai che il signor Paschi vuole tutto il lunedì, e il libro non perdona.
+> 잠깐만, 친치아, 1분만. 잊기 전에 두 줄만 적어야 해서요. 알잖아요, 파스키 씨는 월요일마다 전부 원하고 그 장부는 봐주는 법이 없어요.
+LEONI: Il libro? Ma cosa scrivi, mentre quello è ancora a due passi dalla porta?
+> 장부요? 그 사람이 아직 문 바로 앞에 있는데 뭘 적는 거예요?
+LORENZA: Scrivo quello che si scrive: «Brivio, E., giovedì quattordici maggio: cena e amaro, dono; weekend dodici-quattordici giugno, Villa Ginestra, accettato; nipote Matteo, curriculum, Lumière». Poi due note a parte: commissione dehors l'undici giugno, pratica via Gorizia, firma sua. La colonna del ricambio la compila Silvia, io metto solo i fatti.
+> 적어야 하는 걸 적죠. «브리비오 E., 5월 14일 목요일: 저녁과 아마로, 선물. 6월 12~14일 주말 빌라 지네스트라, 수락. 조카 마테오, 이력서, 뤼미에르.» 그리고 따로 두 줄 더: 6월 11일 야외 테이블 위원회, 고리치아 거리 건, 서명은 그 사람. 답례 칸은 실비아가 채워요. 저는 사실만 적어요.
+LEONI: Ma la pratica non te l'ha detta come un segreto, te l'ha detta come una confidenza, a una che si interessava di lui. E tu l'hai segnata.
+> 하지만 그 건을 비밀처럼 말한 게 아니라 자기에게 관심을 가져 주는 사람에게 속내를 털어놓듯 말했잖아요. 그걸 당신이 적었네요.
+LORENZA: Non guardarmi così, Cinzia, ti prego, perché lo so già da sola come suona. È un lavoro, io pago un affitto e una cucina da bambola, e se non porto a casa una cosa ogni settimana sul mio conto arriva un numero più piccolo.
+> 그렇게 보지 마요, 친치아, 제발요. 어떻게 들리는지는 저도 이미 알아요. 이건 일이에요. 저는 월세와 인형 부엌 값을 내야 하고, 매주 하나씩 못 가져가면 제 계좌에 더 작은 숫자가 찍혀요.
+LEONI: Io lo so come funziona, ci sono passata anch'io, e so anche che quando ti invitano a non pagare il conto, è perché il conto lo fanno poi, un altro giorno. Lui è un brav'uomo e tra quattro settimane starà seduto su una sedia a sdraio con il peso di una firma che non è ancora sua.
+> 어떻게 돌아가는지 알아요, 나도 겪었으니까요. 그리고 계산을 안 해도 된다고 할 때는 계산서가 나중에 다른 날 나온다는 것도 알아요. 그는 좋은 사람이고 4주 뒤엔 아직 자기 것이 아닌 서명의 무게를 안고 선베드에 앉아 있겠죠.
+LORENZA: Lo so. Lo so, e non dormo molto, se vuoi saperlo. Ma lui sta sorridendo, ha un fine settimana, un nipote con un colloquio, e nessuno gli ha fatto del male: sono io che ho un tavolo da portare fino in fondo, e quindi lasciami finire la riga.
+> 알아요. 알고 있어요. 솔직히 잠도 잘 못 자요. 하지만 그는 웃고 있고, 주말이 생겼고, 면접을 볼 조카가 있고, 아무도 그에게 해를 끼치지 않았어요. 저는 이 식탁을 끝까지 가져가야 하니까, 줄 하나는 끝내게 해 줘요.
+LEONI: Va bene, finisci. Però se ti capita di svegliarti una notte con la stessa sensazione che ho io, ricordati che il quaderno si può aprire anche dall'altra parte.
+> 좋아요, 끝내요. 하지만 어느 밤 나와 같은 느낌으로 깨어난다면 기억해요. 수첩은 반대편에서도 열 수 있다는 걸요.
+LORENZA: Cinzia, per favore, ti accompagno al taxi: fuori c'è umido e sul ponte scivolano le scarpe. E metti via quella borsa, che mi sembra una pentola a pressione.
+> 친치아, 제발, 택시까지 데려다줄게요. 밖은 습하고 다리 위에서는 신발이 미끄러워요. 그 가방도 내려놔요, 압력솥 같아 보여요.
+MARIA: Fine file: quarantuno minuti e dodici secondi, e il telefono non è stato né toccato né spento, come risulta dal registro. Il nastro contiene una persona che dice di non voler sapere e intanto prende nota: è la tecnica più antica dell'ospitalità.
+> 파일 끝입니다. 41분 12초, 휴대폰은 기록대로 만지지도 껐지도 않았어요. 테이프에는 알고 싶지 않다고 말하면서 동시에 메모하는 사람이 있어요. 접대의 가장 오래된 기술이죠.
+DARIO: Dal punto di vista del dolce: prima il piatto piccolo, cioè la cena e il complimento, poi il piatto che sta nel mezzo, cioè il fine settimana, e infine il conto che arriva sempre dopo. Dono, debito e leva, in un amaro e due caffè.
+> 디저트 관점에서 보면, 먼저 작은 접시인 저녁과 칭찬, 그다음 중간 접시인 주말, 마지막으로 늘 뒤에 오는 계산서예요. 선물, 빚, 지렛대가 아마로 한 잔과 커피 두 잔에 다 들어 있어요.
+RIZZO: A registro scrivo che la voce femminile si presenta come Lorenza Ferrari e quella maschile come Ernesto Brivio, dirigente comunale, e che entrambi i nomi sono dichiarati nell'audio, non dedotti. Segno anche i passaggi chiave con l'ora: «ventuno e ventidue, il nipote», «ventuno e trentotto, la commissione dell'undici giugno», «ventuno e quarantacinque, il libro».
+> 기록에는 여성 목소리가 로렌차 페라리, 남성 목소리가 에르네스토 브리비오, 시청 간부로 자기소개했으며 두 이름 모두 추정이 아니라 음성에서 직접 밝혀졌다고 적습니다. 핵심 구간도 시각과 함께 표시하겠습니다. «21시 22분, 조카», «21시 38분, 6월 11일 위원회», «21시 45분, 장부».
+LUCA: Una cosa mi colpisce: la signorina Ferrari non è un'attrice cattiva, è una professionista che a un certo punto ha avuto una crepa nella voce. Non faccio domande e non sono io a decidere, ma credo che la dottoressa Anselmi vorrà distinguere tra chi dirige il tavolo e chi viene mandato a servirlo.
+> 하나 마음에 걸려요. 페라리 양은 서투른 배우가 아니라 어느 순간 목소리에 금이 간 프로예요. 질문하는 것도 결정하는 것도 제 몫은 아니지만, 안셀미 검사님은 식탁을 지휘하는 사람과 그 식탁에서 시중들도록 보내진 사람을 구분하고 싶어 하실 거예요.
+MARIA: Lo penso anch'io, e la griglia lo dice con precisione: la registrazione è prova diretta di ciò che hanno detto, ma la frase sulla firma di via Gorizia è soltanto la confidenza di un uomo stanco, non un reato. Il dottor Brivio, per ora, è una persona da proteggere e non un indiziato: nessuno lo chiama, nessuno gli scrive, finché la dottoressa non decide.
+> 저도 같은 생각이에요. 평가표에도 정확히 적혀 있죠. 녹음은 두 사람이 한 말의 직접 증거지만, 고리치아 거리 서명에 관한 말은 지친 남자의 속내일 뿐 범죄가 아니에요. 브리비오 박사는 지금으로선 용의자가 아니라 보호해야 할 사람이고, 검사님이 결정할 때까지 아무도 그에게 전화도 메시지도 보내지 않습니다.
+DARIO: E io mi segno la data che conta: sull'audio la commissione è l'undici giugno e il weekend è dal dodici al quattordici. Un tavolo, una camera, una firma: il telefono non ci dice se il weekend ci sia stato davvero, e lo accerteremo solo per vie legittime, con la dottoressa.
+> 저는 중요한 날짜를 적어 둘게요. 음성에서 위원회는 6월 11일이고 주말은 12일부터 14일까지예요. 식탁 하나, 객실 하나, 서명 하나. 그 주말이 정말 있었는지는 휴대폰만으로는 알 수 없고, 검사님과 함께 합법적인 방법으로만 확인할 겁니다.
+
+# SCENE 11 — IL CAFFÈ DEL CASSETTO
 VITTORIA: Luca, ho letto il verbale che mi ha inviato la dottoressa Anselmi, e ti dico due cose senza preamboli: sono contenta di come avete trattato i reperti, e sono preoccupata per la frase del cassetto. Dario, è vero che tu hai già scritto sulla lavagna «cassetto = Silvia»?
 > 루카, 안셀미 검사님이 보낸 조서를 읽었고 서론 없이 두 가지만 말할게. 증거물을 다룬 방식은 만족스럽고, 서랍이라는 문장은 걱정돼. 다리오, 이미 칠판에 «서랍 = 실비아»라고 적었다는 게 사실이야?
 DARIO: Sì, ma l'ho scritto con un punto interrogativo grande come una cotoletta: Silvia è la segretaria di Paschi da sei anni, quella che ha l'aria di sapere dove sta ogni foglio. Però il fatto che lei abbia la chiave del cassetto non lo sappiamo: lo ha detto la signora Leoni, riferendo l'assessore, riferendo Tiziano.
@@ -368,3 +530,17 @@ il dono, il debito e la leva | 선물, 빚, 지렛대 | 접대의 3단계
 pista, non fatto | 단서이지 사실이 아님 | 정보 등급
 Ognuno paga il proprio vassoio. | 각자 자기 쟁반값을 낸다. | 구내식당 일상
 Manca il sale. | 소금이 모자라. | 요리 일상
+Posso darti del tu? Con il «lei» mi sembra di essere dal dentista. | 말 놓아도 될까요? «Lei»로 하면 치과에 온 기분이에요. | 친밀감 만들기
+È solo una cena: non ti costa niente e non ti obbliga a niente. | 그냥 식사예요. 돈도 안 들고 의무도 없어요. | 유도의 첫 단계
+Dici «no» con la bocca e «forse» con gli occhi. | 입으로는 «싫다», 눈으로는 «혹시»라고 하네요. | 거절을 수줍음으로 바꾸기
+Non è un regalo, è un posto vuoto che altrimenti resterebbe vuoto. | 선물이 아니라 그냥 두면 비어 있을 자리예요. | 선물 축소 화법
+Se mi dici di no, è come se mi dicessi che non ti fidi. | 싫다고 하면 저를 못 믿는다는 말로 들려요. | 죄책감 압박
+Lasciami fare una cosa bella per qualcuno. | 누군가를 위해 좋은 일을 하게 해 줘요. | 부탁으로 뒤집기
+Resta tra noi. | 우리 둘만의 일로 해요. | 고립 유도
+Per ora nulla: ci pensiamo più avanti, quando non ci sarà fretta. | 지금은 아무것도 없어요. 서두를 일 없이 나중에 생각해요. | 빚의 예약
+Non mi guardare così: è un lavoro. | 그렇게 보지 마요. 일이에요. | 불편한 속마음
+Il libro non perdona. | 그 장부는 봐주지 않아요. | 빨간 장부
+La colonna del ricambio la compila Silvia. | 답례 칸은 실비아가 채워요. | 장부 기록 분담
+Il quaderno si può aprire anche dall'altra parte. | 수첩은 반대편에서도 열 수 있어요. | 협력 권유
+Non è un indiziato: è una persona da proteggere. | 용의자가 아니라 보호해야 할 사람이에요. | 증인·피해자 보호
+una confidenza, non un reato | 속내일 뿐 범죄가 아니다 | 증거 평가
