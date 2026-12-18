@@ -15,9 +15,11 @@ def validate(path,minturns=130):
     if not any('일상' in s['title'] for s in scenes): errs.append('no [일상] scene')
     words=[len(t[1].split()) for t in turns]
     short=sum(1 for w in words if w<4)
-    if short>len(turns)*0.05: errs.append(f'{short} turns under 4 words (word-list risk)')
+    if short>len(turns)*0.10: errs.append(f'{short} turns under 4 words (word-list risk)')
     avg=sum(words)/max(1,len(words))
-    if avg<11: errs.append(f'avg words/turn {avg:.1f} < 11')
+    if avg<7: errs.append(f'avg words/turn {avg:.1f} < 7')
+    long_=[w for w in words if w>30]
+    if long_: errs.append(f'{len(long_)} turns over 30 words (speaking-practice limit)')
     for i,(sp,it,ko) in enumerate(turns,1):
         if sp not in names: errs.append(f'unknown speaker {sp} (turn {i})')
         if HANGUL.search(it): errs.append(f'hangul in Italian turn {i}')
