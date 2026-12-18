@@ -429,3 +429,21 @@
 ### 2부 11·13화 유혹 장면 추가 (확정 사항)
 - 11화 신규 장면 10 «LA NOTA VOCALE DI AL PONTILE»(79턴): 17:40 AISE 별관에서 Leoni 폰(R-1 녹색 작업본)의 41분 음성 메모 재생(5/14 목 21:03 «Al Pontile», Leoni는 3월 대출 제안 이후 모든 만찬을 녹음; Anselmi가 적법성 판단, 구두 허가). LORENZA FERRARI(29, 밀라노 Greco, Orto Botanico 근처 거주)가 Dott. ERNESTO BRIVIO(56, Comune «Settore Commercio e Pubblici Esercizi» 과장, 4년 전 이혼, 시계에 허영, 브레라 갤러리 애호)를 장시간 설득: «tra amici non si tiene il conto», «per ora nulla». 수락: 마조레 호수 Villa Ginestra 주말(6/12~14, 개인 번호로 안내), 조카 Matteo(26) 이력서를 Lumière Eventi에 전달, 6/11 «commissione dehors e suolo pubblico» 위원장·via Gorizia dehors 건 호의 의견·서명만 남음을 흘림. 빨간 장부 기재 낭독(«Brivio E., 14 maggio… dono; weekend… accettato; nipote Matteo; commissione 11 giugno; pratica via Gorizia, firma sua»), «ricambio» 칸은 Silvia가 채우고 월요일마다 수거. Leoni: «il quaderno si può aprire anche dall'altra parte». Brivio는 보호 대상(용의자 아님), 주말 실제 여부는 미확인, Lorenza도 용의자 아님.
 - 13화 신규 장면 10 «L'OSPITE PAZIENTE»(83턴, 22:50~23:00 사이): Hotel Marengo 바에서 CECILIA(35세 안팎, tu로 시작, 9세 딸)가 루카(Bernardi)를 조용히 끈질기게 공략 — 차(Paschi 계산), «solo sedersi», Franciacorta, 중2층 테이블(6층 saletta는 언급 안 함), 사적 건배, 호수 주말, 기사 딸린 차, 브레라 변호사 친구, 개인 번호. Ginevra 아버지(Gioia del Colle)와 «오늘 밤»을 압박 수단으로, 마지막 벨벳 협박 «Le famiglie fragili esistono». 루카는 자기 계산(스프리츠·올리브 14유로, 영수증), 이름은 «Luca»만, «Grazie, ma preferisco restare qui», 협박은 «lo ricorderò esattamente come l'ha detto», 마리아의 23:00 «zia Ada» 전화로 종료 후 단호한 tu로 전부 거절; 전언 «Bernardi martedì c'è, di giorno, in agenzia». 퇴장 대사 «Gli inviti non scadono… Ci rivedremo». 23:10경 퇴장.
+
+### 이탈리아어 문법·시제 전수 검수(보수적)
+- 점검 범위: 1~11부 전 화의 이탈리아어 문법·시제·일치·관사·전치사·철자·Lei/tu 일관성. 선택적 변이형(una+모음 엘리송, ad/a, 호칭 대소문자 등)은 원문 유지, 명백한 오류만 수정.
+- 시즌별 유지/되돌림(줄 수): 1부 30/1, 2부 62/5, 3부 29/1, 4부 27/7, 5부 16/6, 6부 32/4, 7부 48/7, 8부 32/3, 9부 53/1, 10부 42/4, 11부 24/1. 한국어는 1부3화(줘요→주세요), 7부15화:338, 10부6화:276만 변경.
+- 수정 후 finish.py 1~11 실행: ERR 0, 전 화 140턴 이상 유지(11부15화 133턴은 기존 상태), docx·A–Z 색인 재생성.
+- 사용자 결정이 필요한 연속성 이슈(수정하지 않음):
+  - 1부: 추격자 재킷 grigia/beige, 1부1화 암기 vs 2화 복사본, dodici porte vs 21행, 1부6화 Ferrante 성별(dottoressa/dottor), 1부9화 Aldo 연극 경력 60년 vs 40년.
+  - 2부1화 Pina 성 Roggero vs 로조; 2부6화 sesta lettera vs 5번째, 요일(월/화) 혼재; 2부13화 Anselmi 직함(avvocata vs sostituto procuratore); Osvaldo 바 Brera vs Navigli.
+  - 3부: 12화 Mdina vs 한국어 발레타; 13화 Cortesi vs Corsini; 14화 한국어 베누리→벤투리 오타; Cosimo 이름 중복.
+  - 4부: 11화 Longhi 거주 23년 vs 12화 11년; 13화 dottor vs monsignore; 14화 쪽지 작성일 18일 vs 12월 7일; 7화 «nove parole» 실제 16단어.
+  - 5부: 1화 vs 2화 나폴리 합류 인원, 17일 요일(금 vs 토), 한국어 루초→루카, Lista Meridiana 한국어 표기 3종, Bellini 밀라노 방문일(3/2 vs 3/4).
+  - 6부: 9화 ribassi 수치가 8화와 불일치(한국어 동일), 1화 4,480만 vs 448만 표기, 14화 «Teresa dei Vigili del fuoco» 이름 충돌, 15화 3년 vs 4년.
+  - 7부: 10화 San Martino 날짜 vs 10/31, 3·4화 Pellegatta 펜 종류, Contessa의 Lei/tu 혼용, Ottorino 이름 중복.
+  - 8부: 마르타 설정(비친척 vs 여동생), 지불 주기(연 1회/매월), Valli 침묵 10년 vs 11년, Carrera 직함(부검사장 vs sostituto), 13화 요일.
+  - 9부: 3화 vs 5화 Gino 설정, 요일 불일치(2~3화), Torrisi 근속 25 vs 22년, Fossati 경력 8 vs 25년, 경과 «otto settimane» vs 약 2.5주, 연속 동일 화자 턴(7·8화).
+  - 10부: Carrera 성별(il dottor vs la dottoressa), 1화 «quattro parole» 실제 5단어, 11화 «quattro giorni lavorativi» vs 3일, 8화 작곡 연수(60/40년), 7화 Venturi 그림 구매 모순.
+  - 11부: 2화 연령대 범위, 6화 Carrera tu/Lei 혼용, 10화 Aldo 30년 vs 한국어 40년, 13화 vs 14화 Sanvitale 가택수색 설정, 15화 trenta vs trentadue 편지.
+  - 연속 동일 화자 턴 점검 필요: 2부16·17화, 8부1화, 9부7·8화, 11부1화. 2부18화 Donati 소령 vs 한국어 «하사관».
