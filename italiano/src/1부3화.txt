@@ -7,7 +7,7 @@ subtitle: 팔레르모 항만 기록보관소에 보험 감정사로 잠입하�
 level: A2 일상 + B1 서사 + B2 전문(보험·항만·행정 어휘)
 setting: 로마 피우미치노 공항 → 팔레르모 항구 (기록보관소, 제과점, 항구 식당) → 밤
 technique: 위장 신분(레젠다) — 이름·직업·사연을 만들고, 사소한 진실을 섞고, 곤란한 질문에 답하는 법을 리허설한다
-note: 루카는 새벽 비행기로 팔레르모에 내려가 항만 기록보관소에서 1998년 입찰 파일을 찾아야 하고, 다리오는 전화로 «레젠다», 즉 가짜 신분을 짜 주고 리허설까지 시킨다. 좋은 레젠다는 거짓을 많이 만드는 것이 아니라 진짜를 많이 섞고 말을 적게 하는 것이다. 모든 인물·기관·사건은 허구이다. 표현 초점: 보험 감정 어휘(perito, sinistro, polizza, perizia)와 관청 요청 표현, 그리고 음식 주문·칭찬 표현.
+note: 루카는 새벽 비행기로 팔레르모에 내려가 항만 기록보관소에서 1998년 입찰 파일을 찾아야 하고, 다리오는 전화로 «레젠다», 즉 가짜 신분을 짜 주고 리허설까지 시킨다. 좋은 레젠다는 거짓을 많이 만드는 것이 아니라 진짜를 많이 섞고 말을 적게 하는 것이다. 모든 인물·기관·사건은 허구이다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 표현 초점: 보험 감정 어휘(perito, sinistro, polizza, perizia)와 관청 요청 표현, 그리고 음식 주문·칭찬 표현.
 next: 4화 «Il punto morto»: 팔레르모에서 돌아온 루카에게 발레타의 마리아가 불안한 전화를 건다. 누군가 사무소 주위를 맴돌며 그녀를 협박하기 시작했고, 루카는 어퍼 바라카 정원의 한 장소에 숨겨 둔 명단 두 장을 회수하러 몰타로 간다.
 
 # CAST
@@ -20,304 +20,694 @@ BARISTA | 공항 바의 바리스타
 NINO | 니노 — 항구 식당 «Da Nino al Molo» 주인 겸 웨이터
 
 # SCENE 1 — [일상] IL CAFFÈ DELL'ALBA
-BARISTA: Buongiorno, siete i primi della giornata! Cosa le preparo, un cappuccino con la brioche, come fanno tutti quelli che prendono il volo delle sei e quaranta?
-> 안녕하세요, 오늘 첫 손님이시네요! 뭘 만들어 드릴까요? 여섯 시 사십 분 비행기 타는 사람들이 다들 그러듯 카푸치노에 브리오슈로 드릴까요?
-LUCA: No, per favore, niente cappuccino alle cinque e mezza del mattino. Un caffè ristretto, in tazza bollente, e se la macchina non è ancora calda me lo dica subito, così ne cerco un'altra.
-> 아니요, 새벽 다섯 시 반에 카푸치노는 사양할게요. 아주 진한 리스트레토를 펄펄 끓는 잔에 주세요. 기계가 아직 안 데워졌으면 지금 말해 주세요, 다른 데를 찾아보게.
-BARISTA: Guardi che la macchina è calda dalle quattro, io sono un professionista! Ecco qui: se non è il miglior caffè dell'aeroporto, le offro il prossimo.
-> 저는 프로라서 기계를 네 시부터 데워 놨다고요! 여기 있습니다. 공항에서 제일 맛있는 커피가 아니면 다음 잔은 제가 사겠습니다.
-LUCA: Vedremo. Mi sembra di aver già fatto abbastanza sacrifici per questo viaggio: mi sono alzato alle quattro e il biglietto me l'hanno pagato in classe economica, vicino al finestrino sbagliato.
-> 두고 보죠. 이번 출장을 위해 이미 충분히 희생했거든요. 네 시에 일어났고, 표는 이코노미에 엉뚱한 창가 자리로 끊어 줬어요.
-BARISTA: Allora il caffè è il minimo che le debba. Va in Sicilia per lavoro o per vacanza? A dicembre c'è ancora il sole, laggiù, e le arance sono dolcissime.
-> 그럼 커피 정도는 제가 대접해야죠. 시칠리아에는 일 때문에 가세요, 휴가세요? 십이월에도 거긴 해가 나고 오렌지가 아주 달아요.
-LUCA: Per lavoro, purtroppo. Un giorno solo: vado, guardo delle carte, torno, e prego di non perdermi nemmeno un cannolo nel mezzo.
-> 안타깝지만 일 때문이에요. 딱 하루예요. 가서 서류를 들여다보고 돌아올 건데, 그 사이에 칸놀로 하나라도 놓치지 않기를 빌어야죠.
-BARISTA: Questa è la risposta di un uomo saggio. Una cosa però gliela dico: in Sicilia il dolce si mangia prima del lavoro, non dopo, altrimenti si lavora male.
-> 현명한 분의 대답이네요. 한 가지만 말씀드리자면, 시칠리아에서는 단 걸 일하고 나서가 아니라 일하기 전에 먹어요. 안 그러면 일이 잘 안 되거든요.
-LUCA: Terrò presente il consiglio. Quanto le devo? E mi metta una bottiglietta d'acqua, che in aereo non si beve niente di decente.
-> 조언 명심할게요. 얼마를 드리면 되죠? 그리고 물 한 병도 주세요. 비행기에서는 제대로 된 걸 안 주니까요.
-DARIO: Luca, sono io! Lo so che sei al bar e che stai criticando il caffè, ma il tuo cellulare ha un'app di prenotazione che mi dice dove sei: la fila al gate è già lunga, quindi parlami mentre cammini.
-> 루카, 나야! 네가 바에서 커피를 흉보고 있는 거 알아. 네 휴대폰의 예약 앱에 위치가 떠서 다 보여. 탑승구 줄이 벌써 기니까 걸으면서 얘기하자.
-LUCA: Dario, sono le cinque e quaranta e hai già la voce di uno che ha bevuto tre espressi. Dimmi che hai dormito, almeno un'ora, e che stai per darmi buone notizie.
-> 다리오, 지금 다섯 시 사십 분인데 벌써 에스프레소 세 잔 마신 사람 목소리야. 한 시간이라도 잤다고, 그리고 좋은 소식을 줄 참이라고 말해 줘.
-DARIO: Dormito un'ora, sì, e la buona notizia è che ho finito la tua legenda: nome, mestiere, azienda, storia di copertura e perfino un biglietto da visita, che ti aspetta in tasca del cappotto, scatola nera.
-> 한 시간 잤고, 좋은 소식은 네 레젠다를 다 끝냈다는 거야. 이름, 직업, 회사, 위장 사연, 명함까지. 명함은 네 코트 주머니에, 검은 상자 안에 들어 있어.
+BARISTA: Buongiorno! Siete i primi della giornata. Cosa le preparo?
+> 안녕하세요! 오늘 첫 손님이세요. 뭘 만들어 드릴까요?
+BARISTA: Un cappuccino con la brioche, come tutti quelli del volo delle sei e quaranta?
+> 여섯 시 사십 분 비행기 타는 분들처럼 카푸치노에 브리오슈로 드릴까요?
+LUCA: No, grazie, niente cappuccino alle cinque e mezza. Un caffè ristretto, in tazza bollente.
+> 아니요, 새벽 다섯 시 반에 카푸치노는 사양할게요. 아주 진한 리스트레토를 펄펄 끓는 잔에 주세요.
+BARISTA: Guardi che la macchina è calda dalle quattro. Io sono un professionista!
+> 기계는 네 시부터 데워 놨어요. 저는 프로라고요!
+LUCA: Allora mi fido. Ma odio il caffè freddo, quindi fate presto.
+> 그럼 믿죠. 하지만 식은 커피는 질색이라 서둘러 주세요.
+BARISTA: Ecco qui. Se non è il migliore dell'aeroporto, il prossimo lo offro io.
+> 여기 있습니다. 공항 최고가 아니면 다음 잔은 제가 사겠습니다.
+LUCA: Vedremo. Mi sono alzato alle quattro e il posto è vicino al finestrino sbagliato.
+> 두고 보죠. 네 시에 일어났고 자리는 엉뚱한 창가예요.
+BARISTA: Allora il caffè è il minimo. Va in Sicilia per lavoro o per vacanza?
+> 그럼 커피는 기본이죠. 시칠리아에는 일 때문에 가세요, 휴가세요?
+LUCA: Per lavoro, purtroppo. Un giorno solo: vado, guardo delle carte e torno.
+> 안타깝지만 일이에요. 딱 하루예요. 가서 서류 보고 돌아옵니다.
+BARISTA: A dicembre laggiù c'è ancora il sole, e le arance sono dolcissime.
+> 십이월에도 거긴 해가 나고 오렌지가 아주 달아요.
+LUCA: Prego di non perdermi nemmeno un cannolo nel mezzo.
+> 그 사이에 칸놀로 하나도 놓치지 않기를 빌어야죠.
+BARISTA: Risposta saggia. Ma in Sicilia il dolce si mangia prima del lavoro.
+> 현명한 대답이네요. 하지만 시칠리아에선 단 걸 일하기 전에 먹어요.
+LUCA: Perché prima?
+> 왜 일하기 전이에요?
+BARISTA: Altrimenti si lavora male. È scientifico!
+> 안 그러면 일이 잘 안 되거든요. 과학적이에요!
+LUCA: Terrò presente. Quanto le devo? E una bottiglietta d'acqua, per favore.
+> 명심할게요. 얼마죠? 그리고 물 한 병 주세요.
+BARISTA: Tre euro e cinquanta. Buon viaggio, signore!
+> 삼 유로 오십이에요. 즐거운 여행 되세요!
+DARIO: Luca, sono io! Lo so che sei al bar e critichi il caffè.
+> 루카, 나야! 네가 바에서 커피를 흉보고 있는 거 알아.
+LUCA: Dario, come fai a saperlo?
+> 다리오, 그걸 어떻게 알아?
+DARIO: L'app di prenotazione del tuo cellulare mi dice dove sei.
+> 네 휴대폰 예약 앱이 네 위치를 알려 줘.
+LUCA: Sono le cinque e quaranta e hai già la voce di uno che ha bevuto tre espressi.
+> 지금 다섯 시 사십 분인데 벌써 에스프레소 세 잔 마신 목소리야.
+DARIO: Ho dormito un'ora! E ho una buona notizia.
+> 한 시간 잤어! 그리고 좋은 소식이 있어.
+LUCA: Dimmela mentre cammino. La fila al gate è già lunga.
+> 걸으면서 말해. 탑승구 줄이 벌써 길어.
+DARIO: Parlami mentre cammini, va bene: ho finito la tua legenda.
+> 걸으면서 얘기하자, 좋아. 네 레젠다를 다 끝냈어.
+LUCA: Tutta? Nome, mestiere, storia?
+> 전부? 이름, 직업, 사연까지?
+DARIO: Tutta. E c'è perfino un biglietto da visita.
+> 전부. 명함까지 있어.
+LUCA: Dove lo trovo?
+> 어디서 찾아?
+DARIO: In tasca del cappotto, dentro una scatola nera.
+> 코트 주머니, 검은 상자 안에 있어.
+LUCA: Ah, eccola. Bella, sembra un biglietto di un notaio.
+> 아, 여기 있네. 공증인 명함 같아 보여.
+DARIO: Meglio: sembra noioso. Al gate ti spiego tutto.
+> 더 좋지, 지루해 보이잖아. 탑승구에서 다 설명할게.
 
 # SCENE 2 — LA LEGENDA
-DARIO: Allora, signor Benvenuti, piacere di conoscerla: da oggi lei si chiama Luca Benvenuti, quarantuno anni, perito liquidatore della «Garanzia Mediterranea», una compagnia assicurativa di Bologna che esiste solo nei nostri server.
-> 그럼 벤베누티 씨, 반갑습니다. 오늘부터 당신은 루카 벤베누티, 마흔한 살, 볼로냐에 있는 «가란치아 메디테라네아» 보험사의 손해사정인입니다. 이 회사는 우리 서버 안에만 존재하죠.
-LUCA: Benvenuti? Hai cambiato solo il cognome e hai tenuto il nome di battesimo? Avevo capito che i nomi falsi dovessero essere completamente diversi, così nessuno mi riconosce.
-> 벤베누티? 성만 바꾸고 이름은 그대로 뒀어? 가짜 이름은 완전히 달라야 아무도 못 알아보는 줄 알았는데.
-DARIO: È proprio il contrario, ed è la regola numero uno: se qualcuno ti chiama per nome alle spalle, il tuo corpo deve rispondere senza esitare. Una persona che si volta in ritardo si tradisce prima ancora di aprire bocca.
-> 정반대야. 그게 첫 번째 규칙이지. 누가 뒤에서 이름을 부르면 몸이 망설임 없이 반응해야 해. 늦게 돌아보는 사람은 입을 열기도 전에 정체를 드러내거든.
-LUCA: Giusto. Questo ricorda un po' le prove di mio padre in teatro: se l'attore sbaglia il nome del personaggio, il suggeritore lo sente prima del pubblico.
-> 맞는 말이야. 아버지 극장 리허설이 떠오르네. 배우가 배역 이름을 틀리면 관객보다 프롬프터가 먼저 알아채잖아.
-DARIO: Ecco, vedi? Il tuo vecchio faceva già spionaggio senza saperlo. Regola numero due: il mestiere deve essere vero almeno per la metà. Tu hai fatto l'investigatore sulle opere d'arte rubate, quindi sai guardare un danno, valutarlo e capire se qualcuno sta bluffando.
-> 봤지? 너희 아버님은 모르고 첩보를 하고 계셨던 거야. 두 번째 규칙은 직업의 절반은 진짜여야 한다는 거야. 너는 도난 미술품을 수사했으니까 피해를 살펴보고 평가하고 누가 허세를 부리는지 가려내는 법을 알잖아.
-LUCA: Quindi il perito liquidatore è una versione noiosa di me stesso: invece di ladri, ho a che fare con tetti crollati, polizze e gente che gonfia i danni per avere un rimborso più alto.
-> 그러니까 손해사정인은 내 지루한 버전이라는 거네. 도둑 대신 무너진 지붕이랑 보험증권, 그리고 보상금을 더 받으려고 피해를 부풀리는 사람들을 상대하는 거고.
-DARIO: Esatto, ed è la migliore copertura per entrare in un archivio, perché nessun impiegato ha paura di un assicuratore: lo considerano un seccatore, mai una minaccia, e le persone non nascondono nulla a un seccatore.
-> 정확해. 그리고 기록보관소에 들어가기에 최고의 위장이야. 보험 직원을 무서워하는 직원은 없거든. 귀찮은 사람이지 위협은 아니라고 여기고, 귀찮은 사람한테는 아무것도 숨기지 않아.
-LUCA: Dimmi la storia, quella che devo raccontare quando mi chiedono perché sono lì. Non voglio inventarla sul momento mentre il funzionario mi guarda con gli occhiali sulla punta del naso.
-> 사연을 말해 줘. 왜 왔느냐고 물으면 해야 할 이야기 말이야. 직원이 코끝에 안경을 걸치고 쳐다보는데 즉석에서 지어내긴 싫어.
-DARIO: Allora ascolta bene. A novembre una mareggiata ha scoperchiato il capannone di una cooperativa che lavora sulla banchina nove. La cooperativa si chiama «Nuova Rada» e ha una polizza con la tua compagnia: sono quattrocentomila euro di danni dichiarati, e tu devi verificare che il tetto non fosse già marcio da prima.
-> 그럼 잘 들어. 십일월에 폭풍 해일로 구 번 부두에서 일하는 협동조합 창고 지붕이 날아갔어. 조합 이름은 «누오바 라다», 네 회사와 보험 계약이 있고, 신고된 피해액은 사십만 유로야. 너는 지붕이 그 전부터 썩어 있던 게 아닌지 확인해야 해.
-LUCA: Per verificarlo devo vedere il progetto originale della banchina, cioè i lavori fatti negli anni novanta. Ottimo pretesto: nessuno può rifiutare a un perito la storia tecnica di una struttura che gli viene contestata.
-> 그걸 확인하려면 부두의 원래 설계, 곧 구십 년대 공사 기록을 봐야 해. 좋은 구실이네. 분쟁이 걸린 구조물의 기술 이력을 감정사에게 안 보여 줄 수는 없으니까.
-DARIO: Appunto. E così il fascicolo del millenovecentonovantotto, quello della gara per la concessione, diventa una richiesta noiosa e legittima. Tu non cerchi nomi, tu cerchi le specifiche del tetto, ricordalo.
-> 바로 그거야. 그러면 천구백구십팔 년 입찰·허가 파일이 지루하고 합법적인 요청이 되는 거지. 너는 이름을 찾는 게 아니라 지붕 사양을 찾는 거야. 기억해.
-LUCA: E perché la banchina nove? So che ieri hai passato la serata a fissare il foglio con i nomi dei santi: è la stessa banchina di cui parlava il tuo calcolo?
-> 그런데 왜 구 번 부두야? 어제 저녁 내내 성인 이름 적힌 종이를 노려보고 있었잖아. 네 계산에 나온 그 부두가 맞아?
-DARIO: Sì, ed è la parte vera del racconto, ricordi la regola? Nel foglio che hai portato da La Valletta uno dei santi corrisponde a quell'ormeggio, e quella cooperativa esiste davvero, quindi se qualcuno controlla non trova niente di strano.
-> 응, 그게 이야기 속의 진짜 부분이야. 규칙 기억하지? 발레타에서 가져온 종이의 성인 하나가 그 계류장에 대응하고, 그 협동조합은 실제로 존재해. 그러니 누가 확인해 봐도 이상한 게 안 나와.
-LUCA: Va bene, ma sento ancora un problema: io sono un perito vero per tre ore e mezza, poi mi si scarica la batteria. Che cosa ho di mio dentro questo personaggio, oltre al nome?
-> 좋아, 근데 아직 걱정이 있어. 나는 세 시간 반쯤은 진짜 감정사로 버틸 텐데 그다음엔 배터리가 나가. 이름 말고 이 인물 안에 내 진짜는 뭐가 들어 있어?
-DARIO: Tre dettagli piccoli e veri: sei romano e lo sei davvero, lavori in una sede di Bologna ma hai l'accento di casa, e odi il caffè freddo. Se ti chiedono qualcosa di personale, rispondi con una di queste tre cose e non dovrai ricordare nessuna bugia.
-> 작지만 진짜인 세 가지야. 너는 로마 사람이고, 볼로냐 지점에서 일하지만 고향 억양이 남아 있고, 식은 커피를 싫어해. 개인적인 걸 물으면 이 셋 중 하나로 대답해. 그러면 거짓말을 하나도 외울 필요가 없어.
-LUCA: Odio il caffè freddo: finalmente un'informazione di cui non devo dubitare. E la quarta regola, quale sarebbe? So che ne hai sempre una in più nella manica, come il mago con il coniglio.
-> 식은 커피가 싫다니, 드디어 의심할 필요 없는 정보가 나왔네. 네 번째 규칙은 뭐야? 너는 마술사 소매 속 토끼처럼 늘 하나 더 숨겨 두잖아.
-DARIO: La quarta è la più importante: parla poco. Chi mente tanto si ingarbuglia, chi parla poco ha l'aria di uno che si annoia, e un perito annoiato è la cosa più credibile al mondo. Immagina un risotto: meno mescoli, più è cremoso.
-> 네 번째가 제일 중요해. 말을 적게 해. 거짓말을 많이 하는 사람은 꼬이고, 말이 적은 사람은 지루해 보이는데, 지루해하는 감정사야말로 세상에서 가장 믿을 만하거든. 리소토랑 똑같아. 덜 저을수록 더 부드러워.
-LUCA: Hai trovato il modo di infilare il risotto anche nella mia legenda: lo sapevo, ci sarebbe stato un piatto di riso in qualche punto, come sempre.
-> 내 레젠다에까지 리소토를 끼워 넣었네. 어딘가에 쌀 요리가 나올 줄 알았어, 늘 그렇듯이.
-DARIO: Che vuoi, sono un professionista della metafora. Un'ultima cosa: nel biglietto da visita c'è un numero di telefono che risponde davvero, e se qualcuno chiama chiede di Benvenuti e io, con voce da segretaria di Bologna, dico che sei in sopralluogo.
-> 어쩌겠어, 난 은유 전문가인데. 마지막으로, 명함에 적힌 번호는 진짜로 전화를 받아. 누가 걸어서 벤베누티를 찾으면 내가 볼로냐 비서 목소리로 현장 조사 나갔다고 할 거야.
-LUCA: Una segretaria di Bologna con la voce di Dario Fiore: spero che il tuo accento emiliano sia migliore di quello che usi quando imiti i nostri colleghi del Nord.
-> 다리오 피오레의 목소리를 한 볼로냐 비서라니. 네 에밀리아 억양이 북부 동료들 흉내 낼 때보다는 낫기를 바랄게.
-DARIO: Offesissimo, ma te lo perdono perché è l'alba. Imbarcati, e durante il volo ripassa tutto: il nome, la compagnia, la cooperativa, la banchina nove. Appena atterri ti chiamo per le domande scomode.
-> 엄청 기분 나쁘지만 새벽이라 봐줄게. 탑승해서 비행 중에 전부 복습해. 이름, 회사, 협동조합, 구 번 부두. 착륙하면 곤란한 질문 연습하러 전화할게.
+DARIO: Piacere di conoscerla, signor Benvenuti. Da oggi lei si chiama Luca Benvenuti.
+> 반갑습니다, 벤베누티 씨. 오늘부터 당신은 루카 벤베누티입니다.
+LUCA: Benvenuti? Hai cambiato solo il cognome?
+> 벤베누티? 성만 바꿨어?
+DARIO: Sì, e il nome di battesimo resta. È la regola numero uno.
+> 응, 이름은 그대로야. 그게 첫 번째 규칙이야.
+LUCA: Credevo che un nome falso dovesse essere completamente diverso.
+> 가짜 이름은 완전히 달라야 하는 줄 알았는데.
+DARIO: Al contrario. Se qualcuno ti chiama alle spalle, devi voltarti subito.
+> 정반대야. 누가 뒤에서 부르면 바로 돌아봐야 해.
+LUCA: E chi si volta in ritardo?
+> 늦게 돌아보면?
+DARIO: Si tradisce prima ancora di aprire bocca.
+> 입을 열기도 전에 정체를 드러내지.
+LUCA: Come le prove di mio padre a teatro. Il suggeritore sente l'errore prima del pubblico.
+> 아버지 극장 리허설 같네. 프롬프터가 관객보다 먼저 실수를 알아채니까.
+DARIO: Vedi? Tuo padre faceva spionaggio senza saperlo. Regola numero due: il mestiere è vero per metà.
+> 봤지? 아버님은 모르고 첩보를 하셨어. 두 번째 규칙은 직업의 절반은 진짜여야 한다는 거야.
+LUCA: Quale metà?
+> 어느 절반?
+DARIO: Hai indagato sulle opere d'arte rubate: sai valutare un danno e capire chi bluffa.
+> 도난 미술품을 수사했잖아. 피해를 평가하고 허세 부리는 사람을 가릴 줄 알지.
+LUCA: Quindi sono un perito liquidatore: una versione noiosa di me.
+> 그러니까 나는 손해사정인, 즉 내 지루한 버전이네.
+DARIO: Esatto. Invece di ladri, tetti crollati e polizze.
+> 맞아. 도둑 대신 무너진 지붕과 보험증권이지.
+LUCA: E gente che gonfia i danni per avere più soldi.
+> 그리고 보상금을 더 받으려고 피해를 부풀리는 사람들.
+DARIO: Perfetto. E nessuno ha paura di un assicuratore.
+> 완벽해. 그리고 보험 직원을 무서워하는 사람은 없어.
+LUCA: Perché?
+> 왜?
+DARIO: Lo considerano un seccatore, mai una minaccia. E con un seccatore non si nasconde nulla.
+> 귀찮은 사람이지 위협은 아니라서. 귀찮은 사람한테는 아무것도 안 숨겨.
+LUCA: Dimmi la storia. Non voglio inventarla davanti a un funzionario con gli occhiali sul naso.
+> 사연을 말해 줘. 코끝에 안경 건 직원 앞에서 지어내긴 싫어.
+DARIO: A novembre una mareggiata ha scoperchiato il capannone di una cooperativa, sulla banchina nove.
+> 십일월에 폭풍 해일이 구 번 부두 협동조합 창고 지붕을 날려 버렸어.
+LUCA: Come si chiama la cooperativa?
+> 협동조합 이름이 뭐야?
+DARIO: «Nuova Rada». Ha una polizza con la tua compagnia: quattrocentomila euro di danni dichiarati.
+> «누오바 라다». 네 회사와 보험 계약이 있고 신고 피해액은 사십만 유로야.
+LUCA: E io devo verificare che il tetto non fosse già marcio.
+> 그리고 나는 지붕이 이미 썩어 있던 게 아닌지 확인해야 하고.
+DARIO: Bravo. Per questo chiedi il progetto originale della banchina.
+> 맞아. 그래서 부두 원래 설계를 요청하는 거야.
+LUCA: I lavori degli anni novanta. Un ottimo pretesto.
+> 구십 년대 공사 기록이네. 좋은 구실이야.
+DARIO: E il fascicolo del millenovecentonovantotto, la gara per la concessione, diventa una richiesta noiosa.
+> 그러면 천구백구십팔 년 허가 입찰 파일이 지루한 요청이 되는 거지.
+LUCA: Quindi non cerco nomi.
+> 그러니까 나는 이름을 찾는 게 아니야.
+DARIO: Cerchi le specifiche del tetto. Ricordalo.
+> 지붕 사양을 찾는 거야. 기억해.
+LUCA: Perché proprio la banchina nove?
+> 그런데 왜 하필 구 번 부두야?
+DARIO: Nel foglio che hai portato da La Valletta, uno dei santi corrisponde a quell'ormeggio.
+> 네가 발레타에서 가져온 종이의 성인 하나가 그 계류장에 대응해.
+LUCA: Quindi la parte vera del racconto è questa.
+> 그러니까 이야기의 진짜 부분이 그거네.
+DARIO: Sì. E la cooperativa esiste davvero: se controllano, non trovano niente di strano.
+> 응. 협동조합도 실제로 있어서 확인해도 이상한 게 안 나와.
+LUCA: Io sono un perito vero per tre ore e mezza, poi la batteria si scarica.
+> 나는 세 시간 반쯤은 진짜 감정사로 버티고 그다음엔 배터리가 나가.
+LUCA: Che cosa ho di mio in questo personaggio?
+> 이 인물 안에 내 진짜는 뭐가 있어?
+DARIO: Tre dettagli veri: sei romano, hai l'accento di casa e odi il caffè freddo.
+> 진짜 세 가지야. 로마 사람이고, 고향 억양이 있고, 식은 커피를 싫어해.
+LUCA: Finalmente un'informazione di cui non devo dubitare.
+> 드디어 의심할 필요 없는 정보가 나왔네.
+DARIO: Se ti chiedono qualcosa di personale, scegli una di queste tre.
+> 개인적인 걸 물으면 이 셋 중에서 골라.
+LUCA: Così non devo ricordare nessuna bugia.
+> 그러면 거짓말을 하나도 외울 필요가 없네.
+DARIO: Esatto. Poi c'è la quarta regola, la più importante: parla poco.
+> 맞아. 그리고 네 번째 규칙이 제일 중요해. 말을 적게 해.
+LUCA: Parla poco. Perché?
+> 말을 적게. 왜?
+DARIO: Chi mente tanto si ingarbuglia. Chi parla poco sembra annoiato.
+> 거짓말을 많이 하면 꼬여. 말이 적으면 지루해 보이고.
+LUCA: E un perito annoiato?
+> 그럼 지루해하는 감정사는?
+DARIO: Un perito annoiato è il più credibile. Come il risotto: meno mescoli, più è cremoso.
+> 지루해하는 감정사가 제일 믿을 만해. 리소토처럼, 덜 저을수록 부드러워.
+LUCA: Sapevo che sarebbe arrivato un piatto di riso.
+> 쌀 요리가 나올 줄 알았어.
+DARIO: Sono un professionista della metafora. Ultima cosa: il numero sul biglietto risponde davvero.
+> 난 은유 전문가야. 마지막으로, 명함 번호는 진짜로 전화를 받아.
+LUCA: E chi risponde?
+> 그럼 누가 받아?
+DARIO: Io, con voce da segretaria di Bologna. Dico che sei in sopralluogo.
+> 나야, 볼로냐 비서 목소리로. 현장 조사 나갔다고 할게.
+LUCA: Spero che il tuo accento emiliano sia migliore di quando imiti i colleghi del Nord.
+> 네 에밀리아 억양이 북부 동료 흉내 낼 때보다 낫기를 바랄게.
+DARIO: Offesissimo, ma ti perdono perché è l'alba. Imbarcati e ripassa tutto durante il volo.
+> 엄청 기분 나쁘지만 새벽이라 봐줄게. 탑승해서 비행 중에 전부 복습해.
+LUCA: Nome, compagnia, cooperativa, banchina nove.
+> 이름, 회사, 협동조합, 구 번 부두.
+DARIO: Appena atterri ti chiamo per le domande scomode.
+> 착륙하면 곤란한 질문 연습하러 전화할게.
 
 # SCENE 3 — LE DOMANDE SCOMODE
-LUCA: Sono atterrato e sono già sul taxi che va verso il porto: l'autista parla così tanto che devo tenere il telefono lontano da un orecchio. Dammi pure la prima domanda difficile, ma falla subito.
-> 착륙해서 항구로 가는 택시 안이야. 기사가 말이 하도 많아서 한쪽 귀에서 전화기를 떼어 놔야 해. 어려운 질문 첫 번째 줘 봐, 빨리.
-DARIO: D'accordo, faccio la parte dell'archivista sospettosa. «Scusi, ma lei chi è, esattamente? Di solito per le pratiche del porto veniamo avvisati dall'ufficio legale, mentre oggi non ci ha scritto nessuno.»
-> 알았어, 의심 많은 기록 담당 역을 할게. «실례지만 정확히 누구시죠? 보통 항만 업무는 법무실에서 미리 연락이 오는데 오늘은 아무도 안 알려 줬네요.»
-LUCA: Sono Luca Benvenuti, della Garanzia Mediterranea. Capisco la sorpresa: la richiesta formale parte stamattina dalla nostra sede, ma io sono qui per un sopralluogo urgente e preferivo non farvi aspettare, dato che il termine per la perizia scade venerdì.
-> 가란치아 메디테라네아의 루카 벤베누티입니다. 놀라신 건 이해합니다. 공식 요청서는 오늘 아침 본사에서 발송되지만 저는 긴급 현장 조사차 와 있습니다. 감정서 제출 기한이 금요일이라 기다리시게 하고 싶지 않았습니다.
-DARIO: Bene, hai dato un motivo, una scadenza e una scusa per l'anticipo, tutto in due frasi. Però hai detto «preferivo non farvi aspettare» con troppa gentilezza: un perito è cortese ma stanco, e non si preoccupa per i sentimenti altrui.
-> 좋아, 이유와 기한과 선행 방문의 변명을 두 문장에 다 넣었네. 그런데 «기다리시게 하고 싶지 않았다»는 말이 너무 친절했어. 감정사는 정중하지만 피곤한 사람이고 남의 기분을 신경 쓰지 않거든.
-LUCA: Ricevuto: meno miele, più stanchezza. Dai, un'altra, e la prossima la voglio davvero cattiva, che in macchina ho ancora il tempo di rispondere con calma.
-> 알겠어, 꿀은 줄이고 피로는 늘리라는 거지. 다음 것 줘 봐. 이번엔 진짜 독하게. 차 안에서는 아직 차분히 대답할 시간이 있으니까.
-DARIO: Eccola, in versione cattiva. «Strano, perché la Garanzia Mediterranea non è tra le compagnie con cui lavoriamo di solito. In quale sede di Bologna ha il suo ufficio, e chi è il suo direttore?»
-> 독한 버전이야. «이상하네요, 가란치아 메디테라네아는 저희가 평소 거래하는 보험사가 아닌데요. 볼로냐 어느 사무소에 계시고, 팀장님은 누구세요?»
-LUCA: Siamo una compagnia piccola, lavoriamo soprattutto con le cooperative del Sud, quindi è normale che non ci conosca. L'ufficio è in via dell'Indipendenza, e il mio responsabile sono io in persona finché non arriva l'estate e vanno tutti in ferie.
-> 작은 회사라서 주로 남부 협동조합들과 일하니 모르시는 게 당연합니다. 사무소는 비아 델린디펜덴차에 있고, 여름이 와서 다들 휴가 갈 때까지는 제가 직접 책임자입니다.
-DARIO: Troppa roba, Luca, hai dato un indirizzo, una battuta e una storia sull'estate. Un perito vero direbbe: «Siamo piccoli, ma esistiamo. Se vuole, chiami il numero sul biglietto.» E poi tace: il silenzio, a volte, convince meglio di un bel discorso.
-> 너무 많아, 루카. 주소에 농담에 여름 이야기까지 줬잖아. 진짜 감정사라면 이렇게 말해. «작은 회사지만 실재합니다. 원하시면 명함 번호로 전화해 보세요.» 그리고 입을 닫지. 침묵이 멋진 연설보다 더 설득력 있을 때가 있어.
-LUCA: Hai ragione, quando sento puzza di sospetto mi viene voglia di spiegare tutto, come un attore che teme di essere dimenticato. Mio padre direbbe che sto dando il copione a chi non l'ha chiesto.
-> 맞아, 의심의 냄새가 나면 나는 전부 설명하고 싶어져. 잊힐까 봐 겁내는 배우처럼. 아버지라면 부탁도 안 한 사람에게 대본을 건네고 있다고 하시겠지.
-DARIO: Tuo padre è un genio e andrebbe assunto al servizio. Terza domanda, la più pericolosa di tutte: «Mi scusi, ma questo fascicolo del novantotto che cerca è riservato, e la polizza della cooperativa è del duemilaventidue. Che cosa c'entra una gara vecchia di ventotto anni?»
-> 너희 아버님은 천재라서 정보국에 채용해야 해. 세 번째, 가장 위험한 질문이야. «이 구십팔 년 파일은 비공개인데요, 협동조합 보험은 이천이십이 년 거잖아요. 이십팔 년 된 입찰이 무슨 상관이죠?»
-LUCA: Perché se il tetto è crollato per un difetto di costruzione, il difetto potrebbe risalire al progetto originale, e in quel caso non paga la mia compagnia ma il concessionario di allora. Conosco la pratica, è un rimborso che salta ogni volta.
-> 지붕이 시공 결함으로 무너졌다면 결함이 원래 설계까지 거슬러 올라갈 수 있고, 그 경우 보험금은 저희 회사가 아니라 당시 허가 사업자가 책임집니다. 이 사안을 압니다. 매번 환급이 뒤집히는 건이죠.
-DARIO: Bellissima, perché sposta la responsabilità sul passato e fa sembrare la tua richiesta un interesse economico. Un archivista si fida più volentieri di chi cerca soldi che di chi cerca nomi.
-> 아주 좋아. 책임을 과거로 넘기고 네 요청을 경제적 이해관계처럼 보이게 해. 기록 담당자는 이름을 찾는 사람보다 돈을 찾는 사람을 더 쉽게 믿어.
-LUCA: Quindi la risposta migliore a una domanda scomoda non è una bugia più grande, ma una ragione noiosa e credibile. Me lo scrivo da qualche parte, magari su un tovagliolo di carta.
-> 그러니까 곤란한 질문에 대한 최고의 답은 더 큰 거짓이 아니라 지루하고 그럴듯한 이유라는 거네. 어딘가 적어 둬야겠다, 종이 냅킨에라도.
-DARIO: E se ti chiedono una cosa a cui non sai rispondere, non inventare: dici «Non lo so, ma posso verificare e farle sapere». Un perito non conosce a memoria ogni articolo, e ammettere un dubbio è molto più umano che recitare una cifra sbagliata.
-> 그리고 모르는 걸 물으면 지어내지 말고 «모르겠습니다만 확인해서 알려 드리겠습니다»라고 해. 감정사가 조항을 다 외우진 않아. 의문을 인정하는 게 틀린 숫자를 읊는 것보다 훨씬 인간적이야.
-LUCA: Va bene, mi fai paura quando sei così serio. Mi sembra quasi di vederti con il grembiule bianco, come un cuoco che insegna a un apprendista a non bruciare la cipolla.
-> 알았어, 네가 이렇게 진지하면 무서워. 흰 앞치마를 두른 요리사가 견습생한테 양파 태우지 말라고 가르치는 모습이 눈에 선하다.
-DARIO: Perfetto, adesso lo sai: una bugia è come una cipolla, se la fai soffriggere troppo si carbonizza. Sei quasi al porto, giusto? Chiudo qui, e se mi serve ti scrivo un messaggio che sembri una pubblicità di materassi.
-> 완벽해, 이제 알겠지? 거짓말은 양파 같아서 너무 오래 볶으면 탄다는 거. 항구에 거의 다 왔지? 여기서 끊을게. 필요하면 매트리스 광고 같은 메시지를 보낼게.
+LUCA: Sono atterrato e sono già in taxi verso il porto. L'autista parla senza sosta.
+> 착륙했고 벌써 항구 가는 택시 안이야. 기사가 쉴 새 없이 떠들어.
+DARIO: Perfetto, allora cominciamo subito con la prima domanda difficile.
+> 좋아, 그럼 바로 첫 번째 어려운 질문부터 하자.
+LUCA: Falla breve, ti prego.
+> 짧게 해 줘.
+DARIO: Faccio l'archivista sospettosa. «Scusi, ma lei chi è, esattamente?»
+> 의심 많은 기록 담당 역을 할게. «실례지만 정확히 누구시죠?»
+DARIO: «Di solito il porto viene avvisato dall'ufficio legale, e oggi non ci ha scritto nessuno.»
+> «보통 항만 쪽엔 법무실에서 미리 알려 주는데, 오늘은 아무도 안 알려 줬어요.»
+LUCA: Sono Luca Benvenuti, della Garanzia Mediterranea. La richiesta formale parte stamattina dalla sede.
+> 가란치아 메디테라네아의 루카 벤베누티입니다. 공식 요청서는 오늘 아침 본사에서 발송됩니다.
+LUCA: Io sono qui per un sopralluogo urgente: la perizia scade venerdì.
+> 저는 긴급 현장 조사차 왔습니다. 감정서 기한이 금요일이에요.
+DARIO: Bene: motivo, scadenza, scusa. Ma sei stato troppo gentile.
+> 좋아, 이유와 기한과 변명이 다 있어. 하지만 너무 친절했어.
+LUCA: Troppo gentile?
+> 너무 친절했다고?
+DARIO: Un perito è cortese ma stanco. Non si preoccupa dei sentimenti altrui.
+> 감정사는 정중하지만 피곤해. 남의 기분은 신경 안 써.
+LUCA: Ricevuto: meno miele, più stanchezza. Dai, un'altra.
+> 알겠어, 꿀은 줄이고 피로는 늘리라는 거지. 다음 질문 줘.
+DARIO: Versione cattiva. «Strano, la Garanzia Mediterranea non è tra le nostre compagnie.»
+> 독한 버전이야. «이상하네요, 가란치아 메디테라네아는 저희 거래 보험사가 아닌데요.»
+DARIO: «In quale sede di Bologna siete, e chi è il suo direttore?»
+> «볼로냐 어느 사무소고, 팀장님은 누구세요?»
+LUCA: Siamo una compagnia piccola, lavoriamo con le cooperative del Sud. L'ufficio è in via dell'Indipendenza.
+> 작은 회사라 남부 협동조합들과 일합니다. 사무소는 비아 델린디펜덴차에 있어요.
+LUCA: Il responsabile sono io, finché in estate non tornano tutti dalle ferie.
+> 책임자는 접니다, 여름에 다들 휴가에서 돌아올 때까지는요.
+DARIO: Troppa roba, Luca! Indirizzo, battuta e storia sull'estate.
+> 너무 많아, 루카! 주소에 농담에 여름 이야기까지.
+LUCA: E cosa direbbe un perito vero?
+> 진짜 감정사라면 뭐라고 할까?
+DARIO: «Siamo piccoli, ma esistiamo. Chiami il numero sul biglietto.» E poi tace.
+> «작지만 실재합니다. 명함 번호로 전화해 보세요.» 그리고 입을 닫지.
+LUCA: Il silenzio convince più di un bel discorso.
+> 침묵이 멋진 연설보다 더 설득력 있네.
+DARIO: A volte sì. Ora la terza domanda, la più pericolosa. «Il fascicolo del novantotto è riservato, e la polizza è del duemilaventidue.»
+> 가끔은 그래. 이제 세 번째, 가장 위험한 질문이야. «구십팔 년 파일은 비공개고, 보험은 이천이십이 년 거잖아요.»
+DARIO: «Che c'entra una gara vecchia di ventotto anni?»
+> «이십팔 년 된 입찰이 무슨 상관이죠?»
+LUCA: Se il tetto è crollato per un difetto, il difetto può risalire al progetto originale.
+> 지붕이 결함으로 무너졌다면 그 결함은 원래 설계까지 거슬러 올라갈 수 있습니다.
+LUCA: In quel caso non paga la mia compagnia, ma il concessionario di allora.
+> 그 경우 저희 회사가 아니라 당시 허가 사업자가 지급합니다.
+DARIO: Bellissima! Sposti la responsabilità sul passato e parli di soldi.
+> 아주 좋아! 책임을 과거로 넘기고 돈 얘기를 하네.
+LUCA: E questo conta?
+> 그게 중요해?
+DARIO: Un archivista si fida più di chi cerca soldi che di chi cerca nomi.
+> 기록 담당자는 이름을 찾는 사람보다 돈을 찾는 사람을 더 믿어.
+LUCA: Quindi contro una domanda scomoda serve una ragione noiosa, non una bugia più grande. Me lo scrivo su un tovagliolo di carta.
+> 그러니 곤란한 질문엔 더 큰 거짓이 아니라 지루한 이유가 필요하다는 거네. 종이 냅킨에 적어 둬야겠다.
+DARIO: E se non sai rispondere, non inventare. Di': «Non lo so, ma posso verificare.»
+> 모르겠으면 지어내지 마. «모르겠습니다만 확인해 보겠습니다»라고 해.
+LUCA: Ammettere un dubbio è più umano che dire una cifra sbagliata.
+> 의문을 인정하는 게 틀린 숫자를 말하는 것보다 인간적이네.
+DARIO: Esatto. Una bugia è come una cipolla: se la soffriggi troppo, si carbonizza.
+> 맞아. 거짓말은 양파 같아서 너무 오래 볶으면 타.
+LUCA: Quando sei così serio mi fai paura. Ti vedo con il grembiule bianco.
+> 네가 그렇게 진지하면 무서워. 흰 앞치마 두른 모습이 보여.
+DARIO: Sei quasi al porto? Chiudo qui. Se serve, ti scrivo un messaggio che sembri una pubblicità di materassi.
+> 항구에 거의 다 왔지? 여기서 끊을게. 필요하면 매트리스 광고 같은 메시지를 보낼게.
+LUCA: Perfetto. Il tassista sta per mettersi a cantare.
+> 좋아. 택시 기사가 노래할 것 같아.
 
 # SCENE 4 — ALL'ARCHIVIO DEL PORTO
-ROSARIA: Buongiorno a lei! Si fermi pure lì, non entri col caffè in mano, che l'ultima volta un signore ci ha rovinato un registro del millenovecentosessanta e l'abbiamo pianto per una settimana.
-> 안녕하세요! 거기 서 계세요, 커피 들고 들어오시면 안 돼요. 지난번에 어떤 분이 천구백육십 년 대장을 망쳐 놔서 일주일 동안 울었거든요.
-LUCA: Non si preoccupi, il mio caffè è già finito da un pezzo e anche malvolentieri. Sono Luca Benvenuti, della Garanzia Mediterranea di Bologna: ecco il mio biglietto da visita e il mio documento.
-> 걱정 마세요, 제 커피는 이미 오래전에 다 마셨고 그것도 마지못해 마셨습니다. 볼로냐 가란치아 메디테라네아의 루카 벤베누티입니다. 명함과 신분증 여기 있습니다.
-ROSARIA: Benvenuti, che bel cognome, sembra un augurio. Io sono Rosaria Parisi, e qui comando io, almeno finché il dottor Calì non torna dal dentista: ma di solito non torna mai prima delle undici.
-> 벤베누티, 이름이 예쁘네요, 덕담 같아요. 저는 로사리아 파리시고요, 칼리 박사님이 치과에서 돌아올 때까지는 여기서 제가 대장이에요. 보통 열한 시 전에는 안 오시지만요.
-LUCA: Per fortuna ho più tempo di quanto temessi. Vengo da Bologna per una pratica che riguarda un capannone sulla banchina nove: in novembre la mareggiata gli ha portato via il tetto, e adesso sono qui a capire se la colpa è del mare o del progetto.
-> 다행히 걱정했던 것보다 시간이 많네요. 구 번 부두 창고 건으로 볼로냐에서 왔습니다. 십일월 해일에 지붕이 날아갔고, 지금 제가 여기서 원인이 바다인지 설계인지 가리려는 겁니다.
-ROSARIA: Ah, la banchina nove, quella dove una volta ci stava il deposito del grano! Lo so perché mio nonno faceva lo scaricatore, e tornava a casa con la polvere bianca nei capelli, come se avesse nevicato dentro la nave.
-> 아, 구 번 부두, 예전에 곡물 창고 있던 곳이죠! 저희 할아버지가 하역 일을 하셔서 알아요. 배 안에 눈이 내린 것처럼 머리에 하얀 가루를 묻히고 오셨어요.
-LUCA: Che bel ricordo. Tra i miei nonni uno era falegname e l'altro non ha mai spiegato bene cosa facesse, ma ogni domenica portava in tavola un pesce enorme. Insomma, vorrei consultare il fascicolo originale della concessione.
-> 좋은 추억이네요. 제 조부 한 분은 목수였고, 다른 한 분은 뭘 하셨는지 끝내 말씀 안 하셨지만 일요일마다 엄청나게 큰 생선을 식탁에 올리셨죠. 그래서 말인데, 허가 원본 파일을 열람하고 싶습니다.
-ROSARIA: Un attimo, che qui senza modulo non si apre nemmeno un cassetto. Compili il modulo di richiesta, il numero uno-quattro, e anche la scheda per il motivo della consultazione: sa, noi dobbiamo sempre dire a qualcuno perché si leggono le carte.
-> 잠깐만요, 여기선 양식 없이는 서랍 하나 못 열어요. 일 사 번 열람 신청서랑 열람 사유서를 작성해 주세요. 우리는 누가 왜 서류를 보는지 항상 누군가에게 보고해야 하거든요.
-LUCA: Certamente. Come motivo scrivo «verifica tecnica per perizia assicurativa», e come oggetto «concessione e progetto della banchina nove, anno millenovecentonovantotto». Va bene così, o devo specificare anche il numero di protocollo?
-> 물론입니다. 사유는 «보험 감정을 위한 기술 검증», 대상은 «구 번 부두 허가 및 설계, 천구백구십팔 년»이라고 쓰겠습니다. 이렇게 하면 됩니까, 접수 번호도 따로 적어야 합니까?
-ROSARIA: Il protocollo glielo trovo io, io i protocolli li ho tutti qui dentro la testa. Mi dia la firma e la data: no, non quella, l'altra, quella sotto, dove c'è la riga tratteggiata.
-> 접수 번호는 제가 찾아 드릴게요, 번호는 전부 여기 머릿속에 있으니까요. 서명이랑 날짜 주세요. 아니, 그거 말고 그 밑에 점선 있는 칸요.
-LUCA: Scusi, sono stanco, ho preso l'aereo alle sei e il cervello è ancora sulla pista. Ecco fatto: firma, data e il mio indirizzo di Bologna, che a quest'ora mi sembra lontanissimo.
-> 죄송합니다, 여섯 시 비행기를 탔더니 머리는 아직 활주로에 있네요. 서명, 날짜, 그리고 볼로냐 주소 적었습니다. 이 시간엔 아득히 먼 곳 같네요.
-ROSARIA: Si vede che è del Nord, voi siete sempre di corsa. Vediamo un po': «Gara di concessione, banchina nove, centonove barra novantotto». Ecco, qui c'è il numero: la pratica la cerco io di persona, ma la prego di aspettare nella sala di lettura, che qui in corridoio c'è corrente.
-> 북쪽 분이시라 늘 서두르시네요. 어디 보자, «허가 입찰, 구 번 부두, 백구 번 사선 구십팔». 여기 번호가 있네요. 파일은 제가 직접 찾겠지만 복도엔 바람이 부니 열람실에서 기다려 주세요.
-LUCA: Con piacere. Posso farle una domanda, per curiosità professionale? Di solito chi viene a consultare i fascicoli così vecchi? Mi chiedo se ci sia molta richiesta, per un archivio così bello.
-> 기꺼이요. 직업적 호기심으로 하나 여쭤도 될까요? 이렇게 오래된 파일은 보통 누가 열람하러 오나요? 이렇게 멋진 기록보관소인데 수요가 많은지 궁금하네요.
-ROSARIA: Pochissimi, e meno male, perché sono quasi tutti avvocati che mi fanno aspettare e poi non pagano nemmeno la fotocopia. L'ultimo studente di storia l'ho visto un anno fa, un ragazzo tanto educato che mi ha portato i cannoli.
-> 아주 드물어요, 다행이죠. 거의 다 변호사들이라 저를 기다리게 해 놓고 복사비도 안 내거든요. 마지막 역사학과 학생은 일 년 전에 봤는데 얼마나 예의 바른지 칸놀리를 사 왔어요.
-LUCA: Prendo nota: i cannoli aprono gli archivi, è un metodo che nessuna compagnia assicurativa mi ha mai insegnato. Magari domani sarò più previdente e porterò qualcosa di dolce.
-> 메모해 두죠. 칸놀리가 기록보관소를 연다는 건 어느 보험사도 가르쳐 주지 않은 방법이네요. 내일은 좀 더 준비성 있게 단것을 가져와야겠습니다.
-ROSARIA: Faccia come crede, io non resisto mai ai dolci, e i miei colleghi sono peggio di me. Ora vado nel magazzino al piano di sotto, ma siccome l'ascensore si ferma ogni tanto, se non mi vede tornare tra dieci minuti, non chiami i pompieri.
-> 편하실 대로요, 저는 단 걸 못 이기고 동료들은 저보다 더해요. 이제 아래층 창고로 갈게요. 엘리베이터가 가끔 서니까, 십 분 안에 제가 안 돌아와도 소방서에 전화하진 마세요.
-LUCA: Prometto che farò finta di nulla e la aspetterò leggendo il regolamento. Vada pure, e grazie ancora per la gentilezza.
-> 약속드리죠, 아무 일 없는 척하며 규정집을 읽고 기다리겠습니다. 다녀오세요, 친절 다시 한번 감사합니다.
+ROSARIA: Buongiorno a lei! Si fermi lì, non entri col caffè in mano.
+> 안녕하세요! 거기 서세요, 커피 들고 들어오시면 안 돼요.
+LUCA: Non si preoccupi, il mio caffè è finito da un pezzo.
+> 걱정 마세요, 제 커피는 진작 다 마셨습니다.
+ROSARIA: L'ultima volta un signore ci ha rovinato un registro del millenovecentosessanta.
+> 지난번에 어떤 분이 천구백육십 년 대장을 망쳐 놨거든요.
+LUCA: Disastro. L'avete pianto?
+> 큰일이었겠네요. 우셨나요?
+ROSARIA: Per una settimana! Lei chi è?
+> 일주일 동안요! 그런데 누구세요?
+LUCA: Luca Benvenuti, della Garanzia Mediterranea di Bologna. Ecco il biglietto e il documento.
+> 볼로냐 가란치아 메디테라네아의 루카 벤베누티입니다. 명함과 신분증 여기 있습니다.
+ROSARIA: Benvenuti, che bel cognome, sembra un augurio!
+> 벤베누티, 예쁜 성이네요, 덕담 같아요!
+ROSARIA: Io sono Rosaria Parisi, e qui comando io, finché il dottor Calì non torna dal dentista.
+> 저는 로사리아 파리시예요. 칼리 박사님이 치과에서 돌아오실 때까지는 제가 대장이죠.
+LUCA: E quando torna?
+> 언제 돌아오세요?
+ROSARIA: Mai prima delle undici.
+> 열한 시 전에는 절대 안 와요.
+LUCA: Meglio, allora ho più tempo del previsto.
+> 잘됐네요, 예상보다 시간이 많군요.
+LUCA: Vengo per un capannone sulla banchina nove. A novembre la mareggiata gli ha portato via il tetto.
+> 구 번 부두 창고 건으로 왔습니다. 십일월 해일에 지붕이 날아갔어요.
+LUCA: Devo capire se la colpa è del mare o del progetto.
+> 원인이 바다인지 설계인지 가려야 합니다.
+ROSARIA: La banchina nove! Dove c'era il deposito del grano! Lo so perché mio nonno faceva lo scaricatore.
+> 구 번 부두요! 곡물 창고가 있던 곳이죠! 저희 할아버지가 하역 일을 하셔서 알아요.
+LUCA: Davvero?
+> 정말요?
+ROSARIA: Tornava con la polvere bianca nei capelli, come se nevicasse dentro la nave.
+> 배 안에 눈이 온 것처럼 머리에 하얀 가루를 묻히고 오셨어요.
+LUCA: Che bel ricordo. Un mio nonno faceva il falegname.
+> 좋은 추억이네요. 제 할아버지 한 분은 목수셨어요.
+LUCA: L'altro non ha mai spiegato cosa facesse, ma ogni domenica portava un pesce enorme.
+> 다른 한 분은 뭘 하시는지 끝내 말씀 안 하셨지만 일요일마다 엄청 큰 생선을 가져오셨죠.
+ROSARIA: Ah, un uomo misterioso! Mi dica, cosa le serve?
+> 아, 신비로운 분이네요! 그래서 뭐가 필요하세요?
+LUCA: Vorrei consultare il fascicolo originale della concessione.
+> 허가 원본 파일을 열람하고 싶습니다.
+ROSARIA: Un attimo. Compili il modulo di richiesta, il numero uno-quattro. E anche la scheda per il motivo della consultazione.
+> 잠깐만요. 열람 신청서 일 사 번을 작성하세요. 그리고 열람 사유서도요.
+LUCA: Certo. Scrivo «verifica tecnica per perizia assicurativa». Come oggetto: «concessione e progetto della banchina nove, anno millenovecentonovantotto».
+> 물론이죠. «보험 감정을 위한 기술 검증»이라고 쓰겠습니다. 대상은 «구 번 부두 허가 및 설계, 천구백구십팔 년»입니다.
+LUCA: Devo scrivere anche il numero di protocollo?
+> 접수 번호도 적어야 하나요?
+ROSARIA: Il protocollo lo trovo io. I protocolli li ho tutti qui dentro la testa.
+> 접수 번호는 제가 찾을게요. 번호는 다 머릿속에 있어요.
+ROSARIA: Mi dia la firma e la data. No, non lì: sotto, dove c'è la riga tratteggiata.
+> 서명이랑 날짜 주세요. 아니, 거기 말고 밑에 점선 칸요.
+LUCA: Scusi, ho preso l'aereo alle sei e il cervello è ancora sulla pista. Ecco: firma, data e indirizzo di Bologna.
+> 죄송합니다, 여섯 시 비행기를 탔더니 머리가 아직 활주로에 있어요. 여기요, 서명, 날짜, 볼로냐 주소입니다.
+ROSARIA: Si vede che è del Nord: sempre di corsa! Vediamo: «Gara di concessione, banchina nove, centonove barra novantotto».
+> 북쪽 분이시라 늘 서두르시네요! 어디 보자, «허가 입찰, 구 번 부두, 백구 번 사선 구십팔».
+ROSARIA: Ecco il numero. Cerco io la pratica: lei aspetti in sala di lettura, in corridoio c'è corrente.
+> 번호가 나왔네요. 파일은 제가 찾을 테니 열람실에서 기다리세요, 복도엔 바람이 불어요.
+LUCA: Con piacere. Posso farle una domanda, per curiosità professionale?
+> 기꺼이요. 직업적 호기심으로 하나 여쭤도 될까요?
+ROSARIA: Dica pure.
+> 말씀하세요.
+LUCA: Chi viene a consultare fascicoli così vecchi?
+> 이렇게 오래된 파일은 누가 열람하러 오나요?
+ROSARIA: Pochissimi, meno male. Sono quasi tutti avvocati. Mi fanno aspettare e poi non pagano nemmeno la fotocopia.
+> 아주 드물어요, 다행이죠. 거의 다 변호사예요. 저를 기다리게 해 놓고 복사비도 안 내요.
+LUCA: E gli altri?
+> 다른 사람들은요?
+ROSARIA: L'ultimo studente di storia, un anno fa, mi ha portato i cannoli.
+> 마지막 역사학과 학생은 일 년 전에 칸놀리를 사 왔어요.
+LUCA: I cannoli aprono gli archivi: nessuna compagnia me l'aveva mai insegnato. Domani sarò più previdente e porterò qualcosa di dolce.
+> 칸놀리가 기록보관소를 연다니, 어느 보험사도 안 가르쳐 줬는데요. 내일은 더 준비성 있게 단것을 가져오겠습니다.
+ROSARIA: Faccia come crede, io non resisto ai dolci. I miei colleghi sono peggio.
+> 편하실 대로요, 저는 단 걸 못 이겨요. 동료들은 더하고요.
+ROSARIA: Ora vado nel magazzino di sotto. L'ascensore si ferma ogni tanto. Se non torno tra dieci minuti, non chiami i pompieri!
+> 이제 아래층 창고로 갈게요. 엘리베이터가 가끔 서요. 십 분 안에 안 돌아와도 소방서엔 전화하지 마세요!
+LUCA: Prometto di fare finta di nulla e di leggere il regolamento.
+> 아무 일 없는 척하고 규정집을 읽겠다고 약속합니다.
 
 # SCENE 5 — ARANCINE E CANNOLI [일상]
-LO BUE: Guarda guarda, ecco il perito del Nord! Ti ho riconosciuto subito dal modo in cui guardi la vetrina dei dolci: sei di quelli che entrano per un caffè e poi escono con tre cannoli. Piacere, Salvatore Lo Bue, ma qui tutti mi chiamano Totò.
-> 이거 봐라, 북쪽 감정사 납시었네! 진열대를 보는 눈빛으로 바로 알아봤어. 커피 한 잔 마시러 들어와서 칸놀리 세 개 들고 나가는 부류지. 반가워, 살바토레 로 부에야. 여기선 다들 토토라고 불러.
-LUCA: Piacere, Luca. Dato che ci rivedremo spesso, passiamo al tu: il Lei mi fa sentire più vecchio di quanto sia, e già il volo di stamattina ha fatto la sua parte.
-> 반가워, 루카야. 자주 볼 테니 말을 놓자. 존댓말을 들으면 실제보다 더 늙은 기분이 들고 오늘 아침 비행으로 이미 충분히 늙었거든.
-LO BUE: Ci mancherebbe, il tu è una cosa che a Palermo si dà prima del caffè. Siediti, e non ordinare niente: pago io. Qui le arancine sono le migliori della città, parola di un maresciallo che ne mangia una a settimana per ragioni di servizio.
-> 물론이지, 팔레르모에선 커피보다 먼저 말을 놓아. 앉아, 아무것도 시키지 마. 내가 낼게. 여긴 시내 최고의 아란치니야, 업무상 이유로 일주일에 하나씩 먹는 마레샬로가 보증하지.
-LUCA: Ragioni di servizio, certo. A Roma si chiamano «arancini» al maschile e a Palermo «arancine» al femminile, e ho sentito che sono capaci di litigare per anni su questo punto.
-> 업무상 이유라, 그렇겠지. 로마에선 남성형 «arancini», 팔레르모에선 여성형 «arancine»이라 하고 이 문제로 몇 년씩 다툰다던데.
-LO BUE: Non litigare, discutere, è diverso: noi la chiamiamo arancina perché è tonda come un'arancia, e un'arancia, ricordalo, è femmina. Chi dice «arancino» dalle nostre parti rischia di non essere servito, e lo dico sorridendo, ma anche con un certo rispetto.
-> 다투는 게 아니라 토론하는 거고 그건 달라. 오렌지처럼 둥그니까 아란치나라고 부르는데 오렌지는 여성이야. 우리 동네에서 «arancino»라고 하면 서비스를 못 받을 수도 있어, 웃으며 말하지만 어느 정도 진심이야.
-LUCA: Prendo nota con terrore. Questa è alla carne, immagino, con il ragù e i piselli, e questa invece al burro, con il prosciutto e la mozzarella: hai fatto bene a ordinarne due, perché non ci sarebbe stata una vera scelta.
-> 공포에 질려 메모해 둘게. 이건 라구랑 완두콩 들어간 고기 맛이고, 이건 햄이랑 모차렐라 들어간 버터 맛이겠지. 두 개 시키길 잘했네, 진짜 선택은 없었을 테니까.
-LO BUE: Brav'uomo, hai l'occhio del vero intenditore. Assaggia piano, perché il riso deve restare un po' croccante fuori e morbido dentro, come un buon maresciallo: severo di facciata, tenero in fondo.
-> 장하다, 진짜 미식가의 눈이야. 천천히 맛봐, 쌀이 겉은 약간 바삭하고 속은 부드러워야 하거든. 좋은 마레샬로처럼, 겉은 엄하고 속은 따뜻하게.
-LUCA: È buonissima, croccante e calda al punto giusto. Se Dario fosse qui avrebbe già composto un'ode al ragù, mentre io mi limito a dire che questa arancina vale il viaggio.
-> 정말 맛있네, 바삭하고 딱 알맞게 따뜻해. 다리오가 여기 있었다면 라구에 바치는 송가를 벌써 지었겠지만 나는 이 아란치나가 이번 출장값을 한다는 말로 그칠게.
-LO BUE: Dario è il vostro analista, giusto? Il capo mi ha detto che è un ragazzo brillante e chiacchierone. Prima di parlare di lavoro, finisci il cannolo: non si fanno discorsi seri a bocca vuota, nemmeno in una caserma.
-> 다리오가 너희 분석관이지? 상관이 그러는데 똑똑하고 수다스러운 친구라더군. 일 얘기 전에 칸놀로부터 끝내. 속이 비어서는 진지한 이야기를 하지 않아, 병영에서도 마찬가지야.
-LUCA: Agli ordini. Ricotta fresca, cialda sottile, e le gocce di cioccolato che non fanno rumore quando si rompe: questo è un cannolo fatto da una persona che ha rispetto per la ricotta.
-> 알겠습니다. 신선한 리코타, 얇은 껍질, 부서질 때 소리 나지 않는 초콜릿 조각. 리코타를 존중하는 사람이 만든 칸놀로야.
-LO BUE: Il pasticciere è mio cognato, quindi la tua osservazione ha il valore di un riconoscimento ufficiale. Allora, parliamo piano: lì in fondo c'è un signore che legge il giornale, ma non gira mai pagina, e questo mi fa pensare a un lavoro da fare.
-> 제과사는 내 매제라서 네 말은 공식 표창만큼 값져. 자, 작게 얘기하자. 저기 안쪽에 신문 읽는 신사가 있는데 페이지를 한 번도 안 넘겨. 그건 일거리 냄새가 나.
-LUCA: Quello è un pensionato che dorme con gli occhi aperti: l'ho notato appena entrato, ha anche la tazzina vuota da mezz'ora. Ma apprezzo che tu abbia il mio stesso sospetto.
-> 저분은 눈 뜨고 조는 연금 생활자야. 들어올 때 이미 봤어, 빈 잔을 삼십 분째 쥐고 있더라. 그래도 너도 같은 의심을 하는 게 반갑네.
-LO BUE: Vedi che c'intendiamo. Allora ti dico in due minuti quello che so: il capo mi ha spiegato che cerchi una gara del novantotto. Io lavoro sui porti da vent'anni, e ti assicuro che un incartamento di quel periodo non è mai solo carta.
-> 우리 잘 통하네. 그럼 두 분 안에 내가 아는 걸 말해 줄게. 상관이 네가 구십팔 년 입찰을 찾는다고 하더라. 나는 이십 년째 항구를 다뤘는데, 그 시기 서류 묶음이 종이일 뿐이었던 적은 한 번도 없어.
-LUCA: Spiegati meglio, perché non sono del posto e non voglio capire male: cosa hanno di particolare i fascicoli di quegli anni, a parte la polvere e il rischio di starnutire?
-> 더 설명해 줘, 나는 이곳 사람이 아니라 잘못 이해하고 싶지 않아. 먼지와 재채기 위험 말고 그 시절 파일들엔 뭐가 특별해?
-LO BUE: Che a quei tempi le gare le vincevano sempre gli stessi, e i verbali sparivano o si ripresentavano riscritti. Io ho visto con i miei occhi tre fascicoli che avevano le date giuste, ma la carta era di una marca che ancora non esisteva.
-> 그 시절엔 입찰을 늘 같은 자들이 땄고 회의록은 사라지거나 다시 쓰여서 나타났다는 거야. 날짜는 맞는데 종이는 아직 존재하지 않던 상표인 파일을 세 개나 내 눈으로 봤어.
-LUCA: Quindi se oggi mi dicono che il fascicolo è «in consultazione», o «in restauro», dovrei sentire puzza di bruciato. Grazie del consiglio: finisco questo cannolo e torno su, prima che la signora Parisi si preoccupi.
-> 그러니 오늘 그 파일이 «열람 중»이나 «복원 중»이라고 하면 뭔가 타는 냄새를 맡아야 한다는 거네. 조언 고마워. 이 칸놀로 끝내고 올라갈게, 파리시 부인이 걱정하기 전에.
-LO BUE: Bravo, e tieni a mente una cosa: non farti vedere con me davanti a lei, perché ci conosciamo da una vita, e la signora Rosaria ha una memoria da elefante e una lingua da tromba.
-> 좋아, 그리고 하나만 명심해. 그분 앞에선 나랑 같이 있는 걸 보이지 마. 우린 평생 아는 사이고 로사리아 부인은 코끼리 기억력에 나팔 같은 입을 가졌거든.
-LUCA: Messaggio recepito: tra un'ora, per il pranzo, dove ci vediamo? E dimmi che sarà un posto dove si mangia la pasta con le sarde, perché dopo questa mattina me la sono guadagnata.
-> 알아들었어. 한 시간 뒤 점심은 어디서 볼까? 파스타 콘 레 사르데 먹는 곳이라고 해 줘, 오늘 아침 일하고 나니 그럴 자격이 생겼으니까.
-LO BUE: Da Nino al Molo, sul retro della dogana vecchia. Non ha nemmeno l'insegna, ma se sbagli strada ti basta seguire l'odore del finocchietto selvatico. Ora vai, che il pagamento lo faccio io e il cognato mi fa lo sconto.
-> 세관 옛 건물 뒤 «다 니노 알 몰로»야. 간판도 없지만 길을 잃으면 야생 회향 냄새를 따라가. 이제 가, 계산은 내가 하고 매제는 나한테 할인해 줄 테니까.
+LO BUE: Guarda guarda, ecco il perito del Nord! Ti ho riconosciuto subito.
+> 이거 봐라, 북쪽 감정사 납시었네! 바로 알아봤어.
+LUCA: E da cosa?
+> 뭘 보고?
+LO BUE: Da come guardi la vetrina dei dolci. Entri per un caffè ed esci con tre cannoli.
+> 진열대 보는 눈빛으로. 커피 마시러 들어와서 칸놀리 세 개 들고 나갈 사람이야.
+LO BUE: Salvatore Lo Bue, ma qui tutti mi chiamano Totò.
+> 살바토레 로 부에야, 여기선 다들 토토라고 불러.
+LUCA: Piacere, Luca. Passiamo al tu? Il Lei mi fa sentire più vecchio.
+> 반가워, 루카야. 말 놓을까? 존댓말은 날 더 늙게 느끼게 해.
+LO BUE: Ci mancherebbe! A Palermo il tu si dà prima del caffè. Siediti e non ordinare niente: pago io.
+> 물론이지! 팔레르모에선 커피보다 먼저 말을 놓아. 앉아, 아무것도 시키지 마. 내가 낼게.
+LUCA: Grazie. Cosa mi consigli?
+> 고마워. 뭘 추천해?
+LO BUE: Qui le arancine sono le migliori della città, parola di maresciallo.
+> 여기 아란치니가 시내 최고야, 마레샬로가 보증해.
+LUCA: Quante ne mangi?
+> 몇 개나 먹어?
+LO BUE: Una a settimana, per ragioni di servizio.
+> 업무상 이유로 일주일에 하나.
+LUCA: Ragioni di servizio, certo. A Roma sono «arancini», al maschile. Ho sentito che litigate per anni su questo.
+> 업무상 이유라, 그렇겠지. 로마에선 남성형 «arancini»야. 이 문제로 몇 년씩 다툰다고 들었어.
+LO BUE: Non litighiamo, discutiamo. È diverso! Si dice arancina perché è tonda come un'arancia, e un'arancia è femmina.
+> 다투는 게 아니라 토론하는 거야. 달라! 오렌지처럼 둥그니까 아란치나고, 오렌지는 여성이거든.
+LUCA: E se dico «arancino»?
+> «arancino»라고 하면?
+LO BUE: Rischi di non essere servito. Lo dico sorridendo, ma con un certo rispetto.
+> 서비스를 못 받을 수도 있어. 웃으며 말하지만 어느 정도 진심이야.
+LUCA: Prendo nota con terrore. Questa è alla carne, con ragù e piselli?
+> 공포에 질려 메모할게. 이건 라구랑 완두콩 들어간 고기 맛이지?
+LO BUE: Bravo. E l'altra è al burro, con prosciutto e mozzarella. Assaggia piano: il riso deve essere croccante fuori e morbido dentro.
+> 맞아. 다른 건 햄이랑 모차렐라 들어간 버터 맛이야. 천천히 맛봐. 쌀이 겉은 바삭하고 속은 부드러워야 해.
+LO BUE: Come un buon maresciallo: severo di facciata, tenero in fondo.
+> 좋은 마레샬로처럼, 겉은 엄하고 속은 따뜻하게.
+LUCA: È buonissima, calda al punto giusto. Vale il viaggio. Dario avrebbe già composto un'ode al ragù.
+> 정말 맛있어, 딱 알맞게 따뜻해. 출장값을 해. 다리오라면 벌써 라구에 바치는 송가를 지었을 거야.
+LO BUE: Il vostro analista, giusto? Il capo dice che è brillante e chiacchierone. Prima di parlare di lavoro, finisci il cannolo.
+> 너희 분석관 말이지? 상관이 똑똑하고 수다스럽다더군. 일 얘기 전에 칸놀로부터 끝내.
+LO BUE: Non si fanno discorsi seri a bocca vuota, nemmeno in caserma.
+> 속이 비어서는 진지한 얘기를 안 해, 병영에서도.
+LUCA: Agli ordini. Ricotta fresca, cialda sottile, cioccolato che non fa rumore. Lo ha fatto uno che rispetta la ricotta.
+> 알겠습니다. 신선한 리코타, 얇은 껍질, 소리 안 나는 초콜릿. 리코타를 존중하는 사람이 만들었네.
+LO BUE: Il pasticciere è mio cognato: la tua è una medaglia ufficiale.
+> 제과사가 내 매제라서 네 말은 공식 표창이야.
+LO BUE: Ora parliamo piano. Là in fondo c'è un signore che non gira mai pagina del giornale.
+> 이제 작게 얘기하자. 저기 안쪽 신사는 신문을 한 번도 안 넘겨.
+LUCA: Un pensionato che dorme con gli occhi aperti. Ha la tazzina vuota da mezz'ora.
+> 눈 뜨고 조는 연금 생활자야. 빈 잔을 삼십 분째 쥐고 있어.
+LO BUE: Vedi? Ci intendiamo. Allora ti dico quello che so. Il capo dice che cerchi una gara del novantotto.
+> 봐, 우리 잘 통해. 그럼 내가 아는 걸 말해 줄게. 상관이 그러는데 구십팔 년 입찰을 찾는다며.
+LO BUE: Lavoro sui porti da vent'anni: un incartamento di quel periodo non è mai solo carta.
+> 나는 이십 년째 항구를 다뤘는데, 그 시기 서류 묶음은 종이일 뿐인 적이 없어.
+LUCA: Spiegati meglio. Cosa hanno di particolare, a parte la polvere?
+> 더 설명해 줘. 먼지 말고 뭐가 특별해?
+LO BUE: A quei tempi le gare le vincevano sempre gli stessi. I verbali sparivano, o tornavano riscritti.
+> 그 시절엔 입찰을 늘 같은 자들이 땄어. 회의록은 사라지거나 다시 쓰여서 나타났고.
+LUCA: Hai le prove?
+> 증거 있어?
+LO BUE: Ho visto tre fascicoli con le date giuste e la carta di una marca che non esisteva ancora.
+> 날짜는 맞는데 종이는 아직 존재하지 않던 상표인 파일을 세 개 봤어.
+LUCA: Quindi se oggi mi dicono «in consultazione» o «in restauro», devo sentire puzza di bruciato.
+> 그러니 오늘 «열람 중»이나 «복원 중»이라고 하면 타는 냄새를 맡아야겠네.
+LO BUE: Esatto. E non farti vedere con me davanti a lei.
+> 정확해. 그리고 그분 앞에서는 나랑 같이 있는 걸 보이지 마.
+LUCA: Perché?
+> 왜?
+LO BUE: Ci conosciamo da una vita. Rosaria sa tutto: avere una memoria da elefante e una lingua da tromba è una combinazione pericolosa.
+> 평생 아는 사이야. 로사리아 부인은 다 알아. 코끼리 같은 기억력에 나팔 같은 입이라니, 위험한 조합이지.
+LUCA: Messaggio recepito. Dove pranziamo? Dimmi che c'è la pasta con le sarde: me la sono guadagnata.
+> 알아들었어. 점심은 어디서 먹지? 파스타 콘 레 사르데가 있다고 해 줘. 그럴 자격이 있으니까.
+LO BUE: Da Nino al Molo, sul retro della dogana vecchia. Non ha nemmeno l'insegna.
+> 세관 옛 건물 뒤 «다 니노 알 몰로». 간판도 없어.
+LUCA: E se sbaglio strada?
+> 길을 잃으면?
+LO BUE: Segui l'odore del finocchietto selvatico. Ora vai: al conto penso io.
+> 야생 회향 냄새를 따라가. 이제 가, 계산은 내가 할게.
+LUCA: Grazie del cannolo, Totò.
+> 칸놀로 고마워, 토토.
 
 # SCENE 6 — IL REGISTRO DEI PRESTITI
-ROSARIA: Signor Benvenuti, mi dispiace farla aspettare, ma ho una cosa strana da dirle: il fascicolo centonove barra novantotto, in magazzino, non c'è. Lo scaffale è quello giusto, la scatola pure, però dentro ci sono solo gli allegati tecnici e una camicia vuota.
-> 벤베누티 씨, 기다리시게 해서 죄송한데 이상한 일이 있어요. 백구 번 사선 구십팔 파일이 창고에 없어요. 선반도 맞고 상자도 맞는데 안에는 기술 첨부물이랑 빈 서류철만 있어요.
-LUCA: Una camicia vuota? Cioè la cartellina c'è, ma i documenti principali, il bando e l'aggiudicazione, sono spariti. Per una perizia sarebbe un bel problema, perché senza quei documenti non posso stabilire chi fosse responsabile del progetto.
-> 빈 서류철이라고요? 폴더는 있는데 핵심 문서인 공고문과 낙찰 서류가 없다는 거죠. 감정에는 큰 문제입니다. 그 서류 없이는 설계 책임자가 누구인지 확정할 수 없으니까요.
-ROSARIA: Esatto. Mi sono ricordata che certe pratiche, quando escono, vengono segnate sul registro dei prestiti, e quel registro, siccome nessuno lo usa da vent'anni, l'ho dovuto cercare dietro l'armadio come un'archeologa.
-> 맞아요. 어떤 파일은 반출될 때 대출 장부에 기록한다는 게 기억났는데, 이십 년 동안 아무도 안 써서 고고학자처럼 장롱 뒤를 뒤져 찾았어요.
-LUCA: Complimenti per l'intuito. Posso vedere il registro? Non per curiosità, ma perché, se il fascicolo risulta in prestito a un ufficio, mi basta una lettera di richiesta e la mia compagnia può scrivere a chi l'ha preso.
-> 직감이 대단하시네요. 장부를 볼 수 있을까요? 호기심이 아니라, 파일이 어느 부서에 대출된 걸로 나오면 요청서만 있으면 저희 회사가 가져간 쪽에 편지를 쓸 수 있어서요.
-ROSARIA: Guardi pure, ma con i guanti: ecco, pagina quarantasette. Vede? «Fascicolo centonove barra novantotto, gara banchina nove, uscito il quattordici settembre duemilaquattro per consultazione riservata. Restituzione: nessuna.» Non l'hanno mai riportato.
-> 보세요, 다만 장갑을 끼고요. 사십칠 쪽이에요. 보이시죠? «파일 백구 번 사선 구십팔, 구 번 부두 입찰, 이천사 년 구월 십사일 비공개 열람 목적으로 반출. 반납: 없음.» 한 번도 돌아오지 않았어요.
-LUCA: Ventidue anni fuori sede senza una restituzione: se fosse un libro in biblioteca, avrebbe una multa da far invidia a un fisco. Dove sta il nome di chi l'ha ritirato? Vedo solo un timbro e una sigla.
-> 이십이 년 동안 반납이 없었으면 도서관 책이라면 세무서도 부러워할 연체료겠네요. 가져간 사람 이름은 어디 있죠? 도장과 약자만 보이는데요.
-ROSARIA: Infatti, lì c'è scritto solo «per ritiro: G.», con una firma che sembra uno scarabocchio. Una volta, quando ero giovane, il registro lo compilava il vecchio capo, che aveva una calligrafia da medico, e la prassi diceva che i ritiri riservati si firmavano così.
-> 맞아요, 거기엔 «수령자: G.»라고만 있고 서명은 낙서 같아요. 제가 젊었을 땐 옛 부장님이 장부를 썼는데 필체가 의사 같았고, 관례상 비공개 반출은 그렇게 서명했어요.
-LUCA: Una sola lettera e uno scarabocchio: un uomo che non vuole farsi trovare, o un uomo che sa che il registro non lo leggerà più nessuno. In ogni caso il fascicolo, almeno sulla carta, esiste soltanto in questa riga.
-> 글자 하나와 낙서라니, 찾아지길 원치 않는 사람이거나 이 장부를 아무도 다시 읽지 않으리라 아는 사람이네요. 어쨌든 파일은 적어도 서류상으론 이 한 줄에만 존재합니다.
-ROSARIA: Non mi faccia dire cose che non devo, io sono solo un'impiegata. Però io la penso così: se qualcuno prende un fascicolo e lascia la camicia vuota, non è per distrazione, perché a quei tempi si usava un timbro rosso che qui non vedo.
-> 제가 해선 안 될 말을 하게 하지 마세요, 저는 일개 직원이에요. 그래도 제 생각은 이래요. 누가 파일을 가져가고 빈 서류철만 남겼다면 부주의가 아니에요. 그 시절엔 빨간 도장을 찍었는데 여기엔 그게 없으니까요.
-LUCA: Capisco la prudenza, e non intendo metterla in difficoltà. Mi basterebbe una copia di questa pagina del registro da allegare alla mia relazione, con la sua firma o quella del dottor Calì, come prova che il fascicolo non è qui.
-> 신중함은 이해하고 곤란하게 하고 싶진 않습니다. 이 장부 쪽의 사본만 제 보고서에 첨부하게 주시면 됩니다. 파일이 여기 없다는 증거로 부인이나 칼리 박사님의 서명을 받아서요.
-ROSARIA: Una fotocopia la faccio volentieri, due euro, e la ricevuta gliela scrivo io. Però la firma del dottore ve la devo promettere per domani, perché oggi, tra il dentista e il traffico, non ritorna di sicuro.
-> 복사는 기꺼이 해 드릴게요, 이 유로고 영수증은 제가 써 드려요. 하지만 박사님 서명은 내일로 약속드려야 해요. 오늘은 치과에 교통체증까지 있어서 분명 안 돌아오세요.
-LUCA: Va benissimo, la ricevuta mi serve per il rimborso spese, visto che nella mia compagnia nemmeno un caffè viene pagato senza scontrino. Posso fotografare anche la pagina con il telefono, per sicurezza? Per i verbali serve la data certa.
-> 아주 좋습니다. 영수증은 경비 환급에 필요해요, 우리 회사는 영수증 없으면 커피 한 잔도 안 내 주거든요. 안전을 위해 휴대폰으로 쪽을 찍어도 될까요? 보고서엔 확실한 날짜가 필요하니까요.
-ROSARIA: Faccia, faccia, tanto è una pagina che non interessa a nessuno. Anzi, dopo di lei mi sa che nessuno la guarderà per altri vent'anni: la copia gliela do tra cinque minuti, e intanto le chiedo una gentilezza, signor perito.
-> 찍으세요, 찍으세요, 어차피 아무도 관심 없는 쪽이에요. 오히려 선생님 다음엔 이십 년은 아무도 안 볼 걸요. 사본은 오 분 뒤에 드릴 테니 그동안 감정사님께 부탁이 하나 있어요.
-LUCA: Dica pure, per una come lei che mi ha trovato un registro dietro un armadio, farei quasi qualunque cosa che non violi il regolamento assicurativo.
-> 말씀하세요. 장롱 뒤에서 장부를 찾아 주신 분이라면 보험 규정을 어기지 않는 한 거의 뭐든 하겠습니다.
-ROSARIA: Domani, se torna, mi porti due cannoli dalla pasticceria di via Crispi: non quella grande, quella piccola, dove il pasticciere ha i baffi. Ho letto che a Bologna si mangia bene, ma con i dolci ci vuole un po' di Sicilia.
-> 내일 다시 오시면 크리스피 거리 제과점에서 칸놀리 두 개만 사다 주세요. 큰 데 말고 작은 데, 제과사가 콧수염 난 곳이요. 볼로냐 음식이 맛있다고 읽었지만 단것엔 시칠리아가 좀 필요하죠.
-LUCA: Affare fatto, signora Parisi. Due cannoli con i baffi, e se per caso il dottor Calì mi trova simpatico, magari ne porto tre.
-> 거래 성립이에요, 파리시 부인. 콧수염 난 곳 칸놀리 두 개요, 혹시 칼리 박사님이 저를 좋아하시면 세 개 가져올게요.
+ROSARIA: Signor Benvenuti, mi dispiace farla aspettare. Ho una cosa strana da dirle.
+> 벤베누티 씨, 기다리시게 해서 죄송해요. 이상한 일이 있어요.
+LUCA: Mi dica pure.
+> 말씀하세요.
+ROSARIA: Il fascicolo centonove barra novantotto, in magazzino, non c'è.
+> 백구 번 사선 구십팔 파일이 창고에 없어요.
+LUCA: Non c'è? Lo scaffale è quello giusto?
+> 없다고요? 선반은 맞나요?
+ROSARIA: Lo scaffale e la scatola sono giusti. Dentro ci sono solo gli allegati tecnici e una camicia vuota.
+> 선반도 상자도 맞아요. 안에는 기술 첨부물이랑 빈 서류철만 있어요.
+LUCA: Una camicia vuota? Cioè la cartellina c'è, ma i documenti no?
+> 빈 서류철이요? 폴더는 있는데 문서는 없다는 거죠?
+ROSARIA: Esatto. Mancano il bando e l'aggiudicazione.
+> 맞아요. 공고문이랑 낙찰 서류가 없어요.
+LUCA: Per una perizia è un bel problema. Senza quelli non stabilisco chi era responsabile del progetto.
+> 감정에는 큰 문제입니다. 그게 없으면 설계 책임자를 확정할 수 없어요.
+ROSARIA: Allora mi sono ricordata del registro dei prestiti.
+> 그래서 대출 장부가 생각났어요.
+LUCA: C'è ancora un registro dei prestiti?
+> 아직도 대출 장부가 있어요?
+ROSARIA: Nessuno lo usa da vent'anni. L'ho cercato dietro l'armadio, come un'archeologa.
+> 이십 년 동안 아무도 안 썼죠. 고고학자처럼 장롱 뒤를 뒤졌어요.
+LUCA: Complimenti per l'intuito. Posso vederlo?
+> 직감이 대단하시네요. 볼 수 있을까요?
+LUCA: Se il fascicolo risulta in prestito a un ufficio, la mia compagnia può scrivere a chi l'ha preso.
+> 파일이 어느 부서에 대출됐다면 저희 회사가 가져간 쪽에 편지를 쓸 수 있어서요.
+ROSARIA: Guardi pure, ma con i guanti. Ecco, pagina quarantasette.
+> 보세요, 다만 장갑 끼고요. 자, 사십칠 쪽이에요.
+LUCA: Cosa dice?
+> 뭐라고 쓰여 있죠?
+ROSARIA: «Fascicolo centonove barra novantotto, gara banchina nove.»
+> «파일 백구 번 사선 구십팔, 구 번 부두 입찰.»
+ROSARIA: «Uscito il quattordici settembre duemilaquattro per consultazione riservata.»
+> «이천사 년 구월 십사일 비공개 열람 목적으로 반출.»
+LUCA: E la restituzione?
+> 반납은요?
+ROSARIA: «Restituzione: nessuna.» Non l'hanno mai riportato.
+> «반납: 없음.» 한 번도 안 돌아왔어요.
+LUCA: Ventidue anni fuori sede. In biblioteca sarebbe una multa da far invidia al fisco. E il nome di chi l'ha ritirato?
+> 이십이 년이나 반출이라니, 도서관이면 세무서도 부러워할 연체료겠네요. 가져간 사람 이름은요?
+LUCA: Vedo solo un timbro e una sigla.
+> 도장과 약자만 보여요.
+ROSARIA: Infatti c'è scritto soltanto «per ritiro: G.». E la firma sembra uno scarabocchio.
+> 맞아요, «수령자: G.»라고만 있어요. 서명은 낙서 같고요.
+LUCA: Chi compilava il registro?
+> 장부는 누가 썼죠?
+ROSARIA: Il vecchio capo, con una calligrafia da medico. La prassi diceva che i ritiri riservati si firmavano così.
+> 옛 부장님이요, 필체가 의사 같았죠. 관례상 비공개 반출은 그렇게 서명했어요.
+LUCA: Una sola lettera e uno scarabocchio. Un uomo che non vuole farsi trovare.
+> 글자 하나와 낙서라니. 찾아지길 원치 않는 사람이네요.
+LUCA: Oppure uno che sa che nessuno rileggerà più questo registro.
+> 아니면 이 장부를 아무도 다시 읽지 않으리라 아는 사람이거나요.
+ROSARIA: Non mi faccia dire cose che non devo. Io sono solo un'impiegata.
+> 제가 해선 안 될 말을 하게 하지 마세요. 저는 일개 직원이에요.
+LUCA: Ma lei che ne pensa?
+> 그래도 어떻게 생각하세요?
+ROSARIA: Se uno prende un fascicolo e lascia la camicia vuota, non è distrazione.
+> 파일을 가져가고 빈 서류철만 남겼다면 부주의가 아니에요.
+ROSARIA: A quei tempi si usava un timbro rosso, e qui non lo vedo.
+> 그 시절엔 빨간 도장을 찍었는데 여기엔 안 보여요.
+LUCA: Capisco la prudenza, non voglio metterla in difficoltà. Mi basterebbe una copia di questa pagina per la relazione.
+> 신중하신 건 이해합니다, 곤란하게 하고 싶진 않아요. 이 쪽 사본만 있으면 보고서에 충분합니다.
+LUCA: Con la sua firma o quella del dottor Calì, come prova che il fascicolo non è qui.
+> 파일이 여기 없다는 증거로 부인이나 칼리 박사님의 서명을 받아서요.
+ROSARIA: La fotocopia la faccio volentieri: due euro, e la ricevuta la scrivo io.
+> 복사는 기꺼이 해 드릴게요. 이 유로고 영수증은 제가 써 드려요.
+ROSARIA: La firma del dottore, però, solo domani. Oggi non ritorna di sicuro.
+> 박사님 서명은 내일이에요. 오늘은 분명 안 돌아오세요.
+LUCA: Va benissimo. La ricevuta mi serve per il rimborso spese. Nella mia compagnia nemmeno un caffè si paga senza scontrino.
+> 좋습니다. 영수증은 경비 환급에 필요해요. 우리 회사는 영수증 없으면 커피 한 잔도 안 내 주거든요.
+LUCA: Posso anche fotografare la pagina, per la data certa?
+> 확실한 날짜를 위해 쪽을 사진으로 찍어도 될까요?
+ROSARIA: Faccia, faccia. È una pagina che non interessa a nessuno. Dopo di lei, nessuno la guarderà per altri vent'anni.
+> 찍으세요, 어차피 아무도 관심 없는 쪽이에요. 선생님 다음엔 이십 년은 아무도 안 볼 거예요.
+ROSARIA: Intanto le chiedo una gentilezza, signor perito.
+> 그런데 감정사님께 부탁이 하나 있어요.
+LUCA: Dica pure. Farei quasi tutto, tranne violare il regolamento assicurativo.
+> 말씀하세요. 보험 규정만 안 어기면 거의 뭐든 하겠습니다.
+ROSARIA: Domani mi porti due cannoli dalla pasticceria di via Crispi.
+> 내일 크리스피 거리 제과점에서 칸놀리 두 개 사다 주세요.
+LUCA: Quella grande?
+> 큰 곳이요?
+ROSARIA: No, la piccola, dove il pasticciere ha i baffi.
+> 아뇨, 작은 곳, 제과사가 콧수염 난 데요.
+ROSARIA: A Bologna si mangia bene, ma con i dolci ci vuole un po' di Sicilia.
+> 볼로냐 음식이 맛있다지만 단것엔 시칠리아가 좀 필요하죠.
+LUCA: Affare fatto, signora Parisi. Due cannoli con i baffi. E se il dottor Calì mi trova simpatico, ne porto tre.
+> 거래 성립이에요, 파리시 부인. 콧수염 칸놀리 두 개요. 칼리 박사님이 저를 좋아하시면 세 개 가져올게요.
 
 # SCENE 7 — IN CORTILE
-DARIO: Eccomi, dimmi, dimmi: ho visto dal tracciato che sei uscito dall'edificio e ti sei seduto su una panchina vicino a un cannone arrugginito, quindi o stai meditando o hai fame.
-> 나야, 말해 봐, 말해 봐. 위치 기록으로 보니 건물에서 나와 녹슨 대포 옆 벤치에 앉았던데, 명상 중이거나 배고프거나 둘 중 하나겠네.
-LUCA: Tutte e due, ma soprattutto ho una notizia. Il fascicolo del novantotto non c'è: nel registro dei prestiti compare soltanto una riga del quattordici settembre duemilaquattro, «per ritiro: G.», senza restituzione.
-> 둘 다지만 무엇보다 소식이 있어. 구십팔 년 파일이 없어. 대출 장부에는 이천사 년 구월 십사 일 «수령자: G.» 한 줄만 있고 반납 기록이 없어.
-DARIO: Quindi il documento più importante è sparito, e l'unica traccia è una lettera, una sola. Hai la foto del registro? Così la passo a un esperto grafologo e controllo se la sigla combacia con qualche firma nei nostri archivi.
-> 그러니까 가장 중요한 문서가 사라지고 유일한 흔적이 글자 하나라는 거네. 장부 사진은 있어? 필적 전문가에게 넘겨서 우리 기록의 서명과 맞는지 볼게.
-LUCA: Ce l'ho, pagina quarantasette, scattata con la scusa della relazione. Te la mando adesso, ma ti prego di non mostrarla a nessuno al di fuori del tuo pc, nemmeno a quel tuo amico dei sandwich.
-> 있어, 사십칠 쪽, 보고서를 핑계로 찍었지. 지금 보낼게. 네 컴퓨터 밖에서는 누구한테도, 샌드위치 파는 네 친구한테도 보여 주지 마.
-DARIO: Il mio amico dei sandwich è una tomba, ma d'accordo, solo io e lo schermo. Dimmi invece come è andata dentro, perché ti sento diverso: hai un tono da uomo che ha recitato bene una parte.
-> 내 샌드위치 친구는 무덤처럼 입이 무겁지만, 알았어, 나와 화면만. 안에서 어땠는지 말해 봐, 목소리가 달라. 배역을 잘 해낸 사람의 톤이야.
-LUCA: Ho recitato come un cuoco che segue la ricetta: poche parole, un'espressione stanca, e il racconto del tetto crollato. Anzi, la signora dell'archivio mi ha chiesto due cannoli per domani, quindi credo che la legenda abbia funzionato perfino troppo.
-> 레시피를 따르는 요리사처럼 연기했어. 말은 적게, 표정은 피곤하게, 무너진 지붕 이야기를 하면서. 심지어 기록 담당 부인이 내일 칸놀리 두 개를 부탁했으니 레젠다가 너무 잘 먹혔나 봐.
-DARIO: Sono fiero di te, e anche di me: il fatto che ti chiedano un favore personale vuol dire che ti considerano una persona normale, una specie di collega gentile. È la migliore protezione che esista.
-> 네가 자랑스럽고 나도 자랑스러워. 개인적인 부탁을 한다는 건 너를 평범한 사람, 친절한 동료쯤으로 본다는 뜻이야. 그게 존재하는 최고의 보호막이지.
-LUCA: Non esagerare con il compiacimento. Adesso vado a pranzo con il maresciallo Lo Bue, che mi ha promesso pasta con le sarde, e voglio capire cosa pensa lui di questa sigla «G.» e di un fascicolo che rimane fuori sede da ventidue anni.
-> 너무 자화자찬하지 마. 이제 로 부에 마레샬로와 점심 먹으러 가. 파스타 콘 레 사르데를 약속했고, 이 «G.»라는 약자와 이십이 년째 반출 중인 파일에 대해 그가 뭐라 생각하는지 알고 싶어.
-DARIO: Ricordati di chiedergli le dosi, perché la pasta con le sarde la voglio provare a casa mia: i finocchietti, l'uvetta, i pinoli, e il pangrattato tostato sopra al posto del formaggio, come vuole la tradizione.
-> 분량을 물어보는 것 잊지 마. 파스타 콘 레 사르데를 내 집에서 만들어 보고 싶거든. 야생 회향, 건포도, 잣, 그리고 전통대로 치즈 대신 위에 올리는 구운 빵가루.
-LUCA: Dario, sto indagando su un fascicolo scomparso e tu pensi al pangrattato. Però sì, glielo chiedo, e tu intanto guarda la foto: voglio sapere quante firme in questa città iniziano con la lettera G.
-> 다리오, 나는 사라진 파일을 수사 중인데 너는 빵가루를 생각하는구나. 그래도 물어볼게. 그동안 사진을 봐. 이 도시에 G로 시작하는 서명이 몇 개나 되는지 알고 싶어.
+DARIO: Eccomi, dimmi, dimmi! Ho visto che ti sei seduto su una panchina vicino a un cannone arrugginito.
+> 나야, 말해 봐! 녹슨 대포 옆 벤치에 앉은 거 봤어.
+DARIO: O stai meditando, o hai fame.
+> 명상 중이거나 배고프거나 둘 중 하나겠네.
+LUCA: Tutte e due. Ma soprattutto ho una notizia.
+> 둘 다야. 그런데 무엇보다 소식이 있어.
+DARIO: Che notizia?
+> 무슨 소식?
+LUCA: Il fascicolo del novantotto non c'è.
+> 구십팔 년 파일이 없어.
+DARIO: Sparito?
+> 사라졌다고?
+LUCA: Nel registro dei prestiti c'è una riga del quattordici settembre duemilaquattro. «Per ritiro: G.», senza restituzione.
+> 대출 장부에 이천사 년 구월 십사 일 한 줄이 있어. «수령자: G.», 반납 기록은 없고.
+DARIO: Quindi il documento più importante è sparito, e la traccia è una lettera. Hai la foto del registro?
+> 그러니까 가장 중요한 문서가 사라지고 흔적은 글자 하나네. 장부 사진 있어?
+LUCA: Ce l'ho: pagina quarantasette, con la scusa della relazione.
+> 있어, 사십칠 쪽, 보고서를 핑계로 찍었지.
+DARIO: La passo a un grafologo e controllo se la sigla combacia con qualche firma nei nostri archivi.
+> 필적 전문가에게 넘겨서 우리 기록의 서명과 맞는지 볼게.
+LUCA: Te la mando adesso. Non mostrarla a nessuno, nemmeno al tuo amico dei sandwich.
+> 지금 보낼게. 아무에게도 보여 주지 마, 샌드위치 친구한테도.
+DARIO: Il mio amico dei sandwich è una tomba. Solo io e lo schermo.
+> 내 샌드위치 친구는 무덤이야. 나랑 화면만 볼게.
+DARIO: Ma dimmi com'è andata dentro. Hai un tono da uomo che ha recitato bene.
+> 안에서 어땠는지 말해 봐. 연기를 잘한 사람 톤이야.
+LUCA: Ho recitato come un cuoco che segue la ricetta.
+> 레시피를 따르는 요리사처럼 연기했어.
+DARIO: Cioè?
+> 그러니까?
+LUCA: Poche parole, espressione stanca e il racconto del tetto crollato. La signora dell'archivio mi ha perfino chiesto due cannoli per domani.
+> 적은 말, 피곤한 표정, 그리고 무너진 지붕 이야기. 기록 담당 부인이 심지어 내일 칸놀리 두 개를 부탁했어.
+DARIO: Sono fiero di te! E di me. Se ti chiedono un favore personale, ti considerano una persona normale.
+> 네가 자랑스러워! 나도 자랑스럽고. 개인적인 부탁을 한다는 건 너를 평범한 사람으로 본다는 뜻이야.
+LUCA: Una specie di collega gentile.
+> 친절한 동료쯤으로.
+DARIO: È la migliore protezione che esista.
+> 그게 존재하는 최고의 보호막이지.
+LUCA: Non esagerare con il compiacimento.
+> 너무 자화자찬하지 마.
+LUCA: Ora vado a pranzo con il maresciallo Lo Bue, che mi ha promesso la pasta con le sarde.
+> 이제 로 부에 마레샬로와 점심 먹으러 가. 파스타 콘 레 사르데를 약속했어.
+LUCA: Voglio sapere cosa pensa della sigla «G.».
+> «G.»라는 약자에 대해 그가 어떻게 생각하는지 알고 싶어.
+DARIO: Ricordati di chiedergli le dosi!
+> 분량 물어보는 거 잊지 마!
+LUCA: Le dosi?
+> 분량?
+DARIO: Voglio provare la pasta con le sarde a casa mia. Finocchietti, uvetta, pinoli e pangrattato tostato al posto del formaggio.
+> 파스타 콘 레 사르데를 우리 집에서 만들어 보고 싶어. 야생 회향, 건포도, 잣, 그리고 치즈 대신 구운 빵가루.
+LUCA: Dario, io indago su un fascicolo scomparso e tu pensi al pangrattato. Va bene, lo chiedo. Intanto guarda la foto.
+> 다리오, 나는 사라진 파일을 수사 중인데 너는 빵가루를 생각하는구나. 알았어, 물어볼게. 그동안 사진을 봐.
+LUCA: Voglio sapere quante firme in questa città iniziano con la G.
+> 이 도시에 G로 시작하는 서명이 몇 개인지 알고 싶어.
+DARIO: Agli ordini, capo. Buon appetito!
+> 알겠습니다, 대장. 맛있게 먹어!
 
 # SCENE 8 — [일상] LA PASTA CON LE SARDE
-NINO: Maresciallo, buongiorno! Il solito tavolo, quello vicino alla finestra? E questo signore è l'amico di cui mi ha parlato? Si accomodino, oggi la pasta con le sarde l'ho fatta io stesso, alle sette, prima ancora di aprire la porta.
-> 마레샬로님, 안녕하세요! 늘 앉던 창가 자리요? 그리고 이분이 말씀하신 친구분인가요? 앉으세요, 오늘 파스타 콘 레 사르데는 문 열기도 전, 일곱 시에 제가 직접 만들었어요.
-LO BUE: Nino, questo è Luca, un amico di Roma che oggi è un perito di Bologna: se ti chiede qualcosa, rispondi come se fosse un vero assicuratore. Portagli il vino bianco della casa e una bottiglia d'acqua, che i settentrionali non reggono il sole di dicembre.
-> 니노, 이쪽은 루카야, 로마 친구인데 오늘은 볼로냐 감정사지. 뭘 물으면 진짜 보험쟁이한테 하듯 대답해. 집 화이트 와인이랑 물도 한 병 갖다줘, 북쪽 사람들은 십이월 햇볕도 못 견디거든.
-NINO: Sarà fatto, e per cominciare vi porto un antipasto: caponata, panelle e un po' di sarde a beccafico, così vedete da subito che qui non si scherza. Preferite il pane con la milza, o per oggi lasciamo stare?
-> 알겠습니다, 시작으로 전채를 가져올게요. 카포나타, 파넬레, 베카피코 정어리 조금요, 그러면 여기가 장난이 아니라는 걸 바로 아실 테니까요. 비장 빵을 드시겠어요, 아니면 오늘은 넘어갈까요?
-LUCA: Per la milza passo volentieri, sono un perito timido. Però la caponata la prendo, e mi dica una cosa: nella pasta con le sarde si usa lo zafferano? Mia madre dice di no, ma io non voglio contraddire una signora di Roma.
-> 비장은 사양할게요, 소심한 감정사라서요. 대신 카포나타는 먹겠습니다. 그리고 하나 말해 주세요, 파스타 콘 레 사르데에 사프란을 넣나요? 어머니는 안 넣는다고 하시는데 로마 부인을 반박하고 싶진 않아서요.
-NINO: Sua madre ha ragione a metà: a Palermo lo zafferano ce lo mettiamo, a Trapani no, e non ci fidiamo di chi dice il contrario. Il segreto vero è nel finocchietto selvatico, che si deve bollire nell'acqua dove poi si cuoce la pasta.
-> 어머님이 절반은 맞으세요. 팔레르모에선 사프란을 넣고 트라파니에선 안 넣고, 반대로 말하는 사람은 믿지 않죠. 진짜 비결은 야생 회향이에요, 그걸 끓인 물에 파스타를 삶아야 해요.
-LO BUE: Sentito? Questa è sapienza, e non ti viene regalata in nessun corso di assicurazioni. Allora, mentre aspettiamo, parlami della sigla: io il registro non l'ho visto, ma conosco gente che portava via carte dal porto con la stessa disinvoltura con cui noi portiamo via i cannoli.
-> 들었지? 이게 지혜야, 보험 강좌에선 절대 안 알려 줘. 자, 기다리는 동안 약자 얘기를 해 봐. 나는 장부를 못 봤지만 우리가 칸놀리를 들고 나가듯 아무렇지 않게 항구에서 서류를 가져간 사람들을 알아.
-LUCA: In quel registro c'è scritto soltanto «per ritiro: G.» e una firma che sembra un nodo. Data: quattordici settembre duemilaquattro, restituzione mai avvenuta. Dimmi tu se, a Palermo, una G del genere ti fa venire in mente qualcuno.
-> 그 장부에는 «수령자: G.»와 매듭 같은 서명뿐이야. 날짜는 이천사 년 구월 십사 일, 반납은 없었고. 팔레르모에서 그런 G가 누굴 떠올리게 하는지 말해 줘.
-LO BUE: Troppi, caro mio, troppi. Dalle mie parti, ogni terzo cognome inizia con la G: Giuffrè, Gambino, Greco, Giardina, e poi ci sono i nomi di battesimo. E se pensi a un nome importante, la G sta in cima alla lista del porto da trent'anni.
-> 너무 많아, 이 친구야, 너무 많아. 우리 동네는 세 번째 성마다 G로 시작해. 주프레, 감비노, 그레코, 자르디나, 거기에 세례명도 있고. 그리고 중요한 이름을 떠올린다면 G는 삼십 년째 항구 명단 맨 위에 있어.
-LUCA: Non vorrei fare dei nomi senza prove: per ora la mia G è una lettera e uno scarabocchio. Ma se l'archivio ha una lista di chi, in quegli anni, aveva il permesso di ritirare i fascicoli riservati, posso almeno restringere il campo.
-> 증거 없이 이름을 대고 싶진 않아. 지금은 내 G가 글자 하나와 낙서일 뿐이야. 하지만 그 시절 비공개 파일을 반출할 권한이 있던 사람 명부가 있다면 적어도 범위는 좁힐 수 있어.
-LO BUE: Posso chiedere io, ma a modo mio: domani sera passo al circolo dei pensionati della dogana, dove un vecchio funzionario mi deve ancora un favore e una cassata. Sono tipi che non parlano con la divisa, ma parlano con il cannolo.
-> 내가 물어볼 수 있어, 내 방식으로. 내일 저녁 세관 은퇴자 모임에 가면 되는데, 거기 옛 직원 하나가 나한테 호의 하나랑 카사타 하나를 빚졌어. 제복에겐 말 안 해도 칸놀로에겐 입을 여는 사람들이야.
-NINO: Ecco il vostro piatto, signori, pasta con le sarde, fumante, con il pangrattato tostato e un filo d'olio buono. Attenzione, perché il piatto è caldo e la pasta, se si fredda, perde metà della sua anima.
-> 요리 나왔습니다, 손님들. 김이 폴폴 나는 파스타 콘 레 사르데에 구운 빵가루와 좋은 올리브유 한 줄기예요. 접시가 뜨거우니 조심하세요, 파스타는 식으면 영혼의 절반을 잃거든요.
-LUCA: Profumo incredibile, e il finocchietto si sente subito, accanto a quel dolce dell'uvetta che fa sorridere. Odio il cibo freddo come odio il caffè freddo, quindi la prima forchettata è per il rispetto della temperatura.
-> 향이 놀라워요, 야생 회향이 바로 느껴지고 건포도의 단맛이 미소 짓게 하네요. 식은 음식은 식은 커피만큼 싫어하니 첫 포크는 온도에 대한 존중입니다.
-LO BUE: Questo è un perito vero, parla di temperatura e di rispetto. Mangia, mangia, e poi parliamo di ciò che non si dice a tavola: io ti dico solo che «G.» scrive la sua firma come uno che ha fretta e che conosce il potere di una lettera.
-> 이건 진짜 감정사야, 온도와 존중을 말하니까. 먹어, 먹어, 그리고 식탁에서 하지 않는 얘기를 하자. 내가 말할 건, «G.»가 서두르는 사람처럼, 글자 하나의 힘을 아는 사람처럼 서명한다는 거야.
-LUCA: Pasta strepitosa, davvero. Dario avrebbe voluto le dosi, ma temo che l'unica dose che posso portargli sia il tuo orgoglio per il piatto: ne ho in abbondanza, dopo questa mattina.
-> 정말 훌륭한 파스타야. 다리오가 분량을 원했는데 내가 가져갈 수 있는 유일한 분량은 이 요리에 대한 네 자부심뿐이겠어. 오늘 아침 이후 넘치게 봤으니까.
-LO BUE: L'orgoglio è gratis e non si esaurisce mai. Se vuoi le dosi, ti scrivo la ricetta su un tovagliolo: duecento grammi di pasta a testa, una cipolla piccola, due acciughe, e le sarde fresche, che qui si comprano la mattina al mercato.
-> 자부심은 공짜고 마르지 않아. 분량을 원하면 냅킨에 레시피를 써 줄게. 일 인당 파스타 이백 그램, 작은 양파 하나, 안초비 두 마리, 그리고 아침 시장에서 사는 싱싱한 정어리.
-LUCA: Perfetto, il tovagliolo lo porto a Dario come prova di collaborazione internazionale. E se oggi pomeriggio devo tornare in archivio per la firma del dottor Calì, credi che sia saggio?
-> 완벽해, 냅킨은 국제 협력의 증거로 다리오에게 가져갈게. 그리고 오늘 오후 칼리 박사 서명 받으러 기록보관소에 다시 가는 게 현명하다고 생각해?
-LO BUE: No, aspetta domani, e porta davvero i cannoli: se oggi sei troppo insistente, il dottore capirà che l'assicurazione ha troppa fretta, e un perito che ha fretta fa pensare a un perito che non è un perito.
-> 아니, 내일까지 기다려. 그리고 진짜 칸놀리를 가져가. 오늘 너무 끈질기면 박사가 보험사가 너무 서두른다고 알아챌 거고, 서두르는 감정사는 감정사가 아닌 것 같다는 생각을 들게 하거든.
-LUCA: Hai ragione: la fretta tradisce, la pazienza no. Ed è curioso, perché io odio aspettare più di tutto, ma stavolta aspetterò volentieri, con un cannolo in mano e il muso da perito noioso.
-> 맞아, 서두름은 정체를 드러내고 인내는 안 그래. 신기하네, 나는 기다리는 게 제일 싫은데 이번엔 칸놀로를 들고 지루한 감정사 표정으로 기꺼이 기다릴 거야.
+NINO: Maresciallo, buongiorno! Il solito tavolo vicino alla finestra? Questo signore è l'amico di cui mi ha parlato? Si accomodino.
+> 마레샬로님, 안녕하세요! 늘 앉던 창가 자리요? 이분이 말씀하신 친구분인가요? 앉으세요.
+LO BUE: Nino, questo è Luca, un amico di Roma che oggi è un perito di Bologna.
+> 니노, 이쪽은 루카야. 로마 친구인데 오늘은 볼로냐 감정사지.
+LO BUE: Se ti chiede qualcosa, rispondi come a un vero assicuratore.
+> 뭘 물으면 진짜 보험쟁이한테 하듯 대답해.
+NINO: Capito, maresciallo. Oggi la pasta con le sarde l'ho fatta io, alle sette.
+> 알겠습니다, 마레샬로님. 오늘 파스타 콘 레 사르데는 일곱 시에 제가 직접 만들었어요.
+LO BUE: Portagli il vino bianco della casa e una bottiglia d'acqua. I settentrionali non reggono il sole di dicembre.
+> 집 화이트 와인이랑 물도 한 병 갖다줘. 북쪽 사람들은 십이월 햇볕도 못 견디거든.
+NINO: Sarà fatto. Per cominciare vi porto un antipasto. Caponata, panelle e sarde a beccafico: così vedete subito che qui non si scherza.
+> 알겠습니다. 시작으로 전채를 가져올게요. 카포나타, 파넬레, 베카피코 정어리요. 여기가 장난이 아니라는 걸 바로 아실 거예요.
+NINO: Preferite il pane con la milza, o per oggi lasciamo stare?
+> 비장 빵을 드시겠어요, 아니면 오늘은 넘어갈까요?
+LUCA: Per la milza passo volentieri, sono un perito timido.
+> 비장은 사양할게요, 소심한 감정사라서요.
+LUCA: La caponata sì. Mi dica una cosa: nella pasta con le sarde si usa lo zafferano?
+> 카포나타는 먹겠어요. 하나 말해 주세요, 파스타 콘 레 사르데에 사프란을 넣나요?
+LUCA: Mia madre dice di no, ma non voglio contraddire una signora di Roma.
+> 어머니는 안 넣는다고 하시는데 로마 부인을 반박하고 싶진 않아서요.
+NINO: Sua madre ha ragione a metà. A Palermo lo zafferano ce lo mettiamo, a Trapani no.
+> 어머님이 절반은 맞으세요. 팔레르모에선 사프란을 넣고 트라파니에선 안 넣어요.
+LUCA: E il segreto vero?
+> 그럼 진짜 비결은요?
+NINO: Il finocchietto selvatico: si bolle nell'acqua dove poi si cuoce la pasta.
+> 야생 회향이에요. 그걸 끓인 물에 파스타를 삶아야 해요.
+LO BUE: Sentito? Questa è sapienza: nessun corso di assicurazioni te la regala. Allora, mentre aspettiamo, parlami della sigla.
+> 들었지? 이게 지혜야, 보험 강좌에선 절대 안 알려 줘. 자, 기다리는 동안 약자 얘기를 해 봐.
+LUCA: Nel registro c'è scritto soltanto «per ritiro: G.» e una firma che sembra un nodo. Data: quattordici settembre duemilaquattro. Restituzione mai avvenuta.
+> 장부에는 «수령자: G.»와 매듭 같은 서명뿐이야. 날짜는 이천사 년 구월 십사 일. 반납은 한 번도 없었고.
+LUCA: A Palermo, una G così ti fa venire in mente qualcuno?
+> 팔레르모에서 그런 G가 누군가를 떠올리게 해?
+LO BUE: Troppi, caro mio, troppi. Ogni terzo cognome inizia con la G. Giuffrè, Gambino, Greco, Giardina. E poi i nomi di battesimo.
+> 너무 많아, 이 친구야. 세 번째 성마다 G로 시작해. 주프레, 감비노, 그레코, 자르디나. 거기에 세례명도 있고.
+LO BUE: E se pensi a un nome importante, la G è in cima alla lista del porto da trent'anni.
+> 중요한 이름을 떠올린다면 G는 삼십 년째 항구 명단 맨 위에 있어.
+LUCA: Non voglio fare nomi senza prove. Per ora la mia G è una lettera e uno scarabocchio.
+> 증거 없이 이름을 대고 싶진 않아. 지금은 글자 하나와 낙서일 뿐이야.
+LUCA: Ma se esistesse una lista di chi poteva ritirare i fascicoli riservati, restringerei il campo.
+> 하지만 비공개 파일을 반출할 권한이 있던 사람 명부가 있다면 범위를 좁힐 수 있어.
+LO BUE: Posso chiedere io, a modo mio. Domani sera passo al circolo dei pensionati della dogana.
+> 내가 내 방식으로 물어볼 수 있어. 내일 저녁 세관 은퇴자 모임에 갈게.
+LO BUE: Un vecchio funzionario mi deve ancora un favore e una cassata.
+> 거기 옛 직원 하나가 나한테 호의 하나랑 카사타 하나를 빚졌어.
+LUCA: Parlerà?
+> 말해 줄까?
+LO BUE: Con la divisa no, ma con il cannolo sì.
+> 제복에겐 안 해도 칸놀로에겐 입을 열지.
+NINO: Ecco il vostro piatto, signori: pasta con le sarde, con pangrattato tostato e olio buono. Attenzione: il piatto è caldo.
+> 요리 나왔습니다, 손님들. 구운 빵가루와 좋은 올리브유를 얹은 파스타 콘 레 사르데예요. 조심하세요, 접시가 뜨거워요.
+NINO: E la pasta, se si fredda, perde metà della sua anima.
+> 파스타는 식으면 영혼의 절반을 잃거든요.
+LUCA: Profumo incredibile. Il finocchietto si sente subito. E la dolcezza dell'uvetta fa sorridere.
+> 향이 놀라워요. 야생 회향이 바로 느껴져요. 건포도의 단맛이 미소 짓게 하네요.
+LUCA: Odio il cibo freddo come il caffè freddo: la prima forchettata è per rispetto della temperatura.
+> 식은 음식은 식은 커피만큼 싫어해서, 첫 포크는 온도에 대한 존중입니다.
+LO BUE: Questo è un perito vero: parla di temperatura e di rispetto!
+> 진짜 감정사야, 온도와 존중을 말하다니!
+LO BUE: Mangia, e poi parliamo di ciò che a tavola non si dice.
+> 먹어, 그리고 식탁에서 하지 않는 얘기를 하자.
+LO BUE: «G.» firma come uno che ha fretta e conosce il potere di una lettera.
+> «G.»는 서두르는 사람처럼, 글자 하나의 힘을 아는 사람처럼 서명해.
+LUCA: Pasta strepitosa, davvero. Dario voleva le dosi, ma gli porto solo il tuo orgoglio per il piatto.
+> 정말 훌륭한 파스타야. 다리오가 분량을 원했는데 가져갈 건 이 요리에 대한 네 자부심뿐이야.
+LO BUE: L'orgoglio è gratis e non finisce mai. Se vuoi le dosi, ti scrivo la ricetta su un tovagliolo.
+> 자부심은 공짜고 마르지 않아. 분량을 원하면 냅킨에 레시피를 써 줄게.
+LO BUE: Duecento grammi di pasta a testa, una cipolla piccola, due acciughe e sarde fresche.
+> 일 인당 파스타 이백 그램, 작은 양파 하나, 안초비 두 마리, 싱싱한 정어리.
+LUCA: Perfetto. Il tovagliolo lo porto a Dario come prova di collaborazione internazionale.
+> 완벽해. 냅킨은 국제 협력의 증거로 다리오에게 가져갈게.
+LUCA: Oggi pomeriggio devo tornare in archivio per la firma del dottor Calì. È saggio?
+> 오늘 오후 칼리 박사 서명 받으러 기록보관소에 다시 가는 게 현명할까?
+LO BUE: No, aspetta domani, e porta davvero i cannoli. Se sei troppo insistente, capiranno che l'assicurazione ha fretta.
+> 아니, 내일까지 기다려. 그리고 진짜 칸놀리를 가져가. 너무 끈질기면 보험사가 서두른다는 걸 알아챌 거야.
+LO BUE: E un perito che ha fretta fa pensare a un perito che non è un perito.
+> 서두르는 감정사는 감정사가 아닌 것 같다는 생각을 들게 하지.
+LUCA: Hai ragione: la fretta tradisce, la pazienza no. Io odio aspettare, ma stavolta aspetterò volentieri, con un cannolo in mano.
+> 맞아, 서두름은 정체를 드러내고 인내는 안 그래. 나는 기다리는 게 제일 싫지만 이번엔 칸놀로를 들고 기꺼이 기다릴게.
 
 # SCENE 9 — LA SERA, AL TELEFONO
-VITTORIA: Luca, sono io. Dario mi ha mandato la foto del registro: dimmi che cosa pensi di una riga rimasta nel buio per ventidue anni, e di un fascicolo che qualcuno ha preferito far sparire invece di distruggere.
-> 루카, 나야. 다리오가 장부 사진을 보냈어. 이십이 년 동안 어둠 속에 남은 한 줄과, 누군가 파기하는 대신 사라지게 두기를 택한 파일에 대해 어떻게 생각하는지 말해.
-LUCA: Penso che chi l'ha portato via non voleva distruggerlo, perché un documento originale dell'aggiudicazione vale più della sua distruzione: è una prova, una polizza di assicurazione per chi lo tiene, e una minaccia per chi vi compare.
-> 가져간 사람은 파기하려던 게 아니라고 봐요. 낙찰 원본은 없애는 것보다 가지고 있는 게 더 값지니까요. 가진 사람에겐 보험증권이고, 거기 이름 오른 사람들에겐 협박 도구죠.
-VITTORIA: Ragionamento da perito, se mi permetti. Dario sostiene che la grafia della «G.» non somiglia a nulla di ciò che abbiamo nei nostri archivi, ma che l'inclinazione della lettera è tipica di una persona abituata a firmare molti atti al giorno.
-> 감정사다운 추론이네. 다리오는 «G.»의 필적이 우리 기록의 어떤 것과도 닮지 않았지만 글자의 기울기가 하루에 많은 문서에 서명하는 사람의 전형이라고 하더군.
-LUCA: Quindi un funzionario, un notaio, un amministratore, oppure un imprenditore con la segretaria che gli passa le carte. Un nome da quel tipo di vita, non una firma da fattorino.
-> 그럼 공무원, 공증인, 관리자, 아니면 비서가 서류를 올려 주는 사업가겠죠. 그런 삶에서 나온 이름이지 배달원의 서명은 아니에요.
-VITTORIA: Giusto. Come è andata la tua prova teatrale? Dario sostiene che sei stato un perito perfetto, che hai mentito con la tranquillità di un monaco, e che la signora dell'archivio ti ha già adottato.
-> 맞아. 연극 리허설은 어땠어? 다리오는 네가 완벽한 감정사였고 수도사 같은 평온함으로 거짓말을 했으며 기록보관소 부인이 널 벌써 양자로 삼았다더군.
-LUCA: Esagera, come sempre. Ho solo applicato le sue regole: nome vero, mestiere verosimile, ragioni noiose, poche parole. L'unica complicazione è che domani devo comprare due cannoli con i baffi, e non vorrei sbagliare pasticceria.
-> 늘 그렇듯 과장이에요. 그의 규칙을 적용했을 뿐이에요. 진짜 이름, 그럴듯한 직업, 지루한 이유, 적은 말. 유일한 문제는 내일 콧수염 칸놀리 두 개를 사야 하는데 제과점을 잘못 고를까 걱정이라는 거죠.
-VITTORIA: Le cose importanti, nelle nostre vite, finiscono spesso per dipendere da un dolce. Tieni presente però un fatto: se qualcuno ha portato via quel fascicolo nel duemilaquattro, e sa che stai chiedendo di lui, domani potrebbe già guardarti.
-> 우리 삶에서 중요한 일은 종종 단 것 하나에 달려 있지. 하지만 기억해. 이천사 년에 누군가 그 파일을 가져갔고 네가 그에 대해 묻는 걸 안다면 내일이면 이미 너를 지켜볼 수 있어.
-LUCA: L'ho considerato. Per questo ho detto alla signora Parisi che sono a Palermo per due giorni, e che dopodomani sarò già a Bologna. Quando un giorno è finito, il perito sparisce e la sua legenda con lui, pulita come un piatto dopo la scarpetta.
-> 고려했어요. 그래서 파리시 부인에게 팔레르모에는 이틀만 있고 모레는 볼로냐에 있을 거라고 말했죠. 하루가 끝나면 감정사와 그의 레젠다는 사라져요, 스카르페타 한 뒤 접시처럼 깨끗하게.
-VITTORIA: Mi piace, ma ti avverto: una legenda va chiusa con cura, come un conto al ristorante. Domani, dopo i cannoli, ritira la firma e ringrazia tutti; poi niente più Benvenuti, Garanzia Mediterranea e Bologna. Torna a Roma con il primo aereo.
-> 마음에 들어, 하지만 경고하지. 레젠다는 식당 계산서처럼 조심스럽게 닫아야 해. 내일 칸놀리를 건넨 뒤 서명을 받고 모두에게 인사한 다음, 벤베누티도 가란치아 메디테라네아도 볼로냐도 더는 없는 거야. 첫 비행기로 로마로 돌아와.
-LUCA: Sarà fatto, direttrice. Ma c'è una cosa che non mi lascia dormire: ventidue anni fa qualcuno ha firmato una lettera, e oggi questa lettera è l'unico testimone di una gara che ha deciso chi comanda sul porto.
-> 알겠습니다, 국장님. 하지만 잠을 못 이루게 하는 게 있어요. 이십이 년 전 누군가 글자 하나에 서명했고, 오늘 그 글자가 항구를 누가 쥐는지 정한 입찰의 유일한 증인이라는 거요.
-VITTORIA: Non è il solo testimone: c'è la pagina strappata che ti ha dato Maria Borg, e ci sono i santi di Dario, cioè le banchine. Un santo per ogni banchina, una sigla per ogni firma: l'elenco è stato scritto da qualcuno che amava le liturgie.
-> 유일한 증인은 아니야. 마리아 보르그가 준 찢어진 쪽과 다리오의 성인들, 즉 부두들이 있잖아. 해마다 글자 하나, 항구마다 성인 하나, 명단은 전례를 좋아하던 누군가가 쓴 거야.
-LUCA: Qualcuno che amava le liturgie, e che firmava come un uomo che non ha tempo da perdere. Il mio sospetto, direttrice, è che «G.» non sia un'iniziale qualunque: sia il segno di chi decideva chi doveva comparire nell'elenco.
-> 전례를 좋아하고 시간 낭비할 틈 없는 사람처럼 서명한 누군가죠. 제 의심은 «G.»가 흔한 이니셜이 아니라 회계사 이전에 명단을 보관하던 사람의 표식이라는 거예요.
-VITTORIA: Prudenza con i sospetti: nell'intelligence si sbaglia più spesso quando si ha una teoria che quando si ha un dubbio. Domani raccogli la firma, torna a Roma, e domenica, a pranzo da tua madre, ne riparliamo con la testa lucida.
-> 의심엔 신중해. 정보 세계에서는 의문이 있을 때보다 이론이 있을 때 더 자주 틀려. 내일 서명 받고 로마로 돌아와, 일요일 어머니 댁 점심에서 맑은 머리로 다시 얘기하자.
-LUCA: Va bene. Per ora mi godo l'ultima ora di Palermo, che ha il profumo del mare e della frittura, e sul cuscino dell'albergo mi aspetta un biglietto di Dario: «Non dimenticare di essere noioso». Il copione migliore che abbia mai ricevuto.
-> 알겠습니다. 지금은 바다와 튀김 냄새가 나는 팔레르모의 마지막 한 시간을 즐길게요. 호텔 베개 위에 다리오의 쪽지가 있네요. «지루한 사람이 되는 걸 잊지 마.» 제가 받아 본 최고의 대본입니다.
+VITTORIA: Luca, sono io. Dario mi ha mandato la foto del registro.
+> 루카, 나야. 다리오가 장부 사진을 보냈어.
+VITTORIA: Dimmi cosa pensi di una riga rimasta nel buio per ventidue anni.
+> 이십이 년 동안 어둠 속에 남은 한 줄에 대해 어떻게 생각하는지 말해.
+LUCA: Penso che chi l'ha portato via non volesse distruggerlo.
+> 가져간 사람은 파기하려던 게 아니라고 봐요.
+VITTORIA: Perché?
+> 왜?
+LUCA: Un originale dell'aggiudicazione vale più da conservare che da distruggere. È una polizza di assicurazione per chi lo tiene.
+> 낙찰 원본은 없애는 것보다 보관하는 게 더 값지니까요. 가진 사람에겐 보험증권이고,
+LUCA: E una minaccia per chi vi compare.
+> 거기 이름 오른 사람들에겐 협박 도구죠.
+VITTORIA: Ragionamento da perito, se mi permetti. Dario dice che la «G.» non somiglia a nulla nei nostri archivi.
+> 감정사다운 추론이네, 괜찮다면. 다리오는 «G.»가 우리 기록의 어떤 것과도 닮지 않았다고 해.
+VITTORIA: Ma l'inclinazione è tipica di chi firma molti atti al giorno.
+> 하지만 기울기는 하루에 많은 문서에 서명하는 사람의 전형이래.
+LUCA: Quindi un funzionario, un notaio, un amministratore. O un imprenditore con la segretaria che gli passa le carte.
+> 그럼 공무원, 공증인, 관리자겠죠. 아니면 비서가 서류를 올려 주는 사업가요.
+LUCA: Un nome da quel tipo di vita, non una firma da fattorino.
+> 그런 삶에서 나온 이름이지 배달원의 서명은 아니에요.
+VITTORIA: Giusto. E la tua prova teatrale com'è andata? Dario dice che sei stato un perito perfetto.
+> 맞아. 연극 리허설은 어땠어? 다리오는 네가 완벽한 감정사였다고 해.
+VITTORIA: Che hai mentito con la tranquillità di un monaco.
+> 수도사 같은 평온함으로 거짓말했다고.
+LUCA: Esagera, come sempre. Ho solo applicato le sue regole. Nome vero, mestiere verosimile, ragioni noiose, poche parole.
+> 늘 그렇듯 과장이에요. 그의 규칙을 적용했을 뿐이에요. 진짜 이름, 그럴듯한 직업, 지루한 이유, 적은 말.
+LUCA: L'unica complicazione: domani devo comprare due cannoli con i baffi.
+> 유일한 문제는 내일 콧수염 칸놀리 두 개를 사야 한다는 거죠.
+VITTORIA: Le cose importanti dipendono spesso da un dolce.
+> 중요한 일은 종종 단 것 하나에 달려 있지.
+VITTORIA: Ma ricorda: se qualcuno ha portato via quel fascicolo nel duemilaquattro, domani potrebbe già guardarti.
+> 하지만 기억해. 이천사 년에 누가 그 파일을 가져갔다면 내일이면 이미 너를 지켜볼 수 있어.
+LUCA: L'ho considerato. Per questo ho detto alla signora Parisi che resto due giorni. E che dopodomani sarò già a Bologna.
+> 고려했어요. 그래서 파리시 부인에게 이틀 있는다고 했어요. 그리고 모레는 볼로냐에 있을 거라고요.
+LUCA: Quando il giorno finisce, il perito sparisce con la sua legenda. Pulita come un piatto dopo la scarpetta.
+> 하루가 끝나면 감정사는 레젠다와 함께 사라져요. 스카르페타 한 뒤의 접시처럼 깨끗하게요.
+VITTORIA: Mi piace, ma una legenda va chiusa con cura, come un conto al ristorante.
+> 마음에 들어, 하지만 레젠다는 식당 계산서처럼 조심스럽게 닫아야 해.
+VITTORIA: Domani, dopo i cannoli, ritira la firma e ringrazia tutti.
+> 내일 칸놀리를 건넨 뒤 서명을 받고 모두에게 인사해.
+VITTORIA: Poi niente più Benvenuti, Garanzia Mediterranea e Bologna. Torna a Roma con il primo aereo.
+> 그다음엔 벤베누티도 가란치아 메디테라네아도 볼로냐도 없어. 첫 비행기로 로마로 돌아와.
+LUCA: Sarà fatto, direttrice. Ma una cosa non mi lascia dormire.
+> 알겠습니다, 국장님. 하지만 잠을 못 이루게 하는 게 하나 있어요.
+VITTORIA: Dimmi.
+> 말해 봐.
+LUCA: Ventidue anni fa qualcuno ha firmato una lettera.
+> 이십이 년 전 누군가 글자 하나에 서명했어요.
+LUCA: Oggi quella lettera è l'unico testimone di una gara che ha deciso chi comanda sul porto.
+> 오늘 그 글자가 항구를 누가 쥐는지 정한 입찰의 유일한 증인이에요.
+VITTORIA: Non è l'unico testimone. C'è la pagina strappata che ti ha dato Maria Borg.
+> 유일한 증인은 아니야. 마리아 보르그가 준 찢어진 쪽이 있잖아.
+VITTORIA: E ci sono i santi di Dario, cioè le banchine. Un santo per ogni banchina, una sigla per ogni firma.
+> 그리고 다리오의 성인들, 즉 부두들도 있고. 부두마다 성인 하나, 서명마다 약자 하나.
+VITTORIA: L'elenco l'ha scritto qualcuno che amava le liturgie.
+> 명단은 전례를 좋아하던 누군가가 쓴 거야.
+LUCA: Qualcuno che firmava come un uomo che non ha tempo da perdere. Il mio sospetto è che «G.» non sia un'iniziale qualunque.
+> 시간 낭비할 틈 없는 사람처럼 서명한 누군가죠. 제 의심은 «G.»가 흔한 이니셜이 아니라는 거예요.
+LUCA: Sia il segno di chi decideva chi doveva comparire nell'elenco.
+> 명단에 누가 오를지 정하던 사람의 표식이라는 거죠.
+VITTORIA: Prudenza con i sospetti. Nell'intelligence si sbaglia più spesso con una teoria che con un dubbio.
+> 의심엔 신중해. 정보 세계에선 의문보다 이론이 있을 때 더 자주 틀려.
+VITTORIA: Domani raccogli la firma e torna a Roma. Domenica, a pranzo da tua madre, ne riparliamo.
+> 내일 서명 받고 로마로 돌아와. 일요일 어머니 댁 점심에서 다시 얘기하자.
+LUCA: Va bene. Intanto mi godo l'ultima ora di Palermo, col profumo di mare e di frittura.
+> 알겠습니다. 지금은 바다와 튀김 냄새가 나는 팔레르모의 마지막 한 시간을 즐길게요.
+LUCA: Sul cuscino dell'albergo c'è un biglietto di Dario: «Non dimenticare di essere noioso».
+> 호텔 베개 위에 다리오의 쪽지가 있네요. «지루한 사람이 되는 걸 잊지 마.»
+VITTORIA: Il miglior copione che tu abbia mai ricevuto.
+> 네가 받아 본 최고의 대본이네.
+LUCA: Senza dubbio, direttrice. Buonanotte.
+> 틀림없어요, 국장님. 안녕히 주무세요.
 
 # EXPRESSIONS
 perito liquidatore | 손해사정인 | 보험사가 사고 피해액을 산정하도록 맡기는 전문가

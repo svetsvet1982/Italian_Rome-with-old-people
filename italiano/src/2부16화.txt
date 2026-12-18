@@ -7,7 +7,7 @@ subtitle: 위험 평가와 증인 보호 — 위협·취약성·시간으로 나
 level: A2 일상 + B1 서사 + B2 전문(위험 평가·증인 보호)
 setting: 밀라노 (월요일 19:30 안전 사무실 → 검사·사회복지사 합류 → 보호 계획 → 공동 숙소 앞 → 24시간 약국 → 택시 → 안전가옥 첫 밤 → 화요일 새벽 03:30 수프 → 04:00 첫 문장)
 technique: 위험 평가와 증인 보호 — 위협·취약성·시간 선별, 안전한 장소·통신·서류·단일 문 규칙, 의료·심리 지원, 피해자 법적 보호 경로, 외상을 고려한 접촉(«어떻게 지내세요»), 증언 강요 금지, 단계마다 동의, 계획 B·C, 통제 환경에서 폭력 없이 빠져나오기, 표적 원칙(루카는 멀리)
-note: 월요일 밤, 화요일 06시 40분 튀니스행 비행기를 앞두고 팀은 프란체스카의 위험을 선별하고, 검찰과 사회복지사가 함께하는 합법적이고 폭력 없는 보호 계획을 세운다. 위험 평가는 위협·취약성·시간을 나누어 보고, 보호는 안전한 장소·통신·서류·단일 문·의료와 심리 지원·동의 순으로 짜며, 접촉에서는 «뭘 겪었는지»가 아니라 «어떻게 지내는지»를 묻고 증언을 강요하지 않는다. 모든 인물·기관·사건은 허구이며 실제 현장에서는 반드시 법적 틀과 검사·전문 서비스의 승인 안에서만 한다. 표현 초점: 걱정·안심·동의 표현(«Come sta», «Quando vuole», «Non è obbligata»)과 약국·택시·수프 일상 대화.
+note: 월요일 밤, 화요일 06시 40분 튀니스행 비행기를 앞두고 팀은 프란체스카의 위험을 선별하고, 검찰과 사회복지사가 함께하는 합법적이고 폭력 없는 보호 계획을 세운다. 위험 평가는 위협·취약성·시간을 나누어 보고, 보호는 안전한 장소·통신·서류·단일 문·의료와 심리 지원·동의 순으로 짜며, 접촉에서는 «뭘 겪었는지»가 아니라 «어떻게 지내는지»를 묻고 증언을 강요하지 않는다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 모든 인물·기관·사건은 허구이며 실제 현장에서는 반드시 법적 틀과 검사·전문 서비스의 승인 안에서만 한다. 표현 초점: 걱정·안심·동의 표현(«Come sta», «Quando vuole», «Non è obbligata»)과 약국·택시·수프 일상 대화.
 next: 2부 17화 «La notte della deposizione»: 프란체스카가 안전해졌고, 이제 검찰 앞에서 진술을 보전해야 한다. 그런데 «대통령(il Presidente)»이라는 단어가 1부 어딘가에서 들은 메아리처럼 루카의 귓가에 남는다. 증언의 밤, 압박은 누가 먼저 시작할까.
 
 # CAST
@@ -25,308 +25,679 @@ TASSISTA | 택시 기사 — 밤 택시의 말 많은 기사
 CARLA | 카를라 — AISE 요원, 안전가옥 지원, 테레사의 수프 배달
 
 # SCENE 1 — LA TRIAGE DELLE DICIANNOVE E TRENTA
-LUCA: Sono le sette e mezza di lunedì e abbiamo undici ore prima che la signorina Francesca sia su un aereo con altre quattro ragazze. Prima di muovere un solo piede, voglio dividere il problema in tre pezzi: minaccia, vulnerabilità e tempo. Dario, iniziamo da te.
-> 월요일 저녁 일곱 시 반이고, 프란체스카 양이 다른 네 명과 비행기에 오르기까지 열한 시간이 있어요. 발을 떼기 전에 문제를 세 조각으로 나누고 싶어요. 위협, 취약성, 시간이에요. 다리오, 네가 먼저 해.
-DARIO: Volentieri, perché ho portato anche i grissini del forno di via Madonnina, che aiutano a pensare in ordine. Minaccia: l'agenzia ha già preso il passaporto, ha già prenotato il biglietto e ha già mandato un uomo a controllare Ginevra, quindi per me la minaccia è quattro su cinque.
-> 기꺼이 하죠. 마돈니나 거리 빵집에서 사 온, 순서대로 생각하는 데 도움이 되는 그리시니도 가져왔거든요. 위협은, 에이전시가 이미 여권을 가져갔고 이미 표를 예약했고 지네브라를 감시할 사람까지 보냈으니 제 평가는 오 점 만점에 사 점이에요.
-MARIA: Io metterei quattro e mezzo, perché la minaccia non è solo di Paschi: c'è una rete che riceve le ragazze a Tunisi, e di quella rete non sappiamo niente. Però ricordiamo che stiamo misurando un rischio, non scrivendo un romanzo.
-> 저는 사 점 오로 하겠어요. 위협이 파스키만의 것이 아니라 튀니스에서 아이들을 받는 조직이 있는데 그쪽은 우리가 아무것도 모르니까요. 하지만 지금 하는 일은 위험을 재는 것이지 소설을 쓰는 게 아니라는 걸 기억해요.
-DARIO: Vulnerabilità: cinque su cinque, senza discussione. Ha ventiquattro anni, un debito che cresce ogni mese, il passaporto in un cassetto altrui, nessuna famiglia vicina e un appartamento condiviso dove qualcuno conta le uscite. Non ha un solo punto di appoggio fuori dall'agenzia.
-> 취약성은 오 점 만점에 오 점이고 토론할 것도 없어요. 스물네 살에 달마다 불어나는 빚이 있고 여권은 남의 서랍에 있고 가까운 가족도 없으며 외출을 세는 누군가가 있는 공동 숙소에 살아요. 에이전시 밖에는 의지할 곳이 하나도 없어요.
-LUCA: Moltiplichiamo come nel registro: quattro per cinque fa venti, lo stesso numero di giovedì. Ma il registro di giovedì non aveva ancora la terza colonna, e la terza colonna, stasera, è quella che comanda.
-> 장부에 있던 대로 곱해 보죠. 사 곱하기 오는 이십이고 목요일과 같은 숫자예요. 그런데 목요일 장부에는 세 번째 칸이 없었고, 오늘 밤은 그 세 번째 칸이 모든 걸 좌우해요.
-VITTORIA: Il tempo, certo. Io ti dico che il tempo qui non è un numero, è una porta che si chiude alle sei e quaranta. Dopo quell'ora, ogni ipotesi di protezione cambia natura, perché una ragazza in un paese dove non abbiamo giurisdizione è un problema diverso.
-> 시간 말이지. 내 말은 여기서 시간은 숫자가 아니라 여섯 시 사십 분에 닫히는 문이라는 거야. 그 시간이 지나면 모든 보호 가설의 성격이 바뀌어. 우리 관할이 없는 나라에 있는 아가씨는 전혀 다른 문제니까.
-DARIO: Allora il tempo è rosso, e lo scrivo con il pennarello rosso, che ho comprato apposta. Vorrei aggiungere però una variabile positiva: Francesca ha risposto al telefono, giovedì sera, e quel gesto dice che una parte di lei sta ancora cercando una porta.
-> 그럼 시간은 빨강이고 일부러 사 온 빨간 펜으로 쓸게요. 그런데 긍정적인 변수를 하나 더하고 싶어요. 프란체스카는 목요일 밤 전화를 받았고, 그 행동은 그녀의 일부가 아직 문을 찾고 있다는 뜻이에요.
-MARIA: Giusto, ma è un'ipotesi e non una promessa. Non possiamo costruire un piano sul fatto che «forse vuole uscire». Il piano deve valere anche se lei, al momento giusto, ha paura e dice di no, e in quel caso dobbiamo avere comunque una strada pulita.
-> 맞아요, 하지만 그건 가설이지 약속이 아니에요. «아마 나오고 싶어 할 거야»라는 전제로 계획을 세울 수는 없어요. 정작 그 순간 그녀가 겁이 나서 싫다고 해도 성립해야 하고, 그 경우에도 깨끗한 길이 있어야 해요.
-LUCA: Esatto, e da qui nascono le due regole di stasera. Prima: nessuno spinge Francesca a fare niente, nemmeno con la scusa del suo bene. Seconda: niente contatto fisico, niente inseguimenti, niente porte sfondate, e se una cosa non è legale e non è gentile, non la facciamo.
-> 맞아요, 거기서 오늘 밤의 규칙 두 가지가 나와요. 첫째, 그녀를 위한다는 핑계로도 누구도 프란체스카를 떠밀지 않아요. 둘째, 신체 접촉도 추격도 부순 문도 없어요. 합법적이지도 다정하지도 않은 일은 하지 않아요.
-VITTORIA: Parole scritte nel verbale, Luca. Aggiungo che la tua faccia non deve comparire. Ricordati il principio del bersaglio: tutti hanno visto che sei il collega di Ginevra, quindi chi ti vede vicino a Francesca capisce subito dove guardare.
-> 조서에 적어 둘 말이야, 루카. 덧붙이면 네 얼굴은 나와선 안 돼. 표적 원칙을 기억해. 다들 네가 지네브라의 동료라는 걸 봤으니, 프란체스카 옆에서 널 보면 어디를 봐야 하는지 바로 알아.
-LUCA: Lo so e lo accetto, anche se mi costa. Per una volta resterò dietro il vetro e guarderò gli altri lavorare. Non è la mia posizione preferita, ma è l'unica in cui nessuno corre un rischio per colpa del mio cappotto.
-> 알고 있고 받아들여요, 힘들긴 하지만. 이번에는 유리 뒤에 남아 다른 사람들이 일하는 걸 보겠어요. 제가 좋아하는 자리는 아니지만 제 외투 때문에 누구도 위험해지지 않는 유일한 자리예요.
-DARIO: Le somme, allora. Minaccia quattro e mezzo, vulnerabilità cinque, tempo rosso. Se fosse un piatto, sarebbe un brasato che non può aspettare: lo metti nel forno adesso, non domani, e non lo lasci mai senza qualcuno che lo guarda.
-> 그럼 합산해요. 위협 사 점 오, 취약성 오 점, 시간 빨강. 요리라면 기다릴 수 없는 브라사토예요. 내일이 아니라 지금 오븐에 넣고, 지켜보는 사람 없이 두면 안 돼요.
-MARIA: Allora non perdiamo tempo. Chi chiamiamo per primo? La dottoressa Anselmi per l'autorizzazione, e poi la dottoressa Marchesi, l'assistente sociale della Procura, perché da questo momento la questione non è soltanto di sicurezza, ma di cura.
-> 그럼 시간을 낭비하지 마요. 누구에게 먼저 연락하죠? 허가를 위해 안셀미 검사님, 그다음에 검찰 사회복지사 마르케시 박사님이요. 이 순간부터 문제는 안전만이 아니라 돌봄이니까요.
-VITTORIA: Ho già mandato un messaggio a entrambe. La dottoressa Anselmi arriva fra venti minuti, e la dottoressa Marchesi sta finendo una cena in una trattoria di via Fiori Chiari e ha detto che, se serve, la finisce in piedi. Mi piace già, la signora.
-> 두 분께 이미 문자를 보냈어. 안셀미 검사님은 이십 분 뒤에 오시고, 마르케시 박사님은 피오리 키아리 거리 트라토리아에서 저녁을 먹는 중인데 필요하면 서서 마저 먹겠다고 하셨어. 벌써 그분이 마음에 들어.
-
+LUCA: Sono le sette e mezza di lunedì. Abbiamo undici ore prima dell'aereo.
+> 월요일 저녁 일곱 시 반이에요. 비행기까지 열한 시간 있어요.
+DARIO: Undici ore e un grissino all'ora! Li ho presi nel forno di via Madonnina.
+> 열한 시간에 한 시간당 그리시니 하나예요! 마돈니나 거리 빵집에서 가져왔어요.
+LUCA: Bene. Dividiamo il problema in tre pezzi: minaccia, vulnerabilità, tempo.
+> 좋아. 문제를 세 조각으로 나누자. 위협, 취약성, 시간이야.
+DARIO: Minaccia. L'agenzia ha preso il passaporto e ha prenotato il biglietto.
+> 위협부터요. 에이전시가 여권을 가져갔고 표도 예약했어요.
+LUCA: E ha mandato un uomo a controllare Ginevra.
+> 그리고 지네브라를 감시할 사람도 보냈지.
+DARIO: Esatto. Per me la minaccia è quattro su cinque.
+> 맞아요. 제 평가로는 위협이 오 점 만점에 사 점이에요.
+MARIA: Io metto quattro e mezzo. Dietro Paschi c'è una rete a Tunisi.
+> 저는 사 점 오로 하겠어요. 파스키 뒤에는 튀니스의 조직이 있어요.
+LUCA: Cioè? Che cosa sappiamo di quella rete?
+> 그러니까요? 그 조직에 대해 우리가 아는 게 뭐죠?
+MARIA: Niente. Per questo alzo il voto. Misuriamo un rischio, non scriviamo un romanzo.
+> 아무것도 없어요. 그래서 점수를 올려요. 우리는 소설이 아니라 위험을 재는 거예요.
+DARIO: Vulnerabilità: cinque su cinque, senza discussione.
+> 취약성은 오 점 만점에 오 점이고 토론할 것도 없어요.
+VITTORIA: Perché cinque? Spiegamelo in due frasi.
+> 왜 오 점이지? 두 문장으로 설명해 봐.
+DARIO: Ha ventiquattro anni, un debito che cresce ogni mese e il passaporto nel cassetto di un altro. In casa comune qualcuno conta le sue uscite.
+> 스물네 살에 달마다 불어나는 빚이 있고, 여권은 남의 서랍에 있어요. 공동 숙소에서는 누군가 그녀의 외출을 세요.
+LUCA: Moltiplichiamo come nel registro: quattro per cinque fa venti. Come giovedì.
+> 장부에서처럼 곱해 보자. 사 곱하기 오는 이십이야. 목요일과 같아.
+DARIO: Ma giovedì il registro non aveva la terza colonna.
+> 그런데 목요일 장부에는 세 번째 칸이 없었어요.
+LUCA: Appunto. Stasera la terza colonna comanda.
+> 바로 그거야. 오늘 밤은 그 세 번째 칸이 모든 걸 좌우해.
+VITTORIA: Il tempo, certo. È una porta che si chiude alle sei e quaranta. Dopo, siamo senza giurisdizione.
+> 시간 말이지. 여섯 시 사십 분에 닫히는 문이야. 그 뒤에는 우리 관할이 없어.
+DARIO: Allora il tempo è rosso. Lo scrivo con il pennarello rosso, comprato apposta.
+> 그럼 시간은 빨강이에요. 일부러 사 온 빨간 펜으로 쓸게요.
+LUCA: Hai anche qualcosa di positivo, oltre al pennarello?
+> 빨간 펜 말고 긍정적인 것도 있어?
+DARIO: Sì. Giovedì sera Francesca ha risposto al telefono. Una parte di lei cerca ancora una porta.
+> 네. 목요일 밤에 프란체스카가 전화를 받았어요. 그녀의 일부는 아직 문을 찾고 있어요.
+MARIA: Giusto, ma è un'ipotesi, non una promessa. Il piano deve valere anche se lei, al momento giusto, ha paura e dice di no.
+> 맞아요, 하지만 그건 가설이지 약속이 아니에요. 정작 그 순간 그녀가 겁이 나서 싫다고 해도 계획이 성립해야 한다는 뜻이에요.
+LUCA: Allora due regole per stasera. Prima: nessuno spinge Francesca, nemmeno per il suo bene.
+> 그럼 오늘 밤 규칙은 두 가지야. 첫째, 그녀를 위한다는 이유로도 아무도 프란체스카를 떠밀지 않아.
+VITTORIA: E qual è la seconda regola?
+> 둘째 규칙은 뭐지?
+LUCA: Niente contatto fisico, niente inseguimenti, niente porte sfondate. Se non è legale e gentile, non lo facciamo.
+> 신체 접촉도, 추격도, 부순 문도 없어. 합법적이고 다정하지 않은 일은 하지 않아.
+VITTORIA: Scrivilo nel verbale, Luca. E aggiungo che la tua faccia non deve comparire.
+> 조서에 적어, 루카. 그리고 덧붙이면 네 얼굴은 나와선 안 돼.
+LUCA: Perché non devo comparire?
+> 왜 제가 나오면 안 되죠?
+VITTORIA: Il principio del bersaglio. Tutti sanno che sei il collega di Ginevra: se ti vedono vicino a Francesca, capiscono dove guardare.
+> 표적 원칙이야. 다들 네가 지네브라의 동료라는 걸 알아. 프란체스카 옆에서 널 보면 어디를 봐야 하는지 바로 알지.
+LUCA: Lo so e lo accetto. Resterò dietro il vetro.
+> 알고 있고 받아들여요. 유리 뒤에 남아 있을게요.
+DARIO: Le somme, allora: minaccia quattro e mezzo, vulnerabilità cinque, tempo rosso.
+> 그럼 합산하면 위협 사 점 오, 취약성 오 점, 시간은 빨강이에요.
+MARIA: Sembra un brasato che non può aspettare.
+> 기다릴 수 없는 브라사토 같네요.
+DARIO: Esatto! Lo metti nel forno adesso, e non lo lasci mai senza qualcuno che lo guarda.
+> 맞아요! 지금 오븐에 넣고 지켜보는 사람 없이 두면 안 돼요.
+MARIA: Allora non perdiamo tempo. Chi chiamiamo per primo?
+> 그럼 시간 낭비하지 말아요. 누구에게 먼저 연락하죠?
+VITTORIA: Ho scritto ad Anselmi e a Marchesi, l'assistente sociale della Procura. Anselmi arriva fra venti minuti; Marchesi finisce la cena in piedi, in via Fiori Chiari.
+> 안셀미 검사님과 검찰 사회복지사 마르케시 박사님께 문자를 보냈어. 안셀미 검사님은 이십 분 뒤에 오고, 마르케시 박사님은 피오리 키아리 거리에서 저녁을 서서 마저 먹는대.
+LUCA: Mi piace già, la signora.
+> 벌써 그분이 마음에 드네요.
 # SCENE 2 — [일상] LA DOTTORESSA CHE MANGIA IN PIEDI
-MARCHESI: Buonasera a tutti, scusate il ritardo e il tovagliolo che ho ancora in tasca. Mi chiamo Elisa Marchesi, lavoro con la Procura da undici anni e, se avete un caffè, vi giuro che divento una persona migliore in dieci secondi.
-> 모두 안녕하세요, 늦어서 죄송하고 아직 주머니에 있는 냅킨도 죄송해요. 엘리사 마르케시이고 검찰과 십일 년째 일해요. 커피 있으면 십 초 만에 더 나은 사람이 된다고 맹세할게요.
-DARIO: Il caffè c'è, signora dottoressa, preso al bar della Pinacoteca in via Brera prima che chiudesse, e c'è anche un panino al prosciutto che ho preparato per le emergenze. Lo considero un'emergenza da un'ora e mezza, quindi lo mangi pure senza il minimo senso di colpa.
-> 커피 있어요, 박사님. 문 닫기 전에 브레라 거리 피나코테카 옆 바에서 받아 왔어요. 비상용으로 만든 햄 샌드위치도 있고요. 한 시간 반 전부터 비상이었다고 생각하니까 죄책감 없이 드세요.
-MARCHESI: Grazie, Dario, ho capito che qui si lavora bene. Ora, prima di parlare del piano, voglio che mi raccontiate Francesca in tre frasi, ma non quello che ha subito, perché non lo sappiamo e non lo chiederemo: voglio sapere chi è.
-> 고마워요, 다리오, 여기서는 일이 잘되겠네요. 계획 얘기 전에 프란체스카를 세 문장으로 들려주세요. 그녀가 겪은 일 말고요. 우리는 모르고 묻지도 않을 거니까요. 그녀가 어떤 사람인지 알고 싶어요.
-MARIA: Ha ventiquattro anni, parla un inglese perfetto, e Ginevra ci ha detto che porta sempre i cerotti nella borsa perché le scarpe che le danno sono sempre di mezza misura sbagliata. Ha una frase che ripete: «Il debito è come il caffè, quando pensi di averlo finito te ne serve un altro».
-> 스물네 살이고 영어가 완벽해요. 지네브라 말로는 늘 가방에 반창고를 갖고 다닌대요. 받는 구두가 항상 반 치수씩 안 맞아서요. 자주 하는 말이 있어요. «빚은 커피 같아서, 다 마셨다고 생각하면 또 한 잔이 나와».
-MARCHESI: Bene, questo mi dice molte cose: è lucida, ha umorismo, si prende cura di sé nei piccoli dettagli. Sono tre punti di forza e li useremo. La persona che sta bene un po' ha ancora la voce, e noi non dobbiamo togliergliela.
-> 좋아요, 많은 걸 알려 주네요. 또렷하고 유머가 있고 작은 부분에서 스스로를 챙겨요. 강점 세 가지이고 우리는 그걸 쓸 거예요. 조금이라도 괜찮은 사람에게는 아직 목소리가 있고, 우리는 그걸 빼앗으면 안 돼요.
-LUCA: Dottoressa, io sono quello che l'ha chiamata giovedì. Come devo comportarmi, se la incontro? Ho dieci domande in testa e immagino che nessuna sia quella giusta.
-> 박사님, 목요일에 그녀에게 전화한 사람이 접니다. 만나게 되면 어떻게 행동해야 하죠? 머릿속에 질문이 열 개 있는데 그중 맞는 건 하나도 없을 것 같아요.
-MARCHESI: Indovinato, nessuna è giusta, e te ne do una al posto delle dieci: «Come sta?». Non «che cosa le è successo», non «chi ha fatto cosa», non «per chi lavora». Chiedere «come sta» dice che la persona viene prima della storia.
-> 맞혔어요, 맞는 건 없고, 열 개 대신 하나를 드릴게요. «어떻게 지내세요?» 예요. «무슨 일을 겪었어요», «누가 뭘 했어요», «누구 밑에서 일해요»가 아니에요. «어떻게 지내세요»는 이야기보다 사람이 먼저라는 뜻이에요.
-MARIA: E dopo «come sta», si ascolta anche il silenzio. Ho imparato a non riempire il vuoto con una domanda, perché una domanda in più sembra una porta aperta, ma per chi ha paura è una corda tirata.
-> 그리고 «어떻게 지내세요» 뒤에는 침묵도 들어요. 빈 곳을 질문으로 채우지 않는 법을 배웠어요. 질문 하나 더는 열린 문처럼 보여도 겁먹은 사람에게는 당겨지는 줄이니까요.
-MARCHESI: Brava, Maria. Altra regola: nessuna pressione a testimoniare. La Procura le offrirà un percorso di protezione insieme a un servizio riconosciuto contro la tratta, e lei può accettarlo senza dire una parola su quello che è successo. Raccontare è una scelta, non il prezzo del letto.
-> 잘했어요, 마리아. 다른 규칙이에요. 증언하라는 압박은 없어요. 검찰은 인신매매에 대응하는 공인 서비스와 함께 보호 경로를 제안할 거고, 그녀는 겪은 일을 한마디도 하지 않고 받아들일 수 있어요. 이야기하는 건 선택이지 잠자리의 대가가 아니에요.
-LUCA: Quindi non possiamo dirle «ti proteggiamo se ci aiuti»? Mi sembrava un patto ragionevole, ma capisco già dalla sua faccia che mi sbaglio.
-> 그러니까 «도와주면 보호해 줄게»라고 말하면 안 되는 거군요? 합리적인 거래 같았는데 박사님 표정을 보니 벌써 틀렸다는 걸 알겠어요.
-MARCHESI: Ti sbagli in modo molto umano. Quella frase è lo stesso schema di Paschi, con una cravatta migliore: «ti do qualcosa e tu mi devi qualcosa». Se Francesca esce da una gabbia con un debito, ne entra in un'altra. La protezione è sua, a prescindere.
-> 아주 인간적으로 틀렸어요. 그 문장은 파스키와 같은 구조예요, 더 나은 넥타이만 맸을 뿐. «내가 뭘 주면 넌 나한테 빚진다»죠. 프란체스카가 빚을 지고 한 감옥에서 나오면 다른 감옥에 들어가는 거예요. 보호는 조건 없이 그녀의 것이에요.
-DARIO: Prendo nota, e mi vergogno un po' del mio schema Excel che ha una colonna «utilità». La cancello. Nel fascicolo, accanto al nome di Francesca, scrivo soltanto: «persona, ventiquattro anni, da rispettare».
-> 메모할게요, 그리고 «유용성» 열이 있던 제 엑셀 표가 조금 부끄러워요. 지울게요. 파일의 프란체스카 이름 옆에는 이렇게만 쓰겠어요. «사람, 스물네 살, 존중할 것».
-MARCHESI: Aggiungo la regola del consenso: ad ogni passo, qualcuno le chiede se è d'accordo. Per uscire dalla casa, per venire con noi, per dormire in un posto nuovo, per essere visitata da un medico, per parlare con una persona di fiducia. Se dice no, la porta rimane com'è, e non si discute.
-> 동의 규칙을 덧붙일게요. 단계마다 누군가 그녀에게 동의하는지 물어요. 집을 나설 때, 우리와 갈 때, 새 곳에서 잘 때, 의사의 진료를 받을 때, 믿을 만한 사람과 이야기할 때요. 싫다고 하면 문은 그대로 두고 따지지 않아요.
-LUCA: Va bene, e se dice no stasera e domattina è su un aereo? Voglio dirlo ad alta voce, perché è la domanda che mi tiene sveglio, e preferisco che l'abbiamo tutti davanti.
-> 알겠어요. 그런데 오늘 밤 싫다고 하고 내일 아침 비행기에 타면요? 소리 내어 말하고 싶어요. 저를 잠 못 들게 하는 질문이고 모두가 눈앞에 두는 게 낫겠어서요.
-MARCHESI: Allora risponde la legge e risponde la realtà: se è adulta e sceglie liberamente, non possiamo fermarla con la forza. Possiamo però fare in modo che scelga sapendo che esiste un'alternativa, e che qualcuno, nell'aeroporto, le dica una frase chiara, senza minacce. Una porta offerta è diversa da una porta forzata.
-> 그럼 법과 현실이 답해요. 성인이고 자유롭게 선택한다면 우리가 힘으로 막을 수는 없어요. 하지만 대안이 있다는 걸 알고 선택하게 할 수 있고, 공항에서 누군가 위협 없이 분명한 한마디를 해 줄 수 있어요. 내미는 문은 억지로 여는 문과 달라요.
-
+MARCHESI: Buonasera a tutti, scusate il ritardo. Ho ancora il tovagliolo in tasca.
+> 모두 안녕하세요, 늦어서 죄송해요. 아직 주머니에 냅킨이 있네요.
+DARIO: Benvenuta, dottoressa! Ecco il caffè del bar della Pinacoteca, in via Brera, e un panino al prosciutto per le emergenze.
+> 어서 오세요, 박사님! 브레라 거리 피나코테카 옆 바의 커피와, 비상용 햄 샌드위치예요.
+MARCHESI: Mi hai salvata! Mangio il panino senza sensi di colpa. Sono Elisa Marchesi, lavoro con la Procura da undici anni.
+> 살려 주셨네요! 죄책감 없이 샌드위치를 먹을게요. 엘리사 마르케시이고 검찰과 십일 년째 일하고 있어요.
+VITTORIA: Piacere. Come preferisce lavorare, dottoressa?
+> 반갑습니다. 박사님은 어떤 방식으로 일하시는 걸 선호하세요?
+MARCHESI: Prima voglio conoscere Francesca. Raccontatemela in tre frasi, ma non quello che ha subito. Non lo sappiamo e non lo chiederemo. Voglio sapere chi è.
+> 먼저 프란체스카를 알고 싶어요. 세 문장으로 들려주세요, 겪은 일 말고요. 우리는 모르고 묻지도 않을 거예요. 그녀가 어떤 사람인지 알고 싶어요.
+MARIA: Ha ventiquattro anni e parla un inglese perfetto.
+> 스물네 살이고 영어가 완벽해요.
+MARCHESI: E poi? Che altro mi dite?
+> 그리고요? 또 뭘 알려 주실 수 있죠?
+MARIA: Porta sempre i cerotti in borsa, perché le scarpe che le danno sono sbagliate. E dice: «Il debito è come il caffè: ne serve sempre un altro».
+> 늘 가방에 반창고를 갖고 다녀요, 받는 구두가 안 맞아서요. 그리고 이렇게 말해요. «빚은 커피 같아서 늘 한 잔이 더 필요해».
+MARCHESI: Molto bene. È lucida, ha umorismo e si cura nei piccoli dettagli.
+> 아주 좋아요. 또렷하고 유머가 있고 작은 부분에서 스스로를 챙겨요.
+LUCA: Sono tre punti di forza?
+> 강점 세 가지인가요?
+MARCHESI: Sì, e li useremo. Chi sta un po' bene ha ancora la voce, e noi non dobbiamo togliergliela.
+> 네, 그걸 쓸 거예요. 조금이라도 괜찮은 사람에게는 아직 목소리가 있고, 우리는 그걸 빼앗으면 안 돼요.
+LUCA: Dottoressa, sono io che l'ho chiamata giovedì. Se la incontro, come mi comporto?
+> 박사님, 목요일에 그녀에게 전화한 사람이 저예요. 만나게 되면 어떻게 해야 하죠?
+MARCHESI: Hai dieci domande in testa, vero? Nessuna è giusta. Te ne do una sola: «Come sta?»
+> 머릿속에 질문이 열 개 있죠? 맞는 건 하나도 없어요. 하나만 드릴게요. «어떻게 지내세요?»
+LUCA: È davvero solo questo?
+> 정말 그것뿐이에요?
+MARCHESI: Non «che cosa le è successo», non «per chi lavora». «Come sta?» dice che la persona viene prima della storia.
+> «무슨 일을 겪었어요», «누구 밑에서 일해요»가 아니에요. «어떻게 지내세요?»는 이야기보다 사람이 먼저라는 뜻이에요.
+MARIA: E dopo «come sta», si ascolta anche il silenzio.
+> 그리고 «어떻게 지내세요?» 뒤에는 침묵도 들어요.
+LUCA: Senza riempirlo con un'altra domanda?
+> 다른 질문으로 채우지 않고요?
+MARIA: Esatto. Per chi ha paura, una domanda in più è una corda tirata.
+> 맞아요. 겁먹은 사람에게 질문 하나 더는 당겨지는 줄이에요.
+MARCHESI: Brava, Maria. Altra regola: nessuna pressione a testimoniare.
+> 잘했어요, 마리아. 다른 규칙이에요. 증언하라는 압박은 없어요.
+LUCA: Nemmeno un piccolo aiuto?
+> 작은 도움도 안 되나요?
+MARCHESI: La Procura le offre un percorso di protezione, con un servizio riconosciuto contro la tratta. Lei può accettarlo senza dire una parola.
+> 검찰은 인신매매에 대응하는 공인 서비스와 함께 보호 경로를 제안해요. 그녀는 한마디도 하지 않고 받아들일 수 있어요.
+MARIA: Raccontare è una scelta, non il prezzo del letto.
+> 이야기하는 건 선택이지 잠자리의 대가가 아니에요.
+LUCA: Quindi non posso dirle «ti proteggiamo se ci aiuti»? Mi sembrava un patto ragionevole.
+> 그러니까 «도와주면 보호해 줄게»라고 말하면 안 되나요? 합리적인 거래 같았는데요.
+MARCHESI: È lo stesso schema di Paschi, con una cravatta migliore.
+> 파스키와 같은 구조예요, 더 나은 넥타이만 맸을 뿐.
+LUCA: In che senso, dottoressa?
+> 무슨 뜻이죠, 박사님?
+MARCHESI: «Ti do qualcosa e tu mi devi qualcosa.» Se esce da una gabbia con un debito, entra in un'altra.
+> «내가 뭘 주면 넌 나한테 빚진다»예요. 빚을 지고 한 감옥에서 나오면 다른 감옥에 들어가는 거죠.
+DARIO: Prendo nota, e mi vergogno: nel mio Excel c'era una colonna «utilità». La cancello e scrivo: «persona, ventiquattro anni, da rispettare».
+> 메모할게요, 그리고 부끄러워요. 제 엑셀에 «유용성» 열이 있었거든요. 그걸 지우고 이렇게 쓸게요. «사람, 스물네 살, 존중할 것».
+MARCHESI: Bene. Aggiungo la regola del consenso: a ogni passo qualcuno le chiede se è d'accordo. Se dice no, la porta resta com'è.
+> 좋아요. 동의 규칙을 덧붙일게요. 단계마다 누군가 그녀에게 동의하는지 물어요. 싫다고 하면 문은 그대로 두어요.
+LUCA: E se stasera dice no, e domattina sale su quell'aereo? È la domanda che mi tiene sveglio.
+> 그런데 오늘 밤 싫다고 하고 내일 아침 그 비행기에 타면요? 저를 잠 못 들게 하는 질문이에요.
+MARCHESI: Se è adulta e sceglie liberamente, non possiamo fermarla con la forza.
+> 성인이고 자유롭게 선택한다면 힘으로 막을 수는 없어요.
+LUCA: Quindi non possiamo fare niente?
+> 그럼 아무것도 못 하는 건가요?
+MARCHESI: Possiamo far sì che scelga sapendo che esiste un'alternativa. Una porta offerta è diversa da una porta forzata.
+> 대안이 있다는 걸 알고 선택하게 할 수는 있어요. 내미는 문은 억지로 여는 문과 달라요.
+MARIA: E in aeroporto qualcuno le dice una frase chiara, senza minacce.
+> 그리고 공항에서 누군가 위협 없이 분명한 한마디를 해 줘요.
 # SCENE 3 — IL PIANO DI PROTEZIONE
-ANSELMI: Buonasera. Ho letto il fascicolo in macchina, e sono qui per dare una cornice: autorizzo un contatto per offrire il percorso di protezione, con la presenza della dottoressa Marchesi e di un servizio riconosciuto contro la tratta. Niente costrizione, niente trucchi che violino i suoi diritti, e tutto scritto.
-> 안녕하세요. 차 안에서 파일을 읽었고 틀을 주려고 왔어요. 마르케시 박사와 인신매매 대응 공인 서비스가 함께하는 조건으로, 보호 경로를 제안하는 접촉을 허가해요. 강제도, 그녀의 권리를 해치는 속임수도 없고 모든 건 서면으로 해요.
-VITTORIA: Dottoressa, la ringrazio. Abbiamo diviso il lavoro in cinque capitoli: luogo sicuro, comunicazioni, documenti, chi sa che cosa, e sostegno medico e psicologico. Proponiamo di usare la regola della porta unica, ma Luca vorrebbe sentire prima il suo parere.
-> 검사님 감사합니다. 작업을 다섯 장으로 나눴어요. 안전한 장소, 통신, 서류, 누가 무엇을 아는가, 그리고 의료와 심리 지원이에요. 단일 문 규칙을 쓰자고 제안하는데 루카가 먼저 검사님 의견을 듣고 싶어 해요.
-LUCA: La porta unica significa che, intorno a Francesca, c'è una sola persona che parla con lei e fa da filtro per tutti gli altri. Se dieci persone la cercano con dieci tonalità diverse, per lei è un'altra pressione, anche se ognuna è gentile.
-> 단일 문은 프란체스카 주위에 그녀와 이야기하고 나머지를 걸러 주는 사람이 한 명뿐이라는 뜻이에요. 열 사람이 열 가지 어조로 찾으면, 하나하나는 친절해도 그녀에게는 또 다른 압박이에요.
-MARCHESI: Brava sintesi, e la persona sono io, almeno per le prime ventiquattro ore, con Maria come seconda presenza se Francesca la sceglie. Nessun altro entra nella stanza senza che io lo dica a lei prima: «Chi è, perché viene, quanto resta, e può dire di no».
-> 좋은 요약이에요. 그 사람은 적어도 첫 스물네 시간은 저고, 프란체스카가 원하면 마리아가 두 번째로 곁에 있어요. 제가 먼저 그녀에게 «누구이고, 왜 오고, 얼마나 머무르는지, 싫다고 해도 된다»고 말하기 전에는 아무도 방에 들어오지 않아요.
-DARIO: Per il luogo sicuro, ho una soluzione che non è un albergo e non è un ufficio: un appartamento vuoto di proprietà di un ente, al secondo piano, con due uscite e un portiere che non è un portiere, ma una donna di sessant'anni che sa fare i biscotti e leggere le persone.
-> 안전한 장소로는 호텔도 사무실도 아닌 곳이 있어요. 기관 소유의 빈 아파트인데 이 층이고 출구가 두 개이며 관리인은 관리인이 아니라 쿠키를 굽고 사람을 읽을 줄 아는 예순 살 여성이에요.
-MARIA: Benissimo. Sulle comunicazioni: Francesca consegna il telefono dell'agenzia, che potrebbe avere un localizzatore, e noi gliene diamo uno nuovo, senza app e con quattro numeri in rubrica: la dottoressa, io, un medico e un'avvocata. Il suo telefono vecchio non lo spegniamo subito, lo lasciamo in un posto normale, in una borsa, per sembrare ancora lì.
-> 아주 좋아요. 통신은요. 프란체스카는 위치 추적기가 있을지 모를 에이전시 폰을 넘기고, 우리는 앱 없이 번호 네 개만 든 새 폰을 줘요. 박사님, 저, 의사, 변호사예요. 옛 폰은 바로 끄지 않고 평범한 곳, 가방 속에 두어 아직 거기 있는 것처럼 보이게 해요.
-ANSELMI: Attenzione, Maria: non toccate il telefono dell'agenzia in modo da alterarlo, e se lo portate via deve esserci un verbale. Lasciarlo in borsa va bene solo se Francesca è d'accordo. Per i documenti, il passaporto resta un problema che risolveremo con la via legale, non con una visita notturna all'ufficio.
-> 마리아, 주의해요. 에이전시 폰을 변경될 방식으로 만지지 말고, 가져가면 조서가 있어야 해요. 가방에 두는 건 프란체스카가 동의할 때만 괜찮아요. 서류는요, 여권은 한밤의 사무실 방문이 아니라 합법적 경로로 풀 문제로 남아요.
-LUCA: Quindi nessuno ruba un passaporto e nessuno apre un cassetto. Francesca sa che cosa ha in mano? Una fotocopia in una scarpa, un numero scritto sul braccio, una carta d'identità scaduta? Non lo sappiamo, e non lo chiediamo con la forza.
-> 그러니 누구도 여권을 훔치지 않고 서랍을 열지 않아요. 프란체스카가 손에 뭘 갖고 있는지는 아나요? 신발 속 사본, 팔에 쓴 번호, 만료된 신분증? 우리는 모르고 힘으로 묻지도 않아요.
-MARCHESI: Le dirò che dal punto di vista legale può chiedere un nuovo documento attraverso il percorso, e che per ora le basta il suo nome. Chi sa che cosa: solo cinque persone sanno dove sta stanotte, e nessuna lo scrive in un messaggio. La conoscenza è come la panna, si rovina se la lasci fuori dal frigo.
-> 법적으로는 이 경로를 통해 새 서류를 요청할 수 있고 지금은 이름만으로 충분하다고 말해 줄게요. 누가 아느냐는, 오늘 밤 그녀가 어디 있는지 아는 사람은 다섯 명뿐이고 누구도 메시지로 적지 않아요. 지식은 생크림 같아서 냉장고 밖에 두면 상해요.
-VITTORIA: Le cinque persone sono: Anselmi, Marchesi, Maria, io e la signora dei biscotti. Dario conosce la strada, non il numero civico. Luca non sa nemmeno in quale quartiere la portiamo, e sarà un sollievo per tutti, soprattutto per lui.
-> 그 다섯 사람은 안셀미, 마르케시, 마리아, 나, 그리고 쿠키 아주머니예요. 다리오는 길은 알아도 번지수는 몰라요. 루카는 어느 동네로 데려가는지도 몰라야 하고, 그게 모두에게, 특히 그에게 위안일 거예요.
-LUCA: Accetto, e vi confesso che è una sensazione nuova: non sapere dove va una persona di cui mi importa. Se per proteggere devo restare ignorante, sarò l'ignorante migliore della Lombardia.
-> 받아들여요, 고백하자면 새로운 느낌이에요. 마음 쓰이는 사람이 어디로 가는지 모른다는 건요. 보호하려고 모르는 게 필요하다면 롬바르디아에서 제일 훌륭한 무지한 사람이 되겠어요.
-MARCHESI: Sostegno medico e psicologico: domani mattina, solo se vuole, una visita generale con una dottoressa che non scrive niente senza il suo permesso. Poi un colloquio con una psicologa del servizio, quando se la sente, perché la tensione che adesso la tiene in piedi, dopo, cade tutta insieme.
-> 의료와 심리 지원은요. 내일 아침, 원할 때만, 그녀의 허락 없이는 아무것도 기록하지 않는 의사의 일반 검진을 해요. 그다음엔 마음이 내킬 때 서비스 심리상담사와 면담해요. 지금 그녀를 버티게 하는 긴장은 나중에 한꺼번에 무너지니까요.
-ANSELMI: Il percorso di protezione dà anche una tutela sul piano legale: un permesso di restare, se serve, un aiuto per il lavoro e per la casa, un avvocato che non è quello dell'agenzia. Non vi dico i dettagli, che sono materia mia e non vostra, ma dite a Francesca che esistono, e che non sono un ricatto.
-> 보호 경로는 법적 보호도 줘요. 필요하면 머물 수 있는 자격, 일과 주거 지원, 에이전시 쪽이 아닌 변호사요. 세부 사항은 여러분이 아니라 제 몫이니 말하지 않겠지만, 프란체스카에게 그런 게 존재하고 협박이 아니라는 걸 전해 주세요.
-DARIO: Posso chiedere come si spiega, a una ragazza spaventata, che esiste un avvocato che non è quello dell'agenzia, senza che sembri un'altra trappola? Io avrei paura di tutto, anche del tè con il limone.
-> 겁먹은 아가씨에게 에이전시 쪽이 아닌 변호사가 있다고 함정처럼 들리지 않게 어떻게 설명하죠? 저라면 레몬차까지 포함해서 다 무서울 것 같아요.
-MARCHESI: Lo si spiega con la verità e con i tempi lenti: «Non deve decidere niente adesso. Le dico che cosa esiste, e lei lo sceglie quando vuole». E con una cosa concreta, un tè caldo. Il tè non è mai una trappola, a meno che lo faccia Dario.
-> 진실과 느린 속도로 설명해요. «지금 아무것도 정하지 않아도 돼요. 무엇이 있는지 말씀드리고 선택은 원하실 때 하세요.» 그리고 구체적인 것, 따뜻한 차 한 잔이요. 차는 절대 함정이 아니에요, 다리오가 끓이는 게 아니라면요.
-
+ANSELMI: Buonasera. Ho letto il fascicolo in macchina. Autorizzo un contatto per offrire il percorso di protezione, con la dottoressa Marchesi e un servizio riconosciuto contro la tratta.
+> 안녕하세요. 차 안에서 파일을 읽었어요. 마르케시 박사와 인신매매 대응 공인 서비스가 함께하는 조건으로 보호 경로를 제안하는 접촉을 허가해요.
+LUCA: E quali sono i limiti?
+> 그럼 한계는 뭐죠?
+ANSELMI: Niente costrizione, niente trucchi che violino i suoi diritti. E tutto per iscritto.
+> 강제도, 그녀의 권리를 해치는 속임수도 없어요. 그리고 모든 건 서면으로 해요.
+VITTORIA: Abbiamo cinque capitoli: luogo sicuro, comunicazioni, documenti, chi sa che cosa, sostegno medico e psicologico. Luca spiega la regola della porta unica.
+> 다섯 장이에요. 안전한 장소, 통신, 서류, 누가 무엇을 아는가, 의료와 심리 지원이요. 단일 문 규칙은 루카가 설명할 거예요.
+LUCA: La regola della porta unica significa che intorno a Francesca c'è una sola persona che parla con lei.
+> 단일 문 규칙은 프란체스카 주위에 그녀와 이야기하는 사람이 한 명뿐이라는 뜻이에요.
+ANSELMI: E tutti gli altri?
+> 그럼 다른 사람들은요?
+LUCA: Passano tutti attraverso quella persona. Dieci persone con dieci toni diversi sono un'altra pressione, anche se gentili.
+> 모두 그 사람을 거쳐요. 열 사람이 열 가지 어조로 다가오면, 친절해도 또 다른 압박이에요.
+MARCHESI: Buona sintesi. La persona sono io, almeno per le prime ventiquattro ore.
+> 좋은 요약이에요. 그 사람은 적어도 첫 스물네 시간은 저예요.
+MARIA: E io sono la seconda presenza, se Francesca mi sceglie.
+> 그리고 프란체스카가 저를 고르면 제가 두 번째로 곁에 있어요.
+MARCHESI: Nessuno entra nella stanza senza che io le dica prima: «Chi è, perché viene, quanto resta, e può dire di no». Dario, il luogo sicuro?
+> 제가 먼저 «누구이고, 왜 오고, 얼마나 머무르는지, 싫다고 해도 된다»고 말하기 전에는 아무도 방에 들어오지 않아요. 다리오, 안전한 장소는요?
+DARIO: Un appartamento vuoto di un ente, al secondo piano, con due uscite. La custode è una signora di sessant'anni che fa i biscotti e legge le persone.
+> 기관 소유의 빈 아파트예요. 이 층이고 출구가 두 개예요. 관리인은 쿠키를 굽고 사람을 읽을 줄 아는 예순 살 여성이에요.
+MARIA: Benissimo. Comunicazioni: Francesca consegna il telefono dell'agenzia, che potrebbe avere un localizzatore.
+> 아주 좋아요. 통신이에요. 프란체스카는 위치 추적기가 있을 수 있는 에이전시 폰을 넘겨요.
+LUCA: E in cambio, che cosa riceve?
+> 그 대신 뭘 받나요?
+MARIA: Un telefono nuovo, senza app, con quattro numeri: la dottoressa, io, un medico e un'avvocata.
+> 앱 없는 새 폰에 번호 네 개를 넣어 줘요. 박사님, 저, 의사, 변호사요.
+ANSELMI: Attenzione: il vecchio telefono non va alterato. Se lo portate via, serve un verbale.
+> 주의해요. 옛 폰을 변경하면 안 돼요. 가져가면 조서가 있어야 해요.
+MARIA: Lasciarlo in borsa, per sembrare ancora lì?
+> 아직 거기 있는 것처럼 보이게 가방에 두는 건요?
+ANSELMI: Va bene solo se Francesca è d'accordo. Il passaporto lo risolviamo per via legale, non con una visita notturna all'ufficio.
+> 프란체스카가 동의할 때만 괜찮아요. 여권은 합법적인 경로로 풀어요. 한밤의 사무실 방문으로가 아니라요.
+LUCA: Quindi nessuno ruba un passaporto e nessuno apre un cassetto.
+> 그러니 누구도 여권을 훔치지 않고 서랍을 열지 않는 거네요.
+MARCHESI: Esatto. Per ora a Francesca basta il suo nome. Poi chiederà un nuovo documento attraverso il percorso.
+> 맞아요. 지금 프란체스카에게는 이름이면 충분해요. 그다음에 이 경로로 새 서류를 요청하게 돼요.
+DARIO: E chi sa che cosa?
+> 그럼 누가 무엇을 알죠?
+MARCHESI: Solo cinque persone sanno dove sta stanotte. E nessuna lo scrive in un messaggio.
+> 오늘 밤 그녀가 어디 있는지 아는 사람은 다섯 명뿐이에요. 그리고 누구도 메시지로 적지 않아요.
+VITTORIA: Anselmi, Marchesi, Maria, io e la signora dei biscotti. Luca non sa nemmeno in quale quartiere la portiamo.
+> 안셀미, 마르케시, 마리아, 나, 그리고 쿠키 아주머니. 루카는 어느 동네로 데려가는지도 몰라.
+LUCA: Lo accetto. È una sensazione nuova, non sapere dove va una persona a cui tengo. Sarò l'ignorante migliore della Lombardia.
+> 받아들일게요. 마음 쓰이는 사람이 어디로 가는지 모른다는 건 새로운 느낌이에요. 롬바르디아에서 제일 훌륭한 무지한 사람이 되겠어요.
+MARCHESI: Sostegno medico: domani mattina, solo se vuole, una visita con una dottoressa.
+> 의료 지원이에요. 내일 아침, 원할 때만, 여의사의 검진을 받아요.
+MARIA: Che non scrive niente senza il suo permesso.
+> 그분은 그녀의 허락 없이는 아무것도 기록하지 않아요.
+MARCHESI: Poi un colloquio con una psicologa, quando se la sente. La tensione che adesso la tiene in piedi, dopo cade tutta insieme.
+> 그다음엔 마음이 내킬 때 심리상담사와 면담해요. 지금 그녀를 버티게 하는 긴장은 나중에 한꺼번에 무너지니까요.
+ANSELMI: Il percorso di protezione dà anche una tutela legale: un permesso di restare, aiuto per lavoro e casa, un avvocato che non è quello dell'agenzia.
+> 보호 경로는 법적 보호도 줘요. 머물 수 있는 자격, 일과 주거 지원, 에이전시 쪽이 아닌 변호사요.
+LUCA: E quali sono i dettagli?
+> 그럼 세부 사항은요?
+ANSELMI: Sono materia mia. Voi dite a Francesca che esistono, e che non sono un ricatto.
+> 제 몫이에요. 여러분은 프란체스카에게 그런 게 있고 협박이 아니라고만 전해 주세요.
+DARIO: Come si spiega a una ragazza spaventata che esiste un avvocato che non è quello dell'agenzia? Io avrei paura anche del tè al limone.
+> 겁먹은 아가씨에게 에이전시 쪽이 아닌 변호사가 있다고 어떻게 설명하죠? 저라면 레몬차도 무서울 것 같아요.
+MARCHESI: Con la verità e con tempi lenti: «Non deve decidere niente adesso. Le dico che cosa esiste, e lei sceglie quando vuole».
+> 진실과 느린 속도로요. «지금 아무것도 정하지 않아도 돼요. 무엇이 있는지 말씀드리고, 선택은 원하실 때 하세요.»
+MARIA: E con qualcosa di concreto, no?
+> 그리고 구체적인 것도 함께요, 그렇죠?
+MARCHESI: Un tè caldo. Il tè non è mai una trappola, a meno che lo faccia Dario.
+> 따뜻한 차 한 잔이요. 차는 절대 함정이 아니에요, 다리오가 끓이는 게 아니라면요.
 # SCENE 4 — IL BERSAGLIO E I PIANI B E C
-VITTORIA: Dividiamo i ruoli, e lo faccio ad alta voce perché il silenzio qui sarebbe un lusso. Maria è con la dottoressa Marchesi dentro il percorso. Dario è in strada, nel furgone, come sempre. Sergio, il segretario, lo seguiamo noi, e Ginevra rimane nel ruolo che ha scelto.
-> 역할을 나눌게. 소리 내어 하는 건 여기서 침묵은 사치이기 때문이야. 마리아는 마르케시 박사와 함께 보호 경로 안에 있어. 다리오는 늘 그렇듯 거리의 밴에 있어. 비서 세르조는 우리가 따라붙고, 지네브라는 스스로 고른 역할에 남아.
-GINEVRA: Ho detto di sì, e voglio che sia scritto che l'ho detto io. Dovrò camminare con Francesca fino alla farmacia, e dovrò comportarmi come se fosse una sera qualsiasi, con le mie battute stupide e il mio rossetto sbagliato. È la cosa che so fare meglio.
-> 제가 하겠다고 했고 제가 말했다고 적어 주세요. 프란체스카와 약국까지 걷고, 평소와 같은 저녁인 척 제 시시한 농담과 어울리지 않는 립스틱으로 행동해야 해요. 제가 제일 잘하는 일이에요.
-MARCHESI: Ginevra, prima di accettare, la domanda è un'altra: come sta lei? Perché stasera lei porta in giro un'altra persona, e dopo dovrà tornare nella stessa casa, con un segretario che la osserva. Non è un compito piccolo.
-> 지네브라 씨, 수락하기 전에 질문이 달라요. 본인은 어떻게 지내세요? 오늘 밤 다른 사람을 데리고 다녀야 하고 그 뒤에는 지켜보는 비서가 있는 같은 집에 돌아가야 하니까요. 작은 일이 아니에요.
-GINEVRA: Sto tremando, ma ho le mani in tasca e nessuno lo vede. Le dico la verità: se non lo faccio, non dormirò più. Quindi lo faccio per lei, ma anche per me. Spero che Francesca capisca che non è un tradimento, è soltanto una porta aperta dall'interno.
-> 떨고 있지만 손을 주머니에 넣어서 아무도 못 봐요. 솔직히 말하면 안 하면 다시는 못 잘 거예요. 그러니 그녀를 위해, 그리고 저를 위해 해요. 프란체스카가 이게 배신이 아니라 안에서 열리는 문일 뿐이라는 걸 알았으면 좋겠어요.
-LUCA: Una porta aperta dall'interno: me la segno per il prossimo piano. Ginevra, la regola rimane: se Sergio ti chiede qualcosa che non hai previsto, non improvvisi, rispondi «devo chiamare la zia Ada» e basta. E io non ci sono, nemmeno con il cappello.
-> 안에서 열리는 문이라, 다음 계획을 위해 그 표현을 적어 둘게요. 지네브라 씨, 규칙은 그대로예요. 세르조가 예상 밖의 걸 물으면 즉흥으로 하지 말고 «아다 이모에게 전화해야 해요»라고만 하세요. 그리고 저는 그 자리에 없는 사람이에요, 모자를 써도요.
-MARIA: Piano B, visto che nessun piano sopravvive al primo caffè. Se Francesca dice di no in farmacia, la farmacista le dà il cerotto, il tè e un numero scritto su un biglietto, e lei torna a casa con Ginevra. Nessuno la tocca e nessuno la insegue. Il biglietto lo nasconde nella scarpa.
-> 어떤 계획도 첫 커피를 못 견디니 계획 B예요. 프란체스카가 약국에서 싫다고 하면 약사가 반창고와 차와 번호가 적힌 쪽지를 주고 그녀는 지네브라와 집에 돌아가요. 아무도 건드리지 않고 아무도 쫓지 않아요. 쪽지는 신발에 숨겨요.
-DARIO: Piano C, il più noioso e il più importante: all'aeroporto, domani alle quattro e mezza, un'operatrice del servizio e una poliziotta in borghese si presentano a Malpensa, cercano Francesca prima del banco del check-in e le dicono una frase sola: «Se vuole parlare, ci sono». Se dice no, la lasciano passare e annotano l'orario.
-> 계획 C는 가장 지루하고 가장 중요해요. 내일 새벽 네 시 반 말펜사에 서비스 상담원과 사복 경찰이 나와 체크인 카운터 앞에서 프란체스카를 찾아 한 문장만 말해요. «말하고 싶으시면 저희가 있어요.» 싫다고 하면 보내 주고 시각을 기록해요.
-VITTORIA: E ricordate che «lasciarla passare» non è fallire: è la parte più difficile dell'etica. Se togliamo la scelta a una persona per salvarla, la salviamo da una gabbia e la mettiamo in un'altra, con la nostra firma sul cancello.
-> 그리고 «보내 주는 것»은 실패가 아니라 윤리의 가장 어려운 부분이야. 사람을 구하려고 선택을 빼앗으면 한 감옥에서 구해 내 우리 서명이 붙은 다른 대문 안에 넣는 거야.
-ANSELMI: Concordo, e aggiungo il quarto punto che nessuno ha detto: se Francesca accetta, deve poterlo fare in modo che il suo gesto non sembri una fuga organizzata dalla polizia. Per Paschi dev'essere una serata che finisce male: un piede, una farmacia, un taxi, e una mattina in cui la ragazza non c'è.
-> 동의하고, 아무도 말하지 않은 네 번째 항목을 덧붙여요. 프란체스카가 수락한다면 그 행동이 경찰이 조직한 탈출처럼 보이지 않아야 해요. 파스키에게는 나쁘게 끝난 저녁이어야 해요. 발, 약국, 택시, 그리고 아가씨가 없는 아침이요.
-LUCA: E come lo spieghiamo a Sergio, se la sera finisce in una farmacia? Perché Sergio non è uno stupido: guarda gli orari e guarda i piedi, e se un piede cambia il passo, lui se ne accorge prima di me.
-> 저녁이 약국에서 끝나면 세르조에게는 어떻게 설명하죠? 세르조는 바보가 아니에요. 시간과 발을 보고, 발걸음이 바뀌면 저보다 먼저 알아채요.
-GINEVRA: Con una scusa vera, e per fortuna ne ho una: ieri Francesca aveva una vescica sotto il tallone e si è tolta la scarpa a cena. Sergio l'ha visto, perché ha riso. Stasera dico che la ferita è peggiorata, e che la farmacista la manda al pronto soccorso con un taxi. Un fatto che sta in piedi.
-> 진짜 핑계로요, 다행히 하나 있어요. 어제 프란체스카가 발뒤꿈치에 물집이 생겨 저녁 먹다 신발을 벗었어요. 세르조가 봤고 웃었어요. 오늘 밤 상처가 나빠져서 약사가 택시로 응급실에 보낸다고 말할게요. 서 있는 사실이에요.
-VITTORIA: Perfetto, e un'ultima regola per la squadra: nessuno corre, nemmeno se vede qualcosa. Se qualcosa va storto, si cammina con tranquillità fino al punto di incontro e si respira. Un inseguimento è la dimostrazione che la preparazione è finita male.
-> 완벽해, 그리고 팀을 위한 마지막 규칙이야. 뭔가 보여도 아무도 뛰지 않아. 잘못되면 침착하게 접선 지점까지 걷고 숨을 쉬어. 추격은 준비가 잘못 끝났다는 증거야.
-MARCHESI: Allora chiudiamo con il consenso, perché senza quello non ho niente da offrire: stasera chiederò a Francesca tre cose. «Vuole che parliamo?», «Vuole venire con noi?», «Vuole che le spieghi che cosa succede dopo?». Tre domande, tre «sì» possibili, tre «no» ugualmente validi.
-> 그럼 동의로 마무리하죠. 그게 없으면 제가 줄 게 없으니까요. 오늘 밤 프란체스카에게 세 가지를 물을게요. «이야기해 볼까요?», «우리와 가고 싶으세요?», «그다음에 어떻게 되는지 설명해 드릴까요?». 질문 세 개, 가능한 «네» 세 개, 똑같이 유효한 «아니요» 세 개요.
-
+VITTORIA: Dividiamo i ruoli. Maria sta con la dottoressa Marchesi, dentro il percorso.
+> 역할을 나눌게. 마리아는 마르케시 박사와 함께 보호 경로 안에 있어.
+DARIO: Io sono in strada, nel furgone, come sempre.
+> 저는 늘 그렇듯 거리의 밴에 있어요.
+VITTORIA: Sergio lo seguiamo noi. E Ginevra?
+> 세르조는 우리가 따라붙어. 지네브라는?
+GINEVRA: Io rimango nel ruolo che ho scelto. Ho detto di sì, e voglio che sia scritto.
+> 저는 스스로 고른 역할에 남아요. 제가 하겠다고 했고, 그렇게 적어 주세요.
+MARCHESI: Ginevra, prima di accettare, un'altra domanda: come sta lei?
+> 지네브라 씨, 수락하기 전에 다른 질문이에요. 본인은 어떻게 지내세요?
+GINEVRA: Sto tremando, ma ho le mani in tasca e nessuno lo vede.
+> 떨고 있지만 손을 주머니에 넣어서 아무도 못 봐요.
+MARCHESI: Stasera porta in giro un'altra persona, e dopo torna nella stessa casa. Non è un compito piccolo.
+> 오늘 밤 다른 사람을 데리고 다니고, 그 뒤에 같은 집으로 돌아가야 해요. 작은 일이 아니에요.
+GINEVRA: Se non lo faccio, non dormirò più: lo faccio per lei e per me. Non è un tradimento, è una porta aperta dall'interno.
+> 안 하면 다시는 못 잘 거예요. 그녀를 위해, 그리고 저를 위해 해요. 배신이 아니라 안에서 열리는 문이에요.
+LUCA: Una porta aperta dall'interno: me la segno. Ginevra, se Sergio chiede qualcosa di imprevisto, non improvvisi: dica «devo chiamare la zia Ada».
+> 안에서 열리는 문이라, 적어 둘게요. 지네브라 씨, 세르조가 예상 밖의 걸 물으면 즉흥으로 하지 말고 «아다 이모에게 전화해야 해요»라고 하세요.
+MARIA: Piano B, visto che nessun piano sopravvive al primo caffè.
+> 어떤 계획도 첫 커피를 못 견디니까 계획 B예요.
+DARIO: Cioè, come funziona questo piano?
+> 그러니까 그 계획은 어떻게 돌아가요?
+MARIA: Se Francesca dice no, la farmacista le dà un cerotto, un tè e un numero su un biglietto. Poi torna a casa con Ginevra.
+> 프란체스카가 싫다고 하면 약사가 반창고와 차와 번호가 적힌 쪽지를 줘요. 그다음 지네브라와 집에 돌아가요.
+DARIO: Piano C: il più noioso e il più importante. Domani, alle quattro e mezza, a Malpensa, prima del check-in.
+> 계획 C는 가장 지루하고 가장 중요해요. 내일 새벽 네 시 반, 말펜사, 체크인 전이에요.
+MARIA: Un'operatrice del servizio e una poliziotta in borghese cercano Francesca. Le dicono una frase sola.
+> 서비스 상담원과 사복 여경이 프란체스카를 찾아요. 한 문장만 말해요.
+DARIO: «Se vuole parlare, ci siamo.» Se dice no, la lasciano passare e annotano l'orario.
+> «말하고 싶으시면 저희가 있어요.» 싫다고 하면 보내 주고 시각을 기록해요.
+LUCA: La lasciano passare davvero?
+> 정말 보내 주나요?
+VITTORIA: «Lasciarla passare» non è fallire. È la parte più difficile dell'etica.
+> «보내 주는 것»은 실패가 아니야. 윤리의 가장 어려운 부분이지.
+LUCA: Perché non è un fallimento?
+> 왜 실패가 아니죠?
+VITTORIA: Se togliamo la scelta a una persona per salvarla, la mettiamo in un'altra gabbia, con la nostra firma sul cancello.
+> 사람을 구하려고 선택을 빼앗으면, 우리 서명이 붙은 다른 감옥에 넣는 거야.
+ANSELMI: Concordo. Il suo gesto non deve sembrare una fuga organizzata dalla polizia: per Paschi dev'essere una serata che finisce male.
+> 동의해요. 그녀의 행동이 경찰이 조직한 탈출처럼 보이면 안 돼요. 파스키에게는 나쁘게 끝난 저녁이어야 해요.
+LUCA: E come lo spieghiamo a Sergio? Non è stupido: guarda gli orari e guarda i piedi.
+> 세르조에게는 어떻게 설명하죠? 바보가 아니에요. 시간과 발을 보거든요.
+GINEVRA: Con una scusa vera. Ieri Francesca aveva una vescica e si è tolta la scarpa a cena.
+> 진짜 핑계로요. 어제 프란체스카가 발에 물집이 생겨서 저녁 먹다 신발을 벗었어요.
+LUCA: E Sergio l'ha visto?
+> 세르조가 봤나요?
+GINEVRA: Sì, e ha riso. Stasera dico che la ferita è peggiorata e la farmacista la manda al pronto soccorso, in taxi.
+> 네, 웃었어요. 오늘 밤엔 상처가 나빠져서 약사가 택시로 응급실에 보낸다고 말할게요.
+VITTORIA: Perfetto. Ultima regola per la squadra: nessuno corre, nemmeno se vede qualcosa.
+> 완벽해. 팀을 위한 마지막 규칙이야. 뭔가 보여도 아무도 뛰지 않아.
+DARIO: Nessuno corre. E se va storto?
+> 아무도 뛰지 않는다. 그런데 잘못되면요?
+VITTORIA: Si cammina con tranquillità fino al punto d'incontro e si respira. Un inseguimento vuol dire che la preparazione è finita male.
+> 침착하게 접선 지점까지 걷고 숨을 쉬어. 추격은 준비가 잘못 끝났다는 뜻이야.
+MARCHESI: Chiudiamo con il consenso. Stasera chiedo a Francesca tre cose: se vuole parlare, se vuole venire con noi, se vuole sapere che cosa succede dopo.
+> 동의로 마무리하죠. 오늘 밤 프란체스카에게 세 가지를 물어요. 이야기하고 싶은지, 우리와 가고 싶은지, 그다음 일을 알고 싶은지요.
+MARIA: Tre domande, tre «sì» possibili e tre «no» ugualmente validi.
+> 질문 세 개, 가능한 «네» 세 개, 똑같이 유효한 «아니요» 세 개예요.
 # SCENE 5 — LA PORTA DELLA CASA COMUNE
-DARIO: Sono le dieci meno dieci e sono in via Savona dentro un furgone che sembra di una lavanderia, e profuma di ammorbidente alla lavanda. Ho il caffè nel termos, quello del bar di via Madonnina dove i vecchi giocano a carte, il dolcetto nel cruscotto e la radio muta. La porta del portone è a quaranta metri.
-> 아홉 시 오십 분이고 저는 사보나 거리에서 세탁소 같은 밴 안에 있어요. 라벤더 섬유유연제 냄새가 나고요. 보온병에는 노인들이 카드놀이를 하는 마돈니나 거리 바의 커피, 계기판에 과자, 라디오는 끄고 있어요. 현관문은 사십 미터 앞이에요.
-LUCA: Sono nel bar all'angolo, dietro il vetro, con una rivista che non leggo e un'acqua tonica che non voglio. Se avessi un cappello, lo lascerei a casa. Dario, descrivimi l'ingresso, e ricordati che la mia faccia non deve nemmeno sbirciare fuori.
-> 저는 모퉁이 바에서 유리 뒤에 앉아 읽지 않는 잡지와 원치 않는 토닉워터를 놓고 있어요. 모자가 있어도 집에 두고 올 거예요. 다리오, 입구를 묘사해 줘. 그리고 내 얼굴이 밖을 엿보기만 해도 안 되는 걸 기억해.
-DARIO: Il portone è verde, con il citofono rotto. Un uomo con la giacca blu si è fermato davanti al fruttivendolo chiuso e finge di leggere un cartello, ed è Sergio. Ha il telefono in mano e non lo guarda: il suo sguardo sta su una finestra al terzo piano.
-> 대문은 초록색이고 인터폰이 고장 났어요. 파란 재킷 남자가 닫힌 과일가게 앞에 서서 안내판을 읽는 척하는데 세르조예요. 폰을 들고 있지만 보지 않고, 삼 층 창문에 시선이 가 있어요.
-MARIA: Sono nella macchina grigia con la dottoressa Marchesi, due isolati più in là. Ho in mano il termos di tè e la lista dei numeri. La dottoressa dice che, quando una persona esce da un posto controllato, la prima cosa da evitare è la fretta, e sono d'accordo.
-> 저는 두 블록 떨어진 회색 차에서 마르케시 박사님과 있어요. 손에 찻병과 번호 목록이 있어요. 박사님 말로는 통제된 곳에서 나오는 사람에게 가장 피해야 할 건 서두름이고 저도 동의해요.
-GINEVRA: Sono nel portone con Francesca. Dice che ha quasi sempre una vescica, ma sta facendo la voce più allegra del mondo, come se la vita fosse una pubblicità di dentifricio. Francesca, ti ricordi come funziona stasera: farmacia, cerotto, ritorno. Semplice come una canzone.
-> 저는 프란체스카와 대문 안에 있어요. 물집이 늘 있다면서 세상에서 제일 명랑한 목소리를 내요. 인생이 치약 광고인 것처럼요. 프란체스카, 오늘 밤 방식 기억하지. 약국, 반창고, 귀가야. 노래처럼 간단해.
-FRANCESCA: Sì, lo ricordo, ma ti avviso che la mia scarpa destra sta cantando una canzone molto triste. Se questo è il piano, almeno lascia che la mia scarpa scelga il ritmo. Andiamo piano, e se qualcuno ci guarda, facciamo finta di discutere del colore dei capelli.
-> 응, 기억하는데, 내 오른쪽 구두가 아주 슬픈 노래를 부르고 있다고 미리 말해 둘게. 계획이 이거라면 적어도 구두가 박자를 고르게 해 줘. 천천히 가고 누가 쳐다보면 머리 색 얘기하는 척하자.
-SERGIO: Signorine, buonasera. Ginevra, vai in farmacia con lei? Brava, perché ho letto nel messaggio che Francesca ha una vescica e non voglio che domani arrivi a Tunisi zoppicando. Una ragazza che zoppica non sorride nelle foto, e noi viviamo di sorrisi.
-> 아가씨들 안녕하세요. 지네브라, 그녀와 약국에 가요? 잘했어요, 문자에서 프란체스카가 물집이 있다고 읽었고 내일 튀니스에 절뚝거리며 도착하는 건 싫으니까요. 절뚝이는 아가씨는 사진에서 웃지 않고, 우리는 미소로 먹고살아요.
-GINEVRA: Esatto, signor Sergio, e le dico di più: la farmacista è una tizia strana e mi chiede sempre la ricetta, ma ha il cerotto americano. Torniamo entro mezz'ora, e se Francesca fa la scena, la porto io al pronto soccorso e le mando un messaggio.
-> 맞아요, 세르조 씨, 더 말씀드리면 약사는 이상한 아줌마라 늘 처방전을 묻지만 미국식 반창고가 있어요. 삼십 분 안에 돌아오고, 프란체스카가 엄살을 부리면 제가 응급실에 데려가고 문자 드릴게요.
-SERGIO: Va bene, ma niente scherzi. Ho un biglietto con il suo nome e un hotel prenotato a Gammarth, e al signor Alberto non piace quando una ragazza arriva con un'ombra sul viso. Mezz'ora, e poi a letto, e domani alle quattro un taxi vi viene a prendere.
-> 좋아요, 하지만 장난은 안 돼요. 그녀 이름의 표와 가마르트에 예약된 호텔이 있고, 알베르토 씨는 아가씨가 얼굴에 그늘을 달고 도착하는 걸 싫어해요. 삼십 분이요, 그다음엔 잠자리에 들고 내일 네 시에 택시가 데리러 가요.
-DARIO: Sergio resta davanti al fruttivendolo, ma ha tirato fuori un secondo telefono. Lo muove fra le dita come un rosario. Ginevra e Francesca sono uscite e girano verso il corso. Io ho una macchina nera che parte e va a due isolati: dentro c'è il suo collega del bar, l'uomo con la sciarpa.
-> 세르조는 과일가게 앞에 머물지만 두 번째 폰을 꺼냈어요. 묵주처럼 손가락 사이로 굴리고 있어요. 지네브라와 프란체스카는 나와서 큰길로 돌아가요. 검은 차가 출발해 두 블록 앞으로 가는데 안에 바에서 본 동료, 목도리 남자가 있어요.
-LUCA: Dario, due uomini, due telefoni, e il tuo furgone dall'altra parte: se la sciarpa si avvicina alla farmacia, mi dici in due secondi. Maria, tu aspetta con la dottoressa; nessuno scende dalla macchina fino al mio segnale, e il mio segnale è la parola «tè».
-> 다리오, 남자 둘에 폰 둘이고 네 밴은 반대편이야. 목도리가 약국에 접근하면 이 초 안에 말해. 마리아는 박사님과 기다려요. 내 신호 전에는 아무도 차에서 내리지 않아요. 신호는 «차»라는 단어예요.
-MARIA: Capito, il segnale è «tè». Siamo pronte, io con le mani sulle ginocchia e la dottoressa con la mano sul cuore. Una cosa sola, Luca: stai fermo, non guardare l'orologio ogni dieci secondi e non fare la faccia che fai quando il caffè è tiepido.
-> 알겠어요, 신호는 «차»예요. 저는 무릎에 손을 얹고 박사님은 가슴에 손을 얹고 준비됐어요. 한 가지만, 루카, 가만히 있고 십 초마다 시계를 보지 말고 커피가 미지근할 때 짓는 표정도 하지 마.
-
+DARIO: Sono le dieci meno dieci. Sono in via Savona, in un furgone che sembra di una lavanderia.
+> 아홉 시 오십 분이에요. 사보나 거리에서 세탁소 같은 밴에 있어요.
+LUCA: Che profumo ha il furgone?
+> 밴에서 무슨 냄새가 나?
+DARIO: Ammorbidente alla lavanda. Ho il caffè nel termos, quello del bar di via Madonnina dove i vecchi giocano a carte.
+> 라벤더 섬유유연제요. 보온병에는 노인들이 카드놀이를 하는 마돈니나 거리 바의 커피가 있어요.
+LUCA: Io sono nel bar all'angolo, dietro il vetro, con una rivista che non leggo. Descrivimi l'ingresso.
+> 나는 모퉁이 바에서 유리 뒤에 앉아 읽지도 않는 잡지를 들고 있어. 입구를 묘사해 줘.
+DARIO: Il portone è verde, con il citofono rotto, a quaranta metri da me.
+> 대문은 초록색이고 인터폰이 고장 났어요. 저한테서 사십 미터예요.
+LUCA: Vedi qualcuno davanti al portone?
+> 대문 앞에 누가 보여?
+DARIO: Sì. Un uomo con la giacca blu davanti al fruttivendolo chiuso. Finge di leggere un cartello: è Sergio.
+> 네. 닫힌 과일가게 앞에 파란 재킷 남자요. 안내판을 읽는 척하는데 세르조예요.
+LUCA: E cosa sta guardando?
+> 그는 뭘 보고 있어?
+DARIO: Ha il telefono in mano, ma non lo guarda. Guarda una finestra al terzo piano.
+> 폰을 들고 있지만 보지 않아요. 삼 층 창문을 보고 있어요.
+MARIA: Io sono nella macchina grigia con la dottoressa Marchesi, due isolati più in là. Lei dice che la prima cosa da evitare è la fretta.
+> 저는 두 블록 떨어진 회색 차에서 마르케시 박사님과 있어요. 박사님은 가장 피해야 할 게 서두름이라고 하세요.
+GINEVRA: Sono nel portone con Francesca. Francesca, ti ricordi come funziona stasera?
+> 저는 프란체스카와 대문 안에 있어요. 프란체스카, 오늘 밤 방식 기억하지?
+FRANCESCA: Farmacia, cerotto, ritorno. Ma la mia scarpa destra canta una canzone triste. Se qualcuno ci guarda, parliamo del colore dei capelli.
+> 약국, 반창고, 귀가. 그런데 내 오른쪽 구두가 슬픈 노래를 불러. 누가 쳐다보면 머리 색 얘기를 하자.
+SERGIO: Signorine, buonasera. Ginevra, vai in farmacia con lei?
+> 아가씨들 안녕하세요. 지네브라, 그녀와 약국에 가요?
+GINEVRA: Sì, signor Sergio. Francesca ha una vescica.
+> 네, 세르조 씨. 프란체스카가 물집이 났어요.
+SERGIO: Lo so, ho letto il messaggio. Non voglio che domani arrivi a Tunisi zoppicando.
+> 알아요, 문자 읽었어요. 내일 튀니스에 절뚝거리며 도착하면 곤란해요.
+GINEVRA: Perché mai, signor Sergio?
+> 왜 그렇죠, 세르조 씨?
+SERGIO: Una ragazza che zoppica non sorride nelle foto, e noi viviamo di sorrisi.
+> 절뚝이는 아가씨는 사진에서 웃지 않고, 우리는 미소로 먹고살거든요.
+GINEVRA: Torniamo entro mezz'ora. Se Francesca fa la scena, la porto io al pronto soccorso e le mando un messaggio.
+> 삼십 분 안에 돌아와요. 프란체스카가 엄살을 부리면 제가 응급실에 데려가고 문자 드릴게요.
+SERGIO: Va bene, ma niente scherzi. C'è un biglietto a nome suo e un hotel a Gammarth: al signor Alberto non piacciono i ritardi.
+> 좋아요, 하지만 장난은 안 돼요. 그녀 이름의 표와 가마르트 호텔이 있고, 알베르토 씨는 지각을 싫어해요.
+DARIO: Luca, Sergio resta davanti al fruttivendolo, ma ha tirato fuori un secondo telefono.
+> 루카, 세르조는 과일가게 앞에 있는데 두 번째 폰을 꺼냈어요.
+LUCA: E come lo tiene in mano?
+> 어떻게 들고 있어?
+DARIO: Lo muove fra le dita come un rosario. Ginevra e Francesca sono uscite e vanno verso il corso.
+> 묵주처럼 손가락 사이로 굴려요. 지네브라와 프란체스카는 나와서 큰길 쪽으로 가요.
+LUCA: Ci sono altri uomini?
+> 다른 남자들도 있어?
+DARIO: Una macchina nera è partita e si è fermata due isolati avanti. Dentro c'è l'uomo con la sciarpa, quello del bar.
+> 검은 차가 출발해서 두 블록 앞에 섰어요. 안에 바에서 본 목도리 남자가 있어요.
+LUCA: Due uomini, due telefoni. Dario, se la sciarpa si avvicina alla farmacia, dimmelo in due secondi.
+> 남자 둘에 폰 둘이야. 다리오, 목도리가 약국에 접근하면 이 초 안에 말해.
+DARIO: Ricevuto: ti avviso in due secondi.
+> 알겠습니다. 이 초 안에 알릴게요.
+LUCA: Maria, aspetta con la dottoressa. Nessuno scende dalla macchina prima del mio segnale: la parola «tè».
+> 마리아는 박사님과 기다려요. 내 신호 전에는 아무도 차에서 내리지 않아요. 신호는 «차»라는 단어예요.
+MARIA: Capito: il segnale è «tè». Una cosa sola, Luca: non guardare l'orologio ogni dieci secondi.
+> 알겠어요. 신호는 «차»예요. 한 가지만, 루카. 십 초마다 시계를 보지 마.
+LUCA: E che altro non devo fare?
+> 그리고 또 하지 말아야 할 건?
+MARIA: Non fare la faccia che fai quando il caffè è tiepido.
+> 커피가 미지근할 때 짓는 표정도 하지 마.
 # SCENE 6 — [일상] LA FARMACIA DELLE VENTIDUE
-FARMACISTA: Buonasera, ragazze, siete sul filo dell'orario. Alle dieci e mezza chiudo la cassa, e dopo posso vendervi solo quello che salva la vita e il mal di testa. Che cosa vi serve? Un cerotto, una pomata, un tè per dormire, o una buona chiacchierata?
-> 안녕하세요, 아가씨들, 시간이 아슬아슬해요. 열 시 반에 계산대를 닫고 그다음엔 목숨을 구하는 것과 두통약만 팔 수 있어요. 뭐가 필요하세요? 반창고, 연고, 잠 오는 차, 아니면 좋은 수다요?
-GINEVRA: Una vescica sotto il tallone, e la mia amica dice che domani deve camminare molto. Mi dia i cerotti americani e qualcosa di caldo. Lei mi riconosce, vero? Sono quella che chiede sempre la ricetta anche se non ce l'ha.
-> 발뒤꿈치 물집이 있고 친구가 내일 많이 걸어야 한대요. 미국식 반창고와 따뜻한 걸로 주세요. 저 알아보시죠? 처방전이 없는데도 늘 달라고 하는 그 사람이에요.
-FARMACISTA: Ti riconosco, e ricordo anche il tuo debole per la camomilla. Seduta, signorina, fammi vedere quel piede. Ah, ma tu sei la ragazza che ha la voce da radio, quella che parla inglese come se fosse nata a Boston.
-> 알아보고 캐모마일을 좋아하는 것도 기억해요. 앉아요, 아가씨, 그 발 좀 봐요. 아, 라디오 같은 목소리에 보스턴에서 태어난 것처럼 영어를 하는 아가씨네요.
-FRANCESCA: Sì, ma l'inglese è stato un mestiere, non un talento. Grazie per il cerotto. Mi serve un cerotto grande, e se possibile una pomata che non bruci. Il mio piede ha avuto una vita difficile, signora, e adesso sta finendo la pazienza.
-> 네, 하지만 영어는 재능이 아니라 일이었어요. 반창고 고마워요. 큰 반창고가 필요하고 가능하면 따갑지 않은 연고요. 제 발은 힘든 삶을 살았고 이제 인내심이 바닥나고 있어요.
-GINEVRA: Francesca, io esco un attimo a guardare il banco dei sorrisi. Voglio dire, vado a comprare una bottiglietta d'acqua dal distributore qui davanti, così Sergio mi vede dal marciapiede e capisce che siamo tranquille. Fai con calma.
-> 프란체스카, 나는 잠깐 나가서 미소 코너를 볼게. 그러니까 바로 앞 자판기에서 물을 사 올게. 그러면 세르조가 인도에서 나를 보고 우리가 편안하다는 걸 알 거야. 천천히 해.
-FRANCESCA: Va bene, grazie. Signora, posso chiederle una cosa strana? Non voglio un cerotto, voglio sapere se lei può chiamare il numero sullo scontrino blu. Lo tengo nella tasca, scritto a penna, e non so perché ho il cuore in gola.
-> 알겠어, 고마워. 아주머니, 이상한 부탁 하나 해도 될까요? 반창고가 아니라 파란 영수증에 적힌 번호로 전화해 주실 수 있나 알고 싶어요. 주머니에 펜으로 적어 두었는데 왜 심장이 목까지 올라오는지 모르겠어요.
-FARMACISTA: Posso, tesoro, certo che posso. Ho il telefono qui sotto il bancone. Se vuoi, chiamo e metto in vivavoce, oppure ti passo il telefono e vai nel retrobottega dove nessuno ti sente. Il retrobottega è il posto migliore per una telefonata, mi serve per i litigi con mia sorella.
-> 그럼요, 아가씨, 당연히 되죠. 계산대 밑에 전화가 있어요. 원하면 걸어서 스피커로 틀어 줄 수도 있고, 전화를 건네줄 테니 아무도 못 듣는 안쪽 방에 가도 돼요. 안쪽 방은 통화하기 제일 좋은 곳이에요. 제 언니와 싸울 때 써요.
-FRANCESCA: Il retrobottega, per favore. Grazie. E se qualcuno entra, dica che sto provando una pomata. Mi sento ridicola a dirlo, come se fossi in un film, ma ho le mani che tremano e mi serve un posto dove sedermi un minuto.
-> 안쪽 방이 좋겠어요, 부탁해요. 고마워요. 그리고 누가 들어오면 연고를 발라 보고 있다고 말해 주세요. 이렇게 말하는 게 영화 같아서 우스꽝스럽지만 손이 떨려서 일 분 앉을 곳이 필요해요.
-MARIA: Pronto, sono Maria. Non deve dirmi niente, Francesca, mi basta sapere che sta bene. Come sta in questo momento? Non cosa sa o che cosa ha visto: come sta lei, qui, adesso, nel retrobottega di una farmacia, con un tè davanti?
-> 여보세요, 마리아예요. 아무 말도 안 하셔도 돼요, 프란체스카, 괜찮으신지만 알면 돼요. 지금 어떻게 지내세요? 뭘 아는지, 뭘 봤는지가 아니라 지금 여기 약국 안쪽 방에서 차를 앞에 두고 어떻게 지내시는지요.
-FRANCESCA: Sto con il cuore in gola, ma non svengo. Tè? Qui c'è un cornetto che la signora mi ha messo davanti con aria complice. Non riesco a mangiarlo, mi si chiude lo stomaco, ma l'odore è l'unica cosa che mi sembra normale da due anni.
-> 심장이 목에 있지만 기절하진 않아요. 차요? 여기 약사님이 공모자 같은 얼굴로 내 앞에 놓아 준 코르네토가 있어요. 위가 닫혀서 못 먹지만 그 냄새가 이 년 만에 유일하게 평범하게 느껴져요.
-MARIA: Allora lo guardi e basta, e se vuole lo porti con sé. Francesca, le dico una cosa chiara: ci sono io, c'è una dottoressa che si chiama Elisa e ci sono persone che non le chiederanno nulla stasera. Non è obbligata a dire sì. Se vuole, ci incontriamo qui, senza fretta, e lei sceglie.
-> 그럼 쳐다보기만 하고 원하시면 가져가세요. 프란체스카, 분명하게 말할게요. 제가 있고 엘리사라는 의사가 있고 오늘 밤 아무것도 묻지 않을 사람들이 있어요. 네라고 해야 할 의무는 없어요. 원하시면 여기서 서두르지 않고 만나고 선택은 직접 하세요.
-FRANCESCA: Chi è la persona che mi ha telefonato giovedì? L'uomo con la voce stanca che mi ha detto di ripetere la frase. Non voglio incontrarlo adesso, ma voglio sapere che non è uno di loro. Mi dica una cosa vera, signora, una sola.
-> 목요일에 전화한 사람은 누구예요? 문장을 다시 말해 달라던 지친 목소리의 남자요. 지금 만나고 싶지는 않지만 그쪽 사람이 아니라는 건 알고 싶어요. 진짜인 걸 하나만 말해 주세요.
-MARIA: Una cosa vera: lavora per lo Stato, non per Paschi, e ha deciso di non venire stasera proprio perché lui pensa che la sua faccia potrebbe farle del male. Si chiama Luca e ha una regola: aspetta, non spinge. Se vuole, un giorno lo incontra, e se non vuole, non succede niente.
-> 진짜 하나요. 국가를 위해 일하지 파스키 쪽이 아니고, 자기 얼굴이 당신을 해칠 수 있다고 생각해서 일부러 오늘 밤은 오지 않기로 했어요. 이름은 루카고 규칙이 있어요. 기다리지 밀지 않아요. 원하시면 언젠가 만나고 싫으시면 아무 일도 없어요.
-FRANCESCA: Va bene. Mi sento un po' meglio, come quando una finestra si apre in una stanza chiusa. Sì, voglio parlare con la dottoressa. E voglio venire, se si può, ma ho una condizione: devo portare il mio vecchio golfino e la foto di mia nonna nella borsa.
-> 알겠어요. 닫힌 방에서 창이 열린 것처럼 조금 나아졌어요. 네, 박사님과 이야기하고 싶어요. 그리고 갈 수 있다면 가고 싶은데 조건이 하나 있어요. 낡은 카디건과 할머니 사진을 가방에 넣어 가야 해요.
-MARIA: Può portare il golfino e la foto, e ogni cosa che le dà conforto. Non le chiediamo di lasciare niente di suo, tranne il telefono dell'agenzia, e anche quello solo se è d'accordo. La dottoressa Marchesi la aspetta all'ingresso laterale, quello dei fornitori, accanto ai bidoni.
-> 카디건과 사진, 위로가 되는 건 뭐든 가져가셔도 돼요. 에이전시 폰 말고는 아무것도 두고 오라고 하지 않고, 그것도 동의하실 때만이에요. 마르케시 박사님이 납품 업체용 옆 출입구, 쓰레기통 옆에서 기다려요.
-FARMACISTA: Tesoro, la porta sul retro dà in un cortile con un cancello, e dal cancello si arriva in via Vigevano. Il cancello non è chiuso a chiave, perché mio marito lo apre con la spalla da trent'anni. Il taxi ti aspetta già lì, e io ti do il cornetto in un sacchetto.
-> 아가씨, 뒷문은 대문 있는 안뜰로 이어지고 대문을 지나면 비제바노 거리예요. 대문은 잠겨 있지 않아요. 제 남편이 삼십 년째 어깨로 밀어 열거든요. 택시가 이미 거기서 기다리고, 코르네토는 봉지에 담아 드릴게요.
-DARIO: Luca, attenzione: Ginevra rientra dal distributore con una bottiglia d'acqua e, dietro di lei, la sciarpa ha attraversato la strada. Si ferma davanti alla vetrina e finge di guardare le creme per le mani. Maria, tè.
-> 루카, 주의해요. 지네브라가 자판기에서 물병을 들고 돌아오고 그 뒤에서 목도리가 길을 건넜어요. 진열창 앞에 서서 핸드크림을 보는 척해요. 마리아, 차.
-LUCA: Perfetto, il segnale è dato. Nessuno corre, nessuno suona il clacson. Ginevra, entra come se niente fosse, ordina qualcosa di sciocco e tieni il banco fra te e il vetro. La sciarpa deve vedere una ragazza che aspetta un cerotto e una farmacista che scrive uno scontrino.
-> 좋아요, 신호가 나갔어요. 아무도 뛰지 않고 아무도 경적을 울리지 않아요. 지네브라 씨, 아무 일 없는 듯 들어가 시시한 걸 주문하고 계산대를 당신과 유리 사이에 두세요. 목도리는 반창고를 기다리는 아가씨와 영수증을 쓰는 약사를 봐야 해요.
-GINEVRA: Entro e sorrido. Signora, ho cambiato idea, una scatola di caramelle alla menta e quelle al limone. La mia amica sta ancora provando la pomata, e se vuole può prenderne un'altra, ma lei ha il cuore delicato, quindi la lasci fare con calma.
-> 들어가서 웃을게요. 아주머니, 마음이 바뀌었어요. 민트 사탕 한 통과 레몬 사탕 한 통이요. 제 친구는 아직 연고를 발라 보고 있고 원하면 다른 걸 더 쓸 수 있어요. 마음이 여린 아이라 천천히 하게 두세요.
-
+FARMACISTA: Buonasera, ragazze! Siete sul filo dell'orario. Alle dieci e mezza chiudo la cassa.
+> 안녕하세요, 아가씨들! 시간이 아슬아슬해요. 열 시 반에 계산대를 닫아요.
+GINEVRA: Ci basta poco. Una vescica sotto il tallone, e la mia amica domani deve camminare molto.
+> 오래 안 걸려요. 발뒤꿈치 물집인데, 친구가 내일 많이 걸어야 해요.
+FARMACISTA: Che cosa vi serve? Un cerotto, una pomata, un tè per dormire, o una buona chiacchierata?
+> 뭐가 필요하세요? 반창고, 연고, 잠 오는 차, 아니면 좋은 수다요?
+GINEVRA: Mi dia i cerotti americani e qualcosa di caldo. Mi riconosce, vero?
+> 미국식 반창고와 따뜻한 걸로 주세요. 저 알아보시죠?
+FARMACISTA: Certo! Sei quella che chiede la ricetta senza averla. Seduta, signorina: fammi vedere quel piede.
+> 그럼요! 처방전도 없이 달라고 하는 아가씨죠. 앉아요, 아가씨. 그 발 좀 봐요.
+FRANCESCA: Ecco. Mi serve un cerotto grande, e se possibile una pomata che non bruci.
+> 여기요. 큰 반창고가 필요하고 가능하면 따갑지 않은 연고요.
+FARMACISTA: Ma tu sei la ragazza con la voce da radio! Parli inglese come se fossi nata a Boston.
+> 아, 라디오 같은 목소리의 아가씨네요! 보스턴에서 태어난 것처럼 영어를 하죠.
+FRANCESCA: L'inglese è stato un mestiere, non un talento. E il mio piede ha avuto una vita difficile.
+> 영어는 재능이 아니라 일이었어요. 그리고 제 발은 힘든 삶을 살았어요.
+GINEVRA: Francesca, io esco un attimo. Vado a comprare una bottiglietta d'acqua al distributore qui davanti.
+> 프란체스카, 나 잠깐 나갈게. 바로 앞 자판기에서 물 한 병 사 올게.
+FRANCESCA: Perché vai a comprare l'acqua adesso?
+> 왜 지금 물을 사러 가?
+GINEVRA: Così Sergio mi vede dal marciapiede e capisce che siamo tranquille. Fai con calma.
+> 세르조가 인도에서 나를 보고 우리가 편안하다는 걸 알게 하려고. 천천히 해.
+FRANCESCA: Va bene, grazie. Signora, posso chiederle una cosa strana? Può chiamare il numero sullo scontrino blu? Lo tengo in tasca, scritto a penna.
+> 알겠어, 고마워. 아주머니, 이상한 부탁 하나 해도 될까요? 파란 영수증에 적힌 번호로 전화해 주실 수 있나요? 주머니에 펜으로 적어 뒀어요.
+FARMACISTA: Posso, tesoro. Vai nel retrobottega, dove nessuno ti sente: lo uso per i litigi con mia sorella.
+> 그럼요, 아가씨. 아무도 못 듣는 안쪽 방으로 가요. 언니와 싸울 때 쓰는 곳이에요.
+FRANCESCA: Il retrobottega, per favore. E se entra qualcuno, dica che sto provando una pomata.
+> 안쪽 방이 좋겠어요. 그리고 누가 들어오면 연고를 발라 보고 있다고 말해 주세요.
+MARIA: Pronto, sono Maria. Non deve dirmi niente, Francesca. Come sta, in questo momento?
+> 여보세요, 마리아예요. 아무 말도 안 하셔도 돼요, 프란체스카. 지금 어떻게 지내세요?
+FRANCESCA: Ho il cuore in gola, ma non svengo. Davanti ho un cornetto: la signora me l'ha messo lì con aria complice.
+> 심장이 목에 있지만 기절하진 않아요. 앞에 코르네토가 있어요. 약사님이 공모자 같은 얼굴로 놓아 줬어요.
+MARIA: Riesce a mangiarlo, il cornetto?
+> 그 코르네토는 드실 수 있어요?
+FRANCESCA: Non ci riesco, mi si chiude lo stomaco. Ma l'odore è l'unica cosa normale da due anni.
+> 못 먹겠어요, 위가 닫혀요. 하지만 그 냄새가 이 년 만에 유일하게 평범한 거예요.
+MARIA: Allora lo guardi e basta. Francesca, le dico una cosa chiara: non è obbligata a dire sì.
+> 그럼 쳐다보기만 하세요. 프란체스카, 분명하게 말할게요. 네라고 해야 할 의무는 없어요.
+FRANCESCA: E se dico no?
+> 싫다고 하면요?
+MARIA: Allora nessuno le chiede niente stanotte. Se vuole, ci fermiamo.
+> 그럼 오늘 밤 아무도 아무것도 묻지 않아요. 원하시면 멈춰요.
+FRANCESCA: Posso chiederle una cosa? Chi è la persona che mi ha telefonato giovedì?
+> 하나 물어도 될까요? 목요일에 저한테 전화한 사람은 누구예요?
+MARIA: Quello con la voce stanca?
+> 지친 목소리의 남자요?
+FRANCESCA: Sì, quello che mi ha detto di ripetere la frase. Non voglio incontrarlo adesso. Voglio sapere che non è uno di loro.
+> 네, 문장을 다시 말해 달라던 사람이요. 지금 만나고 싶진 않아요. 그쪽 사람이 아니라는 건 알고 싶어요.
+MARIA: Una cosa vera: lavora per lo Stato, non per Paschi.
+> 진짜 하나요. 국가를 위해 일하지, 파스키 쪽이 아니에요.
+FRANCESCA: E perché non è qui?
+> 그런데 왜 여기 없어요?
+MARIA: Perché pensa che la sua faccia potrebbe farle del male. Si chiama Luca, e ha una regola: aspetta, non spinge.
+> 자기 얼굴이 당신을 해칠 수 있다고 생각해서요. 이름은 루카고, 규칙이 있어요. 기다리지 밀지 않는다.
+FRANCESCA: Va bene. Mi sento un po' meglio, come quando si apre una finestra in una stanza chiusa.
+> 알겠어요. 닫힌 방에서 창이 열린 것처럼 조금 나아졌어요.
+MARIA: E adesso, che cosa vuole fare?
+> 그럼 지금은 어떻게 하고 싶으세요?
+FRANCESCA: Voglio parlare con la dottoressa. E voglio venire, se si può. Ma il mio vecchio golfino e la foto di mia nonna vengono con me.
+> 박사님과 이야기하고 싶어요. 그리고 갈 수 있다면 가고 싶어요. 하지만 낡은 카디건과 할머니 사진은 같이 가져가요.
+MARIA: Può portare tutto quello che le dà conforto. Lasci solo il telefono dell'agenzia, se è d'accordo.
+> 위로가 되는 건 뭐든 가져가셔도 돼요. 에이전시 폰만 두고 오세요, 동의하시면요.
+FARMACISTA: Tesoro, la porta sul retro dà in un cortile. Dal cancello si arriva in via Vigevano.
+> 아가씨, 뒷문은 안뜰로 이어져요. 대문을 지나면 비제바노 거리예요.
+FRANCESCA: Il cancello è chiuso?
+> 대문은 잠겨 있나요?
+FARMACISTA: No. Mio marito lo apre con la spalla da trent'anni. Il taxi ti aspetta già lì.
+> 아니요. 남편이 삼십 년째 어깨로 밀어 열어요. 택시가 이미 거기서 기다려요.
+MARIA: La dottoressa Marchesi vi aspetta all'ingresso laterale, accanto ai bidoni.
+> 마르케시 박사님이 옆 출입구, 쓰레기통 옆에서 기다려요.
+DARIO: Luca, attenzione: Ginevra rientra con la bottiglia d'acqua. Dietro di lei, la sciarpa ha attraversato la strada.
+> 루카, 주의해요. 지네브라가 물병을 들고 돌아오는데, 그 뒤에서 목도리가 길을 건넜어요.
+LUCA: E dove si ferma?
+> 그래서 어디서 멈춰?
+DARIO: Davanti alla vetrina. Finge di guardare le creme per le mani. Maria, tè.
+> 진열창 앞에서 핸드크림을 보는 척해요. 마리아, 차.
+LUCA: Segnale dato. Nessuno corre, nessuno suona il clacson. Ginevra, entra come se niente fosse.
+> 신호가 나갔어요. 아무도 뛰지 않고 경적도 울리지 않아요. 지네브라 씨, 아무 일 없는 듯 들어가세요.
+GINEVRA: Entro e sorrido. Signora, due scatole di caramelle, menta e limone. La mia amica ha il cuore delicato: la lasci fare con calma.
+> 들어가서 웃을게요. 아주머니, 사탕 두 통이요, 민트와 레몬으로. 제 친구는 마음이 여려요, 천천히 하게 두세요.
 # SCENE 7 — [일상] IL TAXI DELLE ONDICI MENO UN QUARTO
-TASSISTA: Buonasera, signorina, scusa l'odore di aperitivo: arrivo da via Fiori Chiari, dove ho caricato due signori allegri e i ciottoli mi hanno fatto ballare le gomme. La corsa è per l'ospedale oppure per un matrimonio? Perché hai una faccia che non capisco: sei troppo pallida per una festa e troppo elegante per un'emergenza. Dove ti porto, con questa pioggia che non decide se piovere?
-> 안녕하세요, 아가씨, 아페리티보 냄새는 양해해 주세요. 피오리 키아리 거리에서 기분 좋은 손님 둘을 태웠는데 자갈길에 바퀴가 춤을 췄어요. 병원 가는 길이에요, 결혼식 가는 길이에요? 얼굴이 이해가 안 가요. 파티엔 너무 창백하고 응급엔 너무 우아해요. 비가 올지 말지 정하지 못하는 이 날씨에 어디로 모실까요?
-MARCHESI: Buonasera, ci porti in via Solari, verso il Naviglio, e la signorina ha un piede ferito, quindi guidi senza curve strane, per favore. Francesca, vuole sedersi dietro con me o vicino al finestrino, dove l'aria è più fresca?
-> 안녕하세요, 나빌리오 쪽 솔라리 거리로 가 주세요. 아가씨가 발을 다쳤으니 이상한 커브 없이 운전해 주세요. 프란체스카, 저와 뒤에 앉으실래요, 아니면 공기가 시원한 창가 쪽에 앉으실래요?
-FRANCESCA: Vicino al finestrino, grazie. Voglio vedere le luci scorrere, perché da due anni le vedo solo dalla finestra del terzo piano. Mi dispiace se faccio la scema: ho nello stomaco una fisarmonica che suona senza ritmo.
-> 창가 쪽이요, 고마워요. 불빛이 흘러가는 걸 보고 싶어서요. 이 년 동안 삼 층 창문에서만 봤거든요. 바보처럼 굴어도 미안해요. 배 속에서 박자 없는 아코디언이 울고 있어요.
-TASSISTA: La fisarmonica è un classico, signorina: ce l'ho anch'io da quando ho smesso di fumare. Ti racconto di mia nonna, che aveva il segreto: mezzo limone nel tè caldo, e il mondo si rimette a posto. Il mondo non si mette mai a posto, ma almeno si ammorbidisce.
-> 아코디언은 고전이죠, 아가씨. 저도 담배를 끊은 뒤로 내내 있어요. 우리 할머니 비법을 말해 줄게요. 따뜻한 차에 레몬 반 개를 넣으면 세상이 제자리로 돌아간대요. 세상은 제자리로 안 돌아가지만 적어도 부드러워지긴 해요.
-MARCHESI: Grazie, è un ottimo consiglio. Francesca, ora le dico quello che succede. Andiamo in un appartamento tranquillo. C'è una stanza con una chiave che chiude da dentro e che lei può aprire come vuole. C'è una signora gentile che prepara i biscotti. C'è un letto pulito.
-> 고마워요, 아주 좋은 조언이에요. 프란체스카, 이제 어떻게 되는지 말씀드릴게요. 조용한 아파트로 가요. 안에서 잠그는 열쇠가 있는 방이 있고 원하는 대로 열 수 있어요. 비스킷을 굽는 다정한 아주머니가 있고 깨끗한 침대가 있어요.
-FRANCESCA: Una chiave che chiude da dentro? Non lo sento da due anni: «chiude da dentro». Mi pare un'espressione di un'altra lingua. Posso chiederle un'altra cosa? Se domani voglio tornare indietro, posso? Anche se non succederà. Voglio solo sentire la risposta.
-> 안에서 잠그는 열쇠요? 이 년 동안 못 들어 본 말이에요. «안에서 잠가요». 다른 나라 말 같네요. 하나 더 물어도 돼요? 내일 돌아가고 싶으면 돌아갈 수 있나요? 그러지 않겠지만 대답을 듣고 싶어서요.
-MARCHESI: Può, e le dico anche come: prima ne parliamo con calma, poi chiamiamo la persona di fiducia che ha scelto, e solo dopo decide. Nessuno la tiene lì. Se dice «voglio uscire», aprirà la porta e un'operatrice le spiegherà dove può andare, di notte o di giorno.
-> 돌아갈 수 있고 방법도 말씀드릴게요. 먼저 천천히 이야기하고, 고르신 믿을 만한 사람에게 전화하고, 그다음에 결정해요. 아무도 붙잡지 않아요. «나가고 싶어요»라고 하시면 문을 열고 상담원이 밤이든 낮이든 갈 수 있는 곳을 설명해 줄 거예요.
-MARCHESI: Grazie, e le dico che il suo consiglio vale più di molte procedure. Francesca, se durante il viaggio ha bisogno di fermarsi, di aprire il finestrino o di non parlare per un po', lo dica con una sola parola, «pausa», e noi la rispettiamo senza spiegazioni.
-> 고마워요, 그 조언이 많은 절차보다 값져요. 프란체스카, 가는 동안 멈추거나 창을 열거나 한동안 말하지 않고 싶으면 «잠깐»이라는 한 단어로 말하세요. 설명 없이 존중할게요.
-TASSISTA: Signorina, io non capisco niente, ma ho due figlie, e quando una ragazza chiede se può tornare indietro, la risposta giusta è sempre «sì». Dopo di che si accende una luce, e il resto va da sé. Stasera ho fatto Brera, via Madonnina, via Solferino, e adesso via Solari: Milano a pezzi, come una zuppa. Ecco, siamo in via Solari, la porta è là, accanto alla lavanderia.
-> 아가씨, 저는 아무것도 몰라도 딸이 둘 있어요. 아가씨가 돌아갈 수 있냐고 물으면 맞는 답은 늘 «네»예요. 그러면 불이 켜지고 나머지는 저절로 돼요. 오늘 밤 브레라, 마돈니나 거리, 솔페리노 거리를 돌고 이제 솔라리 거리네요. 수프처럼 밀라노를 조각조각 돌았어요. 자, 솔라리 거리고 문은 저기 세탁소 옆이에요.
-LUCA: Dario, il taxi è arrivato, e io sto bevendo la mia acqua tonica più amara della vita. Hai visto la sciarpa? Se non ci ha seguiti, il piano di Ginevra regge, e Sergio dirà al signor Alberto che una ragazza è andata al pronto soccorso e basta.
-> 다리오, 택시가 도착했고 나는 평생 가장 쓴 토닉워터를 마시는 중이야. 목도리 봤어? 따라오지 않았다면 지네브라의 계획이 버티고, 세르조는 알베르토 씨에게 아가씨가 응급실에 갔다고만 말할 거야.
-DARIO: La sciarpa è rimasta davanti alla farmacia, e dopo quattro minuti ha ricevuto una telefonata, ha detto «sì, sì» e se ne è andata verso il corso. Ginevra è uscita con una busta di caramelle e, alla fine, ha fatto qualcosa di molto bello: ha pianto sul marciapiede e Sergio l'ha vista.
-> 목도리는 약국 앞에 머물다 사 분 뒤 전화를 받고 «네, 네» 하며 큰길 쪽으로 갔어요. 지네브라는 사탕 봉지를 들고 나왔고 마지막에 아주 멋진 일을 했어요. 인도에서 울었고 세르조가 봤어요.
-LUCA: Ha pianto davvero o ha recitato? Perché se ha recitato, è la miglior attrice che conosco, e mio padre vorrebbe scritturarla. Se ha pianto davvero, la scena regge perché è vera, e la verità è la sola cosa che non si sbaglia a ricordare.
-> 정말 운 거야, 연기한 거야? 연기였다면 내가 아는 최고의 배우고 우리 아버지가 캐스팅하고 싶어 하실 거야. 정말 울었다면 진짜라서 장면이 버티는 거고, 진실은 잘못 기억할 수 없는 유일한 것이야.
-
+TASSISTA: Buonasera, signorina! Scusa l'odore di aperitivo: vengo da via Fiori Chiari.
+> 안녕하세요, 아가씨! 아페리티보 냄새는 양해해 주세요. 피오리 키아리 거리에서 오는 길이에요.
+MARCHESI: Buonasera. Ci porti in via Solari, verso il Naviglio, per favore.
+> 안녕하세요. 나빌리오 쪽 솔라리 거리로 가 주세요.
+TASSISTA: Subito. È per l'ospedale o per un matrimonio?
+> 바로 갑니다. 병원 가는 길이에요, 결혼식 가는 길이에요?
+MARCHESI: Né l'uno né l'altro. La signorina ha un piede ferito, quindi guidi senza curve strane.
+> 둘 다 아니에요. 아가씨가 발을 다쳤으니 이상한 커브 없이 운전해 주세요.
+TASSISTA: Prometto. Ma che faccia hai, signorina! Troppo pallida per una festa e troppo elegante per un'emergenza.
+> 약속해요. 그런데 얼굴이 왜 그래요, 아가씨! 파티엔 너무 창백하고 응급엔 너무 우아해요.
+MARCHESI: Francesca, vuole sedersi dietro con me o vicino al finestrino?
+> 프란체스카, 저와 뒤에 앉으실래요, 아니면 창가 쪽에 앉으실래요?
+FRANCESCA: Vicino al finestrino, grazie. Voglio vedere le luci scorrere. Da due anni le vedo solo dalla finestra del terzo piano.
+> 창가 쪽이요, 고마워요. 불빛이 흘러가는 걸 보고 싶어요. 이 년 동안 삼 층 창문에서만 봤거든요.
+MARCHESI: Va tutto bene, non serve spiegare.
+> 다 괜찮아요, 설명하지 않아도 돼요.
+FRANCESCA: Mi scusi se faccio la scema. Ho una fisarmonica nello stomaco, e suona senza ritmo.
+> 바보처럼 굴어도 미안해요. 배 속에 아코디언이 있는데 박자 없이 울어요.
+TASSISTA: La fisarmonica è un classico, signorina. Ce l'ho anch'io da quando ho smesso di fumare.
+> 아코디언은 고전이에요, 아가씨. 저도 담배를 끊은 뒤로 내내 있어요.
+FRANCESCA: E come si cura?
+> 그럼 어떻게 고쳐요?
+TASSISTA: Mia nonna diceva: mezzo limone nel tè caldo, e il mondo si rimette a posto. Non è vero, ma almeno si ammorbidisce.
+> 우리 할머니는 따뜻한 차에 레몬 반 개를 넣으면 세상이 제자리로 돌아간다고 하셨죠. 사실은 아니지만 적어도 부드러워져요.
+MARCHESI: È un ottimo consiglio. Francesca, ora le dico che cosa succede. Andiamo in un appartamento tranquillo. C'è una stanza con una chiave che chiude da dentro.
+> 아주 좋은 조언이에요. 프란체스카, 이제 어떻게 되는지 말씀드릴게요. 조용한 아파트로 가요. 안에서 잠그는 열쇠가 있는 방이 있어요.
+FRANCESCA: Una chiave che chiude da dentro? Non lo sento da due anni.
+> 안에서 잠그는 열쇠요? 이 년 동안 못 들어 본 말이에요.
+MARCHESI: E c'è una signora gentile che prepara i biscotti, e un letto pulito.
+> 그리고 비스킷을 굽는 다정한 아주머니와 깨끗한 침대가 있어요.
+FRANCESCA: «Chiude da dentro»: sembra un'altra lingua. Se domani voglio tornare indietro, posso?
+> «안에서 잠가요». 다른 나라 말 같아요. 내일 돌아가고 싶으면 돌아갈 수 있나요?
+MARCHESI: Può. E le dico anche come. Prima ne parliamo con calma, poi chiamiamo la persona di fiducia che ha scelto, e solo dopo decide.
+> 돌아갈 수 있어요. 방법도 말씀드릴게요. 먼저 천천히 이야기하고, 고르신 믿을 만한 사람에게 전화하고, 그다음에 결정해요.
+FRANCESCA: E se dico «voglio uscire»?
+> «나가고 싶어요»라고 하면요?
+MARCHESI: Aprirà la porta, e un'operatrice le spiegherà dove può andare, di notte o di giorno. Nessuno la tiene lì.
+> 문을 열면 되고, 상담원이 밤이든 낮이든 갈 수 있는 곳을 설명해 줄 거예요. 아무도 붙잡지 않아요.
+FRANCESCA: Va bene. Saperlo mi fa stare meglio.
+> 알겠어요. 알고 나니 한결 나아요.
+MARCHESI: Se durante il viaggio ha bisogno di fermarsi o di non parlare, dica soltanto «pausa». Noi la rispettiamo senza spiegazioni.
+> 가는 동안 멈추거나 말하지 않고 싶으면 «잠깐»이라고만 하세요. 설명 없이 존중해요.
+TASSISTA: Signorina, io non capisco niente, ma ho due figlie. Quando una ragazza chiede se può tornare indietro, la risposta giusta è sempre «sì».
+> 아가씨, 저는 아무것도 몰라도 딸이 둘 있어요. 아가씨가 돌아갈 수 있냐고 물으면 맞는 답은 늘 «네»예요.
+FRANCESCA: Grazie. Stasera è la seconda persona che me lo dice.
+> 고마워요. 오늘 밤 그 말을 해 준 사람이 벌써 두 번째예요.
+TASSISTA: Ecco, siamo in via Solari. La porta è là, accanto alla lavanderia.
+> 자, 솔라리 거리예요. 문은 저기 세탁소 옆이에요.
+LUCA: Dario, il taxi è arrivato? Io bevo la mia acqua tonica più amara della vita.
+> 다리오, 택시 도착했어? 나는 평생 가장 쓴 토닉워터를 마시는 중이야.
+DARIO: Arrivato. La sciarpa non ha seguito il taxi: dopo quattro minuti ha ricevuto una telefonata ed è andata verso il corso.
+> 도착했어요. 목도리는 택시를 따라오지 않았어요. 사 분 뒤 전화를 받고 큰길 쪽으로 갔어요.
+LUCA: Quindi il piano di Ginevra regge. Lei com'è uscita?
+> 그럼 지네브라의 계획이 버티는 거네. 그녀는 어떻게 나왔어?
+DARIO: È uscita con una busta di caramelle. E poi ha fatto una cosa molto bella: ha pianto sul marciapiede, e Sergio l'ha vista.
+> 사탕 봉지를 들고 나왔어요. 그리고 아주 멋진 일을 했어요. 인도에서 울었고 세르조가 봤어요.
+LUCA: Ha pianto davvero o ha recitato? Se è vero, la scena regge: la verità è l'unica cosa che non si ricorda male.
+> 정말 운 거야, 연기한 거야? 진짜라면 장면이 버텨. 진실은 잘못 기억할 수 없는 유일한 거니까.
 # SCENE 8 — LA PRIMA STANZA
-CARLA: Buonasera, io sono Carla, e abito qui, nel senso che la casa è mia fino alle sette di domattina. Francesca, le faccio vedere la stanza. Ha un letto, una lampada con la luce calda e un armadio vuoto che è un'offesa, ma lo riempiremo.
-> 안녕하세요, 카를라예요, 내일 아침 일곱 시까지는 이 집이 제 집이에요. 프란체스카, 방을 보여 드릴게요. 침대, 따뜻한 빛의 램프, 모욕적일 만큼 빈 옷장이 있는데 채워 갈 거예요.
-FRANCESCA: Grazie. Mi scusi, ma non mi fido dei letti troppo puliti. Hanno un odore di ospedale, e se un letto è troppo bello, penso sempre che qualcuno lo voglia in cambio. Posso sedermi sul pavimento per un minuto e capire che sono qui?
-> 고마워요. 죄송하지만 너무 깨끗한 침대는 못 믿겠어요. 병원 냄새가 나고 침대가 너무 좋으면 누가 그 대가를 원한다고 늘 생각하게 돼요. 바닥에 일 분만 앉아서 제가 여기 있다는 걸 이해해도 될까요?
-CARLA: Può sedersi dove vuole, anche sul pavimento, sulla vasca da bagno o sul davanzale. Le dico una cosa: il letto non è in cambio di niente. Non c'è un conto. Se domani non vuole parlare, domani mangiamo e vediamo le nuvole. La casa non scrive note.
-> 원하는 곳에 앉으세요, 바닥, 욕조, 창턱 어디든요. 하나 말씀드리면 침대는 아무것의 대가가 아니에요. 계산서가 없어요. 내일 이야기하기 싫으면 먹고 구름을 구경하죠. 이 집은 메모를 쓰지 않아요.
-MARCHESI: Francesca, prima di salutarci, un piccolo giro di consensi, e può dire di no a ogni cosa. Posso aprire un modulo con il suo nome, nessuna firma stanotte? Posso presentarle l'avvocata, senza che lei dica niente? Posso farle vedere come si chiude la porta?
-> 프란체스카, 인사하기 전에 작은 동의 한 바퀴를 돌게요. 어느 것이든 싫다고 해도 돼요. 오늘 밤은 서명 없이 이름이 적힌 서식을 열어도 될까요? 아무 말씀 안 하셔도 변호사를 소개해도 될까요? 문을 잠그는 법을 보여 드려도 될까요?
-FRANCESCA: Sì per il modulo, sì per l'avvocata, e voglio chiudere la porta io, adesso. Così. Si sente il «click»? È il rumore più bello che ho sentito in tutto il mese. Se qualcuno bussa, posso decidere se aprire?
-> 서식은 네, 변호사도 네, 그리고 문은 지금 제가 잠그고 싶어요. 이렇게요. «딸깍» 소리 들려요? 이번 달 들은 소리 중 제일 아름다워요. 누가 노크하면 열지 말지 제가 정해도 되죠?
-MARCHESI: Lei decide sempre, a meno che non sia una questione di sicurezza, e allora la avviso prima. Ora una domanda pratica, e se non vuole rispondere, passiamo alla successiva: ha qualcuno che le fa paura per i prossimi giorni, o qualcuno che le manca e vorrebbe chiamare?
-> 늘 본인이 정하세요. 안전 문제라면 먼저 알려 드리고요. 이제 실용적인 질문이에요. 대답하기 싫으면 다음으로 넘어가요. 앞으로 며칠 동안 무서운 사람이 있나요, 아니면 그리워서 전화하고 싶은 사람이 있나요?
-FRANCESCA: Una nonna in Romania, ma non voglio chiamarla stanotte perché non so come si dice «sono viva» in modo che non sembri una cattiva notizia. Un fratello che non risponde mai, e una ragazza dell'agenzia, Tania, che ha detto che sarebbe tornata a prendermi e invece è andata via.
-> 루마니아에 할머니가 계신데 오늘 밤은 전화하고 싶지 않아요. «살아 있어요»를 나쁜 소식처럼 들리지 않게 어떻게 말하는지 모르겠어요. 전화를 안 받는 오빠가 있고, 데리러 오겠다고 했다가 가 버린 에이전시 아이 타니아가 있어요.
-MARCHESI: Segniamo soltanto «la nonna, dopo» e «Tania, più avanti». Non scrivo i cognomi e non scrivo i luoghi. Se un giorno vorrà dire dove vive sua nonna, lo dirà a me e basta. Le dico anche che il nome di Tania non finisce in nessun telefono, finché non decide lei.
-> «할머니는 나중에», «타니아는 더 나중에»로만 적을게요. 성도 장소도 쓰지 않아요. 언젠가 할머니가 사시는 곳을 말하고 싶으면 저에게만 말하세요. 타니아 이름도 본인이 정하기 전에는 어떤 전화기에도 올라가지 않는다는 것도 말씀드려요.
-DARIO: Qui Dario, in strada. La sciarpa non si è vista, il segretario è tornato al portone verde e sta guardando una finestra buia. Per Sergio, Francesca è al pronto soccorso e domani alle quattro un taxi non troverà nessuna ragazza. Ci vedo un problema per lui e non per noi.
-> 거리의 다리오예요. 목도리는 보이지 않고 비서는 초록 대문으로 돌아가 어두운 창을 보고 있어요. 세르조에게 프란체스카는 응급실에 있고 내일 네 시 택시는 아무도 못 찾을 거예요. 문제는 그에게 있고 우리에겐 없어 보여요.
-MARIA: Francesca, io sto qui in poltrona con il mio libro di ricette, e lei dorme. Non faccio domande, non faccio rumore. Se si sveglia e ha paura, mi dice soltanto «Maria» e io rispondo «sono qui». È una frase che sa dire anche mia nonna, ed è la più utile del mondo.
-> 프란체스카, 저는 이 안락의자에서 요리책을 읽고 있을게요. 주무세요. 묻지 않고 소리도 내지 않아요. 깨서 무서우면 «마리아»라고만 하세요, 그러면 «여기 있어요»라고 답할게요. 우리 할머니도 할 줄 아는 문장이고 세상에서 제일 쓸모 있어요.
-FRANCESCA: Va bene, ma non sono sicura di dormire. Ho la testa piena di sassolini, e ognuno è una parola che non devo dire. Sono stanca di non dire. Maria, se un giorno parlo, sarà soltanto perché ne ho voglia, e non perché devo sdebitarmi.
-> 알겠어요, 하지만 잘 수 있을지 모르겠어요. 머릿속이 자갈로 가득하고 하나하나가 말하면 안 되는 단어예요. 말하지 않는 데 지쳤어요. 마리아, 언젠가 이야기한다면 말하고 싶어서이지 빚을 갚으려고는 아니에요.
-MARIA: Esatto, e questa è la frase più sana che ho sentito stasera. Non c'è nessun debito, Francesca, né stanotte né mai. Se un giorno ha voglia, parla. Se non ha voglia, cuciniamo una zuppa e guardiamo il soffitto, che non ha mai chiesto niente a nessuno.
-> 맞아요, 오늘 밤 들은 가장 건강한 말이에요. 빚은 없어요, 프란체스카, 오늘 밤도 앞으로도요. 언젠가 하고 싶으면 말하세요. 싫으면 수프를 끓이고 천장을 봐요. 천장은 아무에게도 뭘 요구한 적이 없어요.
-VITTORIA: Messaggio di servizio per l'archivio: ore ventitré e trenta, la persona è nell'appartamento, la porta è chiusa dall'interno, il servizio riconosciuto e la Procura hanno firmato il verbale di presa in carico. Nessuna violenza, nessun inseguimento. Non vedo l'ora che qualcuno mi dica che è un buon lavoro.
-> 기록용 업무 메시지야. 스물세 시 삼십 분, 당사자는 아파트에 있고 문은 안에서 잠겼고 공인 서비스와 검찰이 인수 조서에 서명했어. 폭력도 추격도 없어. 누가 잘된 일이라고 말해 주길 기다려.
-
+CARLA: Buonasera, sono Carla. La casa è mia fino alle sette di domattina. Francesca, le faccio vedere la stanza.
+> 안녕하세요, 카를라예요. 내일 아침 일곱 시까지는 이 집이 제 집이에요. 프란체스카, 방을 보여 드릴게요.
+FRANCESCA: Buonasera. Grazie di avermi aperto la porta.
+> 안녕하세요. 문을 열어 주셔서 고마워요.
+CARLA: C'è un letto, una lampada con la luce calda e un armadio vuoto che è un'offesa. Ma lo riempiremo.
+> 침대와 따뜻한 빛의 램프, 모욕적일 만큼 빈 옷장이 있어요. 하지만 채워 갈 거예요.
+FRANCESCA: Mi scusi, ma non mi fido dei letti troppo puliti. Se un letto è troppo bello, penso che qualcuno lo voglia in cambio di qualcosa.
+> 죄송하지만 너무 깨끗한 침대는 못 믿겠어요. 침대가 너무 좋으면 누가 그 대가를 원한다고 생각하게 돼요.
+CARLA: Il letto non è in cambio di niente. Non c'è un conto.
+> 이 침대는 아무것의 대가도 아니에요. 계산서는 없어요.
+FRANCESCA: Posso sedermi sul pavimento un minuto? Devo capire che sono qui.
+> 바닥에 일 분만 앉아도 될까요? 제가 여기 있다는 걸 이해해야 해서요.
+CARLA: Dove vuole: sul pavimento, sulla vasca da bagno, sul davanzale. La casa non scrive note.
+> 원하는 곳에요. 바닥, 욕조, 창턱 어디든요. 이 집은 메모를 쓰지 않아요.
+MARCHESI: Francesca, un piccolo giro di consensi: posso aprire un modulo col suo nome, senza firma? Posso presentarle l'avvocata? Può dire di no a tutto.
+> 프란체스카, 작은 동의 한 바퀴를 돌게요. 서명 없이 이름이 적힌 서식을 열어도 될까요? 변호사를 소개해도 될까요? 어느 것이든 싫다고 해도 돼요.
+FRANCESCA: Sì al modulo e sì all'avvocata. La porta la chiudo io. Si sente il «click»? Se qualcuno bussa, decido io se aprire?
+> 서식도 변호사도 네. 문은 제가 잠글게요. «딸깍» 소리 들려요? 누가 노크하면 열지 말지 제가 정하는 거죠?
+MARCHESI: Lei decide sempre. Ora una domanda pratica, e se non vuole rispondere, passiamo oltre: ha qualcuno che le fa paura, o che le manca?
+> 늘 본인이 정하세요. 이제 실용적인 질문이에요. 대답하기 싫으면 넘어가요. 무서운 사람이 있나요, 아니면 그리운 사람이 있나요?
+FRANCESCA: Una nonna in Romania. Ma stanotte non voglio chiamarla. Non so dire «sono viva» in modo che non sembri una cattiva notizia.
+> 루마니아에 할머니가 계세요. 하지만 오늘 밤은 전화하고 싶지 않아요. «살아 있어요»를 나쁜 소식처럼 들리지 않게 말하는 법을 모르겠어요.
+MARCHESI: Capisco. Ci sono altre persone?
+> 이해해요. 다른 사람이 더 있나요?
+FRANCESCA: Un fratello che non risponde mai. E una ragazza dell'agenzia, Tania. Ha detto che sarebbe tornata a prendermi, e invece è andata via.
+> 전화를 안 받는 오빠요. 그리고 에이전시 아이 타니아요. 데리러 오겠다고 했다가 가 버렸어요.
+MARCHESI: Segniamo soltanto «la nonna, dopo» e «Tania, più avanti». Non scrivo cognomi né luoghi.
+> «할머니는 나중에», «타니아는 더 나중에»로만 적을게요. 성도 장소도 쓰지 않아요.
+FRANCESCA: E il nome di Tania?
+> 타니아 이름은요?
+MARCHESI: Non finisce in nessun telefono finché non decide lei.
+> 본인이 정하기 전에는 어떤 전화기에도 올라가지 않아요.
+DARIO: Qui Dario, in strada. La sciarpa non si è vista.
+> 거리의 다리오예요. 목도리는 보이지 않아요.
+VITTORIA: E che cosa fa Sergio?
+> 세르조는 뭘 하고 있어?
+DARIO: Guarda una finestra buia. Per lui Francesca è al pronto soccorso, e alle quattro il taxi non troverà nessuna ragazza.
+> 어두운 창을 보고 있어요. 그에게 프란체스카는 응급실에 있고, 네 시 택시는 아무도 못 찾을 거예요.
+MARIA: Francesca, io sto qui in poltrona con il mio libro di ricette. Lei dorme.
+> 프란체스카, 저는 이 안락의자에서 요리책을 읽고 있을게요. 주무세요.
+FRANCESCA: E se mi sveglio e ho paura?
+> 깨서 무서우면요?
+MARIA: Mi dice soltanto «Maria», e io rispondo «sono qui». Non faccio domande e non faccio rumore.
+> «마리아»라고만 하세요. 그러면 «여기 있어요»라고 답할게요. 묻지 않고 소리도 내지 않아요.
+FRANCESCA: Non sono sicura di dormire. Ho la testa piena di sassolini, e ognuno è una parola che non devo dire.
+> 잘 수 있을지 모르겠어요. 머릿속이 자갈로 가득하고 하나하나가 말하면 안 되는 단어예요.
+MARIA: Che cosa sente adesso?
+> 지금은 어떤 기분이에요?
+FRANCESCA: Sono stanca di non dire. Se un giorno parlo, sarà perché ne ho voglia, non perché devo sdebitarmi.
+> 말하지 않는 데 지쳤어요. 언젠가 이야기한다면 말하고 싶어서이지 빚을 갚으려고는 아니에요.
+MARIA: È la frase più sana di stasera. Non c'è nessun debito. Se ha voglia, parli; se no, cuciniamo una zuppa e guardiamo il soffitto.
+> 오늘 밤 가장 건강한 말이에요. 빚은 없어요. 하고 싶으면 말하고, 싫으면 수프를 끓이고 천장을 봐요.
+VITTORIA: Messaggio di servizio per l'archivio: ore ventitré e trenta, la persona è nell'appartamento.
+> 기록용 업무 메시지야. 스물세 시 삼십 분, 당사자는 아파트에 있어.
+LUCA: La porta è chiusa dall'interno?
+> 문은 안에서 잠겼나요?
+VITTORIA: Chiusa dall'interno, presa in carico firmata. Nessuna violenza, nessun inseguimento. Aspetto che qualcuno dica «buon lavoro».
+> 안에서 잠겼고 인수 서명도 끝났어. 폭력도 추격도 없었어. 누가 «수고했어요»라고 말해 주길 기다려.
 # SCENE 9 — [일상] LA ZUPPA DI TERESA, ALLE TRE E MEZZA
-CARLA: Sono le tre e mezza, e in questa casa nessuno dorme, quindi dico: zuppa. Me l'ha mandata la signora Teresa dal borgo vicino a Todi, con un biglietto in stampatello perché non si capisca la sua calligrafia: «Zuppa di cipolle e pane raffermo, non chiedete, mangiate».
-> 세 시 반이고 이 집에서는 아무도 안 자니 말할게요. 수프예요. 테레사 부인이 토디 근처 마을에서 보냈어요. 필체를 못 알아보게 인쇄체로 쓴 쪽지도 있어요. «양파와 굳은 빵 수프, 묻지 말고 드세요».
-MARIA: La signora Teresa è così: ordina e consola nello stesso respiro. Il biglietto dice anche: «Per la ragazza, un po' di formaggio sopra, e una carezza dalla mamma di Luca, che non la conosce ma le vuole bene». Francesca, la cucchiaiata è sua.
-> 테레사 부인은 그래요. 명령하면서 동시에 위로해요. 쪽지에는 이렇게도 있어요. «아가씨에게는 위에 치즈를 올려 주고, 루카의 엄마가 모르는 사이지만 좋아한다는 쓰다듬음도 전해 줘요». 프란체스카, 첫술은 당신 거예요.
-FRANCESCA: Una zuppa di cipolle fatta da una signora che non conosco: sembra una favola. Il formaggio sopra è bellissimo, e il pane ha quel sapore di casa che non ricordavo. Non mangio da tre giorni, e ora mi accorgo che avevo fame di tutto.
-> 모르는 아주머니가 끓여 준 양파 수프라니 동화 같아요. 위에 얹은 치즈가 정말 예쁘고 빵에는 잊고 있던 집 맛이 나요. 사흘 동안 먹지 못했는데 이제 모든 것에 허기졌다는 걸 알겠어요.
-CARLA: La mangi piano, a cucchiaiate piccole, che la fame vera è una vecchia amica gelosa. Io mi siedo qui, e se Maria vuole, le porto anche il pane tostato, quello del forno di via Fiori Chiari che Dario ha lasciato in cucina. In questa casa i pasti si fanno in due: uno che mangia e uno che guarda il mangiare con rispetto.
-> 천천히 작은 숟가락으로 드세요. 진짜 허기는 질투 많은 오랜 친구예요. 저는 여기 앉을게요. 마리아가 원하면 피오리 키아리 거리 빵집 빵을 다리오가 부엌에 두고 갔으니 그 빵을 구워 가져올게요. 이 집의 식사는 둘이서 해요. 한 사람은 먹고 한 사람은 먹는 걸 존중하며 봐요.
-MARIA: Ho una regola in famiglia, e la mia nonna di Valletta la ripeteva: nessuno ascolta storie a stomaco vuoto, nemmeno il prete. Prima si mangia, e poi, se si vuole, si racconta. Francesca, la zuppa è in anticipo di dodici ore sulla Procura, e la Procura aspetterà con gioia.
-> 우리 집안에 규칙이 있고 발레타의 할머니가 늘 말했어요. 빈속으로 이야기를 듣는 사람은 없다, 신부님도요. 먼저 먹고 그다음에 원하면 이야기해요. 프란체스카, 수프는 검찰보다 열두 시간 앞서고 검찰은 기쁘게 기다릴 거예요.
-FRANCESCA: Grazie, Maria. Posso dire una cosa che non è la mia storia? Una cosa sulla zuppa. Mia nonna la faceva con le patate, non con il pane, e lo diceva sempre: «La povertà è un buon cuoco, la fame è il suo migliore cliente». Era una donna che parlava come un proverbio.
-> 고마워요, 마리아. 제 이야기가 아닌 걸 하나 말해도 될까요? 수프에 관한 거예요. 우리 할머니는 빵이 아니라 감자로 끓였고 늘 이렇게 말했어요. «가난은 좋은 요리사이고 허기는 그의 최고 손님이야». 속담처럼 말하는 분이었어요.
-CARLA: Una donna che parla come un proverbio è una donna che sopravvive. Mia madre diceva «chi ha fame non ha vergogna», e io non la sopportavo, ma oggi la capisco. Francesca, vuole un secondo piatto? Ho del prosciutto, un uovo sodo e una pera.
-> 속담처럼 말하는 여성은 살아남는 여성이에요. 우리 어머니는 «배고픈 사람은 부끄러움이 없다»고 하셨는데 전 못 견뎠지만 이제는 이해해요. 프란체스카, 두 번째 접시 드실래요? 햄, 삶은 달걀, 배가 있어요.
-FRANCESCA: Una pera, volentieri. È strano: da due anni mangio quello che mi dicono, a orari che non decido, e adesso sto scegliendo una pera alle tre e quaranta di notte. Credo che sia la prima decisione vera che prendo da molto tempo.
-> 배 하나 기꺼이요. 이상해요. 이 년 동안 시키는 걸 정하지 않은 시간에 먹었는데 지금은 새벽 세 시 사십 분에 배를 고르고 있어요. 오랜만에 내리는 진짜 결정 같아요.
-MARIA: E una decisione che nessuno le ha chiesto di spiegare. La dottoressa Marchesi dorme venti minuti sul divano, e ha lasciato detto che se lei vuole parlare, la sveglia con un tè. Non c'è fretta, e non c'è un orario di chiusura. Lo dico con la mia voce, non con quella della Procura.
-> 그리고 아무도 설명하라고 하지 않은 결정이에요. 마르케시 박사님은 소파에서 이십 분 눈을 붙이고 있고, 이야기하고 싶으면 차를 들고 깨우라고 하셨어요. 서두를 일도 마감 시간도 없어요. 검찰의 목소리가 아니라 제 목소리로 말하는 거예요.
-FRANCESCA: Se parlassi, vorrei parlare con una persona sola, non con un registratore e tre divise. Una volta mi hanno insegnato che le storie si raccontano a una persona alla volta, come quando si rompe un pane. Voglio parlare con la dottoressa, e con una persona che non conosco ancora.
-> 이야기한다면 녹음기와 제복 셋 앞이 아니라 한 사람에게 하고 싶어요. 이야기는 빵을 쪼개듯 한 번에 한 사람에게 하는 거라고 배웠어요. 박사님과, 그리고 아직 모르는 한 사람과 이야기하고 싶어요.
-MARIA: Allora lo faremo così: una persona alla volta, una stanza alla volta, e quando vuole, ci fermiamo. La dottoressa dirà alla Procura che ci vuole un metodo per ascoltarla in modo che non debba ripetere dieci volte. È una cosa che si può chiedere, e gliela chiederemo noi.
-> 그럼 그렇게 해요. 한 번에 한 사람, 한 방씩, 원하면 언제든 멈춰요. 박사님이 검찰에 열 번 반복하지 않도록 듣는 방법이 필요하다고 말할 거예요. 요청할 수 있는 일이고 우리가 요청할게요.
-CARLA: Metto da parte un po' di zuppa per Dario, che l'ha richiesta dal furgone con un messaggio pieno di punti esclamativi, e un po' per Luca, che sta in macchina da sei ore con un'acqua tonica ormai tiepida. Tra poco gli porto il termos, e poi, se vuole, lo chiamo.
-> 밴에서 느낌표 가득한 문자로 요청한 다리오 몫과, 여섯 시간째 차에서 이제 미지근한 토닉워터와 있는 루카 몫을 조금 남겨 둘게요. 곧 보온병을 가져다주고 원하면 그를 부를게요.
-FRANCESCA: Sì, lo chiami, ma solo per dirmi una cosa dalla porta. Voglio vedere la sua faccia, non per forza parlare. Voglio vedere se ha la faccia di una persona che spinge o di una che aspetta. Poi vado a dormire sul serio, con la pera in mano.
-> 네, 불러 주세요, 하지만 문가에서 한마디만 하게요. 꼭 이야기하려는 건 아니고 얼굴을 보고 싶어요. 미는 사람의 얼굴인지 기다리는 사람의 얼굴인지 보고 싶어요. 그러고 나서 배를 손에 쥐고 진짜 자러 갈게요.
-
+CARLA: Sono le tre e mezza e nessuno dorme, quindi dico: zuppa! Dalla signora Teresa, dal borgo vicino a Todi. C'è anche un biglietto in stampatello.
+> 세 시 반인데 아무도 안 자니까 말할게요. 수프예요! 테레사 부인이 토디 근처 마을에서 보냈어요. 인쇄체로 쓴 쪽지도 있어요.
+MARIA: Perché lo ha scritto in stampatello?
+> 왜 인쇄체로 썼죠?
+CARLA: Perché non si riconosca la sua calligrafia. Dice: «Zuppa di cipolle e pane raffermo. Non chiedete, mangiate».
+> 필체를 못 알아보게요. 이렇게 적혀 있어요. «양파와 굳은 빵 수프. 묻지 말고 드세요.»
+MARIA: La signora Teresa è così: ordina e consola nello stesso respiro.
+> 테레사 부인은 그래요. 명령하면서 동시에 위로해요.
+CARLA: C'è una riga per Francesca: «Per la ragazza, formaggio sopra, e una carezza dalla mamma di Luca, che non la conosce ma le vuole bene.»
+> 프란체스카에게 보내는 줄이 있어요. «아가씨에게는 위에 치즈를 올려 주고, 루카의 엄마가 모르는 사이지만 좋아한다는 쓰다듬음도 전해 줘요.»
+FRANCESCA: Una carezza da una signora che non conosco? Sembra una favola.
+> 모르는 아주머니의 쓰다듬음이라니, 동화 같아요.
+MARIA: La prima cucchiaiata è sua.
+> 첫술은 당신 거예요.
+FRANCESCA: Il formaggio sopra è bellissimo, e il pane ha un sapore di casa che non ricordavo.
+> 위에 얹은 치즈가 정말 예쁘고, 빵에는 잊고 있던 집 맛이 나요.
+CARLA: La mangi piano, a cucchiaiate piccole. La fame vera è una vecchia amica gelosa.
+> 천천히 작은 숟가락으로 드세요. 진짜 허기는 질투 많은 오랜 친구예요.
+FRANCESCA: Non mangio da tre giorni. Adesso mi accorgo che avevo fame di tutto.
+> 사흘 동안 못 먹었어요. 이제 모든 것에 허기졌다는 걸 알겠어요.
+MARIA: Mia nonna di La Valletta diceva: nessuno ascolta storie a stomaco vuoto. Prima si mangia; poi, se si vuole, si racconta.
+> 발레타의 우리 할머니는 빈속으로 이야기를 듣는 사람은 없다고 하셨어요. 먼저 먹고, 그다음에 원하면 이야기해요.
+CARLA: Io mi siedo qui. In questa casa i pasti si fanno in due. Uno mangia e uno guarda il mangiare con rispetto.
+> 저는 여기 앉을게요. 이 집의 식사는 둘이서 해요. 한 사람은 먹고 한 사람은 먹는 걸 존중하며 봐요.
+FRANCESCA: Posso dire una cosa sulla zuppa? Mia nonna la faceva con le patate e diceva: «La povertà è un buon cuoco, la fame il suo cliente migliore».
+> 수프에 관해 한마디 해도 될까요? 우리 할머니는 감자로 끓이며 말씀하셨어요. «가난은 좋은 요리사이고 허기는 그의 최고 손님이야.»
+CARLA: Una donna che parla come un proverbio sopravvive. Mia madre diceva «chi ha fame non ha vergogna»: non la sopportavo, ma oggi la capisco.
+> 속담처럼 말하는 여성은 살아남아요. 우리 어머니는 «배고픈 사람은 부끄러움이 없다»고 하셨죠. 못 견뎠지만 이제는 이해해요.
+FRANCESCA: Era una donna così, la mia nonna.
+> 우리 할머니도 그런 분이었어요.
+CARLA: Vuole un secondo piatto? Ho del prosciutto, un uovo sodo e una pera.
+> 두 번째 접시 드실래요? 햄, 삶은 달걀, 배가 있어요.
+FRANCESCA: Una pera, volentieri. È strano: da due anni mangio quello che mi dicono, a orari che non decido.
+> 배 하나 기꺼이요. 이상해요. 이 년 동안 시키는 걸, 제가 정하지 않은 시간에 먹었어요.
+MARIA: E adesso che cosa sta facendo?
+> 그런데 지금은 뭘 하고 있나요?
+FRANCESCA: Adesso scelgo una pera alle tre e quaranta di notte. Credo sia la prima decisione vera da molto tempo.
+> 지금은 새벽 세 시 사십 분에 배를 골라요. 오랜만에 내리는 진짜 결정 같아요.
+MARIA: La dottoressa Marchesi dorme venti minuti sul divano. Ha detto di svegliarla con un tè, se vuole parlare.
+> 마르케시 박사님이 소파에서 이십 분 눈을 붙이고 있어요. 이야기하고 싶으면 차로 깨우라고 하셨어요.
+FRANCESCA: Se parlassi, vorrei parlare con una persona sola, non con un registratore e tre divise.
+> 이야기한다면 녹음기와 제복 셋이 아니라 한 사람에게 하고 싶어요.
+MARIA: Perché vorrebbe una persona sola?
+> 왜 한 사람이어야 하죠?
+FRANCESCA: Mi hanno insegnato che le storie si raccontano a una persona alla volta, come si spezza un pane.
+> 이야기는 빵을 쪼개듯 한 번에 한 사람에게 하는 거라고 배웠어요.
+MARIA: Allora faremo così: una persona alla volta, una stanza alla volta. Se vuole, ci fermiamo.
+> 그럼 그렇게 해요. 한 번에 한 사람, 한 방씩이요. 원하시면 멈춰요.
+FRANCESCA: E la dottoressa che cosa dice?
+> 박사님은 뭐라고 하죠?
+MARIA: Dirà alla Procura che serve un metodo per ascoltarla, senza farle ripetere dieci volte. Si può, e lo chiederemo noi.
+> 열 번 반복하지 않게 듣는 방법이 필요하다고 검찰에 말할 거예요. 할 수 있고, 우리가 요청할게요.
+CARLA: Metto da parte un po' di zuppa per Dario, che l'ha chiesta dal furgone con un messaggio pieno di punti esclamativi.
+> 느낌표 가득한 문자로 밴에서 수프를 요청한 다리오 몫을 조금 남겨 둘게요.
+MARIA: E per Luca ne teniamo un po'?
+> 루카 몫도 남겨 둘까요?
+CARLA: Anche per lui. È in macchina da sei ore con un'acqua tonica ormai tiepida. Gli porto il termos.
+> 그에게도요. 여섯 시간째 차에서 이제 미지근해진 토닉워터와 있어요. 보온병을 가져다줄게요.
+FRANCESCA: Lo chiami. Ma solo per dirmi una cosa dalla porta.
+> 불러 주세요. 하지만 문가에서 한마디만 하게요.
+CARLA: Vuole parlargli o solo vederlo?
+> 그와 이야기하고 싶으세요, 아니면 보고만 싶으세요?
+FRANCESCA: No, voglio solo vedere la sua faccia: se è di uno che spinge o di uno che aspetta. Poi vado a dormire con la pera in mano.
+> 아니요, 얼굴만 보고 싶어요. 미는 사람의 얼굴인지 기다리는 사람의 얼굴인지요. 그러고 나서 배를 손에 쥐고 자러 갈게요.
 # SCENE 10 — «IL PRESIDENTE»
-LUCA: Sono le quattro meno cinque e sono sulla soglia, senza entrare, con un termos in mano e una faccia che probabilmente non è bella da vedere. Buonasera, Francesca. Non la disturbo, e non voglio che parli. Come sta, in questo momento, qui, a quest'ora strana?
-> 세 시 오십오 분이고 저는 들어가지 않고 보온병을 들고 문턱에 서 있어요. 얼굴은 아마 볼만하지 않을 거예요. 안녕하세요, 프란체스카. 방해하지 않고 말하라고도 하지 않아요. 지금 여기서 이 이상한 시간에 어떻게 지내세요?
-FRANCESCA: Un po' meno peggio, direi. Lei ha la voce di giovedì, quella di «ripeta la frase», e la faccia di una persona che non dorme da due giorni. Maria aveva ragione: non spinge. Mi sembra uno che sta in una stanza e cerca di non occupare spazio.
-> 조금 덜 나쁘다고 할까요. 목소리는 목요일의 «문장을 다시 말해 주세요»고 얼굴은 이틀 못 잔 사람 같아요. 마리아 말이 맞았네요. 밀지 않아요. 방 안에 있으면서 자리를 차지하지 않으려는 사람 같아요.
-LUCA: È un buon ritratto, e ne prendo nota. Le dico soltanto tre cose, e poi me ne vado. Prima: lei è al sicuro, qui. Seconda: nessuno le chiede niente stanotte. Terza: se un giorno vuole parlare, parla con la dottoressa, e io starò dove non devo stare.
-> 좋은 초상화예요, 메모해 둘게요. 세 가지만 말하고 갈게요. 첫째, 여기선 안전합니다. 둘째, 오늘 밤 아무도 아무것도 묻지 않아요. 셋째, 언젠가 이야기하고 싶으면 박사님과 하시고, 저는 있어서는 안 되는 자리에 있을게요.
-FRANCESCA: Posso dirle una frase soltanto, adesso? Non è la mia storia intera, non è nemmeno una buona storia. Ma ho voglia di consegnare almeno una cosa a qualcuno, per sentire che si può posare una cosa senza essere punita. Se la ascolta con la faccia che ha, forse ce la faccio.
-> 지금 한 문장만 말해도 될까요? 제 이야기 전체도 아니고 좋은 이야기도 아니에요. 하지만 벌받지 않고 뭔가를 내려놓을 수 있다는 걸 느끼려고 적어도 하나는 누군가에게 건네고 싶어요. 지금 그 얼굴로 들어 주시면 어쩌면 할 수 있어요.
-LUCA: La ascolto con questa faccia, e le prometto una cosa piccola: non rispondo, non faccio domande e non lo scrivo, finché la dottoressa non le spiega come funziona il verbale. Ne parli quando vuole, o non ne parli. Ha una sola frase da dire, e non deve dirla adesso.
-> 지금 이 얼굴로 듣겠고 작은 약속을 하나 드려요. 박사님이 조서가 어떻게 쓰이는지 설명하기 전까지는 답하지 않고 질문하지 않고 적지도 않겠어요. 원하실 때 말하시거나 하지 않으셔도 돼요. 문장이 하나 있고 지금 말하지 않아도 돼요.
-FRANCESCA: Lo dico adesso, perché se aspetto, mi viene paura. Il signor Alberto non è il capo. Il capo si chiama il Presidente. Lo chiamano così, sempre, anche al telefono, senza il nome. Non l'ho visto mai, ma ho sentito Sergio abbassare la voce, quando lo dice.
-> 지금 말할게요. 기다리면 겁이 나니까요. 알베르토 씨는 두목이 아니에요. 두목은 «대통령»이라고 불러요. 전화로도 늘 이름 없이 그렇게 불러요. 본 적은 없지만 그 말을 할 때 세르조가 목소리를 낮추는 건 들었어요.
-LUCA: Il Presidente. Capisco. Non le chiedo altro, e non lo scrivo, e la ringrazio, Francesca. Non era un pezzo di storia da poco: era un fatto che lei ha tenuto da sola, e adesso lo dividiamo in due. Vada a dormire, che la zuppa è finita.
-> «대통령»이라. 알겠어요. 더는 묻지 않고 적지도 않고, 고맙습니다, 프란체스카. 작은 조각이 아니었어요. 혼자 쥐고 있던 사실이었고 이제 둘이 나눠요. 수프도 끝났으니 가서 주무세요.
-FRANCESCA: Non ha fatto domande, e questo mi ha fatto più effetto di qualunque domanda. Allora ne aggiungo una mia: la gente che dice «Presidente» ha paura, o ha rispetto? Perché io, nelle voci di Sergio, ho sentito tutte e due, e non sapevo quale fosse peggio.
-> 질문을 하지 않으셔서 어떤 질문보다 마음에 닿았어요. 그럼 제 질문을 하나 할게요. «대통령»이라고 말하는 사람들은 두려워하나요, 존경하나요? 세르조의 목소리에서 둘 다 들었는데 뭐가 더 나쁜지 몰랐거든요.
-MARCHESI: Francesca, tutto quello che ha detto stanotte resta suo finché non decide. Domani, se vorrà, le spiego come funziona una deposizione, chi c'è nella stanza, quanto dura e come si interrompe. Per adesso la sua unica missione è dormire con una pera in mano.
-> 프란체스카, 오늘 밤 하신 말씀은 본인이 정하기 전까지 본인의 것으로 남아요. 내일 원하시면 진술이 어떻게 이뤄지는지, 방에 누가 있는지, 얼마나 걸리는지, 어떻게 중단하는지 설명할게요. 지금 유일한 임무는 배를 손에 쥐고 자는 거예요.
-MARIA: Luca, siediti un momento. Hai una faccia da fantasma e non ti vedevo così dalla notte dell'archivio. Prima di tutto, respira, perché la ragazza è a letto con la sua pera e a noi tocca il lavoro serio: non agire, ma capire.
-> 루카, 잠깐 앉아. 유령 같은 얼굴이고 기록보관소의 밤 이후 이런 모습은 처음 봐. 우선 숨을 쉬어. 아가씨는 배를 안고 침대에 있고 우리에겐 진지한 일이 남았어. 행동하는 게 아니라 이해하는 거야.
-LUCA: Presidente. Il Ragioniere aveva una lettera firmata «Il Presidente», con l'inchiostro che cambiava colore ogni anno, e la scriveva un uomo che «presiedeva ancora un collegio». Era a Roma, in un'osteria di via del Boschetto, davanti a un piatto di crostata. Io ero lì.
-> 대통령. 회계사에게는 «대통령»이라고 서명된 편지가 있었고 해마다 잉크 색이 바뀌었으며 «아직 합의부를 주재하던» 남자가 쓴 편지였어. 로마, 보스케토 거리 식당에서 크로스타타 접시 앞이었어. 나는 거기 있었어.
-DARIO: Luca, stai attento: la parola è una coincidenza finché non si dimostra il contrario. Una parola non è una firma. A Milano ci sono centinaia di società con «presidente» nel nome, e un padre che dice «il presidente» del suo condominio.
-> 루카, 조심해요. 반대로 입증되기 전까지 그 단어는 우연이에요. 단어는 서명이 아니에요. 밀라노에는 이름에 «회장»이 들어간 회사가 수백 개고 자기 공동주택 «회장»이라고 하는 아버지도 있어요.
-MARIA: Dario ha ragione, e anche tu: non sono due cose in contrasto. Possiamo tenere due colonne, una per «coincidenza» e una per «eco», e non decidere stanotte. Francesca ha ceduto una frase con coraggio, e noi dobbiamo trattarla con la stessa onestà: senza gonfiarla, e senza buttarla.
-> 다리오 말이 맞고 너도 맞아. 서로 모순되지 않아. «우연»과 «메아리» 두 칸을 두고 오늘 밤은 결정하지 않을 수 있어. 프란체스카는 용기를 내어 문장을 하나 내놓았고 우리도 같은 정직함으로 다뤄야 해. 부풀리지도 버리지도 말고.
-LUCA: Va bene, non fisso niente, non telefono a nessuno e non dico nulla a Vittoria prima delle sette. Ma voglio una cosa scritta sulla mia mano, perché la memoria ha già cominciato a fare quello che fa sempre: collegare. Scrivi: «Presidente: dove l'ho già sentito?».
-> 알겠어요. 아무것도 확정하지 않고 아무에게도 전화하지 않고 일곱 시 전에는 비토리아에게도 말하지 않을게요. 하지만 손에 한 줄 적고 싶어요. 기억이 늘 하던 일, 연결하기를 벌써 시작했거든요. 적어 줘. «대통령: 어디서 들었나?»
-VITTORIA: Messaggio delle quattro, per l'archivio e per Luca: l'operazione si chiude senza violenza e senza ferite, e la signorina è sotto protezione. Domani, cioè oggi, alle nove, Anselmi vuole la deposizione, se la signorina vuole darla. Luca, vai a dormire. È un ordine, e non è un invito.
-> 새벽 네 시 메시지야. 기록과 루카를 위해 말해. 작전은 폭력도 부상도 없이 마무리됐고 아가씨는 보호 아래 있어. 내일, 아니 오늘 아홉 시에 아가씨가 원하면 안셀미 검사가 진술을 받고 싶어 해. 루카, 가서 자. 명령이고 초대가 아니야.
-LUCA: Ricevuto. Ma prima una domanda per tutti, anche per chi dorme: se un uomo come Paschi è soltanto un portiere, chi tiene la chiave della casa? E perché la parola «Presidente» mi sembra già, da qualche parte, il rumore di un passo che conosco?
-> 알겠습니다. 하지만 먼저 모두에게, 자는 사람에게도 질문 하나요. 파스키 같은 사람이 문지기일 뿐이라면 집 열쇠는 누가 쥐고 있죠? 그리고 «대통령»이라는 말이 왜 벌써 어딘가에서 아는 발소리처럼 들릴까요?
+LUCA: Sono le quattro meno cinque. Sono sulla soglia, senza entrare, con un termos in mano.
+> 세 시 오십오 분이에요. 들어가지 않고 보온병을 들고 문턱에 서 있어요.
+FRANCESCA: Lei ha la voce di giovedì, quella di «ripeta la frase».
+> 목요일의 그 목소리네요. «문장을 다시 말해 주세요».
+LUCA: Buonasera, Francesca. Non voglio che parli. Come sta, in questo momento, a quest'ora strana?
+> 안녕하세요, 프란체스카. 말씀하시라는 건 아니에요. 지금 이 이상한 시간에 어떻게 지내세요?
+FRANCESCA: Un po' meno peggio, direi. E lei ha la faccia di uno che non dorme da due giorni.
+> 조금 덜 나쁘다고 할까요. 그리고 이틀 못 잔 사람 얼굴이네요.
+LUCA: Ha ragione: sono due giorni.
+> 맞아요, 이틀째예요.
+FRANCESCA: Maria aveva ragione: non spinge. Sembra uno che sta in una stanza e cerca di non occupare spazio.
+> 마리아 말이 맞았네요. 밀지 않아요. 방 안에서 자리를 차지하지 않으려는 사람 같아요.
+LUCA: È un buon ritratto. Le dico solo tre cose, e poi me ne vado. Prima: qui è al sicuro. Seconda: nessuno le chiede niente stanotte.
+> 좋은 초상화예요. 세 가지만 말하고 갈게요. 첫째, 여기선 안전합니다. 둘째, 오늘 밤 아무도 아무것도 묻지 않아요.
+FRANCESCA: E qual è la terza cosa?
+> 셋째는 뭔가요?
+LUCA: Se un giorno vuole parlare, parli con la dottoressa. Io starò dove non devo stare.
+> 언젠가 이야기하고 싶으면 박사님과 하세요. 저는 있어서는 안 되는 자리에 있을게요.
+FRANCESCA: Posso dirle una frase soltanto, adesso? Non è la mia storia intera. Ma voglio consegnare almeno una cosa a qualcuno, senza essere punita.
+> 지금 한 문장만 말해도 될까요? 제 이야기 전체는 아니에요. 하지만 벌받지 않고 적어도 하나는 누군가에게 건네고 싶어요.
+LUCA: La ascolto con questa faccia. E le prometto una cosa piccola.
+> 지금 이 얼굴로 들을게요. 그리고 작은 약속을 하나 드릴게요.
+FRANCESCA: Che cosa mi promette?
+> 무슨 약속을 해 주시죠?
+LUCA: Non rispondo, non faccio domande e non scrivo niente, finché la dottoressa non le spiega come funziona il verbale.
+> 박사님이 조서가 어떻게 쓰이는지 설명하기 전까지는 답하지 않고, 질문하지 않고, 적지도 않겠어요.
+FRANCESCA: Lo dico adesso, perché se aspetto mi viene paura. Il signor Alberto non è il capo. Il capo si chiama il Presidente.
+> 지금 말할게요. 기다리면 겁이 나니까요. 알베르토 씨는 두목이 아니에요. 두목은 «대통령»이라고 불려요.
+LUCA: Il Presidente? Che presidente?
+> «대통령»이요? 무슨 대통령이요?
+FRANCESCA: Lo chiamano così, sempre, anche al telefono, senza il nome. Non l'ho mai visto.
+> 전화로도 늘 이름 없이 그렇게 불러요. 본 적은 없어요.
+LUCA: Come lo sa, allora?
+> 그런데 어떻게 아세요?
+FRANCESCA: Ho sentito Sergio abbassare la voce, quando lo dice.
+> 세르조가 그 말을 할 때 목소리를 낮추는 걸 들었어요.
+LUCA: Capisco. Non le chiedo altro e non lo scrivo. La ringrazio, Francesca.
+> 알겠어요. 더는 묻지 않고 적지도 않을게요. 고맙습니다, 프란체스카.
+FRANCESCA: Era una cosa piccola.
+> 작은 이야기였어요.
+LUCA: No. Era un fatto che teneva da sola, e adesso lo dividiamo in due. Vada a dormire.
+> 아니에요. 혼자 쥐고 있던 사실이었고, 이제 둘이 나눠요. 가서 주무세요.
+FRANCESCA: Non ha fatto domande. Mi ha fatto più effetto di qualunque domanda. Allora ne faccio una io. Chi dice «Presidente» ha paura o ha rispetto?
+> 질문을 하지 않으셨네요. 어떤 질문보다 마음에 닿았어요. 그럼 제가 하나 할게요. «대통령»이라고 말하는 사람은 두려워하나요, 존경하나요?
+LUCA: Lei che cosa ha sentito?
+> 어떻게 들으셨어요?
+FRANCESCA: Tutte e due. E non sapevo quale fosse peggio.
+> 둘 다요. 그리고 뭐가 더 나쁜지 몰랐어요.
+MARCHESI: Francesca, tutto quello che ha detto stanotte resta suo, finché non decide.
+> 프란체스카, 오늘 밤 하신 말씀은 본인이 정하기 전까지 본인의 것으로 남아요.
+FRANCESCA: E domani che cosa succede?
+> 그럼 내일은 어떻게 되죠?
+MARCHESI: Se vuole, domani le spiego come funziona una deposizione: chi c'è, quanto dura, come si interrompe. Per ora dorma, con la pera in mano.
+> 원하시면 내일 진술이 어떻게 이뤄지는지 설명할게요. 누가 있고, 얼마나 걸리고, 어떻게 중단하는지요. 지금은 배를 손에 쥐고 주무세요.
+MARIA: Luca, siediti un momento. Hai una faccia da fantasma.
+> 루카, 잠깐 앉아. 유령 같은 얼굴이야.
+LUCA: Presidente. Il Ragioniere aveva una lettera firmata «Il Presidente».
+> 대통령. 회계사에게 «대통령»이라고 서명된 편지가 있었어.
+DARIO: Con l'inchiostro che cambia colore?
+> 해마다 잉크 색이 바뀌는 그 편지요?
+LUCA: Sì, ogni anno. La scriveva un uomo che «presiedeva ancora un collegio». A Roma, in un'osteria di via del Boschetto. Io ero lì.
+> 응, 해마다. «아직 합의부를 주재하던» 남자가 쓴 거였어. 로마, 보스케토 거리 식당에서였고 나는 거기 있었어.
+DARIO: Luca, attento: una parola non è una firma. A Milano ci sono centinaia di società con «presidente» nel nome. Fino a prova contraria, è una coincidenza.
+> 루카, 조심해요. 단어는 서명이 아니에요. 밀라노에는 이름에 «회장»이 들어간 회사가 수백 개예요. 반대로 입증되기 전까지는 우연이에요.
+MARIA: Dario ha ragione, e anche tu. Possiamo tenere due colonne: «coincidenza» ed «eco».
+> 다리오 말이 맞고 너도 맞아. «우연»과 «메아리», 두 칸을 둘 수 있어.
+LUCA: E non decidere stanotte.
+> 그리고 오늘 밤은 정하지 않는다.
+MARIA: Francesca ha dato una frase con coraggio. La trattiamo con onestà: senza gonfiarla e senza buttarla.
+> 프란체스카는 용기를 내어 문장을 하나 내놓았어. 정직하게 다루자. 부풀리지도 버리지도 말고.
+LUCA: Va bene. Non fisso niente e non dico nulla a Vittoria prima delle sette.
+> 알겠어요. 아무것도 확정하지 않고 일곱 시 전에는 비토리아에게도 말하지 않을게요.
+MARIA: Perché non prima delle sette?
+> 왜 일곱 시 전에는 안 돼요?
+LUCA: La memoria ha già cominciato a collegare. Scrivimi sulla mano: «Presidente: dove l'ho già sentito?»
+> 기억이 벌써 연결하기 시작했어. 내 손에 적어 줘. «대통령: 어디서 들었나?»
+VITTORIA: Messaggio delle quattro, per l'archivio e per Luca: l'operazione si chiude senza violenza e senza ferite.
+> 새벽 네 시 메시지야. 기록과 루카를 위해 말해. 작전은 폭력도 부상도 없이 마무리됐어.
+LUCA: E come sta la signorina?
+> 아가씨는 어떻게 지내요?
+VITTORIA: Sotto protezione. Oggi alle nove Anselmi vuole la deposizione, se lei vuole darla. Luca, vai a dormire: è un ordine.
+> 보호 아래 있어. 오늘 아홉 시에 아가씨가 원하면 안셀미 검사가 진술을 받고 싶어 해. 루카, 가서 자. 명령이야.
+LUCA: Ricevuto. Ma prima una domanda per tutti: se Paschi è soltanto un portiere, chi tiene la chiave della casa?
+> 알겠습니다. 하지만 먼저 모두에게 질문 하나요. 파스키가 문지기일 뿐이라면 집 열쇠는 누가 쥐고 있죠?
+MARIA: E la seconda domanda?
+> 두 번째 질문은?
+LUCA: Perché la parola «Presidente» mi suona già come il rumore di un passo che conosco?
+> 왜 «대통령»이라는 말이 벌써 아는 발소리처럼 들릴까요?
 
 # EXPRESSIONS
 Come sta? | 어떻게 지내세요? | 외상을 고려한 첫 질문

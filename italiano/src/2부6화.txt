@@ -7,7 +7,7 @@ subtitle: 정보원 관리 — 첫 만남의 규칙, 동기 이해하기, 침묵
 level: A2 일상 + B1 서사 + B2 전문(정보원 관리·법적 틀)
 setting: 튀니스 (호텔 아침 → 택시 → 마르세유 거리의 오래된 카페 → 점심 브릭 → 호텔의 밤 통화)
 technique: 정보원 관리(소스 핸들링) — 중립 장소·방문 구실·출구 둘·시간 제한이라는 첫 만남 프로토콜, MICE(돈·이념·약점·자존심)로 동기를 이해하되 조종하지 않기, 침묵이 일하게 두기, 지킬 수 없는 약속 하지 않기, 훔쳐 오라고 하지 않기, 가족 존중, 안전 계획과 다음 연락 신호, 비용 정산과 기록, 현지 연락관과의 법적 틀
-note: 튀니스에서 루카는 통관 중개사 회계 직원 사미아 트라벨시와 마르세유 거리의 오래된 카페에서 처음 사적으로 만난다. 정보원 관리는 정보를 «빼내는» 기술이 아니라, 상대가 안전하다고 느끼고 스스로 말할 수 있도록 틀을 만들어 주고 지킬 수 없는 약속은 하지 않는 기술이다. 모든 인물·기관·사건은 허구이며 실제 정보 활동과 다를 수 있다. 표현 초점: 카페에서 차와 과자를 주문하는 표현, 택시에서 흥정하고 잡담하는 표현, 조심스럽게 질문하고 기다리며 거절하는 표현.
+note: 튀니스에서 루카는 통관 중개사 회계 직원 사미아 트라벨시와 마르세유 거리의 오래된 카페에서 처음 사적으로 만난다. 정보원 관리는 정보를 «빼내는» 기술이 아니라, 상대가 안전하다고 느끼고 스스로 말할 수 있도록 틀을 만들어 주고 지킬 수 없는 약속은 하지 않는 기술이다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 모든 인물·기관·사건은 허구이며 실제 정보 활동과 다를 수 있다. 표현 초점: 카페에서 차와 과자를 주문하는 표현, 택시에서 흥정하고 잡담하는 표현, 조심스럽게 질문하고 기다리며 거절하는 표현.
 next: 2부 7화 «Agenzia Lumière»: 사미아가 남긴 한마디, «브레라의 파티»와 «집에 돌아갈 수 없는 아가씨들»을 들고 팀은 밀라노로 돌아간다. 모델 에이전시의 출연료와 현금 흐름이 이상하게 맞지 않는 곳을 찾아, 숫자 속의 이상 징후를 읽는 일이 시작된다.
 
 # CAST
@@ -21,338 +21,782 @@ SLIM | 슬림 — 택시 기사, 수다스러움
 HEDI | 헤디 — 마르세유 거리 카페의 웨이터
 
 # SCENE 1 — IL PROTOCOLLO DEL PRIMO INCONTRO
-NABIL: Buongiorno, Luca, e prima di ogni altra cosa assaggia questo caffè con l'acqua di fiori d'arancio: è la nostra risposta alla vostra fretta al bancone. Sono le cinque e mezza e ti ho fatto alzare, quindi il meno che posso fare è curare l'ospite scontento con la caffeina, perché mia madre diceva che un ospite scontento è una questione di Stato.
-> 좋은 아침이야, 루카. 무엇보다 오렌지꽃 물을 넣은 이 커피부터 맛봐. 바에서 서서 마시는 너희의 서두름에 대한 우리의 대답이거든. 다섯 시 반인데 깨웠으니 불만스러운 손님을 카페인으로 달래는 게 최소한의 도리야. 우리 어머니는 불만스러운 손님은 국가적 문제라고 하셨어.
-LUCA: Assaggio, e non dico niente finché non l'ho finito, perché sono un uomo che giudica il caffè come un giudice di Cassazione giudica un ricorso. Mmm, è meglio di quanto voglia ammettere, e questo, tra noi, resta agli atti.
-> 맛볼게. 다 마실 때까지 아무 말도 안 할 거야. 나는 대법원 판사가 상고를 심사하듯 커피를 평가하는 사람이거든. 음, 인정하고 싶은 것보다 낫네. 그리고 이건 우리끼리 기록에 남겨 두자.
-NABIL: Allora siamo in due a tenere un registro, e passiamo al registro vero. Ieri sera la signora Trabelsi ha parlato con Moncef e con noi, e stamattina ha anticipato l'incontro dalle sette alle sei e mezza: il caffè di Rue de Marseille, il tavolino vicino alla porta sul retro, con il sacchetto rosso sulla sedia. Una persona che cambia l'ora all'ultimo momento va accolta con calma, non con troppo entusiasmo, perché un «sì» troppo entusiasta fa pensare che dall'altra parte ci sia bisogno.
-> 그럼 우리 둘 다 기록을 하는군. 이제 진짜 기록으로 가자. 어제 저녁 트라벨시 부인이 몽세프와 우리에게 이야기했고 오늘 아침 약속을 일곱 시에서 여섯 시 반으로 앞당겼어. 마르세유 거리의 카페, 뒷문 옆 작은 탁자, 의자 위의 빨간 봉투야. 마지막 순간에 시간을 바꾸는 사람은 너무 반가워하지 말고 침착하게 맞아야 해. 너무 반가운 «좋아요»는 상대에게 필요가 있다는 인상을 주니까.
-LUCA: Giusto, e il bisogno è l'inizio del ricatto, anche quando nessuno ha intenzione di ricattare. Quindi quattro regole prima di uscire: luogo neutro, una scusa per esserci che regga anche senza di noi, due uscite e un limite di tempo. Le ho scritte sul retro di una ricevuta del caffè di ieri, come un ragioniere.
-> 맞아, 그리고 필요는 아무도 협박할 생각이 없어도 협박의 시작이 돼. 그러니 나가기 전에 규칙 넷이야. 중립 장소, 우리 없이도 성립하는 방문 구실, 출구 둘, 시간 제한. 어제 커피 영수증 뒷면에 회계사처럼 적어 놨어.
-NABIL: Le leggo con piacere, e le commento una per una, perché in questa città il luogo neutro non esiste da solo: esiste il luogo dove hai una ragione per essere. Il caffè di Rue de Marseille è vecchio, rumoroso, pieno di pensionati, studenti e commesse già all'alba, e nessuno guarda un uomo che mescola il tè con l'aria di chi aspetta una fattura.
-> 기꺼이 읽어 볼게. 하나씩 말하자면, 이 도시에서 중립 장소는 혼자 존재하지 않아. 네가 거기 있을 이유가 있는 장소만 존재하지. 마르세유 거리의 카페는 오래되고 시끄럽고 새벽부터 연금 생활자, 학생, 점원으로 가득해서 청구서를 기다리는 얼굴로 차를 젓는 남자를 아무도 쳐다보지 않아.
-LUCA: Sì, e la scusa deve essere vera abbastanza da poter essere raccontata a un cameriere curioso. Io sono un consulente italiano di logistica che incontra una contabile di dogana per una domanda di lavoro: quale regime di transito conviene per i carichi misti dal porto di Genova. È una scusa noiosa, che è la qualità migliore di una scusa.
-> 응, 그리고 구실은 호기심 많은 웨이터에게 이야기할 수 있을 만큼 진짜 같아야 해. 나는 세관 회계 직원을 만나 일 문제를 묻는 이탈리아 물류 컨설턴트야. 제노바 항에서 오는 혼재 화물에 어떤 환적 제도가 유리한지. 지루한 구실이고, 그게 구실의 가장 좋은 품질이지.
-NABIL: Per lei sarà credibile anche questo: la signora Trabelsi può dire a chiunque che ha chiesto un parere tecnico a un collega straniero, e il suo capo, se per caso lo venisse a sapere, penserebbe a un'ambizione e non a un tradimento. Le due uscite sono la porta su Rue de Marseille e il passaggio dietro il banco che porta in un vicolo con un fruttivendolo, che conosco da quindici anni.
-> 그녀에게도 믿을 만할 거야. 트라벨시 부인은 외국 동료에게 기술적 조언을 구했다고 누구에게든 말할 수 있고, 상사가 우연히 알게 돼도 배신이 아니라 야심으로 생각할 테니까. 출구 둘은 마르세유 거리 쪽 문과 카운터 뒤에서 과일 가게 골목으로 나가는 통로야. 그 과일 장수는 내가 십오 년째 알고 지내.
-LUCA: Un fruttivendolo di quindici anni è più affidabile di qualunque porta blindata, lo so per esperienza. E il limite di tempo: quaranta minuti, non uno di più, perché il primo incontro che si allunga sembra un'amicizia e un'amicizia lascia tracce, mentre un colloquio breve lascia soltanto un tè sul tavolo.
-> 십오 년 된 과일 장수는 어떤 방탄문보다 믿을 만해, 경험으로 알아. 그리고 시간 제한은 사십 분이고 일 분도 넘기지 않아. 길어진 첫 만남은 우정처럼 보이고 우정은 흔적을 남기는 반면, 짧은 면담은 탁자 위의 차 한 잔만 남기니까.
-NABIL: Aggiungo una cosa che non è scritta sulla tua ricevuta: io ci sarò, ma lei non mi vedrà. Entro per primo alle sei e un quarto e siedo a due tavoli di distanza con un giornale dritto, il mio collega Hichem sta nel vicolo dietro, e Kamel, quello del berretto grigio, resta in macchina con Maria, telefono acceso e nessun microfono. Non interveniamo se non c'è un motivo serio, perché la tua interlocutrice deve parlare con te e non con un pubblico.
-> 네 영수증에 적혀 있지 않은 걸 하나 보탤게. 나는 거기 있겠지만 그녀 눈에는 안 띌 거야. 여섯 시 십오 분에 내가 먼저 들어가 두 탁자 떨어진 곳에 바로 든 신문을 들고 앉고, 동료 히셈은 뒤쪽 골목에 있고, 회색 모자를 쓴 카멜은 마리아와 차에 남아. 전화는 켜 두되 마이크는 없어. 진지한 이유가 없는 한 개입하지 않아. 네 상대는 관객이 아니라 너와 이야기해야 하니까.
-LUCA: La parola «fonte» la usiamo solo qui, in questa stanza, perché lei non è una fonte per se stessa: è una donna che ha deciso di chiedere un incontro. Se la chiamo così, finisco per trattarla come un oggetto con la memoria lunga, e a un oggetto non si dice «mi dispiace» quando ha paura.
-> «정보원»이라는 말은 이 방에서만 쓰자. 그녀가 스스로를 정보원이라고 여기는 건 아니니까. 그녀는 만남을 청하기로 결심한 한 여자야. 내가 그렇게 부르기 시작하면 기억이 긴 물건처럼 대하게 되고, 물건에게는 무서워할 때 «미안해요»라고 말하지 않잖아.
-NABIL: Questa è una frase che il mio direttore vorrebbe incorniciare, e poi dimenticare nel cassetto perché è scomoda. Vengo alla parte legale, che per te è un dovere e per me una forma di cortesia: tu non puoi assumere nessun cittadino tunisino come agente in questo paese, e io non potrei autorizzarlo senza il mio servizio. Questo incontro è un colloquio volontario con una persona che offre informazioni, e il mio servizio ne è informato.
-> 그건 우리 국장님이 액자에 넣고 싶어 하다가 불편해서 서랍에 넣어 둘 문장이야. 법적인 부분으로 가자. 너에게는 의무이고 나에게는 예의야. 너는 이 나라에서 튀니지 국민을 요원으로 채용할 수 없고 나도 내 기관 없이 허가할 수 없어. 이 만남은 정보를 제공하려는 사람과의 자발적 면담이고 내 기관은 이를 알고 있어.
-LUCA: Lo scrivo così nel verbale: incontro volontario, nessuna offerta di denaro oltre al rimborso documentato, nessun compito assegnato, nessuna promessa fuori dalla legge tunisina e dalla nostra. Mi correggi se dimentico qualcosa? Io, a differenza della mia capa, ammetto di dimenticare le cose quando sono nervoso.
-> 조서에는 이렇게 쓸게. 자발적 면담, 증빙 있는 실비 외에는 금전 제안 없음, 부여한 임무 없음, 튀니지 법과 우리 법 밖의 약속 없음. 내가 뭔가 빠뜨리면 바로잡아 줄래? 나는 국장님과 달리 긴장하면 잊어버린다는 걸 인정하는 사람이야.
-NABIL: Non dimentichi niente, amico mio, e anche se dimenticassi, la tua capa lo sa e ti ha mandato Maria e Dario per questo. Adesso bevi il resto del caffè: hai un'ora, un taxi che non è il mio e una donna che forse sta già camminando verso il caffè con il cuore in gola. E ricordati di portare il documento con il tuo nome vero, perché lei lo ha chiesto.
-> 넌 아무것도 안 잊어, 친구. 설령 잊어도 국장님이 아시고 그래서 마리아와 다리오를 보내 줬겠지. 이제 남은 커피를 마셔. 한 시간이 남았고 내 것이 아닌 택시가 있고, 어쩌면 벌써 가슴을 졸이며 카페로 걸어가고 있을 한 여자가 있어. 그리고 진짜 이름이 적힌 신분증을 챙기는 것도 잊지 마. 그녀가 요구했으니까.
+NABIL: Buongiorno, Luca. Assaggia questo caffè con l'acqua di fiori d'arancio.
+> 좋은 아침이야, 루카. 오렌지꽃 물을 넣은 이 커피 좀 맛봐.
+LUCA: Non dico niente finché non l'ho finito. Giudico il caffè come un giudice di Cassazione.
+> 다 마실 때까지 아무 말도 안 할 거야. 나는 대법원 판사처럼 커피를 심사하거든.
+NABIL: È la nostra risposta alla vostra fretta al bancone. Sono le cinque e mezza e ti ho fatto alzare.
+> 바에서 서서 마시는 너희의 서두름에 대한 우리의 대답이야. 다섯 시 반인데 널 깨웠잖아.
+LUCA: Mmm, è meglio di quanto voglia ammettere. Questo, tra noi, resta agli atti.
+> 음, 인정하고 싶은 것보다 낫네. 이건 우리끼리 기록에 남겨 두자.
+NABIL: Allora siamo in due a tenere un registro. Passiamo a quello vero.
+> 그럼 우리 둘 다 기록을 하는군. 이제 진짜 기록으로 가자.
+LUCA: Dimmi. Che cosa è cambiato?
+> 말해 봐. 뭐가 바뀌었어?
+NABIL: Ieri sera la signora Trabelsi ha parlato con Moncef e con noi. Stamattina ha anticipato l'incontro alle sei e mezza, al tavolino vicino alla porta sul retro.
+> 어제 저녁 트라벨시 부인이 몽세프와 우리에게 이야기했어. 오늘 아침엔 뒷문 옆 작은 탁자로 약속을 여섯 시 반으로 앞당겼고.
+LUCA: E come la riconosco?
+> 그럼 어떻게 알아보지?
+NABIL: Avrà un sacchetto rosso sulla sedia. Chi cambia l'ora all'ultimo momento va accolto con calma.
+> 의자 위에 빨간 봉투가 있을 거야. 마지막 순간에 시간을 바꾸는 사람은 침착하게 맞아야 해.
+LUCA: Non con troppo entusiasmo?
+> 너무 반가워하지 말고?
+NABIL: Esatto. Un «sì» troppo entusiasta fa pensare che dall'altra parte ci sia bisogno.
+> 맞아. 너무 반가운 «좋아요»는 상대에게 필요가 있다는 인상을 주거든.
+LUCA: Giusto. Il bisogno è l'inizio del ricatto, anche senza cattive intenzioni.
+> 맞아. 필요는 나쁜 뜻이 없어도 협박의 시작이야.
+NABIL: Allora, le tue regole? Le leggo con piacere.
+> 그럼 네 규칙은? 기꺼이 읽어 볼게.
+LUCA: Sono quattro, scritte sul retro di una ricevuta di ieri: luogo neutro, una scusa per esserci, due uscite, un limite di tempo.
+> 넷이야, 어제 영수증 뒷면에 적었어. 중립 장소, 있을 이유(구실), 출구 둘, 시간 제한.
+NABIL: Il luogo neutro non esiste da solo. Esiste il luogo dove hai una ragione per essere.
+> 중립 장소는 혼자 존재하지 않아. 네가 있을 이유가 있는 곳만 존재하지.
+LUCA: E il caffè di Rue de Marseille è quel posto?
+> 그럼 마르세유 거리의 카페가 그런 곳이야?
+NABIL: Vecchio, rumoroso, già pieno all'alba di pensionati e studenti. Nessuno guarda un uomo che mescola il tè.
+> 오래되고 시끄럽고 새벽부터 연금 생활자와 학생들로 가득해. 차를 젓는 남자를 아무도 쳐다보지 않아.
+LUCA: E la scusa deve essere vera abbastanza da raccontarla a un cameriere curioso.
+> 그리고 구실은 호기심 많은 웨이터에게 말할 수 있을 만큼 진짜 같아야 해.
+NABIL: La tua qual è?
+> 네 구실은 뭐야?
+LUCA: Sono un consulente di logistica e chiedo a una contabile di dogana un parere sui carichi da Genova. Noiosa: è la qualità migliore di una scusa.
+> 나는 물류 컨설턴트로서 세관 회계 직원에게 제노바발 화물에 대한 의견을 묻는 거야. 지루해, 그게 구실의 가장 좋은 점이야.
+NABIL: Va bene anche per lei. Il suo capo, se lo scoprisse, penserebbe a un'ambizione e non a un tradimento.
+> 그녀에게도 괜찮겠네. 상사가 알게 돼도 배신이 아니라 야심으로 생각할 테니까.
+LUCA: E le due uscite?
+> 그럼 출구 둘은?
+NABIL: Le due uscite: la porta su Rue de Marseille e il passaggio dietro il banco. Porta in un vicolo con un fruttivendolo che conosco da quindici anni.
+> 출구 둘은 마르세유 거리 쪽 문과 카운터 뒤 통로야. 통로는 내가 십오 년째 아는 과일 장수가 있는 골목으로 나가.
+LUCA: Un fruttivendolo di quindici anni è più affidabile di una porta blindata. Il limite di tempo sono quaranta minuti, non uno di più.
+> 십오 년 된 과일 장수는 방탄문보다 믿을 만해. 시간 제한은 사십 분이고 일 분도 넘기지 않아.
+NABIL: Perché proprio quaranta minuti?
+> 왜 하필 사십 분이야?
+LUCA: Un primo incontro lungo sembra un'amicizia. E un'amicizia lascia tracce.
+> 길어진 첫 만남은 우정처럼 보여. 그리고 우정은 흔적을 남기지.
+NABIL: Mentre un colloquio breve lascia solo un tè sul tavolo. Aggiungo una cosa che non è sulla tua ricevuta.
+> 짧은 면담은 탁자 위의 차 한 잔만 남기고. 네 영수증에 없는 걸 하나 보탤게.
+LUCA: E tu che cosa aggiungi?
+> 그럼 넌 뭘 보태는데?
+NABIL: Io ci sarò, ma lei non mi vedrà. Entro per primo alle sei e un quarto, con un giornale dritto.
+> 나는 거기 있겠지만 그녀 눈엔 안 띌 거야. 여섯 시 십오 분에 먼저 들어가 신문을 바로 들고 앉을게.
+LUCA: E gli altri, dove stanno?
+> 다른 사람들은 어디 있어?
+NABIL: Hichem sta nel vicolo. Kamel, quello del berretto grigio, resta in macchina con Maria.
+> 히셈은 골목에 있어. 회색 모자를 쓴 카멜은 마리아와 차에 남고.
+LUCA: E ci saranno dei microfoni?
+> 마이크는 있어?
+NABIL: Nessuno. Non interveniamo senza un motivo serio: la tua interlocutrice deve parlare con te, non con un pubblico.
+> 없어. 진지한 이유 없이는 개입하지 않아. 네 상대는 관객이 아니라 너와 이야기해야 하니까.
+LUCA: Una cosa sulle parole: «fonte» la usiamo solo in questa stanza.
+> 말에 대해 하나. «정보원»이라는 말은 이 방에서만 쓰자.
+NABIL: Perché è importante?
+> 왜 중요해?
+LUCA: Lei ha deciso di chiedere un incontro. Chiamarla «fonte» è trattarla da oggetto: a un oggetto non dici «mi dispiace» quando ha paura.
+> 그녀는 만남을 청하기로 결심한 여자야. «정보원»이라 부르면 물건 취급이 되고, 물건한테는 무서워할 때 «미안해요»라고 하지 않잖아.
+NABIL: Il mio direttore vorrebbe incorniciare questa frase. Poi la dimenticherebbe in un cassetto, perché è scomoda.
+> 우리 국장님이 이 문장을 액자에 넣고 싶어 하겠다. 그러곤 불편해서 서랍에 처박아 두겠지.
+LUCA: Allora non lo dico al tuo direttore.
+> 그럼 네 국장님께는 말하지 않을게.
+NABIL: Ora la parte legale. Per te è un dovere, per me una forma di cortesia.
+> 이제 법적인 부분이야. 너에게는 의무이고 나에게는 예의지.
+LUCA: Sentiamo, ti ascolto.
+> 들어 보자, 듣고 있어.
+NABIL: Tu non puoi assumere nessun cittadino tunisino come agente. Io non potrei autorizzarlo senza il mio servizio.
+> 너는 튀니지 국민을 요원으로 채용할 수 없어. 나도 내 기관 없이는 허가할 수 없고.
+LUCA: E questo incontro, allora?
+> 그럼 이 만남은 뭐야?
+NABIL: Questo è un colloquio volontario con una persona che offre informazioni. Il mio servizio ne è informato.
+> 이건 정보를 제공하려는 사람과의 자발적 면담이야. 내 기관도 알고 있어.
+LUCA: Lo scrivo così nel verbale: incontro volontario, nessuna offerta di denaro oltre al rimborso documentato.
+> 조서에는 이렇게 쓸게. 자발적 면담, 증빙 있는 실비 외에는 금전 제안 없음.
+NABIL: Va bene, continua pure.
+> 좋아, 계속해.
+LUCA: Nessun compito assegnato, nessuna promessa fuori dalla legge tunisina e dalla nostra. Mi correggi se dimentico qualcosa?
+> 부여한 임무 없음, 튀니지 법과 우리 법 밖의 약속 없음. 내가 빠뜨리면 바로잡아 줄래?
+NABIL: Non dimentichi niente, amico mio. Per questo la tua capa ti ha mandato Maria e Dario.
+> 넌 아무것도 안 잊어, 친구. 그러라고 국장님이 마리아와 다리오를 보내 줬겠지.
+LUCA: Mi resta qualcosa da fare?
+> 내가 더 할 일이 남았어?
+NABIL: Bevi il caffè: hai un'ora. E porta il documento con il tuo nome vero: lei lo ha chiesto.
+> 커피 마셔, 한 시간 남았어. 그리고 진짜 이름이 적힌 신분증을 챙겨. 그녀가 요구했으니까.
 
 # SCENE 2 — SOLDI, IDEE, RICATTI E ORGOGLIO
-DARIO: Luca, ti vedo e ti sento, la videochiamata regge, e ho il telefono appoggiato accanto a un cornetto che non mangio perché sto facendo l'eroe. Prima che tu esca ti rubo cinque minuti con la lezione di motivazioni, perché chiunque ti parli di un segreto ha un motivo, e il motivo è la chiave della serratura.
-> 루카, 잘 보이고 잘 들려. 화상 통화가 잘 되고, 영웅 놀이를 하느라 안 먹는 크루아상 옆에 전화를 세워 놨어. 나가기 전에 동기 수업으로 오 분만 뺏을게. 비밀 이야기를 하는 사람은 누구든 동기가 있고, 그 동기가 자물쇠의 열쇠거든.
-LUCA: Cinque minuti li hai, con una condizione: niente metafore sul cibo prima delle sei del mattino, perché ho lo stomaco fragile e un caffè all'arancia che ancora si assesta. Parti con la sigla, quella inglese che ti piace tanto.
-> 오 분은 줄게. 조건 하나, 아침 여섯 시 전에는 음식 비유 금지야. 위가 약하고 오렌지꽃 커피도 아직 자리 잡는 중이거든. 네가 좋아하는 그 영어 약자부터 시작해.
-DARIO: MICE, come i topi, ma con una logica meno ripugnante: Money, Ideology, Compromise, Ego. Soldi, ideali, compromesso o ricatto, e orgoglio. Nella realtà le persone sono una minestra: quasi nessuno ha solo un ingrediente, ma uno tende a galleggiare sopra gli altri.
-> MICE, 쥐처럼요, 하지만 덜 역겨운 논리로: Money, Ideology, Compromise, Ego. 돈, 이상, 약점·협박, 자존심. 현실에서 사람은 수프야. 재료 하나만 든 사람은 거의 없지만 하나가 위에 뜨는 경향은 있어.
-LUCA: E io aggiungerei una sesta lettera che nessuno mette nella sigla: la R di rancore, che è la vendetta travestita da giustizia. Chi è stato umiliato dal suo capo per undici anni non vuole soldi e non crede nelle idee, vuole solo che qualcuno, finalmente, ascolti la sua versione.
-> 그리고 아무도 약자에 넣지 않는 여섯 번째 글자를 보태고 싶어. 정의로 변장한 복수, 앙심의 R. 상사에게 십일 년 동안 모욕당한 사람은 돈을 원하지 않고 이상도 믿지 않아. 그저 누군가 마침내 자기 이야기를 들어 주기를 바랄 뿐이야.
-DARIO: «MICER» non suona bene, ma lo prendo come errata corrige dell'analista. La cosa più importante, però, è la regola etica che ti dico con la bocca vuota: capire un motivo non vuol dire premere un pulsante. Se Samia è spaventata, tu non puoi usare la paura per spingerla; se ha bisogno di soldi, non puoi comprarla; se vuole essere ascoltata, non puoi fingere un'amicizia che poi sparisce.
-> «MICER»는 소리가 안 좋지만 분석관의 정오표로 받아 둘게. 그래도 가장 중요한 건 입을 비우고 말하는 윤리 규칙이야. 동기를 이해한다는 건 버튼을 누른다는 뜻이 아니야. 사미아가 겁먹었다면 두려움으로 밀어붙이면 안 되고, 돈이 필요하다면 그녀를 사면 안 되고, 들어 주길 원한다면 나중에 사라질 우정을 가장하면 안 돼.
-LUCA: Lo so, e lo dico così: capire il motivo serve a non sbagliare, non a vincere. Se so che ha paura, scelgo un posto dove si sente al sicuro, parlo più piano e le dico quando finisce l'incontro; se so che vuole essere ascoltata, la ascolto sul serio, e non soltanto finché ho carta e penna.
-> 알아. 이렇게 말하겠어. 동기를 이해하는 건 실수하지 않기 위해서이지 이기기 위해서가 아니야. 겁먹은 걸 알면 안전하다고 느낄 장소를 고르고 더 조용히 말하고 면담이 언제 끝나는지 알려 줘. 들어 주길 원하는 걸 알면 종이와 펜이 있을 때만이 아니라 진짜로 들어.
-DARIO: Bene, e il secondo capitolo si chiama «il silenzio lavora». Quando fai una domanda e l'altra persona esita, tu ti senti obbligato a riempire il vuoto, e invece il vuoto è un attrezzo: la gente, quando tace, sta scegliendo quali parole sono sicure. Se le dai un aiuto troppo presto, le scegli tu al posto suo.
-> 좋아, 그리고 두 번째 장은 «침묵이 일한다»야. 질문하고 상대가 망설이면 넌 빈 곳을 채워야 한다고 느끼지만, 그 빈 곳이 도구야. 사람은 입을 다물 때 어떤 말이 안전한지 고르는 중이거든. 너무 일찍 도와주면 네가 그 사람 대신 고르는 셈이야.
-LUCA: E tu sai che la mia debolezza è proprio questa: aspettare. Per me contare fino a otto in silenzio è più duro che bere un caffè lungo e tiepido, ma ho un trucco: guardo il fondo della tazza e conto i ghirigori dello zucchero, così le mani non si muovono e la faccia non chiede niente.
-> 그리고 너도 내 약점이 바로 그거라는 걸 알지. 기다리는 것 말이야. 나한테 조용히 여덟까지 세는 건 미지근한 긴 커피를 마시는 것보다 힘들어. 하지만 요령이 있어. 잔 바닥을 보며 설탕 무늬를 세면 손이 안 움직이고 얼굴이 아무것도 요구하지 않거든.
-NABIL: Mi permetto una nota da padrone di casa: da noi il silenzio durante un tè è segno di rispetto e non di imbarazzo. Se tu bevi piano e lasci che la signora cominci, farai la cosa più educata e più professionale nello stesso momento.
-> 집주인으로서 한마디 하자면, 우리에게 차를 마시는 동안의 침묵은 어색함이 아니라 존중의 표시예요. 네가 천천히 마시면서 부인이 먼저 시작하게 두면 가장 예의 바르고 가장 전문적인 일을 동시에 하는 겁니다.
-DARIO: Appunto, e ti metto tre ultimi punti da non dimenticare: non promettere ciò che non controlli, non chiederle di rubare, e non dimenticare che ha una famiglia, perché lei torna a casa dopo di te e noi no. Se lo scrivi sul polso, scrivilo a matita, che almeno si cancella senza lasciare un dossier.
-> 바로 그거예요. 마지막으로 잊으면 안 될 세 가지. 네가 통제하지 못하는 것을 약속하지 마, 훔쳐 오라고 요구하지 마, 그리고 그녀에게 가족이 있다는 걸 잊지 마. 그녀는 너 다음에 집에 돌아가고 우리는 안 돌아가니까. 손목에 쓸 거면 연필로 써. 최소한 서류철을 남기지 않고 지워지게.
-LUCA: Tre punti, a matita, e io aggiungo un quarto: niente promesse di sicurezza assoluta, perché chi le fa mente o non ha mai visto il fondo di un'indagine. Mi bastano cinque minuti di sincerità per averne cinque anni di fiducia, e pochi spioni, mi sa, ci riescono.
-> 세 가지, 연필로. 그리고 네 번째를 보탤게. 절대적 안전의 약속은 없어. 그런 약속을 하는 사람은 거짓말을 하거나 수사의 바닥을 본 적이 없는 사람이니까. 오 분의 솔직함이면 오 년의 신뢰를 얻을 수 있는데 그걸 해내는 스파이는 별로 없는 것 같아.
-DARIO: Quando torni, una cosa sola: portami la carta, e portala come un cuoco porta la crema, senza tremare. Io intanto preparo la scheda di valutazione: A se è ufficiale e confermato da un'altra fonte, B se viene da una persona seria una volta, C se è una voce. Buona fortuna, e ricorda il fruttivendolo.
-> 돌아오면 딱 하나만. 종이를 가져와, 요리사가 크림을 나르듯 떨지 말고. 나는 그동안 평가표를 준비할게. 공식이고 다른 출처로 확인되면 A, 진지한 사람에게서 한 번 나오면 B, 소문이면 C. 행운을 빌어, 그리고 과일 장수를 기억해.
+DARIO: Luca, ti vedo e ti sento: la videochiamata regge. Prima che tu esca, ti rubo cinque minuti.
+> 루카, 잘 보이고 잘 들려. 화상 통화가 잘 되네. 나가기 전에 오 분만 뺏을게.
+LUCA: Cinque minuti, a una condizione: niente metafore sul cibo prima delle sei.
+> 오 분은 줄게, 조건 하나. 여섯 시 전에는 음식 비유 금지야.
+DARIO: Ho un cornetto accanto al telefono e non lo mangio. Sto facendo l'eroe.
+> 전화기 옆에 크루아상이 있는데 안 먹고 있어. 영웅 놀이 중이거든.
+LUCA: Ammirevole. Parti con la sigla, quella inglese che ti piace tanto.
+> 대단하네. 네가 좋아하는 그 영어 약자부터 시작해.
+DARIO: MICE, come i topi, ma con una logica meno ripugnante.
+> MICE, 쥐처럼. 하지만 덜 역겨운 논리로.
+LUCA: Cioè?
+> 그러니까?
+DARIO: Money, Ideology, Compromise, Ego. Soldi, ideali, compromesso o ricatto, e orgoglio.
+> Money, Ideology, Compromise, Ego. 돈, 이상, 약점·협박, 자존심.
+LUCA: Una lettera per persona?
+> 사람마다 글자 하나야?
+DARIO: Mai. Le persone sono una minestra: quasi nessuno ha un solo ingrediente. Però uno tende a galleggiare sopra gli altri.
+> 절대 아니지. 사람은 수프야. 재료가 하나뿐인 사람은 거의 없어. 다만 하나가 다른 것 위에 뜨는 경향은 있어.
+LUCA: Io aggiungo una lettera che nessuno mette nella sigla: la R di rancore.
+> 나는 아무도 약자에 안 넣는 글자를 하나 보탤게. 앙심의 R.
+DARIO: Il rancore? Che cos'è?
+> 앙심? 그게 뭐야?
+LUCA: È la vendetta travestita da giustizia. Chi è stato umiliato per anni non vuole soldi: vuole che qualcuno ascolti la sua versione.
+> 정의로 변장한 복수야. 오랫동안 모욕당한 사람은 돈이 아니라 누군가 자기 이야기를 들어 주기를 원해.
+DARIO: «MICER» non suona bene, ma lo prendo come errata corrige. Ora l'etica: capire un motivo non vuol dire premere un pulsante.
+> «MICER»는 소리가 별로지만 정오표로 받아 둘게. 이제 윤리야. 동기를 이해한다는 건 버튼을 누른다는 뜻이 아니야.
+LUCA: Lo so. Capire il motivo serve a non sbagliare, non a vincere.
+> 알아. 동기를 이해하는 건 실수하지 않기 위해서지 이기기 위해서가 아니야.
+DARIO: Fammi un esempio concreto.
+> 구체적인 예를 들어 봐.
+LUCA: Se ha paura, scelgo un posto dove si sente al sicuro e le dico quando finisce l'incontro.
+> 겁먹었다면 안전하다고 느낄 장소를 고르고 면담이 언제 끝나는지 알려 줘.
+DARIO: E se non ha paura?
+> 겁먹은 게 아니라면?
+LUCA: Se vuole essere ascoltata, la ascolto sul serio, non solo finché ho carta e penna.
+> 들어 주길 원한다면 종이와 펜이 있을 때만이 아니라 진짜로 들어.
+DARIO: Bene. Secondo capitolo: il silenzio lavora.
+> 좋아. 두 번째 장. 침묵이 일한다.
+LUCA: In che senso, scusa?
+> 무슨 뜻이야?
+DARIO: Fai una domanda, l'altra esita, e tu vuoi riempire il vuoto. Ma il vuoto è un attrezzo.
+> 질문하면 상대가 망설이고 넌 그 빈 곳을 채우고 싶어져. 하지만 빈 곳은 도구야.
+LUCA: Perché il vuoto è un attrezzo?
+> 왜 빈 곳이 도구야?
+DARIO: Quando la gente tace, sta scegliendo quali parole sono sicure. Se la aiuti troppo presto, le scegli tu al posto suo.
+> 사람은 입을 다물 때 어떤 말이 안전한지 고르는 중이거든. 너무 일찍 도와주면 네가 그 사람 대신 고르는 셈이야.
+LUCA: La mia debolezza è proprio questa: aspettare. Ma ho un trucco. Guardo il fondo della tazza e conto i ghirigori dello zucchero.
+> 내 약점이 바로 그거야. 기다리는 것. 하지만 요령이 있어. 잔 바닥을 보며 설탕 무늬를 세는 거야.
+NABIL: Una nota da padrone di casa: da noi il silenzio durante un tè è rispetto, non imbarazzo.
+> 집주인으로서 한마디 할게. 우리에게 차 마시는 동안의 침묵은 어색함이 아니라 존중이야.
+LUCA: Quindi che cosa faccio con il silenzio?
+> 그럼 침묵은 어떻게 하지?
+NABIL: Bevi piano e lascia cominciare la signora. È la cosa più educata e più professionale insieme.
+> 천천히 마시면서 부인이 먼저 시작하게 둬. 가장 예의 바르고 가장 전문적인 일을 동시에 하는 거야.
+DARIO: Appunto. Tre ultimi punti: non promettere ciò che non controlli. Non chiederle di rubare. E non dimenticare che ha una famiglia.
+> 바로 그거야. 마지막 세 가지. 네가 통제하지 못하는 걸 약속하지 마. 훔쳐 오라고 요구하지 마. 그리고 그녀에게 가족이 있다는 걸 잊지 마.
+LUCA: Perché ricordare la famiglia?
+> 왜 가족을 떠올려야 해?
+DARIO: Lei torna a casa dopo di te, e noi no. Se li scrivi sul polso, scrivili a matita.
+> 그녀는 너 다음에 집에 돌아가고 우리는 안 돌아가니까. 손목에 쓸 거면 연필로 써.
+LUCA: Tre punti, a matita. Io ne aggiungo un quarto: niente promesse di sicurezza assoluta.
+> 세 가지, 연필로. 내가 네 번째를 보탤게. 절대적 안전의 약속은 없다.
+DARIO: E perché niente promesse?
+> 왜 약속하면 안 돼?
+LUCA: Chi le fa mente, oppure non ha mai visto il fondo di un'indagine.
+> 그런 약속을 하는 사람은 거짓말을 하거나 수사의 바닥을 본 적이 없는 사람이야.
+DARIO: Quando torni, portami la carta, come un cuoco porta la crema: senza tremare.
+> 돌아오면 종이를 가져와. 요리사가 크림을 나르듯, 떨지 말고.
+LUCA: E la scheda di valutazione?
+> 평가표는?
+DARIO: A se è ufficiale e confermato, B se viene da una persona seria una volta, C se è una voce. Buona fortuna, e ricorda il fruttivendolo.
+> 공식이고 확인되면 A, 진지한 사람에게서 한 번 나오면 B, 소문이면 C. 행운을 빌어, 그리고 과일 장수를 기억해.
 
 # SCENE 3 — [일상] IN TAXI VERSO LA MEDINA
-SLIM: Ancora lei, dottore! Bonjour, buongiorno, buenos dias, dica lei in che lingua preferisce, io ne ho quattro e lei mi paga una sola! Dove andiamo, in Rue de Marseille? È vicino, e a quest'ora senza traffico è ancora più vicino, ma se la strada si riempie può diventare lontana come Sfax.
-> 또 박사님이시네요! 봉주르, 부온조르노, 부에노스 디아스. 어느 언어가 좋으신지 말씀하세요. 저는 넷을 하는데 손님은 하나만 값을 내시죠! 어디로 갈까요, 마르세유 거리요? 이 시간엔 차가 없어 더 가깝지만 길이 차면 스팍스만큼 멀어질 수도 있어요.
-LUCA: Buongiorno, parliamo italiano, che è la lingua in cui so lamentarmi meglio. Vorrei andare all'inizio della strada e fare a piedi l'ultimo tratto, se non le dispiace: il taxi col tassametro o a prezzo fisso?
-> 안녕하세요, 이탈리아어로 해요. 제가 불평을 가장 잘하는 언어거든요. 길 초입까지 가서 마지막 구간은 걸어가고 싶은데 괜찮을까요? 택시는 미터기인가요, 정액인가요?
-SLIM: Il tassametro, sempre, dottore, a meno che lei non voglia fare il turista, e in quel caso ci mettiamo d'accordo con un prezzo più allegro per me. Scherzo: con il tassametro le costa circa sei dinari, con il traffico forse sette, e io non resto mai in silenzio, quindi l'intrattenimento è incluso.
-> 미터기요, 언제나요, 박사님. 관광객 노릇을 하고 싶으시면 저한테 더 즐거운 값으로 합의하는 거고요. 농담이에요. 미터기로 하면 육 디나르쯤이고 교통이 막히면 칠 디나르 정도이며, 저는 절대 가만히 있지 않으니 오락은 포함입니다.
-LUCA: Sette dinari e intrattenimento incluso mi sembra un buon prezzo, accetto. Una curiosità: perché una strada di Tunisi si chiama «di Marsiglia»? Io pensavo che qui le strade portassero nomi di poeti e di presidenti, non di città francesi.
-> 칠 디나르에 오락 포함이면 좋은 값이네요, 받아들일게요. 궁금한 게 있는데 튀니스의 길이 왜 «마르세유의»라고 불리죠? 여기 길은 시인과 대통령 이름을 쓰는 줄 알았는데 프랑스 도시 이름은 뜻밖이네요.
-SLIM: Ah, la storia è lunga come un cous cous della domenica! Una volta i commercianti di Marsiglia avevano qui le loro banche e i loro uffici, i marinai arrivavano con le casse di sapone e partivano con l'olio, e la via ha tenuto il nome come un gatto tiene la sua cesta: nessuno lo ha mai chiesto, nessuno lo ha mai tolto.
-> 아, 이야기가 일요일 쿠스쿠스만큼 길어요! 옛날에 마르세유 상인들이 여기 은행과 사무실을 두었고, 선원들은 비누 상자를 싣고 와서 올리브유를 싣고 떠났어요. 그러다 길이 이름을 간직했죠, 고양이가 자기 바구니를 지키듯이요. 아무도 물은 적 없고 아무도 뗀 적 없어요.
-LUCA: Una bella spiegazione, e se la inventa lei, la compro lo stesso. Mi fermi pure all'angolo con il forno, se può: ho una telefonata da fare prima di entrare, e vorrei guardare la strada con calma, che io i posti li prendo con gli occhi prima che con le gambe.
-> 좋은 설명이네요. 지어내신 거여도 그냥 사겠습니다. 가능하면 빵집 모퉁이에 세워 주세요. 들어가기 전에 전화를 해야 하고 길을 차분히 보고 싶어서요. 저는 다리로 가기 전에 눈으로 장소를 먼저 차지하거든요.
-SLIM: Come desidera, dottore, e faccio un giro dalla piazza, così vede le bancarelle che aprono senza fare fatica. Lei lavora con i porti? Lo vedo dai documenti: chi porta una cartellina sul sedile di dietro, o è un ingegnere o è un avvocato, e gli avvocati di solito non mi lasciano mancia.
-> 원하시는 대로요, 박사님. 광장 쪽으로 한 바퀴 돌아서 힘들이지 않고 문 여는 노점들을 보시게 하겠습니다. 항구 일을 하세요? 서류로 알겠어요. 뒷좌석에 서류철을 놓은 사람은 엔지니어 아니면 변호사인데 변호사들은 보통 팁을 안 주거든요.
-LUCA: Né ingegnere né avvocato: faccio il consulente di logistica, cioè spiego a chi spedisce che una cassa non arriva prima solo perché la si guarda con più amore. Lei che vede passare tutta la città, sa se il porto di Radès è davvero così pieno come dicono i giornali?
-> 엔지니어도 변호사도 아니에요. 물류 컨설턴트입니다. 짐을 부치는 사람에게 상자를 더 사랑스럽게 쳐다본다고 먼저 도착하지 않는다고 설명하죠. 도시 전체를 지나가는 걸 보시는 분이니 라데스 항이 신문 말처럼 정말 붐비는지 아세요?
-SLIM: Pieno come un autobus di sabato! I camion fanno la fila da Radès fino a La Goulette, e certi autisti dormono nella cabina con un mazzo di carte. Mio cognato guida un autotreno, e dice che la dogana è come un matrimonio: se la fai in fretta, ti costa di più dopo.
-> 토요일 버스처럼 가득 찼죠! 트럭이 라데스에서 라 굴레트까지 줄을 서고 어떤 기사들은 카드 한 벌을 들고 운전석에서 자요. 제 매제가 트레일러를 모는데, 세관은 결혼 같다고 해요. 서두르면 나중에 더 든다고요.
-LUCA: Suo cognato è un filosofo, e devo ricordarmi la frase per il mio prossimo corso. Intanto guardi: quella macchina grigia dietro di noi sta con noi da dieci minuti, o sbaglio? Non è importante, ma i miei occhi fanno questo lavoro anche quando non glielo chiedo.
-> 매제분은 철학자네요. 제 다음 강의를 위해 그 문장을 기억해 둬야겠어요. 그런데 보세요. 뒤의 회색 차가 십 분째 우리와 같이 오는 것 같은데 제 착각인가요? 중요하진 않지만 제 눈은 시키지 않아도 이 일을 하거든요.
-SLIM: Quella è un taxi collettivo che deve passare di qui: guardi la targa gialla, e anche il tizio dentro che dorme con la bocca aperta. Lei è un uomo attento, dottore, e a Tunisi un uomo attento vive a lungo, purché sia anche un uomo gentile.
-> 저건 이 길을 지나야 하는 합승 택시예요. 노란 번호판 보이시죠, 입을 벌리고 자는 안의 사람도요. 박사님은 주의 깊은 분이시네요. 튀니스에서는 주의 깊은 사람이 오래 살아요, 친절하기도 하다면요.
-LUCA: Prendo nota, gentilezza e attenzione, un buon programma di vita. Ecco, ci fermiamo qui: sette dinari, e le lascio due dinari per la lezione di storia di Marsiglia, che non so se è vera ma è la migliore che abbia sentito oggi.
-> 메모해 둘게요. 친절과 주의, 좋은 인생 계획이에요. 자, 여기서 세워 주세요. 칠 디나르 드리고, 마르세유 역사 수업 값으로 이 디나르를 더 드립니다. 사실인지는 모르지만 오늘 들은 것 중 최고예요.
-SLIM: Shukran, dottore, e che il suo tè sia caldo e l'affare facile! Se mi cerca, chieda di Slim vicino all'ingresso del mercato del pesce, che io il numero di telefono lo regalo solo ai clienti che pagano le lezioni.
-> 슈크란, 박사님. 차는 뜨겁고 거래는 쉽기를요! 저를 찾으시면 생선 시장 입구 근처에서 슬림을 찾으세요. 제 전화번호는 수업료를 내는 손님에게만 드리거든요.
+SLIM: Ancora lei, dottore! Bonjour, buongiorno, buenos dias: dica in che lingua preferisce!
+> 또 박사님이시네요! 봉주르, 부온조르노, 부에노스 디아스. 어느 언어가 좋으세요!
+LUCA: Buongiorno. Parliamo italiano, la lingua in cui so lamentarmi meglio.
+> 안녕하세요. 이탈리아어로 해요. 제가 불평을 가장 잘하는 언어거든요.
+SLIM: Io ne parlo quattro e lei me ne paga una sola! Dove andiamo?
+> 저는 넷을 하는데 손님은 하나만 값을 내시죠! 어디로 갈까요?
+LUCA: In Rue de Marseille. Mi lasci all'inizio della strada: faccio a piedi l'ultimo tratto.
+> 마르세유 거리요. 길 초입에 내려 주세요. 마지막 구간은 걸어갈게요.
+SLIM: È vicino. Ma se la strada si riempie, diventa lontana come Sfax.
+> 가까워요. 그래도 길이 차면 스팍스만큼 멀어져요.
+LUCA: Il tassametro o il prezzo fisso?
+> 미터기인가요, 정액인가요?
+SLIM: Il tassametro, sempre, dottore. Con il prezzo fisso, il turista paga più allegro.
+> 미터기요, 언제나요, 박사님. 정액으로 하면 관광객이 더 즐겁게 내죠.
+LUCA: E quanto costa col tassametro?
+> 그럼 미터기로 하면 얼마예요?
+SLIM: Circa sei dinari, sette con il traffico. E io non sto mai zitto: l'intrattenimento è incluso.
+> 육 디나르쯤, 막히면 칠 디나르요. 그리고 저는 절대 가만히 안 있으니 오락은 포함이에요.
+LUCA: Sette dinari con intrattenimento incluso: accetto. Una curiosità: perché una strada di Tunisi si chiama «di Marsiglia»?
+> 오락 포함 칠 디나르라면 받아들이죠. 궁금한 게 있는데, 튀니스의 길이 왜 «마르세유»라고 불리죠?
+SLIM: Una storia lunga come un cous cous della domenica! I commercianti di Marsiglia avevano qui banche e uffici, e i marinai portavano sapone e prendevano olio.
+> 일요일 쿠스쿠스만큼 긴 이야기예요! 마르세유 상인들이 여기 은행과 사무실을 뒀고, 선원들은 비누를 싣고 와서 올리브유를 싣고 갔죠.
+LUCA: E la strada ha tenuto il nome.
+> 그리고 길이 이름을 간직했군요.
+SLIM: Come un gatto tiene la sua cesta: nessuno lo ha mai chiesto, nessuno lo ha mai tolto.
+> 고양이가 자기 바구니를 지키듯이요. 아무도 물은 적 없고 아무도 뗀 적 없어요.
+LUCA: Bella spiegazione. Se la inventa lei, la compro lo stesso. Mi fermi pure all'angolo, grazie. Vicino al forno, se può.
+> 좋은 설명이네요. 지어내신 거여도 그냥 사겠습니다. 모퉁이에 세워 주세요, 감사합니다. 가능하면 빵집 근처에요.
+SLIM: Come desidera. Lei lavora con i porti? Lo vedo dalla cartellina sul sedile.
+> 원하시는 대로요. 항구 일을 하세요? 뒷좌석 서류철을 보니 그래요.
+LUCA: Faccio il consulente di logistica. Spiego che una cassa non arriva prima solo perché la guardi con più amore.
+> 물류 컨설턴트예요. 상자는 더 사랑스럽게 쳐다본다고 먼저 도착하지 않는다고 설명하죠.
+SLIM: Un consulente! Ecco perché ha la cartellina, dottore.
+> 컨설턴트시군요! 그래서 서류철이 있으시네요, 박사님.
+LUCA: Una cosa: quella macchina grigia ci segue da dieci minuti, o sbaglio?
+> 하나 여쭐게요. 저 회색 차가 십 분째 따라오는 것 같은데, 제 착각인가요?
+SLIM: È un taxi collettivo. Guardi la targa gialla, e il tizio che dorme con la bocca aperta.
+> 합승 택시예요. 노란 번호판 보세요, 입 벌리고 자는 사람도요.
+LUCA: Ah, allora ho sbagliato io.
+> 아, 그럼 제가 착각했네요.
+SLIM: Lei è un uomo attento, dottore. A Tunisi un uomo attento vive a lungo, purché sia anche gentile.
+> 박사님은 주의 깊은 분이시네요. 튀니스에선 주의 깊은 사람이 오래 살아요, 친절하기도 하다면요.
+LUCA: Prendo nota: gentilezza e attenzione. Ecco, ci fermiamo qui. Sette dinari, e due in più per la lezione di storia di Marsiglia.
+> 메모해 둘게요. 친절과 주의. 자, 여기서 세워 주세요. 칠 디나르 드리고, 마르세유 역사 수업 값으로 이 디나르를 더 드릴게요.
+SLIM: Grazie mille, dottore, è troppo gentile!
+> 정말 고맙습니다, 박사님, 너무 친절하세요!
+LUCA: Non so se è vera, ma è la migliore che abbia sentito oggi.
+> 사실인지는 모르지만 오늘 들은 것 중 최고예요.
+SLIM: Shukran, dottore! Mi cerca al mercato del pesce: il numero lo regalo solo a chi paga le lezioni.
+> 슈크란, 박사님! 저를 찾으시면 생선 시장으로요. 번호는 수업료 내는 손님에게만 드려요.
 
 # SCENE 4 — [일상] TÈ ALLE MANDORLE E MAKROUD
-HEDI: Benvenuto, signore, buongiorno, e siete già due: oggi è sabato, il locale si sta riempiendo di nonni con le carte, ma c'è ancora un tavolino libero. La signora con il sacchetto rosso è arrivata da dieci minuti e ha chiesto soltanto un bicchiere d'acqua. Che cosa porto per cominciare?
-> 어서 오세요, 손님, 좋은 아침입니다. 벌써 두 분이시네요. 오늘은 토요일이라 카드 놀이하는 어르신들로 가게가 차 가고 있지만 작은 탁자가 아직 하나 비었어요. 빨간 봉투를 든 여성분이 십 분 전에 오셔서 물 한 잔만 시켰고요. 우선 뭘 가져다 드릴까요?
-LUCA: Grazie, vado volentieri a quel tavolino vicino alla porta sul retro, se mi lascia la sedia con la schiena al muro: è un'abitudine di famiglia, come mangiare il pane col coltello. Per bere, un tè alle mandorle e ai pinoli, e lo voglio proprio come lo fate voi, molto caldo e poco dolce.
-> 고마워요, 뒷문 옆 그 작은 탁자로 기꺼이 갈게요. 벽을 등지는 의자로 주시면 좋겠어요. 빵을 칼로 먹는 것처럼 집안 습관이에요. 마실 것은 아몬드와 잣을 넣은 차로, 여기 방식 그대로 아주 뜨겁고 덜 달게 부탁합니다.
-HEDI: Un tè con i pinoli, poco zucchero, come lo vuole un buon intenditore. E per accompagnarlo? Ho i makroud al miele di Kairouan, ancora tiepidi, e un baklava che la pasticceria di mia zia manda ogni mattina all'alba, e che finisce prima delle otto.
-> 잣을 넣은 차에 설탕은 적게, 진짜 감식가 방식이네요. 곁들일 것은요? 카이루안 꿀로 만든 마크루드가 아직 따뜻하고, 이모님 제과점이 매일 새벽에 보내는 바클라바가 있는데 여덟 시 전에 다 나가요.
-LUCA: Allora prendo due makroud e un pezzo di baklava, perché sono un uomo ragionevole e so che il baklava non aspetta nessuno. Mi dica una cosa: il passaggio dietro il banco è sempre aperto, o serve soltanto al fruttivendolo?
-> 그럼 마크루드 둘과 바클라바 한 조각을 주세요. 저는 합리적인 사람이라 바클라바가 아무도 기다려 주지 않는다는 걸 알거든요. 하나 말해 줘요. 카운터 뒤 통로는 항상 열려 있나요, 아니면 과일 장수만 쓰나요?
-HEDI: È sempre aperto, signore, ma lo usano i clienti che hanno fretta o i cani del vicolo, e i cani sono più puntuali. Se le serve passare di là, basta che dica a me «il pane è finito» e io faccio finta di non vedere.
-> 늘 열려 있어요, 손님. 하지만 급한 손님이나 골목 개들이 쓰는데 개들이 더 시간을 잘 지켜요. 거길 지나야 하시면 저한테 «빵이 떨어졌네요»라고만 하세요. 제가 못 본 척할게요.
-LUCA: Prendo nota: «il pane è finito». Porti pure una seconda tazza quando mi siedo con la signora, perché non voglio che aspetti col tè freddo. Mi dica, ci sono molti stranieri qui, o è un posto di quartiere?
-> «빵이 떨어졌네요», 기억해 둘게요. 제가 그분과 앉으면 두 번째 잔도 가져다주세요. 차가운 차를 들고 기다리게 하고 싶지 않아서요. 말해 줘요, 여기는 외국인이 많나요, 아니면 동네 가게인가요?
-HEDI: È un posto di tutti, signore: la mattina i pensionati, a mezzogiorno le impiegate delle banche che scendono a prendere il tè, e nel pomeriggio gli studenti dell'università che fingono di studiare. Gli stranieri li riconosco da come guardano il soffitto, perché hanno sentito dire che è dipinto da un pittore italiano.
-> 모두의 가게예요, 손님. 아침에는 연금 생활자들, 정오에는 차를 마시러 내려오는 은행 직원들, 오후에는 공부하는 척하는 대학생들이요. 외국인은 천장을 보는 모양으로 알아요. 이탈리아 화가가 그렸다는 말을 들었거든요.
-LUCA: E lo ha dipinto un pittore italiano? Se mi risponde di sì, giuro di non controllare le firme prima di mangiare il baklava, perché la mia vecchia professione mi ha lasciato il vizio di guardare le firme sui soffitti.
-> 그리고 정말 이탈리아 화가가 그렸나요? 그렇다고 하시면 바클라바를 먹기 전에는 서명을 확인하지 않겠다고 맹세할게요. 옛 직업이 천장의 서명을 보는 버릇을 남겨 놨거든요.
-HEDI: Mio nonno diceva di sì, mia zia dice di no, e il proprietario dice «dipende da chi paga la pittura nuova». Lei può controllare dopo il dolce, signore, ma la prego di non alzarsi sulla sedia, che è già stata una brutta storia con un turista tedesco.
-> 우리 할아버지는 그렇다고 하셨고 이모는 아니라고 하세요. 주인은 «새 페인트를 누가 내느냐에 달렸다»고 하죠. 단 것을 드신 뒤에 확인하셔도 돼요, 손님. 다만 의자 위로 올라가지는 말아 주세요. 독일인 관광객과 좋지 않은 일이 이미 있었거든요.
-LUCA: Prometto di restare con i piedi sul pavimento e gli occhi in aria, come un buon turista. Adesso vado a salutare la signora: lascio la giacca sulla sedia e porto con me soltanto il portafoglio, perché oggi i documenti, a differenza dei soffitti, devo mostrarli.
-> 바닥에 발을 두고 눈은 위에 두는 좋은 관광객이 되겠다고 약속합니다. 이제 그분께 인사하러 갈게요. 재킷은 의자에 두고 지갑만 가져가요. 오늘은 천장과 달리 제가 신분증을 보여 줘야 하니까요.
-SAMIA: Buongiorno, dottore, sono Samia Trabelsi, e prima che lei dica qualcosa vorrei dire che sono arrivata dieci minuti in anticipo per non entrare insieme a nessuno, e che ho comprato davvero il pane per mia madre: se qualcuno mi chiede, ho una scusa, e anche un sacchetto rosso con un pane dentro.
-> 안녕하세요, 박사님, 사미아 트라벨시입니다. 무슨 말씀을 하시기 전에 먼저 말씀드릴게요. 누구와도 같이 들어오지 않으려고 십 분 일찍 왔고, 어머니 빵을 진짜로 샀어요. 누가 물으면 구실이 있고 빵이 든 빨간 봉투도 있습니다.
-LUCA: Piacere, signora Trabelsi, mi siedo qui dove la luce è buona: ha pensato più di me alla scusa e al pane, e io mi sento sul punto di promuoverla. Il cameriere porterà il tè tra un attimo, e non abbiamo fretta: abbiamo quaranta minuti, e se ne servono meno, tanto meglio.
-> 반갑습니다, 트라벨시 씨. 빛이 좋은 여기에 앉을게요. 구실과 빵을 저보다 더 잘 생각해 오셔서 승진시켜 드려야겠네요. 웨이터가 곧 차를 가져다줄 거고 서두를 일은 없습니다. 시간은 사십 분이고 더 적게 걸리면 더 좋고요.
-HEDI: Ecco il tè, signori, con i pinoli che galleggiano come piccole barche, e due makroud tiepidi: se la signora vuole altro miele, basta alzare un dito, e se vuole un'altra tazza basta alzarne due. Buona conversazione, e che il gelsomino porti fortuna.
-> 차 나왔습니다, 손님들. 잣이 작은 배처럼 떠 있고 따뜻한 마크루드 둘입니다. 부인께서 꿀을 더 원하시면 손가락 하나, 차를 더 원하시면 둘을 드시면 돼요. 즐거운 대화 되시고 재스민이 행운을 가져다주기를요.
+HEDI: Benvenuto, signore, buongiorno. Si accomodi dove vuole.
+> 어서 오세요, 손님, 좋은 아침입니다. 원하는 곳에 앉으세요.
+LUCA: Grazie. Vado a quel tavolino vicino alla porta sul retro, con la schiena al muro.
+> 고마워요. 뒷문 옆 그 작은 탁자로 갈게요, 벽을 등지고요.
+HEDI: È un'abitudine di famiglia?
+> 집안 습관인가요?
+LUCA: Sì, come mangiare il pane col coltello.
+> 네, 빵을 칼로 먹는 것처럼요.
+HEDI: Oggi è sabato e il locale si riempie di nonni con le carte. Che cosa porto?
+> 오늘은 토요일이라 카드 하는 어르신들로 가게가 차요. 뭘 가져다 드릴까요?
+LUCA: Un tè ai pinoli, molto caldo e poco dolce, per favore.
+> 잣을 넣은 차, 아주 뜨겁고 덜 달게 부탁합니다.
+HEDI: Come un vero intenditore. E per accompagnarlo?
+> 진짜 감식가처럼요. 곁들일 건요?
+LUCA: Che cosa avete di buono?
+> 뭐가 맛있나요?
+HEDI: Ho i makroud al miele di Kairouan, ancora tiepidi. E il baklava di mia zia, che finisce prima delle otto.
+> 카이루안 꿀로 만든 마크루드가 아직 따뜻해요. 이모님의 바클라바도 있는데 여덟 시 전에 다 나가죠.
+LUCA: Allora due makroud e un pezzo di baklava: il baklava non aspetta nessuno. Una cosa: il passaggio dietro il banco è sempre aperto?
+> 그럼 마크루드 둘과 바클라바 한 조각요. 바클라바는 아무도 기다려 주지 않으니까요. 하나 물을게요. 카운터 뒤 통로는 항상 열려 있나요?
+HEDI: Sempre. Lo usano i clienti che hanno fretta o i cani del vicolo.
+> 늘요. 급한 손님이나 골목 개들이 써요.
+LUCA: Anche i cani, davvero?
+> 개들도 정말요?
+HEDI: I cani sono più puntuali. Se le serve, mi dica «il pane è finito» e io faccio finta di non vedere.
+> 개들이 더 시간을 잘 지키죠. 필요하시면 «빵이 떨어졌네요»라고 하세요. 제가 못 본 척할게요.
+LUCA: Quando mi siedo con la signora, porti pure una seconda tazza. Non voglio che aspetti con il tè freddo.
+> 제가 그분과 앉으면 두 번째 잔도 가져다주세요. 차가운 차를 들고 기다리게 하고 싶지 않아서요.
+HEDI: Certo, signore, nessun problema. Buona fortuna.
+> 물론이죠, 손님, 문제없어요. 행운을 빌어요.
+LUCA: Adesso saluto la signora. Lascio la giacca sulla sedia e porto solo il portafoglio.
+> 이제 그분께 인사하러 갈게요. 재킷은 의자에 두고 지갑만 가져가요.
+SAMIA: Buongiorno, dottore. Sono Samia Trabelsi. Sono arrivata dieci minuti prima per non entrare con nessuno.
+> 안녕하세요, 박사님. 사미아 트라벨시입니다. 누구와도 같이 들어오지 않으려고 십 분 일찍 왔어요.
+LUCA: Ha pensato anche a una scusa?
+> 구실도 생각하셨어요?
+SAMIA: Ho comprato davvero il pane per mia madre. Se qualcuno chiede, ho una scusa e un sacchetto rosso.
+> 어머니 빵을 진짜로 샀어요. 누가 물으면 구실도 있고 빨간 봉투도 있죠.
+LUCA: Piacere, signora. Lei ha pensato alla scusa meglio di me: sono quasi tentato di promuoverla.
+> 반갑습니다, 부인. 구실을 저보다 잘 생각해 오셨네요. 승진시켜 드리고 싶을 정도예요.
+SAMIA: Grazie, è molto gentile.
+> 고맙습니다, 친절하시네요.
+LUCA: Non abbiamo fretta: sono quaranta minuti, e se ne servono meno, tanto meglio.
+> 서두를 일은 없어요. 시간은 사십 분이고 덜 걸리면 더 좋고요.
+HEDI: Ecco il tè con i pinoli che galleggiano come piccole barche, e due makroud tiepidi.
+> 차 나왔습니다. 잣이 작은 배처럼 떠 있고 따뜻한 마크루드 둘이에요.
+SAMIA: Che buon profumo di gelsomino!
+> 재스민 향이 참 좋네요!
+HEDI: Se vuole altro miele alzi un dito, se vuole un'altra tazza ne alzi due. Buona conversazione!
+> 꿀을 더 원하시면 손가락 하나, 차를 더 원하시면 둘을 드세요. 즐거운 대화 되세요!
 
 # SCENE 5 — IL SILENZIO LAVORA
-SAMIA: Prima di cominciare, dottore, una cosa soltanto, perché i fantasmi non mi piacciono: il suo documento, quello con il nome vero, e lo passi sotto il menù, che il cameriere ha gli occhi lunghi. Davanti alla gente lei è un consulente di logistica, e va benissimo, ma a me serve sapere con chi sto parlando.
-> 시작하기 전에 하나만요, 박사님. 유령은 제 취향이 아니거든요. 진짜 이름이 적힌 신분증을 메뉴판 밑으로 건네 주세요. 웨이터의 눈이 길거든요. 사람들 앞에서는 물류 컨설턴트이신 게 아주 좋지만 저는 누구와 이야기하는지 알아야 해요.
-LUCA: Eccolo, sotto il menù: Luca Benedetti, nato a Roma, e lavoro per un servizio italiano che qui è ospite di quello tunisino, come ha già sentito dire dal signor Hamdi. Il nome sul documento è vero, e la copertura per il cameriere è soltanto un cappotto: la prego di restituirmelo senza fretta, e di non scrivere niente.
-> 여기 메뉴판 밑에 있어요. 루카 베네데티, 로마 출생이고 튀니지 기관의 손님으로 와 있는 이탈리아 기관에서 일합니다. 함디 씨에게 이미 들으셨죠. 신분증의 이름은 진짜이고 웨이터를 위한 위장은 겉옷일 뿐이에요. 서두르지 말고 돌려주시고 아무것도 적지는 마세요.
-SAMIA: Luca Benedetti, e la fotografia somiglia a lei, solo con meno sonno. Grazie, dottore: adesso il suo nome ha una faccia, e io posso parlare con una persona e non con una cartellina.
-> 루카 베네데티, 사진이 박사님을 닮았네요, 다만 잠이 조금 더 많아 보이는 쪽으로요. 고맙습니다, 박사님. 이제 이름에 얼굴이 생겼고, 저는 서류철이 아니라 한 사람과 이야기할 수 있겠어요.
-SAMIA: Io non so da dove si comincia, dottore, e questo mi imbarazza, perché la mia vita è fatta di cose che cominciano da un numero e finiscono con una firma. Ho preparato un discorso in macchina e l'ho dimenticato quando ho visto il gelsomino sul tavolo.
-> 어디서부터 시작해야 할지 모르겠어요, 박사님. 그게 부끄럽네요. 제 삶은 숫자에서 시작해 서명으로 끝나는 일들로 이루어져 있거든요. 차 안에서 연설을 준비했는데 탁자 위 재스민을 보고 잊어버렸어요.
-LUCA: Non ha bisogno di un discorso, e non deve cominciare dal punto più difficile. Cominci dal posto dove lavora, se le va, oppure dal motivo per cui ha scritto al signor Hamdi: io ascolto senza fretta, e il tè, come vede, si raffredda molto più lentamente delle idee.
-> 연설은 필요 없고 가장 어려운 데서 시작할 필요도 없어요. 일하시는 곳에서 시작하거나 함디 씨에게 편지를 쓴 이유에서 시작하세요. 저는 서두르지 않고 듣겠습니다. 보시다시피 차는 생각보다 훨씬 천천히 식으니까요.
-SAMIA: Lavoro da undici anni in uno studio di spedizioni doganali che chiamiamo semplicemente «lo studio», e io tengo la contabilità e i registri delle pratiche. Quando una dichiarazione viene firmata, passa da me: faccio il controllo dei numeri e archivio la copia, perché mi piace la gente che lascia tracce pulite.
-> 저는 십일 년째 통관 대행 사무소에서 일하는데 우리는 그냥 «사무소»라고 불러요. 회계와 업무 기록부를 맡고 있죠. 신고서에 서명이 되면 저를 거쳐요. 숫자를 확인하고 사본을 보관합니다. 깨끗한 흔적을 남기는 사람들이 좋거든요.
-LUCA: Una collega che archivia le tracce pulite è il sogno di qualunque auditor. E quando ha cominciato a pensare che qualcosa non fosse pulito, ricorda la data, o è stato come una macchia che si allarga lentamente sul tessuto?
-> 깨끗한 흔적을 보관하는 동료는 모든 감사인의 꿈이에요. 뭔가 깨끗하지 않다고 생각하기 시작했을 때는 날짜가 기억나세요, 아니면 천에 번지는 얼룩처럼 서서히 커졌나요?
-SAMIA: Una macchia che si allarga, direi, anche se il primo punto lo ricordo: era una pratica per merce da Genova, con il peso scritto da un lato e la descrizione dall'altro che non si parlavano. Io ho chiesto al mio capo, il signor Chaker, se ci fosse un errore, e lui mi ha detto, con molta gentilezza, che le domande sul peso le fa chi vuole cambiare lavoro.
-> 번지는 얼룩이라고 하겠어요. 그래도 첫 점은 기억나요. 제노바에서 온 화물 건이었는데 한쪽에 적힌 중량과 다른 쪽의 품목 설명이 서로 말을 안 했어요. 제가 상사인 샤케르 씨에게 오류가 있는지 물었더니 아주 친절하게 말했죠. 중량에 대해 묻는 건 직장을 바꾸고 싶은 사람이라고요.
-LUCA: Capisco. Non rispondo subito, perché voglio capire bene, e poi le farò una sola domanda: quel giorno, quando lui le ha detto quella frase gentile, che cosa ha sentito?
-> 알겠습니다. 바로 대답하지 않을게요. 잘 이해하고 싶어서요. 그리고 질문은 하나만 할게요. 그날 그분이 그 친절한 말을 했을 때 무엇을 느끼셨어요?
-SAMIA: Ho sentito che mi avvisava, ma con il sorriso di chi offre un dolce, e che da quel momento io potevo essere una collaboratrice oppure un problema. Poi sono tornata a casa, ho guardato mia figlia che faceva i compiti di francese e ho pensato: se un giorno mi chiedono perché ho archiviato quella pratica, che cosa rispondo?
-> 저를 경고하는 거라고 느꼈어요, 단 것을 권하는 사람의 미소를 띠고요. 그 순간부터 저는 협력자이거나 문제가 될 수 있었죠. 그리고 집에 돌아와 프랑스어 숙제를 하는 딸을 보면서 생각했어요. 언젠가 내가 왜 그 건을 보관했느냐고 물으면 뭐라고 대답하지?
-LUCA: Aspetto un momento prima di dire una parola, perché quella domanda, «che cosa rispondo», è più importante di qualunque documento. Prenda tutto il tempo di cui ha bisogno, e se un'altra tazza di tè le fa comodo, la chiedo al cameriere con un gesto.
-> 말하기 전에 잠시 기다릴게요. «뭐라고 대답하지»라는 그 질문이 어떤 서류보다 중요하니까요. 필요한 시간을 다 쓰세요. 차 한 잔이 더 편하면 웨이터에게 손짓으로 부탁하겠습니다.
-SAMIA: Lei è molto paziente, e le dico che è raro, perché gli italiani che incontro in dogana guardano l'orologio anche quando dormono. Mi ha fatto una domanda e poi è rimasto zitto per quasi mezzo minuto, e io mi sono sentita ascoltata, e anche un po' ingenua.
-> 인내심이 아주 많으시네요. 드문 일이에요. 제가 세관에서 만나는 이탈리아인들은 잘 때도 시계를 보거든요. 질문을 하시고 거의 삼십 초 동안 가만히 계셨는데 저는 들어 주신다고 느꼈고, 조금 순진하게도 느꼈어요.
-LUCA: Non ingenua, direi, ma una persona che ha scelto con cura ogni parola, e a me serve sapere quali sono. Le confesso che in genere sono un pessimo paziente, perché aspettare mi costa più di un caffè cattivo: oggi conto i ghirigori dello zucchero per riuscirci.
-> 순진한 게 아니라 낱말 하나하나를 신중히 고른 사람이라고 하겠어요. 저는 그 낱말들을 알아야 하고요. 고백하자면 저는 보통 아주 형편없는 환자예요. 기다리는 일이 나쁜 커피보다 더 힘들거든요. 오늘은 설탕 무늬를 세면서 해내고 있어요.
-SAMIA: Allora il suo zucchero è stato utile, e io le dico il resto con una condizione: non scriva niente davanti a me, e non registri. Se scrive, io penso al foglio, e quando penso al foglio mi dimentico di dire le cose come sono accadute.
-> 그럼 설탕이 쓸모 있었네요. 나머지를 말씀드리되 조건이 하나 있어요. 제 앞에서 아무것도 적지 말고 녹음도 하지 마세요. 적으시면 종이를 생각하게 되고, 종이를 생각하면 일어난 대로 말하는 걸 잊거든요.
-LUCA: Accetto, niente carta e niente registratore durante la conversazione: scriverò tutto subito dopo, nel mio albergo, con ora, luogo e ciò che lei mi ha dato, e le dico sinceramente che lo farò. Non voglio un segreto nei miei appunti che lei non conosca.
-> 받아들이겠습니다. 대화 중에는 종이도 녹음기도 없어요. 모든 것은 끝난 뒤 호텔에서 바로 시간, 장소, 받은 것과 함께 적을 건데, 그렇게 하겠다고 솔직히 말씀드립니다. 제 메모에 당신이 모르는 비밀을 두고 싶지 않아요.
-SAMIA: Questo mi fa fidare di più di qualunque giuramento. Va bene, allora le dico quello che vedo ogni settimana, e che da sei mesi mi toglie il sonno: ci sono casse gialle che nei registri compaiono come sacchi per cemento, e nessun sacco per cemento arriva dentro una cassa di legno con la sigla CS-14.
-> 그게 어떤 맹세보다 더 믿음이 가게 하네요. 좋아요, 그럼 제가 매달 보고 육 개월째 잠을 앗아 간 것을 말씀드릴게요. 서류에는 시멘트 포대로 올라오는 노란 상자들이 있는데, 시멘트 포대가 CS-14이라는 약호가 붙은 나무 상자에 담겨 오는 일은 없어요.
+SAMIA: Prima di cominciare, una cosa sola: il suo documento, quello con il nome vero.
+> 시작하기 전에 하나만요. 진짜 이름이 적힌 신분증을 주세요.
+LUCA: Certo. Dove lo passo?
+> 물론이죠. 어디로 건넬까요?
+SAMIA: Sotto il menù. Il cameriere ha gli occhi lunghi.
+> 메뉴판 밑으로요. 웨이터의 눈이 길거든요.
+LUCA: Eccolo: Luca Benedetti, nato a Roma. Il nome è vero, la copertura per il cameriere è solo un cappotto.
+> 여기요. 루카 베네데티, 로마 출생입니다. 이름은 진짜이고 웨이터를 위한 위장은 겉옷일 뿐이에요.
+SAMIA: Luca Benedetti. La foto le somiglia, solo con meno sonno. Per chi lavora?
+> 루카 베네데티. 사진이 닮았네요, 잠이 조금 더 많아 보이지만요. 어디 소속이세요?
+LUCA: Per un servizio italiano, qui ospite di quello tunisino. Il signor Hamdi gliel'ha già detto.
+> 이탈리아 기관이고 튀니지 기관의 손님으로 와 있어요. 함디 씨가 이미 말씀드렸죠.
+SAMIA: Grazie, dottore. Adesso il suo nome ha una faccia: parlo con una persona e non con una cartellina.
+> 고맙습니다, 박사님. 이제 이름에 얼굴이 생겼어요. 서류철이 아니라 한 사람과 이야기하네요.
+LUCA: Bene. Non ha bisogno di un discorso, e non deve cominciare dal punto più difficile.
+> 좋아요. 연설은 필요 없고 가장 어려운 데서 시작할 필요도 없어요.
+SAMIA: Non so da dove si comincia. La mia vita comincia da un numero e finisce con una firma.
+> 어디서 시작할지 모르겠어요. 제 삶은 숫자에서 시작해 서명으로 끝나거든요.
+LUCA: Prenda tutto il tempo di cui ha bisogno. Io ascolto senza fretta.
+> 필요한 시간을 다 쓰세요. 저는 서두르지 않고 듣겠습니다.
+SAMIA: Lavoro da undici anni in uno studio di spedizioni doganali. Tengo la contabilità e i registri delle pratiche.
+> 저는 십일 년째 통관 대행 사무소에서 일해요. 회계와 업무 기록부를 맡고 있어요.
+LUCA: E quando ha pensato che qualcosa non fosse pulito? Ricorda una data?
+> 뭔가 깨끗하지 않다고 생각한 건 언제부터예요? 날짜가 기억나세요?
+SAMIA: È stata una macchia che si allarga. Ma il primo punto lo ricordo: una pratica da Genova.
+> 번지는 얼룩 같았어요. 하지만 첫 점은 기억나요. 제노바에서 온 화물 건이었죠.
+LUCA: Che cosa non tornava?
+> 뭐가 안 맞았어요?
+SAMIA: Il peso scritto da un lato e la descrizione dall'altro non si parlavano. Ho chiesto al mio capo, il signor Chaker, se c'era un errore.
+> 한쪽의 중량과 다른 쪽의 품목 설명이 서로 말을 안 했어요. 상사인 샤케르 씨에게 오류가 있는지 물었죠.
+LUCA: E lui che cosa ha risposto?
+> 그랬더니 뭐라고 했어요?
+SAMIA: Con molta gentilezza ha detto che le domande sul peso le fa chi vuole cambiare lavoro.
+> 아주 친절하게 말했어요. 중량에 대해 묻는 건 직장을 바꾸고 싶은 사람이라고요.
+LUCA: Capisco. Le faccio una sola domanda: quando ha detto quella frase gentile, che cosa ha sentito?
+> 알겠습니다. 질문 하나만 할게요. 그 친절한 말을 들었을 때 무엇을 느꼈어요?
+SAMIA: Mi fa una domanda difficile.
+> 어려운 질문을 하시네요.
+LUCA: Aspetto. Il silenzio lavora, e io conto i ghirigori dello zucchero.
+> 기다릴게요. 침묵이 일하고, 저는 설탕 무늬를 세고 있을게요.
+SAMIA: Ho sentito un avvertimento, con il sorriso di chi offre un dolce. Da quel giorno potevo essere una collaboratrice o un problema.
+> 경고라고 느꼈어요, 단 것을 권하는 사람의 미소와 함께요. 그날부터 저는 협력자 아니면 문제가 될 수 있었어요.
+LUCA: E poi, che cosa è successo?
+> 그다음엔 어떻게 됐어요?
+SAMIA: A casa ho guardato mia figlia fare i compiti di francese. E ho pensato: se mi chiedono perché ho archiviato quella pratica, che cosa rispondo?
+> 집에서 딸이 프랑스어 숙제를 하는 걸 보며 생각했어요. 내가 왜 그 건을 보관했느냐고 물으면 뭐라고 대답하지?
+LUCA: «Che cosa rispondo». Questa domanda è più importante di qualunque documento.
+> «뭐라고 대답하지». 그 질문이 어떤 서류보다 중요해요.
+SAMIA: Lei è paziente, ed è raro. Gli italiani in dogana guardano l'orologio anche quando dormono. Mi sono sentita ascoltata. E anche un po' ingenua.
+> 인내심이 많으시네요, 드문 일이에요. 세관의 이탈리아인들은 잘 때도 시계를 봐요. 들어 주신다고 느꼈어요. 조금 순진하게도 느꼈고요.
+LUCA: Ingenua no. Ha scelto con cura ogni parola, e a me servono proprio quelle.
+> 순진한 게 아니에요. 낱말 하나하나를 신중히 고르셨고 저는 바로 그 낱말들이 필요해요.
+SAMIA: Allora lo zucchero è servito. Una condizione: non scriva niente davanti a me, e non registri.
+> 그럼 설탕이 쓸모 있었네요. 조건 하나, 제 앞에서 적지 말고 녹음도 하지 마세요.
+LUCA: Perché questo la preoccupa?
+> 왜 그게 걱정되세요?
+SAMIA: Se scrive, penso al foglio e dimentico di dire le cose come sono accadute.
+> 적으시면 종이를 생각하게 되고 일어난 대로 말하는 걸 잊거든요.
+LUCA: Accetto. Scriverò tutto dopo, in albergo, e glielo dico: non voglio segreti nei miei appunti che lei non conosca.
+> 받아들이겠습니다. 모든 건 나중에 호텔에서 적을 거고 그렇다고 말씀드려요. 제 메모에 당신이 모르는 비밀은 두지 않겠어요.
+SAMIA: Questo mi fa fidare più di un giuramento. Le dico ciò che da sei mesi mi toglie il sonno.
+> 그게 어떤 맹세보다 믿음이 가네요. 육 개월째 제 잠을 앗아 간 것을 말씀드릴게요.
+LUCA: La ascolto con attenzione.
+> 주의 깊게 듣고 있어요.
+SAMIA: Ci sono casse gialle che nei registri compaiono come sacchi per cemento.
+> 서류에 시멘트 포대로 올라오는 노란 상자들이 있어요.
+LUCA: Sacchi per cemento, ha detto?
+> 시멘트 포대라고 하셨어요?
+SAMIA: Ma nessun sacco per cemento arriva dentro una cassa di legno con la sigla CS-14.
+> 하지만 시멘트 포대가 CS-14라는 약호가 붙은 나무 상자에 담겨 오는 일은 없어요.
 
 # SCENE 6 — I FOGLI DELLA SIGNORA TRABELSI
-LUCA: Sacchi per cemento in casse gialle con la sigla CS-14: questa è una frase che mi dice molto, ma io ho promesso di ascoltare e non di interrompere, quindi lascio che sia lei a decidere quanto è sicura di ciò che dice. Quando ha visto per la prima volta una di quelle casse?
-> 노란 상자에 담긴 시멘트 포대, CS-14 약호. 제게 많은 걸 말해 주는 문장이지만 저는 끼어들지 않고 듣겠다고 약속했으니 얼마나 확신하는지는 당신이 정하게 둘게요. 그 상자 중 하나를 처음 본 건 언제였나요?
-SAMIA: Alla fine dell'estate, quando sono scesa nel magazzino per firmare un buono di uscita e c'era una cassa aperta per un controllo che non è stato registrato. Dentro c'erano scatole bianche con il coperchio verde, tutte uguali, e una temperatura più fresca del resto del magazzino, come in una farmacia.
-> 여름 끝 무렵이요. 출고 전표에 서명하려고 창고에 내려갔는데 기록되지 않은 점검을 위해 상자 하나가 열려 있었어요. 안에는 초록 뚜껑이 달린 흰 상자들이 전부 같은 모양으로 있었고 창고의 다른 곳보다 서늘했어요, 약국처럼요.
-LUCA: Una cassa più fresca del resto del magazzino, con scatole bianche e coperchi verdi, e nessuna registrazione del controllo. Ha la sensazione di averlo visto bene, oppure ha visto per due secondi e poi qualcuno è entrato?
-> 창고의 다른 곳보다 서늘하고 초록 뚜껑의 흰 상자들이 있고 점검 기록은 없고요. 잘 봤다는 느낌이 드세요, 아니면 이 초 동안 보고 누군가 들어왔나요?
-SAMIA: Ho visto dieci secondi, poi il capo magazziniere ha richiuso il coperchio e mi ha detto che non era niente, solo attrezzatura medica per un cliente. Ma io tengo la contabilità: nessuna attrezzatura medica passa per il nostro studio senza un certificato, e quel carico non ne aveva.
-> 십 초 봤어요. 그러자 창고장이 뚜껑을 닫고 아무것도 아니고 고객의 의료 장비일 뿐이라고 했어요. 하지만 저는 회계를 맡고 있어요. 어떤 의료 장비도 증명서 없이 우리 사무소를 거치지 않는데 그 화물에는 없었어요.
-LUCA: Questo è un dettaglio importante, e lo tratto come un indizio e non come una prova: la mancanza di un certificato può avere cento spiegazioni, ed è giusto non saltare alla più drammatica. Mi dica soltanto ciò che sa di sicuro, e dove non è sicura, dica «non lo so»: per me «non lo so» è una risposta preziosa.
-> 이건 중요한 세부 사항이고 저는 증거가 아니라 단서로 다루겠습니다. 증명서가 없는 데는 백 가지 설명이 있을 수 있고 가장 극적인 설명으로 뛰어넘지 않는 게 옳아요. 확실히 아는 것만 말해 주시고, 확실하지 않은 데는 «모르겠다»고 하세요. 제게 «모르겠다»는 귀한 대답이에요.
-SAMIA: Allora le dico che cosa so di sicuro, e le ho portato anche questo, in una busta che sta dentro il sacchetto rosso, sotto il pane. Sono dodici fogli: fatture, la vera lista dei colli con il peso reale e una lettera di istruzioni per la consegna a Milano. Le ho fatte io, per proteggermi, da carte che passano già per le mie mani; non ho aperto casseforti, né cassetti che non fossero i miei, e porto una copia soltanto: le altre le darò se queste serviranno.
-> 그럼 확실히 아는 걸 말씀드릴게요. 이것도 가져왔어요. 빨간 봉투 안 빵 아래 있는 서류 봉투예요. 열두 장인데 송장들, 실제 중량이 적힌 진짜 포장 명세서, 밀라노 인도 지시서 편지예요. 저를 지키려고 이미 제 손을 거치는 서류에서 직접 만든 사본이에요. 금고도 열지 않았고 제 것이 아닌 서랍도 열지 않았어요. 사본은 하나만 가져왔고 나머지는 이게 쓸모 있으면 드릴게요.
-LUCA: Questo conta molto per me, e voglio dirglielo chiaramente: non le chiedo mai di prendere qualcosa che non passa già per le sue mani, e non le chiederò di aprire cassetti, di fotografare schermi altrui o di restare in ufficio oltre l'orario per me. Se una cosa la mette in pericolo per averla, quella cosa non la voglio.
-> 이건 저에게 아주 중요하고 분명히 말하고 싶어요. 이미 당신 손을 거치지 않는 걸 가져오라고는 절대 하지 않을 거예요. 서랍을 열라거나 남의 화면을 찍으라거나 저를 위해 퇴근 시간 넘어 사무실에 남으라고도 하지 않아요. 가지는 것이 당신을 위험하게 한다면 저는 그걸 원하지 않아요.
-SAMIA: È una frase che non mi aspettavo, e mi mette quasi in imbarazzo, perché pensavo che mi avrebbe chiesto di fare di più. Io posso dirle questo: ogni mese il mio studio dichiara le stesse quattro casse, non casse diverse, e la spedizione è un ordine permanente, una cassa alla settimana, di un cliente di Milano che si chiama «Lumière». La dichiarazione dice sempre «sacs pour ciment, 4 palettes, un container frigo da 20 piedi, 1.860 chili, 16 gradi».
-> 예상하지 못한 말이라 거의 당황스럽네요. 더 많이 해 달라고 하실 줄 알았거든요. 이것만은 말씀드릴 수 있어요. 우리 사무소는 매달 같은 상자 넷을 신고합니다. 다른 상자가 아니라 같은 상자요. 밀라노 고객의 상설 주문, 즉 매주 상자 하나이고 그 고객 이름이 «뤼미에르»예요. 신고서는 늘 «sacs pour ciment, 팔레트 4개, 20피트 냉동 컨테이너 하나, 1,860킬로그램, 16도»라고 써 있어요.
-LUCA: «Lumière», con l'accento sulla «e», come la luce, e immagino che lei lo scriva sempre nello stesso modo nei registri. Aspetto, e se vuole continuare, continui; altrimenti mi basta la busta che ha messo tra noi come una cosa da non toccare.
-> «뤼미에르», 마지막 «e»에 악센트가 붙는 빛이라는 뜻이요. 기록부에는 늘 같은 방식으로 쓰시겠죠. 기다릴게요. 이어 말씀하시고 싶으면 하세요. 아니면 우리 사이에 만지지 말아야 할 것처럼 놓인 봉투만으로도 충분합니다.
-SAMIA: Continuo, perché ormai ho comprato anche il biglietto del tram del ritorno. Sul modulo di consegna c'è sempre la stessa destinazione: «Hôtel, Gammarth», senza il nome dell'hotel, senza il numero di una stanza, e viene ritirata da un autista tunisino con un furgone bianco che non è dello studio, sempre il lunedì pomeriggio dopo l'arrivo della nave, e sempre lo stesso uomo con il cappello di lana.
-> 계속할게요. 이미 돌아갈 트램 표까지 샀으니까요. 인도 서류에는 늘 같은 목적지가 있어요. «호텔, 가마르트», 호텔 이름도 방 번호도 없이요. 사무소 것이 아닌 흰 승합차를 모는 튀니지인 기사가 가져가는데 늘 배가 도착한 뒤 월요일 오후이고 늘 같은 남자가 털모자를 쓰고 와요.
-LUCA: Un hotel a Gammarth senza nome, un furgone bianco non dello studio, un autista con il cappello di lana: li annoto nella testa uno alla volta, senza trarre conclusioni. Ma dica una cosa: lei sa se in quella zona ci sono davvero alberghi che ricevono casse di legno?
-> 이름 없는 가마르트의 호텔, 사무소 것이 아닌 흰 승합차, 털모자 쓴 기사를 머릿속에 하나씩 적고 결론은 내리지 않겠습니다. 그런데 하나 말씀해 주세요. 그 지역에 나무 상자를 받는 호텔이 정말 있는지 아세요?
-SAMIA: Non lo so, e le dico «non lo so» perché lei ha detto che è una risposta preziosa. A Gammarth ci sono hotel enormi sul mare e ville in vendita, ma non conosco un albergo che riceva una cassa fredda ogni martedì, e non ho mai visto nessuno aprirla davanti a me.
-> 모르겠어요. «모르겠다»고 말씀드리는 건 그게 귀한 대답이라고 하셨으니까요. 가마르트에는 바다 쪽의 거대한 호텔들과 매물 별장들이 있지만 매주 화요일 차가운 상자를 받는 호텔은 몰라요. 제 앞에서 누군가 상자를 여는 걸 본 적도 없고요.
-LUCA: Perfetto, il suo «non lo so» ha lo stesso valore di un «lo so» quando è onesto. Una cosa ancora, se riesce: il pagamento. Chi paga le fatture dello studio per quelle spedizioni, e dove?
-> 훌륭해요. 정직할 때 «모르겠다»는 «안다»와 같은 가치예요. 가능하다면 하나만 더요. 결제요. 그 운송에 대해 사무소의 청구서를 누가, 어디서 지불하나요?
-SAMIA: Questo lo so perché lo vedo sul mio schermo: i bonifici arrivano da una banca di Milano, da un conto che appartiene a una società di servizi con un nome moderno, e non dal cliente «Lumière». Cambia il nome, ma l'inizio del codice del conto è sempre lo stesso, come se fossero tutti i figli di una stessa famiglia.
-> 이건 제 화면에서 보니까 알아요. 이체는 밀라노의 은행에서, 세련된 이름의 서비스 회사 계좌에서 오고 «뤼미에르» 고객 자신에게서 오지는 않아요. 이름은 바뀌는데 계좌 코드의 앞부분은 늘 같아요, 한 가족의 자식들처럼요.
-LUCA: Una famiglia di conti con lo stesso inizio: questo è il tipo di dettaglio che il mio collega Dario ama più della pasta. Le chiedo soltanto di non andare a controllare in ufficio più di quanto non faccia ogni giorno, perché le informazioni migliori sono quelle che lei ha già visto, e non quelle che rischia per vedere.
-> 같은 앞부분을 가진 계좌들의 가족이라니, 제 동료 다리오가 파스타보다 좋아할 종류의 세부 사항이에요. 하나만 부탁드릴게요. 매일 하시는 것 이상으로 사무실에서 확인하러 다니지는 마세요. 최고의 정보는 이미 보신 것이고 보기 위해 위험을 무릅쓰는 것이 아니에요.
+LUCA: Casse gialle con la sigla CS-14. Quando ne ha vista una per la prima volta?
+> 약호 CS-14의 노란 상자. 처음 본 건 언제였나요?
+SAMIA: Alla fine dell'estate. Ero in magazzino per firmare un buono di uscita, e c'era una cassa aperta per un controllo non registrato.
+> 여름 끝 무렵이에요. 출고 전표에 서명하러 창고에 갔는데, 기록되지 않은 점검 때문에 상자 하나가 열려 있었어요.
+LUCA: Che cosa c'era dentro?
+> 안에 뭐가 있었어요?
+SAMIA: Scatole bianche con il coperchio verde, tutte uguali. E faceva più fresco, come in una farmacia.
+> 초록 뚜껑이 달린 똑같은 흰 상자들이요. 그리고 약국처럼 더 서늘했어요.
+LUCA: Ha visto bene, o solo per due secondi?
+> 잘 보셨어요, 아니면 이 초만 봤나요?
+SAMIA: Dieci secondi. Poi il capo magazziniere ha richiuso: ha detto che era attrezzatura medica per un cliente.
+> 십 초요. 그러고 창고장이 뚜껑을 닫으며 고객의 의료 장비라고 했어요.
+LUCA: E lei non ci ha creduto?
+> 믿지 않으셨군요?
+SAMIA: Nessuna attrezzatura medica passa da noi senza un certificato. E quel carico non ne aveva.
+> 증명서 없이 우리를 거치는 의료 장비는 없어요. 그런데 그 화물엔 없었어요.
+LUCA: È un indizio, non una prova. Senza certificato ci sono cento spiegazioni, e non saltiamo alla più drammatica.
+> 단서이지 증거가 아니에요. 증명서가 없는 데는 백 가지 설명이 있고, 가장 극적인 걸로 뛰어넘진 않겠어요.
+SAMIA: Ha ragione, non devo correre.
+> 맞아요, 서두를 필요 없죠.
+LUCA: Mi dica solo ciò che sa di sicuro. Dica «non lo so»: è una risposta preziosa.
+> 확실히 아는 것만 말해 주세요. «모르겠다»고 하세요, 귀한 대답입니다.
+SAMIA: Allora le dico che cosa so, e le ho portato anche questo: una busta nel sacchetto rosso, sotto il pane.
+> 그럼 아는 걸 말씀드릴게요. 이것도 가져왔어요. 빨간 봉투 안 빵 밑의 서류 봉투예요.
+LUCA: Che cosa contiene la busta?
+> 봉투 안에 뭐가 들었어요?
+SAMIA: Dodici fogli: fatture, la vera lista dei colli con il peso reale e una lettera di istruzioni per la consegna a Milano.
+> 열두 장이에요. 송장들, 실제 중량이 적힌 진짜 포장 명세서, 밀라노 인도 지시서 편지요.
+LUCA: Chi li ha preparati?
+> 누가 준비했어요?
+SAMIA: Copie mie, da carte che passano già per le mie mani. Non ho aperto cassetti non miei. Le altre copie le darò se serviranno.
+> 제 것인 사본이에요, 이미 제 손을 거치는 서류에서 만든. 제 것이 아닌 서랍은 열지 않았어요. 이게 쓸모 있으면 나머지 사본도 드릴게요.
+LUCA: Voglio dirglielo chiaramente: non le chiedo di prendere nulla che non passi già per le sue mani, né di aprire cassetti.
+> 분명히 말씀드릴게요. 이미 당신 손을 거치지 않는 건 가져오라고 하지 않고, 서랍을 열라고도 하지 않습니다.
+SAMIA: Non me l'aspettavo. Pensavo che mi avrebbe chiesto di fare di più.
+> 예상 못 했어요. 더 많이 해 달라고 하실 줄 알았거든요.
+LUCA: Non voglio mettere nessuno in pericolo.
+> 누구도 위험하게 하고 싶지 않아요.
+SAMIA: Posso dirle questo: ogni mese lo studio dichiara le stesse quattro casse per un cliente di Milano, «Lumière».
+> 이건 말씀드릴 수 있어요. 우리 사무소는 매달 밀라노 고객 «뤼미에르»의 같은 상자 넷을 신고해요.
+LUCA: «Lumière», con l'accento sulla «e», come la luce. È un ordine permanente?
+> «뤼미에르», «e»에 악센트가 붙는 빛이라는 뜻이죠. 상설 주문인가요?
+SAMIA: Sì. E la dichiarazione dice sempre: «sacs pour ciment, 4 palettes, un container frigo da 20 piedi, 1.860 chili, 16 gradi».
+> 네. 신고서엔 늘 이렇게 써 있어요. «sacs pour ciment, 팔레트 4개, 20피트 냉동 컨테이너 하나, 1,860킬로그램, 16도».
+LUCA: Aspetto. Se vuole continuare, continui.
+> 기다릴게요. 이어 말씀하고 싶으면 하세요.
+SAMIA: Yalla, continuo: ho già comprato il biglietto del tram. Sul modulo di consegna la destinazione è sempre «Hôtel, Gammarth».
+> 얄라, 계속할게요. 돌아갈 트램 표도 이미 샀으니까요. 인도 서류의 목적지는 늘 «호텔, 가마르트»예요.
+LUCA: E chi la ritira, di solito?
+> 그럼 보통 누가 가져가요?
+SAMIA: Un autista con un furgone bianco che non è dello studio. Sul modulo non c'è il nome dell'hotel, né una stanza.
+> 사무소 것이 아닌 흰 승합차를 모는 기사요. 서류에는 호텔 이름도 방도 없어요.
+LUCA: E quando la ritirano?
+> 그리고 언제 가져가요?
+SAMIA: Sempre il lunedì pomeriggio dopo l'arrivo della nave, e sempre lo stesso uomo, con il cappello di lana.
+> 늘 배가 도착한 뒤 월요일 오후고, 늘 털모자를 쓴 같은 남자예요.
+LUCA: Un hotel senza nome, un furgone bianco, un cappello di lana: li annoto senza trarre conclusioni. A Gammarth ci sono davvero alberghi che ricevono casse di legno?
+> 이름 없는 호텔, 흰 승합차, 털모자. 결론 없이 적어 둘게요. 가마르트에 나무 상자를 받는 호텔이 정말 있나요?
+SAMIA: Non lo so. Lo dico perché ha detto che è una risposta preziosa.
+> 모르겠어요. 귀한 대답이라고 하셔서 그렇게 말씀드려요.
+LUCA: Va benissimo. Che cosa sa, invece?
+> 아주 좋아요. 그럼 아는 건요?
+SAMIA: Ci sono hotel enormi sul mare e ville in vendita. Ma nessuno ha mai aperto quella cassa davanti a me.
+> 바다 쪽에 거대한 호텔들과 매물 별장들이 있어요. 하지만 제 앞에서 그 상자를 연 사람은 없어요.
+LUCA: Un «non lo so» onesto vale quanto un «lo so». Ultima cosa: chi paga le fatture dello studio per quelle spedizioni?
+> 정직한 «모르겠다»는 «안다»만큼 가치가 있어요. 마지막으로, 그 운송 청구서는 누가 지불하나요?
+SAMIA: Lo vedo sul mio schermo. I bonifici arrivano da una banca di Milano, da una società di servizi con un nome moderno.
+> 제 화면에서 보여요. 이체는 밀라노 은행의, 세련된 이름의 서비스 회사에서 와요.
+LUCA: Non dal cliente stesso?
+> 고객 자신에게서는 아니고요?
+SAMIA: Non dal cliente «Lumière». Il nome cambia, ma l'inizio del codice del conto è sempre lo stesso, come figli della stessa famiglia.
+> «뤼미에르» 고객에게서 오지 않아요. 이름은 바뀌지만 계좌 코드의 앞부분은 늘 같아요, 한 가족의 자식들처럼요.
+LUCA: Una famiglia di conti: il mio collega Dario li ama più della pasta.
+> 계좌들의 가족이라니, 제 동료 다리오가 파스타보다 좋아할 세부 사항이에요.
+SAMIA: Il suo collega mi piace già.
+> 그 동료분이 벌써 마음에 드네요.
+LUCA: Una sola richiesta: in ufficio non controlli più di quanto faccia ogni giorno. Le informazioni migliori sono quelle che ha già visto.
+> 하나만 부탁드려요. 사무실에서 매일 하시는 것 이상으로 확인하지 마세요. 최고의 정보는 이미 보신 것이에요.
 
 # SCENE 7 — QUELLO CHE NON PROMETTO
-SAMIA: Posso farle una domanda diretta, dottore? Io non sono qui per soldi, e non so se vorrei che mi dessero denaro, perché mi sembrerebbe un prezzo, e non so che cosa venderei. Ma ho bisogno di capire che cosa mi succede se parlo.
-> 직접 질문해도 될까요, 박사님? 저는 돈 때문에 여기 온 게 아니고 돈을 받고 싶은지도 모르겠어요. 값처럼 보일 것 같고 제가 뭘 파는 건지도 모르겠으니까요. 하지만 제가 말하면 어떻게 되는지 알아야겠어요.
-LUCA: È la domanda giusta, e le rispondo da persona che non ha niente da vendere: non lo so, e non le prometto niente che non sia in mio potere. Non posso garantirle che nessuno saprà mai che ci siamo incontrati, non posso garantirle un visto, un lavoro in Italia, un'indagine con arresti, né che il suo capo non scopra mai nulla.
-> 맞는 질문이고 저는 팔 것이 없는 사람으로서 대답하겠습니다. 모르겠고, 제 힘 안에 없는 건 아무것도 약속하지 않아요. 우리가 만났다는 걸 아무도 영원히 모르리라고 보장할 수 없고, 비자도 이탈리아 일자리도 체포가 따르는 수사도, 상사가 아무것도 알아내지 못하리라는 것도 보장할 수 없습니다.
-SAMIA: Mi sorprende che sia così chiaro, perché di solito le persone che vogliono qualcosa promettono più di quanto possono. Mio marito, quando era ancora mio marito, prometteva ogni primo del mese che avrebbe smesso di giocare, e io avevo imparato a leggere le promesse come i prezzi di un mercato dove non voglio comprare.
-> 이렇게 분명하셔서 놀랍네요. 뭔가 원하는 사람들은 보통 할 수 있는 것보다 많이 약속하는데요. 제 남편은, 아직 남편이던 때에, 매달 초하루마다 도박을 끊겠다고 약속했어요. 저는 약속을 사고 싶지 않은 시장의 가격표처럼 읽는 법을 배웠죠.
-LUCA: Allora per lei sarò un uomo che offre cose piccole e vere: le prometto di dirle sempre che cosa farò con ciò che mi dà, di non usare mai il suo nome in un documento che possa uscire dall'ufficio senza che lei lo sappia, di accettare un «no» in qualsiasi momento senza chiedere perché, e di avvisarla se qualcosa cambia.
-> 그럼 저는 작지만 진짜인 것을 제안하는 사람이 되겠습니다. 주신 것으로 무엇을 할지 항상 말씀드리고, 당신이 모르는 채 사무실 밖으로 나갈 수 있는 문서에 이름을 쓰지 않으며, 언제든 이유를 묻지 않고 «싫다»를 받아들이고, 뭔가 바뀌면 알려 드리겠다고 약속해요.
-SAMIA: Queste cose mi bastano, più di quanto pensassi. E il denaro? Mi hanno detto che alcune persone ricevono denaro per aver parlato, e io non voglio che il mio nome stia accanto a una cifra, perché mia figlia un giorno potrebbe leggerla e chiedersi quanto valeva sua madre.
-> 그 정도면 생각보다 충분해요. 그럼 돈은요? 어떤 사람들은 말한 대가로 돈을 받는다고 들었는데, 저는 제 이름이 어떤 액수 옆에 놓이는 게 싫어요. 딸이 언젠가 읽고 엄마의 값이 얼마였는지 궁금해할 수 있으니까요.
-LUCA: Io non le offro uno stipendio, e questa è una scelta mia: le rimborso soltanto i costi veri, con una ricevuta, come il taxi di oggi o una mezza giornata di permesso se la deve prendere per incontrarmi. Quel rimborso non è un prezzo, è un'altra riga di registro, e lo scrive lei con la sua mano, davanti al signor Hamdi, che custodirà la ricevuta.
-> 저는 월급을 제안하지 않습니다. 그건 제 선택이에요. 실비만, 영수증과 함께 돌려드립니다. 오늘의 택시나 저를 만나려고 휴가를 반나절 써야 할 때처럼요. 그 환급은 값이 아니라 기록부의 한 줄이고, 당신이 직접 손으로 쓰며 함디 씨가 영수증을 보관할 거예요.
-SAMIA: Va bene, se è una riga di registro la capisco, perché io vivo di righe. Ma c'è mia figlia, Yasmine, ha quindici anni e mi guarda come una giudice, e c'è mia madre, che ha il cuore che si agita quando suona il telefono la notte. Non voglio che nessuna delle due entri nella storia, nemmeno con una parola.
-> 좋아요, 기록부의 한 줄이라면 이해해요. 저는 줄로 사는 사람이니까요. 하지만 딸 야스민이 있어요. 열다섯 살이고 판사처럼 저를 봐요. 그리고 밤에 전화가 울리면 심장이 불안하게 뛰는 어머니도 있고요. 두 사람 중 누구도 이 이야기에 들어오지 않았으면 해요, 낱말 하나로도요.
-LUCA: Le due persone restano fuori, e lo scrivo anche per me: niente nomi di familiari nei miei appunti, niente domande sui loro orari, nessun messaggio mandato a casa vostra. Se qualcuno, un giorno, minaccia di coinvolgerle, mi dice il numero che le darò e io intervengo con il signor Hamdi nello stesso giorno, non domani.
-> 두 분은 밖에 둡니다. 저도 그렇게 적어 두겠어요. 제 메모에 가족 이름은 없고, 그분들의 일정도 묻지 않고, 댁으로 보내는 메시지도 없어요. 언젠가 누군가 그분들을 끌어들이겠다고 협박하면 제가 드릴 번호로 알려 주세요. 저는 함디 씨와 같은 날, 내일이 아니라 그날 개입합니다.
-SAMIA: È più di quello che speravo. Le dirò anche una cosa che non mi piace ammettere: non lo faccio per ideali, non ho nemici personali tra i miei colleghi, e non sto cercando vendetta. Sono stanca di firmare ogni mese una cosa che non capisco, e vorrei che qualcuno guardasse quella cassa prima che io diventi la mano che l'ha lasciata passare.
-> 바라던 것보다 많네요. 인정하기 싫은 것도 말씀드릴게요. 저는 이상 때문에 이러는 게 아니고 동료 중에 개인적인 적도 없고 복수를 찾는 것도 아니에요. 이해하지 못하는 걸 매달 서명하는 데 지쳤고, 제가 그 상자를 통과시킨 손이 되기 전에 누군가 그걸 봐 줬으면 좋겠어요.
-LUCA: Allora «la mano che l'ha lasciata passare» è la sua ragione, e io la rispetto, senza usarla: non le dirò mai che deve farlo per sentirsi a posto, perché la scelta è sua e la decide lei ogni volta. Adesso parliamo di sicurezza, che è la parte più noiosa e quindi la più importante.
-> 그럼 «그 상자를 통과시킨 손»이 당신의 이유군요. 저는 그걸 존중하고 이용하지 않겠습니다. 마음이 편해지려면 해야 한다고 절대 말하지 않을게요. 선택은 당신 것이고 매번 당신이 정하니까요. 이제 안전 이야기를 해요. 가장 지루하고 그래서 가장 중요한 부분이에요.
-SAMIA: Sono pronta, e questa parte mi è più facile, perché sono una persona che fa sempre l'elenco delle cose che possono andare male. Ne ho già scritto uno a casa: telefono dell'ufficio, e-mail, la macchina del mio capo che a volte mi segue fino al tram, mia sorella che chiede troppo.
-> 준비됐어요. 이 부분이 더 쉬워요. 저는 잘못될 수 있는 일을 늘 목록으로 만드는 사람이거든요. 집에서 이미 하나 썼어요. 사무실 전화, 이메일, 가끔 트램 정류장까지 저를 따라오는 상사의 차, 너무 많이 묻는 언니.
-LUCA: Il suo elenco è già un piano di sicurezza: aggiungiamo tre cose semplici. Mai messaggi con il mio nome o con la parola «Lumière», mai documenti sul telefono dell'ufficio, e mai due incontri nello stesso posto di fila. Se un giorno si sente seguita, non viene all'appuntamento e non spiega, e questo non sarà mai un errore.
-> 이미 목록이 안전 계획이에요. 간단한 세 가지를 더하죠. 제 이름이나 «뤼미에르»라는 낱말이 든 메시지는 쓰지 않기, 사무실 전화에 서류를 두지 않기, 같은 장소에서 연달아 두 번 만나지 않기. 어느 날 미행당하는 느낌이면 약속에 오지 말고 설명도 하지 마세요. 그건 결코 실수가 아닙니다.
+SAMIA: Posso farle una domanda diretta, dottore? Che cosa mi succede se parlo?
+> 직접 질문해도 될까요, 박사님? 제가 말하면 어떻게 되나요?
+LUCA: È la domanda giusta. Non lo so. Non le prometto niente che non sia in mio potere.
+> 맞는 질문이에요. 모르겠습니다. 제 힘 밖의 것은 아무것도 약속하지 않습니다.
+SAMIA: Niente di niente, davvero?
+> 정말 아무것도요?
+LUCA: Non posso garantire che nessuno saprà mai dell'incontro, né un visto, né un lavoro in Italia, né un'indagine con arresti.
+> 아무도 영원히 이 만남을 모르리라는 보장도, 비자도, 이탈리아 일자리도, 체포가 따르는 수사도 보장할 수 없어요.
+SAMIA: Mi sorprende. Di solito chi vuole qualcosa promette più di quanto può.
+> 놀랍네요. 뭔가 원하는 사람들은 보통 할 수 있는 것보다 많이 약속하는데요.
+LUCA: Ha esperienza di promesse?
+> 약속에 데어 보셨나요?
+SAMIA: Mio marito, quando era ancora mio marito, prometteva ogni primo del mese che avrebbe smesso di giocare.
+> 제 남편은, 아직 남편이던 때에, 매달 초하루마다 도박을 끊겠다고 약속했어요.
+LUCA: E lei ha imparato a diffidare delle promesse.
+> 그래서 약속을 믿지 않게 되셨군요.
+SAMIA: Le leggo come i prezzi di un mercato dove non voglio comprare.
+> 사고 싶지 않은 시장의 가격표처럼 읽죠.
+LUCA: Allora sarò un uomo che offre cose piccole e vere. Le prometto di dirle sempre che cosa farò con ciò che mi dà.
+> 그럼 저는 작지만 진짜인 것을 제안하는 사람이 되겠습니다. 주신 것으로 무엇을 할지 항상 말씀드릴게요.
+SAMIA: C'è altro che promette?
+> 또 약속하시는 게 있나요?
+LUCA: Non userò il suo nome in un documento senza che lei lo sappia. Accetto un «no» in qualsiasi momento, senza chiedere perché.
+> 당신이 모르는 채 문서에 이름을 쓰지 않아요. 언제든 이유를 묻지 않고 «싫다»를 받아들여요.
+SAMIA: Mi bastano, più di quanto pensassi. E il denaro?
+> 그 정도면 생각보다 충분해요. 그럼 돈은요?
+LUCA: Che cosa ne pensa del denaro?
+> 돈에 대해 어떻게 생각하세요?
+SAMIA: Non voglio il mio nome accanto a una cifra. Mia figlia potrebbe leggerla e chiedersi quanto valeva sua madre.
+> 제 이름이 어떤 액수 옆에 있는 게 싫어요. 딸이 보고 엄마의 값이 얼마였는지 궁금해할 수 있으니까요.
+LUCA: Non le offro uno stipendio. Le rimborso solo i costi veri, con una ricevuta.
+> 월급은 제안하지 않습니다. 영수증과 함께 실비만 돌려드려요.
+SAMIA: Per esempio?
+> 예를 들면요?
+LUCA: Il taxi di oggi, o mezza giornata di permesso. Un rimborso non è un prezzo: è una riga di registro.
+> 오늘의 택시, 혹은 반나절 휴가요. 환급은 값이 아니라 기록부의 한 줄이에요.
+SAMIA: Se è una riga di registro, la capisco: io vivo di righe.
+> 기록부의 한 줄이라면 이해해요. 저는 줄로 사는 사람이니까요.
+LUCA: La scrive lei con la sua mano, davanti al signor Hamdi, che custodirà la ricevuta.
+> 당신이 직접 손으로 쓰고 함디 씨가 영수증을 보관할 거예요.
+SAMIA: C'è mia figlia Yasmine: ha quindici anni e mi guarda come una giudice. Inshallah capirà, un giorno.
+> 딸 야스민이 있어요. 열다섯 살이고 판사처럼 저를 봐요. 신이 원하신다면 언젠가 이해하겠죠.
+LUCA: Capisco. E c'è altro?
+> 알겠어요. 또 있어요?
+SAMIA: Mia madre, che si agita quando il telefono suona di notte. Non voglio che entrino nella storia, nemmeno con una parola.
+> 밤에 전화가 울리면 불안해하시는 어머니요. 두 사람이 이 이야기에 들어오지 않았으면 해요, 낱말 하나로도요.
+LUCA: Restano fuori. Niente nomi di familiari nei miei appunti, niente domande sui loro orari, nessun messaggio a casa vostra.
+> 밖에 둡니다. 제 메모에 가족 이름은 없고, 일정도 묻지 않고, 댁으로 보내는 메시지도 없어요.
+SAMIA: E se qualcuno, un giorno, minaccia di coinvolgerle?
+> 만약 언젠가 누가 그 사람들을 끌어들이겠다고 협박하면요?
+LUCA: Mi chiama al numero che le darò. Intervengo con il signor Hamdi lo stesso giorno, non domani.
+> 제가 드릴 번호로 알려 주세요. 저는 함디 씨와 같은 날, 내일이 아니라 그날 개입합니다.
+SAMIA: È più di quello che speravo. Le dico una cosa che non mi piace ammettere: non lo faccio per ideali.
+> 바라던 것보다 많네요. 인정하기 싫은 걸 말할게요. 저는 이상 때문에 이러는 게 아니에요.
+LUCA: E lo fa per vendetta?
+> 복수 때문에 하시는 건가요?
+SAMIA: Nemmeno. Sono stanca di firmare ogni mese una cosa che non capisco.
+> 그것도 아니에요. 이해하지 못하는 걸 매달 서명하는 데 지쳤어요.
+LUCA: Cioè?
+> 그러니까요?
+SAMIA: Vorrei che qualcuno guardasse quella cassa prima che io diventi la mano che l'ha lasciata passare.
+> 제가 그 상자를 통과시킨 손이 되기 전에 누군가 그걸 봐 줬으면 해요.
+LUCA: «La mano che l'ha lasciata passare»: è la sua ragione, e la rispetto senza usarla. La scelta è sua, ogni volta.
+> «그 상자를 통과시킨 손». 그게 당신의 이유고 저는 이용하지 않고 존중해요. 선택은 매번 당신 것이에요.
+SAMIA: Grazie per il rispetto.
+> 존중해 주셔서 고맙습니다.
+LUCA: Ora parliamo di sicurezza: la parte più noiosa, quindi la più importante.
+> 이제 안전 이야기를 해요. 가장 지루하고 그래서 가장 중요한 부분이죠.
+SAMIA: Questa è più facile: faccio sempre l'elenco delle cose che possono andare male.
+> 이건 더 쉬워요. 저는 잘못될 수 있는 일을 늘 목록으로 만들거든요.
+LUCA: Che cosa c'è nel suo elenco?
+> 목록에 뭐가 있어요?
+SAMIA: Il telefono dell'ufficio, le e-mail, la macchina del capo che a volte mi segue fino al tram, e mia sorella che chiede troppo.
+> 사무실 전화, 이메일, 가끔 트램 정류장까지 따라오는 상사의 차, 너무 많이 묻는 언니요.
+LUCA: Il suo elenco è già un piano di sicurezza. Ne aggiungo tre regole semplici.
+> 그 목록이 이미 안전 계획이에요. 간단한 규칙 셋을 더하죠.
+SAMIA: Quali sono queste regole?
+> 어떤 규칙이에요?
+LUCA: Mai messaggi con il mio nome o con «Lumière». Mai documenti sul telefono dell'ufficio. Mai due incontri di fila nello stesso posto.
+> 제 이름이나 «뤼미에르»가 든 메시지는 쓰지 않기. 사무실 전화에 서류 두지 않기. 같은 장소에서 연달아 만나지 않기.
+SAMIA: E se mi sento seguita?
+> 미행당하는 느낌이 들면요?
+LUCA: Se si sente seguita, non viene e non spiega. Non sarà mai un errore.
+> 미행당하는 느낌이면 오지 말고 설명도 하지 마세요. 그건 결코 실수가 아닙니다.
 
 # SCENE 8 — IL SEGNALE E L'ULTIMA FRASE
-SAMIA: Mi dica come le faccio sapere che sono libera di incontrarla, perché non voglio telefonare e non voglio scrivere cose che hanno un senso.
-> 제가 만날 수 있다는 걸 어떻게 알리면 되는지 말씀해 주세요. 전화하고 싶지 않고 의미가 있는 글을 쓰고 싶지도 않아요.
-LUCA: Useremo frasi che parlano di vita normale, scritte dal telefono di sua sorella a un numero che le darà il signor Hamdi, e che a un lettore estraneo sembrano la spesa di una famiglia. «Mia madre sta meglio, domani posso portare il pane?» vuol dire che è libera e che il posto è quello di oggi; «Ho dimenticato la ricetta» vuol dire non venire e non rispondere.
-> 일상 이야기를 하는 문장을 쓰겠습니다. 언니의 전화로 함디 씨가 알려 줄 번호에 보내면 낯선 독자에게는 가족의 장보기처럼 보이죠. «어머니가 나아졌어요, 내일 빵을 가져가도 될까요?»는 시간이 되고 장소는 오늘과 같다는 뜻이고, «레시피를 잊었어요»는 오지 말고 답하지도 말라는 뜻이에요.
-SAMIA: Il pane e la ricetta, mi piace, e mia sorella non farà domande perché il pane è la nostra unica lingua comune. Quanto tempo devo aspettare una risposta, e se non rispondete, devo preoccuparmi?
-> 빵과 레시피, 마음에 들어요. 언니는 묻지 않을 거예요. 빵이 우리의 유일한 공통어니까요. 답을 얼마나 기다려야 하고 답이 없으면 걱정해야 하나요?
-LUCA: Se non c'è risposta in ventiquattro ore, non si preoccupa e non scrive due volte: significa che noi non possiamo, e le dirò una cosa semplice, che mi sono imposto e vale per me: se in sette giorni non ho una buona ragione per ricontattarla, io non la contatto, perché non la voglio far sentire una cosa da sfruttare.
-> 이십사 시간 안에 답이 없으면 걱정하지 말고 두 번 쓰지 마세요. 우리가 못 한다는 뜻이에요. 그리고 제가 스스로 정한 간단한 규칙을 말씀드릴게요. 칠 일 안에 다시 연락할 좋은 이유가 없으면 저는 연락하지 않아요. 당신이 이용당하는 사람처럼 느끼게 하고 싶지 않으니까요.
-SAMIA: Lei si dà dei limiti che nessuno le chiede, e questo la rende un uomo strano per un funzionario. Va bene, le devo ancora dire una cosa, perché il tempo sta passando e ho già bevuto due tè, e la mia sciarpa comincia a sembrarmi una cosa troppo allegra.
-> 아무도 요구하지 않는 한계를 스스로 정하시네요. 공무원으로서는 이상한 분이에요. 좋아요, 아직 말씀드릴 게 하나 남았어요. 시간이 가고 있고 이미 차를 두 잔 마셨고 제 스카프가 너무 명랑해 보이기 시작하네요.
-LUCA: Abbiamo ancora sei minuti, e se la frase è difficile, la dica nella forma che le viene, con le parole che usa con sua sorella. Io non la interrompo, e se mi dice «basta», pago e la saluto come una collega di dogana.
-> 아직 육 분이 있어요. 문장이 어려우면 떠오르는 모양대로, 언니에게 쓰는 낱말로 말하세요. 끼어들지 않을 거고, «됐어요»라고 하시면 계산하고 세관 동료처럼 인사하겠습니다.
-SAMIA: Quando ho firmato la dichiarazione di questo mese, l'assistente di Milano mi ha telefonato per confermare l'orario del ritiro e mi ha detto, con voce allegra, che la signora dell'agenzia ha ordinato anche dei campioni di moda, da spedire con la stessa cassa, per una festa a Brera il mese prossimo.
-> 이번 달 신고에 서명했을 때 밀라노의 비서가 수거 시간을 확인하려고 전화해서 명랑한 목소리로 말했어요. 에이전시의 부인이 같은 상자로 보낼 패션 샘플도 주문했다고요, 다음 달 브레라의 파티를 위해서요.
-LUCA: Campioni di moda per una festa a Brera il mese prossimo. Lo ascolto, e non le chiedo di spiegarmelo, perché sento che c'è ancora una cosa dietro, e mi basta che lei la dica quando è pronta.
-> 다음 달 브레라 파티를 위한 패션 샘플. 듣고 있고 설명해 달라고 하지는 않겠어요. 뒤에 아직 뭔가 있다고 느끼니까 준비되면 말씀하시면 됩니다.
-SAMIA: È il modo in cui l'ha detto, dottore. Mi ha detto: «Sa, noi mandiamo sempre i campioni prima delle ragazze, perché le ragazze arrivano dopo, e poi ci sono ragazze che non possono tornare a casa». Lo ha detto ridendo, e io ho riso con lei per educazione, e poi ho passato la notte a pensare a quella frase.
-> 말투 때문이에요, 박사님. 이렇게 말했어요. «아시겠지만 우리는 늘 아가씨들보다 샘플을 먼저 보내요, 아가씨들은 나중에 오니까요. 그리고 집에 돌아갈 수 없는 아가씨들이 있어요.» 웃으면서 말했고 저는 예의상 같이 웃었는데, 그 문장을 생각하며 밤을 새웠어요.
-LUCA: Ha fatto bene a dirmela, e a dirmela adesso, e le assicuro che non la userò come una leva, ma come una domanda alla quale qualcuno deve rispondere. Non le chiedo altro su questa frase, e non verrà fuori che l'ha detta lei.
-> 말해 주셔서, 그리고 지금 말해 주셔서 잘하셨어요. 이 문장을 지렛대로 쓰지 않고 누군가 답해야 할 질문으로 쓰겠다고 약속합니다. 이 문장에 대해 더는 묻지 않을 거고, 당신이 말했다는 건 드러나지 않을 겁니다.
-SAMIA: Ora devo andare, e andrò per prima, con il sacchetto rosso in mano, perché una donna che esce con il pane di sua madre non sembra una donna che ha parlato. Sia gentile con il cameriere, che sa già troppo, e lasci due dinari sotto la tazza.
-> 이제 가야 해요. 빨간 봉투를 손에 들고 제가 먼저 갈게요. 어머니 빵을 들고 나가는 여자는 말을 한 여자처럼 보이지 않으니까요. 웨이터에게 친절하게 해 주세요. 이미 너무 많이 아니까요. 그리고 잔 밑에 이 디나르를 두고 가세요.
-LUCA: Va bene, esca per la porta principale e salga sul tram senza voltarsi: io aspetto dieci minuti e uso l'altra uscita, se serve. Grazie, signora Trabelsi, per la sua pazienza e per il suo coraggio, due cose che nessun regolamento mi permette di pagare.
-> 알겠습니다. 정문으로 나가서 돌아보지 말고 트램을 타세요. 저는 십 분 기다렸다가 필요하면 다른 출구로 나가겠습니다. 감사합니다, 트라벨시 씨. 인내와 용기에 대해서요. 어떤 규정도 그 값을 치르게 허락하지 않는 두 가지죠.
+SAMIA: Come le faccio sapere che sono libera? Non voglio telefonare né scrivere cose che hanno un senso.
+> 제가 시간이 된다는 걸 어떻게 알리죠? 전화하고 싶지 않고 의미가 있는 글도 쓰고 싶지 않아요.
+LUCA: Useremo frasi di vita normale, dal telefono di sua sorella, a un numero che le darà il signor Hamdi.
+> 일상 이야기를 쓸 거예요. 언니의 전화로 함디 씨가 알려 줄 번호에 보내는 거죠.
+SAMIA: Per esempio?
+> 예를 들면요?
+LUCA: «Mia madre sta meglio, domani posso portare il pane?» Vuol dire: sono libera, e il posto è quello di oggi.
+> «어머니가 나아졌어요, 내일 빵을 가져가도 될까요?» 시간이 되고 장소는 오늘과 같다는 뜻이에요.
+SAMIA: E se non posso?
+> 안 되는 경우는요?
+LUCA: «Ho dimenticato la ricetta.» Vuol dire: non venire e non rispondere.
+> «레시피를 잊었어요.» 오지 말고 답하지도 말라는 뜻이에요.
+SAMIA: Il pane, il khobz, e la ricetta: mi piace. Mia sorella non farà domande, il pane è la nostra unica lingua comune.
+> 빵과 레시피, 마음에 들어요. 언니는 안 물을 거예요. 빵이 우리의 유일한 공통어니까요.
+LUCA: Il pane parla bene, vedo.
+> 빵이 말을 잘하네요.
+SAMIA: E se voi non rispondete, devo preoccuparmi?
+> 그리고 답이 없으면 걱정해야 하나요?
+LUCA: Se non c'è risposta in ventiquattro ore, non si preoccupi e non scriva due volte. Vuol dire che noi non possiamo.
+> 이십사 시간 안에 답이 없으면 걱정하지 말고 두 번 쓰지 마세요. 우리가 못 한다는 뜻이에요.
+SAMIA: E voi, ogni quanto mi cercate?
+> 그럼 당신들은 얼마나 자주 저를 찾나요?
+LUCA: Mi sono imposto una regola: se in sette giorni non ho una buona ragione, non la contatto. Non voglio farla sentire una persona da sfruttare.
+> 스스로 정한 규칙이 있어요. 칠 일 안에 좋은 이유가 없으면 연락하지 않아요. 이용당하는 사람처럼 느끼게 하고 싶지 않아서요.
+SAMIA: Lei si dà limiti che nessuno le chiede. Per un funzionario è strano. Devo dirle ancora una cosa, e non so come cominciare.
+> 아무도 요구하지 않는 한계를 스스로 정하시네요. 공무원치고는 이상해요. 아직 말씀드릴 게 하나 남았는데 어떻게 시작할지 모르겠어요.
+LUCA: Abbiamo sei minuti. La dica come le viene, con le parole che usa con sua sorella.
+> 아직 육 분 있어요. 언니에게 쓰는 낱말로 떠오르는 대로 말하세요.
+SAMIA: Quando ho firmato la dichiarazione di questo mese, l'assistente di Milano mi ha telefonato per l'orario del ritiro.
+> 이번 달 신고에 서명했을 때 밀라노 비서가 수거 시간 때문에 전화했어요.
+LUCA: Sì? E che cosa ha detto?
+> 그래서요? 뭐라고 했나요?
+SAMIA: Mi ha detto, allegra, che la signora dell'agenzia ha ordinato anche campioni di moda, nella stessa cassa, per una festa a Brera il mese prossimo.
+> 명랑하게 말했어요. 에이전시 부인이 같은 상자로 보낼 패션 샘플도 주문했다고요, 다음 달 브레라의 파티를 위해서요.
+LUCA: Campioni di moda per una festa a Brera. Non le chiedo di spiegarmelo: sento che c'è ancora qualcosa.
+> 브레라 파티를 위한 패션 샘플. 설명해 달라고 하진 않겠어요. 아직 뭔가 있다고 느껴요.
+SAMIA: È il modo in cui l'ha detto. Ha riso: «Mandiamo sempre i campioni prima delle ragazze, perché le ragazze arrivano dopo».
+> 말투 때문이에요. 웃으며 말했어요. «우리는 늘 아가씨들보다 샘플을 먼저 보내요, 아가씨들은 나중에 오니까요.»
+LUCA: E poi?
+> 그리고요?
+SAMIA: «Ci sono ragazze che non possono tornare a casa.» Ho riso anch'io, per educazione. Poi ho passato la notte a pensarci.
+> «집에 돌아갈 수 없는 아가씨들이 있어요.» 저도 예의상 웃었어요. 그러고 밤새 그 생각을 했어요.
+LUCA: Ha fatto bene a dirmela. Non la userò come una leva, ma come una domanda a cui qualcuno deve rispondere.
+> 말해 주셔서 잘하셨어요. 지렛대가 아니라 누군가 답해야 할 질문으로 쓰겠습니다.
+SAMIA: E se qualcuno lo scopre?
+> 누가 알아내면요?
+LUCA: Non verrà fuori che l'ha detta lei.
+> 당신이 말했다는 건 드러나지 않을 겁니다.
+SAMIA: Ora devo andare, e vado per prima, con il sacchetto rosso in mano.
+> 이제 가야 해요. 빨간 봉투를 들고 제가 먼저 갈게요.
+LUCA: Perché esce per prima?
+> 왜 먼저 나가세요?
+SAMIA: Una donna con il pane di sua madre non sembra una che ha parlato. Lasci due dinari sotto la tazza.
+> 어머니 빵을 든 여자는 말을 한 여자처럼 보이지 않으니까요. 잔 밑에 이 디나르를 두고 가세요.
+LUCA: Esca dalla porta principale e salga sul tram senza voltarsi. Io aspetto dieci minuti.
+> 정문으로 나가서 돌아보지 말고 트램을 타세요. 저는 십 분 기다릴게요.
+SAMIA: Va bene, dottore. Arrivederci.
+> 알겠어요, 박사님. 안녕히 계세요.
+LUCA: Grazie, signora Trabelsi, per la pazienza e per il coraggio: due cose che nessun regolamento mi permette di pagare.
+> 감사합니다, 트라벨시 씨. 인내와 용기에 대해서요. 어떤 규정도 그 값을 치르게 허락하지 않는 두 가지죠.
 
 # SCENE 9 — [일상] IL BRIK DI COLAZIONE
-NABIL: Eccoti, finalmente, e senza la faccia di un uomo che è stato in una stanza con un'idea troppo grande. Vieni, Maria e Kamel ci aspettano in un angolo di una friggitoria dove fanno il brik all'uovo meglio di mia suocera, e questa è un'affermazione che mi può costare il matrimonio.
-> 드디어 왔네, 너무 큰 생각과 함께 방에 있던 사람의 얼굴도 아니고. 가자. 마리아와 카멜이 튀김집 구석에서 기다리고 있어. 거기 계란 브릭은 우리 장모님보다 맛있는데, 이 발언은 내 결혼을 잃게 할 수도 있어.
-LUCA: Il brik all'uovo lo conosco soltanto di fama, e la fama è di un piatto che si mangia con le mani e con grande rischio per la camicia. Ne prendo uno con il tonno e uno con l'uovo, e un limone spremuto sopra, che dicono sia il segreto.
-> 계란 브릭은 소문으로만 알아. 손으로 먹고 셔츠가 크게 위험해지는 음식이라고. 참치 하나, 계란 하나로 하고 위에 레몬을 짜 줘. 그게 비결이라더라.
-NABIL: Il limone è l'unico segreto che rivelo a uno straniero, e lo faccio con piacere. Ma dimmi prima, perché la mia pazienza ha un limite: com'è andata, e soprattutto, come stai?
-> 레몬은 내가 외국인에게 알려 주는 유일한 비밀이고 기꺼이 알려 주지. 하지만 먼저 말해 줘, 내 인내에도 한계가 있으니까. 어땠어, 그리고 무엇보다 넌 괜찮아?
-LUCA: Sto bene, e ti dico com'è andata: mi ha dato una busta con dodici fogli, e mi ha detto che sono copie che le spettano per lavoro. Ho tenuto la busta chiusa fino ad adesso, e voglio che la apri anche tu, davanti a me, perché la catena della prova comincia da due persone che guardano insieme.
-> 괜찮아. 어땠는지 말해 줄게. 열두 장이 든 봉투를 줬고 업무상 자기에게 속하는 사본이라고 했어. 지금까지 봉투를 닫아 둔 채였고, 너도 내 앞에서 같이 열어 줬으면 해. 증거의 사슬은 함께 보는 두 사람에서 시작하니까.
-NABIL: Bravo, apriamola con la forchetta sul tavolo, che il padrone non guardi. Dodici fogli, tutti con timbro dello Studio e firma, e una lettera con l'intestazione di un'agenzia di Milano: sembra un fascicolo pulito, come la contabile ha detto, e io ho un solo dubbio, che la tua signora è molto più coraggiosa di quanto sembri.
-> 좋아, 주인이 보지 않게 포크를 탁자에 두고 열자. 열두 장이고 전부 사무소 도장과 서명이 있고, 밀라노 에이전시의 머리글이 있는 편지도 있어. 회계 직원 말대로 깨끗한 서류철처럼 보이고, 내 의문은 하나뿐이야. 네 부인이 보이는 것보다 훨씬 용감하다는 거.
-LUCA: Questo lo so, e non voglio approfittarne: nelle prossime settimane il rischio più grande per lei non sarà il suo capo, ma la nostra impazienza. Se io voglio troppo e troppo presto, la metto nel posto in cui una persona fa un errore.
-> 그건 알아. 그걸 이용하고 싶지 않아. 앞으로 몇 주 그녀에게 가장 큰 위험은 상사가 아니라 우리의 조급함일 거야. 내가 너무 많이 너무 빨리 원하면 사람이 실수하는 자리에 그녀를 앉히게 되니까.
-MARIA: Posso dire una cosa, io che ho aspettato in macchina con Kamel e un telefono muto? Per venti minuti ho guardato la porta del caffè come si guarda una pentola che non bolle, e ho pensato che quello che state facendo, tu e Nabil, somiglia alla pazienza di mia nonna davanti al ragù. Non si mescola ogni trenta secondi.
-> 나도 한마디 해도 될까? 카멜과 말없는 전화기와 함께 차에서 기다린 사람으로서. 이십 분 동안 카페 문을 끓지 않는 냄비 보듯 쳐다봤고, 너와 나빌이 하는 일이 라구 앞에서 우리 할머니가 보이던 인내를 닮았다고 생각했어. 삼십 초마다 젓지 않거든.
-NABIL: E questo, caro Luca, è il motivo per cui il mio servizio ha accettato di collaborare con il tuo: avete il vizio di rallentare quando tutti vorrebbero accelerare. Due cose da dirti per correttezza: ho visto una moto passare due volte davanti alla porta e un uomo con un giornale che non girava pagina, e ho fatto controllare tutti e due.
-> 그리고 루카, 바로 그 때문에 내 기관이 네 기관과 협력하기로 했어. 모두가 가속하고 싶을 때 속도를 늦추는 버릇이 너희에게 있으니까. 정직을 위해 두 가지를 말해 줄게. 오토바이가 문 앞을 두 번 지나가는 걸 봤고 신문 페이지를 넘기지 않는 남자도 봤고, 둘 다 확인하게 했어.
-LUCA: E allora? Dillo con calma, ma non troppa, perché il brik sta arrivando e io non reagisco bene alle notizie a stomaco vuoto.
-> 그래서? 차분히 말해, 하지만 너무 차분하진 말고. 브릭이 오고 있고 나는 빈속에 소식을 들으면 반응이 좋지 않아.
-NABIL: L'uomo con il giornale era Hichem, il mio collega del vicolo, che era entrato per cambiare posto perché una nonna gli aveva fatto la predica sulle sedie; la moto era di un ragazzo che consegnava il pane, e Kamel l'ha riconosciuto. Nessuna sorveglianza ostile, e la signora è uscita, ha preso il tram, e mi sembra che nessuno la seguisse.
-> 신문을 든 남자는 내 동료 히셈이었어. 골목에 있던 사람이 의자 때문에 할머니에게 훈계를 들어서 자리를 바꾸려고 들어온 거야. 오토바이는 빵을 배달하는 소년 거였고 카멜이 알아봤어. 적대적인 감시는 없었고 부인은 나가서 트램을 탔으며 아무도 따라가지 않는 것 같아.
-LUCA: Una notizia buona, e la accolgo con il brik, che finalmente arriva. Ho la camicia a rischio, ma sono pronto: il limone è sopra, il tonno è sotto, e l'uovo è dentro, in un triangolo che sembra una dichiarazione doganale con troppe voci.
-> 좋은 소식이고 마침내 오는 브릭과 함께 받을게. 셔츠가 위험하지만 준비됐어. 레몬은 위에, 참치는 아래에, 달걀은 안에 있고 항목이 너무 많은 세관 신고서 같은 삼각형이네.
-NABIL: Mordilo dall'angolo, piano, come se stessi convincendo un testimone, e non lasciare che l'uovo scappi. Poi ti dico una cosa legale e una cosa umana: legalmente, tutto quello che hai ricevuto oggi è una consegna volontaria di copie di documenti, e il mio servizio la prende in carico con il verbale di consegna, numerato e firmato; umanamente, la signora Trabelsi non è un'informatrice per il mio servizio, ma una cittadina che ha scelto di parlare.
-> 모서리부터 천천히 물어, 증인을 설득하듯이. 그리고 달걀이 도망가지 않게. 그러고 나서 법적인 것 하나와 인간적인 것 하나를 말해 줄게. 법적으로 오늘 받은 모든 것은 서류 사본의 자발적 인도이고, 내 기관은 번호가 매겨지고 서명된 인계 조서로 그것을 접수해. 인간적으로 트라벨시 부인은 내 기관에게 정보원이 아니라 말하기로 선택한 시민이야.
-LUCA: Mmm, è un buon brik, mi sembra quasi disonesto da quanto è buono. La parola «cittadina» mi piace, perché le dà un peso e una dignità che «fonte» non ha mai, e voglio che lei continui a essere per tutti noi una persona con un nome e una figlia.
-> 음, 맛있는 브릭이네. 너무 맛있어서 거의 부정직하게 느껴질 정도야. «시민»이라는 말이 좋아. «정보원»이 한 번도 갖지 못한 무게와 존엄을 주니까. 그분이 우리 모두에게 이름과 딸이 있는 사람으로 남기를 바라.
-NABIL: Allora scriviamo il verbale insieme dopo il caffè: data, ora, luogo, cosa è stato dato, cosa è stato chiesto, e sotto, in una riga, che non sono state fatte promesse. È la riga che i miei direttori guardano per prima, e la riga che i giudici amano di più.
-> 그럼 커피 뒤에 같이 조서를 쓰자. 날짜, 시간, 장소, 무엇이 주어졌고 무엇이 요청됐는지, 그리고 그 밑에 한 줄로 약속은 없었다고. 내 국장들이 가장 먼저 보는 줄이고 판사들이 가장 좋아하는 줄이야.
+NABIL: Eccoti, finalmente. Vieni, Maria e Kamel ci aspettano in una friggitoria dove il brik all'uovo è meglio di quello di mia suocera.
+> 드디어 왔네. 가자, 마리아와 카멜이 튀김집에서 기다려. 거기 계란 브릭은 우리 장모님 것보다 맛있어.
+LUCA: Il brik lo conosco solo di fama: si mangia con le mani e con grande rischio per la camicia.
+> 브릭은 소문으로만 알아. 손으로 먹고 셔츠가 크게 위험해진다지.
+NABIL: E questa frase può costarmi il matrimonio. Che cosa prendi?
+> 그 말이 내 결혼을 잃게 할 수도 있어. 뭐 먹을래?
+LUCA: Uno con il tonno e uno con l'uovo, con un limone spremuto sopra.
+> 참치 하나, 계란 하나, 위에 레몬을 짜서.
+NABIL: Il limone è l'unico segreto che rivelo a uno straniero. Ma dimmi: com'è andata? E soprattutto, come stai?
+> 레몬은 내가 외국인에게 알려 주는 유일한 비밀이야. 그런데 말해 봐, 어땠어? 그리고 무엇보다 넌 괜찮아?
+LUCA: Sto bene. Mi ha dato una busta con dodici fogli: copie che le spettano per lavoro. Non l'ho aperta: voglio aprirla con te.
+> 괜찮아. 열두 장이 든 봉투를 줬어, 업무상 자기에게 속하는 사본이래. 열지 않았어, 너와 같이 열고 싶어.
+NABIL: Bravo: la catena della prova comincia da due persone che guardano insieme. Apriamola con la forchetta sul tavolo.
+> 좋아. 증거의 사슬은 함께 보는 두 사람에서 시작하니까. 포크를 탁자에 놓고 열자.
+LUCA: Aperta. Che cosa vediamo?
+> 열었어. 뭐가 보여?
+NABIL: Dodici fogli, tutti con il timbro dello studio e la firma, e una lettera di un'agenzia di Milano. Sembra un fascicolo pulito.
+> 열두 장 전부 사무소 도장과 서명이 있고, 밀라노 에이전시의 편지도 있어. 깨끗한 서류철처럼 보여.
+LUCA: Tu che ne pensi, Nabil?
+> 너는 어떻게 생각해, 나빌?
+NABIL: Che la tua signora è molto più coraggiosa di quanto sembri.
+> 네 부인이 보이는 것보다 훨씬 용감하다는 거.
+LUCA: Lo so, e non voglio approfittarne. Nelle prossime settimane il rischio più grande per lei sarà la nostra impazienza.
+> 알아, 이용하고 싶지 않아. 앞으로 몇 주 그녀에게 가장 큰 위험은 우리의 조급함일 거야.
+MARIA: Posso dire una cosa? Ho aspettato venti minuti in macchina con Kamel e un telefono muto.
+> 한마디 해도 될까? 카멜과 말없는 전화기와 함께 차에서 이십 분을 기다렸어.
+NABIL: Com'è stata l'attesa?
+> 기다림은 어땠어?
+MARIA: Guardavo la porta come una pentola che non bolle. Siete come mia nonna davanti al ragù: non si mescola ogni trenta secondi.
+> 문을 끓지 않는 냄비 보듯 봤어. 너희는 라구 앞의 우리 할머니 같아. 삼십 초마다 젓지 않거든.
+NABIL: Per questo il mio servizio collabora con il tuo: rallentate quando tutti vorrebbero accelerare.
+> 그래서 내 기관이 네 기관과 협력하는 거야. 모두가 서두를 때 너희는 속도를 늦추니까.
+LUCA: Mi stai nascondendo qualcosa?
+> 뭔가 숨기고 있는 거야?
+NABIL: Due cose, per correttezza: una moto è passata due volte davanti alla porta, e un uomo teneva un giornale senza girare pagina.
+> 정직을 위해 두 가지. 오토바이가 문 앞을 두 번 지나갔고 어떤 남자는 신문을 넘기지 않았어.
+LUCA: E allora? Dillo con calma, ma non troppa: non reagisco bene alle notizie a stomaco vuoto.
+> 그래서? 차분히 말해, 하지만 너무 차분하진 말고. 나는 빈속에 소식을 들으면 반응이 안 좋아.
+NABIL: L'uomo con il giornale era Hichem: ha cambiato posto perché una nonna gli aveva fatto la predica sulle sedie.
+> 신문 든 남자는 히셈이었어. 할머니에게 의자 때문에 훈계를 들어서 자리를 바꾼 거야.
+LUCA: E la moto che passava?
+> 지나간 오토바이는?
+NABIL: Di un ragazzo che consegnava il pane. Kamel lo ha riconosciuto. Nessuna sorveglianza ostile, e nessuno seguiva la signora.
+> 빵을 배달하는 소년 거였어. 카멜이 알아봤고. 적대적인 감시는 없었고 부인을 따라가는 사람도 없었어.
+LUCA: Una buona notizia, e arriva con il brik. La camicia è a rischio, ma sono pronto.
+> 좋은 소식이고 브릭과 함께 오네. 셔츠가 위험하지만 준비됐어.
+NABIL: Mordilo dall'angolo, piano, come se convincessi un testimone. Poi una cosa legale e una umana.
+> 증인을 설득하듯 모서리부터 천천히 물어. 그러고 법적인 것 하나, 인간적인 것 하나를 말해 줄게.
+LUCA: Dimmi prima quella legale.
+> 법적인 것부터 말해 봐.
+NABIL: Tutto ciò che hai ricevuto oggi è una consegna volontaria di copie. Il mio servizio la prende in carico con un verbale numerato e firmato.
+> 오늘 받은 모든 것은 사본의 자발적 인도야. 내 기관은 번호가 매겨지고 서명된 조서로 접수해.
+LUCA: E la cosa umana, qual è?
+> 인간적인 건 뭔데?
+NABIL: Per il mio servizio la signora Trabelsi non è un'informatrice: è una cittadina che ha scelto di parlare.
+> 내 기관에게 트라벨시 부인은 정보원이 아니라 말하기로 선택한 시민이야.
+LUCA: Mmm, questo brik è così buono che sembra disonesto. «Cittadina» mi piace: dà una dignità che «fonte» non ha mai.
+> 음, 이 브릭은 너무 맛있어서 부정직하게 느껴져. «시민»이 좋아. «정보원»에는 없는 존엄을 주니까.
+NABIL: Scriviamo il verbale insieme dopo il caffè: data, ora, luogo, che cosa è stato dato e che cosa è stato chiesto.
+> 커피 뒤에 같이 조서를 쓰자. 날짜, 시간, 장소, 무엇이 주어졌고 무엇이 요청됐는지.
+LUCA: E che cosa scriviamo sotto?
+> 그 밑에는 뭐라고 써?
+NABIL: Una riga: nessuna promessa. È la riga che i direttori guardano per prima e che i giudici amano di più.
+> 한 줄. 약속 없음. 국장들이 가장 먼저 보고 판사들이 가장 좋아하는 줄이야.
 
 # SCENE 10 — DARIO METTE ALLA PROVA LE CARTE
-DARIO: Luca, ho le foto dei dodici fogli sullo schermo della videochiamata e ho smesso di mangiare il cornetto per davvero, il che significa che il materiale è interessante. Prima domanda, da analista noioso: la tua signora li ha dati con le sue mani, o li ha fotografati con il telefono dell'ufficio?
-> 루카, 화상 통화 화면에 열두 장의 사진이 있고 진짜로 크루아상을 그만 먹었어. 자료가 흥미롭다는 뜻이야. 지루한 분석관의 첫 질문. 네 부인은 자기 손으로 줬어, 아니면 사무실 전화로 찍었어?
-LUCA: Con le sue mani, in una busta di carta dentro un sacchetto rosso, sotto un pane, e sono copie che ha fatto lei per proteggersi. Non ha fotografato niente, non ha aperto cassetti, e io ho detto chiaramente che non le chiedo di farlo: se qualcosa ti sembra più bello di quanto dovrebbe, ricordati che lo ha dato come una donna che ha scelto, non come una spia.
-> 자기 손으로, 종이 봉투에 담아 빨간 봉투 안 빵 밑에서. 자기를 지키려고 직접 만든 사본이야. 아무것도 찍지 않았고 서랍도 열지 않았고, 나는 그걸 요구하지 않는다고 분명히 말했어. 뭔가 지나치게 좋아 보이면 그녀가 스파이가 아니라 선택한 여자로서 줬다는 걸 기억해.
-DARIO: Preso, e lo scrivo nel campo «modalità di acquisizione». Adesso il test: ieri avevamo tre numeri, la dichiarazione «sacs pour ciment, 4 palettes, 1×20' reefer, 1.860 chili, 16 gradi», e adesso ho davanti la vera lista dei colli. Quattro casse CS-14 da circa quattrocentotrenta chili con l'imballo termico, quattro bancali: la somma fa milleottocentosessanta.
-> 알았어, «취득 방식» 칸에 적을게. 이제 시험이야. 어제 우리는 세 숫자가 있었지. «sacs pour ciment, 4 palettes, 1×20' reefer, 1,860킬로그램, 16도»라는 신고. 그런데 지금은 진짜 포장 명세서가 앞에 있어. 단열 포장을 한 CS-14 상자 넷, 각각 약 430킬로그램에 팔레트 넷, 합계가 1,860이야.
-LUCA: Quindi la carta del cliente dice «sacchi» e la lista vera dice «casse CS-14», e la bilancia dice la stessa cosa della lista. Nessun vero carico di cemento è così preciso, perché i sacchi si rompono, si bagnano, si perdono. E la cosa che ti piace meno?
-> 그러니까 고객 서류는 «포대»라고 하고 진짜 명세서는 «CS-14 상자»라고 하고 저울은 명세서와 같은 말을 하네. 진짜 시멘트 화물은 그렇게 정확하지 않아. 포대는 터지고 젖고 사라지니까. 그럼 덜 마음에 드는 건?
-DARIO: Che la precisione è l'unica prova che ho, e non è una prova di che cosa ci sia dentro. Per dire che sono «chip» o «campioni di moda» o «sacchi di cemento», mi serve un secondo riscontro. Intanto ho controllato la nave, la «Santa Giulia B», con i dati pubblici: arriva a Radès sabato alle sei, come dice il manifesto, e questo mi fa dare alla fonte una valutazione B, in attesa di una conferma indipendente.
-> 정확성이 내가 가진 유일한 증거이고 그건 안에 뭐가 들었는지의 증거가 아니라는 거야. «칩»인지 «패션 샘플»인지 «시멘트 포대»인지 말하려면 두 번째 확인이 필요해. 그동안 공개 자료로 배 «산타 줄리아 B»를 확인했어. 신고서대로 토요일 여섯 시에 라데스에 도착해. 그래서 출처에 B 등급을 주고 독립된 확인을 기다릴게.
-LUCA: B, e va bene, io avrei detto B più, ma io sono sentimentale. Poi c'è la lettera di istruzioni per la consegna a Milano e la parte dei bonifici: mi ha detto che arrivano da conti di Milano che hanno lo stesso inizio, anche se i nomi cambiano. Per ora non posso darti nulla di concreto sui numeri.
-> B, 좋아. 나라면 B 플러스라고 했겠지만 나는 감상적이니까. 그다음 밀라노 인도 지시서 편지와 이체 이야기가 있어. 이름은 바뀌어도 앞부분이 같은 밀라노 계좌들에서 온다고 했어. 지금은 숫자에 대해 구체적인 건 줄 수 없어.
-DARIO: Non importa, perché ho un'idea di dove cercare, e ti dico perché la frase della signora mi fa battere il cuore: a Milano, le società nate dalla stessa mano di solito condividono un commercialista o una banca di appoggio. Ricordi Navigli Servizi Digitali, quella società con la dottoressa Terzi, quella che possiede il quaranta per cento di Cartago Silicon?
-> 괜찮아. 어디서 찾을지 알겠어. 그리고 그 부인의 말이 왜 내 심장을 뛰게 하는지 말해 줄게. 밀라노에서 같은 손으로 생긴 회사들은 보통 회계사나 거래 은행을 공유해. 나빌리 서비치 디지탈리 기억나? 테르치 박사가 있는 회사, 카르타고 실리콘 지분 사십 퍼센트를 가진 곳.
-LUCA: Me la ricordo, e ho sentito il suo nome in testa quando la signora ha parlato di una società di servizi con un nome moderno. Non ti dico di più per non costruire una conclusione prima del dato: portami il dato, e io lo valuterò senza amare nessuna ipotesi.
-> 기억해, 그리고 부인이 세련된 이름의 서비스 회사를 말했을 때 그 이름이 머릿속에 울렸어. 자료보다 먼저 결론을 만들지 않으려고 더는 말하지 않을게. 자료를 가져와, 어떤 가설도 사랑하지 않고 평가할게.
-DARIO: Mi piace come ragioni, e ti confesso che mi trattengo anch'io, perché la tentazione di dire «ecco il quadro» è come una torta con la candelina accesa: bellissima, ma si scioglie. Ti mando entro stasera una tabella con le date, i pesi, le navi e una colonna «da verificare», e tu mi dici quali domande portare alla signora, se ci sarà un secondo incontro.
-> 네 추론 방식이 마음에 들어. 고백하면 나도 자제하고 있어. «자, 그림이 보인다»고 말하고 싶은 유혹은 촛불이 켜진 케이크 같거든. 아름답지만 녹아. 오늘 저녁까지 날짜, 중량, 배, «확인 필요» 열이 있는 표를 보낼게. 두 번째 만남이 있다면 부인에게 어떤 질문을 가져갈지 알려 줘.
-LUCA: Una sola domanda, se ci sarà: «che cosa può dirmi di ciò che ha già visto», e non «mi porti questo». La mia regola è che il materiale utile è quello che si ottiene senza far sentire un debito, e ogni volta che la signora esce dal caffè deve avere la sensazione di aver dato di meno di quanto avrebbe potuto, non di più.
-> 두 번째 만남이 있다면 질문은 하나야. «이미 본 것에 대해 무엇을 말해 줄 수 있나요»이지 «이걸 가져다주세요»가 아니야. 내 규칙은 쓸모 있는 자료란 빚진 느낌 없이 얻는 것이고, 부인이 카페를 나설 때마다 할 수 있던 것보다 더 준 게 아니라 덜 줬다는 느낌이 들어야 한다는 거야.
-DARIO: Hai appena detto la frase più strana e più giusta del giorno: te la rubo per la prossima lezione, con il tuo nome in piccolo. Ti lascio mangiare, che sento che Nabil ti ha già fatto mangiare, e io non invidio nessuno: ho davanti un pezzo di focaccia fredda.
-> 오늘 가장 이상하고 가장 옳은 문장을 방금 말했어. 다음 강의를 위해 훔칠게, 네 이름은 작게 써서. 먹어. 나빌이 벌써 먹여 줬다는 게 느껴지는데 나는 아무도 부러워하지 않아. 내 앞에는 식은 포카치아 한 조각이 있거든.
+DARIO: Luca, ho le foto dei dodici fogli sullo schermo. Ho smesso di mangiare il cornetto per davvero: il materiale è interessante.
+> 루카, 화면에 열두 장의 사진이 있어. 크루아상을 진짜로 그만 먹었어. 자료가 흥미롭다는 뜻이야.
+LUCA: Spara pure, analista noioso.
+> 어서 쏴 봐, 지루한 분석관.
+DARIO: Prima domanda, da analista noioso: li ha dati con le sue mani, o li ha fotografati con il telefono dell'ufficio?
+> 지루한 분석관의 첫 질문. 자기 손으로 줬어, 아니면 사무실 전화로 찍었어?
+LUCA: Con le sue mani, in una busta di carta dentro un sacchetto rosso. Sono copie fatte da lei per proteggersi.
+> 자기 손으로, 빨간 봉투 안 종이 봉투에 담아서. 자기를 지키려고 직접 만든 사본이야.
+DARIO: E il telefono dell'ufficio?
+> 사무실 전화는?
+LUCA: Non ha fotografato niente né aperto cassetti. Ha scelto lei: non è una spia.
+> 아무것도 찍지 않았고 서랍도 열지 않았어. 스스로 선택한 거지 스파이가 아니야.
+DARIO: Preso: «modalità di acquisizione». Ora il test. Ieri avevamo solo la dichiarazione: «sacs pour ciment, 4 palettes, 1×20' reefer, 1.860 chili, 16 gradi».
+> 알았어, «취득 방식» 칸에 적을게. 이제 시험이야. 어제는 신고서뿐이었지. «sacs pour ciment, 팔레트 4개, 20피트 냉동 컨테이너, 1,860킬로그램, 16도».
+LUCA: E la lista vera che cosa dice?
+> 진짜 명세서는 뭐라고 해?
+DARIO: Quattro casse CS-14 da circa quattrocentosessantacinque chili, con imballo termico, su quattro bancali. La somma fa milleottocentosessanta.
+> 단열 포장을 한 CS-14 상자 넷, 각각 약 465킬로그램에 팔레트 넷이야. 합계가 1,860이지.
+LUCA: Quindi la lista vera dice «casse CS-14» e la bilancia le dà ragione. Un carico di cemento non è mai così preciso. Che cosa non ti piace?
+> 그러니까 진짜 명세서는 «CS-14 상자»이고 저울이 그걸 뒷받침해. 시멘트 화물은 그렇게 정확하지 않지. 뭐가 마음에 안 들어?
+DARIO: Che la precisione è l'unica prova che ho, e non dice che cosa c'è dentro. Mi serve un secondo riscontro.
+> 정확성이 내가 가진 유일한 증거인데 안에 뭐가 들었는지는 말해 주지 않는다는 거야. 두 번째 확인이 필요해.
+LUCA: E che mi dici della nave?
+> 배는 뭐라고 해?
+DARIO: La «Santa Giulia B» arriva a Radès sabato alle sei, come dice il manifesto. Quindi alla fonte do una valutazione B.
+> «산타 줄리아 B»는 신고서대로 토요일 여섯 시에 라데스에 도착해. 그래서 출처에 B 등급을 줄게.
+LUCA: B, va bene: io avrei detto B più, ma sono sentimentale. Poi ci sono i bonifici: arrivano da conti di Milano con lo stesso inizio.
+> B, 좋아. 나라면 B 플러스지만 나는 감상적이니까. 그다음 이체는 앞부분이 같은 밀라노 계좌들에서 와.
+DARIO: Ho un'idea di dove cercare. Ricordi Navigli Servizi Digitali, la società della dottoressa Terzi, con il quaranta per cento di Cartago Silicon?
+> 어디서 찾을지 알겠어. 나빌리 서비치 디지탈리 기억나? 테르치 박사의 회사, 카르타고 실리콘 지분 사십 퍼센트를 가진 곳.
+LUCA: Me la ricordo, e il nome mi è risuonato in testa. Ma non costruisco conclusioni prima del dato: portami il dato.
+> 기억해. 그 이름이 머릿속에 울렸어. 하지만 자료보다 먼저 결론을 만들진 않아. 자료를 가져와.
+DARIO: Mi piace come ragioni. Ti mando stasera una tabella con date, pesi, navi e una colonna «da verificare».
+> 네 추론이 마음에 들어. 오늘 저녁에 날짜, 중량, 배, «확인 필요» 열이 있는 표를 보낼게.
+LUCA: Perfetto. Se ci sarà un secondo incontro, la domanda sarà una sola: «Che cosa può dirmi di ciò che ha già visto?»
+> 좋아. 두 번째 만남이 있다면 질문은 하나야. «이미 본 것에 대해 무엇을 말해 줄 수 있나요?»
+DARIO: Una sola domanda? Perché?
+> 질문 하나만? 왜?
+LUCA: Perché il materiale utile si ottiene senza far sentire un debito. Lei deve uscire dal caffè sentendo di aver dato meno, non di più.
+> 쓸모 있는 자료는 빚진 느낌을 주지 않고 얻는 거니까. 그녀는 카페를 나설 때 더 준 게 아니라 덜 줬다고 느껴야 해.
+DARIO: È la frase più strana e più giusta del giorno: me la rubo per la prossima lezione.
+> 오늘 가장 이상하고 가장 옳은 문장이야. 다음 강의를 위해 훔칠게.
+LUCA: Almeno cita il mio nome.
+> 최소한 내 이름은 밝혀 줘.
+DARIO: Il tuo nome in piccolo. Ora mangia: io ho una focaccia fredda e non invidio nessuno.
+> 네 이름은 작게 쓸게. 이제 먹어. 나는 식은 포카치아가 있고 아무도 부럽지 않아.
 
 # SCENE 11 — [일상] UNA TELEFONATA CON MARIA
-MARIA: Luca, sono io, ti chiamo dalla mia stanza al sesto piano, e ti sento stanco, ma di una stanchezza buona, come quando si lavora con le mani. Dario mi ha mandato il verbale con le frasi di Samia, scritte esattamente come le hai riportate, e io le ho lette ad alta voce nella mia stanza dell'albergo, a due porte dalla tua, perché mi sembrava di sentirle.
-> 루카, 나야. 육 층 내 방에서 전화해. 피곤한 소리지만 손으로 일한 뒤의 좋은 피곤처럼 들려. 다리오가 사미아의 문장들을 네가 옮긴 그대로 적은 조서를 보내 줬고 나는 호텔 네 방에서 문 두 개 떨어진 내 방에서 소리 내어 읽었어. 듣는 것 같아서.
-LUCA: Dario è un tradimento ben organizzato, e ti ringrazio di averle lette con la voce, perché io non ho capito tutte le parole che usava: ogni tanto infilava una parola che non sembrava né italiana né francese, e io facevo finta di niente per non romperle il ritmo.
-> 다리오는 잘 조직된 배신자야. 소리 내어 읽어 줘서 고마워. 그녀가 쓴 낱말을 내가 다 이해하지 못했거든. 가끔 이탈리아어도 프랑스어도 아닌 낱말을 끼워 넣었는데 흐름을 깰까 봐 모르는 척했어.
-MARIA: Quelle parole le ho riconosciute subito, e non perché io sia più intelligente di te, ma perché sono nata in un'isola il cui maltese è mezzo arabo senza che nessuno lo dica. Quando dice «sahha» per augurare una buona salute, a Malta diciamo «saħħa» con lo stesso significato, e quando dice «khobz» per il pane, io penso subito a «ħobż», che è la stessa parola con una gola più stanca.
-> 그 낱말들은 바로 알아봤어. 내가 너보다 똑똑해서가 아니라, 아무도 말하지 않지만 반쯤 아랍어인 몰타어의 섬에서 태어났기 때문이야. 건강을 빌며 «사하»라고 하면 몰타에서도 «삿하»라고 같은 뜻으로 말하고, 빵을 «쿠브즈»라고 하면 나는 바로 «홉즈»가 떠올라. 목구멍이 더 지친 같은 낱말이지.
-LUCA: Questo spiega perché il pane fosse il nostro segnale: era il suo modo di dire qualcosa di caldo e vero. E «yalla», quando mi ha detto «yalla, allora le dico il resto»? Io l'ho preso per un'esclamazione allegra.
-> 그래서 빵이 우리의 신호였던 거네. 따뜻하고 진짜인 말을 하는 그녀의 방식이었어. 그리고 «얄라»는? «얄라, 그럼 나머지를 말씀드릴게요»라고 했을 때 나는 명랑한 감탄사인 줄 알았어.
-MARIA: In realtà «yalla» è un «forza, andiamo» che ha la stessa radice dell'«ejja» maltese, con cui mia zia mi chiama a tavola, e dentro quella parola Samia ha messo un coraggio piccolo: l'ha detta perché stava per prendere una decisione. Poi c'è «inshallah», che in bocca a un tunisino non significa «forse mai», come credono gli italiani, ma «se Dio vuole», e quando lei lo dice a proposito della figlia è una preghiera, non una scusa.
-> 사실 «얄라»는 «자, 가자»인데 몰타어 «에이야»와 뿌리가 같아. 우리 이모가 나를 식탁에 부르는 말이지. 그 낱말에 사미아는 작은 용기를 담았어. 결심하려는 참이었으니까. 그리고 «인샬라»는 튀니지 사람 입에서는 이탈리아 사람들이 생각하듯 «아마 영영 안 해»가 아니라 «신이 원하신다면»이고, 딸 이야기에서 그 말을 하면 변명이 아니라 기도야.
-LUCA: Non l'avrei capito da solo, e questo è il motivo per cui ti ho voluta nella squadra: una voce che sente quello che io non sento. Dimmi, che cosa hai notato nella frase delle ragazze? Io la porto addosso come un sasso nella scarpa.
-> 혼자서는 몰랐을 거야. 그게 너를 팀에 두고 싶었던 이유야. 내가 못 듣는 것을 듣는 목소리. 말해 줘, 아가씨들에 대한 문장에서 뭘 알아챘어? 나는 신발 속 돌멩이처럼 그걸 몸에 지니고 있어.
-MARIA: Ho notato il verbo, perché in italiano «non possono tornare a casa» è diverso da «non vogliono». Non c'è una scelta nella frase: c'è una porta chiusa da fuori, e la persona che la dice ride perché la porta non è sua e non la tocca lei. Io in una frase così sento la paura di una persona di bella educazione che ha ascoltato più di quanto volesse.
-> 동사를 눈여겨봤어. 이탈리아어로 «집에 돌아갈 수 없다»는 «돌아가고 싶지 않다»와 다르거든. 문장 안에 선택이 없어. 밖에서 잠긴 문이 있고, 그 문은 자기 것이 아니고 자기가 손대는 게 아니라서 말하는 사람은 웃어. 그런 문장에서 나는 원치 않게 너무 많이 들은 점잖은 사람의 두려움을 느껴.
-LUCA: Hai ragione, e te lo dico senza girarci intorno: ho promesso a Samia che non l'avrei usata come una leva, e non lo farò. Ma ho promesso anche a me stesso che quella frase non resterà una nota in un dossier, perché dietro c'è qualcuno che non può tornare a casa.
-> 맞아, 돌려 말하지 않을게. 사미아에게 그녀를 지렛대로 쓰지 않겠다고 약속했고 지킬 거야. 하지만 그 문장이 서류철의 메모로 남지 않게 하겠다고 나 자신과도 약속했어. 그 뒤에는 집에 돌아갈 수 없는 누군가가 있으니까.
-MARIA: Allora fai così: quando scrivi il rapporto, scrivi la frase come l'hai sentita, tra virgolette, senza aggiungere un aggettivo. La frase fa già abbastanza rumore da sola, e io, che ho sentito molte storie nella mia famiglia, so che un aggettivo di troppo spesso la indebolisce.
-> 그럼 이렇게 해. 보고서를 쓸 때 들은 그대로 따옴표 안에 형용사 하나 보태지 말고 써. 문장이 혼자서도 충분히 크게 울려. 우리 가족에게서 이야기를 많이 들어 본 나는 형용사 하나가 더 붙으면 문장이 약해지는 일이 많다는 걸 알아.
-LUCA: Lo scrivo senza aggettivi, e prendo anche il tuo consiglio sul pane: la prossima volta che la signora mi scrive «posso portare il pane», io penserò al tuo «ħobż» e non lo dimenticherò più. Come stanno i tuoi vicini a Mdina, la signora Gatt?
-> 형용사 없이 쓸게. 빵에 대한 네 조언도 받을게. 다음에 부인이 «빵을 가져가도 될까요»라고 쓰면 네 «홉즈»를 떠올리고 다시는 잊지 않을 거야. 음디나의 네 이웃들은 어때, 갓 부인은?
-MARIA: La signora Gatt mi ha scritto che ha lasciato un sacchetto di pastizzi davanti alla mia porta di Mdina, e io li ho mangiati col pensiero sul balcone dell'albergo come se fossero una dichiarazione d'amore. Sai che il pane è l'unica lingua che non ha bisogno di traduzione, anche quando le parole lo hanno.
-> 갓 부인이 음디나 우리 집 문 앞에 파스티치 한 봉지를 두었다고 문자를 줬고, 나는 호텔 발코니에서 사랑 고백이라도 되는 듯 마음속으로 먹었어. 빵은 낱말에 번역이 있을 때조차 번역이 필요 없는 유일한 언어야.
-LUCA: Hai appena detto la frase migliore della giornata, e io non ho nemmeno un caffè in mano. Dormi, e quando il rapporto è pronto te lo leggo a voce, e prima di leggerlo ti dico il nome di una persona di cui non ho ancora detto niente: il signor Chaker, il capo di Samia.
-> 오늘 최고의 문장을 방금 말했어, 나는 커피도 손에 없는데. 자, 보고서가 끝나면 소리 내어 읽어 줄게. 읽기 전에 아직 아무 말도 하지 않은 사람의 이름을 말해 줄게. 사미아의 상사, 샤케르 씨야.
-MARIA: Dimmelo adesso, che la sera è un buon momento per i nomi: così io li sogno e li metto in fila. E ricordati che per noi di Malta «Chaker» significa quasi «uno che ringrazia», e a volte il nome è un contrario, a volte è una maschera.
-> 지금 말해 줘. 저녁은 이름에 좋은 시간이야. 그러면 꿈에서 줄을 세워 볼 수 있어. 그리고 기억해, 우리 몰타 사람에게 «샤케르»는 거의 «감사하는 사람»이라는 뜻이고, 이름은 때로는 반대이고 때로는 가면이야.
+MARIA: Luca, sono io, ti chiamo dalla mia stanza al sesto piano. Ti sento stanco, ma di una stanchezza buona.
+> 루카, 나야. 육 층 내 방에서 전화해. 피곤한 목소리인데 좋은 피곤처럼 들려.
+LUCA: Come quando si lavora con le mani. Hai letto il verbale?
+> 손으로 일한 뒤처럼 말이지. 조서 읽었어?
+MARIA: Dario me l'ha mandato, con le frasi di Samia come le hai riportate. Le ho lette ad alta voce, a due porte dalla tua.
+> 다리오가 보내 줬어, 사미아의 문장들을 네가 옮긴 그대로. 네 방에서 문 두 개 떨어진 내 방에서 소리 내어 읽었어.
+LUCA: Grazie. Ogni tanto lei infilava una parola né italiana né francese. Facevo finta di niente per non rompere il ritmo.
+> 고마워. 그녀가 가끔 이탈리아어도 프랑스어도 아닌 낱말을 끼워 넣었어. 흐름을 깰까 봐 모르는 척했지.
+MARIA: Le ho riconosciute subito. Sono nata su un'isola il cui maltese è mezzo arabo, senza che nessuno lo dica.
+> 바로 알아봤어. 나는 아무도 말하진 않지만 반쯤 아랍어인 몰타어의 섬에서 태어났으니까.
+LUCA: Mi fai un esempio?
+> 예를 하나 들어 줄래?
+MARIA: Quando dice «khobz» per il pane, io penso a «ħobż»: la stessa parola, con una gola più stanca.
+> «쿠브즈»라고 빵을 부르면 나는 «홉즈»가 떠올라. 목구멍이 더 지친 같은 낱말이지.
+LUCA: Ecco perché il pane era il nostro segnale. E «yalla»? Credevo fosse un'esclamazione allegra.
+> 그래서 빵이 우리 신호였구나. 그럼 «얄라»는? 명랑한 감탄사인 줄 알았어.
+MARIA: Vuol dire «forza, andiamo». Ha la stessa radice dell'«ejja» maltese con cui mia zia mi chiama a tavola.
+> «자, 가자»라는 뜻이야. 우리 이모가 식탁으로 부르는 몰타어 «에이야»와 뿌리가 같아.
+LUCA: E perché l'ha detta?
+> 왜 그 말을 했을까?
+MARIA: Samia l'ha detta perché stava per prendere una decisione: c'era dentro un piccolo coraggio.
+> 사미아는 결심하려는 참이라 그 말을 했어. 그 안에 작은 용기가 있었지.
+LUCA: E la parola «inshallah»? Che significa?
+> 그럼 «인샬라»는? 무슨 뜻이야?
+MARIA: Per un tunisino non è «forse mai», come credono gli italiani, ma «se Dio vuole». Detto della figlia, è una preghiera, non una scusa.
+> 튀니지 사람에게는 이탈리아인들 생각처럼 «아마 영영 안 해»가 아니라 «신이 원하신다면»이야. 딸 얘기에서는 변명이 아니라 기도지.
+LUCA: Non l'avrei capito da solo: per questo ti volevo in squadra. Che cosa hai notato nella frase delle ragazze?
+> 혼자선 몰랐을 거야. 그래서 널 팀에 두고 싶었어. 아가씨들에 대한 문장에서 뭘 알아챘어?
+MARIA: Il verbo. «Non possono tornare a casa» è diverso da «non vogliono».
+> 동사야. «집에 돌아갈 수 없다»는 «돌아가고 싶지 않다»와 다르거든.
+LUCA: Cioè?
+> 그러니까?
+MARIA: Non c'è una scelta: c'è una porta chiusa da fuori. E chi la racconta ride, perché la porta non è sua.
+> 선택이 없고 밖에서 잠긴 문이 있어. 그 이야기를 하는 사람이 웃는 건 그 문이 자기 것이 아니라서야.
+LUCA: Ho promesso a Samia che non l'avrei usata come una leva. Ma ho promesso a me stesso che quella frase non resterà una nota in un dossier.
+> 사미아에게 지렛대로 쓰지 않겠다고 약속했어. 하지만 그 문장이 서류철의 메모로 남지 않게 하겠다고 나 자신과도 약속했어.
+MARIA: Allora scrivila nel rapporto come l'hai sentita, tra virgolette, senza un aggettivo.
+> 그럼 보고서에 들은 그대로 따옴표 안에, 형용사 하나 없이 써.
+LUCA: Perché proprio senza aggettivi?
+> 왜 하필 형용사 없이?
+MARIA: La frase fa già rumore da sola. Un aggettivo di troppo la indebolisce.
+> 문장은 혼자서도 충분히 크게 울려. 형용사 하나가 더 붙으면 약해져.
+LUCA: Senza aggettivi. Grazie, Maria: dormi, e domani ti leggo il rapporto.
+> 형용사 없이 쓸게. 고마워, 마리아. 자, 내일 보고서를 읽어 줄게.
 
 # SCENE 12 — LA SIGNORA DELL'AGENZIA
-VITTORIA: Ho letto il tuo rapporto due volte, Luca, e ti confesso che alla seconda ho spento il caffè, perché volevo restare con la frase senza distrarmi. Samia Trabelsi, per tutte le tue regole, ti ha dato una cosa sola che non potevamo cercare: la parola «ragazze».
-> 네 보고서를 두 번 읽었어, 루카. 두 번째에는 커피를 꺼 놨다고 고백할게. 한눈팔지 않고 그 문장과 함께 머물고 싶었거든. 사미아 트라벨시는 네 모든 규칙 속에서 우리가 찾을 수 없던 것 딱 하나를 줬어. «아가씨들»이라는 말이야.
-LUCA: Lo so, e lo sento come un peso, perché la mia indagine fino a ieri era una questione di casse, pesi e conti. Ho scritto la frase senza aggettivi, e ho scritto che la fonte non voleva essere citata, e che io avevo promesso di non usarla come una leva.
-> 알아. 무겁게 느껴져. 어제까지 내 수사는 상자와 중량과 계좌의 문제였으니까. 형용사 없이 문장을 썼고, 출처가 인용되길 원하지 않았으며 내가 그걸 지렛대로 쓰지 않겠다고 약속했다고 썼어.
-VITTORIA: E hai fatto bene, ed è per questo che ti ascolto. Dario ha incrociato le date dei manifesti, e tra due settimane ci sarà un viaggio di casse e, nello stesso periodo, un invito a una festa che abbiamo trovato per caso tra i comunicati di una galleria di Brera: lo stesso mese, lo stesso quartiere. Non è una prova, ma è un indizio con un orario.
-> 잘했고 그래서 내가 네 말을 듣는 거야. 다리오가 신고서 날짜를 교차했고 이 주 뒤에 상자 운송이 있어. 같은 시기에 브레라 갤러리 보도자료 속에서 우연히 찾은 파티 초대장이 있고, 같은 달, 같은 동네야. 증거는 아니지만 시간표가 붙은 단서야.
-LUCA: Mi sembra che la storia di Tunisi finisca qui, e quella vera si sposti a Milano, nella sede dell'agenzia. Se Samia ha ragione sulla signora e sui campioni di moda, l'agenzia non è soltanto un nome sulla fattura: è il posto dove il denaro diventa una persona che ha un contratto.
-> 튀니스의 이야기는 여기서 끝나고 진짜 이야기가 밀라노의 에이전시 사무실로 옮겨 가는 것 같아. 사미아가 부인과 패션 샘플에 대해 맞다면 에이전시는 청구서의 이름만이 아니라, 돈이 계약서를 가진 사람이 되는 곳이야.
-VITTORIA: Appunto, e dobbiamo muoverci con una cautela che non somigli alla lentezza. Chiedo a Nabil di continuare a proteggere la signora Trabelsi con discrezione e a custodire i canali che hai descritto, e io parlerò con la dottoressa Anselmi per chiedere gli strumenti giusti prima di toccare Milano. Non voglio un'altra Giulia Ferrero a cui togliere il sonno.
-> 바로 그거야. 느림처럼 보이지 않는 조심으로 움직여야 해. 나빌에게 트라벨시 부인을 신중히 계속 보호하고 네가 설명한 채널을 지켜 달라고 요청하겠어. 나는 밀라노에 손대기 전에 올바른 수단을 요청하려고 안셀미 박사와 이야기할 거고. 잠을 빼앗을 줄리아 페레로 같은 사람을 또 만들고 싶지 않아.
-LUCA: Ti ringrazio, Vittoria, e ti dico soltanto una cosa che mi pesa: quando parlerò con altre persone, anche dentro l'agenzia, vorrei sapere prima se la donna che ho davanti è un testimone, una vittima o un ostacolo, perché i tre non si trattano allo stesso modo.
-> 고마워, 비토리아. 나를 무겁게 하는 것 하나만 말할게. 에이전시 안에서도 다른 사람들과 이야기할 때, 앞에 있는 여자가 증인인지 피해자인지 장애물인지 먼저 알고 싶어. 셋은 같은 방식으로 대할 수 없으니까.
-VITTORIA: È una domanda da un uomo che ha capito la lezione della giornata, e per questo ti rispondo subito: non lo sai, e non lo saprai prima di entrare. Perciò entri con il tono che hai usato oggi con Samia, con l'ascolto, i limiti e nessuna promessa che non puoi mantenere, e lasci che il resto lo decidano loro.
-> 오늘의 수업을 이해한 사람의 질문이네. 그래서 바로 답할게. 너는 모르고 들어가기 전에도 알 수 없어. 그러니 오늘 사미아에게 쓴 어조, 들어 주기와 한계, 지킬 수 없는 약속은 하지 않는 태도로 들어가고 나머지는 그들이 정하게 둬.
-LUCA: Va bene, e lascio Tunisi con il primo volo utile, dopo aver salutato Nabil con un caffè che spero sia meno buono del suo, per non sentirmi in debito. Mi dici in una riga che cosa faccio la prima mattina a Milano?
-> 알겠어. 첫 비행기로 튀니스를 떠날게. 나빌에게 그의 것보다 덜 맛있길 바라는 커피로 인사하고, 빚진 느낌이 들지 않게. 밀라노의 첫 아침에 뭘 하는지 한 줄로 말해 줄래?
-VITTORIA: Una riga sola, come ti piace: guardi l'agenzia dal di fuori, e leggi i suoi numeri prima di conoscere le sue persone. Perché in una storia di casse e di ragazze, un numero che non torna è la prima persona che ti chiede aiuto, e Dario ha già preparato una lente per guardarla.
-> 네가 좋아하는 대로 딱 한 줄. 에이전시를 밖에서 보고, 사람들을 알기 전에 숫자를 읽어. 상자와 아가씨들의 이야기에서 맞지 않는 숫자는 도움을 청하는 첫 번째 사람이고, 다리오가 그걸 볼 렌즈를 벌써 준비했어.
-LUCA: «Un numero che non torna è la prima persona che chiede aiuto»: la scrivo sul retro della ricevuta del caffè, dove c'erano le mie quattro regole. A questo punto la ricevuta è diventata il mio documento più importante, e non ho ancora fatto colazione.
-> «맞지 않는 숫자는 도움을 청하는 첫 번째 사람이다.» 내 네 가지 규칙이 있던 커피 영수증 뒷면에 적을게. 이쯤 되면 영수증이 내 가장 중요한 문서가 됐고 아직 아침도 안 먹었어.
-VITTORIA: Mangia, poi dormi, e quando atterri, nell'ufficio di Milano troverai una busta con un nome sul davanti, e un nome sul retro che ti dirà dove cominciare: Agenzia Lumière. Dario dice che il suo logo è una lampada sottile, e io ho imparato a non fidarmi delle lampade troppo eleganti.
-> 먹고, 그리고 자. 네가 착륙하면 밀라노 사무실에서 앞면에 이름이, 뒷면에 어디서 시작할지 알려 주는 이름이 적힌 봉투를 보게 될 거야. 아젠치아 뤼미에르. 다리오 말로는 로고가 가는 램프라고, 나는 너무 우아한 램프를 믿지 않는 법을 배웠어.
+VITTORIA: Ho letto il tuo rapporto due volte, e alla seconda ho spento il caffè. Samia ti ha dato la parola «ragazze»: l'unica cosa che non potevamo cercare.
+> 보고서를 두 번 읽었어, 두 번째에는 커피를 꺼 놨어. 사미아가 «아가씨들»이라는 말을 줬어. 우리가 찾을 수 없던 유일한 것이야.
+LUCA: Lo so, e pesa: fino a ieri erano casse, pesi e conti. Ho scritto la frase senza aggettivi e senza citare la fonte.
+> 알아, 무겁게 느껴져. 어제까지는 상자, 중량, 계좌였으니까. 형용사 없이 쓰고 출처는 밝히지 않았어.
+VITTORIA: Hai fatto bene. Dario ha incrociato le date dei manifesti: tra due settimane c'è un viaggio di casse.
+> 잘했어. 다리오가 신고서 날짜를 교차했는데 이 주 뒤에 상자 운송이 있어.
+LUCA: E che c'entra Brera?
+> 브레라는 무슨 상관이야?
+VITTORIA: Nello stesso periodo, tra i comunicati di una galleria di Brera, c'è l'invito a una festa. Non è una prova, ma è un indizio con un orario.
+> 같은 시기에 브레라 갤러리 보도자료에서 파티 초대장을 찾았어. 증거는 아니지만 시간표가 붙은 단서야.
+LUCA: La storia di Tunisi finisce qui, e quella vera si sposta a Milano. L'agenzia è il posto dove il denaro diventa una persona con un contratto.
+> 튀니스 이야기는 여기서 끝나고 진짜 이야기는 밀라노로 옮겨 가. 에이전시는 돈이 계약서를 가진 사람이 되는 곳이야.
+VITTORIA: Appunto, ma con una cautela che non somigli alla lentezza. Nabil continuerà a proteggere la signora Trabelsi.
+> 바로 그거야, 하지만 느림처럼 보이지 않는 조심으로. 나빌이 트라벨시 부인을 계속 보호할 거야.
+LUCA: E tu che cosa farai?
+> 너는 뭘 할 건데?
+VITTORIA: Io parlerò con la dottoressa Anselmi per avere gli strumenti giusti prima di toccare Milano. Non voglio un'altra Giulia Ferrero a cui togliere il sonno.
+> 나는 밀라노에 손대기 전에 올바른 수단을 얻으려고 안셀미 박사와 이야기할 거야. 잠을 빼앗을 줄리아 페레로 같은 사람을 또 만들고 싶지 않아.
+LUCA: Quando parlerò con altre persone, anche nell'agenzia, vorrei sapere se la donna che ho davanti è una testimone, una vittima o un ostacolo.
+> 에이전시 안에서도 다른 사람들과 이야기할 때, 앞의 여자가 증인인지 피해자인지 장애물인지 알고 싶어.
+VITTORIA: Non lo sai, e non lo saprai prima di entrare. Entra con il tono di oggi: ascolto, limiti e nessuna promessa che non puoi mantenere.
+> 모르고, 들어가기 전에는 알 수 없어. 오늘의 어조로 들어가. 들어 주기, 한계, 지킬 수 없는 약속은 하지 않기.
+LUCA: Va bene. Lascio Tunisi con il primo volo utile. Che cosa faccio la prima mattina a Milano?
+> 알겠어. 첫 비행기로 튀니스를 떠날게. 밀라노의 첫 아침엔 뭘 해?
+VITTORIA: Una riga sola, come ti piace: guarda l'agenzia dal di fuori e leggi i suoi numeri prima di conoscere le sue persone.
+> 네가 좋아하는 대로 딱 한 줄. 에이전시를 밖에서 보고, 사람을 알기 전에 숫자를 읽어.
+LUCA: Perché i numeri prima delle persone?
+> 왜 사람보다 숫자가 먼저야?
+VITTORIA: Perché un numero che non torna è la prima persona che chiede aiuto. Dario ha già preparato una lente per guardarla.
+> 맞지 않는 숫자는 도움을 청하는 첫 번째 사람이니까. 다리오가 그걸 볼 렌즈를 벌써 준비했어.
+LUCA: «Un numero che non torna è la prima persona che chiede aiuto.» La scrivo sul retro della ricevuta, con le mie quattro regole.
+> «맞지 않는 숫자는 도움을 청하는 첫 번째 사람이다.» 네 가지 규칙이 있는 영수증 뒷면에 적을게.
+VITTORIA: Mangia, poi dormi. A Milano troverai una busta con un nome sul davanti e uno sul retro, che ti dirà dove cominciare: Agenzia Lumière.
+> 먹고 자. 밀라노에서 앞면에 이름이, 뒷면에 어디서 시작할지 알려 주는 이름이 적힌 봉투를 보게 될 거야. 아젠치아 뤼미에르.
+LUCA: E com'è il logo?
+> 로고는 어떻게 생겼어?
+VITTORIA: Una lampada sottile, dice Dario. E io ho imparato a non fidarmi delle lampade troppo eleganti.
+> 다리오 말로는 가는 램프래. 나는 너무 우아한 램프를 믿지 않는 법을 배웠어.
 
 # EXPRESSIONS
 Si accomodi dove vuole. | 원하는 곳에 앉으세요. | 카페에서 자리 권하기

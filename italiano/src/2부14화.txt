@@ -7,7 +7,7 @@ subtitle: 진술 분석 — 거짓말 탐지기 신화 없이 말의 표지를 �
 level: A2 일상 + B1 서사 + B2 전문(진술 분석·참여자 녹음의 틀)
 setting: 로마 (팔라초 → 구도심 뒤편 오래된 트라토리아 → 테베레 강변 산책 → 토디에서 온 전화 → 분석실 대본 검토 → 늦은 밤)
 technique: 진술 분석 — 먼저 평소 말투(기준선)를 잡고 거기서 벗어난 지점만 표시하기, 시제·대명사·완화어·구체성의 변화, 묻지 않은 부인, 빠진 시간, 묻지 않은 질문에 대한 답, 상대 말의 그대로 반복, «우리/그들» 전환, 원문 그대로 기록, 확증 편향 점검, 표지는 거짓의 증거가 아니라 가설을 세우는 재료
-note: 1부 마지막에서 루카가 공식 배제된 사건의 당사자, 은퇴 판사 마리넬리가 직접 쓴 초대장으로 점심을 청한다. 비토리아의 조건(보고, 검사 파비 허가의 참여자 녹음, 밖의 다리오, 밀라노 사건 불가, 정지어 «Sipario») 아래, 루카는 말의 표지를 실시간으로 읽고 나중에 다리오와 녹취록으로 검토한다. 표지는 거짓말의 증거가 아니라 평소와 달라지는 지점을 알려 주는 가설일 뿐이며, 모든 인물·기관·사건은 허구이고 실제로는 반드시 검사의 허가와 법적 틀 안에서만 해야 한다. 표현 초점: 식당 주문·가족 안부·점심 대화(«Mi consigli qualcosa?», «Come stanno i tuoi?», «Mi dica lei», «Lo lasci a me»)와 말의 변화를 짚는 표현.
+note: 1부 마지막에서 루카가 공식 배제된 사건의 당사자, 은퇴 판사 마리넬리가 직접 쓴 초대장으로 점심을 청한다. 비토리아의 조건(보고, 검사 파비 허가의 참여자 녹음, 밖의 다리오, 밀라노 사건 불가, 정지어 «Sipario») 아래, 루카는 말의 표지를 실시간으로 읽고 나중에 다리오와 녹취록으로 검토한다. 표지는 거짓말의 증거가 아니라 평소와 달라지는 지점을 알려 주는 가설일 뿐이며, 모든 인물·기관·사건은 허구이고 실제로는 반드시 검사의 허가와 법적 틀 안에서만 해야 한다. 표현 초점: 식당 주문·가족 안부·점심 대화(«Mi consigli qualcosa?», «Come stanno i tuoi?», «Mi dica lei», «Lo lasci a me»)와 말의 변화를 짚는 표현. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 2부 15화 «La crepa»: 마리넬리의 말이 만든 균열을 기록해 두고 로마에서 돌아온 루카에게, 밀라노에서 이름 없는 쪽지가 도착한다. 지네브라의 문장은 어딘가 이상하고, 그 한 문장 속에 두 사람의 얼굴이 겹쳐 보인다. 이중 정보원을 다루는 법이 시험대에 오른다.
 
 # CAST
@@ -21,348 +21,781 @@ ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 극장 프롬프�
 TERESA | 테레사 베네데티 — 루카의 어머니, 잔소리와 요리로 사랑을 표현함
 
 # SCENE 1 — UNA CARTA DEL 1993
-VITTORIA: Mettila sul tavolo, Luca, ma con i guanti, perché la carta è antica e, in un certo senso, ha già un fascicolo suo. Dario ha messo il numero di protocollo sulla busta prima ancora che tu finissi di aprire il portone.
-> 책상 위에 올려, 루카. 하지만 장갑을 끼고. 종이가 오래된 것이고 어떤 의미로는 이미 자기 서류철이 있으니까. 네가 현관문을 다 열기도 전에 다리오가 봉투에 접수 번호를 붙였어.
-DARIO: Confermo, ho fotografato fronte e retro con la luce radente prima che qualcuno respirasse sopra. Il foglio ha la lanterna e le tre onde nella filigrana, come la carta del 1993 di cui parlava Nicoletta Greco, e questo è un fatto che mi toglie il sorriso.
-> 확인해요. 누가 숨 쉬기 전에 사광으로 앞뒤를 찍었어요. 종이 워터마크에 등불과 파도 세 개가 있어요. 니콜레타 그레코 감정사가 말한 1993년 종이와 같아요. 이건 제 웃음을 거둬 가는 사실이에요.
-LUCA: Leggo ad alta voce, perché voglio sentirlo anch'io: «Caro Luca, sabato alle tredici, da Nanda, dietro il Ghetto. I carciofi alla giudia non aspettano nessuno, nemmeno i vecchi giudici. Vieni da solo con il tuo appetito, e porta un po' di pazienza, che me ne sono rimasti pochi. Tuo, E.M.»
-> 소리 내어 읽을게. 나도 듣고 싶으니까. «친애하는 루카, 토요일 13시, 게토 뒤편 난다네 집에서. 유대식 아티초크는 아무도 기다려 주지 않네, 늙은 판사들조차도. 식욕만 데리고 혼자 오게, 그리고 인내심도 좀 가져오게, 나는 조금밖에 안 남았으니까. 자네의 E.M.»
-MARIA: Sono stata nel tuo ufficio dieci minuti fa, e mi sono accorta che non respiri bene da stamattina. La calligrafia è bella, e un invito scritto a mano su carta così non è un invito, è un messaggio: dice «io so che tu sai che quella carta esiste».
-> 십 분 전에 네 사무실에 있었는데, 오늘 아침부터 숨 쉬는 게 편해 보이지 않았어. 글씨가 아름답고, 이런 종이에 손으로 쓴 초대는 초대가 아니라 전언이야. «나는 그 종이가 있다는 걸 네가 안다는 걸 안다»고 말하는 거지.
-LUCA: Lo penso anch'io, e per questo non sono sicuro che andarci sia una buona idea. Sono stato escluso dal fascicolo, e quell'uomo mi ha insegnato a leggere un verbale quando avevo ventiquattro anni: se mi siedo a tavola con lui, la mia faccia dirà qualcosa prima ancora della mia bocca.
-> 나도 그렇게 생각해. 그래서 가는 게 좋은 생각인지 확신이 없어. 나는 서류철에서 배제됐고, 그분은 내가 스물네 살 때 조서 읽는 법을 가르쳐 줬어. 그와 한 식탁에 앉으면 내 입보다 얼굴이 먼저 말할 거야.
-VITTORIA: Non mi interessa che la tua faccia stia ferma, mi interessa che sia leggibile da noi, e che sia onesta con me. Ho chiesto a Graziani se un invito privato di un indagato può essere rifiutato senza conseguenze: può, ma se lo rifiuti, sarà lui a decidere come e quando ci rivedremo, e io preferisco scegliere io il tavolo.
-> 네 얼굴이 가만히 있는 건 관심 없어. 우리가 읽을 수 있고 나에게 정직한 게 중요해. 용의자의 사적인 초대를 거절해도 결과가 없는지 그라치아니에게 물었어. 없어. 하지만 거절하면 언제 어떻게 다시 만날지는 그가 정해. 나는 식탁은 내가 고르는 쪽이 낫다고 생각해.
-DARIO: Posso dire una cosa da principiante? La carta è una firma: lui ha scelto il foglio, la penna, la data e la trattoria, quindi tutto quello che succede sabato è già un testo scritto da lui. Il nostro compito è leggerlo senza correggerlo.
-> 초보 같은 말 하나 해도 돼요? 종이는 서명이에요. 그는 종이, 펜, 날짜, 식당을 골랐으니까 토요일에 일어나는 모든 일은 이미 그가 쓴 텍스트예요. 우리 일은 고치지 않고 읽는 거예요.
-LUCA: Una cosa mi dà fastidio: «porta un po' di pazienza, che me ne sono rimasti pochi». Può essere teatro, può essere malattia, può essere una frase che dice sempre. Non lo so, e non voglio decidere adesso, perché da quando ho letto la parola «pazienza» ho già deciso tre volte cose diverse.
-> 하나 거슬리는 게 있어. «인내심도 좀 가져오게, 나는 조금밖에 안 남았으니까». 연극일 수도, 병일 수도, 늘 하는 말일 수도 있어. 모르겠고 지금 정하고 싶지도 않아. «인내심»이라는 말을 읽은 뒤로 이미 세 번이나 다르게 결론을 내렸으니까.
-VITTORIA: E fai bene a dirlo: quando in tre minuti decidi tre cose diverse, non stai pensando, stai tifando. Segna sul foglio che la prima ipotesi è «malattia», la seconda «teatro», la terza «formula», e non scegliere finché non vedi la faccia di chi la pronuncia.
-> 말해 줘서 잘했어. 삼 분 만에 서로 다른 세 가지를 결정한다면 생각하는 게 아니라 응원하는 거야. 첫 가설은 «병», 둘째는 «연극», 셋째는 «상투어»라고 종이에 적고, 그 말을 하는 얼굴을 볼 때까지 고르지 마.
-MARIA: Io aggiungo il verbo «porta»: non «vieni con pazienza», ma «porta», come si porta un regalo. Il vecchio giudice ti ha chiesto un regalo, e un uomo che chiede un regalo vuole che tu senta di dovergli qualcosa.
-> 나는 동사 «가져오게»를 덧붙일게. «인내심을 갖고 오게»가 아니라 «가져오게», 선물을 가져오듯이. 늙은 판사는 너에게 선물을 청했고, 선물을 청하는 사람은 네가 빚졌다고 느끼길 바라.
-LUCA: Hai ragione, e questo conta come una nota, non come una conclusione. Prendo una penna, la carta resta qui, e io mi porto soltanto la mia faccia e un buon paio di scarpe.
-> 맞아. 그건 결론이 아니라 메모로 쳐 줘. 펜을 하나 집을게. 종이는 여기 두고, 나는 내 얼굴과 좋은 구두 한 켤레만 가져갈게.
-DARIO: E il cappotto, che sabato a Roma farà freddo da vecchi giudici. Faccio una cosa che mi riguarda: preparo la carta con il numero di protocollo, il verbale d'apertura con l'ora, e una busta trasparente, così se un giorno un avvocato chiede «chi ha toccato questo foglio», la risposta sta in una riga.
-> 그리고 외투도요. 토요일 로마는 늙은 판사들처럼 쌀쌀할 거예요. 제 일은 하나 해 둘게요. 접수 번호 붙은 종이, 시각이 적힌 개봉 조서, 투명 봉투를 준비해요. 언젠가 변호사가 «누가 이 종이를 만졌나»를 물으면 답이 한 줄에 있게요.
-VITTORIA: Va bene, tutti al loro posto. Ma non finisce qui: ti spiego le mie condizioni, e le spiego una per una, perché a una promessa che non si capisce si risponde sempre con un «sì» che non vale.
-> 좋아, 모두 제자리로. 하지만 여기서 끝이 아니야. 내 조건을 하나씩 설명할게. 이해되지 않는 약속에는 늘 가치 없는 «네»가 돌아오니까.
-
+VITTORIA: Mettila sul tavolo, Luca, ma con i guanti. La carta è antica. Dario ha già messo il numero di protocollo sulla busta.
+> 책상 위에 올려, 루카, 하지만 장갑 끼고. 종이가 오래된 거야. 다리오가 벌써 봉투에 접수 번호를 붙였어.
+DARIO: Confermo. Ho fotografato fronte e retro con la luce radente, prima che qualcuno respirasse sopra.
+> 확인해요. 누가 숨 쉬기 전에 사광으로 앞뒤를 찍어 뒀어요.
+LUCA: E la filigrana? Che cosa c'è?
+> 워터마크는? 뭐가 있어?
+DARIO: Una lanterna e tre onde. Come la carta del 1993 di cui parlava Nicoletta Greco.
+> 등불 하나와 파도 세 개예요. 니콜레타 그레코 감정사가 말한 1993년 종이와 같아요.
+LUCA: Quindi è la stessa carta.
+> 그러니까 같은 종이라는 거네.
+DARIO: Sì, e questo è un fatto che mi toglie il sorriso.
+> 네, 그리고 이건 제 웃음을 거둬 가는 사실이에요.
+LUCA: Leggo ad alta voce, perché voglio sentirlo anch'io. «Caro Luca, sabato alle tredici, da Nanda, dietro il Ghetto.»
+> 소리 내어 읽을게, 나도 듣고 싶으니까. «친애하는 루카, 토요일 13시, 게토 뒤편 난다네 집에서.»
+LUCA: «I carciofi alla giudia non aspettano nessuno, nemmeno i vecchi giudici.»
+> «유대식 아티초크는 아무도 기다려 주지 않네, 늙은 판사들조차도.»
+LUCA: «Vieni da solo con il tuo appetito, e porta un po' di pazienza, che me ne sono rimasti pochi.»
+> «식욕만 데리고 혼자 오게, 그리고 인내심도 좀 가져오게, 나는 조금밖에 안 남았으니까.»
+VITTORIA: E la firma?
+> 서명은?
+LUCA: «Tuo, E.M.»
+> «자네의 E.M.»
+MARIA: Ero nel tuo ufficio dieci minuti fa. Non respiri bene da stamattina.
+> 십 분 전에 네 사무실에 있었는데, 아침부터 숨 쉬는 게 편해 보이지 않았어.
+MARIA: Un invito scritto a mano su carta così non è un invito, è un messaggio.
+> 이런 종이에 손으로 쓴 초대는 초대가 아니라 전언이야.
+MARIA: Dice: «Io so che tu sai che quella carta esiste».
+> «나는 그 종이가 있다는 걸 네가 안다는 걸 안다»고 하는 거지.
+LUCA: Lo penso anch'io, per questo non sono sicuro che andarci sia una buona idea.
+> 나도 그렇게 생각해. 그래서 가는 게 좋은 생각인지 확신이 없어.
+VITTORIA: Perché?
+> 왜?
+LUCA: Sono escluso dal fascicolo, e lui mi ha insegnato a leggere un verbale quando avevo ventiquattro anni.
+> 나는 서류철에서 배제됐고, 그분은 내가 스물네 살 때 조서 읽는 법을 가르쳐 줬어.
+LUCA: Se mi siedo a tavola con lui, la mia faccia parlerà prima della mia bocca.
+> 그와 한 식탁에 앉으면 내 입보다 얼굴이 먼저 말할 거야.
+VITTORIA: Non mi interessa che la tua faccia stia ferma. Mi interessa che sia leggibile da noi, e onesta con me.
+> 네 얼굴이 가만히 있는 건 상관없어. 우리가 읽을 수 있고 나에게 정직하면 돼.
+LUCA: E se rifiuto l'invito?
+> 초대를 거절하면요?
+VITTORIA: Ho chiesto a Graziani: si può, senza conseguenze. Ma allora sarà lui a decidere come e quando ci rivedremo.
+> 그라치아니에게 물었어. 거절해도 결과는 없어. 하지만 그러면 언제 어떻게 다시 만날지 그가 정해.
+VITTORIA: Io preferisco scegliere il tavolo.
+> 나는 식탁은 내가 고르는 쪽이 낫다고 생각해.
+DARIO: Posso dire una cosa da principiante? La carta è una firma.
+> 초보 같은 말 하나 해도 돼요? 종이는 서명이에요.
+DARIO: Ha scelto il foglio, la penna, la data e la trattoria. Tutto quello che succede sabato è già un testo scritto da lui.
+> 종이, 펜, 날짜, 식당을 그가 골랐어요. 토요일에 일어날 모든 일은 이미 그가 쓴 텍스트예요.
+LUCA: Una cosa mi dà fastidio: «porta un po' di pazienza, che me ne sono rimasti pochi».
+> 하나 거슬리는 게 있어. «인내심도 좀 가져오게, 나는 조금밖에 안 남았으니까».
+VITTORIA: Perché?
+> 뭐가?
+LUCA: Può essere teatro, può essere malattia, può essere una frase che dice sempre. Non lo so.
+> 연극일 수도, 병일 수도, 늘 하는 말일 수도 있어. 모르겠어.
+LUCA: Da quando ho letto «pazienza» ho già deciso tre volte cose diverse.
+> «인내심»을 읽은 뒤로 벌써 세 번이나 다르게 결정했어.
+VITTORIA: Fai bene a dirlo. Quando in tre minuti decidi tre cose diverse, non stai pensando, stai tifando.
+> 말해 줘서 잘했어. 삼 분 만에 서로 다른 세 가지를 정한다면 생각하는 게 아니라 응원하는 거야.
+VITTORIA: Scrivi sul foglio: prima ipotesi «malattia», seconda «teatro», terza «formula». E non scegliere finché non vedi la faccia di chi la dice.
+> 종이에 적어. 첫째 가설 «병», 둘째 «연극», 셋째 «상투어». 그리고 그 말을 하는 얼굴을 볼 때까지 고르지 마.
+MARIA: Io aggiungo il verbo: «porta». Non «vieni con pazienza». Si porta un regalo. Il vecchio giudice ti ha chiesto un regalo.
+> 나는 동사를 덧붙일게. «가져오게». «인내심을 갖고 오게»가 아니라. 선물을 가져오는 거지. 늙은 판사가 너에게 선물을 청한 거야.
+MARIA: E chi chiede un regalo vuole che tu senta di dovergli qualcosa.
+> 그리고 선물을 청하는 사람은 네가 빚졌다고 느끼길 바라.
+LUCA: Hai ragione, ma questa è una nota, non una conclusione.
+> 맞아, 하지만 이건 결론이 아니라 메모야.
+LUCA: Prendo una penna. La carta resta qui, io porto solo la mia faccia e un buon paio di scarpe.
+> 펜은 챙길게. 종이는 여기 두고, 나는 내 얼굴과 좋은 구두 한 켤레만 가져갈게.
+DARIO: E il cappotto. Sabato a Roma farà freddo, da vecchi giudici.
+> 그리고 외투요. 토요일 로마는 늙은 판사들처럼 쌀쌀할 거예요.
+DARIO: Io preparo la carta con il numero di protocollo, il verbale d'apertura con l'ora e una busta trasparente.
+> 저는 접수 번호 붙은 종이, 시각이 적힌 개봉 조서, 투명 봉투를 준비할게요.
+DARIO: Se un avvocato chiede «chi ha toccato questo foglio», la risposta sta in una riga.
+> 변호사가 «누가 이 종이를 만졌나»를 물으면 답이 한 줄에 있게요.
+VITTORIA: Va bene, tutti al loro posto. Ma non finisce qui: ora ti spiego le mie condizioni.
+> 좋아, 모두 제자리로. 하지만 끝이 아니야. 이제 내 조건을 설명할게.
+VITTORIA: Una per una, perché a una promessa che non si capisce si risponde con un «sì» che non vale.
+> 하나씩. 이해되지 않는 약속에는 가치 없는 «네»만 돌아오니까.
 # SCENE 2 — LE QUATTRO CONDIZIONI
-VITTORIA: Prima condizione: riferisci. Quello che vedi, quello che senti, anche quello che ti sembra irrilevante, e anche quello che ti fa vergognare. Il giudice è stato per anni il tuo maestro, e proprio per questo, se un giorno ti sentirai gentile con lui senza saperlo, io voglio saperlo prima di te.
-> 첫째 조건, 보고해. 보고 듣는 모든 걸, 사소해 보이는 것도, 부끄러운 것도. 판사님은 오랫동안 네 스승이었고 그래서 어느 날 모르는 새 그에게 다정해진다면 나는 너보다 먼저 알고 싶어.
-LUCA: Non mi offendo, perché è la regola giusta. Se non te lo dico io, me lo dirà la mia memoria dopo, ed è un cattivo testimone: aggiusta le cose a mio favore senza chiedermelo.
-> 기분 나쁘지 않아. 옳은 규칙이니까. 내가 말하지 않으면 나중에 기억이 말해 줄 텐데, 기억은 나쁜 증인이야. 묻지도 않고 내게 유리하게 고치거든.
-VITTORIA: Seconda: la dottoressa Fabbri, la collega romana di Anselmi, ha firmato l'autorizzazione alla registrazione di partecipante. In parole semplici, tu puoi registrare la conversazione perché ci sei dentro, ma il decreto è chiaro: un solo luogo, un solo pranzo, e la registrazione resta in custodia della procura.
-> 둘째, 안셀미의 로마 쪽 동료 파브리 검사가 참여자 녹음 허가에 서명했어. 쉽게 말해 너는 그 대화 안에 있으니 녹음할 수 있어. 하지만 결정문은 분명해. 한 장소, 한 번의 점심, 그리고 녹음은 검찰이 보관해.
-DARIO: Per essere preciso: il registratore sta nella tasca interna, il microfono ha il filo che passa dal taschino, e io sto fuori dal locale, in un furgone che sembra di un idraulico, con una linea aperta in cui io sento e voi no. Non posso parlarti, Luca, e se vuoi che io capisca qualcosa, devi dirmelo con le parole che userebbe un uomo normale.
-> 정확히 말씀드리면 녹음기는 안주머니, 마이크 선은 가슴 주머니로 지나가요. 저는 가게 밖 배관공 차 같은 밴에서 열린 선으로 듣기만 하고 여러분은 저를 못 들어요. 루카에게 말을 걸 수 없고, 뭔가를 알려 주고 싶으면 평범한 사람이 쓸 말로 해야 해요.
-LUCA: Quindi niente auricolare, niente voce nell'orecchio che mi dice «attento, adesso mente». E meglio così: se un uomo mi sussurrasse nell'orecchio che l'altro mente, mi comporterei come uno che sa già la risposta, e smetterei di ascoltare.
-> 그러니까 이어폰도, 귓속에서 «조심해요, 지금 거짓말해요»라고 말해 주는 목소리도 없네. 그게 나아. 누가 귓속에 상대가 거짓말한다고 속삭이면 나는 이미 답을 아는 사람처럼 굴 거고, 듣는 걸 멈출 테니까.
-VITTORIA: Terza condizione, la più noiosa e la più importante: non parli del caso di Milano. Né il nome di un'azienda, né quello di una persona, né la parola «agenzia» di moda: nulla. Tu sei escluso dal fascicolo Marinelli, e lui è un uomo che, se può, trasforma una cena in un interrogatorio al contrario.
-> 셋째 조건, 가장 지루하고 가장 중요해. 밀라노 사건은 말하지 마. 회사 이름도 사람 이름도 «모델 에이전시»라는 말도 안 돼, 아무것도. 너는 마리넬리 서류철에서 배제됐고, 그는 할 수만 있으면 식사를 거꾸로 된 신문으로 바꾸는 사람이야.
-LUCA: Allora, se mi chiede del lavoro, che cosa dico? Perché è la prima domanda che farà, e se rispondo «non posso parlarne», avrò già detto qualcosa con la faccia di chi non può.
-> 그럼 일에 대해 물으면 뭐라고 하죠? 첫 질문일 텐데, «말할 수 없어요»라고 하면 말할 수 없는 사람의 얼굴로 이미 뭔가 말한 셈이에요.
-VITTORIA: Hai una frase sola, approvata da Fabbri, vaga a morte: «Lavoro per un'agenzia, carte e conti, niente che ti farebbe ridere». «Agenzia» è anche il nome del posto dove lavori da vent'anni, quindi non è una bugia, e non è nemmeno un'informazione. Non una parola in più, né una in meno.
-> 한 문장만 있어. 파브리가 승인한, 아주 모호한 문장이야. «대행사 일을 해요, 서류와 회계, 웃을 만한 건 없어요.» «agenzia»는 네가 이십 년 일한 곳의 이름이기도 해서 거짓말이 아니고 정보도 아니야. 한 단어도 더하지 말고 빼지도 마.
-DARIO: Io la chiamo «l'esca col filo corto»: se lui abbocca, vediamo dove tira, e se non abbocca, abbiamo perso soltanto una parola. Ma dev'essere questa e non un'altra, perché se poi lui ripete qualcosa che non gli abbiamo dato, sapremo da dove arriva, e per sapere da dove arriva dobbiamo sapere che cosa abbiamo dato.
-> 저는 «짧은 줄의 미끼»라고 불러요. 물면 어디로 당기는지 보고, 안 물면 단어 하나만 잃어요. 하지만 이 문장이어야 해요. 나중에 그가 우리가 주지 않은 걸 되풀이하면 어디서 왔는지 알 수 있고, 그러려면 우리가 뭘 줬는지 알아야 하니까요.
+VITTORIA: Prima condizione: riferisci. Tutto quello che vedi e senti, anche ciò che ti sembra irrilevante. Anche ciò che ti fa vergognare.
+> 첫째 조건, 보고해. 보고 듣는 모든 걸, 사소해 보이는 것도. 부끄러운 것도.
+VITTORIA: Il giudice è stato per anni il tuo maestro. Se un giorno diventi gentile con lui senza accorgertene, voglio saperlo prima di te.
+> 판사님은 오랫동안 네 스승이었어. 어느 날 모르는 새 그에게 다정해진다면 나는 너보다 먼저 알고 싶어.
+LUCA: Non mi offendo, è la regola giusta. Se non te lo dico io, me lo dirà la memoria dopo.
+> 기분 나쁘지 않아, 옳은 규칙이야. 내가 말하지 않으면 나중에 기억이 말해 줄 텐데.
+LUCA: E la memoria è un cattivo testimone: aggiusta le cose a mio favore senza chiedermelo.
+> 기억은 나쁜 증인이야. 묻지도 않고 내게 유리하게 고치거든.
+VITTORIA: Seconda condizione: la dottoressa Fabbri, collega romana di Anselmi, ha firmato l'autorizzazione alla registrazione di partecipante.
+> 둘째 조건. 안셀미의 로마 쪽 동료 파브리 검사가 참여자 녹음 허가에 서명했어.
+VITTORIA: Esatto. Ma il decreto è chiaro: un solo luogo, un solo pranzo. E la registrazione resta in custodia della procura.
+> 맞아. 하지만 결정문은 분명해. 한 장소, 한 번의 점심. 그리고 녹음은 검찰이 보관해.
+DARIO: Per essere preciso: il registratore sta nella tasca interna, il filo del microfono passa dal taschino.
+> 정확히 말하면 녹음기는 안주머니에 있고, 마이크 선은 가슴 주머니로 지나가요.
+DARIO: Io sto fuori dal locale, in un furgone che sembra di un idraulico, con una linea aperta.
+> 저는 가게 밖, 배관공 차처럼 보이는 밴에서 열린 선으로 들어요.
+DARIO: Esatto. Se vuoi che io capisca qualcosa, devi dirlo con le parole di un uomo normale.
+> 맞아요. 제가 뭔가 알아듣게 하려면 평범한 사람이 쓸 말로 해야 해요.
+LUCA: Quindi niente auricolare, niente voce che mi dice «attento, adesso mente».
+> 그러니까 이어폰도, «조심해요, 지금 거짓말해요»라고 하는 목소리도 없네.
+LUCA: Meglio così. Se qualcuno mi sussurrasse che l'altro mente, smetterei di ascoltare.
+> 그게 나아. 누가 상대가 거짓말한다고 속삭이면 나는 듣는 걸 멈출 테니까.
+VITTORIA: Terza condizione, la più noiosa e la più importante: non parli del caso di Milano.
+> 셋째 조건, 가장 지루하고 가장 중요해. 밀라노 사건은 말하지 마.
+VITTORIA: Né il nome di un'azienda, né quello di una persona, né la parola «agenzia» di moda.
+> 회사 이름도, 사람 이름도, «모델 에이전시»라는 말도 안 돼.
+LUCA: Ho capito. Ma lui è bravo con le domande.
+> 알겠어요. 하지만 그분은 질문을 잘해요.
+VITTORIA: Lo so. Se può, trasforma una cena in un interrogatorio al contrario.
+> 알아. 할 수만 있으면 식사를 거꾸로 된 신문으로 바꾸는 사람이야.
+LUCA: Allora, se mi chiede del lavoro, che cosa dico?
+> 그럼 일에 대해 물으면 뭐라고 하죠?
+LUCA: Sarà la prima domanda. Se dico «non posso parlarne», ho già detto qualcosa con la faccia.
+> 첫 질문일 텐데, «말할 수 없어요»라고 하면 얼굴로 이미 뭔가 말한 셈이에요.
+VITTORIA: Hai una frase sola, approvata da Fabbri, vaga a morte. «Lavoro per un'agenzia, carte e conti, niente che ti farebbe ridere».
+> 파브리가 승인한 한 문장이 있어. 아주 모호해. «대행사 일을 해요, 서류와 회계, 웃을 만한 건 없어요.»
+LUCA: «Agenzia» è anche il nome del posto dove lavoro da vent'anni.
+> «agenzia»는 내가 이십 년 일한 곳의 이름이기도 하죠.
+VITTORIA: Appunto: non è una bugia, e non è nemmeno un'informazione. Non una parola in più, né una in meno.
+> 바로 그거야. 거짓말도 아니고 정보도 아니야. 한 단어도 더하지도 빼지도 마.
+DARIO: Io la chiamo «l'esca col filo corto». Se lui abbocca, vediamo dove tira.
+> 저는 «짧은 줄의 미끼»라고 불러요. 그가 물면 어디로 당기는지 보죠.
+LUCA: E se non abbocca?
+> 안 물면?
+DARIO: Abbiamo perso soltanto una parola. Ma dev'essere questa e non un'altra.
+> 단어 하나만 잃는 거예요. 하지만 반드시 이 문장이어야 해요.
+DARIO: Se poi lui ripete qualcosa che non gli abbiamo dato, sapremo che viene da fuori.
+> 나중에 그가 우리가 주지 않은 걸 되풀이하면 밖에서 왔다는 걸 알 수 있으니까요.
 LUCA: Capisco: è un'etichetta messa su una parola, per riconoscerla se torna indietro. E la quarta condizione?
 > 알겠어요. 단어에 붙인 꼬리표예요, 돌아오면 알아보려고. 넷째 조건은요?
-VITTORIA: La quarta è la parola di fine: «Sipario». La dici in qualsiasi frase, e il pranzo si chiude nei trenta secondi dopo, con un pretesto buono, e senza discussione. Se senti rabbia, se senti troppa tenerezza, se non sai più chi parla dentro di te: «Sipario», e noi saremo fuori in due minuti.
-> 넷째는 종료 단어 «Sipario»야. 어떤 문장 안에서든 말하면 삼십 초 안에 좋은 핑계로 토론 없이 점심을 끝내. 화가 나도, 너무 다정해져도, 네 안에서 누가 말하는지 모르게 돼도 «Sipario». 우리는 이 분 안에 밖에 나가 있을 거야.
-LUCA: Mio padre direbbe che è l'unica battuta del suggeritore che nessuno vuole sentire. La userò se serve, e se non serve, vorrà dire che sono stato abbastanza bravo, oppure che lui è stato più bravo di me.
-> 아버지라면 아무도 듣고 싶지 않은 프롬프터의 유일한 대사라고 하겠죠. 필요하면 쓸게요. 필요하지 않다면 내가 충분히 잘했거나, 그가 나보다 더 잘했다는 뜻이겠죠.
-VITTORIA: L'ultima cosa, e te la dico da amica prima che da capo: se ti viene voglia di difenderlo, sappi che è normale. Ti ha insegnato il mestiere, e la gratitudine è come un vecchio cappotto: ti scalda quando non dovresti averlo addosso.
-> 마지막은 상관이기 전에 친구로서 하는 말이야. 그를 변호하고 싶어지면 그건 자연스러운 거야. 그가 너에게 일을 가르쳤고 감사는 낡은 외투 같아서 입고 있으면 안 되는 때에도 따뜻하게 하거든.
-
+VITTORIA: La parola di fine: «Sipario». La dici in qualsiasi frase, e il pranzo si chiude entro trenta secondi, con un buon pretesto.
+> 종료 단어야. «Sipario». 어떤 문장 안에서든 말하면 삼십 초 안에 좋은 핑계로 점심을 끝내.
+VITTORIA: Senza discussione. Se senti rabbia, o troppa tenerezza, o non sai più chi parla dentro di te.
+> 토론 없이. 화가 나도, 너무 다정해져도, 네 안에서 누가 말하는지 모르게 돼도.
+VITTORIA: Dici «Sipario», e noi siamo fuori in due minuti.
+> «Sipario»라고 하면 우리는 이 분 안에 밖에 나가 있을 거야.
+LUCA: Mio padre direbbe che è l'unica battuta del suggeritore che nessuno vuole sentire.
+> 아버지라면 아무도 듣고 싶지 않은 프롬프터의 유일한 대사라고 하겠죠.
+LUCA: Se non serve, vorrà dire che sono stato abbastanza bravo, oppure che lui è stato più bravo di me.
+> 필요하지 않다면 내가 충분히 잘했거나, 그가 나보다 더 잘했다는 뜻이겠죠.
+VITTORIA: L'ultima cosa te la dico da amica prima che da capo.
+> 마지막 건 상관이기 전에 친구로서 하는 말이야.
+VITTORIA: Se ti viene voglia di difenderlo, è normale. Ti ha insegnato il mestiere.
+> 그를 변호하고 싶어지면 그건 자연스러운 거야. 그가 너에게 일을 가르쳤으니까.
+LUCA: E la gratitudine?
+> 감사는요?
+VITTORIA: È come un vecchio cappotto: ti scalda anche quando non dovresti averlo addosso.
+> 낡은 외투 같아서, 입고 있으면 안 되는 때에도 따뜻하게 해 줘.
 # SCENE 3 — LA LINEA DI BASE
-DARIO: Venerdì sera, sala analisi, due caffè e una lavagna. Prima regola della lettura delle parole: non esiste il rilevatore di bugie. Non esiste «chi guarda a sinistra mente», non esiste «chi si tocca il naso mente»: sono leggende da film. Le parole non dicono «è falso», dicono soltanto «qui è cambiato qualcosa».
-> 금요일 저녁, 분석실, 커피 두 잔과 칠판 하나예요. 말 읽기의 첫째 규칙, 거짓말 탐지기는 없어요. «왼쪽을 보면 거짓말한다», «코를 만지면 거짓말한다»는 없고, 영화 속 전설이에요. 말은 «거짓이다»라고 말하지 않고 «여기서 뭔가 바뀌었다»고만 말해요.
-LUCA: E per sapere che cosa è cambiato, devo sapere com'era prima. Se un uomo parla sempre per allusioni, non posso trattare un'allusione come un indizio: devo misurare lui contro lui stesso, non lui contro un uomo immaginario che è onesto.
-> 그리고 뭐가 바뀌었는지 알려면 이전이 어땠는지 알아야 해. 늘 빗대어 말하는 사람이라면 빗댐을 단서로 칠 수 없어. 정직하다고 상상한 사람과가 아니라 그 사람 자신과 비교해야 해.
-DARIO: Esatto, si chiama linea di base, in inglese baseline. Nei primi dieci minuti, quando si parla di cose facili, famiglia, cibo, il tempo, tu ascolti come parla quando è tranquillo: la lunghezza delle frasi, il tempo dei verbi, se usa «io» o «noi», quante volte dice «forse» o «diciamo», quanti dettagli dà. Tutto il resto lo leggi come scarto da quella linea.
-> 정확해요. 기준선, 영어로 baseline이라고 해요. 처음 십 분, 가족, 음식, 날씨 같은 쉬운 이야기를 할 때 그가 편안할 때 어떻게 말하는지 들어요. 문장 길이, 동사 시제, «나»를 쓰는지 «우리»를 쓰는지, «아마»나 «말하자면»을 몇 번 말하는지, 세부를 얼마나 주는지. 나머지는 그 선에서 벗어난 정도로 읽어요.
-LUCA: C'è una trappola italiana: noi lasciamo cadere il soggetto in ogni frase, «ho visto», «sono andato». Quindi una frase senza «io» non vuol dire nulla, mentre un «io» in più, detto con forza, o un «si» al posto dell'«io», forse sì.
-> 이탈리아어 특유의 함정이 있어. 우리는 모든 문장에서 주어를 빼. «봤다», «갔다». 그러니 «io»가 없는 문장은 아무 의미가 없고, 오히려 힘주어 덧붙인 «io», 또는 «io» 자리에 들어온 «si»(비인칭)가 어쩌면 의미가 있겠지.
-DARIO: Bravissimo, hai già capito il capitolo che di solito tolgo dalle slide: la lingua conta. Se un italiano dice «io non c'ero» con l'«io» ben piantato, o passa da «ho firmato» a «si firmava», è lo scarto, non la frase, a interessarmi. In inglese manca il soggetto solo se vuoi nasconderlo, in italiano manca sempre.
-> 아주 잘했어요. 제가 보통 슬라이드에서 빼는 대목을 벌써 이해했네요. 언어가 중요해요. 이탈리아인이 «io non c'ero»를 «io»를 꽉 박아서 말하거나 «ho firmato»에서 «si firmava»로 넘어가면 문장이 아니라 그 차이가 저는 흥미로워요. 영어는 주어를 숨기고 싶을 때만 빠지지만 이탈리아어는 늘 빠져요.
-LUCA: Mi scrivi la lista dei segnali? Non per applicarla come una griglia, ma perché la voglio avere in testa quando il carciofo mi distrae.
-> 신호 목록 써 줄래? 격자처럼 적용하려는 게 아니라 아티초크가 내 주의를 끌 때 머릿속에 두려고.
-DARIO: Scrivo, e li dico a voce alta: cambio di tempo, dal passato semplice al presente o al condizionale; cambio di pronome, da «io» a «noi» o a «si»; qualificatori, «diciamo», «più o meno», «per quel che ricordo»; troppi dettagli su una cosa banale, o nessun dettaglio su una cosa importante; una smentita che nessuno ha chiesto; un periodo di tempo che manca; una risposta a una domanda che non è stata fatta; e la ripetizione, parola per parola, di quello che hai detto tu.
-> 써요, 그리고 소리 내어 말할게요. 시제 변화, 즉 과거에서 현재나 조건법으로. 대명사 변화, «io»에서 «noi»나 «si»로. 완화어 «말하자면», «대략», «기억하기로는». 사소한 일의 과잉 세부 또는 중요한 일의 무세부. 아무도 요구하지 않은 부인. 빠진 시간대. 묻지 않은 질문에 대한 답. 그리고 당신이 한 말을 낱말 그대로 되풀이하는 것.
-LUCA: Sono otto cose, e ciascuna può avere una ragione innocente: la memoria, la timidezza, il fatto che uno ha una storia triste che non vuole raccontare. Se arrivo a casa con otto segni e li metto tutti nella colonna «bugia», ho fatto una lista della spesa del mio pregiudizio.
-> 여덟 가지고, 각각 무고한 이유가 있을 수 있어. 기억, 수줍음, 하고 싶지 않은 슬픈 이야기. 여덟 개 신호를 가지고 집에 와서 전부 «거짓말» 칸에 넣는다면 내 편견의 장보기 목록을 만든 거야.
-DARIO: E qui entra il secondo nemico, il bias di conferma: se mi aspetto che il giudice nasconda qualcosa, ogni pausa sarà una prova e ogni frase fluida sarà «prova di prove». Il rimedio è semplice e noioso: per ogni segnale scrivo due spiegazioni, una che lo accusa e una che lo scusa, e se la seconda non mi viene in mente, vuol dire che sto tifando.
-> 여기서 두 번째 적, 확증 편향이 들어와요. 판사가 뭔가 숨긴다고 기대하면 모든 멈춤이 증거가 되고 모든 매끄러운 문장은 «증거의 증거»가 돼요. 처방은 간단하고 지루해요. 신호마다 설명을 두 개 적어요. 그를 탓하는 설명과 그를 변호하는 설명. 후자가 떠오르지 않으면 제가 응원하고 있다는 뜻이에요.
-LUCA: Una regola che mi piace: scrivere le parole esatte, non il mio riassunto. Se scrivo «ha detto di non sapere», sto già interpretando; se scrivo «Non che io lo sapessi», sto conservando il materiale.
-> 마음에 드는 규칙이야. 내 요약이 아니라 정확한 말을 적는 것. «모른다고 했다»라고 적으면 이미 해석하는 거고 «Non che io lo sapessi»라고 적으면 자료를 보존하는 거야.
-DARIO: Citazione tra virgolette, ora del nastro accanto, e a destra una colonna bianca che si chiama «Che cosa non so». Perché le parole sono come i funghi: sembrano uguali e solo chi li conosce capisce quali fanno male, e anche chi li conosce, di tanto in tanto, finisce al pronto soccorso.
-> 따옴표 안에 인용, 옆에 테이프 시각, 오른쪽에 «내가 모르는 것»이라는 빈 칸. 말은 버섯 같아서요. 똑같아 보이고 아는 사람만 어느 게 해로운지 알아요. 아는 사람도 가끔은 응급실에 가고요.
-LUCA: Quindi sabato non cerco la bugia: cerco lo scarto, lo scrivo vicino alla frase esatta, e dopo, con te, gli do due spiegazioni. Tutto il resto è teatro.
-> 그러니 토요일에 나는 거짓말을 찾지 않아. 어긋남을 찾고, 정확한 문장 곁에 적고, 나중에 너와 함께 두 가지 설명을 달아. 나머지는 연극이야.
-DARIO: E mangia con calma, perché il pranzo con il giudice è l'unica cosa del fascicolo che non puoi rifare. Un'ultima cosa: se arriva un supplì, mangialo prima che si raffreddi. La linea di base di un supplì è «caldo», e dopo, dentro il furgone, io lo sentirò dal tuo silenzio.
-> 그리고 천천히 드세요. 판사님과의 점심은 이 서류철에서 다시 할 수 없는 유일한 일이니까요. 마지막으로 수플리가 나오면 식기 전에 드세요. 수플리의 기준선은 «뜨겁다»이고 나중에 밴 안에서 당신의 침묵으로 알 수 있을 거예요.
-
+DARIO: Venerdì sera, sala analisi, due caffè e una lavagna. Prima regola: non esiste il rilevatore di bugie.
+> 금요일 저녁, 분석실, 커피 두 잔과 칠판 하나. 첫째 규칙, 거짓말 탐지기는 없어요.
+LUCA: Nemmeno «chi guarda a sinistra mente»?
+> «왼쪽을 보면 거짓말한다»도요?
+DARIO: Nemmeno. E nemmeno «chi si tocca il naso mente»: sono leggende da film.
+> 그것도 아니에요. «코를 만지면 거짓말한다»도요. 영화 속 전설이에요.
+DARIO: Le parole non dicono «è falso». Dicono soltanto «qui è cambiato qualcosa».
+> 말은 «거짓이다»라고 하지 않아요. «여기서 뭔가 바뀌었다»고만 말해요.
+LUCA: E per sapere che cosa è cambiato, devo sapere com'era prima.
+> 그리고 뭐가 바뀌었는지 알려면 이전이 어땠는지 알아야 해.
+LUCA: Se un uomo parla sempre per allusioni, un'allusione non è un indizio.
+> 늘 빗대어 말하는 사람이라면 빗댐은 단서가 아니야.
+DARIO: Esatto. Misuri lui contro lui stesso, non contro un uomo immaginario che è onesto. Si chiama linea di base, in inglese baseline.
+> 맞아요. 정직하다고 상상한 사람이 아니라 그 사람 자신과 비교해요. 기준선이라고 해요, 영어로 baseline.
+LUCA: Come si costruisce?
+> 어떻게 만들어?
+DARIO: Nei primi dieci minuti si parla di cose facili: famiglia, cibo, il tempo. Tu ascolti come parla quando è tranquillo.
+> 처음 십 분은 쉬운 이야기를 해요. 가족, 음식, 날씨. 그가 편안할 때 어떻게 말하는지 들어요.
+DARIO: La lunghezza delle frasi, il tempo dei verbi, se usa «io» o «noi».
+> 문장 길이, 동사 시제, «나»를 쓰는지 «우리»를 쓰는지.
+DARIO: Quante volte dice «forse» o «diciamo», e quanti dettagli dà. Tutto il resto lo leggi come scarto da quella linea.
+> «아마»나 «말하자면»을 몇 번 말하는지, 세부를 얼마나 주는지. 나머지는 그 선에서 벗어난 정도로 읽어요.
+LUCA: C'è una trappola italiana: noi lasciamo cadere il soggetto, «ho visto», «sono andato». Quindi una frase senza «io» non vuol dire nulla.
+> 이탈리아어 특유의 함정이 있어. 우리는 주어를 빼. «봤다», «갔다». 그러니 «io»가 없는 문장은 아무 의미가 없어.
+LUCA: Un «io» in più, detto con forza, o un «si» al posto dell'«io», forse sì.
+> 힘주어 덧붙인 «io», 또는 «io» 자리에 들어온 «si»는 어쩌면 의미가 있겠지.
+DARIO: Bravissimo, hai già capito il capitolo che di solito tolgo dalle slide: la lingua conta.
+> 아주 잘했어요. 제가 보통 슬라이드에서 빼는 대목을 벌써 이해했네요. 언어가 중요해요.
+DARIO: Se uno dice «io non c'ero» con l'«io» ben piantato, o passa da «ho firmato» a «si firmava», mi interessa lo scarto.
+> «io non c'ero»를 «io»를 꽉 박아서 말하거나 «ho firmato»에서 «si firmava»로 넘어가면 그 차이가 흥미로워요.
+LUCA: Mi scrivi la lista dei segnali?
+> 신호 목록 써 줄래?
+DARIO: Scrivo e dico a voce alta. Uno: cambio di tempo, dal passato al presente o al condizionale.
+> 쓰면서 소리 내어 말할게요. 하나, 시제 변화. 과거에서 현재나 조건법으로.
+DARIO: Due: cambio di pronome, da «io» a «noi» o a «si». Tre: qualificatori, come «diciamo», «più o meno», «per quel che ricordo».
+> 둘, 대명사 변화. «io»에서 «noi»나 «si»로. 셋, 완화어. «말하자면», «대략», «기억하기로는» 같은 것.
+DARIO: Quattro: troppi dettagli su una cosa banale, o nessun dettaglio su una cosa importante. Cinque: una smentita che nessuno ha chiesto.
+> 넷, 사소한 일의 과잉 세부, 또는 중요한 일의 무세부. 다섯, 아무도 요구하지 않은 부인.
+DARIO: Sei: un periodo di tempo che manca. Sette: una risposta a una domanda che non è stata fatta.
+> 여섯, 빠진 시간대. 일곱, 묻지 않은 질문에 대한 답.
+DARIO: Otto: la ripetizione, parola per parola, di quello che hai detto tu.
+> 여덟, 당신이 한 말을 낱말 그대로 되풀이하는 것.
+LUCA: Sono otto cose, e ciascuna può avere una ragione innocente. La memoria, la timidezza, una storia triste che uno non vuole raccontare.
+> 여덟 가지고, 각각 무고한 이유가 있을 수 있어. 기억, 수줍음, 하고 싶지 않은 슬픈 이야기.
+LUCA: Se metto tutti gli otto segni nella colonna «bugia», ho fatto la lista della spesa del mio pregiudizio.
+> 여덟 신호를 전부 «거짓말» 칸에 넣으면 내 편견의 장보기 목록을 만든 거야.
+DARIO: E qui entra il secondo nemico: il bias di conferma.
+> 여기서 두 번째 적이 들어와요. 확증 편향.
+DARIO: Se mi aspetto che il giudice nasconda qualcosa, ogni pausa diventa una prova. E ogni frase fluida diventa «prova di prove».
+> 판사가 뭔가 숨긴다고 기대하면 모든 멈춤이 증거가 돼요. 그리고 모든 매끄러운 문장은 «증거의 증거»가 되고요.
+DARIO: Semplice e noioso: per ogni segnale scrivo due spiegazioni. Una che lo accusa e una che lo scusa.
+> 간단하고 지루해요. 신호마다 설명을 두 개 적어요. 그를 탓하는 것과 변호하는 것.
+DARIO: Se la seconda non mi viene in mente, vuol dire che sto tifando.
+> 후자가 떠오르지 않으면 제가 응원하고 있다는 뜻이에요.
+LUCA: Una regola che mi piace: scrivere le parole esatte, non il mio riassunto.
+> 마음에 드는 규칙이야. 내 요약이 아니라 정확한 말을 적는 것.
+LUCA: Se scrivo «ha detto di non sapere», sto già interpretando. Se scrivo «Non che io lo sapessi», sto conservando il materiale.
+> «모른다고 했다»라고 적으면 이미 해석하는 거야. «Non che io lo sapessi»라고 적으면 자료를 보존하는 거고.
+DARIO: Citazione tra virgolette, ora del nastro accanto, e a destra una colonna bianca: «Che cosa non so».
+> 따옴표 안에 인용, 옆에 테이프 시각, 오른쪽에 빈 칸 «내가 모르는 것».
+DARIO: Le parole sono come i funghi: sembrano uguali, e solo chi li conosce sa quali fanno male.
+> 말은 버섯 같아요. 똑같아 보이고, 아는 사람만 어느 게 해로운지 알아요.
+LUCA: Quindi sabato non cerco la bugia. Cerco lo scarto.
+> 그러니 토요일에 나는 거짓말을 찾지 않아. 어긋남을 찾아.
+LUCA: Lo scrivo vicino alla frase esatta, e dopo, con te, gli do due spiegazioni. Il resto è teatro.
+> 정확한 문장 곁에 적고, 나중에 너와 두 가지 설명을 달아. 나머지는 연극이야.
+DARIO: E mangia con calma. Il pranzo con il giudice è l'unica cosa del fascicolo che non puoi rifare.
+> 그리고 천천히 드세요. 판사님과의 점심은 이 서류철에서 다시 할 수 없는 유일한 일이니까요.
+DARIO: Se arriva un supplì, mangialo prima che si raffreddi.
+> 수플리가 나오면 식기 전에 드세요.
+LUCA: Perché?
+> 왜?
+DARIO: La linea di base di un supplì è «caldo». Dopo, nel furgone, lo sentirò dal tuo silenzio.
+> 수플리의 기준선은 «뜨겁다»예요. 나중에 밴 안에서 당신의 침묵으로 알 수 있을 거예요.
 # SCENE 4 — DA NANDA [일상]
-NANDA: Buongiorno, signor Benedetti, il giudice è già al suo tavolo, quello in fondo vicino al muro con la sedia che non balla. Mi ha detto: «Quando arriva il giovane, portagli un bicchiere d'acqua e non fargli domande». Io le domande le faccio sempre, ma per oggi mi trattengo.
-> 안녕하세요, 베네데티 씨. 판사님은 벽 쪽 안쪽 자리, 흔들리지 않는 의자가 있는 테이블에 벌써 계세요. «젊은이가 오면 물 한 잔 갖다주고 질문은 하지 마»라고 하셨어요. 저는 늘 질문하지만 오늘은 참을게요.
-LUCA: Grazie, signora Nanda, la ringrazio per la discrezione, che a Roma è un lusso. Mi porti pure l'acqua, e mi dica già adesso se i carciofi di oggi sono quelli che io sogno.
-> 고마워요, 난다 씨. 로마에서는 사치인 그 신중함에 감사드려요. 물을 가져다주세요. 그리고 오늘 아티초크가 제가 꿈꾸는 그것인지 지금 말해 주세요.
-NANDA: Sono romaneschi, con il gambo lungo, e li friggo due volte come faceva mia nonna: prima piano, per farli aprire, poi forte, per farli diventare fiori. Il giudice ne mangia sempre tre, e dice che il quarto è «una questione di coscienza».
-> 로마산이고 줄기가 길어요. 할머니처럼 두 번 튀겨요. 먼저 약하게 해서 열리게 하고, 그다음 세게 해서 꽃이 되게 해요. 판사님은 늘 세 개를 드시고 네 번째는 «양심의 문제»라고 하세요.
-MARINELLI: Luca, ragazzo mio, vieni qui, lasciati guardare. Sei dimagrito, e hai la faccia di chi mangia in piedi. Siediti dove ti dico io, con la schiena al muro, perché il tavolo di un vecchio è l'unico posto in cui un uomo giovane può permettersi di dare la schiena al passato.
-> 루카, 이 사람아, 이리 와서 얼굴 좀 보세. 야위었고 서서 먹는 사람의 얼굴이야. 내가 말하는 자리에 앉게. 등은 벽에 대고. 늙은이의 식탁은 젊은 사람이 과거에 등을 돌려도 되는 유일한 곳이니까.
-LUCA: Buongiorno, giudice, è un piacere vederla in forma. Mi tolgo il cappotto, mi siedo dove mi dice, e resto con i miei dubbi sul gomito, che a questo tavolo ha un posto più morbido del mio.
-> 안녕하세요, 판사님. 건강하신 모습을 뵈니 기쁩니다. 외투를 벗고 말씀하신 자리에 앉겠습니다. 의심은 팔꿈치에 걸쳐 두겠습니다. 이 식탁에서는 제 자리보다 더 푹신한 자리가 있으니까요.
-MARINELLI: Ah, il gomito, il gomito: mio padre diceva che il gomito è l'unico organo che non sa mentire a tavola. Nanda, portaci il solito, ma con un po' di coraggio: carciofi alla giudia, quattro, anzi cinque, e due supplì al telefono, e poi i tonnarelli cacio e pepe, mezza porzione per me, che il medico mi guarda male.
-> 아, 팔꿈치, 팔꿈치. 우리 아버지는 팔꿈치가 식탁에서 거짓말을 못 하는 유일한 기관이라고 하셨어. 난다, 늘 먹던 걸 가져오되 용기를 조금 내서. 유대식 아티초크 네 개, 아니 다섯 개, 수플리 «알 텔레포노» 둘, 그다음 토나렐리 카초 에 페페는 나는 반 접시. 의사가 날 흘겨보니까.
-NANDA: E per il giovane? Il giudice ordina per tutti, ma io chiedo sempre a chi mangia se ha un parere.
-> 젊은 분은요? 판사님은 모두 대신 주문하시지만 저는 먹는 사람에게 의견이 있는지 늘 물어요.
-LUCA: Mi consigli qualcosa, signora Nanda: vorrei i carciofi, i supplì, e dei tonnarelli interi, perché a Milano mi hanno insegnato che il riso è una cosa seria, ma la pasta lo è di più. Per il vino, un bicchiere di bianco dei Castelli, uno solo, che oggi ho bisogno della testa.
-> 추천 좀 해 주세요, 난다 씨. 아티초크, 수플리, 그리고 토나렐리는 한 접시를 원해요. 밀라노에서 쌀은 진지한 거라고 배웠지만 파스타는 더 진지하니까요. 와인은 카스텔리 화이트 한 잔만, 오늘은 머리가 필요해서요.
-MARINELLI: «Oggi ho bisogno della testa»: lo scrivo sul tovagliolo e lo incornicio. Perfetto, Nanda, un bicchiere per lui e un'acqua per me, che a settant'anni l'unico vino che mi concedo è quello delle prediche degli altri.
-> «오늘은 머리가 필요해서요», 냅킨에 적어서 액자에 넣겠네. 완벽하네, 난다. 그에게는 한 잔, 나에게는 물을. 일흔에는 남의 설교에 취하는 와인만 허락하니까.
-NANDA: Arrivano subito, e il supplì lo mangiate caldo, non lo tenete in mano come una candela. Giudice, il suo tavolo è sempre il più educato del locale, e questo non so se è merito suo o dei carciofi.
-> 곧 나와요. 수플리는 뜨거울 때 드시고 촛불처럼 손에 들고 있지 마세요. 판사님, 판사님 테이블은 가게에서 늘 가장 예의 바른데 판사님 덕인지 아티초크 덕인지 모르겠어요.
-LUCA: Primo supplì: il cuore è filante, il riso è saporito, e la salsa di pomodoro ha quel punto di sale che mi fa venire voglia di chiamare mia madre per dirle che ha ragione su tutto.
-> 첫 수플리, 속은 쭉 늘어나고 밥은 맛있고 토마토소스에는 어머니께 전화해서 모든 게 어머니 말씀이 맞다고 말하고 싶어지는 소금기가 있어요.
-MARINELLI: Un'osservazione da uomo che ha mangiato bene. Il supplì «al telefono», come lo chiamiamo a Roma, perché il filo di mozzarella ti collega con la persona che sta dall'altra parte: un uomo che ha il filo in bocca non mente, o mente con grande eleganza.
-> 잘 먹어 본 사람의 관찰이군. 로마에서 부르듯 «알 텔레포노» 수플리는 모차렐라 실이 맞은편 사람과 이어 주니까. 입에 실을 물고 있는 사람은 거짓말을 안 하거나, 아주 우아하게 하지.
-LUCA: Giudice, lei ha sempre una frase pronta per ogni piatto. Quanti anni di pratica servono per diventare così?
-> 판사님은 접시마다 문장이 준비되어 있으시군요. 이렇게 되려면 연습이 몇 년이나 필요한가요?
-MARINELLI: Cinquant'anni di aule d'udienza, e due mogli dei miei colleghi che mi hanno insegnato che la cena è come il processo: si comincia dalle premesse, poi si arriva al merito, e soltanto alla fine, con il caffè, ci si dice la verità. Mia moglie Livia dice che parlo come un libro di cucina scritto da un notaio.
-> 오십 년의 법정 생활, 그리고 동료 판사 부인 두 분이 가르쳐 준 것. 저녁은 재판과 같아서 전제로 시작해 본안으로 가고 마지막 커피 때에야 진실을 말한다고. 아내 리비아는 내가 공증인이 쓴 요리책처럼 말한다고 하네.
-LUCA: Prima ordine, poi sapore, poi quel che resta nel piatto. Direi che si fa lo stesso lavoro di mio padre: tenere il copione fino all'ultima battuta, e poi dire «sipario» con garbo.
-> 먼저 질서, 그다음 맛, 그다음 접시에 남은 것. 제 아버지와 같은 일을 하시는 것 같아요. 마지막 대사까지 대본을 쥐고 있다가 우아하게 «막»이라고 말하는.
-MARINELLI: Tuo padre è l'unico uomo che io conosca che dice «sipario» senza che sembri una minaccia. Ricordami di ridere quando lo rivedo, perché una risata fa bene alla pressione.
-> 자네 아버지는 내가 아는 유일한, «막»이라고 말해도 협박처럼 들리지 않는 사람이지. 다시 만나면 웃으라고 일러 주게. 웃음은 혈압에 좋으니까.
-
+NANDA: Buongiorno, signor Benedetti! Il giudice è già al suo tavolo, in fondo, vicino al muro. Quello con la sedia che non balla.
+> 안녕하세요, 베네데티 씨! 판사님은 벌써 안쪽 벽 옆 자리에 계세요. 흔들리지 않는 의자가 있는 테이블이요.
+NANDA: Il giudice mi ha detto: «Quando arriva il giovane, portagli un bicchiere d'acqua e non fargli domande».
+> 판사님이 «젊은이가 오면 물 한 잔 갖다주고 질문은 하지 마»라고 하셨어요.
+NANDA: Io le domande le faccio sempre, ma per oggi mi trattengo.
+> 저는 늘 질문하지만 오늘은 참을게요.
+LUCA: La ringrazio per la discrezione, che a Roma è un lusso.
+> 로마에서는 사치인 그 신중함에 감사드려요.
+LUCA: Mi porti pure l'acqua. E mi dica: i carciofi di oggi sono quelli che sogno?
+> 물을 가져다주세요. 그리고 말해 주세요, 오늘 아티초크가 제가 꿈꾸는 그것인가요?
+NANDA: Sono romaneschi, con il gambo lungo. Li friggo due volte, come faceva mia nonna.
+> 로마산이고 줄기가 길어요. 할머니처럼 두 번 튀겨요.
+NANDA: Prima piano, per farli aprire. Poi forte, per farli diventare fiori.
+> 먼저 약하게, 열리게. 그다음 세게, 꽃이 되게.
+NANDA: Il giudice ne mangia sempre tre. Il quarto, dice, è «una questione di coscienza».
+> 판사님은 늘 세 개를 드세요. 네 번째는 «양심의 문제»라고 하세요.
+MARINELLI: Luca, ragazzo mio, vieni qui, lasciati guardare. Sei dimagrito. Hai la faccia di chi mangia in piedi.
+> 루카, 이 사람아, 이리 와서 얼굴 좀 보세. 야위었군. 서서 먹는 사람의 얼굴이야.
+LUCA: Buongiorno, giudice. È un piacere vederla in forma.
+> 안녕하세요, 판사님. 건강하신 모습을 뵈니 기쁩니다.
+MARINELLI: Siediti dove ti dico io, con la schiena al muro.
+> 내가 말하는 자리에 앉게, 등은 벽에 대고.
+MARINELLI: Il tavolo di un vecchio è l'unico posto in cui un giovane può dare la schiena al passato.
+> 늙은이의 식탁은 젊은 사람이 과거에 등을 돌려도 되는 유일한 곳이니까.
+LUCA: Mi tolgo il cappotto e mi siedo. I miei dubbi li lascio sul gomito.
+> 외투를 벗고 앉겠습니다. 의심은 팔꿈치에 걸쳐 두고요.
+MARINELLI: Ah, il gomito! Mio padre diceva che è l'unico organo che a tavola non sa mentire.
+> 아, 팔꿈치! 우리 아버지는 팔꿈치가 식탁에서 거짓말을 못 하는 유일한 기관이라고 하셨지.
+MARINELLI: Nanda, il solito, ma con un po' di coraggio: carciofi alla giudia, quattro, anzi cinque.
+> 난다, 늘 먹던 걸로, 하지만 용기를 조금 내서. 유대식 아티초크 네 개, 아니 다섯 개.
+MARINELLI: Due supplì al telefono, e poi i tonnarelli cacio e pepe, mezza porzione per me. Il medico mi guarda male.
+> 수플리 알 텔레포노 둘, 그다음 토나렐리 카초 에 페페, 나는 반 접시. 의사가 날 흘겨보니까.
+NANDA: E per il giovane? Il giudice ordina per tutti, ma io chiedo sempre a chi mangia.
+> 젊은 분은요? 판사님은 모두 대신 주문하시지만 저는 먹는 사람에게 늘 물어요.
+LUCA: Mi consigli qualcosa, signora Nanda. Vorrei i carciofi, i supplì e dei tonnarelli interi.
+> 추천 좀 해 주세요, 난다 씨. 아티초크, 수플리, 그리고 토나렐리는 한 접시를 원해요.
+LUCA: A Milano mi hanno insegnato che il riso è una cosa seria. Ma la pasta lo è di più.
+> 밀라노에서 쌀은 진지한 거라고 배웠지만 파스타는 더 진지하죠.
+NANDA: E da bere?
+> 마실 건요?
+LUCA: Un bicchiere di bianco dei Castelli, uno solo. Oggi ho bisogno della testa.
+> 카스텔리 화이트 한 잔만요. 오늘은 머리가 필요해서요.
+MARINELLI: «Oggi ho bisogno della testa»: lo scrivo sul tovagliolo e lo incornicio!
+> «오늘은 머리가 필요해서요», 냅킨에 적어서 액자에 넣겠네!
+MARINELLI: Un bicchiere per lui e un'acqua per me, Nanda. Io, a dire il vero, non ho mai bevuto.
+> 그에게는 한 잔, 나에게는 물을, 난다. 나는 사실 한 번도 마신 적이 없어.
+MARINELLI: A settant'anni l'unico vino che mi concedo è quello delle prediche degli altri.
+> 일흔에는 남의 설교에 취하는 와인만 허락하니까.
+NANDA: Arrivano subito. Il supplì mangiatelo caldo, non tenetelo in mano come una candela.
+> 곧 나와요. 수플리는 뜨거울 때 드시고 촛불처럼 손에 들고 있지 마세요.
+LUCA: Primo supplì. Il cuore è filante, il riso è saporito.
+> 첫 수플리. 속은 쭉 늘어나고 밥은 맛있어요.
+MARINELLI: Il supplì «al telefono», lo chiamiamo così a Roma, perché il filo di mozzarella ti collega con chi sta dall'altra parte.
+> 로마에서 «알 텔레포노» 수플리라고 부르는 건 모차렐라 실이 맞은편 사람과 이어 주니까.
+MARINELLI: Un uomo che ha il filo in bocca non mente, o mente con grande eleganza.
+> 입에 실을 물고 있는 사람은 거짓말을 안 하거나, 아주 우아하게 하지.
+MARINELLI: Cinquant'anni di aule d'udienza. E due mogli di colleghi che mi hanno insegnato che la cena è come il processo.
+> 오십 년의 법정 생활이지. 그리고 동료 부인 두 분이 가르쳐 줬네, 저녁은 재판과 같다고.
+MARINELLI: Si comincia dalle premesse, poi si arriva al merito. Solo alla fine, con il caffè, ci si dice la verità.
+> 전제로 시작해서 본안으로 가고, 마지막 커피 때에야 진실을 말한다는 거지.
+MARINELLI: Mia moglie Livia dice che parlo come un libro di cucina scritto da un notaio.
+> 아내 리비아는 내가 공증인이 쓴 요리책처럼 말한다고 하네.
+LUCA: Fa lo stesso lavoro di mio padre: tiene il copione fino all'ultima battuta, poi dice «sipario» con garbo.
+> 제 아버지와 같은 일을 하시네요. 마지막 대사까지 대본을 쥐고 있다가 우아하게 «막»이라고 하죠.
+MARINELLI: Tuo padre è l'unico che dice «sipario» senza che sembri una minaccia.
+> 자네 아버지는 «막»이라고 해도 협박처럼 들리지 않는 유일한 사람이지.
+MARINELLI: Ricordami di ridere, quando lo rivedo. Una risata fa bene alla pressione.
+> 다시 만나면 웃으라고 일러 주게. 웃음은 혈압에 좋으니까.
 # SCENE 5 — LA FAMIGLIA E I GIORNALI
-MARINELLI: Dimmi dei tuoi, caro. Come stanno Aldo e Teresa? L'ultima volta che li ho visti, nel palco numero undici, tuo padre stringeva il programma come un'ostia, e Teresa mi ha guardato come si guarda un debito.
-> 가족 이야기 좀 해 주게. 알도와 테레사는 어떻게 지내나? 마지막으로 11번 박스에서 봤을 때 자네 아버지는 프로그램을 성체처럼 쥐고 있었고 테레사는 빚을 보듯 날 봤어.
-LUCA: Stanno bene, grazie. Mio padre recita ogni giorno una scena nuova, e mia madre risponde con una pentola nuova: è l'equilibrio che li tiene in piedi. Mia sorella Marta li chiama con una pazienza che io non ho mai avuto.
-> 잘 지내세요, 감사합니다. 아버지는 매일 새 장면을 읊고 어머니는 새 냄비로 답하세요. 그 균형이 두 분을 서 있게 해요. 동생 마르타는 제게 없던 인내심으로 두 분께 전화하고요.
-MARINELLI: Una famiglia con un equilibrio è una famiglia fortunata. E tu? Mangi? Dormi? Hai una donna che ti rimprovera, o continui a farti rimproverare dalle carte? A quarantun anni uno deve avere almeno un rimprovero a casa, altrimenti lo cerca fuori.
-> 균형 있는 가족은 운이 좋은 가족이지. 자네는? 먹나? 자나? 야단치는 여자가 있나, 아니면 아직도 서류에게 야단맞나? 마흔하나에는 집에 최소 한 가지 꾸지람이 있어야지, 아니면 밖에서 찾게 되니까.
-LUCA: Ho tre rimproveri fissi: mia madre, mia sorella e un collega ventinovenne che mi fa notare quando mangio male. Può bastare, direi.
-> 고정된 꾸지람이 셋 있어요. 어머니, 동생, 그리고 제가 잘못 먹을 때 지적하는 스물아홉 살 동료요. 그 정도면 충분할 것 같아요.
-MARINELLI: Un collega di ventinove anni: giovane, con l'orologio nel sangue, immagino. A quell'età ero io il ragazzo che correggeva i miei capi, e mi hanno perdonato soltanto perché i miei errori avevano un bel tono.
-> 스물아홉 살 동료라, 젊고 피에 시계가 흐르겠군. 그 나이에는 내가 윗사람을 고치던 청년이었고, 내 실수에 좋은 어조가 있었기 때문에야 용서받았지.
+MARINELLI: Dimmi dei tuoi, caro. Come stanno Aldo e Teresa? L'ultima volta, nel palco numero undici, tuo padre stringeva il programma come un'ostia.
+> 가족 이야기 좀 해 주게. 알도와 테레사는 어떻게 지내나? 마지막으로 11번 박스에서 봤을 때 자네 아버지는 프로그램을 성체처럼 쥐고 있었지.
+LUCA: E Teresa?
+> 그럼 어머니는요?
+MARINELLI: Teresa mi ha guardato come si guarda un debito.
+> 테레사는 빚을 보듯 날 봤어.
+LUCA: Stanno bene, grazie. Mio padre recita ogni giorno una scena nuova.
+> 잘 지내세요, 감사합니다. 아버지는 매일 새 장면을 읊으세요.
+LUCA: E mia madre risponde con una pentola nuova. È l'equilibrio che li tiene in piedi.
+> 그리고 어머니는 새 냄비로 답하세요. 그 균형이 두 분을 서 있게 해요.
+MARINELLI: Una famiglia con un equilibrio è fortunata. E tua sorella?
+> 균형 있는 가족은 운이 좋은 가족이지. 동생은?
+LUCA: Marta li chiama con una pazienza che io non ho mai avuto.
+> 마르타는 제게 없던 인내심으로 두 분께 전화해요.
+MARINELLI: E tu? Mangi? Dormi? Hai una donna che ti rimprovera, o ti fai ancora rimproverare dalle carte?
+> 자네는? 먹나? 자나? 야단치는 여자가 있나, 아니면 아직도 서류에게 야단맞나?
+MARINELLI: A quarantun anni uno deve avere almeno un rimprovero a casa. Altrimenti lo cerca fuori.
+> 마흔하나에는 집에 최소 한 가지 꾸지람이 있어야지. 아니면 밖에서 찾게 되니까.
+LUCA: Ho tre rimproveri fissi: mia madre, mia sorella e un collega di ventinove anni.
+> 고정된 꾸지람이 셋 있어요. 어머니, 동생, 그리고 스물아홉 살 동료요.
+LUCA: Mi fa notare quando mangio male. Direi che può bastare.
+> 제가 잘못 먹을 때 지적해요. 그 정도면 충분할 것 같아요.
+MARINELLI: Un collega di ventinove anni: giovane, con l'orologio nel sangue, immagino.
+> 스물아홉 살 동료라, 젊고 피에 시계가 흐르겠군.
 LUCA: E lei, giudice? Come sta davvero? Livia mi ha scritto una cartolina a Natale, ma non ha detto niente della salute.
-> 판사님은요? 정말 어떠세요? 리비아 여사님이 성탄 엽서를 보내셨지만 건강 얘기는 하나도 없었어요.
-MARINELLI: Io? Io sono un vecchio con la pressione di un ragazzo e il ginocchio di un baroccaio. Il medico dice «riposo», Livia dice «riposo», e io faccio finta di riposare mentre leggo i giornali. Perché li leggo tutti, Luca, anche quelli che non dovrei: sono l'ultimo vizio di un uomo che non ha più udienze.
-> 나? 청년의 혈압에 마차꾼의 무릎을 가진 늙은이지. 의사도 «쉬세요», 리비아도 «쉬세요», 나는 쉬는 척하며 신문을 읽네. 다 읽어, 루카, 읽지 말아야 할 것까지. 더는 재판이 없는 사람의 마지막 악덕이야.
-LUCA: Il giornale come ultima udienza: mi piace. Io leggo meno di quanto vorrei, anche se, a dire il vero, ho passato metà della mia vita a leggere carte di altri.
-> 마지막 재판으로서의 신문이라, 마음에 들어요. 저는 원하는 것보다 덜 읽어요. 사실 제 인생의 절반은 남의 서류를 읽는 데 썼지만요.
-MARINELLI: Ti seguo, sai? Non sono invadente: leggo che a Milano si muovono cantieri, appalti, capitali, e che le procure hanno molto da fare. Mi dicono che sei lassù. Non chiedo altro, ti lascio il segreto del tuo mestiere come si lascia l'ultimo carciofo a un ospite.
-> 난 자네를 지켜보고 있네, 알겠나? 참견하는 건 아니고, 밀라노에서는 공사, 입찰, 자본이 움직이고 검찰이 바쁘다고 읽지. 자네가 거기 있다고들 하더군. 더 묻지 않겠네. 손님에게 마지막 아티초크를 남기듯 자네 직업의 비밀은 남겨 두지.
-LUCA: Lei è molto gentile. E se mi chiede che cosa faccio, posso dire soltanto questo: lavoro per un'agenzia, carte e conti, niente che le farebbe ridere.
-> 정말 친절하시네요. 제가 무슨 일을 하는지 물으시면 이것만 말할 수 있어요. 대행사 일을 해요, 서류와 회계, 웃으실 만한 건 없어요.
-MARINELLI: Carte e conti, e niente che mi farebbe ridere: allora è una cosa seria, perché le cose divertenti non hanno mai avuto bisogno di conti. Va bene, mi accontento: un ragazzo che lavora per un'agenzia fa, in fondo, quello che ha sempre fatto, con meno cappotto e più Excel.
-> 서류와 회계, 내가 웃을 만한 게 없다. 그럼 진지한 일이군. 웃기는 일에는 회계가 필요한 적이 없으니까. 좋아, 만족하네. 대행사에서 일하는 청년은 결국 늘 하던 일을 하는 거지, 외투는 줄고 엑셀은 늘고.
-LUCA: Esatto, e non mi lamento. Mi dica piuttosto del vino che non beve: a Livia piace ancora il suo Frascati con la mortadella?
-> 맞아요, 불평하지 않아요. 드시지 않는 와인 얘기나 해 주세요. 리비아 여사님은 아직도 모르타델라에 프라스카티를 좋아하시나요?
-MARINELLI: Piace, piace: ogni domenica, e fa l'indignata se qualcuno le ricorda che a una signora di quella età non si dà il bis. Il bis, tra l'altro, è la parola che tuo padre dice quando una scena va bene: «il bis è sempre un'illusione». L'ho sentita in teatro, e mi è rimasta in testa come una canzone.
-> 좋아하지, 좋아해. 매 일요일. 그 나이 부인에게 앙코르는 안 된다고 누가 상기시키면 분개하는 척해. 그런데 앙코르는 자네 아버지가 장면이 잘 됐을 때 하는 말이기도 하지. «앙코르는 늘 환상이다». 극장에서 들었는데 노래처럼 머릿속에 남았어.
-LUCA: Sì, lo dice spesso, anche se non penso che l'abbia detto a lei. Ma è vero che mio padre lo dice a chiunque stia per ascoltarlo.
-> 네, 자주 하시죠. 판사님께 하셨다고는 생각하지 않지만요. 하지만 아버지가 들어 줄 사람 누구에게든 그 말을 하시는 건 맞아요.
-
+> 판사님은요? 정말 어떠세요? 리비아 여사님이 성탄 엽서를 보내셨는데 건강 얘기는 하나도 없었어요.
+MARINELLI: Io? Sono un vecchio con la pressione di un ragazzo e il ginocchio di un baroccaio.
+> 나? 청년의 혈압에 마차꾼의 무릎을 가진 늙은이지.
+MARINELLI: Ho qualche fastidio di salute, niente di serio. Il medico dice «riposo», Livia dice «riposo».
+> 건강이 좀 안 좋긴 한데 대단치는 않아. 의사도 «쉬세요», 리비아도 «쉬세요».
+MARINELLI: Faccio finta di riposare mentre leggo i giornali.
+> 쉬는 척하면서 신문을 읽네.
+MARINELLI: Li leggo tutti, anche quelli che non dovrei. È l'ultimo vizio di un uomo senza più udienze.
+> 다 읽어, 읽지 말아야 할 것까지. 더는 재판이 없는 사람의 마지막 악덕이야.
+LUCA: Il giornale come ultima udienza: mi piace.
+> 마지막 재판으로서의 신문이라, 마음에 들어요.
+MARINELLI: Ti seguo, sai? Non sono invadente.
+> 난 자네를 지켜보고 있네, 알겠나? 참견하는 건 아니고.
+MARINELLI: Leggo che a Milano si muovono cantieri, appalti, capitali, e che le procure hanno molto da fare.
+> 밀라노에서는 공사, 입찰, 자본이 움직이고 검찰이 바쁘다고 읽지.
+MARINELLI: Mi dicono che sei lassù. Non chiedo altro.
+> 자네가 거기 있다고들 하더군. 더 묻지 않겠네.
+MARINELLI: Ti lascio il segreto del tuo mestiere, come si lascia l'ultimo carciofo a un ospite.
+> 손님에게 마지막 아티초크를 남기듯 자네 직업의 비밀은 남겨 두지.
+LUCA: Se mi chiede che cosa faccio, posso dire solo questo: lavoro per un'agenzia, carte e conti, niente che le farebbe ridere.
+> 제가 무슨 일을 하는지 물으시면 이것만 말할 수 있어요. 대행사 일을 해요, 서류와 회계, 웃으실 만한 건 없어요.
+MARINELLI: Carte e conti, e niente che mi farebbe ridere. Allora è una cosa seria.
+> 서류와 회계, 내가 웃을 만한 게 없다. 그럼 진지한 일이군.
+MARINELLI: Le cose divertenti non hanno mai avuto bisogno di conti.
+> 웃기는 일에는 회계가 필요한 적이 없으니까.
+MARINELLI: Va bene, mi accontento. Un ragazzo che lavora per un'agenzia fa quello che ha sempre fatto, con meno cappotto e più Excel.
+> 좋아, 만족하네. 대행사에서 일하는 청년은 늘 하던 일을 하는 거지, 외투는 줄고 엑셀은 늘고.
+LUCA: Esatto, e non mi lamento. Mi dica piuttosto del vino che non beve. A Livia piace ancora il Frascati con la mortadella?
+> 맞아요, 불평하지 않아요. 드시지 않는 와인 얘기나 해 주세요. 리비아 여사님은 아직도 모르타델라에 프라스카티를 좋아하세요?
+MARINELLI: Piace, piace, ogni domenica. E fa l'indignata se qualcuno le ricorda che a una signora di quell'età non si dà il bis.
+> 좋아하지, 매 일요일. 그 나이 부인에게 앙코르는 안 된다고 누가 상기시키면 분개하는 척하지.
+MARINELLI: «Il bis», poi, è una parola di tuo padre. Quando una scena va bene, dice: «Il bis è sempre un'illusione».
+> 그런데 «앙코르»는 자네 아버지의 말이기도 하지. 장면이 잘 되면 «앙코르는 늘 환상이다»라고 하셨어.
+MARINELLI: L'ho sentita in teatro, e mi è rimasta in testa come una canzone.
+> 극장에서 들었는데 노래처럼 머릿속에 남았어.
+LUCA: Sì, lo dice spesso. Ma non penso l'abbia detto a lei. Mio padre lo dice a chiunque stia per ascoltarlo.
+> 네, 자주 하시죠. 판사님께 하셨다고는 생각하지 않지만요. 아버지는 들어 줄 사람 누구에게든 그 말을 하세요.
 # SCENE 6 — LE RIGHE IN BLU
-NANDA: I carciofi, signori: attenzione, scottano, e l'ultima foglia croccante è per il giudice, come ogni volta. Se fate silenzio per un minuto, vi porto subito i tonnarelli, che il pecorino è stato grattato adesso.
-> 아티초크 나왔어요. 뜨거우니 조심하세요. 마지막 바삭한 잎은 늘 그렇듯 판사님 몫이에요. 일 분만 조용히 계시면 토나렐리를 바로 가져올게요. 페코리노는 방금 갈았어요.
-MARINELLI: Un minuto di silenzio per un carciofo è il rito più onesto che conosca. Assaggia, Luca: la foglia si spezza, il cuore si scioglie, e se lo mangi con le dita, come si deve, non ti viene voglia di rovinare il pranzo con le parole.
-> 아티초크 앞의 일 분 침묵은 내가 아는 가장 정직한 의례지. 맛보게, 루카. 잎은 부서지고 속은 녹고, 손으로 먹으면, 그래야 맞는데, 말로 점심을 망치고 싶은 마음이 안 들어.
-LUCA: Perfetto. Croccante fuori, quasi dolce dentro, e un olio che non sa di fritto vecchio. Se il carciofo avesse un giuramento, sarebbe quello di restare sé stesso anche nell'olio bollente.
-> 완벽해요. 겉은 바삭하고 속은 거의 달고, 오래된 튀김 맛이 안 나는 기름이에요. 아티초크에게 선서가 있다면 끓는 기름 속에서도 자기 자신으로 남는 것이겠어요.
-MARINELLI: Una frase degna di un verbale, e non ti dico quale. A proposito di giuramenti, non mi hai chiesto una cosa che certamente hai in testa, e te lo dico perché sono vecchio e non ho paura delle domande. Dopo la nostra ultima cena ho riletto i conti di tutte le imprese di cemento che conosco, e mi sono ricordato di una frase sulla Sabauda Cementi.
-> 조서에 어울리는 문장이군, 어떤 조서인지는 말하지 않겠네. 선서 얘기가 나왔으니, 자네 머릿속에 분명히 있을 걸 묻지 않았군. 늙어서 질문이 두렵지 않으니 내가 말하지. 지난 저녁 이후 내가 아는 모든 시멘트 회사 장부를 다시 읽었고, 사바우다 시멘티에 대한 한 문장을 떠올렸네.
-LUCA: Giudice, mi permetta una precisazione, per essere onesto con tutti e due: io non posso parlare di quel fascicolo, né di aziende, né di persone. Può dirmi quello che vuole, io ascolto soltanto, e non commento.
-> 판사님, 두 사람 모두에게 정직하기 위해 한 가지 짚겠습니다. 저는 그 서류철도, 회사도, 사람도 말할 수 없습니다. 하고 싶은 말씀을 하셔도 저는 듣기만 하고 논평은 하지 않겠습니다.
-MARINELLI: Ma certo, ma certo, è giusto, e anzi ti stimo di più. Io non ti racconto un fascicolo, ti racconto una abitudine di vecchi contabili, una cortesia professionale tra uomini che hanno letto lo stesso tipo di carta. Quella frase era «troppe righe in blu».
-> 물론이지, 물론이야. 옳은 일이고 오히려 더 존경하네. 나는 서류철을 얘기하는 게 아니라 늙은 회계사들의 습관, 같은 종류의 종이를 읽어 온 사람들 사이의 직업적 예의를 얘기하는 걸세. 그 문장이 «troppe righe in blu», 파란 줄이 너무 많다였지.
+NANDA: I carciofi, signori! Attenzione, scottano. L'ultima foglia croccante è per il giudice, come ogni volta.
+> 아티초크 나왔어요! 뜨거우니 조심하세요. 마지막 바삭한 잎은 늘 그렇듯 판사님 몫이에요.
+NANDA: Se fate silenzio per un minuto, vi porto subito i tonnarelli. Il pecorino è stato grattato adesso.
+> 일 분만 조용히 계시면 토나렐리를 바로 가져올게요. 페코리노는 방금 갈았어요.
+MARINELLI: Un minuto di silenzio per un carciofo è il rito più onesto che conosca.
+> 아티초크 앞의 일 분 침묵은 내가 아는 가장 정직한 의례지.
+MARINELLI: Assaggia, Luca. La foglia si spezza, il cuore si scioglie.
+> 맛보게, 루카. 잎은 부서지고 속은 녹아.
+MARINELLI: Se lo mangi con le dita, come si deve, non ti viene voglia di rovinare il pranzo con le parole.
+> 손으로 먹으면, 그래야 맞는데, 말로 점심을 망치고 싶은 마음이 안 들어.
+LUCA: Perfetto. Croccante fuori, quasi dolce dentro, e un olio che non sa di fritto vecchio.
+> 완벽해요. 겉은 바삭하고 속은 거의 달고, 오래된 튀김 맛이 안 나는 기름이에요.
+MARINELLI: Una frase degna di un verbale. A proposito di giuramenti, non mi hai chiesto una cosa che hai certamente in testa.
+> 조서에 어울리는 문장이군. 선서 얘기가 나왔으니, 자네 머릿속에 분명히 있을 걸 묻지 않았군.
+MARINELLI: Dopo la nostra ultima cena ho riletto i conti di tutte le imprese di cemento che conosco.
+> 지난 저녁 이후 내가 아는 모든 시멘트 회사의 장부를 다시 읽었네.
+MARINELLI: E mi sono ricordato di una frase sulla Sabauda Cementi.
+> 그리고 사바우다 시멘티에 대한 한 문장이 떠올랐어.
+LUCA: Giudice, mi permetta una precisazione, per essere onesto con tutti e due.
+> 판사님, 두 사람 모두에게 정직하기 위해 한 가지 짚겠습니다.
+LUCA: Non posso parlare di quel fascicolo, né di aziende, né di persone.
+> 저는 그 서류철도, 회사도, 사람도 말할 수 없습니다.
+LUCA: Può dirmi quello che vuole: io ascolto soltanto, e non commento.
+> 하고 싶은 말씀을 하셔도 저는 듣기만 하고 논평은 하지 않겠습니다.
+MARINELLI: Ma certo, è giusto, e anzi ti stimo di più. Non ti racconto un fascicolo. Ti racconto un'abitudine di vecchi contabili.
+> 물론이지, 옳은 일이고 오히려 더 존경하네. 서류철을 얘기하는 게 아니라 늙은 회계사들의 습관을 얘기하는 걸세.
+MARINELLI: Una cortesia professionale tra uomini che hanno letto lo stesso tipo di carta. Era «troppe righe in blu».
+> 같은 종류의 종이를 읽어 온 사람들 사이의 직업적 예의지. «troppe righe in blu», 파란 줄이 너무 많다였지.
 LUCA: «Troppe righe in blu». La ripeto soltanto per essere sicuro di averla capita bene. Che cosa vuol dire, in questo caso?
-> «파란 줄이 너무 많다». 제가 잘 이해했는지 확인하려고만 되풀이하는 거예요. 이 경우에는 무슨 뜻인가요?
-MARINELLI: Vedi, in certe contabilità di una volta, di quelle tenute a mano da gente che non si fidava delle macchine, si usava la penna blu per le voci «fuori contabilità». Le voci regolari andavano in nero, quelle in contanti, le cose che non passavano dalla banca, andavano in blu. Una pagina con troppe righe in blu era una pagina in cui il contante parlava più della banca.
-> 이렇게 말하지. 예전의 어떤 장부들, 기계를 믿지 않는 사람들이 손으로 쓰던 장부에서는 «장부 외» 항목에 파란 펜을 썼네. 정규 항목은 검정, 현금 항목, 은행을 거치지 않는 건 파랑이었어. 파란 줄이 너무 많은 쪽은 현금이 은행보다 더 말을 많이 하는 쪽이었지.
+> «파란 줄이 너무 많다». 제대로 이해했는지 확인하려고만 되풀이합니다. 이 경우에는 무슨 뜻인가요?
+MARINELLI: Vedi, in certe contabilità di una volta, tenute a mano da gente che non si fidava delle macchine, si usava la penna blu.
+> 이렇게 말하지. 예전의 어떤 장부들, 기계를 믿지 않는 사람들이 손으로 쓰던 장부에서는 파란 펜을 썼네.
+MARINELLI: Per le voci «fuori contabilità». Le voci regolari andavano in nero.
+> «장부 외» 항목에. 정규 항목은 검정으로 적었어.
+MARINELLI: Quelle in contanti, le cose che non passavano dalla banca, andavano in blu.
+> 현금 항목, 은행을 거치지 않는 건 파랑이었지.
+MARINELLI: Una pagina con troppe righe in blu era una pagina in cui il contante parlava più della banca.
+> 파란 줄이 너무 많은 쪽은 현금이 은행보다 더 말을 많이 하는 쪽이었네.
 LUCA: Un'abitudine che conoscevo soltanto da lontano. E lei dove l'ha incontrata?
 > 멀리서만 알던 습관이에요. 어디서 만나셨나요?
-MARINELLI: Dappertutto, e da nessuna parte, come ogni abitudine. Si usava, ecco, si usa ancora in certi studi di provincia, e io l'ho vista in un paio di fascicoli, a quei tempi, quando facevo il mio lavoro. Non è un segreto: è una questione di inchiostro, e di chi non vuole che un numero sembri uguale agli altri.
-> 어디에나, 그리고 어디에도, 모든 습관이 그렇듯이. 썼다네, 그러니까 아직도 어떤 지방 사무소에서는 쓰지. 나도 그 시절, 일할 때 서류철 두어 개에서 봤어. 비밀이 아니야. 잉크 문제고, 숫자가 다른 것들과 같아 보이길 원치 않는 사람의 문제지.
-LUCA: Capisco. Quindi la «riga in blu» è come una piccola luce rossa in un registro: dice «qui è passato del denaro che non sta nel resto del libro».
-> 알겠어요. 그러니 «파란 줄»은 장부 속의 작은 붉은 등 같네요. «여기 책의 나머지에 없는 돈이 지나갔다»고 말하는.
-MARINELLI: Esattamente: una luce, non una prova. Io non sono mai stato un uomo da conti, Luca, nemmeno quelli di casa: Livia può testimoniarlo, e il suo commercialista ancora meglio. Non che io abbia mai avuto una penna blu in mano per quei libri. Dico soltanto che chi legge troppe volte «blu», prima o poi comincia a dubitare dell'inchiostro.
-> 정확해, 증거가 아니라 등이야. 나는 한 번도 회계의 사람이 아니었네, 루카, 집안 회계조차도. 리비아가 증언해 줄 수 있고, 그 사람 회계사는 더 잘할 거야. 그 장부에 파란 펜을 쥔 적은 없네. 그저 «파랑»을 너무 자주 읽는 사람은 조만간 잉크를 의심하기 시작한다는 얘기일세.
-LUCA: Mi permetto una domanda sul mestiere, non sul fascicolo: quando lei leggeva una pagina così, che cosa faceva per prima cosa? La contava, o la richiudeva?
-> 직업에 관한 질문 하나 드릴게요. 서류철 얘기는 아니고요. 그런 쪽을 읽으실 때 제일 먼저 뭘 하셨어요? 세셨나요, 덮으셨나요?
-MARINELLI: La contavo. Il 14 marzo del 1987, ad esempio, in una pasticceria di Torpignattara, ho contato quarantatré righe in blu e un biglietto da visita con una macchia di caffè sul retro, a forma di Sardegna. Poi, negli anni, ha continuato a succedere: si contava, si segnava, si lasciava stare.
-> 셌지. 예를 들어 1987년 3월 14일, 토르피냐타라의 한 제과점에서 파란 줄 마흔세 개와 뒷면에 사르데냐 모양 커피 얼룩이 있는 명함 한 장을 셌네. 그 후 세월 속에서도 계속 그랬지. 세고, 표시하고, 내버려 두고.
-LUCA: Quarantatré righe, e una macchia a forma di Sardegna. Sono dettagli che a me, per fortuna, non scivolano via. E «si lasciava stare»?
-> 마흔세 줄, 그리고 사르데냐 모양 얼룩. 다행히 저한테서는 사라지지 않는 세부네요. 그리고 «내버려 두었다»는요?
-MARINELLI: Voglio dire che non è compito del contabile giudicare chi scrive in blu. Il vecchio contabile conta, e lascia il giudizio a chi ha la toga. Perdonami, mi sono lasciato prendere dal mio vecchio pulpito.
-> 파란색으로 쓰는 사람을 심판하는 건 회계사의 일이 아니라는 뜻일세. 늙은 회계사는 세고, 판단은 법복을 입은 사람에게 맡기지. 미안하네, 내 낡은 연단에 빠져 버렸군.
-LUCA: Non c'è niente da perdonare, giudice. Mi ha dato una chiave di lettura che io non cerco di usare adesso, e che metto semplicemente da parte, come si mette da parte l'ultima foglia di carciofo.
-> 용서할 게 없어요, 판사님. 지금은 쓰려 하지 않는 해독의 열쇠를 주셨고, 저는 그냥 마지막 아티초크 잎을 남겨 두듯 따로 챙겨 두겠습니다.
-MARINELLI: Ecco, bravo. Mettila da parte come una moneta in un vecchio cappotto: un giorno la ritrovi e non ricordi più chi te l'ha data. Nanda, i tonnarelli, finalmente, prima che il pecorino perda il carattere!
-> 그래, 잘했네. 낡은 외투 속 동전처럼 따로 챙겨 두게. 어느 날 다시 찾고 누가 줬는지 기억이 안 날 테니까. 난다, 드디어 토나렐리를, 페코리노가 성격을 잃기 전에!
-
+MARINELLI: Dappertutto, e da nessuna parte, come ogni abitudine. Si usava, ecco, si usa ancora in certi studi di provincia.
+> 어디에나, 그리고 어디에도, 모든 습관이 그렇듯이. 썼다네, 그러니까 아직도 어떤 지방 사무소에서는 쓰지.
+MARINELLI: Io l'ho vista in un paio di fascicoli, a quei tempi, quando facevo il mio lavoro.
+> 나도 그 시절, 일할 때 서류철 두어 개에서 봤어.
+MARINELLI: Non è un segreto: è una questione di inchiostro, e di chi non vuole che un numero sembri uguale agli altri.
+> 비밀이 아니야. 잉크 문제고, 숫자가 다른 것들과 같아 보이길 원치 않는 사람의 문제지.
+LUCA: Capisco. Quindi la «riga in blu» è come una piccola luce rossa in un registro.
+> 알겠어요. 그러니 «파란 줄»은 장부 속의 작은 붉은 등 같네요.
+LUCA: Dice: «qui è passato del denaro che non sta nel resto del libro».
+> «여기 책의 나머지에 없는 돈이 지나갔다»고 말하는.
+MARINELLI: Esattamente: una luce, non una prova.
+> 정확해. 증거가 아니라 등이야.
+MARINELLI: Io non sono mai stato un uomo da conti, Luca, nemmeno quelli di casa. Livia può testimoniarlo.
+> 나는 한 번도 회계의 사람이 아니었네, 루카, 집안 회계조차도. 리비아가 증언해 줄 걸세.
+MARINELLI: Non che io abbia mai avuto una penna blu in mano per quei libri.
+> 그 장부에 파란 펜을 쥔 적은 없네.
+MARINELLI: Dico soltanto che chi legge troppe volte «blu», prima o poi comincia a dubitare dell'inchiostro.
+> 그저 «파랑»을 너무 자주 읽는 사람은 조만간 잉크를 의심하기 시작한다는 얘기일세.
+LUCA: Una domanda sul mestiere, non sul fascicolo. Quando leggeva una pagina così, che cosa faceva per prima cosa?
+> 직업에 관한 질문 하나 드릴게요, 서류철 얘기는 아니고요. 그런 쪽을 읽으실 때 제일 먼저 뭘 하셨어요?
+LUCA: La contava, o la richiudeva?
+> 세셨나요, 덮으셨나요?
+MARINELLI: La contavo. Il 14 marzo del 1987, in una pasticceria di Torpignattara, ho contato quarantatré righe in blu.
+> 셌지. 1987년 3월 14일, 토르피냐타라의 한 제과점에서 파란 줄 마흔세 개를 셌네.
+MARINELLI: E un biglietto da visita con una macchia di caffè sul retro, a forma di Sardegna.
+> 그리고 뒷면에 사르데냐 모양 커피 얼룩이 있는 명함 한 장도.
+MARINELLI: Poi, negli anni, ha continuato a succedere: si contava, si segnava, si lasciava stare.
+> 그 후 세월 속에서도 계속 그랬지. 세고, 표시하고, 내버려 두고.
+LUCA: Quarantatré righe, e una macchia a forma di Sardegna. Questi dettagli, per fortuna, a me non scivolano via. E «si lasciava stare»?
+> 마흔세 줄, 그리고 사르데냐 모양 얼룩. 다행히 이런 세부는 저한테서 사라지지 않아요. 그리고 «내버려 두었다»는요?
+MARINELLI: Non è compito del contabile giudicare chi scrive in blu.
+> 파란색으로 쓰는 사람을 심판하는 건 회계사의 일이 아니라는 뜻일세.
+MARINELLI: Il vecchio contabile conta, e lascia il giudizio a chi ha la toga. Perdonami, mi sono lasciato prendere dal mio vecchio pulpito.
+> 늙은 회계사는 세고, 판단은 법복을 입은 사람에게 맡기지. 미안하네, 내 낡은 연단에 빠져 버렸군.
+LUCA: Non c'è niente da perdonare, giudice.
+> 용서할 게 없어요, 판사님.
+LUCA: Mi ha dato una chiave di lettura che non uso adesso. La metto da parte, come l'ultima foglia di carciofo.
+> 지금은 쓰지 않을 해독의 열쇠를 주셨네요. 마지막 아티초크 잎을 남겨 두듯 따로 챙겨 두겠습니다.
+MARINELLI: Ecco, bravo. Mettila da parte come una moneta in un vecchio cappotto.
+> 그래, 잘했네. 낡은 외투 속 동전처럼 따로 챙겨 두게.
+MARINELLI: Un giorno la ritrovi e non ricordi più chi te l'ha data.
+> 어느 날 다시 찾고 누가 줬는지 기억이 안 날 테니까.
+MARINELLI: Nanda, i tonnarelli, finalmente, prima che il pecorino perda il carattere!
+> 난다, 드디어 토나렐리를, 페코리노가 성격을 잃기 전에!
 # SCENE 7 — LUNGOTEVERE
-NANDA: Ecco i tonnarelli, caldi, con il pepe macinato adesso e il pecorino che fa la crema da solo. Se qualcuno vi dice che si può metterci la panna, voi non lo ascoltate: è lo stesso tipo di persona che dice «ci vediamo con calma» e poi arriva in ritardo.
-> 토나렐리 나왔어요, 뜨겁고 후추는 방금 갈았고 페코리노가 알아서 크림을 만들어요. 생크림을 넣어도 된다는 사람이 있으면 듣지 마세요. «천천히 보자»고 하고 늦게 오는 사람과 같은 종류의 사람이에요.
-LUCA: Signora Nanda, oggi la sua pasta mi ha fatto dimenticare che avevo un appuntamento serio. Mi servono altri dieci minuti per tornare un uomo normale.
-> 난다 씨, 오늘 파스타 덕분에 진지한 약속이 있다는 걸 잊었어요. 보통 사람으로 돌아오려면 십 분이 더 필요해요.
-MARINELLI: E io che dicevo di non voler fare il processo a un piatto. Dopo i tonnarelli, camminiamo un po' lungo il fiume, perché il Tevere ascolta meglio di una procura, e le panchine di Lungotevere hanno la discrezione dei confessionali.
-> 그리고 나는 접시를 재판하지 않겠다고 했건만. 토나렐리 뒤에는 강을 따라 좀 걷세. 테베레는 검찰보다 잘 듣고 강변 벤치는 고해소 같은 신중함이 있으니까.
+NANDA: Ecco i tonnarelli, caldi, con il pepe macinato adesso.
+> 토나렐리 나왔어요, 뜨거워요. 후추는 방금 갈았어요.
+NANDA: Il pecorino fa la crema da solo. Se qualcuno dice che si può metterci la panna, non ascoltatelo.
+> 페코리노가 알아서 크림을 만들어요. 생크림을 넣어도 된다는 사람이 있으면 듣지 마세요.
+NANDA: È lo stesso tipo che dice «ci vediamo con calma» e poi arriva in ritardo.
+> «천천히 보자»고 하고 늦게 오는 사람과 같은 종류예요.
+LUCA: Signora Nanda, oggi la sua pasta mi ha fatto dimenticare che avevo un appuntamento serio.
+> 난다 씨, 오늘 파스타 덕분에 진지한 약속이 있다는 걸 잊었어요.
+LUCA: Mi servono altri dieci minuti per tornare un uomo normale.
+> 보통 사람으로 돌아오려면 십 분이 더 필요해요.
+MARINELLI: E io che dicevo di non voler fare il processo a un piatto!
+> 그리고 나는 접시를 재판하지 않겠다고 했건만!
+MARINELLI: Dopo i tonnarelli camminiamo un po' lungo il fiume. Il Tevere ascolta meglio di una procura.
+> 토나렐리 뒤에는 강을 따라 좀 걷세. 테베레는 검찰보다 잘 듣거든.
+MARINELLI: E le panchine di Lungotevere hanno la discrezione dei confessionali.
+> 강변 벤치는 고해소 같은 신중함이 있지.
 LUCA: Volentieri. Mi lasci pagare almeno il caffè, giudice, per educazione e per principio.
-> 기꺼이요. 커피만이라도 제가 내게 해 주세요, 판사님. 예의와 원칙으로.
-MARINELLI: Il principio vale più dell'educazione: paga il caffè, io pago i carciofi, e Nanda segna sul conto «lui e lui». Ecco, siamo fuori: senti il fiume? È la sola cosa di Roma che non cambia idea.
-> 원칙이 예의보다 낫지. 커피는 자네가, 아티초크는 내가, 난다는 계산서에 «그와 그»라고 적고. 자, 밖이야. 강 소리가 들리나? 로마에서 생각을 바꾸지 않는 유일한 것일세.
-LUCA: Cammina bene, giudice, per uno che si dice vecchio. Mi tolgo il cappotto sull'avambraccio, e lei mi dica qualcosa che i giornali non scrivono.
+> 기꺼이요. 커피만이라도 제가 내게 해 주세요, 판사님. 예의와 원칙으로요.
+MARINELLI: Il principio vale più dell'educazione. Paga il caffè tu, io pago i carciofi.
+> 원칙이 예의보다 낫지. 커피는 자네가, 아티초크는 내가 내지.
+MARINELLI: Nanda segna sul conto «lui e lui». Ecco, siamo fuori: senti il fiume?
+> 난다는 계산서에 «그와 그»라고 적고. 자, 밖이야. 강 소리가 들리나?
+MARINELLI: È la sola cosa di Roma che non cambia idea.
+> 로마에서 생각을 바꾸지 않는 유일한 것일세.
+LUCA: Cammina bene, giudice, per uno che si dice vecchio. Mi tolgo il cappotto sull'avambraccio. Mi dica qualcosa che i giornali non scrivono.
 > 늙었다고 하시는 분치고 잘 걸으시네요. 외투는 팔에 걸치겠습니다. 신문이 쓰지 않는 걸 말씀해 주세요.
-MARINELLI: Una cosa che i giornali non scrivono: il rumore di un fiume è lo stesso di quarant'anni fa. Noi eravamo giovani, e pensavamo che la legge fosse una scala. Poi abbiamo scoperto che era un tavolo, con molte sedie e pochi posti. Non siamo stati cattivi: siamo stati abituati, e nessuno ci ha mai insegnato a disabituarci.
-> 신문이 쓰지 않는 한 가지, 강 소리는 사십 년 전과 같다는 것. 우리는 젊었고 법이 계단이라고 생각했지. 그러다 그게 의자는 많고 자리는 적은 식탁이라는 걸 알았네. 우리는 나쁘지 않았고 길들었고, 아무도 길들임에서 벗어나는 법을 가르쳐 주지 않았어.
-LUCA: «Noi eravamo giovani», e poi «nessuno ci ha insegnato»: parla di molte persone, giudice. Chi è il «noi»?
+MARINELLI: Il rumore di un fiume è lo stesso di quarant'anni fa. Noi eravamo giovani, e pensavamo che la legge fosse una scala.
+> 강 소리는 사십 년 전과 같다는 것. 우리는 젊었고 법이 계단이라고 생각했지.
+MARINELLI: Poi abbiamo scoperto che era un tavolo, con molte sedie e pochi posti.
+> 그러다 그게 의자는 많고 자리는 적은 식탁이라는 걸 알았네.
+MARINELLI: Non siamo stati cattivi: siamo stati abituati. E nessuno ci ha insegnato a disabituarci.
+> 우리는 나쁘지 않았고 길들었네. 그리고 아무도 길들임에서 벗어나는 법을 가르쳐 주지 않았어.
+LUCA: «Noi eravamo giovani», e poi «nessuno ci ha insegnato». Parla di molte persone, giudice. Chi è il «noi»?
 > «우리는 젊었다», 그리고 «아무도 가르쳐 주지 않았다». 많은 사람에 대해 말씀하시네요, 판사님. «우리»는 누구죠?
-MARINELLI: I magistrati della mia generazione, naturalmente: quelli che hanno cominciato con la Olivetti e finito con il computer, e che hanno imparato a firmare più in fretta di quanto potessero leggere. Loro erano bravi, e anche io. Ma quando uno dice «loro», lo fa con un po' di affetto e un po' di sollievo.
-> 물론 내 세대의 판사들이지. 올리베티로 시작해 컴퓨터로 끝낸, 읽는 것보다 빨리 서명하는 법을 배운 사람들. 그들은 훌륭했고 나도 그랬지. 하지만 «그들»이라고 말할 때는 약간의 애정과 약간의 안도가 섞이는 법이야.
-LUCA: Ha detto «noi», e poi «loro»: nello stesso respiro. Tengo a mente che nella sua frase c'è un posto da cui si esce, quello tra «noi» e «loro».
-> «우리», 그다음 «그들», 같은 숨에 말씀하셨어요. 판사님 문장에 빠져나가는 자리가 하나 있다는 걸 기억해 두겠어요. «우리»와 «그들» 사이요.
-MARINELLI: Un pezzo di grammatica ben osservato, ragazzo mio: ti ho insegnato bene. Dici che c'è un posto da cui si esce: io dico che c'è sempre, e lo conosce soltanto chi sa quanto costa uscire. Camminiamo fino al ponte, c'è una panchina.
-> 문법을 잘 관찰했군, 이 사람아. 잘 가르쳤어. 자네는 빠져나가는 자리가 있다고 하지만 나는 늘 있고 빠져나가는 값을 아는 사람만 안다고 하네. 다리까지 걸으세. 벤치가 있어.
+MARINELLI: I magistrati della mia generazione, naturalmente. Quelli che hanno cominciato con la Olivetti e finito con il computer.
+> 물론 내 세대의 판사들이지. 올리베티로 시작해 컴퓨터로 끝낸 사람들.
+MARINELLI: Hanno imparato a firmare più in fretta di quanto potessero leggere.
+> 읽는 것보다 빨리 서명하는 법을 배운 사람들이야.
+MARINELLI: Loro erano bravi, e anche io. Ma quando uno dice «loro», lo fa con un po' di affetto e un po' di sollievo.
+> 그들은 훌륭했고 나도 그랬지. 하지만 «그들»이라고 말할 때는 약간의 애정과 약간의 안도가 섞이는 법이야.
+LUCA: Ha detto «noi», e poi «loro», nello stesso respiro.
+> «우리», 그다음 «그들», 같은 숨에 말씀하셨어요.
+LUCA: Tengo a mente che nella sua frase c'è un posto da cui si esce: quello tra «noi» e «loro».
+> 판사님 문장에 빠져나가는 자리가 하나 있다는 걸 기억해 두겠어요. «우리»와 «그들» 사이요.
+MARINELLI: Un pezzo di grammatica ben osservato, ragazzo mio. Ti ho insegnato bene.
+> 문법을 잘 관찰했군, 이 사람아. 잘 가르쳤어.
+MARINELLI: Tu dici che c'è un posto da cui si esce. Io dico che c'è sempre.
+> 자네는 빠져나가는 자리가 있다고 하지만, 나는 늘 있다고 하네.
+MARINELLI: Lo conosce soltanto chi sa quanto costa uscire. Camminiamo fino al ponte: c'è una panchina.
+> 빠져나가는 값을 아는 사람만 알지. 다리까지 걸으세. 벤치가 있어.
 LUCA: Il fiume è verde stamattina, quasi l'inchiostro di un vecchio verbale. Posso fare una domanda personale? Come sta Cassio, il gatto?
 > 오늘 아침 강물이 초록색이네요, 거의 오래된 조서의 잉크 같아요. 개인적인 질문 하나 해도 될까요? 고양이 카시오는 어떻게 지내요?
-MARINELLI: Cassio ha un nuovo vizio: dorme sul fascicolo dei miei appunti e li copre di peli bianchi, e Livia dice che è un editore migliore di me. È l'unico che taglia le mie pagine senza chiedere il permesso.
-> 카시오는 새 버릇이 생겼네. 내 메모 서류 위에서 자고 흰 털로 덮어 버려. 리비아는 그 애가 나보다 나은 편집자래. 허락도 안 구하고 내 쪽을 잘라 내는 유일한 존재니까.
-LUCA: Il gatto come editore: una carriera inattesa. Lei non ha l'aria di un uomo che ha fretta, e io non ho l'aria di un uomo che aspetta una risposta. Forse siamo due cattivi attori.
-> 편집자로서의 고양이, 뜻밖의 경력이네요. 판사님은 서두르는 사람 같지 않고 저는 답을 기다리는 사람 같지 않아요. 우리는 둘 다 서툰 배우일지도 몰라요.
-MARINELLI: Due ottimi attori, anzi: un giudice e il suo allievo che parlano del vento. Ma una cosa te la dico, e siediti con me: il tuo Paschi suona vecchio, come un nome di quelli che dicono «famiglia» per non dire «debito». Ho conosciuto uomini così in tutte le epoche, con il garofano all'occhiello e la penna in tasca.
-> 두 사람 다 훌륭한 배우일세. 바람 얘기를 하는 판사와 그 제자. 하지만 한 가지는 말해 두지, 앉게. 자네의 파스키는 오래된 소리가 나네. «빚»이라고 말하지 않으려고 «가족»이라고 말하는 이름들 중 하나처럼. 모든 시대에 그런 사람들을 봤지, 단춧구멍에 카네이션을 꽂고 주머니에 펜을 꽂은.
-LUCA: Come sono belle, queste anatre sul fiume: guardi, la più piccola corre dietro alla madre senza sapere dove va. Mi piace il rumore del fiume, giudice, e mi piacciono i vecchi che parlano per immagini.
-> 강 위의 오리들이 정말 예뻐요. 보세요, 가장 작은 녀석이 어디 가는지도 모르고 어미를 쫓아 달려요. 강물 소리가 좋아요, 판사님. 그림으로 말하는 어른들도 좋고요.
-MARINELLI: Sei un ragazzo educato. Ah, e se ti stai chiedendo da dove salti fuori un nome simile, l'ho letto su un giornale: sono la mia unica indiscrezione, te l'ho detto. Un vecchio pensionato non ha fonti, ha edicole.
-> 예의 바른 청년이군. 아, 그런 이름이 어디서 튀어나왔나 궁금하다면 신문에서 읽었네. 내 유일한 무분별이라고 했잖나. 늙은 연금 수급자에게는 정보원이 없고 가판대가 있지.
-LUCA: Le edicole di Roma sono una biblioteca migliore della Vaticana, a sentire mio padre. Mi dica, ha freddo? Le presto la sciarpa, e anche il braccio per tornare verso il tram.
-> 아버지 말씀을 들으면 로마의 신문 가판대는 바티칸 도서관보다 낫대요. 추우세요? 목도리를 빌려 드릴게요. 트램 쪽으로 돌아갈 때 팔도요.
-MARINELLI: Il braccio sì, la sciarpa no: ne ho già una, di Livia, che è verde come la sua ironia. Luca, grazie di essere venuto. Sei un uomo che sa stare a tavola, e non è poco. Salutami Aldo e Teresa, ovunque siano.
-> 팔은 받고 목도리는 사양하네. 리비아가 준 이미 하나 있어, 그녀의 아이러니만큼 초록색이야. 루카, 와 줘서 고맙네. 식탁에 앉을 줄 아는 사람이지, 적은 일이 아니야. 알도와 테레사에게 안부 전해 주게, 어디에 있든.
-LUCA: Lo farò volentieri, giudice, e grazie a lei per i carciofi. Sono stati i migliori di quest'anno, e dico sul serio, perché a tavola non mi viene mai da fare l'attore.
-> 기꺼이 전하겠습니다, 판사님. 아티초크 고맙습니다. 올해 최고였고 진심이에요. 식탁에서는 배우 노릇이 되지 않아서요.
-
+MARINELLI: Cassio ha un nuovo vizio: dorme sul fascicolo dei miei appunti.
+> 카시오는 새 버릇이 생겼네. 내 메모 서류 위에서 자.
+MARINELLI: Li copre di peli bianchi. Livia dice che è un editore migliore di me.
+> 흰 털로 덮어 버려. 리비아는 그 애가 나보다 나은 편집자래.
+MARINELLI: È l'unico che taglia le mie pagine senza chiedere il permesso. Ma una cosa te la dico, e siediti con me.
+> 허락도 안 구하고 내 쪽을 잘라 내는 유일한 존재니까. 하지만 한 가지는 말해 두지, 나와 같이 앉게.
+MARINELLI: Il tuo Paschi suona vecchio, come un nome di quelli che dicono «famiglia» per non dire «debito».
+> 자네의 파스키는 오래된 소리가 나네. «빚»이라고 말하지 않으려고 «가족»이라고 말하는 이름들 중 하나처럼.
+MARINELLI: Ho conosciuto uomini così in tutte le epoche, con il garofano all'occhiello e la penna in tasca.
+> 모든 시대에 그런 사람들을 봤지, 단춧구멍에 카네이션을 꽂고 주머니에 펜을 꽂은.
+LUCA: Come sono belle, queste anatre sul fiume! Guardi, la più piccola corre dietro alla madre.
+> 강 위의 오리들이 정말 예뻐요! 보세요, 가장 작은 녀석이 어미를 쫓아 달려요.
+LUCA: Non sa nemmeno dove va. Mi piace il rumore del fiume, giudice. E mi piacciono i vecchi che parlano per immagini.
+> 어디 가는지도 몰라요. 강물 소리가 좋아요, 판사님. 그림으로 말하는 어른들도 좋고요.
+MARINELLI: Ah, e se ti stai chiedendo da dove salti fuori un nome simile, l'ho letto su un giornale: sono la mia unica indiscrezione.
+> 아, 그런 이름이 어디서 튀어나왔나 궁금하다면 신문에서 읽었네. 내 유일한 무분별일세.
+MARINELLI: Un vecchio pensionato non ha fonti, ha edicole.
+> 늙은 연금 수급자에게는 정보원이 없고 가판대가 있지.
+MARINELLI: Luca, grazie di essere venuto. Sei un uomo che sa stare a tavola, e non è poco.
+> 루카, 와 줘서 고맙네. 식탁에 앉을 줄 아는 사람이지, 적은 일이 아니야.
+MARINELLI: Salutami Aldo e Teresa, ovunque siano.
+> 알도와 테레사에게 안부 전해 주게, 어디에 있든.
+LUCA: Lo farò volentieri, giudice. E grazie per i carciofi.
+> 기꺼이 전하겠습니다, 판사님. 아티초크 고맙습니다.
+LUCA: Sono stati i migliori di quest'anno, e lo dico sul serio. A tavola non mi viene mai da fare l'attore.
+> 올해 최고였고 진심이에요. 식탁에서는 배우 노릇이 되지 않아서요.
 # SCENE 8 — TELEFONATA DA TODI [일상]
-TERESA: Luca, tesoro, sono io, ti chiamo dal telefono della casa, quello fisso con il filo lungo che tuo padre usa come microfono. Come stai? Hai mangiato? Non rispondere «sì» se hai mangiato un panino sul tram, perché lo capisco dalla voce.
-> 루카, 얘야, 나야. 집 전화로 거는 거야, 네 아버지가 마이크처럼 쓰는 줄 긴 유선 전화. 어때? 먹었니? 트램에서 샌드위치 먹었으면 «응»이라고 하지 마. 목소리로 알아.
-LUCA: Mamma, ho mangiato carciofi alla giudia, supplì, e una cacio e pepe che mi ha quasi commosso. Ti sembrerà strano, ma oggi mi sono comportato bene, e in più sono tornato a piedi, lungo il fiume.
-> 엄마, 유대식 아티초크, 수플리, 그리고 나를 거의 울릴 뻔한 카초 에 페페를 먹었어요. 이상하겠지만 오늘은 얌전했고 게다가 강변을 따라 걸어서 돌아왔어요.
-TERESA: Allora sei stato in compagnia di qualcuno che mangia bene, e non voglio sapere chi. Qui a Todi la casa è piccola, ma ha una cucina con una finestra sulle colline, e io ho già fatto due torte, di cui una per i vicini, che sono gentili e non fanno domande.
-> 그럼 잘 먹는 누군가와 있었구나, 누군지는 알고 싶지 않아. 여기 토디 집은 작지만 언덕이 보이는 창이 있는 부엌이 있어서 벌써 케이크를 두 개 구웠어. 하나는 이웃 몫인데 친절하고 질문을 안 해.
-ALDO: Luca, figlio mio, fammi parlare, perché il telefono è mio finché la pasta non scuoce. Ho una notizia teatrale: il vicino ha un gallo che canta alle cinque, esattamente quando io dovrei dormire, e ho deciso di dargli una parte nella mia commedia. Si chiamerà «Il Gallo del Terzo Atto».
-> 루카, 내 아들아, 내가 말하게 해 줘. 파스타가 퍼지기 전까진 전화는 내 거니까. 연극적인 소식이 있어. 이웃에 새벽 다섯 시에 우는 수탉이 있는데 정확히 내가 자야 할 시간이야. 그래서 내 희극에 역할을 주기로 했어. 이름은 «제3막의 수탉».
-LUCA: Papà, ho una richiesta: se il gallo canta presto, lascia che canti, e non salire sul tetto per rispondere. E ricordatevi la frase di sicurezza: se Paola o Renato vi dicono «il bis è sempre un'illusione», il gallo non c'entra.
-> 아빠, 부탁이 있어요. 수탉이 일찍 울면 울게 두고 지붕에 올라가 대꾸하지 마세요. 그리고 안전 문장을 기억하세요. 파올라나 레나토가 «앙코르는 늘 환상이다»라고 하면 수탉은 상관없는 거예요.
-ALDO: Una battuta del suggeritore: la ricordo, e la ricordiamo tutti. Mi dispiace dirtelo, ma non posso recitarla senza sentire il pubblico, e qui il pubblico sono tre galline e un cane.
-> 프롬프터의 대사지. 기억해, 우리 모두 기억해. 미안하지만 관객 소리 없이는 못 읊는데 여기 관객은 암탉 셋에 개 한 마리야.
-TERESA: Ho ripreso il telefono, perché tuo padre ha il vizio di fare i discorsi. Luca, parlami un po' di te: non voglio sapere il lavoro, voglio sapere se dormi, se sei stanco, e se qualcuno ti ricorda di coprirti il collo.
-> 전화 다시 받았어. 네 아버지는 연설하는 버릇이 있어서. 루카, 너 얘기를 좀 해 줘. 일은 알고 싶지 않고 자는지, 피곤한지, 누가 목을 감싸라고 일러 주는지 알고 싶어.
-LUCA: Dormo quattro ore, ne servirebbero sei, ma oggi ne ho guadagnata una passeggiando. Mi ricordano di coprirmi il collo tre persone, e una di queste è Dario, che ha un debole per le sciarpe di lana.
-> 네 시간 자요, 여섯 시간은 필요하지만 오늘은 산책하며 한 시간 벌었어요. 목을 감싸라고 일러 주는 사람이 셋이고 그중 하나는 다리오예요. 울 목도리에 약해요.
-TERESA: Ringrazia Dario da parte mia, e digli che una volta ti porterà a casa per farmi sapere come si cucina un ragazzo con tante idee e poche ore di sonno. Un'ultima cosa: non ho paura, Luca, e lo dico io, che di solito ho paura di tutto. Tuo padre ha ragione: il suggeritore sta dietro, ma sa sempre la battuta.
-> 나 대신 다리오에게 고맙다고 전해 줘. 언제 널 집에 데려와서 생각은 많고 잠은 적은 청년을 어떻게 요리하는지 알려 달라고. 마지막으로, 난 겁나지 않아, 루카. 보통 모든 게 겁나는 내가 하는 말이야. 네 아버지 말이 맞아, 프롬프터는 뒤에 있지만 대사는 늘 알아.
-LUCA: Mi basta sentirlo, mamma. Domani mattina mando la lettera «P», come d'accordo, e mi aspetto la tua con il caffè. Un bacio a papà, e digli che il suo gallo avrà una recensione favorevole.
-> 그 말씀만으로 충분해요, 엄마. 내일 아침 약속대로 문자 «P»를 보내고 엄마 것을 커피와 함께 기다릴게요. 아빠께 뽀뽀해 주시고, 수탉이 호평받을 거라고 전해 주세요.
-TERESA: Te lo dico io: tuo padre ti manda un abbraccio da attore, e io ti mando uno da madre, che dura di più. Mangia la zuppa stasera, e non ti sedere con le spalle alla porta.
-> 내가 말해 줄게. 네 아버지는 배우의 포옹을 보내고 나는 어머니의 포옹을 보내. 더 오래가지. 오늘 저녁엔 수프를 먹고 문을 등지고 앉지 마.
-
+TERESA: Luca, tesoro, sono io. Ti chiamo dal telefono fisso, quello con il filo lungo.
+> 루카, 얘야, 나야. 집 전화로 거는 거야, 줄 긴 유선 전화.
+TERESA: Tuo padre lo usa come microfono. Come stai? Hai mangiato?
+> 네 아버지가 마이크처럼 쓰는 거. 어때? 먹었니?
+TERESA: Non dire «sì» se hai mangiato un panino sul tram. Lo capisco dalla voce.
+> 트램에서 샌드위치 먹었으면 «응»이라고 하지 마. 목소리로 알아.
+LUCA: Mamma, ho mangiato carciofi alla giudia, supplì e una cacio e pepe che mi ha quasi commosso.
+> 엄마, 유대식 아티초크, 수플리, 그리고 나를 거의 울릴 뻔한 카초 에 페페를 먹었어요.
+LUCA: Oggi mi sono comportato bene. E sono tornato a piedi, lungo il fiume.
+> 오늘은 얌전했어요. 게다가 강변을 따라 걸어서 돌아왔어요.
+TERESA: Allora sei stato con qualcuno che mangia bene. Non voglio sapere chi.
+> 그럼 잘 먹는 누군가와 있었구나. 누군지는 알고 싶지 않아.
+TERESA: Qui a Todi la casa è piccola, ma la cucina ha una finestra sulle colline.
+> 여기 토디 집은 작지만 부엌에 언덕이 보이는 창이 있어.
+ALDO: Luca, figlio mio, fammi parlare. Il telefono è mio finché la pasta non scuoce.
+> 루카, 내 아들아, 내가 말하게 해 줘. 파스타가 퍼지기 전까진 전화는 내 거야.
+ALDO: Una notizia teatrale! Il vicino ha un gallo che canta alle cinque, quando dovrei dormire.
+> 연극적인 소식이야! 이웃에 새벽 다섯 시에 우는 수탉이 있는데 내가 자야 할 시간이지.
+ALDO: Ho deciso di dargli una parte nella mia commedia. Si chiamerà «Il Gallo del Terzo Atto».
+> 그래서 내 희극에 역할을 주기로 했어. 이름은 «제3막의 수탉».
+LUCA: Ricordatevi la frase di sicurezza. Se Paola o Renato vi dicono «il bis è sempre un'illusione», il gallo non c'entra.
+> 안전 문장을 기억하세요. 파올라나 레나토가 «앙코르는 늘 환상이다»라고 하면 수탉은 상관없는 거예요.
+ALDO: Una battuta del suggeritore: la ricordiamo tutti.
+> 프롬프터의 대사지. 우리 모두 기억해.
+ALDO: Ma non posso recitarla senza il pubblico, e qui il pubblico sono tre galline e un cane.
+> 하지만 관객 없이는 못 읊는데, 여기 관객은 암탉 셋에 개 한 마리야.
+TERESA: Ho ripreso il telefono. Tuo padre ha il vizio di fare i discorsi.
+> 전화 다시 받았어. 네 아버지는 연설하는 버릇이 있어서.
+TERESA: Luca, parlami un po' di te. Non voglio sapere il lavoro.
+> 루카, 너 얘기를 좀 해 줘. 일은 알고 싶지 않아.
+TERESA: Voglio sapere se dormi, se sei stanco, e se qualcuno ti ricorda di coprirti il collo.
+> 자는지, 피곤한지, 누가 목을 감싸라고 일러 주는지 알고 싶어.
+LUCA: Dormo quattro ore, ne servirebbero sei. Oggi ne ho guadagnata una, passeggiando.
+> 네 시간 자요, 여섯 시간은 필요하지만요. 오늘은 산책하며 한 시간 벌었어요.
+LUCA: Mi ricordano di coprirmi il collo tre persone. Una è Dario, che ha un debole per le sciarpe di lana.
+> 목을 감싸라고 일러 주는 사람이 셋이에요. 하나는 다리오인데, 울 목도리에 약해요.
+TERESA: Ringrazia Dario da parte mia.
+> 나 대신 다리오에게 고맙다고 전해 줘.
+TERESA: E digli di portarti a casa, una volta. Voglio sapere come si cucina un ragazzo con tante idee e poche ore di sonno.
+> 그리고 언제 널 집에 데려오라고 해. 생각은 많고 잠은 적은 청년을 어떻게 요리하는지 알고 싶어.
+TERESA: Un'ultima cosa: non ho paura, Luca. E lo dico io, che di solito ho paura di tutto.
+> 마지막으로, 난 겁나지 않아, 루카. 보통 모든 게 겁나는 내가 하는 말이야.
+TERESA: Tuo padre ha ragione: il suggeritore sta dietro, ma sa sempre la battuta.
+> 네 아버지 말이 맞아. 프롬프터는 뒤에 있지만 대사는 늘 알아.
+LUCA: Mi basta sentirlo, mamma. Domani mattina mando la lettera «P», come d'accordo, e aspetto la tua con il caffè.
+> 그 말씀만으로 충분해요, 엄마. 내일 아침 약속대로 문자 «P»를 보내고 엄마 것을 커피와 함께 기다릴게요.
+LUCA: Un bacio a papà, e digli che il suo gallo avrà una recensione favorevole.
+> 아빠께 뽀뽀해 주시고, 수탉이 호평받을 거라고 전해 주세요.
+TERESA: Tuo padre ti manda un abbraccio da attore, e io uno da madre, che dura di più.
+> 네 아버지는 배우의 포옹을 보내고 나는 어머니의 포옹을 보내. 더 오래가지.
+TERESA: Mangia la zuppa stasera, e non ti sedere con le spalle alla porta.
+> 오늘 저녁엔 수프를 먹고 문을 등지고 앉지 마.
 # SCENE 9 — LA TRASCRIZIONE
-DARIO: Eccoci, sabato sera, sala analisi, trascrizione di 83 minuti con le ore del nastro a margine, due caffè e un panino per me che a mezzogiorno ho sentito carciofi per due ore senza mangiarne uno. Luca, sei andato bene: non hai detto «Milano», non hai detto nessun nome, e non hai dovuto dire «Sipario».
-> 토요일 저녁 분석실이에요. 가장자리에 테이프 시각이 있는 83분짜리 녹취록, 커피 두 잔, 정오에 두 시간 동안 아티초크 얘기만 듣고 하나도 못 먹은 저를 위한 샌드위치 하나. 루카, 잘했어요. «밀라노»라는 말도, 이름도 안 했고 «Sipario»도 안 했어요.
-VITTORIA: Prima di leggere, ricordate il metodo: citazione esatta, ora del nastro, due spiegazioni, e una colonna «Che cosa non so». Non ci sono conclusioni stasera, ci sono ipotesi con la matita. Luca, comincia dalla linea di base, perché senza quella il resto è rumore.
-> 읽기 전에 방법을 기억해. 정확한 인용, 테이프 시각, 두 가지 설명, 그리고 «내가 모르는 것» 칸. 오늘 저녁엔 결론이 없고 연필로 쓴 가설이 있어. 루카, 기준선부터 시작해. 그게 없으면 나머지는 소음이야.
-LUCA: Linea di base, primi dieci minuti, argomento facile: cibo e famiglia. Marinelli parla in frasi lunghe, spesso con tre subordinate, usa il passato e il presente senza difficoltà, dice molto «io» quando racconta un aneddoto, e dà dettagli piacevoli e inutili: il carciofo, il gomito, il padre. È un uomo che ama essere guardato mentre racconta.
-> 기준선, 처음 십 분, 쉬운 주제, 음식과 가족이에요. 마리넬리는 종속절 셋이 이어지는 긴 문장으로 말하고 과거와 현재를 어려움 없이 쓰며 일화를 말할 때 «io»를 많이 쓰고, 즐겁지만 쓸모없는 세부를 줘요. 아티초크, 팔꿈치, 아버지. 이야기할 때 보이는 걸 좋아하는 사람이에요.
-MARIA: Da questa linea cerco gli scarti, e l'ho fatto con la penna rossa. Il primo che mi colpisce è al minuto trentuno: «Non che io abbia mai avuto una penna blu in mano per quei libri». Nessuno gli aveva chiesto se l'avesse mai avuta.
-> 이 선에서 어긋남을 찾았고 붉은 펜으로 표시했어. 처음 눈에 띄는 건 31분이야. «Non che io abbia mai avuto una penna blu in mano per quei libri.» 아무도 그가 그걸 쥔 적이 있느냐고 묻지 않았어.
-DARIO: È una smentita non richiesta, e subito prima c'era «io non sono mai stato un uomo da conti, nemmeno quelli di casa». Due negazioni in tre frasi su una cosa su cui nessuno lo accusava. Spiegazione A: ha paura di essere sospettato. Spiegazione B: è un giudice, e i giudici precisano per riflesso, anche quando nessuno li interroga.
-> 요구되지 않은 부인이에요. 바로 앞에 «io non sono mai stato un uomo da conti, nemmeno quelli di casa»도 있었어요. 아무도 그를 의심하지 않던 일에 대해 세 문장 안에 부정이 둘이에요. 설명 A, 의심받을까 두려워한다. 설명 B, 판사라서 아무도 신문하지 않을 때도 반사적으로 단서를 단다.
-LUCA: Ho trovato qualcosa a favore di B nei primi dieci minuti: al minuto quattro dice «io, a dire il vero, non ho mai bevuto» senza che gliel'avessi chiesto, a proposito del vino. È uno che precisa senza essere interrogato. Quindi la smentita al minuto trentuno cala di peso, anche se non sparisce.
-> B에 유리한 걸 처음 십 분에서 찾았어요. 4분에 와인 얘기를 하며 제가 묻지도 않았는데 «io, a dire il vero, non ho mai bevuto»라고 했어요. 신문받지 않아도 단서를 다는 사람이에요. 그래서 31분의 부인은 무게가 줄었지만 사라지진 않아요.
-VITTORIA: Bravo, e questo è il lavoro: non cancellare il segnale, pesarlo contro la linea di base. Seconda cosa, Maria.
-> 잘했어, 그게 일이야. 신호를 지우는 게 아니라 기준선과 비교해 무게를 다는 것. 두 번째, 마리아.
-MARIA: Il tempo dei verbi. Quando parla delle contabilità in blu, comincia con «si usava», poi passa a «si usa ancora», poi a «io l'ho vista in un paio di fascicoli, a quei tempi». Dal minuto trentadue al trentacinque cambia soggetto: prima un «si» impersonale, poi un «io». Poi ritorna a «si contava, si segnava, si lasciava stare», di nuovo impersonale.
-> 동사 시제예요. 파란 장부 얘기를 할 때 «si usava»로 시작해 «si usa ancora»로, 그다음 «io l'ho vista in un paio di fascicoli, a quei tempi»로 가요. 32분부터 35분까지 주어가 바뀌어요. 먼저 비인칭 «si», 다음에 «io», 그다음 다시 «si contava, si segnava, si lasciava stare», 다시 비인칭이에요.
-DARIO: E «a quei tempi» è tempo che manca: non dice «negli anni Ottanta», non dice «prima del duemila». Al contrario, sul 14 marzo del 1987 e la pasticceria di Torpignattara dà un dettaglio perfetto, fino alla macchia di caffè a forma di Sardegna. Un aneddoto con quattro dettagli, e subito dopo «negli anni ha continuato a succedere», senza data.
-> «a quei tempi»는 빠진 시간이에요. «80년대에»나 «2000년 이전에»라고 하지 않아요. 반대로 1987년 3월 14일 토르피냐타라 제과점은 사르데냐 모양 커피 얼룩까지 완벽한 세부를 줘요. 네 가지 세부의 일화, 그리고 바로 뒤 «negli anni ha continuato a succedere», 날짜 없이.
-LUCA: Spiegazione A: un racconto sicuro e dettagliato su un fatto lontano, innocuo, per coprire il periodo vago dopo. Spiegazione B: un uomo di settant'anni ricorda il 1987 meglio dello scorso mese, e ha un aneddoto buono da raccontare, perché lo racconta da trent'anni. Non posso scegliere tra A e B senza un terzo dato.
-> 설명 A, 먼 무해한 사건은 확신 있게 자세히 말해서 그 뒤 모호한 시기를 덮는 것. 설명 B, 일흔 살이 지난달보다 1987년을 더 잘 기억하고 삼십 년째 하는 좋은 일화이기에 말하는 것. 세 번째 자료 없이는 A와 B 중 고를 수 없어요.
-VITTORIA: Mi piace che tu lo dica: non scegli. Terza cosa, quella che a me interessa di più, perché riguarda ciò che hai detto tu. Dario?
-> 네가 그렇게 말해서 좋아, 고르지 않는 것. 세 번째는 내가 가장 관심 있는 거야, 네가 한 말에 관한 거니까. 다리오?
-DARIO: Ripetizione. Tu hai detto, al minuto trentanove: «Troppe righe in blu»: ripetuto soltanto per essere sicuro. Lui l'aveva detto per primo, quindi non è tua l'etichetta. Invece l'etichetta mia, quella di Vittoria, «un'agenzia, carte e conti, niente che ti farebbe ridere», lui l'ha ripetuta quasi intera al minuto dodici: «carte e conti, e niente che mi farebbe ridere».
-> 반복이에요. 39분에 당신이 «Troppe righe in blu»라고 말했는데 확인하려고 되풀이한 것이었고 그가 먼저 한 말이라 꼬리표는 당신 게 아니에요. 반면 제 꼬리표, 비토리아의 «un'agenzia, carte e conti, niente che ti farebbe ridere»는 그가 12분에 거의 통째로 되풀이했어요. «carte e conti, e niente che mi farebbe ridere».
-MARIA: Il «niente che mi farebbe ridere» ripetuto è un classico della conversazione: chi ripete le tue parole vuole dirti «ti ascolto». Ma è anche il modo in cui si prende tempo. Allo stesso minuto dice «allora è una cosa seria», e questo non c'era nel tuo testo: l'ha aggiunto lui.
-> 되풀이한 «niente che mi farebbe ridere»는 대화의 전형이에요. 당신 말을 되풀이하는 사람은 «듣고 있어요»라고 말하려는 거죠. 하지만 시간을 버는 방법이기도 해요. 같은 순간에 «allora è una cosa seria»라고 했는데 당신 문장엔 없던 말이에요. 그가 덧붙였어요.
-LUCA: Dunque da una frase piccola che gli ho dato, lui ha dedotto «una cosa seria». Spiegazione A: ha fiutato che nascondo qualcosa. Spiegazione B: è un giudice, e ha dedotto da un uomo che dice «non è niente» che sia qualcosa, come un cuoco che dice «non è niente» quando bolle l'acqua.
-> 제가 준 작은 문장에서 그는 «진지한 일»을 추론했네요. 설명 A, 제가 뭔가 숨긴다고 냄새를 맡았다. 설명 B, 판사라서 «별일 아니에요»라고 하는 사람에게서 뭔가가 있다고 추론한 것이다, 물이 끓는데 «별일 아니야»라고 하는 요리사처럼.
-VITTORIA: E ora arriviamo al passo che mi tiene sveglia. Dario, leggi il minuto cinquantasette, quello del ponte, con le parole esatte. Non vi dico quale sia, voglio che tu, Luca, mi dica se l'hai notato mentre lo sentivi.
-> 이제 나를 깨어 있게 하는 대목이야. 다리오, 다리 근처 57분을 정확한 말로 읽어. 어떤 건지는 말하지 않을게. 루카, 들으면서 알아챘는지 말해 줘.
-DARIO: «Il tuo Paschi suona vecchio, come un nome di quelli che dicono "famiglia" per non dire "debito"». E subito dopo, quando tu non rispondi, e parli delle anatre: «Ah, e se ti stai chiedendo da dove salti fuori un nome simile, l'ho letto su un giornale: sono la mia unica indiscrezione».
-> «Il tuo Paschi suona vecchio, come un nome di quelli che dicono "famiglia" per non dire "debito"». 그리고 바로 뒤, 당신이 대답하지 않고 오리 얘기를 할 때 «Ah, e se ti stai chiedendo da dove salti fuori un nome simile, l'ho letto su un giornale: sono la mia unica indiscrezione».
-LUCA: L'ho notato nello stesso istante, e per questo ho parlato delle anatre: ho avuto paura che la mia faccia dicesse qualcosa prima di me. Il nome «Paschi» non l'ho mai pronunciato in tutta la giornata. Ho detto «un'agenzia», una sola volta, e la parola «Paschi» non l'ho nemmeno pensata ad alta voce.
-> 같은 순간 알아챘고 그래서 오리 얘기를 했어요. 제 얼굴이 저보다 먼저 뭔가 말할까 봐 겁났거든요. «파스키»라는 이름은 하루 종일 한 번도 입에 올리지 않았어요. «un'agenzia»는 한 번 말했고 «파스키»는 소리 내어 생각조차 하지 않았어요.
-DARIO: Ho controllato il nastro tre volte con il programma di ricerca, parola per parola: nessuna occorrenza di «Paschi» nelle tue frasi, nessuna di «Alberto», nessuna di «Lumière», nessuna di «modelle». Il nome entra nel pranzo per la prima volta alle 14.19, con la sua voce.
-> 검색 프로그램으로 테이프를 세 번 확인했어요, 낱말 하나하나. 당신 문장에는 «Paschi», «Alberto», «Lumière», «modelle» 어느 것도 한 번도 없어요. 그 이름은 14시 19분, 그의 목소리로 처음 점심에 들어와요.
-VITTORIA: Fermiamoci con le ipotesi, perché adesso ci serve disciplina e non fantasia. Ipotesi uno: l'ha davvero letto su un giornale. Dario, cerca: quante volte compare «Paschi» in un articolo pubblico associato a un'agenzia di Milano, e con la parola «famiglia»?
-> 가설을 멈추자. 지금 필요한 건 상상이 아니라 규율이야. 가설 하나, 정말 신문에서 읽었다. 다리오, 찾아봐. «Paschi»가 밀라노 에이전시와 함께, 그리고 «famiglia»라는 말과 함께 공개 기사에 몇 번 나오지?
-DARIO: Fatto prima di cena, con tre ricerche: due articoli di cronaca locale in cinque anni, uno su una sfilata benefica, uno su una nomina in una camera di commercio, in cui il suo nome compare senza «agenzia di modelle» e senza «famiglia». La parola «famiglia» tra virgolette, detta da lui, non la trovo in nessun testo pubblico.
-> 저녁 전에 검색 세 번으로 해 봤어요. 오 년간 지역 기사 두 건, 하나는 자선 패션쇼, 하나는 상공회의소 임명 관련인데 그의 이름은 «모델 에이전시»도 «famiglia»도 없이 나와요. 따옴표 속 «famiglia», 그가 쓰는 그 말은 어떤 공개 텍스트에도 못 찾았어요.
-VITTORIA: Ipotesi due: Marinelli ha una fonte in Procura, o nell'ambiente di Milano, o a Torino. Ipotesi tre: ha una fonte tra noi. Non lo scrivo con un punto: lo scrivo con un punto interrogativo, tre volte, e lo metto nella colonna «Che cosa non so». Luca, che cosa ti dice la pancia?
-> 가설 둘, 마리넬리에게 검찰이나 밀라노 쪽이나 토리노 쪽에 정보원이 있다. 가설 셋, 우리 안에 정보원이 있다. 마침표로 쓰지 않고 물음표 셋으로 써서 «내가 모르는 것» 칸에 넣을게. 루카, 직감은 뭐라고 하지?
-LUCA: La pancia mi dice «giovedì il giudice sapeva» e «oggi il giudice ha scelto di dirlo». Ma è la pancia: è piena di carciofi, e ha un debole per i vecchi maestri. Scriverei soltanto: il nome è uscito prima da lui che da noi, e non è provato da dove viene.
-> 직감은 «판사님은 목요일에 알았다»와 «오늘 판사님은 그걸 말하기로 했다»라고 해요. 하지만 직감이니 아티초크로 가득 차 있고 옛 스승에게 약해요. 이렇게만 적겠어요. 이름은 우리보다 그에게서 먼저 나왔고 어디서 왔는지는 증명되지 않았다.
-DARIO: E l'ultimo, prima del dolce: «Salutami Aldo e Teresa, ovunque siano». Parola per parola, identica alla frase di settembre. Spiegazione A: una formula di cortesia che usa sempre. Spiegazione B: è una frase che dice per ricordarti che sa che non sono a casa. Non so decidere, e non devo.
-> 디저트 전 마지막이에요. «Salutami Aldo e Teresa, ovunque siano». 9월의 문장과 낱말 하나 안 다르게 같아요. 설명 A, 늘 쓰는 예의 문구. 설명 B, 두 분이 집에 없다는 걸 안다는 걸 상기시키려는 말. 정할 수 없고, 정할 필요도 없어요.
-VITTORIA: Anche questo con la matita. Vi dico perché: la tentazione è di mettere insieme «Paschi», «ovunque siano» e «ho dei fastidi di salute» e vedere un disegno. Ma tre punti nel buio fanno sempre un triangolo, e un triangolo non è un fatto.
-> 이것도 연필로. 이유를 말할게. «Paschi», «ovunque siano», «건강이 안 좋다»를 합쳐서 그림을 보려는 유혹이 있어. 하지만 어둠 속 세 점은 늘 삼각형을 이루고 삼각형은 사실이 아니야.
-MARIA: Aggiungo un'osservazione di metodo: se vogliamo che la sua frase pesi, dobbiamo sapere che cosa fa con le altre persone. Cioè un'altra conversazione, un altro tavolo, un altro giorno. Altrimenti stiamo giudicando un uomo su una linea di base di ottantatré minuti.
-> 방법에 관한 관찰을 덧붙일게. 그의 문장이 무게를 가지려면 다른 사람들과는 어떻게 하는지 알아야 해. 다른 대화, 다른 식탁, 다른 날. 그렇지 않으면 83분짜리 기준선으로 사람을 판단하게 돼.
-DARIO: Siamo d'accordo: tre colonne, citazione, due spiegazioni, e «che cosa non so». La parola «Paschi» la metto in rosso, ma sul quaderno scrivo accanto «non prova nulla, ma è un fatto del nastro». Chi lo legge tra un anno deve capire che abbiamo cercato di non barare.
-> 동의해요. 세 칸, 인용, 두 설명, «내가 모르는 것». «Paschi»는 붉게 칠하지만 공책에는 옆에 «아무것도 증명하지 않지만 테이프의 사실이다»라고 써요. 일 년 뒤 읽는 사람이 우리가 속이지 않으려 애썼다는 걸 알아야 하니까요.
-VITTORIA: E nella nota di servizio, per Fabbri, scrivo che il pranzo si è svolto nei limiti dell'autorizzazione, che il nostro uomo non ha dato nomi, e che il nome «Paschi» è stato pronunciato per primo dal soggetto. Punto. Luca, mangia qualcosa, hai la faccia di uno che ha mangiato per due ore e non ha digerito niente.
-> 파브리에게 보내는 업무 메모에는 점심이 허가 한도 안에서 이뤄졌고 우리 사람이 이름을 주지 않았으며 «Paschi»라는 이름은 대상자가 먼저 말했다고 쓸게. 끝. 루카, 뭐 좀 먹어. 두 시간을 먹고도 아무것도 소화 못 한 사람의 얼굴이야.
-
+DARIO: Sabato sera, sala analisi. Trascrizione di 83 minuti, con le ore del nastro a margine.
+> 토요일 저녁, 분석실이에요. 가장자리에 테이프 시각이 있는 83분짜리 녹취록이고요.
+DARIO: Luca, sei andato bene. Non hai detto «Milano», non hai detto nessun nome.
+> 루카, 잘했어요. «밀라노»라는 말도, 이름도 하나 안 했어요.
+LUCA: E non ho dovuto dire «Sipario».
+> 그리고 «Sipario»도 안 해도 됐고.
+VITTORIA: Prima di leggere, ricordate il metodo: citazione esatta, ora del nastro, due spiegazioni.
+> 읽기 전에 방법을 기억해. 정확한 인용, 테이프 시각, 두 가지 설명.
+VITTORIA: E una colonna: «Che cosa non so». Stasera non ci sono conclusioni, ci sono ipotesi con la matita.
+> 그리고 «내가 모르는 것» 칸. 오늘 저녁엔 결론이 없고 연필로 쓴 가설이 있어.
+VITTORIA: Luca, comincia dalla linea di base. Senza quella il resto è rumore.
+> 루카, 기준선부터 시작해. 그게 없으면 나머지는 소음이야.
+LUCA: Primi dieci minuti, argomento facile: cibo e famiglia. Marinelli parla in frasi lunghe, spesso con tre subordinate.
+> 처음 십 분, 쉬운 주제, 음식과 가족이에요. 마리넬리는 종속절 셋이 이어지는 긴 문장으로 말해요.
+LUCA: Usa il passato e il presente senza difficoltà. Quando racconta un aneddoto dice molto «io».
+> 과거와 현재를 어려움 없이 쓰고, 일화를 말할 때는 «io»를 많이 써요.
+LUCA: Dà dettagli piacevoli e inutili: il carciofo, il gomito, il padre. È un uomo che ama essere guardato mentre racconta.
+> 즐겁지만 쓸모없는 세부를 줘요. 아티초크, 팔꿈치, 아버지. 이야기할 때 보이는 걸 좋아하는 사람이에요.
+MARIA: Da questa linea ho cercato gli scarti, con la penna rossa.
+> 이 선에서 어긋남을 찾았어, 붉은 펜으로.
+MARIA: Il primo è al minuto trentuno: «Non che io abbia mai avuto una penna blu in mano per quei libri».
+> 처음은 31분이야. «Non che io abbia mai avuto una penna blu in mano per quei libri.»
+MARIA: Nessuno gli aveva chiesto se l'avesse mai avuta.
+> 아무도 그가 그걸 쥔 적이 있느냐고 묻지 않았어.
+DARIO: È una smentita non richiesta. E subito prima c'era: «io non sono mai stato un uomo da conti, nemmeno quelli di casa».
+> 요구되지 않은 부인이에요. 바로 앞에 «io non sono mai stato un uomo da conti, nemmeno quelli di casa»도 있었어요.
+DARIO: Due negazioni in tre frasi, su una cosa di cui nessuno lo accusava.
+> 아무도 그를 의심하지 않던 일에 대해 세 문장 안에 부정이 둘이에요.
+LUCA: Spiegazione A?
+> 설명 A는?
+DARIO: Ha paura di essere sospettato.
+> 의심받을까 두려워한다.
+LUCA: Spiegazione B?
+> 설명 B는?
+DARIO: È un giudice. Precisa per riflesso, anche quando nessuno lo interroga.
+> 판사예요. 아무도 신문하지 않을 때도 반사적으로 단서를 달아요.
+LUCA: A favore di B ho trovato qualcosa nei primi dieci minuti.
+> B에 유리한 걸 처음 십 분에서 찾았어요.
+LUCA: Al minuto quattro, parlando del vino, dice: «io, a dire il vero, non ho mai bevuto».
+> 4분에 와인 얘기를 하며 «io, a dire il vero, non ho mai bevuto»라고 했어요.
+LUCA: Non gliel'avevo chiesto. Quindi la smentita del minuto trentuno cala di peso, anche se non sparisce.
+> 제가 묻지도 않았죠. 그래서 31분의 부인은 무게가 줄었지만 사라지진 않아요.
+VITTORIA: Bravo. Questo è il lavoro: non cancellare il segnale, pesarlo contro la linea di base. Seconda cosa, Maria.
+> 잘했어. 그게 일이야. 신호를 지우는 게 아니라 기준선과 비교해 무게를 다는 것. 두 번째, 마리아.
+MARIA: Il tempo dei verbi. Sulle contabilità in blu comincia con «si usava».
+> 동사 시제야. 파란 장부 얘기는 «si usava»로 시작해.
+MARIA: Poi passa a «si usa ancora». Poi: «io l'ho vista in un paio di fascicoli, a quei tempi».
+> 그다음 «si usa ancora», 그리고 «io l'ho vista in un paio di fascicoli, a quei tempi».
+MARIA: Sì. Cambia soggetto: prima un «si» impersonale, poi un «io».
+> 응. 주어가 바뀌어. 먼저 비인칭 «si», 그다음 «io».
+MARIA: Poi ritorna a «si contava, si segnava, si lasciava stare». Di nuovo impersonale.
+> 그다음 다시 «si contava, si segnava, si lasciava stare». 다시 비인칭이야.
+DARIO: E «a quei tempi» è tempo che manca. Non dice «negli anni Ottanta», non dice «prima del duemila».
+> «a quei tempi»는 빠진 시간이에요. «80년대에»나 «2000년 이전에»라고 하지 않아요.
+DARIO: Invece sul 14 marzo del 1987 dà un dettaglio perfetto: la pasticceria di Torpignattara, la macchia di caffè a forma di Sardegna.
+> 반면 1987년 3월 14일은 완벽한 세부를 줘요. 토르피냐타라 제과점, 사르데냐 모양 커피 얼룩.
+DARIO: Quattro dettagli, e subito dopo «negli anni ha continuato a succedere», senza data.
+> 네 가지 세부, 그리고 바로 뒤 «negli anni ha continuato a succedere», 날짜 없이.
+LUCA: Spiegazione A: un racconto sicuro su un fatto lontano e innocuo, per coprire il periodo vago dopo.
+> 설명 A, 먼 무해한 사건은 확신 있게 말해서 그 뒤 모호한 시기를 덮는 것.
+LUCA: Spiegazione B: ricorda il 1987 meglio del mese scorso, e racconta quell'aneddoto da trent'anni.
+> 설명 B, 지난달보다 1987년을 더 잘 기억하고, 그 일화를 삼십 년째 하는 것.
+LUCA: Non posso scegliere tra A e B senza un terzo dato.
+> 세 번째 자료 없이는 A와 B 중 고를 수 없어요.
+VITTORIA: Mi piace che tu lo dica: non scegli. Terza cosa, quella che mi interessa di più.
+> 네가 그렇게 말해서 좋아, 고르지 않는 것. 세 번째가 나한테 가장 흥미로워.
+VITTORIA: Riguarda ciò che hai detto tu. Dario?
+> 네가 한 말에 관한 거니까. 다리오?
+DARIO: Ripetizione. Al minuto trentanove hai detto: «Troppe righe in blu».
+> 반복이에요. 39분에 당신이 «Troppe righe in blu»라고 했어요.
+DARIO: L'hai ripetuto per essere sicuro, ma l'aveva detto lui per primo. Quindi non è un'etichetta tua.
+> 확인하려고 되풀이한 거고 그가 먼저 한 말이에요. 그러니 당신 꼬리표가 아니에요.
+DARIO: Quella di Vittoria: «un'agenzia, carte e conti, niente che ti farebbe ridere».
+> 비토리아의 «un'agenzia, carte e conti, niente che ti farebbe ridere».
+DARIO: Al minuto dodici lui l'ha ripetuta quasi intera: «carte e conti, e niente che mi farebbe ridere».
+> 12분에 그가 거의 통째로 되풀이했어요. «carte e conti, e niente che mi farebbe ridere».
+MARIA: Ripetere le tue parole è un classico: vuol dire «ti ascolto». Ma è anche un modo di prendere tempo.
+> 당신 말을 되풀이하는 건 전형이에요. «듣고 있어요»라는 뜻이죠. 하지만 시간을 버는 방법이기도 해요.
+MARIA: Allo stesso minuto dice: «allora è una cosa seria». Nel tuo testo non c'era. L'ha aggiunto lui.
+> 같은 순간에 «allora è una cosa seria»라고 했어. 네 문장엔 없던 말이야. 그가 덧붙였어.
+LUCA: Da una frase piccola, lui ha dedotto «una cosa seria». Spiegazione A: ha fiutato che nascondo qualcosa.
+> 제가 준 작은 문장에서 그는 «진지한 일»을 추론했네요. 설명 A, 제가 뭔가 숨긴다고 냄새를 맡았다.
+LUCA: Spiegazione B: da uno che dice «non è niente» deduce che sia qualcosa, come con un cuoco davanti all'acqua che bolle.
+> 설명 B, «별일 아니에요»라고 하는 사람에게서 뭔가 있다고 추론한 것, 물이 끓는데 «별일 아니야»라고 하는 요리사처럼.
+VITTORIA: Ora arriviamo al passo che mi tiene sveglia. Dario, leggi il minuto cinquantasette, quello del ponte, con le parole esatte.
+> 이제 나를 깨어 있게 하는 대목이야. 다리오, 다리 근처 57분을 정확한 말로 읽어.
+VITTORIA: Luca, dimmi se l'hai notato mentre lo sentivi.
+> 루카, 들으면서 알아챘는지 말해 줘.
+DARIO: «Il tuo Paschi suona vecchio, come un nome di quelli che dicono "famiglia" per non dire "debito"».
+> 읽을게요. «Il tuo Paschi suona vecchio, come un nome di quelli che dicono "famiglia" per non dire "debito"».
+DARIO: Poi, sulle anatre: «Ah, e se ti stai chiedendo da dove salti fuori un nome simile, l'ho letto su un giornale: sono la mia unica indiscrezione».
+> 오리 얘기 때요. «Ah, e se ti stai chiedendo da dove salti fuori un nome simile, l'ho letto su un giornale: sono la mia unica indiscrezione».
+LUCA: L'ho notato nello stesso istante. Per questo ho parlato delle anatre. Avevo paura che la mia faccia dicesse qualcosa prima di me.
+> 같은 순간 알아챘어요. 그래서 오리 얘기를 한 거예요. 제 얼굴이 저보다 먼저 뭔가 말할까 봐 겁났거든요.
+LUCA: Il nome «Paschi» non l'ho mai pronunciato, in tutta la giornata.
+> «파스키»라는 이름은 하루 종일 한 번도 입에 올리지 않았어요.
+LUCA: Ho detto «un'agenzia» una volta sola. «Paschi» non l'ho nemmeno pensato ad alta voce.
+> «un'agenzia»는 한 번만 말했고 «파스키»는 소리 내어 생각조차 하지 않았어요.
+DARIO: Ho controllato il nastro tre volte con il programma di ricerca, parola per parola.
+> 검색 프로그램으로 테이프를 세 번 확인했어요, 낱말 하나하나.
+DARIO: Nessuna occorrenza di «Paschi» nelle tue frasi, nessuna di «Alberto», di «Lumière», di «modelle».
+> 당신 문장에는 «Paschi», «Alberto», «Lumière», «modelle» 어느 것도 한 번도 없어요.
+DARIO: Il nome entra nel pranzo per la prima volta alle 14.19, con la sua voce.
+> 그 이름은 14시 19분, 그의 목소리로 처음 점심에 들어와요.
+VITTORIA: Fermiamoci con le ipotesi. Adesso ci serve disciplina, non fantasia. Ipotesi uno: l'ha davvero letto su un giornale. Dario, cerca.
+> 가설은 멈추자. 지금 필요한 건 상상이 아니라 규율이야. 가설 하나, 정말 신문에서 읽었다. 다리오, 찾아봐.
+VITTORIA: Quante volte compare «Paschi» in un articolo pubblico associato a un'agenzia di Milano, e alla parola «famiglia»?
+> «Paschi»가 밀라노 에이전시, 그리고 «famiglia»라는 말과 함께 공개 기사에 몇 번 나오지?
+DARIO: L'ho fatto prima di cena, con tre ricerche. Due articoli di cronaca locale in cinque anni.
+> 저녁 전에 검색 세 번으로 해 봤어요. 오 년간 지역 기사 두 건이에요.
+DARIO: Senza «agenzia di modelle» e senza «famiglia».
+> «모델 에이전시»도 «famiglia»도 없이요.
+DARIO: La parola «famiglia» tra virgolette, come l'ha usata lui, non la trovo in nessun testo pubblico.
+> 그가 쓴 것처럼 따옴표 속 «famiglia»는 어떤 공개 텍스트에도 못 찾았어요.
+VITTORIA: Ipotesi due: Marinelli ha una fonte in Procura, o a Milano, o a Torino. Ipotesi tre: ha una fonte tra noi.
+> 가설 둘, 마리넬리에게 검찰이나 밀라노, 토리노 쪽 정보원이 있다. 가설 셋, 우리 안에 정보원이 있다.
+VITTORIA: Non le scrivo con un punto. Le scrivo con un punto interrogativo, tre volte, nella colonna «Che cosa non so».
+> 마침표로 쓰지 않아. 물음표 셋으로 «내가 모르는 것» 칸에 쓸 거야.
+VITTORIA: Luca, che cosa ti dice la pancia?
+> 루카, 직감은 뭐라고 하지?
+LUCA: La pancia dice: «giovedì il giudice sapeva» e «oggi ha scelto di dirlo».
+> 직감은 «판사님은 목요일에 알았다», «오늘 그걸 말하기로 했다»라고 해요.
+LUCA: Ma è piena di carciofi, e ha un debole per i vecchi maestri.
+> 하지만 아티초크로 가득 차 있고 옛 스승에게 약해요.
+LUCA: Scriverei soltanto: il nome è uscito prima da lui che da noi, e non è provato da dove viene.
+> 이렇게만 적겠어요. 이름은 우리보다 그에게서 먼저 나왔고, 어디서 왔는지는 증명되지 않았다.
+DARIO: E l'ultimo, prima del dolce: «Salutami Aldo e Teresa, ovunque siano». Parola per parola, identica alla frase di settembre.
+> 디저트 전 마지막이에요. «Salutami Aldo e Teresa, ovunque siano». 9월의 문장과 낱말 하나 안 다르게 같아요.
+DARIO: A: una formula di cortesia che usa sempre. B: una frase per ricordarti che sa che non sono a casa.
+> A, 늘 쓰는 예의 문구. B, 두 분이 집에 없다는 걸 안다고 상기시키려는 말.
+DARIO: Non so decidere, e non devo.
+> 정할 수 없고, 정할 필요도 없어요.
+VITTORIA: Anche questo con la matita. La tentazione è mettere insieme «Paschi», «ovunque siano» e «ho qualche fastidio di salute».
+> 이것도 연필로. 유혹은 «Paschi», «ovunque siano», «건강이 안 좋다»를 합치는 거야.
+VITTORIA: Si vede un disegno. Ma tre punti nel buio fanno sempre un triangolo, e un triangolo non è un fatto.
+> 그림이 보이거든. 하지만 어둠 속 세 점은 늘 삼각형을 이루고, 삼각형은 사실이 아니야.
+DARIO: D'accordo: tre colonne, citazione, due spiegazioni, e «che cosa non so».
+> 동의해요. 세 칸, 인용, 두 설명, «내가 모르는 것».
+DARIO: «Paschi» lo metto in rosso. Sul quaderno scrivo accanto: «non prova nulla, ma è un fatto del nastro».
+> «Paschi»는 붉게 칠하고 공책 옆에 «아무것도 증명하지 않지만 테이프의 사실이다»라고 써요.
+DARIO: Chi lo legge tra un anno deve capire che abbiamo cercato di non barare.
+> 일 년 뒤 읽는 사람이 우리가 속이지 않으려 애썼다는 걸 알아야 하니까요.
+VITTORIA: Nella nota di servizio per Fabbri scrivo che il pranzo si è svolto nei limiti dell'autorizzazione.
+> 파브리에게 보내는 업무 메모에는 점심이 허가 한도 안에서 이뤄졌다고 쓸게.
+VITTORIA: Che il nostro uomo non ha dato nomi, e che «Paschi» è stato pronunciato per primo dal soggetto. Punto.
+> 우리 사람이 이름을 주지 않았고, «Paschi»는 대상자가 먼저 말했다고. 끝.
+VITTORIA: Luca, mangia qualcosa. Hai la faccia di uno che ha mangiato per due ore e non ha digerito niente.
+> 루카, 뭐 좀 먹어. 두 시간을 먹고도 아무것도 소화 못 한 사람의 얼굴이야.
 # SCENE 10 — UN BIGLIETTO SENZA FIRMA
-MARIA: Luca, scusa il ritardo del messaggio: ho appena avuto Osvaldo dal bar dei Navigli. Stamattina alle sei e mezza una ragazza è entrata, ha preso un cornetto senza mangiarlo, e ha lasciato un tovagliolo piegato in quattro, con il tuo nome e senza il suo.
-> 루카, 메시지 늦어서 미안해. 방금 나빌리 바의 오스발도에게 연락을 받았어. 오늘 아침 여섯 시 반에 한 아가씨가 들어와 코르네토를 시키고 먹지 않고 갔고 네 이름이 적히고 자기 이름은 없는 네 번 접은 냅킨을 남겼대.
-LUCA: Leggi, per favore, parola per parola, senza riassumere: oggi ho imparato quanto è pericoloso un riassunto fatto con la fretta.
-> 읽어 줘, 요약하지 말고 낱말 하나하나. 오늘 서두른 요약이 얼마나 위험한지 배웠으니까.
-MARIA: «Signor Benedetti. Mi hanno fatto dire una cosa che non era vera. Non so più come si dice. Domani le spiego, se arrivo. Le cime di rapa non erano mie.» Non c'è firma, la penna è blu, e in fondo c'è un segno che può essere una «G» oppure una lanterna fatta male.
-> «베네데티 씨. 사실이 아닌 말을 하게 만들었어요. 이제 어떻게 말하는지도 모르겠어요. 내일 설명할게요, 올 수 있다면. 순무 잎은 제 것이 아니었어요.» 서명은 없고 펜은 파랑이고 맨 끝에 «G»일 수도, 서툴게 그린 등불일 수도 있는 표시가 있어.
-LUCA: «Mi hanno fatto dire»: è una frase in cui il soggetto che parla scompare, e quello che comanda non ha un nome. Poi «non so più come si dice», e «se arrivo», un condizionale su una cosa che dovrebbe essere semplice, perché camminare fino a un bar non richiede un «se».
-> «Mi hanno fatto dire», 말하는 주어가 사라지고 지시하는 주어에 이름이 없는 문장이에요. 그다음 «non so più come si dice», 그리고 «se arrivo», 간단해야 할 일에 붙은 조건. 바까지 걷는 데 «만약»이 필요하지 않으니까요.
-MARIA: E «Le cime di rapa non erano mie»: è la frase che avevate concordato, con una negazione dentro. Se ti dico che non lo so, ti dico il vero: potrebbe voler dire «sono libera», potrebbe voler dire «non mi fido di me». Anche questo, per ora, non lo posso scrivere come fatto.
-> 그리고 «Le cime di rapa non erano mie», 약속한 문장인데 안에 부정이 들어갔어. 모른다고 말하면 사실을 말하는 거야. «나는 자유롭다»는 뜻일 수도, «나를 못 믿겠다»는 뜻일 수도 있어. 이것도 지금은 사실로 쓸 수 없어.
-LUCA: Domani alle sei e mezza sarò al bar, e non voglio arrivare con una teoria in tasca. Ho una giornata di carciofi nello stomaco, un giudice nelle orecchie, e una ragazza nel pensiero: tre voci, e una soltanto che mi ha chiesto aiuto.
-> 내일 여섯 시 반에 바에 있을게요. 호주머니에 이론을 넣고 가고 싶지 않아요. 위장에는 아티초크 하루치, 귀에는 판사님, 생각에는 한 아가씨. 목소리가 셋이고 도움을 청한 건 하나뿐이에요.
-VITTORIA: Prima del bar, alle cinque, alla sala: arriveremo con le tre ipotesi sul tavolo, perché una frase come quella è una crepa, e le crepe si allargano da sole se uno ci mette dentro l'ansia. Dario, preparati, e porta il pane, quello vero.
-> 바 가기 전, 다섯 시에 분석실에서 보자. 세 가설을 책상에 올려 두고 가자. 그런 문장은 금이고, 금은 거기에 불안을 넣으면 저절로 넓어지니까. 다리오, 준비하고 진짜 빵을 가져와.
+MARIA: Luca, scusa il ritardo del messaggio. Ho appena avuto Osvaldo, dal bar dei Navigli.
+> 루카, 메시지 늦어서 미안해. 방금 나빌리 바의 오스발도에게 연락을 받았어.
+MARIA: Stamattina alle sei e mezza è entrata una ragazza. Ha preso un cornetto senza mangiarlo.
+> 오늘 아침 여섯 시 반에 한 아가씨가 들어왔대. 코르네토를 시키고 먹지 않았고.
+MARIA: Ha lasciato un tovagliolo piegato in quattro, con il tuo nome e senza il suo.
+> 네 이름이 적히고 자기 이름은 없는, 네 번 접은 냅킨을 남겼대.
+LUCA: Leggi, per favore, parola per parola, senza riassumere.
+> 읽어 줘, 요약하지 말고 낱말 하나하나.
+MARIA: «Signor Benedetti. Mi hanno fatto dire una cosa che non era vera.»
+> «베네데티 씨. 사실이 아닌 말을 하게 만들었어요.»
+MARIA: «Non so più come si dice. Domani le spiego, se arrivo.» «Le cime di rapa non erano mie.»
+> «이제 어떻게 말하는지도 모르겠어요. 내일 설명할게요, 올 수 있다면.» «순무 잎은 제 것이 아니었어요.»
+MARIA: No. La penna è blu, e in fondo c'è un segno. Può essere una «G», oppure una lanterna fatta male.
+> 아니. 펜은 파랑이고, 맨 끝에 표시가 하나 있어. «G»일 수도, 서툴게 그린 등불일 수도 있어.
+LUCA: «Mi hanno fatto dire»: il soggetto che parla scompare, e quello che comanda non ha un nome.
+> «Mi hanno fatto dire», 말하는 주어가 사라지고 지시하는 주어에는 이름이 없어.
+LUCA: Poi «non so più come si dice», e «se arrivo».
+> 그다음 «non so più come si dice», 그리고 «se arrivo».
+LUCA: Un condizionale su una cosa semplice: camminare fino a un bar non richiede un «se».
+> 간단한 일에 붙은 조건이야. 바까지 걷는 데 «만약»은 필요하지 않으니까.
+MARIA: E «Le cime di rapa non erano mie» è la frase che avevate concordato, con una negazione dentro.
+> 그리고 «Le cime di rapa non erano mie»는 약속한 문장인데 안에 부정이 들어갔어.
+MARIA: Non lo so, e ti dico il vero. Potrebbe voler dire «sono libera».
+> 모르겠어, 사실대로 말하는 거야. «나는 자유롭다»는 뜻일 수도 있고.
+MARIA: Oppure «non mi fido di me». Anche questo, per ora, non lo posso scrivere come fatto.
+> «나를 못 믿겠다»는 뜻일 수도 있어. 이것도 지금은 사실로 쓸 수 없어.
+LUCA: Domani alle sei e mezza sarò al bar. Non voglio arrivare con una teoria in tasca.
+> 내일 여섯 시 반에 바에 있을게. 호주머니에 이론을 넣고 가고 싶지 않아.
+VITTORIA: Prima del bar, alle cinque, in sala: arriveremo con le tre ipotesi sul tavolo.
+> 바 가기 전, 다섯 시에 분석실에서 보자. 세 가설을 책상에 올려 두고 가자.
+VITTORIA: Una frase come quella è una crepa. E le crepe si allargano da sole, se uno ci mette dentro l'ansia.
+> 그런 문장은 금이야. 금은 거기에 불안을 넣으면 저절로 넓어지니까.
+VITTORIA: Dario, preparati, e porta il pane, quello vero.
+> 다리오, 준비하고 진짜 빵을 가져와.
 
 # EXPRESSIONS
 Mi consigli qualcosa? | 뭘 추천해 주시겠어요? | 식당에서 추천을 청할 때
 Il solito, ma con un po' di coraggio. | 늘 먹던 걸로, 하지만 용기를 조금 내서. | 단골의 주문 농담
-«Come stanno i tuoi?» | 가족분들은 어떻게 지내세요? | 안부 질문
+Come stanno Aldo e Teresa? | 알도와 테레사는 어떻게 지내요? | 안부 질문
 Hai la faccia di chi mangia in piedi. | 선 채로 먹는 사람 얼굴이구나. | 어머니식 잔소리
-Hai già deciso tre volte cose diverse. | 벌써 세 번이나 다르게 결정했네. | 편향 점검
+Ho già deciso tre volte cose diverse. | 벌써 세 번이나 다르게 결정했어. | 편향 점검
 Non esiste il rilevatore di bugie. | 거짓말 탐지기는 없다. | 진술 분석의 출발점
 La linea di base. | 기준선. | baseline, 평소 말투
-Uno scarto dalla linea di base. | 기준선에서의 어긋남. | 분석의 단위
+Lo leggi come scarto da quella linea. | 그 선에서 벗어난 정도로 읽는다. | 분석의 단위
 Citazione esatta, ora del nastro. | 정확한 인용, 테이프 시각. | 기록 규칙
-Due spiegazioni, una accusa e una scusa. | 설명 두 개, 하나는 탓하고 하나는 변호한다. | 확증 편향 처방
+Per ogni segnale scrivo due spiegazioni. | 신호마다 설명을 두 개 적는다. | 확증 편향 처방
 Che cosa non so. | 내가 모르는 것. | 빈 칸의 이름
 Una smentita che nessuno ha chiesto. | 아무도 요구하지 않은 부인. | 묻지 않은 부인
-Passa dall'«io» al «si». | «나»에서 비인칭 «si»로 넘어간다. | 대명사 전환
-Si usava, si usa ancora. | 썼다, 아직도 쓴다. | 시제 변화 예문
-Ripete le tue parole. | 당신의 말을 되풀이한다. | 반복의 해석
-Un nome che non gli abbiamo dato. | 우리가 주지 않은 이름. | 꼬리표(canary) 개념
+Cambio di pronome, da «io» a «noi» o a «si». | 대명사 변화, «io»에서 «noi»나 «si»로. | 대명사 전환
+Si usava, ecco, si usa ancora. | 썼다네, 아직도 쓰지. | 시제 변화 예문
+Ripetere le tue parole è un classico. | 당신 말을 되풀이하는 건 전형이다. | 반복의 해석
+Qualcosa che non gli abbiamo dato. | 우리가 주지 않은 것. | 꼬리표(canary) 개념
 Una luce, non una prova. | 증거가 아니라 등이다. | 신호의 무게
 L'ho letto su un giornale. | 신문에서 읽었어요. | 출처 둘러대기
-Lo metto da parte. | 따로 챙겨 둘게요. | 반응 없이 받아 두기
+La metto da parte. | 따로 챙겨 둘게요. | 반응 없이 받아 두기
 Salutami Aldo e Teresa, ovunque siano. | 알도와 테레사에게 안부 전해 주게, 어디에 있든. | 반복된 문구
 Sipario. | 막(정지어). | 비상 종료어

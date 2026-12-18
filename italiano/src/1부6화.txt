@@ -7,7 +7,7 @@ subtitle: 갈바니 저택의 자선 만찬에서 말하지 않는 것을 듣다
 level: A2 일상 + B1 서사 + B2 전문(만찬 화술·건배·청취 기술)
 setting: 팔레르모 (호텔 → 몬테 펠레그리노 중턱의 갈바니 저택 만찬 → 밤)
 technique: 대화 유도와 청취 — 적극적 경청, 좌석 지도 그리기, 누가 누구에게 건배하는지 외우기, 그리고 말해지지 않은 것에 귀 기울이기
-note: 루카는 돈 필리포의 손님이자 교구 천장 복원 자문역이라는 거의 진짜인 신분으로 «Galvani Mare»의 소유주 갈바니 기사의 자선 만찬에 들어간다. 이번 기술은 캐묻지 않고 듣는 법이다. 의자 수와 좌석 배치를 지도처럼 외우고, 건배의 방향을 기록하고, 모두가 피하는 단어를 찾아낸다. 모든 인물·기관·사건은 허구이다. 표현 초점: 만찬 인사와 음식 권유·칭찬, 건배 표현, 그리고 부드럽게 말을 이어 주는 되묻기 표현.
+note: 루카는 돈 필리포의 손님이자 교구 천장 복원 자문역이라는 거의 진짜인 신분으로 «Galvani Mare»의 소유주 갈바니 기사의 자선 만찬에 들어간다. 이번 기술은 캐묻지 않고 듣는 법이다. 의자 수와 좌석 배치를 지도처럼 외우고, 건배의 방향을 기록하고, 모두가 피하는 단어를 찾아낸다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 모든 인물·기관·사건은 허구이다. 표현 초점: 만찬 인사와 음식 권유·칭찬, 건배 표현, 그리고 부드럽게 말을 이어 주는 되묻기 표현.
 next: 7화 «Carta e inchiostro»: 만찬장의 빈 의자 앞에 놓여 있던 이름표 한 글자가 루카의 머릿속 명단과 맞아떨어진다. 루카는 다리오와 함께 명단 사본의 종이와 잉크를 감정하기 시작하고, 로마의 가족 식탁에서는 뜻밖의 기억이 나온다.
 
 # CAST
@@ -23,334 +23,772 @@ DARIO | 다리오 피오레 — 로마 분석관, 전화로 등장
 VITTORIA | 비토리아 코르시니 — AISE 작전국장, 전화로 등장
 
 # SCENE 1 — LA TELEFONATA DI TOTÒ
-LO BUE: Luca, amico mio, mi dicono che stasera ceni dal Cavaliere con un prete al fianco. Io dal Cavaliere non mi siederei neanche per un cannolo appena riempito, ma un sacerdote è un biglietto da visita che apre anche i cancelli di Monte Pellegrino.
-> 루카, 친구. 오늘 저녁 신부님과 함께 기사 댁에서 식사한다고 들었어. 나라면 갓 채운 칸놀로 하나를 준대도 그 집 식탁엔 안 앉겠지만, 신부님은 몬테 펠레그리노의 철문도 여는 명함이지.
-LUCA: Ti ringrazio per l'incoraggiamento, Totò. Dimmi piuttosto che cosa sai della villa, perché stasera non ho il vantaggio di conoscere la casa, e un invitato che non conosce la casa fa la figura del turista.
-> 격려 고맙다, 토토. 그보다 그 저택에 대해 아는 걸 말해 줘. 오늘은 집 구조를 모르는 게 약점이고, 집을 모르는 손님은 관광객처럼 보이거든.
-LO BUE: Allora ascolta: si chiama Villa Mandorla, sta a metà salita, ha un giardino di limoni con le luci dentro gli alberi e una sala da pranzo dove si dice che entrino quattordici sedie senza che nessuno si senta stretto. Mia moglie c'è stata una volta per una raccolta di fondi e non ha parlato d'altro per una settimana.
-> 그럼 들어. 이름은 빌라 만돌라, 산 중턱에 있고 레몬나무 안에 불빛을 단 정원이 있어. 식당엔 열네 개 의자가 들어가도 아무도 비좁다고 느끼지 않는대. 아내가 한 번 모금 행사에 갔다가 일주일 내내 그 얘기만 했어.
-LUCA: Quattordici sedie: me lo segno. E il Cavaliere, a tavola, che tipo è? Uno che parla poco e lascia parlare gli altri, oppure uno che trasforma ogni cena in uno spettacolo?
-> 열네 개 의자라, 적어 둘게. 그리고 기사는 식탁에서 어떤 사람이야? 말을 아끼며 남이 말하게 두는 쪽이야, 아니면 저녁마다 공연을 만드는 쪽이야?
-LO BUE: Uno spettacolo, senza dubbio. Ruggero Galvani ha sessantatré anni e ancora si alza in piedi per fare i brindisi, con la mano sul cuore, come un tenore che aspetta l'applauso. Con la sua Galvani Mare porta avanti rimorchiatori e piccole navi di cabotaggio, e per quanto ne so non ha mai avuto un problema che non si sia sciolto con una buona cena.
-> 공연이 틀림없지. 루게로 갈바니는 예순셋인데도 여전히 일어서서 건배하고, 손을 가슴에 얹고 박수를 기다리는 테너 같아. «Galvani Mare»로 예인선과 소형 연안 화물선을 굴리는데, 내가 알기론 좋은 저녁 한 끼로 안 풀린 문제가 없는 사람이야.
-LUCA: Un uomo che scioglie i problemi a tavola è un uomo che a tavola si fida del proprio pubblico. È utile saperlo, perché stasera il mio compito è soltanto stare seduto, mangiare bene e ascoltare.
-> 식탁에서 문제를 푸는 사람은 식탁에서 자기 청중을 믿는 사람이지. 알아 두면 쓸모 있어. 오늘 내 일은 그저 앉아서 잘 먹고 듣는 거니까.
-LO BUE: Ascoltare è la parte difficile, credimi: io, quando mi siedo a un tavolo apparecchiato, ascolto soltanto il rumore delle posate che si avvicinano. Comunque stasera non posso esserci, ma resto nella mia macchina in fondo alla salita con un termos di caffè e due arancine di mia moglie, e se mi chiami arrivo prima della cassata.
-> 듣는 게 어려운 부분이지, 내 말 믿어. 나는 차려진 식탁에 앉으면 포크 다가오는 소리밖에 안 들리거든. 아무튼 오늘 밤 난 갈 수 없지만, 언덕 아래 차에서 보온병 커피와 아내가 만든 아란치니 두 개를 들고 있을게. 전화하면 카사타 나오기 전에 갈 거야.
-LUCA: Ti ringrazio, ma non voglio che nessuno mi veda con una macchina della finanza alle spalle: se mi serve qualcosa, ti scrivo un messaggio con una parola sola, «sipario», e basta così.
-> 고맙지만 재무경찰 차를 뒤에 달고 있는 모습은 아무도 못 봤으면 해. 필요한 게 있으면 «막(sipario)» 한 단어만 문자로 보낼게, 그걸로 충분해.
-LO BUE: «Sipario», perfetto, mi ricorda il teatro di Palermo, dove portavo mia nonna per l'opera e dormivo nel secondo atto. Ma ascoltami bene, Luca, una cosa te la dico da amico: quella gente non è violenta, è peggio, è cortese.
-> «막», 완벽해. 할머니를 모시고 오페라 보러 가던 팔레르모 극장이 생각나, 나는 2막에서 자곤 했지. 하지만 루카, 친구로서 한마디 해 줄게. 그 사람들은 폭력적이지 않아, 더 나빠. 정중해.
-LUCA: La cortesia è un'arma che fa meno rumore, lo so. Per questo sto per fare l'esatto contrario di quello che si fa di solito a un interrogatorio: non domanderò niente di niente, e lascerò che siano loro a riempire il silenzio.
-> 정중함은 소리가 덜 나는 무기지, 알아. 그래서 심문에서 보통 하는 것과 정반대로 할 거야. 아무것도 묻지 않고 침묵을 그들이 채우게 둘 거야.
-LO BUE: Che bella idea, io invece in silenzio mangio. Mia moglie dice che il silenzio fa parte del pasto, come il sale: sembra che non ci sia, ma se manca se ne accorgono tutti.
-> 좋은 생각이네, 나는 침묵 속에서 먹지. 아내 말로는 침묵도 식사의 일부래, 소금처럼. 없는 것 같지만 빠지면 다들 알아채거든.
-LUCA: Tua moglie dovrebbe fare il mio mestiere. Adesso scusami, devo scegliere la cravatta, e non si ascolta bene con una cravatta che non è la propria.
-> 네 아내가 내 직업을 해야겠다. 이제 실례할게, 넥타이를 골라야 해. 자기 것 같지 않은 넥타이를 매고는 잘 듣지 못하거든.
-LO BUE: Metti quella blu, che sembra una persona seria. E ricordati, a tavola non bevi mai il secondo bicchiere prima che il padrone di casa abbia fatto il suo discorso: è un modo per capire quando si ferma la musica.
-> 파란 걸 매, 진지한 사람처럼 보이니까. 그리고 식탁에서는 집주인이 연설하기 전엔 두 번째 잔을 비우지 마. 음악이 언제 멈추는지 알아보는 방법이야.
+LO BUE: Luca, amico mio! Mi dicono che stasera ceni dal Cavaliere con un prete.
+> 루카, 친구! 오늘 저녁 신부님과 함께 기사 댁에서 식사한다던데.
+LUCA: Così pare. Un invitato in più, e nessuno sospetta niente.
+> 그렇게 됐어. 손님 하나 더 느는 거고, 아무도 의심하지 않지.
+LO BUE: Io dal Cavaliere non mi siederei nemmeno per un cannolo appena riempito.
+> 나라면 갓 채운 칸놀로를 준대도 기사 집엔 안 앉겠어.
+LUCA: Però un sacerdote apre anche i cancelli di Monte Pellegrino, no?
+> 그래도 신부님은 몬테 펠레그리노의 철문도 여는 사람이잖아?
+LO BUE: Certo, è un biglietto da visita che vale più di un distintivo.
+> 물론이지, 어떤 신분증보다 값나가는 명함이야.
+LUCA: Dimmi che cosa sai della villa, perché stasera non conosco la casa.
+> 그 저택에 대해 아는 걸 말해 줘. 오늘은 집 구조를 전혀 모르거든.
+LO BUE: Si chiama Villa Mandorla, sta a metà salita, con i limoni illuminati.
+> 이름은 빌라 만돌라, 산 중턱에 있고 불빛 켠 레몬나무가 있어.
+LUCA: Limoni illuminati? Cioè?
+> 불빛 켠 레몬나무? 그게 뭔데?
+LO BUE: Le luci stanno dentro gli alberi. E la sala ha quattordici sedie.
+> 불빛이 나무 안에 들어 있어. 그리고 식당엔 의자가 열네 개야.
+LUCA: Quattordici sedie: me le segno. E il Cavaliere, che tipo è?
+> 열네 개 의자라, 적어 둘게. 그런데 기사는 어떤 사람이야?
+LO BUE: Uno spettacolo! Ruggero Galvani ha sessantatré anni e brinda ancora in piedi.
+> 공연 그 자체지! 루게로 갈바니는 예순셋인데 아직도 서서 건배해.
+LUCA: In piedi, davvero?
+> 서서, 정말로?
+LO BUE: Con la mano sul cuore, come un tenore che aspetta l'applauso.
+> 손을 가슴에 얹고, 박수를 기다리는 테너처럼.
+LUCA: E di che cosa si occupa?
+> 무슨 일을 하는데?
+LO BUE: «Galvani Mare»: rimorchiatori e piccole navi di cabotaggio. Ogni problema lo scioglie con una cena.
+> «Galvani Mare», 예인선과 소형 연안 화물선. 문제는 전부 저녁 한 끼로 푸는 사람이야.
+LUCA: Chi scioglie i problemi a tavola si fida del suo pubblico. Utile saperlo.
+> 식탁에서 문제를 푸는 사람은 자기 청중을 믿는 사람이지. 알아 두면 쓸모 있어.
+LO BUE: Stasera non posso esserci, ma resto in macchina in fondo alla salita.
+> 오늘 밤 난 갈 수 없지만, 언덕 아래 차에서 대기할게.
+LUCA: In macchina, con che cosa?
+> 차에서, 뭘 가지고?
+LO BUE: Un termos di caffè e due arancine di mia moglie. Se chiami, arrivo prima della cassata.
+> 보온병 커피와 아내가 만든 아란치니 두 개. 전화하면 카사타 나오기 전에 갈게.
+LUCA: Grazie, ma nessuno deve vedermi con la finanza alle spalle. Ti scrivo una parola sola: «sipario».
+> 고맙지만 재무경찰을 뒤에 달고 있는 모습은 안 보였으면 해. 한 단어만 보낼게, «막(sipario)».
+LO BUE: «Sipario», perfetto. Ma ascolta, da amico: quella gente non è violenta.
+> «막», 완벽해. 그런데 친구로서 한마디, 그 사람들은 폭력적이지 않아.
+LUCA: E allora?
+> 그럼 뭔데?
+LO BUE: È peggio: è cortese.
+> 더 나빠. 정중해.
+LUCA: La cortesia è un'arma che fa meno rumore, lo so. Perciò stasera non farò domande.
+> 정중함은 소리가 덜 나는 무기지, 알아. 그래서 오늘은 질문하지 않을 거야.
+LO BUE: Niente domande? E come scopri qualcosa?
+> 질문이 없다고? 그럼 어떻게 알아내려고?
+LUCA: Lascio che siano loro a riempire il silenzio.
+> 침묵을 그들이 채우게 둘 거야.
+LO BUE: Bella idea. Io in silenzio mangio: mia moglie dice che il silenzio è come il sale.
+> 좋은 생각이네. 나는 침묵 속에서 먹지. 아내는 침묵이 소금 같대.
+LUCA: Come il sale? In che senso?
+> 소금 같다고? 무슨 뜻이야?
+LO BUE: Sembra che non ci sia, ma se manca se ne accorgono tutti.
+> 없는 것 같지만 빠지면 다들 알아채거든.
+LUCA: Tua moglie dovrebbe fare il mio mestiere. Ora scusami, devo scegliere la cravatta.
+> 네 아내가 내 직업을 해야겠다. 이제 실례할게, 넥타이를 골라야 해.
+LO BUE: Metti la blu, così sembri una persona seria.
+> 파란 걸 매, 그러면 진지한 사람처럼 보여.
+LUCA: Va bene, la blu. Altri consigli da maresciallo?
+> 알았어, 파란 걸로. 마레샬로로서 다른 조언은?
+LO BUE: Sì: non finire il secondo bicchiere prima del discorso del padrone di casa.
+> 응, 집주인 연설 전엔 두 번째 잔을 비우지 마.
+LUCA: Perché proprio quello?
+> 왜 하필 그건데?
+LO BUE: È un modo per capire quando si ferma la musica.
+> 음악이 언제 멈추는지 알아보는 방법이야.
 
 # SCENE 2 — LA REGOLA DELLE SEDIE
-DARIO: Luca, sono in diretta dalla mia scrivania con un panino in mano, quindi se senti masticare è solo l'ansia. Ti dico subito che l'ascolto attivo è come un buon ragù: non si fa con la fretta e non si fa con troppi ingredienti.
-> 루카, 책상에서 샌드위치를 들고 생중계 중이야, 씹는 소리가 들리면 그냥 불안해서 그래. 먼저 말하자면 적극적 경청은 좋은 라구 같아. 서두르면 안 되고 재료가 너무 많아도 안 돼.
-LUCA: Dario, ti prego, fammi la versione senza metafore. Fra mezz'ora sono in macchina con Don Filippo e vorrei arrivare alla villa con le idee ordinate, non con l'appetito.
-> 다리오, 부탁인데 비유 없는 버전으로 부탁해. 삼십 분 뒤면 돈 필리포와 차에 타고, 식욕이 아니라 정리된 생각을 들고 저택에 도착하고 싶어.
-DARIO: Va bene, versione secca, senza olio. Regola uno: non fare domande dirette, perché una domanda diretta mette la gente in difesa, mentre un'osservazione lasciata a mezz'aria la spinge a completarla da sola.
-> 알았어, 기름기 뺀 건조 버전. 규칙 하나, 직접 질문하지 마. 직접 질문은 사람을 방어하게 만들지만, 공중에 걸어 둔 관찰은 스스로 마무리하게 만들거든.
-VITTORIA: Interrompo il tuo panino, Dario, e passo io alle regole due e tre. Due: ripeti l'ultima parola che l'altro ha detto, con un tono leggero, come un'eco; così l'altro crede di essere ascoltato e continua a parlare senza accorgersene.
-> 네 샌드위치를 끊어서 미안하지만 규칙 둘과 셋은 내가 말하지, 다리오. 둘, 상대의 마지막 단어를 가벼운 어조로 메아리처럼 반복해. 그러면 상대는 자기가 경청받는다고 믿고 모르는 사이 계속 말하지.
-LUCA: L'eco lo conosco, lo usa anche mia madre quando vuole sapere che cosa ho mangiato a pranzo: «Un panino?» «Un panino.» «Con che cosa?». In tre battute ha già tutto il menu.
-> 메아리는 알아요, 어머니도 점심에 뭘 먹었는지 알고 싶을 때 쓰시죠. «샌드위치?» «샌드위치요.» «뭘 넣고?» 세 마디면 메뉴를 전부 아세요.
-VITTORIA: Tua madre sarebbe un'ottima capo-stazione. La regola tre è la più difficile e la più utile: ascolta ciò che non viene detto. Se tutti parlano di una cosa e nessuno nomina un'altra che le sta accanto, la parola mancante è spesso quella che pesa di più.
-> 어머니는 훌륭한 지부장이 되실 거야. 규칙 셋이 가장 어렵고 가장 유용해. 말해지지 않은 것을 들어. 모두가 한 가지를 말하는데 그 옆의 다른 것은 아무도 입에 올리지 않는다면, 빠진 단어가 가장 무거운 경우가 많아.
-DARIO: Come quando a una cena nessuno nomina il dolce: lì c'è sicuramente un diabetico, un segreto o un cuoco in crisi. Scusa, non ho resistito, e sono ancora a dieta di metafore.
-> 저녁 식사에서 아무도 디저트를 언급하지 않으면, 거기엔 반드시 당뇨 환자나 비밀이나 위기에 처한 요리사가 있는 거지. 미안, 참을 수가 없었어. 비유는 아직 금식 중이야.
-LUCA: E la quarta? Perché Carmelo, nella sua lettera, mi ha lasciato una frase che porto in testa da Malta: «conta le sedie». Pensavo che fosse un consiglio da notaio, e invece comincio a credere che fosse un'istruzione.
-> 그럼 넷째는요? 카르멜로가 편지에 남긴 문장을 몰타에서부터 머리에 담고 다녀요. «의자를 세어라.» 공증인의 충고인 줄 알았는데 이제는 지시였다고 믿기 시작합니다.
-VITTORIA: Lo era. La regola quattro è questa: appena entri in una sala, conta i posti prima di contare le persone, perché i posti raccontano chi è stato invitato e chi è stato previsto. Chi apparecchia sa sempre qualcosa che gli invitati ignorano.
-> 지시였지. 규칙 넷은 이거야. 방에 들어서면 사람 수 전에 자리 수를 세어. 자리는 누가 초대받았고 누가 예정되어 있는지 말해 주거든. 상을 차리는 사람은 손님들이 모르는 걸 늘 알고 있어.
-DARIO: E poi disegna la tavola nella testa, come una pianta: capotavola, destra, sinistra, chi guarda chi. Ti propongo il metodo del ristorante: ogni invitato è un piatto sul vassoio e tu li memorizzi in senso orario.
-> 그리고 머릿속에 상을 평면도처럼 그려. 상석, 오른쪽, 왼쪽, 누가 누구를 보는지. 식당 방식을 제안할게. 각 손님이 쟁반 위의 접시고 시계 방향으로 외우는 거야.
-LUCA: Io uso il mio corridoio con dodici porte, e metto ogni persona dietro una porta con un oggetto buffo in mano. Chi brinda a chi, invece, lo trasformo in una freccia che parte dal bicchiere.
-> 나는 열두 개 문이 있는 복도를 쓰죠. 각자를 우스운 물건을 든 채 문 뒤에 세워 둡니다. 누가 누구에게 건배하는지는 잔에서 출발하는 화살표로 바꾸고요.
-VITTORIA: Brindisi e frecce: ottimo, perché un brindisi è una confessione pubblica con un bicchiere in mano. Chi alza il calice verso chi, e chi invece lo alza guardando il soffitto, ti dice più di un'ora di conversazione.
-> 건배와 화살표, 좋아. 건배는 잔을 든 공개 고백이니까. 누가 누구를 향해 잔을 드는지, 누가 천장을 보며 드는지가 한 시간의 대화보다 많은 걸 말해 줘.
-DARIO: Ultima raccomandazione da analista: non prendere appunti, non fotografare, non toccare i biglietti e non portare via nemmeno un tovagliolo. Se esci con un'idea in testa e le mani vuote, sei un ospite; se esci con una tasca piena, sei una notizia.
-> 분석관으로서 마지막 당부, 메모하지 말고, 사진 찍지 말고, 이름표 만지지 말고, 냅킨 하나도 가져오지 마. 머릿속에 생각만 들고 빈손으로 나가면 손님이고, 주머니가 불룩하면 뉴스가 돼.
-LUCA: Mani vuote, testa piena, stomaco in ordine. Direttrice, un'ultima cosa: se stasera sento il nome di quella «G.» firmata sul registro dell'archivio, come devo comportarmi?
-> 빈손, 가득 찬 머리, 정돈된 위. 국장님, 마지막으로 하나만요. 오늘 밤 기록보관소 대장에 서명된 그 «G.»라는 이름을 듣게 되면 어떻게 해야 하나요?
-VITTORIA: Come se fosse un'iniziale qualunque: una lettera non è un'accusa. Ascolta, ricorda e sorridi, perché in questa partita vince chi sembra interessato soltanto al dolce.
-> 흔한 이니셜인 척해. 글자 하나는 고발이 아니야. 듣고, 기억하고, 미소 지어. 이 판은 디저트에만 관심 있어 보이는 사람이 이기니까.
+DARIO: Luca, sono in diretta con un panino in mano: se senti masticare, è ansia.
+> 루카, 샌드위치 들고 생중계 중이야. 씹는 소리가 들리면 그냥 불안해서야.
+LUCA: Dario, ti prego, fammi la versione senza metafore. Fra mezz'ora parto con Don Filippo.
+> 다리오, 부탁인데 비유 없는 버전으로 해 줘. 삼십 분 뒤에 돈 필리포와 출발해.
+DARIO: Va bene, versione secca, senza olio. Regola uno: niente domande dirette.
+> 알았어, 기름기 뺀 건조 버전. 규칙 하나, 직접 질문은 하지 마.
+LUCA: Perché no?
+> 왜 안 되는데?
+DARIO: Una domanda diretta mette la gente in difesa.
+> 직접 질문은 사람을 방어하게 만들거든.
+LUCA: E allora che cosa si fa?
+> 그럼 어떻게 하는데?
+DARIO: Lasci un'osservazione a mezz'aria, e l'altro la completa da solo.
+> 관찰을 공중에 걸어 두면 상대가 스스로 마무리해.
+LUCA: Un esempio?
+> 예를 들면?
+DARIO: Dici: «Che strana, questa luce nei limoni...» e poi taci.
+> 이렇게 말해. «레몬나무 안의 이 불빛, 참 신기하네요...» 그리고 입을 다무는 거야.
+VITTORIA: Interrompo il tuo panino, Dario. Le regole due e tre le spiego io.
+> 네 샌드위치를 끊어서 미안하다, 다리오. 규칙 둘과 셋은 내가 설명할게.
+DARIO: Prego, direttrice, il panino può aspettare.
+> 그러세요, 국장님. 샌드위치는 기다려도 돼요.
+VITTORIA: Due: bisogna ripetere l'ultima parola come un'eco, con tono leggero.
+> 둘, 상대의 마지막 단어를 가벼운 어조로 메아리처럼 반복해.
+LUCA: L'eco lo conosco: lo usa mia madre quando vuole sapere cosa ho mangiato.
+> 메아리는 알아요. 어머니가 제가 뭘 먹었는지 알고 싶을 때 쓰세요.
+VITTORIA: Cioè? Come fa?
+> 어떻게 하는데?
+LUCA: «Un panino?» «Un panino.» «Con che cosa?» In tre battute ha tutto il menu.
+> «샌드위치?» «샌드위치요.» «뭘 넣고?» 세 마디면 메뉴를 전부 아세요.
+VITTORIA: Tua madre sarebbe un'ottima capo-stazione. Sai perché funziona?
+> 어머니는 훌륭한 지부장이 되실 거야. 왜 통하는지 알아?
+LUCA: Perché l'altro si sente ascoltato e continua a parlare.
+> 상대가 자기 말을 듣는다고 느끼고 계속 말하니까요.
+VITTORIA: Senza accorgersene. Ora la regola tre, la più difficile: saper ascoltare ciò che non viene detto.
+> 모르는 사이에 말이지. 이제 가장 어려운 규칙 셋, 말해지지 않은 것을 들어.
+LUCA: Ovvero?
+> 무슨 뜻이죠?
+VITTORIA: Se tutti parlano di una cosa e nessuno nomina quella accanto, la parola mancante pesa di più.
+> 모두가 한 가지를 말하는데 그 옆의 것을 아무도 입에 올리지 않으면, 빠진 단어가 더 무거워.
+DARIO: Come a una cena dove nessuno nomina il dolce: c'è un diabetico, un segreto o un cuoco in crisi.
+> 저녁 식사에서 아무도 디저트를 언급하지 않으면 당뇨 환자나 비밀이나 위기의 요리사가 있는 거지.
+LUCA: Dario, non eri a dieta di metafore?
+> 다리오, 비유 금식 중 아니었어?
+DARIO: Scusa, non ho resistito.
+> 미안, 참을 수가 없었어.
+LUCA: E la quarta regola? Carmelo mi ha lasciato una frase: «conta le sedie».
+> 그럼 넷째 규칙은요? 카르멜로가 «의자를 세어라»라는 문장을 남겼어요.
+VITTORIA: Non era un consiglio da notaio: era un'istruzione.
+> 공증인의 충고가 아니라 지시였어.
+LUCA: Lo sospettavo. In pratica, che cosa significa?
+> 짐작은 했습니다. 실제로는 무슨 뜻이죠?
+VITTORIA: Quando entri in una sala, conta i posti prima delle persone.
+> 방에 들어서면 사람 수 전에 자리 수를 세.
+LUCA: Perché prima i posti?
+> 왜 자리가 먼저죠?
+VITTORIA: I posti dicono chi è stato invitato e chi è stato previsto.
+> 자리는 누가 초대받았고 누가 예정되어 있는지 말해 주니까.
+DARIO: Chi apparecchia sa sempre qualcosa che gli invitati ignorano.
+> 상을 차리는 사람은 손님들이 모르는 걸 늘 알고 있어.
+LUCA: E come memorizzo tutta la tavola?
+> 그럼 식탁 전체는 어떻게 외우죠?
+DARIO: Disegnala nella testa come una pianta: capotavola, destra, sinistra, chi guarda chi.
+> 머릿속에 평면도처럼 그려. 상석, 오른쪽, 왼쪽, 누가 누구를 보는지.
+DARIO: Metodo del ristorante: ogni invitato è un piatto sul vassoio, in senso orario.
+> 식당 방식이야. 손님 한 명이 쟁반 위 접시 하나, 시계 방향으로.
+LUCA: Io uso il mio corridoio con dodici porte. Ogni persona sta dietro una porta, con un oggetto buffo.
+> 저는 열두 개 문이 있는 복도를 써요. 사람마다 문 뒤에서 우스운 물건을 들고 있죠.
+VITTORIA: E i brindisi?
+> 건배는?
+LUCA: Li trasformo in frecce che partono dal bicchiere.
+> 잔에서 출발하는 화살표로 바꿔요.
+VITTORIA: Ottimo: un brindisi è una confessione pubblica con un bicchiere in mano.
+> 좋아. 건배는 잔을 든 공개 고백이니까.
+LUCA: Conta anche chi guarda il soffitto mentre brinda?
+> 건배하면서 천장을 보는 사람도 중요한가요?
+VITTORIA: Moltissimo. Il gesto di alzare il bicchiere verso qualcuno dice più di un'ora di conversazione.
+> 아주 중요해. 누가 누구에게 잔을 드는지가 한 시간의 대화보다 많은 걸 말해 줘.
+DARIO: Ultima raccomandazione da analista: niente appunti, niente foto, non toccare i biglietti.
+> 분석관으로서 마지막 당부야. 메모도 사진도 없이, 이름표도 만지지 마.
+LUCA: E i tovaglioli?
+> 냅킨은요?
+DARIO: Nemmeno un tovagliolo. Con la tasca piena sei una notizia, a mani vuote sei un ospite.
+> 냅킨 하나도 안 돼. 주머니가 불룩하면 뉴스고, 빈손이면 손님이야.
+LUCA: Mani vuote, testa piena, stomaco in ordine. Direttrice, un'ultima cosa.
+> 빈손, 가득 찬 머리, 정돈된 위. 국장님, 마지막으로 하나만요.
+VITTORIA: Dimmi.
+> 말해 봐.
+LUCA: Se stasera sento il nome di quella «G.» firmata sul registro dell'archivio, che cosa faccio?
+> 오늘 밤 기록보관소 대장에 서명된 그 «G.»라는 이름을 들으면 어떻게 하죠?
+VITTORIA: Fai come se fosse un'iniziale qualunque: una lettera non è un'accusa.
+> 흔한 이니셜인 척해. 글자 하나는 고발이 아니야.
+LUCA: E poi?
+> 그리고요?
+VITTORIA: Ascolta, ricorda e sorridi. In questa partita vince chi sembra interessato solo al dolce.
+> 듣고, 기억하고, 미소 지어. 이 판은 디저트에만 관심 있어 보이는 사람이 이겨.
 
 # SCENE 3 — LA SALITA DI MONTE PELLEGRINO
-DON FILIPPO: Figliolo, sei elegante come un vescovo in vacanza, e io mi sono lucidato le scarpe due volte, perché da Galvani si entra in casa come si entra in sagrestia: con rispetto e senza lasciare impronte. Hai capito bene che cosa devo dire sul tuo conto?
-> 얘야, 휴가 중인 주교처럼 멋지구나. 나는 구두를 두 번 닦았어, 갈바니 집엔 성당 제의실에 들어가듯 존경을 품고 발자국 없이 들어가는 거거든. 내가 네 소개를 어떻게 해야 하는지 잘 이해했지?
-LUCA: Sì, Don Filippo: sono un consulente che la aiuta a valutare il restauro del soffitto a cassettoni della sua chiesa. È una cosa quasi del tutto vera, perché prima di fare questo lavoro mi occupavo di beni culturali e conosco il mestiere.
-> 네, 돈 필리포. 신부님 성당의 격자 천장 복원 평가를 돕는 자문역입니다. 거의 전부 사실이에요, 이 일을 하기 전에 문화재를 다뤘고 직업을 알고 있으니까요.
-DON FILIPPO: Appunto, appunto. La verità è la miglior bugia, mi diceva il mio vecchio parroco, e io l'ho sempre trovata una frase scomoda, perché da prete mi chiedo se fosse un consiglio o un peccato. Stasera comunque Ruggero spera di donare una bella somma per il soffitto e per il «Fondo Stella del Mare», quello per le famiglie dei marinai.
-> 바로 그거야. 진실이 최고의 거짓말이란다, 늙은 주임 신부님이 말씀하셨는데 나는 늘 그 말이 불편했어. 사제로서 조언인지 죄인지 자문하게 되니까. 아무튼 오늘 밤 루게로는 천장과 선원 가족을 위한 «스텔라 델 마레 기금»에 큰돈을 내놓길 바란단다.
-LUCA: Una causa nobile, e un soffitto pieno di umidità è sempre una buona scusa per essere generosi. Mi dica, Don Filippo, come devo comportarmi con il Cavaliere: devo adularlo, o devo semplicemente sembrare uno che ammira le sue ceramiche?
-> 고귀한 명분이고, 습기 먹은 천장은 늘 관대해질 좋은 구실이죠. 말씀해 주세요, 신부님, 기사에게 어떻게 해야 합니까? 아첨해야 합니까, 아니면 그의 도자기를 감탄하는 사람처럼 보이면 됩니까?
-DON FILIPPO: Ruggero ama essere ascoltato più che adulato, e questo lo rende un uomo raro: ti guarda negli occhi e aspetta che tu sia sincero. Sii semplice, mangia tutto, e se ti offre il bis non dire di no, perché a casa sua rifiutare il bis è un affronto.
-> 루게로는 아첨보다 경청받는 걸 좋아하고, 그래서 드문 사람이란다. 네 눈을 보며 네가 진심이길 기다리지. 소박하게 굴고 전부 먹어라. 한 번 더 권하거든 거절하지 마, 그 집에선 두 번째 접시를 거절하는 게 모욕이니까.
-LUCA: Allora stasera la parte più dura sarà mangiare tutto senza parlare troppo. Vedo il cancello: ci sono le luci tra i limoni, proprio come mi era stato detto.
-> 그럼 오늘 가장 힘든 일은 너무 많이 말하지 않으면서 다 먹는 거겠네요. 문이 보이네요, 들은 대로 레몬나무 사이에 불빛이 있어요.
-PEPPINO: Buonasera e benvenuti a Villa Mandorla. Sono Peppino, mi occupo della casa da trentuno anni, e se desiderano togliersi il cappotto posso portarlo nell'armadio dell'ingresso, che il Cavaliere considera la parte più sicura della villa.
-> 어서 오십시오, 빌라 만돌라입니다. 저는 페피노, 삼십일 년째 이 집을 돌보고 있습니다. 외투를 벗으시면 현관 옷장에 모시겠습니다, 기사님이 저택에서 제일 안전한 곳으로 여기는 곳이지요.
-DON FILIPPO: Peppino, vecchio mio, sei sempre uguale: non invecchi mai, e questo mi preoccupa come confessore. Ti presento il dottor Benedetti, che mi aiuta con la mia chiesa.
-> 페피노, 친구, 자네는 늘 똑같군. 늙지를 않아, 고해 신부로서 걱정이야. 내 성당을 돕고 있는 베네데티 박사를 소개하지.
-PEPPINO: Dottor Benedetti, onorato. Il Cavaliere dice sempre che gli amici di Don Filippo sono i benvenuti, e che il benvenuto, a Villa Mandorla, si misura dal numero di piatti: stasera ne ho preparati diciotto, senza contare i bicchieri.
-> 베네데티 박사님, 영광입니다. 기사님은 돈 필리포의 친구는 언제나 환영이고, 이 빌라에서 환영은 접시 수로 잰다고 하십니다. 오늘 밤은 잔 말고도 열여덟 접시를 준비했습니다.
-LUCA: Diciotto piatti: allora sono arrivato nel posto giusto, con la fame giusta. Piuttosto, quella sala con le finestre aperte è già la sala da pranzo? Ha un soffitto che fa venire voglia di alzare lo sguardo.
-> 열여덟 접시라니, 알맞은 곳에 알맞은 배고픔으로 왔군요. 그런데 창이 열려 있는 저 방이 벌써 식당입니까? 천장이 시선을 들게 만드네요.
-PEPPINO: Sì, è il salone delle conchiglie, con la volta dipinta dal nonno della signora. Se vuole, dottore, passi pure, ma non tocchi le tende: a Villa Mandorla le tende hanno più storia dei padroni.
-> 네, 조개의 홀입니다. 천장은 사모님의 할아버님께서 그리셨습니다. 원하시면 들어가 보세요, 박사님. 다만 커튼은 만지지 마십시오, 이 빌라에선 커튼이 주인들보다 역사가 길거든요.
-DON FILIPPO: Ricordati quel che ti ho detto, figliolo: guarda il soffitto, sorridi e mangia. Il resto, se c'è, verrà da solo.
-> 내가 한 말 기억해라, 얘야. 천장을 보고, 미소 짓고, 먹어. 나머지는 있다면 저절로 올 거야.
-LUCA: Guardo il soffitto, sorrido e mangio. Ma intanto conto: nella sala vedo una tavola lunga con le candele già accese, e Peppino che ripassa i bicchieri con un panno bianco, un lavoro da orologiaio.
-> 천장을 보고, 미소 짓고, 먹겠습니다. 그러면서 세고 있어요. 방에는 촛불이 이미 켜진 긴 식탁이 있고, 페피노가 흰 천으로 잔을 닦고 있네요, 시계공 같은 솜씨입니다.
-PEPPINO: Gli ospiti arrivano a gruppi, dottore, e il Cavaliere scende per ultimo, perché dice che il padrone di casa deve far desiderare il proprio ingresso. La signora Adriana invece è già in giardino e la prega di raggiungerla per l'aperitivo.
-> 손님들은 무리지어 오십니다, 박사님. 기사님은 맨 마지막에 내려오시는데, 주인의 입장은 기다리게 해야 한다고 하십니다. 반면 아드리아나 사모님은 벌써 정원에 계시고 아페리티보를 위해 오시라고 청하십니다.
+DON FILIPPO: Figliolo, sei elegante come un vescovo in vacanza! Io mi sono lucidato le scarpe due volte.
+> 얘야, 휴가 중인 주교처럼 멋지구나! 나는 구두를 두 번 닦았다.
+LUCA: Due volte? Per una cena?
+> 두 번이요? 저녁 식사 한 번에요?
+DON FILIPPO: Da Galvani si entra come in sagrestia: con rispetto e senza lasciare impronte. Hai capito che cosa devo dire sul tuo conto?
+> 갈바니 집엔 제의실에 들어가듯 존경을 품고 발자국 없이 들어가는 거란다. 내가 네 소개를 어떻게 해야 하는지 이해했지?
+LUCA: Sì, Don Filippo: sono un consulente che la aiuta con il soffitto a cassettoni della chiesa.
+> 네, 돈 필리포. 신부님 성당의 격자 천장 일을 돕는 자문역입니다.
+LUCA: È quasi tutto vero: prima mi occupavo di beni culturali, conosco il mestiere.
+> 거의 다 사실이에요. 전에 문화재를 다뤘으니 직업을 알고 있죠.
+DON FILIPPO: Appunto. «La verità è la miglior bugia», diceva il mio vecchio parroco.
+> 바로 그거야. «진실이 최고의 거짓말이다», 늙은 주임 신부님이 말씀하셨지.
+LUCA: Non le piace, quella frase?
+> 그 말이 마음에 안 드세요?
+DON FILIPPO: Da prete mi chiedo se fosse un consiglio o un peccato.
+> 사제로서 조언인지 죄인지 자문하게 되니까.
+LUCA: E stasera che cosa ci aspetta?
+> 그럼 오늘 밤엔 무엇이 기다리고 있죠?
+DON FILIPPO: Stasera Ruggero spera di donare una bella somma per il soffitto e per il «Fondo Stella del Mare».
+> 오늘 밤 루게로는 천장과 «스텔라 델 마레 기금»에 큰돈을 내놓길 바란단다.
+LUCA: E che cos'è, il Fondo?
+> 그 기금은 뭐죠?
+DON FILIPPO: Aiuta le famiglie dei marinai. Una causa nobile.
+> 선원 가족들을 돕는다. 고귀한 명분이지.
+LUCA: E un soffitto pieno di umidità è sempre una buona scusa per essere generosi. Come devo comportarmi con il Cavaliere? Devo adularlo?
+> 그리고 습기 먹은 천장은 늘 관대해질 좋은 구실이죠. 기사에게는 어떻게 해야 합니까? 아첨해야 합니까?
+DON FILIPPO: Ruggero ama essere ascoltato più che adulato. Ti guarda negli occhi e aspetta che tu sia sincero.
+> 루게로는 아첨보다 경청받는 걸 좋아한단다. 네 눈을 보며 네가 진심이길 기다리지.
+LUCA: Quindi sincero e semplice.
+> 그러니까 진심으로 소박하게요.
+DON FILIPPO: Sì, e mangia tutto. Se ti offre il bis, non dire di no.
+> 그래, 그리고 전부 먹어라. 한 번 더 권하거든 거절하지 마.
+LUCA: È una regola?
+> 규칙인가요?
+DON FILIPPO: A casa sua rifiutare il bis è un affronto.
+> 그 집에선 두 번째 접시를 거절하는 게 모욕이란다.
+LUCA: Allora la parte più dura sarà mangiare tutto senza parlare troppo. Vedo il cancello!
+> 그럼 가장 힘든 건 너무 말하지 않고 다 먹는 거겠네요. 문이 보여요!
+LUCA: Ci sono le luci tra i limoni, proprio come mi avevano detto.
+> 들은 대로 레몬나무 사이에 불빛이 있네요.
+PEPPINO: Buonasera e benvenuti a Villa Mandorla. Sono Peppino, mi occupo della casa da trentuno anni.
+> 어서 오십시오, 빌라 만돌라입니다. 저는 페피노, 삼십일 년째 이 집을 돌봅니다.
+PEPPINO: Se desiderano togliersi il cappotto, lo porto nell'armadio dell'ingresso.
+> 외투를 벗으시면 현관 옷장에 모시겠습니다.
+DON FILIPPO: Peppino, vecchio mio, non invecchi mai, e questo mi preoccupa come confessore.
+> 페피노, 친구, 자네는 늙지를 않아. 고해 신부로서 걱정이야.
+DON FILIPPO: Ti presento il dottor Benedetti, che mi aiuta con la mia chiesa.
+> 내 성당을 돕고 있는 베네데티 박사를 소개하지.
+PEPPINO: Dottor Benedetti, onorato. Il Cavaliere dice che il benvenuto si misura dal numero di piatti.
+> 베네데티 박사님, 영광입니다. 기사님은 환영을 접시 수로 잰다고 하십니다.
+PEPPINO: Stasera ne ho preparati diciotto, senza contare i bicchieri.
+> 오늘 밤은 잔 말고도 열여덟 접시를 준비했습니다.
+LUCA: Diciotto piatti? Sono arrivato con la fame giusta. Quella sala con le finestre aperte è già la sala da pranzo?
+> 열여덟 접시요? 알맞은 배고픔으로 왔군요. 창이 열려 있는 저 방이 벌써 식당입니까?
+PEPPINO: Sì, il salone delle conchiglie, con la volta dipinta dal nonno della signora.
+> 네, 조개의 홀입니다. 천장은 사모님의 할아버님께서 그리셨죠.
+PEPPINO: Passi pure, dottore, ma non tocchi le tende: hanno più storia dei padroni.
+> 들어가 보세요, 박사님. 다만 커튼은 만지지 마십시오, 주인들보다 역사가 깁니다.
+DON FILIPPO: Ricordati, figliolo: guarda il soffitto, sorridi e mangia.
+> 기억해라, 얘야. 천장을 보고, 미소 짓고, 먹어.
+LUCA: Intanto conto: una tavola lunga con le candele accese, e Peppino che lucida i bicchieri.
+> 그러면서 세고 있어요. 촛불이 켜진 긴 식탁, 잔을 닦는 페피노.
+PEPPINO: Gli ospiti arrivano a gruppi, e il Cavaliere scende per ultimo.
+> 손님들은 무리지어 오시고, 기사님은 맨 마지막에 내려오십니다.
+LUCA: «Il proprio ingresso?»
+> «본인의 입장이요?»
+PEPPINO: Dice che il padrone deve far desiderare il proprio ingresso. La signora Adriana vi aspetta in giardino per l'aperitivo.
+> 주인의 입장은 기다리게 해야 한다고 하십니다. 아드리아나 사모님이 정원에서 아페리티보로 기다리십니다.
 
 # SCENE 4 — [일상] GLI ANTIPASTI NEL GIARDINO
-ADRIANA: Don Filippo, finalmente! Venga, venga, si sieda qui sotto il limone, dove la brezza porta via il caldo e lascia il profumo. E lei dev'essere il dottor Benedetti: Filippo mi ha parlato di lei come di un uomo che sa ascoltare i muri, e a casa mia i muri parlano parecchio.
-> 돈 필리포, 드디어! 오세요, 오세요, 여기 레몬나무 아래 앉으세요. 바람이 더위는 가져가고 향기는 남기죠. 그리고 이분이 베네데티 박사님이시군요. 필리포가 벽의 소리를 들을 줄 아는 분이라고 하더군요, 우리 집 벽은 꽤 수다스럽답니다.
-LUCA: Signora, la ringrazio per l'invito e per questo giardino. Ho passato anni a studiare soffitti e affreschi, e le dico con sincerità che un limone illuminato dall'interno è un'idea che nessun restauratore mi aveva mai spiegato.
-> 사모님, 초대와 이 정원에 감사드립니다. 몇 해 동안 천장과 프레스코를 공부했지만, 안에서 빛나는 레몬이라는 발상은 어떤 복원가도 설명해 준 적이 없습니다.
-ADRIANA: L'ha fatto mio marito venticinque anni fa, quando decise che un giardino senza luce era uno spreco di buio. Prenda un'arancina, caro, e non faccia complimenti: sono quelle al ragù, e Peppino le prepara da quando Matteo aveva i calzoni corti.
-> 이십오 년 전에 남편이 했어요, 빛 없는 정원은 어둠의 낭비라고 결심했을 때요. 아란치나 하나 드세요, 사양 마시고요. 라구 들어간 거고, 마테오가 반바지 입던 때부터 페피노가 만들어 왔어요.
-LUCA: Allora il suo giudizio vale più del mio: dopo il primo morso capisco subito che il riso è stato mantecato con il burro e lo zafferano al momento giusto. Croccante fuori, morbida dentro, e un cuore di carne che sa di sugo vero.
-> 그럼 평가는 사모님이 더 정확하시겠네요. 한 입 먹자마자 밥이 알맞은 때에 버터와 사프란으로 버무려진 걸 알겠습니다. 겉은 바삭, 속은 부드럽고, 속살엔 진짜 소스 맛이 나는 고기가 들어 있네요.
-MATTEO: Mia madre ti farà il terzo grado sulle arancine per tutta la sera, quindi se sei intelligente dici che sono le migliori della Sicilia. Piacere, Matteo, il figlio del padrone di casa, nel senso che tutti mi presentano così e io ormai ho smesso di correggerli.
-> 어머니가 저녁 내내 아란치나로 신문하실 테니, 똑똑하다면 시칠리아 최고라고 말해. 반가워, 마테오, 주인의 아들이야. 다들 그렇게 소개해서 이제 바로잡는 걸 그만뒀어.
-LUCA: Piacere, Luca. Se è un'arancina da condannare, mi dichiaro colpevole senza avvocato. Dimmi, tu lavori con tuo padre, vero? Un'azienda di famiglia, e in una famiglia numerosa di solito ci si divide anche i compiti della cena.
-> 반가워, 루카야. 유죄 판결 받을 아란치나라면 변호사 없이 유죄를 인정할게. 아버지와 일하는 거지? 가족 기업에 대가족이면 보통 저녁 준비 임무도 나눠서 하잖아.
-MATTEO: Io mi occupo dei conti e dei clienti, mio padre degli applausi. La verità è che lui decide tutto, ma finge di consultarmi, e io fingo di essere consultato: è un'armonia che dura da quando ho dodici anni.
-> 나는 장부와 고객을 맡고 아버지는 박수를 맡지. 사실 모든 걸 아버지가 정하면서 내게 의견을 묻는 척하고, 나는 의견이 구해지는 척해. 열두 살 때부터 이어진 화음이야.
-ADRIANA: Non dargli retta, dottore: Matteo ha l'aria di chi si lamenta, ma è lui che ha portato in azienda i computer e che ha insegnato a mio marito a leggere un bilancio senza chiedere al ragioniere di tradurglielo. Una madre queste cose le sa.
-> 저 애 말 듣지 마세요, 박사님. 마테오는 불평하는 사람처럼 보여도 회사에 컴퓨터를 들여왔고, 남편이 회계사에게 번역해 달라 하지 않고 재무제표를 읽도록 가르친 아이예요. 어머니는 이런 걸 알죠.
-LUCA: Il ragioniere: una figura che mi manca sempre, nelle case dove la famiglia lavora insieme. Dev'essere comodo avere qualcuno che ricorda tutto, anche quello che la famiglia preferisce dimenticare.
-> 회계사라, 가족이 함께 일하는 집에서 늘 내게 부족한 존재죠. 가족이 잊고 싶은 것까지 전부 기억해 주는 사람이 있다면 편하겠습니다.
-ADRIANA: Oh, quello è un altro discorso, e se comincio mi ferma Ruggero con uno sguardo. Assaggi piuttosto la caponata: quest'anno Peppino ci ha messo i pinoli e l'uvetta, come la faceva mia suocera, che il Signore l'abbia in gloria.
-> 아, 그건 또 다른 이야기예요, 시작하면 루게로가 눈빛으로 막을 걸요. 차라리 카포나타를 드세요, 올해는 페피노가 잣과 건포도를 넣었어요, 시어머님이 하시던 방식으로요, 주님께서 영광 중에 받으시길.
-LUCA: La caponata sì, ma permetta una domanda sul giardino: i limoni li ha piantati suo marito o li ha ereditati insieme alla villa? Sembrano più vecchi di venticinque anni.
-> 카포나타는 기꺼이요. 그런데 정원에 관해 하나 여쭙겠습니다. 레몬나무는 남편분이 심으셨나요, 아니면 저택과 함께 물려받으셨나요? 이십오 년보다 더 오래돼 보여서요.
-ADRIANA: Più vecchi, ha ragione lei: la villa era di un armatore, un uomo di mare che ha lasciato tutto a mio marito quando i suoi figli non ne volevano sapere. Un'eredità, direi, di fiducia più che di denaro, come la maggior parte delle cose belle in questa città.
-> 맞아요, 더 오래됐죠. 저택은 선박업자의 것이었는데, 자식들이 원치 않자 남편에게 전부 남겼어요. 돈보다 신뢰의 유산이라고 할까요, 이 도시의 좋은 것들 대부분이 그렇듯이.
-LUCA: Fiducia più che denaro: è una bella formula. Suppongo che ci voglia coraggio per fidarsi, in un mestiere dove una banchina cambia padrone con una firma.
-> 돈보다 신뢰, 좋은 표현이네요. 부두가 서명 하나로 주인이 바뀌는 업계에서 신뢰하려면 용기가 필요하겠습니다.
-MATTEO: Una firma, certo, anche se a mio padre piace dire che ogni firma è un brindisi con l'inchiostro. Ma smettiamo di parlare di lavoro, dottore, che a casa nostra il lavoro entra soltanto con il caffè.
-> 서명이야 그렇죠, 아버지는 모든 서명이 잉크로 하는 건배라고 말하길 좋아하지만요. 일 얘기는 그만하죠, 박사님. 우리 집에서 일은 커피와 함께만 들어오거든요.
-DON FILIPPO: E noi, alla parrocchia, ci accontentiamo di una caponata e di una buona promessa. Adriana, ho sentito suonare il campanello: se non sbaglio il Cavaliere sta scendendo, e l'avvocata Orsini è arrivata con il suo solito passo di marcia.
-> 우리 본당은 카포나타 한 접시와 좋은 약속이면 만족하지요. 아드리아나, 초인종 소리가 들렸습니다. 제 생각엔 기사님이 내려오시는 것 같고 오르시니 변호사도 늘 하던 행군 걸음으로 도착했군요.
+ADRIANA: Don Filippo, finalmente! Venga, si sieda qui sotto il limone, dove la brezza porta via il caldo.
+> 돈 필리포, 드디어! 오세요, 여기 레몬나무 아래 앉으세요. 바람이 더위를 가져가요.
+DON FILIPPO: Adriana, ti presento il mio giovane consulente.
+> 아드리아나, 내 젊은 자문역을 소개하지.
+ADRIANA: E lei dev'essere il dottor Benedetti. Filippo dice che sa ascoltare i muri.
+> 그리고 이분이 베네데티 박사님이시군요. 필리포가 벽의 소리를 들을 줄 아는 분이라더군요.
+LUCA: Signora, grazie dell'invito. Un limone illuminato dall'interno nessun restauratore me l'aveva mai spiegato.
+> 사모님, 초대 감사합니다. 안에서 빛나는 레몬이라는 발상은 어떤 복원가도 설명해 준 적이 없습니다.
+ADRIANA: L'ha fatto mio marito venticinque anni fa: un giardino senza luce era uno spreco di buio.
+> 이십오 년 전에 남편이 했어요. 빛 없는 정원은 어둠의 낭비라면서요.
+ADRIANA: Prenda un'arancina, caro, e non faccia complimenti. Sono al ragù.
+> 아란치나 하나 드세요, 사양 마시고요. 라구가 들어간 거예요.
+LUCA: Dopo il primo morso sento il riso mantecato con burro e zafferano. Croccante fuori, morbida dentro.
+> 한 입 먹으니 버터와 사프란으로 버무린 밥이 느껴집니다. 겉은 바삭, 속은 부드럽네요.
+ADRIANA: Le prepara Peppino da quando Matteo aveva i calzoni corti.
+> 마테오가 반바지 입던 때부터 페피노가 만들어 왔어요.
+MATTEO: Mia madre ti farà il terzo grado sulle arancine per tutta la sera.
+> 어머니가 저녁 내내 아란치나로 너를 신문하실 거야.
+LUCA: Il terzo grado? Sulle arancine?
+> 신문이라고? 아란치나로?
+MATTEO: Se sei intelligente, dici che sono le migliori della Sicilia. Piacere, Matteo, il figlio del padrone di casa.
+> 똑똑하다면 시칠리아 최고라고 말해. 반가워, 마테오, 주인의 아들이야.
+LUCA: Piacere, Luca. Se è un'arancina da condannare, mi dichiaro colpevole senza avvocato. Tu lavori con tuo padre, vero?
+> 반가워, 루카야. 유죄 판결 받을 아란치나라면 변호사 없이 유죄를 인정할게. 너는 아버지와 같이 일하지?
+MATTEO: Io mi occupo dei conti e dei clienti, mio padre degli applausi.
+> 나는 장부와 고객을 맡고 아버지는 박수를 맡지.
+LUCA: E chi decide?
+> 그럼 결정은 누가 해?
+MATTEO: Lui decide tutto e finge di consultarmi, e io fingo di essere consultato. Un'armonia che dura da quando ho dodici anni.
+> 아버지가 다 정하면서 의견 묻는 척하고, 나는 의견이 구해지는 척해. 열두 살 때부터 이어진 화음이야.
+ADRIANA: Non gli dia retta, dottore. È lui che ha portato i computer in azienda.
+> 저 애 말 듣지 마세요, 박사님. 회사에 컴퓨터를 들여온 건 저 애예요.
+MATTEO: Mamma, mi imbarazzi davanti a un ospite.
+> 엄마, 손님 앞에서 민망하게 하시네요.
+ADRIANA: E ha insegnato a mio marito a leggere un bilancio senza farselo tradurre dal ragioniere.
+> 남편이 회계사에게 번역시키지 않고 재무제표를 읽게 가르친 것도요.
+LUCA: Il ragioniere: una figura che manca sempre nelle case dove la famiglia lavora insieme.
+> 회계사라, 가족이 함께 일하는 집에서 늘 아쉬운 존재죠.
+LUCA: Dev'essere comodo avere qualcuno che ricorda anche quello che la famiglia preferisce dimenticare.
+> 가족이 잊고 싶은 것까지 기억해 주는 사람이 있다면 편하겠습니다.
+ADRIANA: Oh, quello è un altro discorso, e se comincio mi ferma Ruggero con uno sguardo.
+> 아, 그건 또 다른 이야기예요. 시작하면 루게로가 눈빛으로 막을 걸요.
+LUCA: Un altro discorso? Ho toccato un tasto delicato?
+> 또 다른 이야기요? 제가 민감한 걸 건드렸나요?
+ADRIANA: Assaggi la caponata: quest'anno Peppino ci ha messo pinoli e uvetta, come la faceva mia suocera.
+> 카포나타를 드세요. 올해는 페피노가 시어머님 방식대로 잣과 건포도를 넣었어요.
+LUCA: Volentieri. Posso farle una domanda sul giardino?
+> 기꺼이요. 정원에 관해 하나 여쭤도 될까요?
+ADRIANA: Certo, dica pure.
+> 물론이죠, 말씀하세요.
+LUCA: Suo marito ha piantato i limoni o li ha ereditati con la villa? Sembrano più vecchi di venticinque anni.
+> 남편분이 레몬나무를 심으셨나요, 저택과 함께 물려받으셨나요? 이십오 년보다 오래돼 보입니다.
+ADRIANA: Più vecchi, ha ragione. La villa era di un armatore che l'ha lasciata a mio marito.
+> 맞아요, 더 오래됐죠. 저택은 선박업자의 것이었는데 남편에게 남겼어요.
+LUCA: L'ha lasciata a lui? Perché?
+> 남편분께 남겼다고요? 왜요?
+ADRIANA: I suoi figli non ne volevano sapere. Un'eredità di fiducia più che di denaro.
+> 자식들이 원치 않았거든요. 돈보다 신뢰의 유산이었죠.
+ADRIANA: Come la maggior parte delle cose belle in questa città.
+> 이 도시의 좋은 것들 대부분이 그렇듯이요.
+LUCA: Fiducia più che denaro: bella formula. Ci vuole coraggio, dove una banchina cambia padrone con una firma.
+> 돈보다 신뢰라, 좋은 표현이네요. 부두가 서명 하나로 주인이 바뀌는 곳에선 용기가 필요하겠습니다.
+MATTEO: Una firma, certo. Mio padre dice che ogni firma è un brindisi con l'inchiostro.
+> 서명이야 그렇죠. 아버지는 모든 서명이 잉크로 하는 건배라고 하세요.
+LUCA: Ogni firma un brindisi: bella immagine.
+> 모든 서명이 건배라, 멋진 표현이야.
+MATTEO: Ma smettiamo di parlare di lavoro, dottore: a casa nostra il lavoro entra solo con il caffè.
+> 하지만 일 얘기는 그만하죠, 박사님. 우리 집에서 일은 커피와 함께만 들어와요.
+DON FILIPPO: E noi, in parrocchia, ci accontentiamo di una caponata e di una buona promessa. Adriana, ho sentito il campanello. Il Cavaliere sta scendendo?
+> 우리 본당은 카포나타 한 접시와 좋은 약속이면 만족하지요. 아드리아나, 초인종 소리가 들렸습니다. 기사님이 내려오시는 건가요?
+ADRIANA: Credo di sì, e l'avvocata Orsini è arrivata con il suo solito passo di marcia.
+> 그런 것 같아요. 오르시니 변호사도 늘 하던 행군 걸음으로 도착했네요.
 
 # SCENE 5 — LA TAVOLA E LE SEDIE
-PEPPINO: Signori, la cena è servita: il Cavaliere prega gli ospiti di accomodarsi nel salone, e chiede ai signori di non cercare il proprio nome sui biglietti prima di aver letto con attenzione quello del vicino, perché la gentilezza comincia dal posto accanto.
-> 여러분, 저녁이 준비되었습니다. 기사님은 손님들께서 홀로 앉아 주시길 청하시며, 이름표를 찾기 전에 이웃의 이름표부터 주의 깊게 읽어 달라고 하십니다. 친절은 옆자리에서 시작되니까요.
-LUCA: Battuta elegante: scopro il mio posto, e a destra ho l'avvocata Orsini. A sinistra, Don Filippo. Davanti a me siede la signora Adriana, in diagonale vedo Matteo, e la tavola ha una forma lunga, con il padrone di casa a una testata.
-> 우아한 농담이군요. 내 자리를 찾았는데 오른쪽은 오르시니 변호사, 왼쪽은 돈 필리포입니다. 맞은편엔 아드리아나 사모님, 대각선으로 마테오가 보이고, 식탁은 길쭉하며 주인이 한쪽 끝에 앉습니다.
-LIA: Dottor Benedetti, vedo che conta i commensali come un capocomico: la prego, non mi dica che sono la tredicesima, perché ho una paura matta del numero tredici, e Ruggero lo sa benissimo.
-> 베네데티 박사님, 극단장처럼 손님 수를 세시네요. 제발 제가 열세 번째라고 말하진 마세요, 저는 열세라는 숫자를 몹시 무서워하고 루게로도 그걸 잘 알거든요.
-LUCA: Non lo direi mai, avvocata. Ma noto con piacere che anche lei sta contando, e che nessuno di noi si è ancora seduto: forse in questa casa ci si siede solo quando il padrone dà il segnale.
-> 절대 그렇게 말하지 않죠, 변호사님. 하지만 변호사님도 세고 계시고 우리 중 아무도 아직 앉지 않았다는 걸 기쁘게 알아챘습니다. 이 집에서는 주인이 신호를 줄 때만 앉나 보네요.
-LIA: Vede, lei è uno che osserva: da questa parte ci sono io, il dottor Randazzo dei piloti del porto, la dottoressa Ferrante della banca, Don Filippo, lei, e poi la famiglia. Alla fine, però, io conto tredici persone, e allora mi chiedo perché le sedie siano quattordici.
-> 보세요, 박사님은 관찰하는 분이군요. 이쪽엔 저, 항구 도선사회의 란다초 박사, 은행의 페란테 박사, 돈 필리포, 박사님, 그리고 가족이 있어요. 그런데 세어 보니 열세 명인데 왜 의자는 열네 개일까요.
-LUCA: Quattordici sedie e tredici invitati: allora c'è un posto in più, proprio in fondo, davanti al Cavaliere. Un posto che nessuno sembra voler guardare, e questo, lo ammetto, mi incuriosisce più di tutto il resto.
-> 열네 개 의자에 손님 열세 명이니 자리 하나가 남네요, 바로 기사님 맞은편 끝에. 아무도 쳐다보고 싶어 하지 않는 자리인데, 솔직히 다른 무엇보다 궁금해집니다.
-LIA: Ah, la sedia del Maestro. Da queste parti si dice che a certe tavole c'è sempre un ospite che non viene, e che gli si lascia il posto per scaramanzia. Non faccia caso: è una tradizione di Ruggero, come i brindisi in piedi.
-> 아, 마에스트로의 의자요. 이쪽에선 어떤 식탁에는 늘 오지 않는 손님이 있고 액땜으로 자리를 남겨 둔다고 하죠. 신경 쓰지 마세요, 루게로의 전통이에요, 서서 하는 건배처럼요.
-LUCA: Il Maestro: un nome che promette bene. Immagino un direttore d'orchestra, o magari un vecchio maestro di cucina che ha insegnato a Peppino a fare le arancine.
-> 마에스트로라, 이름이 그럴듯하네요. 오케스트라 지휘자거나, 어쩌면 페피노에게 아란치나를 가르친 옛 요리 스승일 거라고 상상해 봅니다.
-LIA: Ma no, io non ho mai saputo chi fosse, e quando una volta ho avuto la sfrontatezza di chiederlo mi hanno risposto con una bottiglia di vino buono e un cambio di argomento. Sono avvocato da trent'anni, e riconosco una risposta che è un muro.
-> 아뇨, 저는 누구인지 한 번도 몰랐고, 언젠가 무례하게 물었을 땐 좋은 와인 한 병과 화제 전환이 답으로 돌아왔어요. 변호사 삼십 년이라 벽 같은 대답은 알아봐요.
-LUCA: Un muro con un bel vino davanti: i muri più solidi sono sempre quelli ben apparecchiati. Ma la lascio in pace, avvocata, perché vedo entrare il padrone di casa, e mi sembra che tutti si stiano raddrizzando come soldatini.
-> 앞에 좋은 와인이 놓인 벽이라니, 가장 단단한 벽은 늘 잘 차려져 있죠. 하지만 변호사님은 이만 놓아 드릴게요, 집주인이 들어오는 게 보이는데 다들 장난감 병정처럼 자세를 바로잡네요.
-GALVANI: Amici miei, benvenuti! Ognuno si sieda dove l'amore e il protocollo l'hanno messo, e non si lamenti se si trova accanto a un nemico, perché a questa tavola i nemici diventano soltanto dei commensali che non hanno ancora assaggiato il pesce.
-> 친구들이여, 어서 오세요! 사랑과 의전이 앉힌 자리에 앉으시고, 적 옆에 앉게 되었다 해도 불평하지 마십시오. 이 식탁에서 적이란 아직 생선을 맛보지 못한 손님일 뿐이니까요.
-DON FILIPPO: Ruggero, il tuo teatro non cambia mai, e mi consola: se un uomo continua a fare discorsi per vent'anni, vuol dire che ha ancora fiducia nei suoi ascoltatori. Eccoti il mio saluto, e la mia gratitudine per il soffitto della mia povera chiesa.
-> 루게로, 자네의 극장은 변하지 않는군, 위로가 되네. 이십 년째 연설한다는 건 아직 청중을 믿는다는 뜻이니까. 내 인사와, 내 초라한 성당의 천장에 대한 감사를 받게나.
-GALVANI: Filippo, tu sei il mio confessore e il mio creditore: ti ho dato il cuore, e tu in cambio mi hai dato la tua amicizia, che è molto più cara. E il giovane che hai portato con te? Dottor Benedetti, giusto? Venga a sedersi accanto ai miei amici, e mi dica come sta il soffitto.
-> 필리포, 자네는 내 고해신부이자 채권자지. 내가 마음을 줬고 자네는 우정을 돌려줬는데 그게 훨씬 비싸. 같이 온 젊은이는? 베네데티 박사였지요? 내 친구들 곁에 앉아서 천장이 어떤지 말해 주십시오.
-LUCA: Cavaliere, il soffitto sta come un malato che ha bisogno di compagnia: umidità sul lato nord, due travi stanche e un cassettone che si è gonfiato per la pioggia. Niente di grave, ma servono mani pazienti e un po' di fiducia.
-> 기사님, 천장은 말동무가 필요한 환자 같습니다. 북쪽에 습기가 있고 서까래 둘이 지쳤고 격자 하나가 비로 부풀었습니다. 심각하진 않지만 참을성 있는 손길과 약간의 믿음이 필요합니다.
+PEPPINO: Signori, la cena è servita. Si accomodino nel salone, prego.
+> 여러분, 저녁이 준비되었습니다. 홀로 앉으시지요.
+PEPPINO: Il Cavaliere chiede di leggere il biglietto del vicino prima del proprio, perché la gentilezza comincia dal posto accanto.
+> 기사님은 자기 이름표 전에 이웃의 이름표를 읽어 달라고 하십니다. 친절은 옆자리에서 시작되니까요.
+LUCA: Battuta elegante. Il mio posto: a destra l'avvocata Orsini, a sinistra Don Filippo.
+> 우아한 농담이군요. 내 자리는 오른쪽이 오르시니 변호사, 왼쪽이 돈 필리포입니다.
+LUCA: Davanti a me la signora Adriana, in diagonale Matteo. La tavola è lunga, e il padrone siede a una testata.
+> 맞은편은 아드리아나 사모님, 대각선은 마테오. 식탁은 길고 주인은 한쪽 끝에 앉습니다.
+LIA: Dottor Benedetti, conta i commensali come un capocomico! Non mi dica che sono la tredicesima.
+> 베네데티 박사님, 극단장처럼 손님 수를 세시네요! 제가 열세 번째라고는 하지 마세요.
+LIA: Ho una paura matta del numero tredici, e Ruggero lo sa benissimo.
+> 저는 열세라는 숫자가 몹시 무섭고 루게로도 그걸 잘 알아요.
+LUCA: Non lo direi mai, avvocata. Ma vedo che anche lei sta contando.
+> 절대 그렇게 말하지 않죠, 변호사님. 하지만 변호사님도 세고 계시네요.
+LUCA: E nessuno si è ancora seduto: qui ci si siede solo al segnale del padrone?
+> 그리고 아무도 아직 앉지 않았어요. 여기선 주인의 신호가 있어야 앉나 봐요?
+LIA: Vede, lei osserva! Da questa parte ci siamo io, il dottor Randazzo dei piloti del porto, la dottoressa Ferrante della banca, Don Filippo, lei, e poi la famiglia.
+> 보세요, 관찰하시는군요! 이쪽엔 저, 항구 도선사회의 란다초 박사, 은행의 페란테 박사, 돈 필리포, 박사님, 그리고 가족이 있어요.
+LUCA: Quanti siamo, secondo lei?
+> 변호사님 계산으로는 몇 명이죠?
+LIA: Io conto tredici persone, e allora mi chiedo perché le sedie siano quattordici.
+> 저는 열세 명을 세는데 의자는 왜 열네 개일까요.
+LUCA: Quattordici sedie e tredici invitati: c'è un posto in più, in fondo, davanti al Cavaliere.
+> 열네 개 의자에 손님 열세 명이니 자리가 하나 남네요. 기사님 맞은편 끝에.
+LUCA: Nessuno sembra volerlo guardare, e questo mi incuriosisce più del resto.
+> 아무도 쳐다보고 싶어 하지 않는 자리인데, 그래서 더 궁금해집니다.
+LIA: Ah, la sedia del Maestro. Si dice che a certe tavole c'è sempre un ospite che non viene.
+> 아, 마에스트로의 의자요. 어떤 식탁엔 늘 오지 않는 손님이 있다고들 하죠.
+LUCA: Un ospite che non viene? E perché?
+> 오지 않는 손님이요? 왜죠?
+LIA: Gli si lascia il posto per scaramanzia. È una tradizione di Ruggero, come i brindisi in piedi.
+> 액땜으로 자리를 남겨 두는 거예요. 서서 하는 건배처럼 루게로의 전통이죠.
+LUCA: Il Maestro: un nome che promette bene. Un direttore d'orchestra, forse?
+> 마에스트로라, 이름이 그럴듯하네요. 오케스트라 지휘자일까요?
+LUCA: O un vecchio maestro di cucina che ha insegnato a Peppino le arancine?
+> 아니면 페피노에게 아란치나를 가르친 옛 요리 스승이거나요?
+LIA: Ma no, non ho mai saputo chi fosse. Una volta ho avuto la sfrontatezza di chiederlo.
+> 아뇨, 누군지 한 번도 몰랐어요. 언젠가 무례하게 물어본 적이 있죠.
+LUCA: E che cosa le hanno risposto?
+> 그랬더니 뭐라고 답하던가요?
+LIA: Una bottiglia di vino buono e un cambio di argomento. Sono avvocato da trent'anni: riconosco una risposta che è un muro.
+> 좋은 와인 한 병과 화제 전환이요. 변호사 삼십 년이라 벽 같은 대답은 알아봐요.
+LUCA: Un muro con un bel vino davanti: un muro ben apparecchiato è il più solido.
+> 앞에 좋은 와인이 놓인 벽이라, 잘 차려진 벽이 가장 단단하죠.
+LUCA: Ma ecco il padrone di casa, e tutti si raddrizzano come soldatini.
+> 그런데 집주인이 들어오네요, 다들 장난감 병정처럼 자세를 바로잡아요.
+GALVANI: Amici miei, benvenuti! Ognuno si sieda dove l'amore e il protocollo l'hanno messo.
+> 친구들이여, 어서 오세요! 사랑과 의전이 앉힌 자리에 앉으십시오.
+GALVANI: E non si lamenti se ha un nemico accanto: a questa tavola un nemico è solo un commensale che non ha ancora assaggiato il pesce.
+> 적 옆에 앉게 되었다 해도 불평 마십시오. 이 식탁에서 적이란 아직 생선을 맛보지 못한 손님일 뿐입니다.
+DON FILIPPO: Ruggero, il tuo teatro non cambia mai, e mi consola.
+> 루게로, 자네의 극장은 변하지 않는군, 위로가 되네.
+DON FILIPPO: Se un uomo fa discorsi da vent'anni, ha ancora fiducia nei suoi ascoltatori. Grazie per il soffitto della mia povera chiesa.
+> 이십 년째 연설한다는 건 아직 청중을 믿는다는 뜻이지. 내 초라한 성당의 천장에 대해 감사하네.
+GALVANI: Filippo, tu sei il mio confessore e il mio creditore. Ti ho dato il cuore, e tu mi hai dato un'amicizia molto più cara.
+> 필리포, 자네는 내 고해신부이자 채권자지. 내가 마음을 줬고 자네는 훨씬 비싼 우정을 돌려줬어.
+DON FILIPPO: Ti ho portato il mio consulente per il soffitto.
+> 천장 일로 내 자문역을 데려왔네.
+GALVANI: Il giovane! Dottor Benedetti, giusto? Mi dica come sta il soffitto.
+> 그 젊은이군요! 베네데티 박사였지요? 천장이 어떤지 말해 주십시오.
+LUCA: Cavaliere, sta come un malato che ha bisogno di compagnia: umidità a nord, due travi stanche e un cassettone gonfio di pioggia.
+> 기사님, 말동무가 필요한 환자 같습니다. 북쪽엔 습기, 서까래 둘은 지쳤고, 격자 하나는 비로 부풀었습니다.
+GALVANI: Un malato che ha bisogno di compagnia: bella diagnosi.
+> 말동무가 필요한 환자라, 멋진 진단이군요.
+LUCA: Niente di grave, ma servono mani pazienti e un po' di fiducia.
+> 심각하진 않지만 참을성 있는 손길과 약간의 믿음이 필요합니다.
 
 # SCENE 6 — I BRINDISI
-GALVANI: Allora, amici, in piedi! Prima di toccare il pane, due parole, e prometto che saranno meno di dodici. Alzo il bicchiere alla mia Adriana, che da quarant'anni sopporta il mio carattere e le mie ostriche, e al nostro Matteo, perché un figlio è il modo che la vita ha trovato per dirci che siamo vecchi.
-> 자, 친구들, 일어서세요! 빵에 손대기 전에 두 마디만 하겠고, 열두 마디는 넘지 않겠습니다. 사십 년째 내 성격과 굴을 견디는 아드리아나에게 잔을 들고, 우리 마테오에게도 듭니다. 아들이란 인생이 우리에게 늙었다고 알려 주는 방식이니까요.
-ADRIANA: Ruggero, siediti subito, o ti si raffredda il discorso. Alzo anch'io il bicchiere, e lo alzo a mio marito, perché dopo quarant'anni ancora non sono riuscita a farlo stare zitto in pubblico: a Ruggero, che ama le parole come altri amano il vino.
-> 루게로, 어서 앉아요, 연설이 식겠어요. 저도 잔을 들어요, 남편에게요. 사십 년이 지나도 공석에서 입을 다물게 하지 못했거든요. 포도주를 사랑하듯 말을 사랑하는 루게로를 위해.
-LUCA: Prima freccia: dal bicchiere di Galvani ad Adriana e a Matteo, poi da Adriana a Galvani. Una famiglia che brinda al proprio centro, e fin qui niente di strano.
-> 첫 화살표, 갈바니의 잔에서 아드리아나와 마테오에게, 이어 아드리아나에서 갈바니에게. 가족이 자기 중심에게 건배하니 여기까진 이상할 게 없다.
-MATTEO: Un brindisi corto, per una volta: a mio padre, che mi ha insegnato che si può vincere con le buone maniere, e a chi non è con noi stasera, perché una famiglia come la nostra ha sempre qualcuno a cui pensare dietro la porta.
-> 이번엔 짧게요. 좋은 예절로도 이길 수 있다고 가르쳐 주신 아버지께, 그리고 오늘 밤 함께하지 못한 분께. 우리 같은 가족엔 문 뒤에서 생각해야 할 누군가가 늘 있으니까요.
-LUCA: Seconda freccia, e questa è curiosa: da Matteo a Galvani, e poi verso la sedia vuota in fondo. Matteo non l'ha nominata, ma ha guardato lì per un secondo, esattamente mentre diceva «a chi non è con noi».
-> 둘째 화살표, 이건 흥미롭다. 마테오에서 갈바니에게, 그리고 끝의 빈 의자 쪽으로. 마테오는 이름을 말하지 않았지만 «함께하지 못한 분께»라고 할 때 정확히 일 초간 그쪽을 봤다.
-LIA: Permettete, anch'io ho il mio brindisi: all'ospitalità di questa casa, che mi ha salvato da molte cene di lavoro, e a Ruggero, che mi ha pagato la parcella senza discutere nemmeno una volta. Una rarità, in questa città di commercialisti.
-> 저도 건배 하나 하겠습니다. 수많은 업무 만찬에서 저를 구해 준 이 집의 환대에, 그리고 한 번도 수임료를 두고 다투지 않은 루게로에게. 이 회계사들의 도시에서는 드문 일이죠.
-LUCA: Terza freccia, da Lia a Galvani, con una battuta sul denaro e sulla parola «parcella». Le battute sui soldi dicono sempre qualcosa di più di quelle sull'amore.
-> 셋째 화살표, 리아에서 갈바니에게, 돈과 «수임료»라는 말을 곁들인 농담. 돈에 대한 농담은 사랑에 대한 농담보다 늘 더 많은 걸 말해 준다.
-DON FILIPPO: Il mio sarà un brindisi da sacrestia, quindi breve: a chi nella notte tiene la lanterna accesa, perché nessuno si perda, e perché chi ha fatto del bene lo faccia senza dirlo a tutti. Salute, amici.
-> 제 건배는 제의실풍이라 짧습니다. 밤에 등불을 켜 두어 아무도 길을 잃지 않게 하는 분께, 그리고 선을 행한 이가 그것을 아무에게나 말하지 않고 행하게 되도록. 건강을 위하여, 여러분.
-LUCA: Quarta freccia, e questa non la dimentico: Don Filippo non ha brindato a una persona, ma a una lanterna. Galvani ha sorriso, ma per una frazione di secondo ha stretto la mano sullo stelo del bicchiere. La lanterna, in questa stanza, è una parola che pesa.
-> 넷째 화살표, 이건 잊지 못한다. 돈 필리포는 사람이 아니라 등불에게 건배했다. 갈바니는 미소 지었지만 잠깐 잔의 다리를 꽉 쥐었다. 이 방에서 등불은 무게가 있는 단어다.
-GALVANI: Grazie, Filippo, ma la lanterna non c'entra con i miei brindisi, e adesso arrivo al mio, quello vero. Al Maestro, ovunque si trovi: a chi mi ha insegnato che una tavola non è completa finché c'è un posto che aspetta, e che chi manca è sempre più presente di chi c'è.
-> 고맙네, 필리포, 하지만 등불은 내 건배와 상관없네. 이제 진짜 건배로 가지. 마에스트로를 위해, 어디 계시든. 기다리는 자리가 하나 있는 한 식탁은 완성되지 않고, 없는 사람이 있는 사람보다 더 현존한다고 가르쳐 주신 분께.
-LUCA: Quinta freccia: da Galvani verso la sedia in fondo, e per la prima volta il bicchiere si è alzato dritto, senza battuta, senza sorriso. Nessuno, tra i tredici, ha ripetuto «al Maestro», e questo silenzio, in una sala dove tutti rispondono a tutto, mi sembra il rumore più forte della serata.
-> 다섯째 화살표, 갈바니에서 끝의 의자로. 처음으로 잔이 농담도 미소도 없이 곧게 올라갔다. 열세 명 중 누구도 «마에스트로를 위해»를 따라 말하지 않았고, 모두가 모든 것에 대꾸하는 방에서 이 침묵이 오늘 밤 가장 큰 소리 같다.
-GALVANI: Ma basta con la malinconia, che a tavola la malinconia è maleducazione! Dottor Benedetti, lei non ha brindato: cosa beve un esperto di soffitti, il vino o l'acqua santa?
-> 하지만 우울은 그만! 식탁에서 우울은 무례입니다. 베네데티 박사, 건배를 안 하셨군요. 천장 전문가는 뭘 마십니까, 와인입니까, 성수입니까?
-LUCA: Beve quello che beve il suo ospite, Cavaliere, e brinda con piacere a questa casa e a chi l'ha costruita con pazienza. A Villa Mandorla, e alla sua cucina, che già mi ha messo in difficoltà con il giudizio.
-> 초대한 분이 마시는 걸 마십니다, 기사님. 이 집과 인내로 이 집을 세운 분께 기쁘게 건배합니다. 빌라 만돌라와 그 부엌을 위해, 벌써 평가하기 어렵게 만들었으니까요.
-GALVANI: Bravo, un uomo che brinda alla cucina non può essere cattivo. Peppino, la pasta: che entri in sala, che questi amici hanno già parlato più di quanto abbiano mangiato.
-> 훌륭하군, 부엌에 건배하는 사람이 나쁠 리 없지. 페피노, 파스타를 들이게. 이 친구들은 먹은 것보다 말을 더 많이 했어.
+GALVANI: Allora, amici, in piedi! Prima del pane, due parole, e prometto meno di dodici.
+> 자, 친구들, 일어서세요! 빵 전에 두 마디만, 열두 마디는 넘지 않겠습니다.
+GALVANI: Alzo il bicchiere alla mia Adriana, che da quarant'anni sopporta il mio carattere e le mie ostriche.
+> 사십 년째 내 성격과 굴을 견디는 내 아드리아나에게 잔을 듭니다.
+GALVANI: E al nostro Matteo: un figlio è il modo che la vita ha trovato per dirci che siamo vecchi.
+> 우리 마테오에게도요. 아들이란 인생이 우리에게 늙었다고 알려 주는 방식이니까요.
+ADRIANA: Ruggero, siediti, o ti si raffredda il discorso. Alzo anch'io il bicchiere: a mio marito.
+> 루게로, 앉아요, 연설이 식겠어요. 저도 잔을 들어요, 남편에게.
+ADRIANA: Dopo quarant'anni non sono ancora riuscita a farlo stare zitto in pubblico. A Ruggero, che ama le parole come altri amano il vino!
+> 사십 년이 지나도 공석에서 입을 다물게 하지 못했죠. 포도주를 사랑하듯 말을 사랑하는 루게로를 위해!
+LUCA: Prima freccia: dal bicchiere di Galvani ad Adriana e a Matteo, poi da Adriana a Galvani.
+> 첫 화살표. 갈바니의 잔에서 아드리아나와 마테오에게, 이어 아드리아나에서 갈바니에게.
+LUCA: Una famiglia che brinda al proprio centro: fin qui niente di strano.
+> 가족이 자기 중심에게 건배하니 여기까진 이상할 게 없다.
+MATTEO: Un brindisi corto, per una volta: a mio padre, che mi ha insegnato a vincere con le buone maniere.
+> 이번엔 짧게요. 좋은 예절로도 이길 수 있다고 가르쳐 주신 아버지께.
+MATTEO: E a chi non è con noi stasera, perché una famiglia come la nostra ha sempre qualcuno a cui pensare dietro la porta.
+> 그리고 오늘 밤 함께하지 못한 분께. 우리 같은 가족엔 문 뒤에서 생각해야 할 누군가가 늘 있으니까요.
+LUCA: Seconda freccia, e questa è curiosa: da Matteo a Galvani, poi verso la sedia vuota in fondo.
+> 둘째 화살표, 이건 흥미롭다. 마테오에서 갈바니로, 그리고 끝의 빈 의자 쪽으로.
+LUCA: Non l'ha nominata, ma per un secondo ha guardato lì, mentre diceva «a chi non è con noi».
+> 이름은 말하지 않았지만 «함께하지 못한 분께»라고 할 때 일 초간 그쪽을 봤다.
+LIA: Permettete, anch'io ho il mio brindisi: all'ospitalità di questa casa, che mi ha salvato da molte cene di lavoro.
+> 저도 건배 하나 하겠어요. 수많은 업무 만찬에서 저를 구해 준 이 집의 환대에.
+LIA: E a Ruggero, che mi ha pagato la parcella senza discutere nemmeno una volta. Una rarità, in questa città di commercialisti!
+> 그리고 한 번도 수임료를 두고 다투지 않은 루게로에게. 이 회계사들의 도시에선 드문 일이죠!
+LUCA: Terza freccia: da Lia a Galvani, con una battuta sulla «parcella». Le battute sui soldi dicono sempre più di quelle sull'amore.
+> 셋째 화살표, 리아에서 갈바니로, «수임료»를 곁들인 농담. 돈에 대한 농담은 사랑에 대한 농담보다 늘 더 많은 걸 말해 준다.
+DON FILIPPO: Il mio sarà un brindisi da sacrestia, quindi breve: a chi nella notte tiene la lanterna accesa.
+> 제 건배는 제의실풍이라 짧습니다. 밤에 등불을 켜 두는 분께.
+DON FILIPPO: Perché nessuno si perda, e chi ha fatto del bene lo faccia senza dirlo a tutti. Salute, amici!
+> 아무도 길을 잃지 않게, 선을 행한 이가 아무에게나 말하지 않고 행하도록. 건강을 위하여, 여러분!
+LUCA: Quarta freccia, e questa non la dimentico: Don Filippo non ha brindato a una persona, ma a una lanterna.
+> 넷째 화살표, 이건 잊지 못한다. 돈 필리포는 사람이 아니라 등불에게 건배했다.
+LUCA: Galvani ha sorriso, ma per un attimo ha stretto lo stelo del bicchiere. In questa stanza la lanterna è una parola che pesa.
+> 갈바니는 미소 지었지만 잠깐 잔의 다리를 꽉 쥐었다. 이 방에서 등불은 무게가 있는 단어다.
+GALVANI: Grazie, Filippo, ma la lanterna non c'entra con i miei brindisi. Adesso arrivo al mio, quello vero.
+> 고맙네, 필리포, 하지만 등불은 내 건배와 상관없네. 이제 진짜 건배로 가지.
+GALVANI: Al Maestro, ovunque si trovi: a chi mi ha insegnato che una tavola non è completa finché c'è un posto che aspetta.
+> 마에스트로를 위해, 어디 계시든. 기다리는 자리가 하나 있는 한 식탁은 완성되지 않는다고 가르쳐 주신 분께.
+GALVANI: E che chi manca è sempre più presente di chi c'è.
+> 그리고 없는 사람이 있는 사람보다 더 현존한다고 가르쳐 주신 분께.
+LUCA: Quinta freccia: da Galvani alla sedia in fondo, e il bicchiere si è alzato dritto, senza battuta, senza sorriso.
+> 다섯째 화살표, 갈바니에서 끝의 의자로. 잔은 농담도 미소도 없이 곧게 올라갔다.
+LUCA: Nessuno dei tredici ha ripetuto «al Maestro»: in una sala dove tutti rispondono a tutto, è il rumore più forte della serata.
+> 열세 명 중 누구도 «마에스트로를 위해»를 따라 하지 않았다. 모두가 대꾸하는 방에서 이 침묵이 오늘 밤 가장 큰 소리다.
+GALVANI: Ma basta con la malinconia: a tavola la malinconia è maleducazione!
+> 하지만 우울은 그만! 식탁에서 우울은 무례입니다.
+GALVANI: Dottor Benedetti, lei non ha brindato. Cosa beve un esperto di soffitti, il vino o l'acqua santa?
+> 베네데티 박사, 건배를 안 하셨군요. 천장 전문가는 뭘 마십니까, 와인입니까, 성수입니까?
+LUCA: Quello che beve il suo ospite, Cavaliere. Brindo a questa casa e a chi l'ha costruita con pazienza.
+> 초대한 분이 마시는 걸 마십니다, 기사님. 이 집과 인내로 세운 분께 건배합니다.
+GALVANI: E a che cosa brinda, allora?
+> 그럼 무엇에 건배하십니까?
+LUCA: A Villa Mandorla e alla sua cucina, che mi ha già messo in difficoltà con il giudizio!
+> 빌라 만돌라와 그 부엌을 위해, 벌써 평가하기 어렵게 만들었으니까요!
+GALVANI: Bravo, un uomo che brinda alla cucina non può essere cattivo. Peppino, la pasta! Questi amici hanno parlato più di quanto abbiano mangiato.
+> 훌륭하군, 부엌에 건배하는 사람이 나쁠 리 없지. 페피노, 파스타를! 이 친구들은 먹은 것보다 말을 더 많이 했어.
 
 # SCENE 7 — [일상] LA PASTA E IL PESCE
-PEPPINO: Ecco le busiate al pesto trapanese, con pomodorini, mandorle tostate e un filo d'olio nuovo. Chi vuole il formaggio lo dica, ma Don Filippo mi ha chiesto di avvertire che il Cavaliere ha detto «niente formaggio sul pesce», e questo è un pesto che non è pesce, quindi può servirsi.
-> 트라파니식 페스토를 곁들인 부시아테입니다, 방울토마토와 구운 아몬드, 햇올리브유 한 줄기를 올렸습니다. 치즈 원하시는 분은 말씀하세요. 돈 필리포께서 기사님이 «생선에 치즈는 안 된다»고 하셨다고 알려 드리라 했는데, 이건 생선이 아닌 페스토니 드셔도 됩니다.
-LIA: Peppino, lei è un diplomatico, dovrebbe fare il ministro. Mi dia un pizzico di pecorino, poco, e mi lasci fingere di non averlo chiesto, perché un'avvocata che infrange le regole del padrone di casa perde in parte il proprio prestigio.
-> 페피노, 외교관이시네요, 장관을 하셔야 해요. 페코리노 한 꼬집만 주세요, 조금요. 청하지 않은 척하게 해 주세요, 집주인의 규칙을 어기는 변호사는 위신이 좀 깎이니까요.
-ADRIANA: Dottore, assaggi e mi dica la verità: le piace il pesto con le mandorle o preferisce quello di basilico di Genova? In casa mia c'è una guerra religiosa fra le due fazioni, e io tengo una neutralità ferma.
-> 박사님, 맛보시고 솔직히 말씀해 주세요. 아몬드 페스토가 좋으세요, 제노바의 바질 페스토가 좋으세요? 우리 집엔 두 파벌의 종교전쟁이 있고, 저는 확고하게 중립이에요.
-LUCA: Il mio voto è per le mandorle, signora, ma lo dico a bassa voce, perché mia madre è di Roma e per lei qualunque pesto, senza una buona carbonara accanto, è una distrazione. Questi spaghetti spessi, però, tengono il sugo come un abbraccio.
-> 제 표는 아몬드입니다, 사모님. 하지만 낮은 목소리로 말씀드려요, 어머니가 로마 분이라 좋은 카르보나라가 곁에 없는 페스토는 전부 산만함이거든요. 그래도 이 굵은 면은 소스를 포옹처럼 붙잡네요.
-ADRIANA: Una carbonara con un pesto in tavola: vorrei sentire i commenti di sua madre. Se mi dà l'indirizzo le mando una busiata da assaggiare, e le dico di cuocerla dieci minuti, non un secondo di più.
-> 식탁에 페스토가 있는데 카르보나라라니, 어머님의 평을 듣고 싶네요. 주소를 주시면 부시아테 맛 좀 보시라고 보내 드릴게요, 십 분만 삶으시라고, 일 초도 더 안 돼요.
-LUCA: Mia madre le dirà che sa già cuocere la pasta da sessant'anni, e poi la cuocerà esattamente dieci minuti. Ma torniamo alla sua famiglia, signora: mi sembra che questa casa abbia una storia lunga, e che in questa stanza ogni sedia abbia un ricordo.
-> 어머니는 육십 년째 파스타를 삶아 왔다고 하시고는 정확히 십 분 삶으실 겁니다. 사모님 가족 이야기로 돌아가서요. 이 집엔 긴 역사가 있고 이 방의 의자마다 기억이 있는 것 같습니다.
-ADRIANA: Matteo è un adulatore. È vero però che questa sala ha visto di tutto: battesimi, funerali, trattative, un fidanzamento finito male e due che invece sono finiti benissimo. Io ho conosciuto Ruggero proprio qui, quando mio padre lavorava per la vecchia compagnia dei rimorchiatori.
-> 마테오는 아첨꾼이에요. 하지만 이 방이 온갖 걸 본 건 맞아요. 세례, 장례, 협상, 나쁘게 끝난 약혼 하나와 아주 잘 끝난 둘. 저는 아버지가 옛 예인선 회사에서 일하시던 때 바로 여기서 루게로를 만났어요.
-LUCA: Quindi lei è entrata in questa sala come figlia di un dipendente e ci è rimasta come padrona. Una bella storia, e capisco perché vi si pensi con affetto, fra una portata e l'altra.
-> 그렇다면 이 방에 직원의 딸로 들어와 안주인으로 남으셨군요. 좋은 이야기고, 요리와 요리 사이에 애정으로 떠올리시는 이유를 알겠습니다.
-ADRIANA: Con affetto, certo, e anche con qualche ombra. Non tutti i ricordi sono buoni per il digestivo, dottore. A volte, quando vedo quella sedia in fondo, mi domando se un giorno qualcuno si siederà davvero.
-> 애정으로, 물론이고 그림자도 조금 있죠. 모든 기억이 소화제로 좋은 건 아니에요, 박사님. 가끔 끝의 저 의자를 보면 언젠가 누가 정말 앉을지 궁금해져요.
-LUCA: Se qualcuno si siederà? Pensavo che fosse un ospite che non viene mai, come i parenti lontani che arrivano soltanto con il testamento.
-> 누가 앉을지요? 유언장과 함께만 나타나는 먼 친척처럼 결코 오지 않는 손님이라고 생각했습니다.
-ADRIANA: Sì, certo, è quello che si dice, un'abitudine. Però il posto viene sempre apparecchiato con un biglietto nuovo, scritto a mano, e questo dettaglio mio marito non lo lascia mai a Peppino. Ah, ecco il pesce: guardi, un pesce spada appena arrivato dal mercato, con salmoriglio e limone.
-> 네, 그래요, 다들 그렇게 말하죠, 습관이라고. 그런데 그 자리엔 항상 새 이름표를 놓고, 손글씨로 쓰는데, 남편은 이 일만은 페피노에게 맡기지 않아요. 아, 생선이 나왔네요, 보세요, 시장에서 방금 온 황새치에 살모리글리오와 레몬이에요.
-PEPPINO: Pesce spada alla griglia con salmoriglio, e per chi desidera un'alternativa, orata al sale preparata come la preparava il vecchio cuoco. Il piatto è caldo, dottore, mi raccomando: non si fidi della brezza del giardino, che ha già ingannato più di un ospite.
-> 살모리글리오를 곁들인 황새치 구이, 다른 걸 원하시면 옛 요리사가 하던 방식의 소금 구이 도미가 있습니다. 접시가 뜨거우니 조심하세요, 박사님, 정원 바람을 믿지 마시길. 이미 여러 손님을 속였습니다.
-LUCA: Prendo il pesce spada, Peppino, e le giuro che la carne è tenera come una frase d'amore. Signora, mi permetta soltanto di dire che in questa casa si mangia come in un'opera lirica: ogni piatto è un atto, e il pubblico, al secondo atto, comincia a commuoversi.
-> 황새치로 하겠습니다, 페피노. 살이 사랑의 말처럼 부드럽다고 맹세하죠. 사모님, 이 집에서는 오페라처럼 먹는다고 말씀드리겠습니다. 접시마다 한 막이고, 관객은 2막이 되면 감동하기 시작하죠.
-ADRIANA: Mio marito dirà che lei ha capito tutto. Piuttosto, assaggi il vino bianco, un grillo di una cantina vicino a Marsala: il Cavaliere lo versa soltanto agli ospiti che gli stanno simpatici.
-> 남편은 박사님이 전부 이해했다고 하겠네요. 그보다 화이트 와인 맛보세요, 마르살라 근처 양조장의 그릴로예요. 기사님은 마음에 드는 손님에게만 따라 주거든요.
+PEPPINO: Ecco le busiate al pesto trapanese, con pomodorini, mandorle tostate e un filo d'olio nuovo.
+> 트라파니식 페스토를 곁들인 부시아테입니다. 방울토마토, 구운 아몬드, 햇올리브유 한 줄기를 올렸습니다.
+LIA: Si può avere del formaggio, Peppino?
+> 치즈를 좀 얻을 수 있을까요, 페피노?
+PEPPINO: Il Cavaliere dice «niente formaggio sul pesce», ma questo pesto non è pesce, quindi può servirsi.
+> 기사님은 «생선에 치즈는 안 된다»고 하시지만, 이건 생선이 아닌 페스토이니 드셔도 됩니다.
+LIA: Peppino, lei è un diplomatico: dovrebbe fare il ministro. Mi dia un pizzico di pecorino, poco.
+> 페피노, 외교관이시네요, 장관을 하셔야 해요. 페코리노 한 꼬집만 주세요, 조금만.
+LIA: E mi lasci fingere di non averlo chiesto: un'avvocata che infrange le regole del padrone perde prestigio.
+> 청하지 않은 척하게 해 주세요. 집주인의 규칙을 어기는 변호사는 위신이 깎이니까요.
+ADRIANA: Dottore, assaggi e mi dica la verità: preferisce il pesto di mandorle o quello di basilico di Genova?
+> 박사님, 맛보시고 솔직히 말씀해 주세요. 아몬드 페스토와 제노바 바질 페스토 중 어느 쪽이 좋으세요?
+LUCA: Perché me lo chiede con tanta serietà?
+> 왜 그렇게 진지하게 물으시나요?
+ADRIANA: In casa mia c'è una guerra religiosa fra le due fazioni, e io resto neutrale.
+> 우리 집엔 두 파벌의 종교전쟁이 있고, 저는 중립이에요.
+LUCA: Il mio voto è per le mandorle, ma lo dico a bassa voce: mia madre è di Roma.
+> 제 표는 아몬드입니다. 하지만 낮은 목소리로요, 어머니가 로마 분이라서요.
+ADRIANA: E che cosa direbbe sua madre?
+> 어머님은 뭐라고 하실까요?
+LUCA: Per lei qualunque pesto, senza una buona carbonara accanto, è una distrazione. Questa pasta, però, tiene il sugo come un abbraccio.
+> 어머니께는 좋은 카르보나라 없는 페스토는 다 산만함이죠. 그래도 이 면은 소스를 포옹처럼 붙잡네요.
+ADRIANA: Una carbonara con un pesto in tavola! Vorrei sentire sua madre.
+> 식탁에 페스토가 있는데 카르보나라라니! 어머님의 평을 듣고 싶네요.
+LUCA: Vorrebbe sentire mia madre? Rischioso!
+> 어머니 말씀을요? 위험한데요!
+ADRIANA: Se mi dà l'indirizzo, le mando una busiata: dieci minuti di cottura, non un secondo di più.
+> 주소를 주시면 부시아테를 보내 드릴게요. 십 분만 삶으세요, 일 초도 더 안 돼요.
+LUCA: Mia madre dirà che cuoce la pasta da sessant'anni, e poi la cuocerà esattamente dieci minuti.
+> 어머니는 육십 년째 파스타를 삶아 왔다고 하시고는 정확히 십 분 삶으실 겁니다.
+LUCA: Ma torniamo alla sua famiglia, signora: questa casa ha una storia lunga, e ogni sedia ha un ricordo.
+> 사모님 가족 이야기로 돌아가서요. 이 집엔 긴 역사가 있고 의자마다 기억이 있는 것 같습니다.
+ADRIANA: Lei è un adulatore, dottore. Però questa sala ha visto di tutto: battesimi, funerali, trattative.
+> 박사님은 아첨꾼이시네요. 하지만 이 방은 온갖 걸 봤죠. 세례, 장례, 협상.
+LUCA: Cioè? Che cosa ha visto?
+> 예를 들면요? 무엇을 봤나요?
+ADRIANA: Un fidanzamento finito male e due finiti benissimo. Io ho conosciuto Ruggero proprio qui, quando mio padre lavorava per la vecchia compagnia dei rimorchiatori.
+> 나쁘게 끝난 약혼 하나와 아주 잘 끝난 둘. 저는 아버지가 옛 예인선 회사에서 일하시던 때 바로 여기서 루게로를 만났어요.
+LUCA: Quindi è entrata in questa sala come figlia di un dipendente e ci è rimasta come padrona.
+> 그렇다면 이 방에 직원의 딸로 들어와 안주인으로 남으셨군요.
+LUCA: Una bella storia. Capisco perché la ricordi con affetto, fra una portata e l'altra.
+> 좋은 이야기네요. 요리와 요리 사이에 애정으로 떠올리시는 이유를 알겠습니다.
+ADRIANA: Con affetto, certo, e anche con qualche ombra. Non tutti i ricordi sono buoni per il digestivo, dottore.
+> 애정으로, 물론이죠, 그림자도 조금 있고요. 모든 기억이 소화제로 좋은 건 아니에요, 박사님.
+LUCA: «Qualche ombra?»
+> «그림자요?»
+ADRIANA: A volte, quando vedo quella sedia in fondo, mi domando se un giorno qualcuno si siederà davvero.
+> 가끔 끝의 저 의자를 보면 언젠가 누가 정말 앉을지 궁금해져요.
+LUCA: Se qualcuno si siederà? Pensavo fosse un ospite che non viene mai. Come i parenti lontani che arrivano solo con il testamento.
+> 누가 앉을지요? 결코 오지 않는 손님이라고 생각했습니다. 유언장과 함께만 나타나는 먼 친척처럼요.
+ADRIANA: Sì, è quello che si dice, un'abitudine. Però il posto è sempre apparecchiato con un biglietto nuovo, scritto a mano.
+> 네, 다들 그렇게 말하죠, 습관이라고. 그런데 그 자리엔 늘 손글씨로 쓴 새 이름표를 놓아요.
+LUCA: Un biglietto nuovo? Scritto da chi?
+> 새 이름표요? 누가 쓰는데요?
+ADRIANA: E questo mio marito non lo lascia mai a Peppino. Ah, ecco il pesce: pesce spada appena arrivato dal mercato, con salmoriglio e limone.
+> 남편은 이 일만은 페피노에게 맡기지 않아요. 아, 생선이 나왔네요. 시장에서 방금 온 황새치에 살모리글리오와 레몬이에요.
+PEPPINO: Pesce spada alla griglia con salmoriglio. Per chi preferisce, orata al sale, come la faceva il vecchio cuoco.
+> 살모리글리오를 곁들인 황새치 구이입니다. 원하시면 옛 요리사 방식의 소금 구이 도미도 있습니다.
+LUCA: Pesce spada, per me.
+> 저는 황새치로 하겠습니다.
+PEPPINO: Il piatto è caldo, dottore, mi raccomando. E non si fidi della brezza del giardino: ha già ingannato più di un ospite.
+> 접시가 뜨거우니 조심하세요, 박사님. 정원 바람도 믿지 마세요, 이미 여러 손님을 속였습니다.
+LUCA: Giuro che la carne è tenera come una frase d'amore.
+> 살이 사랑의 말처럼 부드럽다고 맹세하죠.
+LUCA: Signora, in questa casa si mangia come all'opera: ogni piatto è un atto, e al secondo atto il pubblico si commuove.
+> 사모님, 이 집에선 오페라처럼 먹네요. 접시마다 한 막이고, 관객은 2막이 되면 감동하죠.
+ADRIANA: Mio marito dirà che lei ha capito tutto. Assaggi il vino bianco, un grillo di una cantina vicino a Marsala.
+> 남편은 박사님이 전부 이해했다고 하겠네요. 마르살라 근처 양조장의 화이트 와인 그릴로를 맛보세요.
+ADRIANA: Il Cavaliere lo versa soltanto agli ospiti che gli stanno simpatici.
+> 기사님은 마음에 드는 손님에게만 따라 주거든요.
 
 # SCENE 8 — LA SEDIA DEL MAESTRO
-GALVANI: Dottor Benedetti, il suo bicchiere si svuota con eleganza, e questo è un segno di carattere. Mi dica, come mai un uomo che ha il mestiere di salvare i soffitti si ritrova a mangiare con un armatore e un prete, che di solito sono i primi a rovinarli?
-> 베네데티 박사, 잔을 우아하게 비우시는군요, 성격의 표시지요. 말씀해 보세요, 천장을 구하는 직업의 분이 어째서 선주와 신부, 보통 천장을 가장 먼저 망치는 두 사람과 식사하게 되었습니까?
-LUCA: Perché i soffitti, Cavaliere, li salvano quelli che li pagano, e io faccio il lavoro più modesto: dico a chi paga che cosa serve. Prima mi occupavo di tutela del patrimonio, poi ho scelto la consulenza, che è meno avventurosa ma più regolare nei pasti.
-> 천장을 구하는 건 돈을 내는 사람들이니까요, 기사님. 저는 가장 소박한 일을 합니다, 비용을 내는 사람에게 무엇이 필요한지 말해 주는 일이죠. 전에는 문화재 보호 일을 했고, 이후 자문을 택했는데 모험은 덜해도 식사는 더 규칙적입니다.
-GALVANI: Tutela del patrimonio! Allora lei ha rincorso i ladri di quadri, un mestiere da romanzo. Io, invece, ho passato la vita a rincorrere soltanto le maree, che almeno hanno orari. Mi dica, ha mai trovato un oggetto che non doveva essere trovato?
-> 문화재 보호라! 그림 도둑을 쫓으셨군요, 소설 같은 직업입니다. 나는 평생 조수만 쫓았지요, 적어도 시간표는 있으니까요. 말씀해 보세요, 찾지 말았어야 할 물건을 찾은 적 있으십니까?
-LUCA: Una volta una tela del Seicento dentro un doppio fondo di un baule. Il proprietario giurava di non sapere nulla, e io, per cortesia, non ho insistito: la gente, quando tace con garbo, di solito dice più di quando parla.
-> 한 번은 상자 이중 바닥에서 17세기 캔버스를 찾았습니다. 주인은 아무것도 모른다고 맹세했고, 저는 예의상 캐묻지 않았죠. 사람들은 점잖게 침묵할 때가 보통 말할 때보다 더 많이 말합니다.
-GALVANI: Una teoria che mi piace. Io dico spesso che gli affari buoni si fanno a tavola, e quelli cattivi in ufficio, dove nessuno ha la bocca piena e tutti hanno il tempo di mentire. Ma, mi creda, i veri segreti non si dicono mai: si apparecchiano.
-> 마음에 드는 이론이군요. 나는 좋은 거래는 식탁에서, 나쁜 거래는 사무실에서 한다고 자주 말합니다. 거긴 아무도 입이 차 있지 않고 다들 거짓말할 시간이 있으니까요. 하지만 믿으세요, 진짜 비밀은 말해지지 않고 차려집니다.
-LUCA: Si apparecchiano: una frase che qualcuno dovrebbe ricamare su un tovagliolo. Cavaliere, posso farle un'osservazione senza offenderla? In fondo alla tavola c'è un posto con un biglietto già scritto, e mi chiedo se la persona a cui è destinato lo sappia.
-> 차려진다, 누군가 냅킨에 수놓아야 할 문장이군요. 기사님, 실례되지 않게 한 가지 말씀드려도 될까요? 식탁 끝에 이름표가 이미 적힌 자리가 있는데, 그 자리의 주인이 그걸 아는지 궁금합니다.
-GALVANI: Lo sa, dottore, lo sa benissimo, anche se non viene. È un'abitudine che ho preso quando ero giovane e avevo molto da imparare, e che non ho più lasciato: i posti vuoti insegnano la pazienza. Ma non le sembri strano, sono un vecchio sentimentale che crede nei fantasmi gentili.
-> 알고 있습니다, 박사님, 오지 않아도 아주 잘 알지요. 내가 젊고 배울 게 많을 때 들인 습관인데 이후 놓은 적이 없습니다. 빈자리는 인내를 가르치지요. 이상하게 여기지 마세요, 나는 상냥한 유령을 믿는 늙은 감상주의자입니다.
-LUCA: Fantasmi gentili: allora il suo Maestro è un fantasma, o è semplicemente una persona che ha smesso di venire per ragioni di salute? Mi perdoni, ma per un restauratore ogni assenza è un vuoto da integrare.
-> 상냥한 유령이라, 그럼 마에스트로는 유령입니까, 아니면 건강상의 이유로 오지 않게 된 사람입니까? 죄송하지만 복원가에게 모든 부재는 메워야 할 공백입니다.
-GALVANI: Un vuoto da integrare, mi piace! Diciamo che è un uomo che mi ha insegnato a leggere i silenzi, e che ancora oggi mi scrive due righe ogni anno, alla fine di settembre. Il resto, caro dottore, lo lascio al digestivo e alla fantasia.
-> 메워야 할 공백이라, 마음에 드는군요! 침묵을 읽는 법을 가르쳐 준 사람이고, 지금도 해마다 구월 말에 두 줄을 써 보낸다고 해 둡시다. 나머지는, 박사, 소화제와 상상력에 맡기겠습니다.
-LIA: Ruggero, stai di nuovo facendo il misterioso, e io, che sono un'avvocata e non sopporto i misteri senza fascicolo, ti dico che stasera ti manca soltanto un cappello. A proposito: a Palermo per i contratti firmi sempre con quella tua «G.» enorme, e la banca si è sempre chiesta se fosse un vezzo o una minaccia.
-> 루게로, 또 신비로운 척하는군. 서류철 없는 수수께끼를 못 견디는 변호사로서 말하는데, 오늘 밤 당신에게 없는 건 모자 하나뿐이야. 그런데 팔레르모 계약에는 늘 그 커다란 «G.»로 서명하잖아, 은행에선 허세인지 협박인지 늘 궁금해했지.
-LUCA: Una «G.» enorme: un'immagine che mi riesce facile da ricordare. Cavaliere, a lei piace dare importanza a una lettera sola, o è un'abitudine che viene dalla famiglia?
-> 거대한 «G.»라, 기억하기 쉬운 이미지네요. 기사님, 글자 하나에 중요성을 두시길 좋아하십니까, 아니면 집안에서 내려오는 습관입니까?
-GALVANI: Ah, la mia «G.»! Io sono un uomo di lettere: G come Galvani, G come generoso, G come ghiotto, e se continuiamo a elencare arriviamo a «giudice» e a «galera», e non vorrei rovinare l'appetito. Ma attenzione, dottore: mezza Palermo firma con una «G.», dalle Giuseppine ai Gaetani. Non faccia di me il primo indiziato.
-> 아, 내 «G.»! 나는 글자의 사람입니다. 갈바니의 G, 관대한(generoso)의 G, 식탐(ghiotto)의 G, 계속 대면 «판사(giudice)»와 «감옥(galera)»까지 가서 입맛을 버리겠군요. 하지만 조심하십시오, 박사. 팔레르모 절반이 G로 서명합니다, 주세피나들부터 가에타노들까지. 나를 일등 용의자로 만들진 마세요.
-LUCA: Non sono tipo da processi a tavola, Cavaliere, e a questa tavola, tra l'altro, nessuno è sospettato: sono qui per un soffitto, e il soffitto, che io sappia, non ha firmato niente. Mi lasci soltanto dire che le sue lettere, in famiglia, sembrano portare fortuna.
-> 식탁에서 재판하는 사람은 아닙니다, 기사님. 게다가 이 식탁에선 아무도 용의자가 아니고요. 저는 천장 때문에 왔고 천장은 제가 알기로 아무것도 서명하지 않았습니다. 다만 댁의 글자들은 집안에 행운을 가져오는 것 같다고 말씀드리죠.
-GALVANI: Fortuna e debiti, che sono parenti stretti. Peppino, il cuoco vuole l'applauso: porta il vino rosso e di' al signore con il quaderno di non farsi trovare ancora in giro, che si perde le portate.
-> 행운과 빚, 가까운 친척이지요. 페피노, 요리사가 박수를 원하네. 붉은 와인을 가져오고, 공책 든 분께는 아직 돌아다니지 말라고 전하게, 요리를 놓치니까.
+GALVANI: Dottor Benedetti, il suo bicchiere si svuota con eleganza: è un segno di carattere.
+> 베네데티 박사, 잔을 우아하게 비우시는군요. 성격의 표시지요.
+GALVANI: Come mai uno che salva i soffitti mangia con un armatore e un prete, che di solito li rovinano?
+> 천장을 구하는 분이 어째서 보통 천장을 망치는 선주와 신부와 식사하게 되었습니까?
+LUCA: Perché i soffitti, Cavaliere, li salvano quelli che pagano. Io dico solo che cosa serve.
+> 천장을 구하는 건 돈을 내는 사람들이니까요, 기사님. 저는 무엇이 필요한지 말해 줄 뿐입니다.
+LUCA: Prima mi occupavo di tutela del patrimonio, poi ho scelto la consulenza: meno avventurosa, ma più regolare nei pasti.
+> 전에는 문화재 보호 일을 했고 이후 자문을 택했습니다. 모험은 덜해도 식사는 더 규칙적이죠.
+GALVANI: Tutela del patrimonio! Allora ha rincorso i ladri di quadri: un mestiere da romanzo.
+> 문화재 보호라! 그림 도둑을 쫓으셨군요, 소설 같은 직업입니다.
+GALVANI: Io ho rincorso soltanto le maree, che almeno hanno gli orari. Ha mai trovato un oggetto che non doveva essere trovato?
+> 나는 평생 조수만 쫓았지요, 적어도 시간표는 있으니까요. 찾지 말았어야 할 물건을 찾은 적 있으십니까?
+LUCA: Una volta una tela del Seicento in un doppio fondo di un baule.
+> 한 번은 상자 이중 바닥에서 17세기 캔버스를 찾았습니다.
+GALVANI: E il proprietario?
+> 그래서 주인은요?
+LUCA: Giurava di non sapere nulla, e per cortesia non ho insistito.
+> 아무것도 모른다고 맹세했고, 저는 예의상 캐묻지 않았죠.
+LUCA: La gente, quando tace con garbo, di solito dice più di quando parla.
+> 사람들은 점잖게 침묵할 때가 보통 말할 때보다 더 많이 말합니다.
+GALVANI: Una teoria che mi piace. Gli affari buoni si fanno a tavola, quelli cattivi in ufficio.
+> 마음에 드는 이론이군요. 좋은 거래는 식탁에서, 나쁜 거래는 사무실에서 합니다.
+GALVANI: In ufficio nessuno ha la bocca piena e tutti hanno tempo per mentire. Ma i veri segreti non si dicono mai: si apparecchiano.
+> 사무실에선 아무도 입이 차 있지 않고 다들 거짓말할 시간이 있으니까요. 하지만 진짜 비밀은 말해지지 않고 차려집니다.
+LUCA: Si apparecchiano: una frase da ricamare su un tovagliolo. Cavaliere, posso farle un'osservazione senza offenderla?
+> 차려진다라, 냅킨에 수놓아야 할 문장이군요. 기사님, 실례 없이 한 가지 말씀드려도 될까요?
+GALVANI: Prego, dottore.
+> 말씀하시지요, 박사.
+LUCA: In fondo alla tavola c'è un posto con un biglietto già scritto. Mi chiedo se la persona a cui è destinato lo sappia.
+> 식탁 끝에 이름표가 이미 적힌 자리가 있습니다. 그 자리의 주인이 그걸 아는지 궁금합니다.
+GALVANI: Lo sa, dottore, lo sa benissimo, anche se non viene.
+> 알고 있습니다, 박사, 오지 않아도 아주 잘 알지요.
+LUCA: Da quando esiste questa abitudine?
+> 이 습관이 언제부터 있었나요?
+GALVANI: È un'abitudine di quando ero giovane: i posti vuoti insegnano la pazienza. Sono un vecchio sentimentale che crede nei fantasmi gentili.
+> 젊을 때 든 습관입니다. 빈자리는 인내를 가르치지요. 나는 상냥한 유령을 믿는 늙은 감상주의자입니다.
+LUCA: Fantasmi gentili: allora il suo Maestro è un fantasma, o ha smesso di venire per ragioni di salute?
+> 상냥한 유령이라, 그럼 마에스트로는 유령입니까, 아니면 건강상의 이유로 오지 않게 된 사람입니까?
+LUCA: Mi perdoni: per un restauratore ogni assenza è un vuoto da integrare.
+> 죄송합니다. 복원가에게 모든 부재는 메워야 할 공백이라서요.
+GALVANI: Un vuoto da integrare, mi piace! Mi ha insegnato a leggere i silenzi.
+> 메워야 할 공백이라, 마음에 드는군요! 침묵을 읽는 법을 가르쳐 준 사람입니다.
+LUCA: Un Maestro che insegna a leggere i silenzi!
+> 침묵을 읽는 법을 가르치는 마에스트로라니요!
+GALVANI: E ancora oggi mi scrive due righe ogni anno, a fine settembre. Il resto lo lascio al digestivo e alla fantasia.
+> 지금도 해마다 구월 말에 두 줄을 써 보내지요. 나머지는 소화제와 상상력에 맡기겠습니다.
+LIA: Ruggero, smettila di fare il misterioso! Io non sopporto i misteri senza fascicolo.
+> 루게로, 신비로운 척 좀 그만해! 나는 서류철 없는 수수께끼를 못 견뎌.
+LIA: A proposito: per i contratti firmi sempre con quella «G.» enorme. La banca si è sempre chiesta se fosse un vezzo o una minaccia.
+> 그런데 계약엔 늘 그 커다란 «G.»로 서명하잖아. 은행에선 허세인지 협박인지 늘 궁금해했어.
+LUCA: Una «G.» enorme: un'immagine facile da ricordare. Cavaliere, le piace dare importanza a una lettera sola, o è un'abitudine di famiglia?
+> 거대한 «G.»라, 기억하기 쉬운 이미지네요. 기사님, 글자 하나에 중요성을 두길 좋아하십니까, 아니면 집안 습관입니까?
+GALVANI: Ah, la mia «G.»! Io sono un uomo di lettere: G come Galvani, G come generoso, G come ghiotto.
+> 아, 내 «G.»! 나는 글자의 사람입니다. 갈바니의 G, 관대한 G, 식탐의 G.
+GALVANI: Se continuiamo, arriviamo a «giudice» e a «galera», e non vorrei rovinare l'appetito.
+> 계속하면 «판사»와 «감옥»까지 가서 입맛을 버리겠군요.
+GALVANI: Attenzione, dottore: mezza Palermo firma con una «G.», dalle Giuseppine ai Gaetani. Non faccia di me il primo indiziato.
+> 조심하세요, 박사. 팔레르모 절반이 G로 서명합니다, 주세피나들부터 가에타노들까지. 나를 일등 용의자로 만들진 마세요.
+LUCA: Non sono tipo da processi a tavola, Cavaliere, e qui nessuno è sospettato.
+> 식탁에서 재판하는 사람은 아닙니다, 기사님. 여기선 아무도 용의자가 아니고요.
+LUCA: Sono qui per un soffitto, e il soffitto, che io sappia, non ha firmato niente.
+> 저는 천장 때문에 왔고, 천장은 제가 알기로 아무것도 서명하지 않았습니다.
+GALVANI: Fortuna e debiti: sono parenti stretti.
+> 행운과 빚, 가까운 친척이지요.
+GALVANI: Peppino, il cuoco vuole l'applauso: porta il vino rosso. E di' al signore con il quaderno di non farsi trovare ancora in giro.
+> 페피노, 요리사가 박수를 원하네. 붉은 와인을 가져오게. 그리고 공책 든 분께 아직 돌아다니지 말라고 전하게.
 
 # SCENE 9 — L'UOMO CON IL TACCUINO
-LUCA: Don Filippo, ha notato quel signore vicino alla porta del servizio? Sta in piedi da un'ora, con un taccuino nero sulle ginocchia o quasi, e scrive ogni volta che qualcuno alza il bicchiere.
-> 돈 필리포, 서비스 문 근처의 저 신사 보셨습니까? 한 시간째 서 있고, 검은 수첩을 거의 무릎에 얹은 채 누가 잔을 들 때마다 적고 있습니다.
-DON FILIPPO: Non guardare così, figliolo, che ci vede. Quello è uno che sta sempre ai margini: viene a tutte le cene della casa, non mangia, non brinda e prende nota delle offerte, perché nel Fondo Stella del Mare ogni euro deve essere contato due volte.
-> 그렇게 보지 마라, 얘야, 우리를 본다. 저 사람은 늘 가장자리에 있지. 이 집 만찬에는 다 오는데 먹지도 건배하지도 않고 기부금을 기록해, «스텔라 델 마레 기금»은 모든 유로를 두 번 세어야 하니까.
-LUCA: Contare due volte: una virtù, in un fondo benefico. Ma ha un modo di guardare le persone che non mi sembra quello di un cassiere: guarda chi risponde a chi, e chi si volta quando il Cavaliere parla della sedia vuota.
-> 두 번 세는 건 자선 기금의 미덕이죠. 하지만 사람을 보는 방식이 출납원 같지 않습니다. 누가 누구에게 대답하는지, 기사님이 빈 의자를 말할 때 누가 고개를 돌리는지를 봅니다.
-DON FILIPPO: Sei troppo attento, e un po' mi preoccupi. Io lo vedo da anni a quel posto, e credo che sia una persona della famiglia, o un cugino del padrone di casa, o un vecchio amico di Ruggero. Non ho mai chiesto, perché in certe case chiedere è fare un torto.
-> 너는 지나치게 주의 깊구나, 조금 걱정된다. 나는 그 자리에서 몇 해째 그를 보는데 집안 사람이거나, 주인의 사촌이거나, 루게로의 옛 친구일 거다. 한 번도 묻지 않았어, 어떤 집에서는 묻는 것이 결례니까.
-LUCA: Non lo chiedo nemmeno io, non si preoccupi. Mi limito a registrare: un uomo con un taccuino, sulla cinquantina, giacca scura, occhiali sottili, e un modo di tenere la penna come un contabile che non perdona.
-> 저도 묻지 않으니 걱정하지 마세요. 기록만 합니다. 수첩을 든 남자, 오십 안팎, 어두운 재킷, 가는 안경, 용서 없는 회계사처럼 펜을 잡는 방식.
-PEPPINO: Dottore, scusi se interrompo: il Cavaliere mi ha chiesto di portarle personalmente il secondo bicchiere, e mi ha detto di avvertirla che il signore del taccuino non beve e non parla, perciò è inutile offrirgli un brindisi.
-> 박사님, 끼어들어 죄송합니다. 기사님이 두 번째 잔을 직접 갖다 드리라고 하셨고, 수첩의 신사는 마시지도 말하지도 않으니 건배를 청해도 소용없다고 알려 드리라 하셨습니다.
-LUCA: Lo terrò presente, Peppino. Ma mi dica, quel signore ha un nome, o è un dono di casa come la caponata? Non vorrei salutarlo in modo sbagliato quando uscirò.
-> 명심하죠, 페피노. 그런데 저 신사분에게도 이름이 있습니까, 아니면 카포나타처럼 집의 선물입니까? 나갈 때 잘못 인사하고 싶지 않아서요.
-PEPPINO: Il nome lo conosce la signora, dottore, e il Cavaliere. Io, in trentuno anni, mi sono abituato a chiamarlo «signore», e lui a rispondere. Nelle case grandi, creda a me, le persone più importanti sono quelle che nessuno ha il coraggio di presentare.
-> 이름은 사모님과 기사님이 아십니다, 박사님. 저는 삼십일 년 동안 «선생님»이라 부르는 데 익숙해졌고 그분도 대답하는 데 익숙해졌지요. 큰 집에서는, 제 말을 믿으세요, 가장 중요한 사람들은 누구도 소개할 용기가 없는 이들입니다.
-LUCA: Una massima degna di un maggiordomo da romanzo. Allora lo lascio al suo taccuino, e a lei, Peppino, i miei complimenti: il suo salmoriglio è tra le cose migliori che abbia mangiato quest'anno.
-> 소설 속 집사에게 어울리는 격언이군요. 그럼 그분은 수첩에게 맡기고, 페피노, 당신께는 칭찬을 드립니다. 당신의 살모리글리오는 올해 먹은 것 중 최고입니다.
-PEPPINO: La ringrazio, dottore, ma il merito è del limone di questo giardino: da noi i limoni hanno più dignità degli uomini. Se mi permette, torno in cucina, perché la cassata è pronta e il cuoco, quando aspetta, diventa pericoloso.
-> 감사합니다, 박사님, 하지만 공은 이 정원의 레몬에게 있습니다. 우리 레몬은 사람보다 품위가 있거든요. 실례하면 부엌으로 돌아가겠습니다, 카사타가 준비됐고 요리사는 기다리면 위험해지니까요.
-DON FILIPPO: Luca, mi prometti una cosa? Che stanotte, sulla strada del ritorno, mi spiegherai perché stai guardando tutta la sala come se la dovessi ridipingere.
-> 루카, 한 가지 약속해 주겠니? 오늘 밤 돌아가는 길에, 왜 방 전체를 다시 칠해야 할 것처럼 쳐다보는지 설명해 주겠다고.
-LUCA: Glielo prometto, Don Filippo, e le dirò la verità più grande che ho: sono un uomo con una memoria da elefante e una curiosità da gatto. Ora mi scusi, devo tornare a fare l'ospite entusiasta, perché la cassata sta arrivando.
-> 약속드립니다, 돈 필리포, 제가 가진 가장 큰 진실을 말씀드리죠. 코끼리 같은 기억력과 고양이 같은 호기심을 가진 사람입니다. 이제 실례합니다, 열광하는 손님 노릇으로 돌아가야 해요. 카사타가 오고 있으니까요.
+LUCA: Don Filippo, ha notato quel signore vicino alla porta del servizio?
+> 돈 필리포, 서비스 문 근처의 저 신사 보셨습니까?
+LUCA: Sta in piedi da un'ora con un taccuino nero e scrive ogni volta che qualcuno alza il bicchiere.
+> 한 시간째 서서 검은 수첩에 누가 잔을 들 때마다 적고 있습니다.
+DON FILIPPO: Non guardare così, figliolo, che ci vede. Quello sta sempre ai margini.
+> 그렇게 보지 마라, 얘야, 우리를 본다. 저 사람은 늘 가장자리에 있지.
+LUCA: E perché prende nota delle offerte?
+> 그런데 왜 기부금을 기록하죠?
+DON FILIPPO: Viene a tutte le cene della casa, non mangia, non brinda e prende nota delle offerte.
+> 이 집 만찬에 다 오는데 먹지도 건배하지도 않고 기부금을 기록한단다.
+LUCA: Perché le offerte?
+> 왜 기부금을요?
+DON FILIPPO: Nel Fondo Stella del Mare ogni euro deve essere contato due volte.
+> «스텔라 델 마레 기금»은 모든 유로를 두 번 세어야 하니까.
+LUCA: Contare due volte: una virtù, in un fondo benefico. Ma non guarda come un cassiere.
+> 두 번 세는 건 자선 기금의 미덕이죠. 하지만 출납원처럼 보지 않습니다.
+DON FILIPPO: In che senso, non guarda come un cassiere?
+> 출납원처럼 보지 않는다니, 무슨 뜻이냐?
+LUCA: Guarda chi risponde a chi, e chi si volta quando il Cavaliere parla della sedia vuota.
+> 누가 누구에게 대답하는지, 기사님이 빈 의자를 말할 때 누가 고개를 돌리는지 봅니다.
+DON FILIPPO: Sei troppo attento, e un po' mi preoccupi. Lo vedo da anni a quel posto.
+> 너는 지나치게 주의 깊구나, 조금 걱정된다. 나는 몇 해째 그 자리에서 그를 본다.
+LUCA: Lei sa chi è?
+> 누군지 아십니까?
+DON FILIPPO: Credo sia della famiglia, o un cugino, o un vecchio amico di Ruggero. Non ho mai chiesto: in certe case chiedere è un torto.
+> 집안 사람이거나 사촌이거나 루게로의 옛 친구일 거다. 한 번도 묻지 않았어, 어떤 집에선 묻는 게 결례니까.
+LUCA: Non lo chiedo nemmeno io. Mi limito a registrare.
+> 저도 묻지 않아요. 기록만 합니다.
+LUCA: Un uomo con un taccuino, sulla cinquantina, giacca scura, occhiali sottili. Tiene la penna come un contabile che non perdona.
+> 수첩 든 남자, 오십 안팎, 어두운 재킷, 가는 안경. 용서 없는 회계사처럼 펜을 잡습니다.
+PEPPINO: Dottore, scusi l'interruzione: il Cavaliere mi ha chiesto di portarle personalmente il secondo bicchiere.
+> 박사님, 끼어들어 죄송합니다. 기사님이 두 번째 잔을 직접 갖다 드리라고 하셨습니다.
+PEPPINO: E di avvertirla che il signore del taccuino non beve e non parla: è inutile offrirgli un brindisi.
+> 그리고 수첩의 신사는 마시지도 말하지도 않으니 건배를 청해도 소용없다고 전하라 하셨습니다.
+LUCA: Lo terrò presente, Peppino. Quel signore ha un nome, o è un dono di casa come la caponata?
+> 명심하죠, 페피노. 저 신사에게도 이름이 있습니까, 아니면 카포나타처럼 집의 선물입니까?
+LUCA: Non vorrei salutarlo in modo sbagliato quando uscirò.
+> 나갈 때 잘못 인사하고 싶지 않아서요.
+PEPPINO: Il nome lo conoscono la signora e il Cavaliere. In trentuno anni mi sono abituato a chiamarlo «signore», e lui a rispondere.
+> 이름은 사모님과 기사님이 아십니다. 삼십일 년 동안 저는 «선생님»이라 부르는 데, 그분은 대답하는 데 익숙해졌지요.
+LUCA: E non le è mai venuta la curiosità?
+> 궁금해진 적은 한 번도 없습니까?
+PEPPINO: Nelle case grandi, creda a me, le persone più importanti sono quelle che nessuno ha il coraggio di presentare.
+> 큰 집에서는 제 말을 믿으세요, 가장 중요한 사람들은 누구도 소개할 용기가 없는 이들입니다.
+LUCA: Una massima degna di un maggiordomo da romanzo. Complimenti anche per il suo salmoriglio. È tra le cose migliori che abbia mangiato quest'anno.
+> 소설 속 집사에게 어울리는 격언이군요. 살모리글리오도 칭찬드립니다. 올해 먹은 것 중 최고입니다.
+PEPPINO: Grazie, dottore, ma il merito è del limone di questo giardino: i limoni, da noi, hanno più dignità degli uomini.
+> 감사합니다, 박사님. 하지만 공은 이 정원의 레몬에게 있습니다. 우리 레몬은 사람보다 품위가 있거든요.
+PEPPINO: Torno in cucina: la cassata è pronta e il cuoco, quando aspetta, diventa pericoloso.
+> 부엌으로 돌아가겠습니다. 카사타가 준비됐고 요리사는 기다리면 위험해지니까요.
+DON FILIPPO: Luca, mi prometti una cosa? Stanotte, in macchina, mi spiegherai perché guardi la sala come se dovessi ridipingerla.
+> 루카, 약속해 주겠니? 오늘 밤 차 안에서, 왜 방을 다시 칠해야 할 것처럼 쳐다보는지 설명해 주겠다고.
+LUCA: Glielo prometto, Don Filippo. Le dirò la verità più grande che ho.
+> 약속드립니다, 돈 필리포. 제가 가진 가장 큰 진실을 말씀드리죠.
+LUCA: Ho una memoria da elefante e una curiosità da gatto. Ora torno a fare l'ospite entusiasta: la cassata sta arrivando.
+> 코끼리 같은 기억력과 고양이 같은 호기심을 가졌습니다. 이제 열광하는 손님 노릇으로 돌아가요, 카사타가 오고 있으니까요.
 
 # SCENE 10 — [일상] LA CASSATA E I SALUTI
-PEPPINO: Signori, la cassata siciliana, come la voleva la nonna della signora: ricotta di pecora, pan di Spagna bagnato nel liquore, pasta reale verde e frutta candita. Il cuoco chiede che chi non la finisce abbia la decenza di dirglielo di persona.
-> 여러분, 시칠리아 카사타입니다, 사모님의 할머님이 원하시던 대로요. 양젖 리코타, 리큐어에 적신 스펀지케이크, 초록 마지판과 설탕에 절인 과일. 요리사는 다 못 드시는 분이 직접 말해 줄 예의는 있기를 바랍니다.
-GALVANI: Amici, la cassata si mangia in silenzio, come un'opera ben riuscita; poi, quando il piatto è vuoto, si applaude. Dottor Benedetti, ne prenda due fette, e non dica che è a dieta, perché a casa mia le diete finiscono sulla soglia come i cappotti.
-> 친구들, 카사타는 잘 만든 오페라처럼 조용히 먹고, 접시가 비면 박수를 칩니다. 베네데티 박사, 두 조각 드세요. 다이어트 중이라고 하지 마세요, 우리 집에서 다이어트는 외투처럼 문턱에서 끝납니다.
-LUCA: Cavaliere, per una cassata così rinuncio volentieri a qualsiasi dieta, anche a quella di mia sorella, che ha una pasticceria e vive con il terrore che io sbagli il dolce. La pasta reale è sottile come un velo, e la ricotta ha quel sapore di latte e fiori che non si dimentica.
-> 기사님, 이런 카사타라면 어떤 다이어트도 기꺼이 포기합니다, 제과점을 하는 여동생의 다이어트까지요, 걔는 제가 디저트를 잘못 평가할까 늘 겁을 내거든요. 마지판은 베일처럼 얇고 리코타는 잊을 수 없는 우유와 꽃의 맛이 납니다.
-ADRIANA: Una sorella pasticciera! Allora il suo giudizio vale oro, e io devo avvertire Peppino. Ci porti qualche volta quella sua sorella, dottore: a Matteo servirebbe una persona che sappia riconoscere un buon dolce, prima di una buona azienda.
-> 제과점 하는 여동생이라니! 그럼 평가가 금값이네요, 페피노에게 알려야겠어요. 언제 여동생분을 모시고 오세요, 박사님. 마테오에게는 좋은 회사를 알아보기 전에 좋은 디저트를 알아볼 줄 아는 사람이 필요하거든요.
-MATTEO: Mamma, ti prego, non cominciare con le presentazioni davanti a un ospite. Dottore, mi scusi: per tutta la serata mia madre mi ha cercato una moglie senza darmi il tempo di assaggiare un dolce.
-> 엄마, 부탁이에요, 손님 앞에서 소개팅은 시작하지 마세요. 박사님, 죄송합니다. 어머니는 저녁 내내 제가 디저트 맛볼 틈도 안 주고 신붓감을 찾으셨어요.
-LUCA: Non si preoccupi, anche mia madre è così: la domenica, tra l'arrosto e il caffè, riesce a far entrare una vicina di casa con sua figlia in una frase sola. Quelle madri sono la vera diplomazia italiana.
-> 걱정 마세요, 제 어머니도 그래요. 일요일 구이와 커피 사이에 이웃과 그 집 딸을 한 문장에 집어넣으시죠. 그런 어머니들이 진짜 이탈리아 외교입니다.
-GALVANI: Una diplomazia con il mattarello, ben detto. Amici, due parole finali, e questa volta sono due davvero: grazie a Don Filippo per la sua amicizia e per il suo soffitto, e a tutti voi per aver reso questa tavola piena. Piena quasi, naturalmente, ma voi capite.
-> 밀대를 든 외교라, 좋은 말입니다. 친구들, 마지막 두 마디, 이번엔 정말 두 마디입니다. 우정과 천장에 대해 돈 필리포께 감사하고, 이 식탁을 가득 채워 준 여러분 모두에게 감사합니다. 거의 가득, 물론, 하지만 이해하시겠지요.
-DON FILIPPO: Ruggero, con questa serata hai fatto più di quello che potevo chiederti, e domattina, in sacrestia, dirò una preghiera per la tua generosità. Per il soffitto, ti manderò il preventivo del dottor Benedetti, e vedremo se il cuore resta largo anche davanti ai numeri.
-> 루게로, 오늘 밤은 내가 청할 수 있는 것 이상을 해 주었네. 내일 아침 제의실에서 자네의 관대함을 위해 기도하겠네. 천장은 베네데티 박사의 견적서를 보내겠으니 숫자 앞에서도 마음이 넓은지 보지.
-GALVANI: Il cuore resta largo, il portafoglio si vedrà. Peppino, accompagna gli amici al cancello, e dai al dottore una scatola di cassata per la sorella: una pasticciera merita sempre un assaggio dalla cucina di un'altra casa.
-> 마음은 넓게 남고 지갑은 두고 보지요. 페피노, 친구들을 문까지 배웅하고, 박사에게 여동생에게 줄 카사타 한 상자를 드리게. 제과점 주인이라면 다른 집 부엌의 맛을 볼 자격이 있으니까.
-LUCA: Cavaliere, la ringrazio per la serata e per l'ospitalità: se tornerò a Palermo per il soffitto, spero di essere di nuovo a questa tavola. E mi permetta di congedarmi con una promessa: ricorderò tutto ciò che ho visto e che ho mangiato.
-> 기사님, 저녁과 환대에 감사드립니다. 천장 때문에 팔레르모에 다시 오게 되면 이 식탁에 다시 앉기를 바랍니다. 그리고 약속 하나로 작별하겠습니다. 본 것과 먹은 것을 전부 기억하겠습니다.
-GALVANI: Tutto, dice? È una promessa pericolosa, dottore, ma anche una bella. Buonanotte, e che la strada vi porti a casa sani.
+PEPPINO: Signori, la cassata siciliana, come la voleva la nonna della signora.
+> 여러분, 시칠리아 카사타입니다, 사모님의 할머님이 원하시던 대로요.
+PEPPINO: Ricotta di pecora, pan di Spagna bagnato nel liquore, pasta reale verde e frutta candita.
+> 양젖 리코타, 리큐어에 적신 스펀지케이크, 초록 마지판과 설탕에 절인 과일입니다.
+GALVANI: La cassata si mangia in silenzio, come un'opera ben riuscita; poi, a piatto vuoto, si applaude.
+> 카사타는 잘 만든 오페라처럼 조용히 먹고, 접시가 비면 박수를 칩니다.
+GALVANI: Dottor Benedetti, ne prenda due fette, e non dica che è a dieta: a casa mia le diete finiscono sulla soglia, come i cappotti.
+> 베네데티 박사, 두 조각 드세요. 다이어트 중이라고 하지 마세요. 우리 집에서 다이어트는 외투처럼 문턱에서 끝납니다.
+LUCA: Per una cassata così rinuncio volentieri a qualsiasi dieta, anche a quella di mia sorella.
+> 이런 카사타라면 어떤 다이어트도 기꺼이 포기합니다, 제 여동생의 다이어트까지요.
+LUCA: Lei ha una pasticceria e vive col terrore che io sbagli il dolce. La pasta reale è sottile come un velo.
+> 걔는 제과점을 하는데 제가 디저트를 잘못 평가할까 늘 겁을 냅니다. 마지판이 베일처럼 얇네요.
+ADRIANA: Una sorella pasticciera! Allora il suo giudizio vale oro.
+> 제과점 하는 여동생이라니! 그럼 평가가 금값이네요.
+LUCA: Mia sorella, qui? Tremerebbe di paura.
+> 제 여동생이 여기에요? 겁에 질릴 겁니다.
+ADRIANA: Ce la porti qualche volta, dottore: a Matteo serve una persona che sappia riconoscere un buon dolce, prima di una buona azienda.
+> 언제 모시고 오세요, 박사님. 마테오에겐 좋은 회사를 알아보기 전에 좋은 디저트를 알아볼 줄 아는 사람이 필요해요.
+MATTEO: Mamma, ti prego, non cominciare con le presentazioni davanti a un ospite!
+> 엄마, 부탁이에요, 손님 앞에서 소개팅은 시작하지 마세요!
+MATTEO: Dottore, mi scusi: mia madre mi cerca una moglie senza darmi il tempo di assaggiare un dolce.
+> 박사님, 죄송합니다. 어머니는 제가 디저트 맛볼 틈도 안 주고 신붓감을 찾으세요.
+LUCA: Non si preoccupi, anche mia madre è così. La domenica, tra l'arrosto e il caffè, fa entrare una vicina con la figlia in una frase sola.
+> 걱정 마세요, 제 어머니도 그래요. 일요일 구이와 커피 사이에 이웃과 그 집 딸을 한 문장에 집어넣으시죠.
+LUCA: Quelle madri sono la vera diplomazia italiana.
+> 그런 어머니들이 진짜 이탈리아 외교입니다.
+GALVANI: Una diplomazia con il mattarello, ben detto! Amici, due parole finali, e questa volta sono due davvero.
+> 밀대를 든 외교라, 좋은 말입니다! 친구들, 마지막 두 마디, 이번엔 정말 두 마디입니다.
+LUCA: Due parole davvero, Cavaliere?
+> 정말 두 마디입니까, 기사님?
+GALVANI: Grazie a Don Filippo per l'amicizia e per il suo soffitto, e a voi tutti per aver reso questa tavola piena. Piena quasi, naturalmente, ma voi capite.
+> 우정과 천장에 대해 돈 필리포께, 이 식탁을 가득 채워 준 여러분께 감사합니다. 거의 가득, 물론, 하지만 이해하시겠지요.
+DON FILIPPO: Ruggero, stasera hai fatto più di quanto potessi chiederti. Domattina, in sacrestia, dirò una preghiera per la tua generosità.
+> 루게로, 오늘 밤은 내가 청할 수 있는 것 이상을 해 주었네. 내일 아침 제의실에서 자네의 관대함을 위해 기도하겠네.
+DON FILIPPO: Ti manderò il preventivo del dottor Benedetti, e vedremo se il cuore resta largo anche davanti ai numeri.
+> 베네데티 박사의 견적서를 보내겠네. 숫자 앞에서도 마음이 넓은지 보지.
+GALVANI: Il cuore resta largo, il portafoglio si vedrà. Peppino, accompagna gli amici al cancello.
+> 마음은 넓게 남고 지갑은 두고 보지요. 페피노, 친구들을 문까지 배웅하게.
+GALVANI: E dai al dottore una scatola di cassata per la sorella: una pasticciera merita un assaggio dalla cucina di un'altra casa.
+> 박사에게 여동생에게 줄 카사타 한 상자를 드리게. 제과점 주인이라면 다른 집 부엌의 맛을 볼 자격이 있으니까.
+LUCA: Cavaliere, la ringrazio per la serata e per l'ospitalità.
+> 기사님, 저녁과 환대에 감사드립니다.
+LUCA: Se tornerò a Palermo per il soffitto, spero di sedermi di nuovo a questa tavola. Ricorderò tutto ciò che ho visto e mangiato.
+> 천장 때문에 팔레르모에 다시 오게 되면 이 식탁에 다시 앉기를 바랍니다. 본 것과 먹은 것을 전부 기억하겠습니다.
+GALVANI: Tutto, dice? È una promessa pericolosa, dottore, ma anche bella. Buonanotte, e che la strada vi porti a casa sani.
 > 전부라고요? 위험한 약속이지만 아름다운 약속이기도 합니다, 박사. 안녕히 가세요, 길이 무사히 댁으로 데려다 주길.
-LUCA: Don Filippo, mi aspetti un attimo vicino al cancello: devo lasciare un biglietto di ringraziamento a Peppino. Poi scendiamo insieme.
-> 돈 필리포, 문 근처에서 잠깐만 기다려 주세요. 페피노에게 감사 쪽지를 남겨야 합니다. 그리고 같이 내려가죠.
-PEPPINO: Dottore, prima di andare passi per l'ingresso del salone: Don Filippo si è dimenticato la sciarpa sulla sedia in fondo, la sedia del Maestro. Se ha la bontà di riprenderla, io intanto porto la scatola dei dolci.
-> 박사님, 가시기 전에 홀 입구로 들러 주세요. 돈 필리포가 끝의 의자, 마에스트로의 의자에 목도리를 두고 가셨습니다. 수고스럽지 않으시면 집어 오시죠, 저는 그동안 과자 상자를 가져오겠습니다.
-LUCA: Certo, Peppino. Ecco la sciarpa, e qui, sul piatto spoglio, il biglietto che ho guardato tutta la sera: inchiostro nero, carta crema, una sola lettera con il punto. «V.» Non lo tocco, non lo copio: lo guardo, lo metto nel corridoio e chiudo la porta.
-> 물론이죠, 페피노. 목도리 여기 있고, 빈 접시 위에 저녁 내내 본 이름표가 있다. 검은 잉크, 크림색 종이, 점이 찍힌 글자 하나. «V.» 만지지 않고 베끼지 않는다. 바라보고, 복도에 넣고, 문을 닫는다.
+LUCA: Don Filippo, mi aspetti vicino al cancello: devo lasciare un biglietto di ringraziamento a Peppino.
+> 돈 필리포, 문 근처에서 기다려 주세요. 페피노에게 감사 쪽지를 남겨야 합니다.
+PEPPINO: Dottore, prima di andare passi dall'ingresso del salone.
+> 박사님, 가시기 전에 홀 입구로 들러 주세요.
+PEPPINO: Don Filippo ha dimenticato la sciarpa sulla sedia in fondo, la sedia del Maestro. Se ha la bontà di riprenderla, io porto la scatola dei dolci.
+> 돈 필리포가 끝의 의자, 마에스트로의 의자에 목도리를 두고 가셨습니다. 수고스럽지 않으시면 집어 오시죠, 저는 과자 상자를 가져오겠습니다.
+LUCA: Certo, Peppino. Ecco la sciarpa, e qui, sul piatto spoglio, il biglietto che ho guardato tutta la sera.
+> 물론이죠, 페피노. 목도리 여기 있고, 빈 접시 위에 저녁 내내 본 이름표가 있다.
+LUCA: Inchiostro nero, carta crema, una sola lettera con il punto: «V.» Non lo tocco, non lo copio: lo guardo, lo metto nel corridoio e chiudo la porta.
+> 검은 잉크, 크림색 종이, 점이 찍힌 글자 하나. «V.» 만지지 않고 베끼지 않는다. 바라보고, 복도에 넣고, 문을 닫는다.
 
 # SCENE 11 — LA DISCESA NELLA NOTTE
-LO BUE: Eccoti, finalmente! Ho finito le arancine, ho finito il caffè e ho cominciato a contare i lampioni. Com'è andata la cena? Hai mangiato bene? Hai ascoltato bene? Hai ancora la testa sulle spalle e lo stomaco al suo posto?
-> 드디어 나왔구나! 아란치나도 떨어지고 커피도 떨어져서 가로등을 세기 시작했어. 만찬은 어땠어? 잘 먹었어? 잘 들었어? 머리는 어깨 위에, 위는 제자리에 있고?
-LUCA: Ho mangiato come un cavaliere, Totò, e ho ascoltato come un confessore. Ti dico soltanto che il tavolo aveva quattordici sedie, tredici ospiti e una lanterna che nessuno ha nominato se non Don Filippo, e che quando l'ha nominata il padrone di casa ha stretto il bicchiere.
-> 기사처럼 먹었고 고해신부처럼 들었어, 토토. 이것만 말할게. 식탁엔 의자 열네 개, 손님 열세 명, 돈 필리포 말고는 아무도 입에 올리지 않은 등불이 있었고, 그가 말하자 집주인이 잔을 꽉 쥐었어.
-LO BUE: Una lanterna! E io che pensavo che parlasse di cucina. Ma dimmi, quella sedia in più, per chi era?
-> 등불이라니! 난 요리 얘기인 줄 알았지. 그런데 말해 봐, 그 여분의 의자는 누구 거였어?
-LUCA: Per un «Maestro» che da anni non viene, e che ogni anno, a fine settembre, manda due righe. Il biglietto sul piatto, scritto a mano da Galvani in persona, portava una sola lettera: «V.», con il punto. La stessa lettera, Totò, che ha aperto l'elenco del porto nel 1994.
-> 몇 해째 오지 않고, 매년 구월 말 두 줄을 보내는 «마에스트로»를 위한 거야. 갈바니가 직접 손으로 쓴 접시 위 이름표에는 글자 하나뿐이었어. 점이 찍힌 «V.». 1994년에 항구 명단을 연 그 글자야, 토토.
-LO BUE: Una «V» come Vittoria, come Vincenzo, come Valletta, come mezza Sicilia che fa Vito di nome. Non correre, Luca, ricordati che le lettere sono più astute dei nomi: si lasciano scrivere ovunque.
-> 비토리아의 V, 빈첸초의 V, 발레타의 V, 비토라는 이름을 가진 시칠리아 절반의 V일 수도 있지. 서두르지 마, 루카, 글자는 이름보다 교활하다는 걸 기억해. 어디에든 쓰이게 두니까.
-LUCA: Hai ragione, e non ho ancora una teoria: ho soltanto una sequenza. Gru gialla, vela strappata, sedia vuota, una lanterna e una «G.» che Galvani ha negato con una risata, e che Lia gli ha messo sul tavolo come una carta da gioco.
-> 맞아, 아직 이론은 없고 순서만 있어. 노란 크레인, 찢어진 돛, 빈 의자, 등불, 그리고 갈바니가 웃음으로 부정했는데 리아가 카드처럼 식탁에 올려놓은 «G.».
-LO BUE: Ti dico una cosa da maresciallo: chi nega con una risata ha già risposto. Ma oggi la cena era una cena di beneficenza, e nessun tribunale ammette come prova un buon vino e un brindisi in piedi.
-> 마레샬로로서 한마디 하자면, 웃으며 부정하는 사람은 이미 대답한 거야. 하지만 오늘은 자선 만찬이었고, 어떤 법정도 좋은 와인과 서서 하는 건배를 증거로 받아 주지 않아.
-LUCA: Infatti non porto prove, porto una memoria. Cinque brindisi, quattro frecce che tornano alla famiglia, una che va alla sedia vuota, una lanterna che pesa, un uomo con il taccuino che non ha mai bevuto e che Peppino chiama «signore».
-> 맞아, 증거는 없고 기억만 가져가. 건배 다섯 번, 가족으로 돌아오는 화살표 넷, 빈 의자로 가는 하나, 무게가 실린 등불, 한 번도 마시지 않은 수첩 든 남자, 그리고 페피노가 «선생님»이라 부르는 그 사람.
-LO BUE: Un uomo con il taccuino. Descrivimelo, e domani, con un caffè, vedo se nei miei archivi c'è un tizio così, senza dire a nessuno perché lo cerco.
-> 수첩 든 남자라. 묘사해 봐, 내일 커피 한 잔 하며 내 기록에 그런 사람이 있나 볼게, 왜 찾는지는 아무에게도 말하지 않고.
-LUCA: Cinquant'anni, giacca scura, occhiali sottili, la penna come un contabile che non perdona. Fai pianissimo, però: ho la sensazione che sia un uomo che sa dove sono tutte le sedie, e anche chi le occupa.
-> 오십 안팎, 어두운 재킷, 가는 안경, 용서 없는 회계사 같은 펜 쥐는 법. 하지만 아주 조용히 해, 그 사람은 의자가 어디 있는지, 거기 누가 앉는지도 아는 사람 같아.
-DARIO: Luca, sono io, scusa l'orario, ma Vittoria mi ha detto di chiamarti a fine cena, e io ho tenuto il telefono caldo come una teglia di lasagne. Allora, com'è andata? Hai fatto il giro dei brindisi? Hai la mappa della tavola? Hai mangiato la cassata?
-> 루카, 나야, 늦은 시간 미안, 비토리아가 만찬 끝나면 전화하라고 해서 라자냐 팬처럼 전화기를 뜨겁게 두고 있었어. 어땠어? 건배 한 바퀴 돌았어? 식탁 지도 있어? 카사타는 먹었어?
-LUCA: Sì a tutto, in ordine inverso: la cassata era la migliore della mia vita, la mappa è nel mio corridoio, e i brindisi sono nelle mie frecce. Domattina ti racconto tutto per telefono, ma ti anticipo una cosa: ho bisogno che tu ritrovi sul tuo schermo la prima pagina dell'elenco, quella del 1994, e che mi dica se la lettera «V» ha lo stesso tratto di quella del biglietto.
-> 전부 그렇다, 역순으로. 카사타는 평생 최고였고, 지도는 내 복도에 있고, 건배는 화살표에 있어. 내일 아침 전화로 다 말해 줄게, 하지만 미리 하나: 화면에서 명단 1994년 첫 페이지를 다시 찾아서, «V» 글자의 획이 이름표의 것과 같은지 알려 줘.
-DARIO: Lo stesso tratto? Luca, questa non è un'analisi di dati, è una perizia, e a una perizia serve la carta, serve l'inchiostro, serve un laboratorio. Dammi un giorno: ti preparo un fascicolo con tutto, compresa una lista di chi, a Roma, sa distinguere un inchiostro del 1994 da uno di ieri.
-> 같은 획이라고? 루카, 이건 데이터 분석이 아니라 감정이야, 감정엔 종이와 잉크와 실험실이 필요해. 하루만 줘, 다 넣어 서류 만들게. 로마에서 1994년 잉크와 어제 잉크를 구분할 줄 아는 사람들 명단도 포함해서.
-VITTORIA: Luca, ho ascoltato dal telefono di Dario: non hai preso niente, non hai fotografato niente, hai solo ricordato. È la cosa più preziosa che potessi portare via da quella casa. Torna in albergo, dormi, e domani, al primo volo, a Roma: ci vediamo da me, a pranzo, con il fascicolo.
-> 루카, 다리오의 전화로 들었어. 아무것도 가져오지 않았고 사진도 찍지 않았고, 기억만 했지. 그 집에서 가져올 수 있는 가장 귀중한 것이야. 호텔로 돌아가 자고, 내일 첫 비행기로 로마로 와. 내 사무실에서 서류철과 함께 점심하자.
-LUCA: Sarà fatto, direttrice. Un'ultima cosa: la lettera «V.», quella sul biglietto, era scritta con una penna a inchiostro, non con una biro, e la carta era crema, spessa. Se è la stessa mano dell'elenco del 1994, allora quel foglio non è mai stato un vecchio foglio: è un foglio che qualcuno continua a scrivere.
-> 알겠습니다, 국장님. 마지막으로, 이름표의 그 글자 «V.»는 볼펜이 아니라 만년필 잉크로 쓰였고, 종이는 두꺼운 크림색이었어요. 만약 1994년 명단과 같은 손이라면, 그 종이는 낡은 종이가 아니라 누군가 계속 쓰는 종이입니다.
+LO BUE: Eccoti, finalmente! Ho finito le arancine, ho finito il caffè e ho cominciato a contare i lampioni.
+> 드디어 나왔구나! 아란치나도 커피도 떨어져서 가로등을 세기 시작했어.
+LO BUE: Com'è andata la cena? Hai ascoltato bene? Hai ancora la testa sulle spalle e lo stomaco al suo posto?
+> 만찬은 어땠어? 잘 들었어? 머리는 어깨 위에, 위는 제자리에 있고?
+LUCA: Ho mangiato come un cavaliere, Totò, e ho ascoltato come un confessore.
+> 기사처럼 먹었고 고해신부처럼 들었어, 토토.
+LUCA: La tavola aveva quattordici sedie, tredici ospiti e una lanterna che nessuno ha nominato, a parte Don Filippo.
+> 식탁엔 의자 열네 개, 손님 열세 명, 돈 필리포 말고는 아무도 입에 올리지 않은 등불이 있었어.
+LUCA: E quando l'ha nominata, il padrone di casa ha stretto il bicchiere.
+> 그리고 그가 말하자 집주인이 잔을 꽉 쥐었어.
+LO BUE: Una lanterna! Io pensavo che parlasse di cucina. Ma quella sedia in più, per chi era?
+> 등불이라니! 난 요리 얘기인 줄 알았지. 그런데 그 여분의 의자는 누구 거였어?
+LUCA: Per un «Maestro» che da anni non viene, e che ogni anno, a fine settembre, manda due righe.
+> 몇 해째 오지 않고 매년 구월 말에 두 줄을 보내는 «마에스트로»를 위한 거야.
+LUCA: Il biglietto sul piatto, scritto a mano da Galvani in persona, portava una sola lettera: «V.», con il punto.
+> 갈바니가 직접 손으로 쓴 접시 위 이름표엔 점이 찍힌 글자 하나, «V.»뿐이었어.
+LUCA: La stessa lettera, Totò, che ha aperto l'elenco del porto nel 1994.
+> 1994년에 항구 명단을 연 그 글자야, 토토.
+LO BUE: Una «V» come Vittoria, come Vincenzo, come Valletta, come mezza Sicilia che si chiama Vito.
+> 비토리아의 V, 빈첸초의 V, 발레타의 V, 비토라는 이름의 시칠리아 절반의 V일 수도 있지.
+LO BUE: Non correre, Luca: le lettere sono più astute dei nomi, si lasciano scrivere ovunque.
+> 서두르지 마, 루카. 글자는 이름보다 교활해서 어디에든 쓰이게 두거든.
+LUCA: Hai ragione, e non ho ancora una teoria: ho soltanto una sequenza.
+> 맞아, 아직 이론은 없고 순서만 있어.
+LUCA: Gru gialla, vela strappata, sedia vuota, una lanterna e una «G.» che Galvani ha negato con una risata.
+> 노란 크레인, 찢어진 돛, 빈 의자, 등불, 그리고 갈바니가 웃음으로 부정한 «G.».
+LUCA: Una «G.» che Lia gli ha messo sul tavolo come una carta da gioco.
+> 리아가 카드처럼 식탁에 올려놓은 «G.».
+LO BUE: Ti dico una cosa da maresciallo: chi nega con una risata ha già risposto.
+> 마레샬로로서 한마디 하자면, 웃으며 부정하는 사람은 이미 대답한 거야.
+LO BUE: Ma era una cena di beneficenza, e nessun tribunale ammette come prova un buon vino e un brindisi in piedi.
+> 하지만 자선 만찬이었고, 어떤 법정도 좋은 와인과 서서 하는 건배를 증거로 받아 주지 않아.
+LUCA: Infatti non porto prove, porto una memoria: cinque brindisi, quattro frecce che tornano alla famiglia, una che va alla sedia vuota.
+> 맞아, 증거는 없고 기억만 가져가. 건배 다섯 번, 가족으로 돌아오는 화살표 넷, 빈 의자로 가는 하나.
+LUCA: Una lanterna che pesa, e un uomo con il taccuino che non ha mai bevuto e che Peppino chiama «signore».
+> 무게가 실린 등불, 한 번도 마시지 않은 수첩 든 남자, 그리고 페피노가 «선생님»이라 부르는 그 사람.
+LO BUE: Un uomo con il taccuino. Descrivimelo: domani, con un caffè, vedo se nei miei archivi c'è un tizio così.
+> 수첩 든 남자라. 묘사해 봐. 내일 커피 한 잔 하며 내 기록에 그런 사람이 있나 볼게.
+LO BUE: E non dico a nessuno perché lo cerco.
+> 그리고 왜 찾는지는 아무에게도 말하지 않을게.
+LUCA: Cinquant'anni, giacca scura, occhiali sottili, la penna tenuta come un contabile che non perdona.
+> 오십 안팎, 어두운 재킷, 가는 안경, 용서 없는 회계사처럼 펜을 쥐는 사람.
+LUCA: Fai pianissimo, però: credo che sappia dove sono tutte le sedie, e anche chi le occupa.
+> 하지만 아주 조용히 해. 의자가 어디 있는지, 거기 누가 앉는지도 아는 사람 같아.
+DARIO: Luca, sono io, scusa l'orario! Vittoria mi ha detto di chiamarti a fine cena, e ho tenuto il telefono caldo come una teglia di lasagne.
+> 루카, 나야, 늦은 시간 미안! 비토리아가 만찬 끝나면 전화하라고 해서 라자냐 팬처럼 전화기를 뜨겁게 두고 있었어.
+DARIO: Allora, com'è andata? Hai fatto il giro dei brindisi? Hai la mappa della tavola? Hai mangiato la cassata?
+> 그래서 어땠어? 건배 한 바퀴 돌았어? 식탁 지도는 있어? 카사타는 먹었어?
+LUCA: Sì a tutto, in ordine inverso: la cassata era la migliore della mia vita, la mappa è nel mio corridoio, i brindisi sono nelle mie frecce.
+> 전부 그래, 역순으로. 카사타는 평생 최고였고, 지도는 내 복도에 있고, 건배는 화살표에 있어.
+LUCA: Domattina ti racconto tutto. Intanto cerca sullo schermo la prima pagina dell'elenco, quella del 1994.
+> 내일 아침 다 말해 줄게. 일단 화면에서 명단 1994년 첫 페이지를 찾아 줘.
+LUCA: Dimmi se la «V» ha lo stesso tratto di quella del biglietto.
+> «V»의 획이 이름표의 것과 같은지 알려 줘.
+DARIO: Lo stesso tratto? Luca, questa non è un'analisi di dati, è una perizia: servono carta, inchiostro, un laboratorio.
+> 같은 획이라고? 루카, 이건 데이터 분석이 아니라 감정이야. 종이와 잉크와 실험실이 필요해.
+DARIO: Dammi un giorno: ti preparo un fascicolo, con una lista di chi, a Roma, distingue un inchiostro del 1994 da uno di ieri.
+> 하루만 줘. 로마에서 1994년 잉크와 어제 잉크를 구분할 줄 아는 사람들 명단을 넣어 서류철을 만들게.
+VITTORIA: Luca, ho ascoltato dal telefono di Dario: non hai preso niente, non hai fotografato niente, hai solo ricordato.
+> 루카, 다리오의 전화로 들었어. 아무것도 가져오지 않았고 사진도 찍지 않았고 기억만 했지.
+VITTORIA: È la cosa più preziosa che potessi portare via da quella casa.
+> 그 집에서 가져올 수 있는 가장 귀중한 것이야.
+VITTORIA: Torna in albergo e dormi. Domani, al primo volo, a Roma: ci vediamo da me, a pranzo, con il fascicolo.
+> 호텔로 돌아가 자. 내일 첫 비행기로 로마로 와. 내 사무실에서 서류철과 함께 점심하자.
+LUCA: Sarà fatto, direttrice. Un'ultima cosa: la «V.» del biglietto era scritta con una penna a inchiostro, non con una biro, su carta crema, spessa.
+> 알겠습니다, 국장님. 마지막으로, 이름표의 «V.»는 볼펜이 아니라 만년필 잉크로 두꺼운 크림색 종이에 쓰였어요.
+LUCA: Se è la stessa mano dell'elenco del 1994, quel foglio non è mai stato un vecchio foglio: è un foglio che qualcuno continua a scrivere.
+> 만약 1994년 명단과 같은 손이라면, 그 종이는 낡은 종이가 아니라 누군가 계속 쓰는 종이입니다.
 
 # EXPRESSIONS
 Si accomodino. | 앉으세요(여럿에게). | 만찬 입장 때의 정중한 권유

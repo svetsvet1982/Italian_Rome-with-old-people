@@ -7,7 +7,7 @@ subtitle: 워터마크와 잉크가 말해 주는 명단의 진짜 나이
 level: A2 일상 + B1 서사 + B2 전문(문서 감정·보존 용어)
 setting: 팔레르모 공항 새벽 → 로마 (다리오의 분석실·보존 연구소·테스타초 제과점·금요일 점심) → 밤
 technique: 문서 감정 — 투과광 워터마크, 종이 섬유와 나이, 철-탄닌(몰식자) 잉크와 볼펜 잉크의 구분, 덧쓴 잉크 찾기, 필적 비교, 그리고 증거물 보관 연쇄(chain of custody)
-note: 루카는 팔레르모에서 명단 2~3쪽을 봉인하고 로마로 돌아와, 다리오가 부른 종이 보존 전문가 니콜레타 그레코 박사와 함께 종이와 잉크를 감정한다. 이번 기술은 투과광으로 워터마크를 읽고, 잉크가 종이에 스며든 모양과 산화로 글씨가 쓰인 순서를 세우며, 증거물을 누가 언제 만졌는지 기록해 두는 법이다. 모든 인물·기관·사건은 허구이다. 표현 초점: 종이·잉크·필적을 묘사하는 표현, 전문가에게 정중하게 부탁하고 확인하는 표현, 그리고 가족·점심 자리의 일상 대화.
+note: 루카는 팔레르모에서 명단 2~3쪽을 봉인하고 로마로 돌아와, 다리오가 부른 종이 보존 전문가 니콜레타 그레코 박사와 함께 종이와 잉크를 감정한다. 이번 기술은 투과광으로 워터마크를 읽고, 잉크가 종이에 스며든 모양과 산화로 글씨가 쓰인 순서를 세우며, 증거물을 누가 언제 만졌는지 기록해 두는 법이다. 모든 인물·기관·사건은 허구이다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 표현 초점: 종이·잉크·필적을 묘사하는 표현, 전문가에게 정중하게 부탁하고 확인하는 표현, 그리고 가족·점심 자리의 일상 대화.
 next: 8화 «Il teatro dei palchetti»: 등불과 물결 워터마크가 찍힌 종이를 사 간 곳이 로마의 오래된 극장의 의상·소품 사무실이었다는 사실이 드러난다. 루카는 아버지 알도에게 칸막이석 극장의 옛 이야기를 물으러 가고, 형제회가 모이던 장소가 그곳일지 모른다는 의심이 생긴다.
 
 # CAST
@@ -21,340 +21,749 @@ ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 극장 프롬프�
 TERESA | 테레사 베네데티 — 루카의 어머니, 일요일 점심 담당
 
 # SCENE 1 — IL VERBALE ALL'ALBA
-LO BUE: Luca, non ti ho fatto alzare alle cinque per un caffè, anche se per un siciliano un caffè all'alba è già un atto giuridico. Ti ho fatto alzare perché voglio far firmare un pezzo di carta che parla di altri due pezzi di carta.
-> 루카, 커피 한 잔 하자고 새벽 다섯 시에 일으킨 게 아니야. 시칠리아 사람에게 새벽 커피는 이미 법률 행위이긴 하지만. 종이 두 장에 관한 서류 한 장에 서명을 받으려고 일어나게 한 거야.
-LUCA: Dopo quello che ho visto ieri sera, Totò, un verbale mi sembra la cosa più sana che potessi fare. Ma spiegami perché proprio adesso, in un bar d'aeroporto, con le brioche ancora calde e i facchini che ci guardano.
-> 어젯밤에 본 걸 생각하면, 토토, 조서야말로 가장 건강한 일 같아. 그런데 왜 하필 지금, 갓 구운 브리오슈와 우리를 쳐다보는 짐꾼들 사이의 공항 바에서 하는지 설명해 줘.
-LO BUE: Perché in questa storia qualcuno cambia le carte, e io voglio che le tue restino com'erano. Nell'elenco c'è già una riga ritoccata, e se domani un avvocato mi chiede dove sono stati questi fogli, io voglio rispondere ora per ora, senza fare il simpatico.
-> 이 이야기에서는 누군가 종이를 바꾸고 있고, 나는 네 종이만큼은 그대로 있기를 바라니까. 명단엔 이미 고친 줄이 있잖아. 내일 변호사가 이 종이들이 어디 있었냐고 물으면 한 시간 단위로 대답하고 싶어, 재치 부리지 않고.
-LUCA: Va bene, ti seguo: si chiama catena di custodia, e la regola è che ogni passaggio di mano deve lasciare una firma. Io ti consegno i due fogli del giardino di La Valletta, tu li metti in una busta e dichiari che erano integri.
-> 알겠어, 따라갈게. 증거물 보관 연쇄라고 하지. 손에서 손으로 넘어갈 때마다 서명이 남아야 한다는 규칙이야. 내가 발레타 정원에서 가져온 종이 두 장을 주면 네가 봉투에 넣고 온전했다고 선언하는 거지.
-LO BUE: Esatto, e li descrivo prima di toccarli: due fogli di carta crema, bordo irregolare, un angolo piegato, una macchia chiara in basso a destra. Pesiamo anche la busta vuota, che il peso mi piace più delle parole.
-> 맞아, 그리고 만지기 전에 묘사해 둬. 크림색 종이 두 장, 가장자리는 고르지 않고, 한쪽 모서리가 접혀 있고, 오른쪽 아래에 밝은 얼룩 하나. 빈 봉투 무게도 재자. 나는 말보다 무게가 좋거든.
-LUCA: Quattro grammi e dodici per ciascun foglio, ho la bilancia tascabile del vecchio mestiere. La uso da anni sui reperti, perché i fogli antichi perdono umidità e un peso che cambia è già un indizio.
-> 한 장에 4그램 12. 옛 직업에서 쓰던 휴대용 저울이 있어. 몇 년째 증거물에 쓰는데, 오래된 종이는 습기를 잃어서 무게가 달라지면 그것만으로도 단서가 되니까.
-LO BUE: Mi piace, mi piace molto. Adesso la busta trasparente con la linguetta sigillata, il numero progressivo scritto a penna blu e il nastro con le nostre firme sopra il bordo, in modo che chi la apre si faccia vedere.
-> 좋아, 아주 마음에 들어. 이제 투명 봉투, 봉인한 덮개, 파란 펜으로 쓴 일련번호, 그리고 가장자리에 걸쳐 붙인 우리 서명 테이프. 여는 사람이 흔적을 남기게.
-LUCA: Firmo qui, con data e ora: domenica, cinque e quaranta. E sotto scrivo che la busta resta sempre con me fino alla consegna a un perito qualificato, con un secondo testimone presente.
-> 여기 서명하고 날짜와 시각을 쓸게. 일요일 다섯 시 사십 분. 그리고 그 아래에, 봉투는 공인 감정인에게 인계할 때까지 늘 내가 가지고 있고 제2의 증인이 입회한다고 적을게.
-LO BUE: Il secondo testimone sarà il tuo Dario, quello che parla come un menu, così nessuno potrà dire che ti sei firmato da solo. E mi mandi la copia della ricevuta di deposito, con il timbro del perito, appena la ricevi.
-> 두 번째 증인은 메뉴판처럼 말하는 네 다리오로 하자. 그러면 아무도 네가 혼자 서명했다고 말하지 못해. 감정인의 도장이 찍힌 보관 영수증 사본은 받는 즉시 나한테 보내 줘.
-LUCA: Sarà fatto, e ti avviso che ho un debole per le firme diverse sullo stesso foglio: le firme raccontano più di quanto vorrebbero. Ieri sera ho notato che nessuno, in quella villa, firmava con la penna che aveva in tasca.
-> 그렇게 할게. 그리고 알려 두는데, 한 장에 서로 다른 서명이 있는 걸 난 좋아해. 서명은 쓴 사람이 원하는 것보다 많은 걸 말해 주거든. 어제 그 저택에서는 아무도 자기 주머니 속 펜으로 서명하지 않았어.
-LO BUE: Una penna prestata è una penna che non ti tradisce, Luca, l'ho imparato da un ladro di polli che scriveva sempre con la biro del giudice. Sentimi bene, adesso, e mettilo nel tuo corridoio di dodici porte.
-> 빌린 펜은 배신하지 않는 펜이야, 루카. 판사의 볼펜으로만 쓰던 닭 도둑한테서 배웠지. 이제 잘 들어서 열두 개 문이 있는 네 복도에 넣어 둬.
-LUCA: Sono tutto orecchi, ma parla piano: il barista sta lucidando la stessa tazzina da quattro minuti. Non so se sia uno zelante o un curioso, e alle cinque e quaranta non ho ancora fiducia in nessuno.
-> 귀를 활짝 열었어, 하지만 조용히 말해. 바리스타가 사 분째 같은 잔을 닦고 있어. 열심인지 호기심인지 모르겠고, 다섯 시 사십 분에는 아직 아무도 못 믿겠거든.
-LO BUE: Allora te lo dico in dialetto sottovoce: cerca una cartoleria che non c'è più. La carta non nasce da sola, ha un padre che l'ha venduta, e i padri della carta hanno quasi sempre un registro con i nomi dei clienti.
-> 그럼 사투리로 속삭일게. 이제는 없는 문구점을 찾아. 종이는 혼자 태어나지 않고, 그걸 판 아버지가 있어. 종이의 아버지들은 거의 언제나 고객 이름이 적힌 장부를 갖고 있지.
-LUCA: Una cartoleria chiusa, un registro, e una carta che deve parlare prima di farci parlare altri. Mi piace come cominciamo la giornata, Totò: con tre idee e nessun caffè pagato da me.
-> 문을 닫은 문구점, 장부, 그리고 다른 사람들이 말하게 하기 전에 스스로 말해야 하는 종이. 하루의 시작이 마음에 들어, 토토. 아이디어 세 개에 내가 계산한 커피는 하나도 없네.
-
+LO BUE: Luca, non ti ho fatto alzare alle cinque per un caffè.
+> 루카, 커피 한 잔 하자고 새벽 다섯 시에 일으킨 게 아니야.
+LUCA: Immagino. Dopo ieri sera, un verbale mi sembra la cosa più sana.
+> 그럴 줄 알았어. 어젯밤 일을 겪고 나니 조서가 가장 건강한 일 같네.
+LO BUE: Voglio farti firmare un foglio che parla di altri due fogli.
+> 종이 두 장에 관한 서류 한 장에 서명을 받고 싶어.
+LUCA: Perché proprio adesso, in un bar d'aeroporto, con le brioche ancora calde?
+> 왜 하필 지금, 갓 구운 브리오슈가 있는 공항 바에서야?
+LO BUE: Perché in questa storia qualcuno cambia le carte.
+> 이 이야기에서는 누군가 종이를 바꾸고 있으니까.
+LUCA: E tu vuoi che le mie restino com'erano.
+> 그래서 내 종이만은 그대로 있길 바라는 거구나.
+LO BUE: Nell'elenco c'è già una riga ritoccata. Se domani un avvocato mi chiede dove sono stati i fogli, rispondo ora per ora.
+> 명단엔 이미 고친 줄이 있잖아. 내일 변호사가 종이들이 어디 있었냐고 물으면 한 시간 단위로 답할 거야.
+LUCA: Si chiama catena di custodia: ogni passaggio di mano deve lasciare una firma.
+> 증거물 보관 연쇄라고 하지. 손에서 손으로 넘어갈 때마다 서명이 남아야 해.
+LO BUE: Esatto. Io ti prendo i due fogli del giardino di La Valletta e dichiaro che erano integri.
+> 맞아. 발레타 정원에서 가져온 두 장을 받아서 온전했다고 선언하는 거지.
+LUCA: Prima li descrivi, giusto?
+> 그 전에 먼저 묘사하는 거지?
+LO BUE: Sì, prima di toccarli: due fogli crema, bordo irregolare, un angolo piegato.
+> 응, 만지기 전에. 크림색 종이 두 장, 가장자리는 고르지 않고, 모서리 하나가 접혀 있어.
+LUCA: Aggiungi una macchia chiara in basso a destra.
+> 오른쪽 아래에 밝은 얼룩 하나도 적어.
+LO BUE: Fatto. Pesiamo anche la busta vuota: il peso mi piace più delle parole.
+> 됐어. 빈 봉투 무게도 재자. 나는 말보다 무게가 좋거든.
+LUCA: Quattro grammi e dodici per foglio. Ho la bilancia tascabile del vecchio mestiere.
+> 한 장에 4그램 12. 옛 직업에서 쓰던 휴대용 저울이 있어.
+LO BUE: E perché pesi i reperti?
+> 그런데 증거물은 왜 재는 거야?
+LUCA: Perché la carta antica perde umidità. Un peso che cambia è già un indizio.
+> 오래된 종이는 습기를 잃으니까. 무게가 달라지면 그것만으로도 단서야.
+LO BUE: Mi piace molto. Ora la busta trasparente, la linguetta sigillata e il numero a penna blu.
+> 아주 마음에 들어. 이제 투명 봉투, 봉인한 덮개, 파란 펜으로 쓴 일련번호.
+LUCA: E il nastro con le nostre firme sopra il bordo.
+> 그리고 가장자리에 걸쳐 붙인 우리 서명 테이프.
+LO BUE: Così chi la apre si fa vedere.
+> 그러면 여는 사람이 흔적을 남기지.
+LUCA: Firmo qui, con data e ora: domenica, cinque e quaranta.
+> 여기 날짜와 시각을 쓰고 서명할게. 일요일 다섯 시 사십 분.
+LO BUE: E sotto scrivi che la busta resta con te fino al perito.
+> 그리고 그 아래에, 봉투는 감정인에게 갈 때까지 네가 갖는다고 써.
+LUCA: Con un secondo testimone presente alla consegna.
+> 인계할 때 제2의 증인이 입회한다고도요.
+LO BUE: Sarà il tuo Dario, quello che parla come un menu.
+> 메뉴판처럼 말하는 네 다리오로 하자.
+LUCA: Così nessuno dirà che mi sono firmato da solo.
+> 그러면 내가 혼자 서명했다고 말할 사람은 없겠네.
+LO BUE: E mandami la ricevuta di deposito, con il timbro del perito, appena la ricevi.
+> 그리고 감정인 도장이 찍힌 보관 영수증은 받는 즉시 나한테 보내 줘.
+LUCA: Sarà fatto. Ieri sera, nella villa, nessuno firmava con la penna che aveva in tasca.
+> 그렇게 할게. 어제 그 저택에서는 아무도 자기 주머니 속 펜으로 서명하지 않았어.
+LO BUE: Una penna prestata non ti tradisce. L'ho imparato da un ladro di polli.
+> 빌린 펜은 배신하지 않아. 닭 도둑한테서 배웠지.
+LUCA: Cioè? Che vuoi dire?
+> 무슨 말이야?
+LO BUE: Scriveva sempre con la biro del giudice. Mettilo nel tuo corridoio di dodici porte.
+> 늘 판사의 볼펜으로만 썼거든. 열두 개 문이 있는 네 복도에 넣어 둬.
+LUCA: Sono tutto orecchi, ma parla piano. Il barista lucida la stessa tazzina da quattro minuti.
+> 귀를 활짝 열었어, 하지만 조용히 말해. 바리스타가 사 분째 같은 잔을 닦고 있어.
+LO BUE: Zelante o curioso? Allora te lo dico sottovoce: cerca una cartoleria che non c'è più.
+> 열심인지 호기심인지? 그럼 속삭일게. 이제는 없는 문구점을 찾아.
+LUCA: Una cartoleria chiusa? Perché?
+> 문 닫은 문구점이라고? 왜?
+LO BUE: La carta non nasce da sola: ha un padre che l'ha venduta.
+> 종이는 혼자 태어나지 않아. 그걸 판 아버지가 있지.
+LUCA: E i padri della carta tengono i nomi dei clienti.
+> 그리고 종이의 아버지들은 고객 이름을 적어 두고.
+LO BUE: Quasi sempre in un registro. Cercalo.
+> 거의 언제나 장부에 적어 두지. 그걸 찾아.
+LUCA: Una cartoleria chiusa e un registro: mi piace come cominciamo, Totò.
+> 문 닫은 문구점과 장부라니, 하루의 시작이 마음에 들어, 토토.
+LO BUE: Tre idee e nessun caffè pagato da te!
+> 아이디어 세 개에 네가 계산한 커피는 하나도 없네!
 # SCENE 2 — IL PRANZO DELLA DIRETTRICE
-VITTORIA: Luca, siediti, e ti avviso che oggi è domenica, quindi non c'è nessun «venerdì» che mi vincoli. Prima il brodo, poi i fogli: ho fatto portare una zuppa di legumi dal ristorante sotto casa, e voglio che tu la finisca.
-> 루카, 앉아. 오늘은 일요일이라 나를 묶는 «금요일»은 없다는 걸 알려 둬. 먼저 국물, 그다음 종이. 집 아래 식당에서 콩 수프를 가져오게 했으니 다 먹어 줘.
-LUCA: Una zuppa di legumi per festeggiare tre ore di sonno e un volo con il vicino che russava. Grazie, direttrice, la finisco, ma poi ti chiedo il permesso di aprire la busta davanti a te, senza toccare i fogli con le mani nude.
-> 세 시간 잔 것과 옆자리 코골이 비행을 축하하는 콩 수프라니. 고마워요, 국장님, 다 먹을게요. 그다음에 국장님 앞에서 봉투를 열도록 허락해 주세요, 맨손으로는 종이를 만지지 않고요.
-VITTORIA: Prima il pane. Poi mi racconti quel biglietto con la «V.», parola per parola, come se la stessi dettando a un notaio. Dario ha già preparato una prima nota, ma io voglio sentire la versione di chi era seduto a tavola.
-> 먼저 빵. 그다음 «V.»가 적힌 그 이름표를 한 마디씩 이야기해 줘, 공증인에게 받아 적게 하듯이. 다리오가 이미 첫 메모를 준비했지만 식탁에 앉아 있던 사람의 이야기를 듣고 싶어.
-LUCA: Cartoncino avorio, bordo dorato, ma l'inchiostro era blu-nero e la lettera aveva un attacco in basso, una specie di gancio piccolo, e dopo la lettera un punto che sembrava un trattino. Non l'ho mai scritta, quella «V.», ma l'ho disegnata mille volte a memoria dall'altra sera.
-> 상아색 카드, 금박 가장자리, 그런데 잉크는 청흑색이었고 글자는 아래에서 시작하는 작은 갈고리가 있었어요. 글자 뒤의 점은 짧은 줄표처럼 보였고요. 그 «V.»를 쓴 적은 없지만 그날 밤 이후 기억으로 천 번쯤 그려 봤어요.
-VITTORIA: E qui entra Dario, che sta entrando infatti con un vassoio che tiene come un cameriere nervoso. Dario, di' a Luca quello che mi hai detto per telefono e non fare l'introduzione di un quarto d'ora.
-> 그리고 여기서 다리오가 등장하지. 정말로 긴장한 웨이터처럼 쟁반을 들고 들어오네. 다리오, 전화로 나한테 한 말을 루카에게 해 줘, 십오 분짜리 서론은 하지 말고.
-DARIO: Direttrice, un'introduzione è come un antipasto, serve a preparare lo stomaco. Comunque, la sostanza è questa: Luca, io posso guardare una carta in controluce e dirti che è carta, ma per dire quanti anni ha e dove è nata serve una persona che la carta la ama.
-> 국장님, 서론은 전채 같은 거라 위를 준비시켜 줘요. 아무튼 요점은 이거예요. 루카, 저는 종이를 빛에 비춰 보고 종이라고 말할 수는 있지만, 몇 살인지 어디서 태어났는지 말하려면 종이를 사랑하는 사람이 필요해요.
-VITTORIA: Per questo non useremo il laboratorio della Palazzina: ogni referto interno passa per tre scrivanie, e noi sappiamo che qualcuno ha le orecchie lunghe. Dario conosce una restauratrice di un laboratorio dell'archivio di Stato che fa perizie per i tribunali.
-> 그래서 우리 건물 실험실은 쓰지 않을 거야. 내부 보고서는 책상 세 개를 거치는데 누군가 귀가 길다는 걸 알잖아. 다리오가 국가 기록보관소 실험실의 복원사를 알고 있어, 법원 감정도 하는 사람이야.
-DARIO: Si chiama Nicoletta Greco, ha cinquantacinque anni, è nata a Bagheria e ha le mani più sicure di un chirurgo. Una volta ha separato due pagine di un registro del Seicento incollate dall'umidità senza rovinare una virgola, e io le ho portato in segno di gratitudine una teglia di parmigiana.
-> 이름은 니콜레타 그레코, 쉰다섯 살이고 바게리아 출신이고 손이 외과의사보다 더 안정적이에요. 한번은 습기로 붙은 17세기 장부 두 쪽을 쉼표 하나 안 상하게 떼어 냈는데, 제가 감사의 뜻으로 파르미자나 한 판을 가져갔죠.
-LUCA: Mi fido di chiunque accetta una parmigiana come pagamento. Però voglio la ricevuta di deposito firmata, il peso dei fogli registrato all'ingresso e un elenco delle persone presenti: ho promesso a Lo Bue una catena di custodia senza buchi.
-> 파르미자나를 보수로 받는 사람이라면 누구든 믿어요. 하지만 서명된 보관 영수증, 입고 때 기록한 종이 무게, 입회자 명단은 요구할게요. 로 부에에게 빈틈없는 보관 연쇄를 약속했거든요.
-VITTORIA: Giusto, e ti do un'altra regola: nessuno scatta una fotografia a quei fogli fuori dal laboratorio. Se la scienza deve dire la verità, prima dobbiamo impedire che la verità finisca in un telefono qualunque.
-> 맞아. 규칙 하나 더 주지. 실험실 밖에서는 아무도 그 종이를 사진 찍지 않는다. 과학이 진실을 말하려면, 먼저 그 진실이 아무 전화기에나 들어가는 걸 막아야 해.
-LUCA: Una sola fotografia, quella di domani con la lampada del laboratorio, e solo con il suo permesso. Direttrice, un'ultima cosa: non voglio dire a Greco nulla della Lanterna, né dei santi, né della villa. Le chiedo una carta, non una confessione.
-> 사진은 단 한 장, 내일 실험실 조명 아래에서만, 그리고 그녀의 허락을 받고요. 국장님, 마지막으로 그레코에게 등불 얘기도 성인 얘기도 저택 얘기도 하고 싶지 않아요. 부탁하는 건 종이이지 고백이 아니니까요.
-VITTORIA: Bravo, lei saprà soltanto che si tratta di una controversia su un vecchio documento commerciale. Dario ha un nome di copertura, «una pratica di successione di Malta», e per ora ci sta benissimo.
-> 좋아, 그녀는 오래된 상업 문서를 둘러싼 분쟁이라는 것만 알게 될 거야. 다리오한테 위장 명목이 있어, «몰타의 상속 건». 지금은 그것으로 충분하지.
-DARIO: Una pratica di successione è la mia pizza margherita: semplice, credibile, la ordina chiunque. E io, per essere onesto, sto già pensando a come ringraziare la dottoressa con qualcosa che profumi di forno.
-> 상속 건은 제 마르게리타 피자예요. 단순하고, 믿을 만하고, 누구나 주문하죠. 그리고 솔직히 저는 벌써 그 박사님께 오븐 냄새 나는 걸로 어떻게 감사할지 생각하고 있어요.
-VITTORIA: Dario, tu pensi a tutto fuorché ai fogli. Adesso mangiate, tutti e due, e domani, dopo la stanza di Dario, mi telefonate. Chiunque sia questo Maestro, ha aspettato trent'anni: possiamo concederci una zuppa.
-> 다리오, 너는 종이만 빼고 모든 걸 생각하는구나. 이제 둘 다 먹어, 그리고 내일 다리오 방 일을 마치면 전화해. 이 마에스트로가 누구든 삼십 년을 기다렸어. 수프 한 그릇쯤은 여유가 있지.
-
+VITTORIA: Luca, siediti. Oggi è domenica, quindi nessun «venerdì» mi vincola.
+> 루카, 앉아. 오늘은 일요일이라 나를 묶는 «금요일»은 없어.
+LUCA: Quindi non parliamo subito di lavoro?
+> 그러니까 바로 일 얘기는 안 하는 거죠?
+VITTORIA: Prima il brodo, poi i fogli. Ho fatto portare una zuppa di legumi.
+> 먼저 국물, 그다음 종이. 콩 수프를 가져오게 했어.
+LUCA: Per festeggiare tre ore di sonno e un vicino che russava. Grazie, la finisco.
+> 세 시간 잔 것과 코 고는 옆자리를 축하하는 거네요. 고마워요, 다 먹을게요.
+VITTORIA: Prima il pane. Poi mi racconti quel biglietto con la «V.», parola per parola.
+> 먼저 빵. 그다음 «V.»가 적힌 그 이름표 얘기를 한 마디씩 해 줘.
+LUCA: Come se la dettassi a un notaio?
+> 공증인에게 받아 적게 하듯이요?
+VITTORIA: Esattamente. Dario ha già preparato una nota, ma voglio la versione di chi era a tavola.
+> 바로 그거야. 다리오가 메모를 준비했지만 식탁에 있던 사람의 이야기를 듣고 싶어.
+LUCA: Cartoncino avorio, bordo dorato, inchiostro blu-nero.
+> 상아색 카드, 금박 가장자리, 청흑색 잉크였어요.
+VITTORIA: E la lettera?
+> 글자는?
+LUCA: Un attacco in basso, un gancio piccolo. Dopo la lettera, un punto che sembrava un trattino.
+> 아래에서 시작하는 작은 갈고리요. 글자 뒤의 점은 짧은 줄표처럼 보였고요.
+VITTORIA: Vedo che lo ricordi bene.
+> 잘 기억하는구나.
+LUCA: L'ho disegnata mille volte a memoria, da quella sera.
+> 그날 밤 이후 기억으로 천 번쯤 그려 봤어요.
+VITTORIA: Ecco Dario, con un vassoio che tiene come un cameriere nervoso. Dario, di' a Luca quello che mi hai detto, senza un'introduzione di un quarto d'ora.
+> 마침 다리오가 오네, 긴장한 웨이터처럼 쟁반을 들고. 다리오, 나한테 한 말을 루카에게 해 줘, 십오 분짜리 서론은 빼고.
+DARIO: Un'introduzione è come un antipasto, direttrice: prepara lo stomaco.
+> 서론은 전채 같은 거예요, 국장님. 위를 준비시켜 주죠.
+VITTORIA: Dario, per favore.
+> 다리오, 부탁이야.
+DARIO: Va bene. Luca, io guardo una carta in controluce e dico: è carta.
+> 알겠어요. 루카, 저는 종이를 빛에 비춰 보고 «종이네요»라고 말할 수 있어요.
+LUCA: E per sapere quanti anni ha?
+> 그럼 몇 살인지 알려면?
+DARIO: Serve una persona che la carta la ama.
+> 종이를 사랑하는 사람이 필요해요.
+VITTORIA: Per questo non useremo il laboratorio della Palazzina.
+> 그래서 우리 건물 실험실은 쓰지 않을 거야.
+LUCA: Perché non quello della Palazzina?
+> 왜 우리 팔라치나 실험실은 안 되나요?
+VITTORIA: Ogni referto passa per tre scrivanie, e qualcuno ha le orecchie lunghe.
+> 보고서가 책상 세 개를 거치는데 누군가 귀가 길거든.
+DARIO: Conosco una restauratrice dell'archivio di Stato che fa perizie per i tribunali.
+> 법원 감정도 하는 국가 기록보관소의 복원사를 알아요.
+LUCA: E chi sarebbe questa persona?
+> 그게 누군데?
+DARIO: Nicoletta Greco, cinquantacinque anni, di Bagheria. Ha le mani più sicure di un chirurgo.
+> 니콜레타 그레코, 쉰다섯 살, 바게리아 출신이에요. 손이 외과의사보다 안정적이죠.
+VITTORIA: E tu cosa le hai portato, l'ultima volta?
+> 너는 지난번에 그분께 뭘 가져갔지?
+DARIO: Una teglia di parmigiana. Aveva separato due pagine del Seicento senza rovinare una virgola.
+> 파르미자나 한 판요. 17세기 장부 두 쪽을 쉼표 하나 안 상하게 떼어 내 주셨거든요.
+LUCA: Mi fido di chiunque accetta una parmigiana come pagamento. Però voglio la ricevuta di deposito firmata e il peso dei fogli all'ingresso.
+> 파르미자나를 보수로 받는 사람이라면 누구든 믿어. 하지만 서명된 보관 영수증과 입고 때 종이 무게는 요구할 거야.
+VITTORIA: Giusto. E un'altra regola: nessuno fotografa quei fogli fuori dal laboratorio.
+> 맞아. 규칙 하나 더, 실험실 밖에서는 아무도 그 종이를 찍지 않는다.
+LUCA: Una sola foto, domani con la lampada del laboratorio, col suo permesso. E a Greco non dico nulla della Lanterna, né dei santi, né della villa.
+> 사진은 단 한 장, 내일 실험실 조명 아래에서 그녀의 허락을 받고요. 그리고 그레코에게는 등불도 성인도 저택도 말하지 않을 거예요.
+VITTORIA: Bravo. Le chiedi una carta, non una confessione.
+> 좋아. 네가 부탁하는 건 종이이지 고백이 아니니까.
+DARIO: Per lei è una pratica di successione di Malta. È la mia pizza margherita: semplice e credibile.
+> 그분에겐 몰타 상속 건이에요. 제 마르게리타 피자죠, 단순하고 믿을 만하고.
+VITTORIA: Dario, tu pensi a tutto fuorché ai fogli. Adesso mangiate. Chiunque sia questo Maestro, ha aspettato trent'anni: possiamo concederci una zuppa.
+> 다리오, 너는 종이만 빼고 다 생각하는구나. 이제 먹어. 이 마에스트로가 누구든 삼십 년을 기다렸어. 수프 한 그릇쯤은 여유가 있지.
 # SCENE 3 — LA STANZA DI DARIO: CONTROLUCE
-DARIO: Prima che arriviamo dalla dottoressa, ti faccio vedere la magia del povero: il tavolo luminoso. Mettiamo un foglio qualsiasi sopra la luce e, attenzione, se è fatto bene, la carta si accende come un vetro di chiesa e ti mostra il suo segreto.
-> 박사님께 가기 전에 가난한 사람의 마법을 보여 줄게요. 라이트 테이블이에요. 아무 종이나 불빛 위에 놓으면, 잘 만든 종이는 교회 유리창처럼 환해지면서 비밀을 보여 줘요.
-LUCA: E il segreto è la filigrana. Lo so a grandi linee: un disegno che si forma quando la carta è ancora una pasta bagnata, perché lo stampo di rete, premendo, rende il punto più sottile. Dove è più sottile, passa più luce.
-> 그리고 그 비밀이 워터마크지. 대략은 알아. 종이가 아직 젖은 반죽일 때 생기는 무늬야, 그물 틀이 눌러서 그 부분이 더 얇아지니까. 얇을수록 빛이 더 통과하고.
-DARIO: Bravo, sei un sommelier della luce. In pratica, è come la sfoglia fresca: se la tiri davanti al lume, vedi dove è più fine e dove è più spessa. E per questo una filigrana non si falsifica con un pennarello.
-> 잘했어요, 빛의 소믈리에네요. 사실 갓 민 파스타 반죽 같아요. 불빛 앞에 펴 보면 어디가 얇고 어디가 두꺼운지 보이죠. 그래서 워터마크는 사인펜으로 흉내 낼 수 없어요.
-LUCA: Quindi se una carta ha una filigrana vera, il disegno è nato con la carta e non è stato aggiunto dopo. Fammi capire una cosa: io ricordo che la mia fotocopia della prima pagina non mostrava niente, solo il testo e qualche macchia.
-> 그러니까 진짜 워터마크가 있으면 그 무늬는 종이와 함께 태어난 거고 나중에 덧붙인 게 아니구나. 하나 확인하자. 내 기억엔 첫 페이지 복사본에는 아무것도 안 보였어, 글자와 얼룩 몇 개뿐이었지.
-DARIO: Perché una fotocopia è come un riassunto di un romanzo: la trama c'è, ma la profondità no. Per questo gli originali dei due fogli recuperati nel giardino mi servono: guarda, li metto sul tavolo con i guanti, uno alla volta, e accendo.
-> 복사본은 소설 줄거리 요약 같으니까요. 줄거리는 있지만 깊이는 없죠. 그래서 정원에서 찾은 두 장의 원본이 필요한 거예요. 보세요, 장갑을 끼고 한 장씩 올리고 켤게요.
-LUCA: Aspetta, prima di accendere ricordiamoci il verbale: foglio uno, ora dieci e venti, presente il collega Fiore. Ho il cuore in gola come quando aprivo i bauli nelle chiese, perché l'ho già visto una volta e non ricordo nulla di strano.
-> 잠깐, 켜기 전에 조서부터 기억하자. 첫 번째 종이, 열 시 이십 분, 동료 피오레 입회. 성당 궤짝을 열던 때처럼 가슴이 뛰어. 한 번 본 적이 있는데 이상한 건 기억나지 않으니까.
-DARIO: Eccolo. Guarda in basso a sinistra, vicino alla piega: vedi un contorno più chiaro, sottile come un filo di zucchero? Non si legge bene, perché il foglio è tagliato, ma io ci vedo una forma di fiamma con una base ondulata.
-> 이제 보세요. 왼쪽 아래 접힌 자국 옆, 설탕 실처럼 가는 밝은 윤곽이 보이죠? 종이가 잘려 있어서 잘 읽히진 않지만, 저는 물결치는 밑받침이 있는 불꽃 모양이 보여요.
-LUCA: Non è una fiamma, è un vetro con una maniglia in alto, e sotto ci sono tre onde che si ripetono. È una lanterna sul mare. Sulla seconda pagina, con il foglio girato, dovrei vederla intera, se la carta non è stata rifilata.
-> 불꽃이 아니야, 위에 손잡이가 달린 유리 등이고 그 아래 물결 세 줄이 되풀이돼. 바다 위의 등불이야. 두 번째 종이를 돌려 놓으면 종이를 잘라 내지 않았다면 전체가 보일 거야.
-DARIO: Eccola, intera, con il suo bel manico e le sue tre onde. Luca, una lanterna e il mare: lo dico senza fare il misterioso, ma per una confraternita che si chiama «della Lanterna» questa è una coincidenza che mi dà un brivido nel fegato.
-> 여기 전체가 있어요, 예쁜 손잡이와 물결 세 줄까지. 루카, 등불과 바다예요. 신비로운 척하지 않고 말하는데, «등불»이라는 이름의 형제회에게 이건 간이 서늘해지는 우연이에요.
-LUCA: Una coincidenza è la prima cosa che un perito toglie dal tavolo. Dobbiamo andarci piano: la filigrana potrebbe essere il marchio di un produttore di carta, di una cartoleria, o di un ufficio; tre padri diversi per lo stesso disegno.
-> 우연은 감정인이 식탁에서 제일 먼저 치우는 것이야. 천천히 가야 해. 이 워터마크는 제지 업체의 상표일 수도, 문구점의 것일 수도, 어느 사무실의 것일 수도 있어. 같은 무늬에 아버지가 셋일 수 있다는 거지.
-DARIO: Hai ragione, e infatti guarda sotto la lanterna: ci sono due cifre piccole, nascoste nell'onda più bassa, nove e tre. Potrebbe essere l'anno di produzione, e se è così il foglio è del novantatré, non di un secolo fa.
-> 맞아요. 그리고 등불 밑을 보세요. 가장 낮은 물결 속에 작은 숫자 두 개가 숨어 있어요, 구와 삼. 제조 연도라면 이 종이는 93년 것이지 한 세기 전 것이 아니에요.
-LUCA: Il novantatré: un anno prima del primo anno dell'elenco. E questo foglio mi sembra invece vecchissimo, color tè, con quei bordi fragili. Se il foglio non è antico e sembra antico, qualcuno l'ha voluto così.
-> 93년이라. 명단의 첫해보다 한 해 앞이야. 그런데 이 종이는 차 색깔에 가장자리도 바스러져서 아주 오래돼 보여. 오래된 게 아닌데 오래돼 보인다면 누군가 그렇게 만든 거야.
-DARIO: Oppure un laboratorio ha fatto il lavoro per lui, e di questo parleremo con la dottoressa. Ti ricordo però che io sono un analista, non un restauratore: se tocco il foglio ancora una volta, mi trema la mano e Vittoria mi toglie il badge.
-> 아니면 어떤 공방이 대신 해 줬을 수도 있고, 그건 박사님과 이야기해야죠. 하지만 전 분석관이지 복원사가 아니에요. 한 번만 더 만지면 손이 떨리고 비토리아가 제 출입증을 뺏을 거예요.
-LUCA: Allora chiudiamo, e mettiamo ogni foglio nella sua busta con il verbale. Domani alle nove siamo da lei, e ricorda di portare la parmigiana: una restauratrice che guarda la carta con il microscopio merita almeno una teglia di buon umore.
-> 그럼 덮고 각 종이를 조서와 함께 봉투에 넣자. 내일 아홉 시에 그분 앞에 서는 거고, 파르미자나 가져가는 걸 잊지 마. 현미경으로 종이를 보는 복원사에게는 최소한 기분 좋은 한 판이 마땅하니까.
-
+DARIO: Prima di andare dalla dottoressa, ti mostro la magia del povero: il tavolo luminoso.
+> 박사님께 가기 전에 가난한 사람의 마법을 보여 줄게요, 라이트 테이블이에요.
+LUCA: Cioè? Che cos'è?
+> 그게 뭔데?
+DARIO: Metti un foglio sulla luce: se è fatto bene, si accende come un vetro di chiesa.
+> 종이를 불빛 위에 놓으면, 잘 만든 종이는 교회 유리창처럼 환해져요.
+LUCA: E mostra il suo segreto: la filigrana.
+> 그리고 비밀을 보여 주지, 워터마크.
+DARIO: Sai come nasce una filigrana?
+> 워터마크가 어떻게 생기는지 알아요?
+LUCA: A grandi linee. Quando la carta è ancora pasta bagnata, lo stampo di rete preme e il punto diventa più sottile.
+> 대략은. 종이가 아직 젖은 반죽일 때 그물 틀이 눌러서 그 부분이 더 얇아져.
+DARIO: E dove è più sottile?
+> 그럼 더 얇은 곳은요?
+LUCA: Quindi passa più luce.
+> 그러면 빛이 더 통과하지.
+DARIO: Bravo, sei un sommelier della luce. È come la sfoglia fresca davanti al lume.
+> 잘했어요, 빛의 소믈리에네요. 불빛 앞의 갓 민 반죽 같아요.
+LUCA: Quindi una filigrana vera nasce con la carta.
+> 그러니까 진짜 워터마크는 종이와 함께 태어나는 거구나.
+DARIO: Per questo non si falsifica con un pennarello.
+> 그래서 사인펜으로는 흉내 낼 수 없어요.
+LUCA: Nella fotocopia della prima pagina io non vedevo niente.
+> 첫 페이지 복사본에서는 아무것도 안 보였는데.
+DARIO: Una fotocopia è il riassunto di un romanzo: la trama c'è, la profondità no. Metto il primo originale sul tavolo, con i guanti. Accendo?
+> 복사본은 소설 줄거리 요약이에요. 줄거리는 있지만 깊이는 없죠. 첫 번째 원본을 장갑 끼고 올릴게요. 켤까요?
+LUCA: Aspetta, prima il verbale: foglio uno, ore dieci e venti, presente il collega Fiore.
+> 잠깐, 먼저 조서부터. 첫 번째 종이, 열 시 이십 분, 동료 피오레 입회.
+DARIO: Hai il cuore in gola?
+> 가슴이 뛰어요?
+LUCA: Come quando aprivo i bauli nelle chiese. L'ho già visto una volta e non ricordo nulla di strano.
+> 성당 궤짝을 열던 때처럼. 한 번 봤는데 이상한 건 기억나지 않거든.
+DARIO: Ecco. In basso a sinistra, vicino alla piega: vedi un contorno chiaro, sottile come un filo di zucchero?
+> 이제 보세요. 왼쪽 아래 접힌 자국 옆, 설탕 실처럼 가는 밝은 윤곽 보이죠?
+LUCA: Lo vedo. Cosa ci vedi tu?
+> 보여. 너는 뭐가 보여?
+DARIO: Una fiamma con la base ondulata. Il foglio è tagliato, non si legge bene.
+> 물결치는 밑받침이 있는 불꽃이요. 종이가 잘려서 잘 읽히진 않지만요.
+LUCA: Non è una fiamma. È un vetro con una maniglia in alto.
+> 불꽃이 아니야. 위에 손잡이가 달린 유리야.
+DARIO: E la parte sotto?
+> 아래는요?
+LUCA: Tre onde che si ripetono. È una lanterna sul mare. Sul secondo foglio dovrei vederla intera, se non l'hanno rifilata.
+> 물결 세 줄이 되풀이돼. 바다 위의 등불이야. 두 번째 종이에서는 안 잘렸다면 전체가 보일 거야.
+DARIO: Eccola intera, con il suo manico e le sue tre onde.
+> 여기 전체가 있어요, 손잡이와 물결 세 줄까지.
+LUCA: Allora è davvero una lanterna.
+> 그러니까 정말 등불이군.
+DARIO: Una lanterna e il mare. Lo dico senza fare il misterioso: per una confraternita «della Lanterna», brividi nel fegato.
+> 등불과 바다예요. 신비로운 척하지 않고 말하는데, «등불» 형제회에게는 간이 서늘한 우연이에요.
+LUCA: Una coincidenza è la prima cosa che un perito toglie dal tavolo. Potrebbe essere il marchio di una cartiera, di una cartoleria o di un ufficio.
+> 우연은 감정인이 식탁에서 제일 먼저 치우는 거야. 제지 업체나 문구점, 어느 사무실의 상표일 수도 있어.
+DARIO: Tre padri per lo stesso disegno. Ma guarda sotto la lanterna.
+> 같은 무늬에 아버지가 셋이네요. 그런데 등불 밑을 보세요.
+LUCA: Due cifre piccole, nell'onda più bassa.
+> 가장 낮은 물결 속에 작은 숫자 두 개가 있네.
+DARIO: Nove e tre. Se è l'anno di produzione, il foglio è del novantatré.
+> 구와 삼이에요. 제조 연도라면 이 종이는 93년 거예요.
+LUCA: Un anno prima del primo anno dell'elenco. Eppure il foglio sembra vecchissimo.
+> 명단의 첫해보다 한 해 앞이네. 그런데 이 종이는 아주 오래돼 보여.
+DARIO: Color tè, con i bordi fragili.
+> 차 색깔에 가장자리도 바스러졌죠.
+LUCA: Se non è antico e sembra antico, qualcuno l'ha voluto così.
+> 오래된 게 아닌데 오래돼 보인다면 누군가 그렇게 만든 거야.
+DARIO: O un laboratorio l'ha fatto per lui. Ne parliamo con la dottoressa.
+> 아니면 어느 공방이 대신 해 줬겠죠. 박사님과 얘기해요.
+LUCA: Giusto. Non toccarlo più.
+> 맞아. 더는 만지지 마.
+DARIO: Io sono un analista, non un restauratore. Se tocco ancora il foglio, Vittoria mi toglie il badge.
+> 전 분석관이지 복원사가 아니에요. 한 번 더 만지면 비토리아가 출입증을 뺏을 거예요.
+LUCA: Allora chiudiamo ogni foglio nella sua busta, con il verbale. Domani alle nove siamo da lei. Non dimenticare la parmigiana.
+> 그럼 각 종이를 조서와 함께 봉투에 넣자. 내일 아홉 시에 그분께 가는 거야. 파르미자나 잊지 마.
+DARIO: Una restauratrice col microscopio merita almeno una teglia di buon umore.
+> 현미경을 보는 복원사에게는 최소한 기분 좋은 한 판이 마땅하죠.
 # SCENE 4 — LA DOTTORESSA GRECO E LA CARTA
-GRECO: Buongiorno, signori, fermatevi sulla soglia e lasciate le giacche sull'attaccapanni. In questa stanza la carta si spaventa per un niente, e io non voglio profumi, colletti ruvidi o mani che toccano ciò che non devono toccare.
-> 안녕하세요, 두 분. 문턱에서 멈추고 재킷은 옷걸이에 걸어 주세요. 이 방에서 종이는 아무것도 아닌 일에도 놀라고, 저는 향수나 거친 옷깃이나 만지면 안 되는 걸 만지는 손을 원하지 않아요.
-DARIO: Dottoressa Greco, buongiorno, e le porto, come promesso, una teglia di parmigiana con la mozzarella asciutta. Non la apro qui dentro, ovviamente, la lascio in corridoio, che non tocchi nemmeno un grammo di vapore.
-> 그레코 박사님, 안녕하세요. 약속드린 대로 물기 없는 모차렐라를 넣은 파르미자나 한 판 가져왔어요. 여기서는 안 열고 복도에 둘게요, 수증기가 조금도 닿지 않게요.
-GRECO: Lei mi educa, dottor Fiore, e io le sono grata. E lei è il collega che mi ha portato la pratica di Malta: dottor Benedetti, giusto? Mi consegni i fogli in due fasi e mi dica che cosa sa della loro storia, escluso quello che non può dire.
-> 저를 가르치시네요, 피오레 박사님, 감사합니다. 그리고 몰타 건을 가져오신 동료분, 베네데티 박사님 맞으시죠? 종이를 두 번에 나누어 건네주시고, 말할 수 없는 부분만 빼고 그 이력을 알려 주세요.
-LUCA: Piacere, dottoressa. Dunque, i due fogli provengono da una cassetta di sicurezza non bancaria e sono rimasti, per quanto ne so, sotto una pietra per almeno una settimana. Prima di allora, non ho garanzie.
-> 반갑습니다, 박사님. 두 장은 은행이 아닌 보관처에서 나왔고, 제가 아는 한 최소 일주일 동안 돌 아래에 있었습니다. 그 이전에 대해서는 보증할 수 없습니다.
-GRECO: Una pietra è un buon custode: asciutta, scura, senza luce. Mi dia la busta e la ricevuta, controllo il numero, rompo il sigillo davanti a lei e al collega, e verbalizzo l'ora. Se qualcuno vuole obiettare, è il momento.
-> 돌은 좋은 지킴이죠. 건조하고 어둡고 빛이 없으니까요. 봉투와 영수증을 주세요, 번호를 확인하고 두 분 앞에서 봉인을 떼고 시각을 기록하겠습니다. 이의가 있으면 지금이 때입니다.
-DARIO: Nessuna obiezione, dottoressa, ma ammetto che mi viene da applaudire, perché ho visto un perito aprire una busta come si apre una bomboniera, e lei invece la apre come un chirurgo apre una porta.
-> 이의 없습니다, 박사님. 박수를 치고 싶을 정도예요, 어떤 감정인이 봉투를 답례품 상자처럼 여는 걸 본 적 있는데 박사님은 외과의사가 문을 열듯 여시네요.
-GRECO: Lasci stare i complimenti, mi servono le mani ferme. Allora, primo foglio: superficie crema, bordo irregolare, filigrana visibile in controluce, qualche foxing, cioè quelle macchioline rosse, e un piccolo strappo vecchio sul margine sinistro.
-> 칭찬은 접어 두세요, 저는 손이 안정돼야 하니까요. 자, 첫 번째 종이입니다. 표면은 크림색, 가장자리는 고르지 않고, 투과광에서 워터마크가 보이고, 폭스잉 즉 작고 붉은 반점이 조금 있고, 왼쪽 가장자리에 오래된 작은 찢김이 있습니다.
-LUCA: Dottoressa, una domanda da profano: come si capisce da quanto tempo un foglio è stato fabbricato? Perché a occhio questo sembra di un altro secolo, mentre la filigrana segna novantatré.
-> 박사님, 비전문가의 질문입니다. 종이가 만들어진 지 얼마나 되었는지 어떻게 아나요? 눈으로는 다른 세기의 것 같은데 워터마크는 93이라고 하거든요.
-GRECO: Lei ha toccato il punto con l'istinto, e se me lo permette, le insegno la prima regola: la carta ha un'età di fabbricazione e un'età di uso, e non sono la stessa cosa. Posso fabbricare oggi una carta che sembra del Settecento, e posso usare una carta antica per scrivere un messaggio di ieri.
-> 본능으로 핵심을 짚으셨네요. 허락하신다면 첫 규칙을 가르쳐 드리죠. 종이에는 제조 나이와 사용 나이가 있고 둘은 같지 않습니다. 오늘 만든 종이를 18세기 것처럼 보이게 할 수도 있고, 옛 종이로 어제의 글을 쓸 수도 있어요.
-DARIO: Quindi un foglio può essere un finto vecchio, come i mobili anticati che si vendono alle fiere di campagna. Dottoressa, mi dica se questo è uno di quelli.
-> 그러니까 종이도 시골 장터에서 파는 골동품 흉내 가구 같은 가짜 오래됨일 수 있다는 거군요. 박사님, 이게 그런 종이인지 말씀해 주세요.
-GRECO: Guardi lei stesso al microscopio, cinquanta ingrandimenti. Vede queste fibre lunghe e regolari? È cotone, con un po' di lino. Una carta di lusso, a mano o quasi, con i bordi barbati, cioè quelli sfrangiati che imitano i fogli fatti a stampo.
-> 직접 현미경으로 보세요, 50배입니다. 이 길고 고른 섬유 보이시죠? 면이고 아마가 조금 섞였어요. 손으로, 혹은 거의 손으로 만든 고급 종이이고, 틀로 뜬 종이를 흉내 낸 술 모양 가장자리, 즉 바르바테 가장자리입니다.
-LUCA: E i bordi sfrangiati, se ho capito bene, non sono un segno di vecchiaia ma un effetto voluto. Questo significa che chi ha fabbricato questa carta voleva che sembrasse un documento antico, e magari ha anche trattato il colore.
-> 그리고 술 모양 가장자리는 나이가 아니라 의도된 효과라는 거군요. 이 종이를 만든 사람은 오래된 문서처럼 보이길 원했고, 색도 따로 처리했을 수 있다는 뜻이고요.
-GRECO: Esattamente: le carte «anticate» si vendevano ai notai, agli avvocati e ai teatri, per dare un tono solenne agli atti e ai copioni. L'ho misurata con la luce ultravioletta: il foglio non brilla, quindi niente sbiancanti ottici moderni. Strano, per un'epoca in cui quasi tutta la carta ne conteneva.
-> 맞습니다. «오래 보이게 만든» 종이는 공증인, 변호사, 극장에 팔렸어요, 서류와 대본에 엄숙한 분위기를 주려고요. 자외선으로 재 봤더니 종이가 빛나지 않았고, 즉 현대식 형광 표백제가 없어요. 거의 모든 종이에 그게 들어가던 시대로서는 이상하죠.
-DARIO: Quindi chi ha scelto questa carta ha scelto una carta speciale, di nicchia, non una risma di cancelleria. Per i nostri scopi è come trovare un'impronta rara: restringe molto la lista dei sospetti.
-> 그러니까 이 종이를 고른 사람은 문구류 한 묶음이 아니라 특별하고 틈새 시장 용품을 고른 거네요. 우리 목적에는 희귀한 지문을 찾은 것과 같아요. 용의자 명단이 크게 줄어드니까요.
-GRECO: Sì, ma per ora ho trovato una cosa e ne cerco un'altra: la filigrana. Una lanterna tra le onde con le cifre «93». Non è marchio di una grande cartiera, e questo le dico con certezza. Credo sia di una piccola ditta, una cartotecnica familiare, di quelle che lavoravano con i notai e i teatri.
-> 네, 하지만 지금은 하나를 찾았고 또 하나를 찾는 중입니다. 워터마크 말이에요. 물결 사이의 등불과 «93». 큰 제지소의 상표가 아니라는 건 확실히 말씀드립니다. 공증인과 극장을 상대하던 작은 가족 업체, 문구 공방 같아요.
-LUCA: Dottoressa, ci fa una cortesia? Ci può stendere una nota che descriva filigrana, fibre e anni di fabbricazione, con le sue riserve? Preferisco un «probabilmente» onesto a un «certamente» che poi crolla davanti a un avvocato.
-> 박사님, 부탁 하나 드려도 될까요? 워터마크, 섬유, 제조 연도를 유보 조건과 함께 설명한 메모를 써 주실 수 있나요? 변호사 앞에서 무너지는 «확실히»보다 정직한 «아마도»가 낫습니다.
-GRECO: Una nota senza riserve non è una nota, è una condanna: gliela scrivo, con le riserve. Ma ricordi che la carta mi dice quando è stata fabbricata, non quando è stata scritta. Per quello devo chiedere all'inchiostro, che di solito è meno discreto.
-> 유보 조건 없는 메모는 메모가 아니라 판결문이죠. 유보 조건과 함께 써 드리겠습니다. 하지만 기억하세요, 종이는 언제 만들어졌는지 말해 주지 언제 쓰였는지는 말해 주지 않습니다. 그건 잉크에게 물어야 하고, 잉크는 대개 덜 신중하죠.
-
+GRECO: Buongiorno, signori. Fermatevi sulla soglia e lasciate le giacche all'attaccapanni.
+> 안녕하세요, 두 분. 문턱에서 멈추고 재킷은 옷걸이에 걸어 주세요.
+DARIO: Buongiorno, dottoressa Greco. La parmigiana la lascio in corridoio, così non porta vapore.
+> 안녕하세요, 그레코 박사님. 파르미자나는 복도에 둘게요, 수증기가 들어오지 않게요.
+GRECO: Lei mi educa, dottor Fiore, e gliene sono grata. In questa stanza la carta si spaventa per niente: niente profumi, niente mani che toccano ciò che non devono.
+> 저를 가르치시네요, 피오레 박사님, 감사합니다. 이 방에서 종이는 아무것도 아닌 일에도 놀랍니다. 향수도, 만지면 안 되는 걸 만지는 손도 안 됩니다.
+LUCA: Sono il dottor Benedetti, piacere. Prendo i guanti?
+> 베네데티입니다, 반갑습니다. 장갑을 낄까요?
+GRECO: Sì, e mi consegni i fogli in due fasi. Prima uno, poi l'altro.
+> 네, 그리고 종이를 두 번에 나누어 건네주세요. 먼저 한 장, 그다음 다른 한 장.
+LUCA: Ecco la busta e la ricevuta. Sono sigillate dall'alba di domenica.
+> 봉투와 영수증입니다. 일요일 새벽부터 봉인되어 있었어요.
+GRECO: Mi dica che cosa sa della loro storia, escluso quello che non può dire.
+> 말할 수 없는 부분만 빼고, 이 종이들의 이력을 알려 주세요.
+LUCA: Vengono da una cassetta di sicurezza non bancaria. Sono rimasti sotto una pietra per almeno una settimana.
+> 은행이 아닌 보관처에서 나왔고, 최소 일주일 동안 돌 아래에 있었습니다.
+GRECO: Una pietra è un buon custode: asciutta, scura, senza luce.
+> 돌은 좋은 지킴이죠. 건조하고 어둡고 빛이 없으니까요.
+LUCA: Prima di quella settimana non ho garanzie.
+> 그 이전에 대해서는 보증할 수 없습니다.
+GRECO: Controllo il numero, rompo il sigillo davanti a voi e verbalizzo l'ora. Obiezioni?
+> 번호를 확인하고 두 분 앞에서 봉인을 떼고 시각을 기록하겠습니다. 이의 있으세요?
+DARIO: Nessuna. Altri periti aprono una busta come una bomboniera, lei come un chirurgo apre una porta.
+> 없어요. 다른 감정인들은 답례품 상자처럼 여는데, 박사님은 외과의사가 문을 열듯 여시네요.
+GRECO: Lasci stare i complimenti, mi servono le mani ferme. Primo foglio: superficie crema, bordo irregolare, filigrana visibile in controluce.
+> 칭찬은 접어 두세요, 손이 안정돼야 하니까요. 첫 번째 종이입니다. 표면은 크림색, 가장자리는 고르지 않고, 투과광에서 워터마크가 보입니다.
+DARIO: E poi? Cos'altro vede?
+> 그다음은요? 또 뭐가 보여요?
+GRECO: Qualche foxing, cioè macchioline rosse, e un piccolo strappo vecchio a sinistra.
+> 폭스잉, 즉 작은 붉은 반점이 조금 있고, 왼쪽에 오래된 작은 찢김이 있어요.
+LUCA: Una domanda da profano, dottoressa: come si capisce quando è stato fabbricato un foglio? A occhio sembra di un altro secolo, ma la filigrana segna novantatré.
+> 비전문가의 질문입니다, 박사님. 종이가 언제 만들어졌는지 어떻게 아나요? 눈으로는 다른 세기 것 같은데 워터마크는 93이라고 하거든요.
+GRECO: Ha toccato il punto. Prima regola: la carta ha un'età di fabbricazione e un'età di uso.
+> 핵심을 짚으셨네요. 첫 규칙입니다. 종이에는 제조 나이와 사용 나이가 있습니다.
+DARIO: E non sono la stessa cosa?
+> 그 둘은 같지 않은 거예요?
+GRECO: No. Oggi posso fabbricare una carta che sembra del Settecento.
+> 아니에요. 오늘 18세기 것처럼 보이는 종이를 만들 수 있죠.
+LUCA: E con una carta antica si può scrivere un messaggio di ieri.
+> 그리고 옛 종이로 어제의 글을 쓸 수도 있고요.
+DARIO: Quindi un finto vecchio, come i mobili anticati delle fiere di campagna? Dottoressa, questo foglio è uno di quelli?
+> 그러니까 시골 장터의 골동품 흉내 가구 같은 가짜 오래됨이군요? 박사님, 이 종이가 그런 건가요?
+GRECO: Guardi al microscopio, cinquanta ingrandimenti. Vede le fibre lunghe e regolari?
+> 현미경으로 보세요, 50배입니다. 길고 고른 섬유 보이시죠?
+DARIO: Sì. Che cosa sono?
+> 네. 뭔가요?
+GRECO: Cotone, con un po' di lino. Una carta di lusso, quasi a mano. I bordi barbati, sfrangiati, imitano i fogli fatti a stampo.
+> 면이고 아마가 조금 섞였어요. 거의 손으로 만든 고급 종이입니다. 술 모양의 바르바테 가장자리는 틀로 뜬 종이를 흉내 낸 거예요.
+LUCA: Quindi i bordi sfrangiati non sono un segno di età, ma un effetto voluto. Chi l'ha fabbricata voleva un documento che sembrasse antico.
+> 그러니까 술 모양 가장자리는 나이의 표시가 아니라 의도된 효과군요. 만든 사람은 오래된 문서처럼 보이길 원했던 거고요.
+GRECO: Esatto. Era carta anticata: la vendevano a notai, avvocati e teatri.
+> 맞습니다. «오래 보이게 만든» 종이였고 공증인, 변호사, 극장에 팔렸어요.
+DARIO: Per dare un tono solenne?
+> 엄숙한 분위기를 주려고요?
+GRECO: Sì, agli atti e ai copioni. Ho fatto anche la prova ultravioletta.
+> 네, 서류와 대본에요. 자외선 검사도 했습니다.
+DARIO: E qual è il risultato?
+> 결과가 어때요?
+GRECO: Il foglio non brilla: niente sbiancanti ottici moderni. Strano, per quell'epoca.
+> 종이가 빛나지 않아요. 현대식 형광 표백제가 없다는 뜻이고, 그 시대로는 이상하죠.
+DARIO: Chi l'ha scelta ha scelto una carta di nicchia, non una risma di cancelleria. È come trovare un'impronta rara: restringe la lista dei sospetti.
+> 고른 사람은 문구류 한 묶음이 아니라 틈새 시장 종이를 골랐네요. 희귀한 지문을 찾은 것과 같아요. 용의자 명단이 줄어들죠.
+GRECO: Ora la filigrana: una lanterna tra le onde, con le cifre «93».
+> 이제 워터마크입니다. 물결 사이의 등불과 «93».
+LUCA: Di quale cartiera è, allora?
+> 그럼 어느 제지소 건가요?
+GRECO: Non è il marchio di una grande cartiera. Credo sia una piccola ditta familiare, che lavorava con notai e teatri.
+> 큰 제지소의 상표가 아닙니다. 공증인과 극장을 상대하던 작은 가족 업체 같아요.
+LUCA: Dottoressa, ci fa una cortesia?
+> 박사님, 부탁 하나 들어 주시겠어요?
+GRECO: Dica pure, dottor Benedetti.
+> 말씀하세요, 베네데티 박사님.
+LUCA: Una nota su filigrana, fibre e anni di fabbricazione, con le sue riserve. Preferisco un «probabilmente» onesto a un «certamente» che crolla.
+> 워터마크, 섬유, 제조 연도에 대한 메모를 유보 조건과 함께 부탁합니다. 무너지는 «확실히»보다 정직한 «아마도»가 낫습니다.
+GRECO: Una nota senza riserve non è una nota, è una condanna. Gliela scrivo.
+> 유보 조건 없는 메모는 메모가 아니라 판결문이죠. 써 드리겠습니다.
+LUCA: La ringrazio. E poi?
+> 감사합니다. 그다음은요?
+GRECO: Ma la carta dice quando è stata fabbricata, non quando è stata scritta. Per quello devo chiedere all'inchiostro.
+> 하지만 종이는 언제 만들어졌는지 말해 주지 언제 쓰였는지는 말해 주지 않습니다. 그건 잉크에게 물어야 해요.
 # SCENE 5 — L'INCHIOSTRO NON SA MENTIRE
-GRECO: Passiamo all'inchiostro. Metto il foglio sotto la lampada a luce radente, cioè una luce che arriva di lato quasi parallela alla carta. Guardi, dottor Benedetti: non vede una parola, vede una pista da sci.
-> 이제 잉크로 가죠. 종이를 사광 램프 아래에 놓겠습니다, 종이와 거의 평행하게 옆에서 들어오는 빛이에요. 보세요, 베네데티 박사님. 글자가 아니라 스키 활강장이 보이실 겁니다.
-LUCA: Vedo i solchi lasciati dalla penna: la punta ha premuto sulla carta e ha lasciato una scanalatura, come l'orma di uno sci nella neve fresca. In certi punti il solco è profondo, in altri appena accennato.
-> 펜이 남긴 홈이 보입니다. 펜촉이 종이를 눌러 신선한 눈 위 스키 자국 같은 홈을 남겼어요. 어떤 곳은 깊고 어떤 곳은 겨우 흔적만 있고요.
-GRECO: Esatto. Una penna stilografica, con il pennino che si apre, lascia due righe parallele e una linea d'inchiostro in mezzo. Una biro, invece, ha la sua sfera che rotola e scava un solco liscio, regolare, e deposita una pasta oleosa sopra la carta, senza entrarci.
-> 맞습니다. 만년필은 펜촉이 벌어져서 평행한 두 줄과 가운데 잉크 선을 남깁니다. 반면 볼펜은 구슬이 굴러서 매끈하고 규칙적인 홈을 파고, 기름기 있는 잉크를 종이 속으로 들어가지 않고 그 위에 얹죠.
-DARIO: Quindi la biro è come un burro spalmato sul pane, e l'inchiostro stilografico è come l'olio che si assorbe nella mollica. Dottoressa, lo dica ai miei colleghi, che non riescono a distinguere la penna di un ministro da quella di un benzinaio.
-> 그러니까 볼펜은 빵에 바른 버터이고 만년필 잉크는 속살에 스며드는 기름이군요. 박사님, 제 동료들에게 말씀해 주세요, 장관의 펜과 주유소 직원의 펜을 구분 못 하거든요.
-GRECO: Non esageri con le metafore, dottor Fiore, ma questa è abbastanza giusta. Ora il punto importante: l'inchiostro ferro-gallico, quello classico, si fa con tannino e solfato di ferro. Quando è fresco è quasi trasparente, poi nel tempo si ossida, scurisce, e attorno alla riga si forma un alone color tabacco.
-> 비유를 과하게 쓰지 마세요, 피오레 박사님. 하지만 이건 꽤 맞네요. 이제 중요한 부분입니다. 고전적인 철-탄닌 잉크, 즉 몰식자 잉크는 탄닌과 황산철로 만듭니다. 갓 쓴 때는 거의 투명하고, 시간이 지나면서 산화해 검어지고, 선 둘레에 담뱃잎 색 테두리가 생기죠.
-LUCA: Quindi un inchiostro vecchio ha un alone, perché con gli anni ha lasciato un po' del suo colore dentro le fibre. E un inchiostro nuovo, scritto da pochi giorni, dovrebbe avere un bordo netto, come una matita appena temperata.
-> 그러니까 오래된 잉크는 세월이 지나면서 섬유 속으로 색이 조금 번져 나가 테두리가 생긴다는 거군요. 그리고 쓴 지 며칠 안 된 새 잉크는 막 깎은 연필처럼 가장자리가 또렷해야 하고요.
-GRECO: Lei impara in fretta. Aggiungo una cautela: l'alone dipende anche dall'umidità, dalla carta e dalla penna, quindi non le dirò mai «scritto il 3 marzo 2004». Dirò che una riga è più antica di un'altra, perché datare non significa dare una data: significa mettere in fila.
-> 빨리 배우시네요. 한 가지 주의를 덧붙이죠. 테두리는 습도, 종이, 펜에도 좌우되니 «2004년 3월 3일에 쓰였다»고는 절대 말하지 않습니다. 한 줄이 다른 줄보다 오래되었다고 말합니다. 연대를 매긴다는 건 날짜를 주는 게 아니라 줄을 세우는 것이니까요.
-DARIO: Mettere in fila: quasi un'arte di maestra elementare. Allora, dottoressa, ci metta in fila le righe di questo foglio, dalla più vecchia alla più giovane, come i bambini all'ingresso della scuola.
-> 줄을 세운다니, 초등학교 선생님의 예술 같네요. 그럼 박사님, 이 종이의 줄들을 학교 입구의 아이들처럼 가장 오래된 것부터 어린 것까지 세워 주세요.
-GRECO: Le righe dalla uno alla nove, quelle del novantotto e dintorni, hanno inchiostro ferro-gallico con aloni larghi e bruni, di quelli che hanno almeno vent'anni. Dalla nove in poi l'inchiostro cambia: è ancora ferro-gallico, ma più azzurrato, con bordo più netto, cioè scritto più di recente.
-> 1번부터 9번 줄, 98년 전후 줄들은 철-탄닌 잉크이고 넓은 갈색 테두리가 있어서 적어도 이십 년은 된 겁니다. 9번 이후부터는 잉크가 달라져요. 여전히 철-탄닌이지만 더 푸르스름하고 테두리가 또렷합니다, 즉 더 최근에 쓰였다는 뜻이죠.
-LUCA: Quindi la lista non è stata scritta in una sera, ma lungo trent'anni, una riga alla volta, forse con la stessa penna cambiata più volte. E se la carta è sempre la stessa del novantatré, il foglio era un magazzino.
-> 그러니까 이 명단은 하룻밤에 쓰인 게 아니라 삼십 년에 걸쳐 한 줄씩, 어쩌면 같은 펜을 여러 번 바꿔 가며 쓰인 거군요. 그리고 종이가 늘 93년 것과 같다면, 그 종이는 창고였던 거고요.
-GRECO: Una scorta, sì: qualcuno ha comprato molte risme di carta anticata nel novantatré, e le ha usate un foglio alla volta per decenni. La carta «finta vecchia» ha un vantaggio: dopo trent'anni non si distingue dal vecchio vero, se non con il microscopio.
-> 비축분이죠. 누군가 93년에 오래 보이는 종이를 여러 묶음 사서 수십 년 동안 한 장씩 썼습니다. «가짜 오래됨» 종이의 장점은 삼십 년 뒤엔 현미경 없이는 진짜 오래된 것과 구분되지 않는다는 거예요.
-DARIO: Ho paura di fare una domanda cattiva: e le righe ritoccate? La terza riga della prima pagina, che nella fotocopia risulta più nera delle altre, e quella dell'undici, «Santa Rosalia numero sei», dell'anno duemilaundici.
-> 나쁜 질문을 하는 게 두렵지만요. 고친 줄은요? 복사본에서 다른 줄보다 더 검게 나온 첫 페이지 세 번째 줄과, 2011년 «산타 로살리아 6번» 줄 말이에요.
-GRECO: Cominciamo dalla riga che ho davanti: Santa Rosalia, duemilaundici. Vede la sigla? Sembra scritta con inchiostro scuro e freddo, quasi nero blu. Ma al microscopio c'è un doppio contorno: sotto, un inchiostro bruno antico; sopra, un inchiostro nuovo che lo ricopre senza coprirlo del tutto.
-> 눈앞의 줄부터 갑시다. 산타 로살리아, 2011. 약호 보이시나요? 차갑고 짙은, 거의 청흑색 잉크로 쓴 것 같죠. 하지만 현미경으로 보면 윤곽이 이중이에요. 아래에는 오래된 갈색 잉크, 위에는 그것을 완전히 덮진 못한 새 잉크가 있습니다.
-LUCA: Quindi qualcuno ha ripassato la sigla, trasformando una lettera in un'altra. E adesso la domanda che fa venire i sudori freddi: si può leggere ciò che c'era sotto?
-> 그러니까 누군가 약호를 덧써서 한 글자를 다른 글자로 바꿨다는 거군요. 이제 식은땀 나게 하는 질문입니다. 그 아래에 있던 걸 읽을 수 있나요?
-GRECO: Con la riflettografia a infrarossi, forse. L'inchiostro ferro-gallico antico diventa quasi trasparente all'infrarosso, mentre alcuni inchiostri moderni restano scuri: così vediamo solo lo strato recente. Ma uso anche la luce ultravioletta, che fa risaltare le differenze di composizione. Un attimo, accendo e fotografo, con il permesso del dottor Benedetti.
-> 적외선 반사 촬영으로 아마 가능합니다. 오래된 철-탄닌 잉크는 적외선에서 거의 투명해지고 일부 현대 잉크는 어둡게 남아서 최근 층만 보이게 되죠. 자외선도 써서 성분의 차이를 두드러지게 하고요. 잠깐, 켜고 촬영하겠습니다, 베네데티 박사님의 허락하에요.
-LUCA: Il permesso c'è, a patto che l'immagine rimanga in questo laboratorio e nel suo verbale. Dottoressa, mi dica soltanto che cosa vede sotto, senza esagerare con la cautela.
-> 허락합니다, 이미지가 이 실험실과 박사님의 조서 안에만 남는다는 조건으로요. 박사님, 아래에 무엇이 보이는지만 말씀해 주세요, 조심성은 너무 과하지 않게요.
-GRECO: Sotto, a malapena, si vede un tratto verticale e due tratti orizzontali che partono da quello: potrebbe essere una E, oppure una F. La seconda lettera è troppo cancellata dal ripasso per dirle altro. Non è un nome, è l'ombra di un nome.
-> 아래에는 겨우 세로 획 하나와 거기서 뻗는 가로 획 둘이 보입니다. E일 수도 있고 F일 수도 있어요. 두 번째 글자는 덧쓰기 때문에 다른 말을 할 수 없을 만큼 지워졌습니다. 이름이 아니라 이름의 그림자입니다.
-DARIO: Un'ombra di nome: potrei metterla sulla mia lapide. Dottoressa, e la terza riga della prima pagina? Posso mandarle il file della scansione che ho, anche se è una fotocopia della fotocopia.
-> 이름의 그림자라니, 제 묘비에 새기고 싶네요. 박사님, 첫 페이지 세 번째 줄은요? 복사본의 복사본이지만 제가 가진 스캔 파일을 보내 드릴까요?
-GRECO: Me la mandi, ma non prometto miracoli: da una fotocopia posso solo vedere che la sigla è più densa e più nitida delle altre, cioè scritta dopo. Per dire di più dovrei vedere l'originale con il microscopio, e mi dice il dottor Benedetti che è altrove.
-> 보내 주세요, 하지만 기적은 약속 못 합니다. 복사본으로는 약호가 다른 것보다 더 짙고 선명하다는 것, 즉 나중에 쓰였다는 것만 볼 수 있어요. 더 말하려면 원본을 현미경으로 봐야 하는데, 베네데티 박사님 말씀으로는 다른 곳에 있다고 하셨죠.
-LUCA: L'originale è in un posto sicuro, dottoressa, e farò in modo di portarglielo con la stessa catena di custodia. Grazie, adesso mi è chiaro che ci sono almeno due righe riscritte: qualcuno non si è limitato a scrivere l'elenco, lo ha corretto.
-> 원본은 안전한 곳에 있습니다, 박사님. 같은 보관 연쇄를 지켜서 가져오도록 하겠습니다. 고맙습니다, 이제 최소 두 줄이 다시 쓰였다는 게 분명해졌어요. 누군가 명단을 그저 쓴 게 아니라 고친 겁니다.
-
+GRECO: Passiamo all'inchiostro. Metto il foglio sotto la lampada a luce radente.
+> 이제 잉크로 가죠. 종이를 사광 램프 아래에 놓겠습니다.
+LUCA: Che cos'è la luce radente?
+> 사광이 뭔가요?
+GRECO: Una luce che arriva di lato, quasi parallela alla carta. Non vedrà una parola, vedrà una pista da sci.
+> 옆에서 종이와 거의 평행하게 들어오는 빛이에요. 글자가 아니라 스키 활강장이 보일 겁니다.
+LUCA: Vedo i solchi della penna, come l'orma di uno sci nella neve fresca.
+> 펜의 홈이 보입니다, 신선한 눈 위 스키 자국 같아요.
+GRECO: Esatto. Una stilografica lascia due righe parallele e una linea d'inchiostro in mezzo.
+> 맞습니다. 만년필은 평행한 두 줄과 가운데 잉크 선을 남깁니다.
+LUCA: E una penna biro, invece?
+> 그럼 볼펜은요?
+GRECO: Ha una sfera che rotola: solco liscio, pasta oleosa sopra la carta, senza entrarci.
+> 구슬이 굴러서 매끈한 홈을 파고, 기름진 잉크가 종이 속으로 들어가지 않고 위에 얹힙니다.
+DARIO: Quindi la biro è burro spalmato sul pane, e la stilografica è olio nella mollica.
+> 그러니까 볼펜은 빵에 바른 버터이고 만년필은 속살에 스며든 기름이군요.
+LUCA: I tuoi colleghi? Che c'entrano?
+> 네 동료들이? 걔들이 왜?
+DARIO: Lo dica ai miei colleghi: non distinguono la penna di un ministro da quella di un benzinaio.
+> 제 동료들에게 말씀해 주세요. 장관의 펜과 주유소 직원의 펜을 구분 못 하거든요.
+GRECO: Non esageri con le metafore, dottor Fiore. Ma questa è abbastanza giusta.
+> 비유를 과하게 쓰지 마세요, 피오레 박사님. 하지만 이건 꽤 맞네요.
+DARIO: Mi scuso. Qual è il punto importante?
+> 죄송해요. 중요한 부분이 뭔가요?
+GRECO: Ora il punto importante: l'inchiostro ferro-gallico, quello classico, si fa con tannino e solfato di ferro.
+> 이제 중요한 부분입니다. 고전적인 철-탄닌 잉크는 탄닌과 황산철로 만듭니다.
+LUCA: E quando è fresco?
+> 갓 쓴 때는요?
+GRECO: Quasi trasparente. Poi si ossida e scurisce. E attorno alla riga si forma un alone color tabacco.
+> 거의 투명합니다. 그러다 산화해서 검어지죠. 그리고 선 둘레에 담뱃잎 색 테두리가 생깁니다.
+LUCA: Quindi un inchiostro vecchio ha un alone: con gli anni il colore è entrato nelle fibre. E uno nuovo ha un bordo netto, come una matita appena temperata.
+> 그러니까 오래된 잉크는 세월이 지나 색이 섬유 속으로 번져서 테두리가 있군요. 그리고 새 잉크는 막 깎은 연필처럼 가장자리가 또렷하고요.
+GRECO: Lei impara in fretta. Ma una cautela: l'alone dipende anche da umidità, carta e penna.
+> 빨리 배우시네요. 다만 주의할 점이 있어요. 테두리는 습도, 종이, 펜에도 좌우됩니다.
+LUCA: Quindi non potete dare una data?
+> 그럼 날짜는 줄 수 없나요?
+GRECO: Non le dirò mai «scritto il 3 marzo 2004». Datare non significa dare una data.
+> «2004년 3월 3일에 쓰였다»고는 절대 말하지 않습니다. 연대를 매긴다는 건 날짜를 주는 게 아니에요.
+LUCA: Che cosa significa, allora?
+> 그럼 무슨 뜻인가요?
+GRECO: Mettere in fila: dire che una riga è più antica di un'altra.
+> 줄을 세우는 겁니다. 한 줄이 다른 줄보다 오래되었다고 말하는 것이죠.
+DARIO: Come una maestra elementare. Ci metta in fila le righe, dalla più vecchia alla più giovane.
+> 초등학교 선생님 같네요. 줄들을 가장 오래된 것부터 어린 것까지 세워 주세요.
+GRECO: Le righe dalla uno alla nove, quelle del novantotto e dintorni, hanno aloni larghi e bruni.
+> 1번부터 9번 줄, 98년 전후 줄들은 넓은 갈색 테두리가 있어요.
+LUCA: Quindi hanno almeno vent'anni.
+> 그러니까 적어도 이십 년은 됐다는 거네요.
+GRECO: Sì. Dalla nove in poi l'inchiostro è ancora ferro-gallico, ma più azzurrato, con il bordo più netto.
+> 네. 9번 이후는 여전히 철-탄닌이지만 더 푸르스름하고 테두리가 또렷해요.
+LUCA: Scritto più di recente. Quindi la lista non è nata in una sera. È stata scritta in trent'anni, una riga alla volta.
+> 더 최근에 쓰인 거군요. 그러니까 명단은 하룻밤에 쓰인 게 아니고요. 삼십 년에 걸쳐 한 줄씩 쓰였네요.
+GRECO: E sempre su carta del novantatré. Una scorta.
+> 그것도 늘 93년 종이로요. 비축분이에요.
+LUCA: Il foglio era un magazzino.
+> 종이가 창고였던 거군요.
+GRECO: Qualcuno ha comprato molte risme di carta anticata e le ha usate un foglio alla volta. Dopo trent'anni non si distingue dal vecchio vero, se non al microscopio.
+> 누군가 오래 보이게 만든 종이를 여러 묶음 사서 한 장씩 썼습니다. 삼십 년 뒤엔 현미경 없이는 진짜 오래된 것과 구분이 안 되죠.
+DARIO: Ho paura di fare una domanda cattiva: e le righe ritoccate? Penso alla terza riga della prima pagina e a «Santa Rosalia numero sei», duemilaundici.
+> 나쁜 질문을 하는 게 두렵지만, 고친 줄은요? 첫 페이지 세 번째 줄과 2011년 «산타 로살리아 6번» 줄이요.
+GRECO: Cominciamo da Santa Rosalia. Vede la sigla? Sembra scritta con inchiostro scuro e freddo.
+> 산타 로살리아부터 보죠. 약호 보이시나요? 차갑고 짙은 잉크로 쓴 것 같죠.
+LUCA: La vedo: nera e fredda.
+> 보입니다. 검고 차가워 보여요.
+GRECO: Ma al microscopio il contorno è doppio: sotto un inchiostro bruno antico, sopra uno nuovo.
+> 하지만 현미경으로 보면 윤곽이 이중입니다. 아래는 오래된 갈색 잉크, 위는 새 잉크예요.
+LUCA: Qualcuno ha ripassato la sigla. Si può leggere ciò che c'era sotto?
+> 누군가 약호를 덧썼군요. 그 아래에 있던 걸 읽을 수 있나요?
+GRECO: Forse, con la riflettografia a infrarossi. L'inchiostro antico diventa quasi trasparente. Fotografo con il suo permesso, dottor Benedetti?
+> 적외선 반사 촬영으로 아마 가능합니다. 오래된 잉크는 거의 투명해지거든요. 베네데티 박사님의 허락하에 촬영해도 될까요?
+LUCA: Sì, purché l'immagine resti in questo laboratorio. Che cosa vede sotto?
+> 네, 이미지가 이 실험실에만 남는다면요. 아래에 뭐가 보입니까?
+GRECO: Un tratto verticale e due orizzontali che partono da quello: una E, oppure una F.
+> 세로 획 하나와 거기서 뻗는 가로 획 둘이 보입니다. E일 수도 F일 수도 있어요.
+LUCA: E la seconda lettera?
+> 두 번째 글자는요?
+GRECO: La seconda lettera è troppo cancellata. Non è un nome, è l'ombra di un nome.
+> 두 번째 글자는 너무 지워졌어요. 이름이 아니라 이름의 그림자입니다.
+DARIO: Un'ombra di nome: la metto sulla mia lapide. E la terza riga della prima pagina?
+> 이름의 그림자라니, 제 묘비에 새기고 싶네요. 첫 페이지 세 번째 줄은요?
+GRECO: Da una fotocopia posso vedere solo che la sigla è più densa, cioè scritta dopo. Per dire di più, devo vedere l'originale al microscopio.
+> 복사본으로는 약호가 더 짙다는 것, 즉 나중에 쓰였다는 것만 보입니다. 더 말하려면 원본을 현미경으로 봐야 해요.
+LUCA: L'originale è in un posto sicuro. Lo porto con la stessa catena di custodia.
+> 원본은 안전한 곳에 있습니다. 같은 보관 연쇄를 지켜서 가져오겠습니다.
+GRECO: Bene. Mi avvisi prima di portarlo.
+> 좋습니다. 가져오시기 전에 알려 주세요.
+LUCA: Ora è chiaro: almeno due righe sono state riscritte. Qualcuno non ha solo scritto l'elenco, l'ha corretto.
+> 이제 분명하네요. 최소 두 줄이 다시 쓰였어요. 누군가 명단을 쓴 게 아니라 고친 겁니다.
 # SCENE 6 — [일상] LA PASTICCERIA DI MARTA
-MARTA: Fratello mio, sono le sei e quaranta e il tuo maritozzo è ancora tiepido, quindi hai la giusta puntualità di un agente segreto. Ho fatto la panna con la vaniglia vera, non con quella finta, e se me la lasci nel piatto ti faccio una scenata.
-> 오빠, 여섯 시 사십 분인데 오빠 마리토초가 아직 따뜻해, 비밀 요원다운 시간 약속이야. 가짜 말고 진짜 바닐라로 크림을 만들었으니 접시에 남기면 한바탕 난리 칠 거야.
-LUCA: Buongiorno anche a te, signora pasticcera. Prometto di non lasciare neanche una goccia, a patto che mi tenga un tavolino lontano dalla vetrina e mi faccia un caffè lungo, perché ieri ho fatto la notte con un pezzo di carta e ho ancora gli occhi pieni di sabbia.
-> 너도 좋은 아침, 제과점 사장님. 한 방울도 안 남긴다고 약속할게, 대신 진열창에서 먼 작은 테이블 하나와 연한 커피 한 잔을 줘. 어제 종이 한 장 때문에 밤을 새서 눈에 모래가 가득하거든.
-MARTA: Un pezzo di carta? Tu che passi la notte con la carta, io che passo la notte con la farina: siamo due scrittori frustrati. Comunque, mamma e papà sono tornati ieri sera da zio Gino, con quindici chili di limoni e una stanchezza da pellegrini.
-> 종이 한 장이라니? 오빠는 종이랑 밤을 새고 나는 밀가루랑 밤을 새니 우리는 좌절한 두 작가네. 아무튼 엄마 아빠가 어제 저녁에 지노 삼촌 댁에서 돌아오셨어, 레몬 십오 킬로와 순례자 같은 피로를 안고서.
-LUCA: Quindici chili di limoni: zio Gino non ha il mal di schiena, ha soltanto un limoneto con troppa fantasia. Tutto bene, quindi? Mamma non ha fatto interrogatori di terzo grado ai nostri cugini?
-> 레몬 십오 킬로라니, 지노 삼촌은 허리가 아픈 게 아니라 상상력이 지나친 레몬밭을 가진 거야. 그래서 다 괜찮아? 엄마가 사촌들한테 삼 단계 심문을 하지는 않았어?
-MARTA: Ha chiesto a ciascuno quanto pesa, quanto guadagna e perché non è sposato, e poi ha preparato la minestra a una schiena che non aveva niente. Papà, invece, ha recitato tre atti di Goldoni all'asino di zio Gino, e l'asino, giuro, ha ragliato nei punti giusti.
-> 사촌 한 명 한 명에게 몸무게, 수입, 왜 결혼 안 했는지 물었고, 아무 이상 없는 허리를 위해 수프를 끓였어. 아빠는 지노 삼촌네 당나귀에게 골도니 3막을 낭독했는데, 맹세코 당나귀가 맞는 대목에서 울었어.
-LUCA: Papà e il suo pubblico non pagante, un classico. Senti, Marta, ho una cosa strana da chiederti: hai ancora il quaderno delle ricette di nonna, quello con la copertina di tela e l'elastico?
-> 아빠와 돈 안 내는 관객이라니, 고전이네. 있잖아 마르타, 이상한 부탁이 하나 있는데, 할머니 레시피 공책 아직 갖고 있어? 천 표지에 고무줄이 달린 거.
-MARTA: È nel cassetto sotto la cassa, e guai a chi lo tocca con le mani sporche di crema. Perché lo vuoi? Hai deciso di fare la crostata di visciole con le tue mani, o vuoi soltanto un pretesto per vedere nonna?
-> 계산대 밑 서랍에 있어, 크림 묻은 손으로 만지면 큰일 나. 왜 그게 필요해? 직접 비시올레 크로스타타를 만들기로 한 거야, 아니면 그냥 할머니를 보고 싶은 핑계야?
-LUCA: Voglio guardare la scrittura, non la ricetta. In trent'anni la mano di nonna è cambiata: all'inizio era dritta e rotonda, poi sempre più inclinata. Un perito non può mai dire «è la stessa mano» guardando una sola pagina.
-> 레시피가 아니라 글씨를 보고 싶어. 삼십 년 사이에 할머니 글씨가 변했잖아. 처음엔 반듯하고 둥글었다가 점점 기울었어. 감정인은 한 쪽만 보고 «같은 손이다»라고 절대 말할 수 없거든.
-MARTA: Ah, quindi stai facendo le perizie anche sulla mia famiglia. Allora ti dico una cosa: la «t» di nonna aveva sempre un gancio sopra, come un cappello, e quando era arrabbiata il gancio le diventava una freccia. Io la riconosco anche al buio.
-> 아하, 우리 가족 감정까지 하는구나. 그럼 하나 말해 줄게. 할머니의 «t»에는 늘 모자 같은 갈고리가 있었고, 화가 나면 그 갈고리가 화살이 됐어. 난 어둠 속에서도 알아봐.
-LUCA: Esattamente quello che serve a me: un dettaglio che la mano fa senza accorgersene. Dimmi anche una cosa tua: tu che scrivi tutti i cartellini dei dolci, hai uno stile diverso quando hai fretta?
-> 바로 내가 필요한 거야. 손이 자기도 모르게 하는 세부 습관. 너 얘기도 해 봐, 케이크 이름표를 다 쓰는 네가 서두를 때는 글씨 스타일이 달라져?
-MARTA: Quando ho fretta, scrivo «tiramisù» con una sola «s» e la «ù» con l'accento al contrario, e il mio garzone dice che il cartellino sembra scritto da un medico. Ma se mi chiedi una «M», la faccio sempre in due tratti, come due montagne, e non cambia nemmeno se sono morta di sonno.
-> 서두르면 «tiramisù»를 s 하나로 쓰고 ù의 악센트를 거꾸로 써서, 우리 점원이 의사가 쓴 이름표 같대. 하지만 «M»을 물으면 늘 두 번에 나눠서 산 두 개처럼 쓰고, 졸려 죽을 지경이어도 그건 안 변해.
-LUCA: Due tratti, come due montagne: ecco la differenza fra l'errore di fretta e l'abitudine. L'errore cambia a seconda dell'umore, l'abitudine no. Se un giorno mi chiedono come si riconosce una mano, rispondo che la riconosci dalle cose che non può nascondere.
-> 두 번에 나눈 산 두 개, 그게 서두름의 실수와 습관의 차이야. 실수는 기분 따라 바뀌지만 습관은 안 바뀌어. 누가 필적을 어떻게 알아보냐고 물으면, 숨길 수 없는 것으로 알아본다고 답할 거야.
-ALDO: Eccolo, il mio primogenito, che si nasconde fra i maritozzi come un attore dietro il sipario. Teresa, vieni a vedere chi c'è, e porta anche il rotolo di spago, che qui nella pasticceria nessuno sa legare un pacco come si deve.
-> 여기 있었군, 내 장남이 막 뒤의 배우처럼 마리토치 사이에 숨어 있네. 테레사, 누가 있는지 와서 봐. 끈 뭉치도 가져와, 이 제과점에선 아무도 상자를 제대로 못 묶으니까.
-TERESA: Luca, sei dimagrito, e non lo dico per fare la mamma: lo dico perché lo vedo. Siediti, mangia, e raccontami che cos'è che ti tiene sveglio la notte. Se mi dici che è il lavoro, ti avviso che il lavoro non fa dimagrire come fa dimagrire una donna.
-> 루카, 살이 빠졌구나, 엄마라서 하는 말이 아니라 눈에 보여서 하는 말이야. 앉아서 먹고, 뭐가 밤에 널 깨어 있게 하는지 말해 봐. 일이라고 하면, 일은 여자만큼 살을 빼 주지 않는다고 미리 말해 둘게.
-LUCA: Mamma, ti assicuro che è soltanto lavoro, e il lavoro è una vecchia storia di carta. Papà, tu che per quarant'anni hai maneggiato copioni di ogni tipo, una domanda tecnica: perché i teatri usano carta speciale per i copioni?
-> 엄마, 정말 일 때문이고 그 일은 종이에 얽힌 오래된 이야기예요. 아빠, 사십 년 동안 온갖 대본을 만졌으니 기술적인 질문 하나만요. 극장은 왜 대본에 특별한 종이를 쓰죠?
-ALDO: Ah, caro, una domanda da maestro. Il copione del regista, il libro del suggeritore, lo si stampava su carta spessa, color panna, che non faceva rumore quando si girava la pagina: il fruscio di un foglio in buca può rovinare un monologo più di una tosse.
-> 아, 얘야, 스승다운 질문이구나. 연출가의 대본, 프롬프터의 책은 두껍고 크림색이며 책장을 넘길 때 소리가 나지 않는 종이에 찍었단다. 프롬프터 박스에서 나는 종이 바스락 소리는 기침보다 독백을 더 망치거든.
-ALDO: E ti dico di più: alcuni direttori di scena facevano comprare carta con il marchio del teatro dentro il foglio, la filigrana, così se un copione finiva sul banco di un rigattiere, sapevano da quale armadio era scappato. Era un modo elegante di dire «ladro!» senza urlare.
-> 더 말해 주마. 어떤 무대감독들은 종이 속에 극장 표시가 들어 있는 종이를 사게 했어, 워터마크 말이야. 대본이 고물 장수 좌판에 나와도 어느 서랍에서 도망쳤는지 알 수 있게. «도둑이야!»를 소리 지르지 않고 우아하게 말하는 방법이었지.
-LUCA: Papà, mi hai appena regalato una frase che vale una cena. Carta con il marchio dentro, comprata a risme da chi gestisce i copioni: fammi pensare a chi, a Roma, la vendeva.
-> 아빠, 방금 저녁 한 끼만큼 값진 말씀을 해 주셨어요. 표시가 안에 든 종이를 대본을 관리하는 사람들이 묶음으로 샀다니, 로마에서 누가 그걸 팔았는지 생각해 볼게요.
-TERESA: Basta carta, basta parlare di lavoro a tavola, anche se siamo in una pasticceria. Marta, prepara un sacchetto con sei maritozzi per la casa e due cornetti per il tuo fratello pericoloso, e Luca, domenica ti voglio a pranzo con le lasagne, senza scuse e senza telefono.
-> 종이는 그만, 제과점이라도 식탁에서 일 얘기는 그만. 마르타, 집에 갈 마리토초 여섯 개와 위험한 네 오빠 몫의 크루아상 두 개를 봉지에 담아 줘. 그리고 루카, 일요일엔 라자냐 점심에 와, 핑계도 전화기도 없이.
-
+MARTA: Fratello mio, sono le sei e quaranta e il tuo maritozzo è ancora tiepido.
+> 오빠, 여섯 시 사십 분인데 오빠 마리토초가 아직 따뜻해.
+LUCA: Puntualità da agente segreto, eh?
+> 비밀 요원다운 시간 약속이지?
+MARTA: Ho fatto la panna con la vaniglia vera. Se la lasci nel piatto, ti faccio una scenata.
+> 진짜 바닐라로 크림을 만들었어. 접시에 남기면 한바탕 난리 칠 거야.
+LUCA: Prometto. Ma mi tieni un tavolino lontano dalla vetrina e un caffè lungo?
+> 약속할게. 그런데 진열창에서 먼 작은 테이블이랑 연한 커피 한 잔 줄래?
+MARTA: Perché? Che cos'hai fatto stanotte?
+> 왜? 밤새 뭘 했는데?
+LUCA: Ho passato la notte con un pezzo di carta e ho gli occhi pieni di sabbia.
+> 종이 한 장이랑 밤을 새서 눈에 모래가 가득해.
+MARTA: Tu con la carta, io con la farina: due scrittori frustrati. Comunque mamma e papà sono tornati ieri sera da zio Gino, con quindici chili di limoni.
+> 오빠는 종이랑, 나는 밀가루랑. 우리는 좌절한 두 작가네. 아무튼 엄마 아빠가 어제 저녁에 지노 삼촌 댁에서 레몬 십오 킬로를 들고 돌아오셨어.
+LUCA: Zio Gino non ha il mal di schiena: ha un limoneto con troppa fantasia. Tutto bene? Mamma non ha interrogato i cugini?
+> 지노 삼촌은 허리가 아픈 게 아니라 상상력이 지나친 레몬밭이 있는 거야. 다 괜찮았어? 엄마가 사촌들을 심문하지는 않았어?
+MARTA: Ha chiesto a ciascuno quanto pesa, quanto guadagna e perché non è sposato.
+> 한 명 한 명에게 몸무게, 수입, 왜 결혼 안 했는지 물었지.
+LUCA: E papà come sta?
+> 아빠는 어떠셔?
+MARTA: Ha recitato tre atti di Goldoni all'asino di zio Gino. L'asino ha ragliato nei punti giusti.
+> 지노 삼촌네 당나귀에게 골도니 3막을 낭독했어. 당나귀가 맞는 대목에서 울었다니까.
+LUCA: Papà e il suo pubblico non pagante. Senti, Marta, hai ancora il quaderno delle ricette di nonna?
+> 아빠와 돈 안 내는 관객이라니. 있잖아 마르타, 할머니 레시피 공책 아직 있어?
+MARTA: Quale quaderno? Quello di nonna?
+> 무슨 공책? 할머니 거?
+LUCA: Quello con la copertina di tela e l'elastico.
+> 천 표지에 고무줄 달린 거.
+MARTA: È nel cassetto sotto la cassa. Perché? Vuoi fare la crostata di visciole?
+> 계산대 밑 서랍에 있어. 왜? 비시올레 크로스타타라도 만들려고?
+LUCA: Voglio guardare la scrittura, non la ricetta. In trent'anni la mano di nonna è cambiata: prima dritta e rotonda, poi inclinata.
+> 레시피가 아니라 글씨를 보고 싶어. 삼십 년 사이에 할머니 글씨가 변했어. 처음엔 반듯하고 둥글다가 점점 기울었지.
+MARTA: Ah, fai le perizie anche alla mia famiglia! Allora: la «t» di nonna aveva un gancio sopra, come un cappello.
+> 아하, 우리 가족 감정까지 하는구나! 그럼 말해 줄게. 할머니 «t»에는 모자 같은 갈고리가 있었어.
+LUCA: E quando si arrabbiava?
+> 화나면?
+MARTA: E quando era arrabbiata, il gancio diventava una freccia.
+> 그리고 화나면 그 갈고리가 화살이 됐지.
+LUCA: Esattamente quello che mi serve: un dettaglio che la mano fa senza accorgersene.
+> 바로 내가 필요한 거야. 손이 자기도 모르게 하는 세부 습관.
+MARTA: Sei contento, signor perito?
+> 만족해, 감정인 오빠?
+LUCA: E tu? Scrivi i cartellini dei dolci. Cambi stile quando hai fretta?
+> 너는? 케이크 이름표를 쓰잖아. 서두를 때는 글씨가 달라져?
+MARTA: Scrivo «tiramisù» con una sola «s» e l'accento al contrario. Il garzone dice che sembra scritto da un medico.
+> «tiramisù»를 s 하나로 쓰고 악센트를 거꾸로 써. 점원이 의사가 쓴 것 같대.
+LUCA: E cosa non cambia mai?
+> 그럼 절대 안 변하는 건?
+MARTA: La «M»: sempre in due tratti, come due montagne. Anche se muoio di sonno.
+> «M»이야. 늘 두 번에 나눠서 산 두 개처럼 써. 졸려 죽을 것 같아도.
+LUCA: Ecco la differenza: l'errore cambia con l'umore, l'abitudine no. Una mano si riconosce dalle cose che non può nascondere.
+> 그게 차이야. 실수는 기분 따라 바뀌지만 습관은 안 바뀌어. 필적은 숨길 수 없는 것으로 알아보는 거야.
+ALDO: Eccolo, il mio primogenito, nascosto fra i maritozzi come un attore dietro il sipario!
+> 여기 있었군, 내 장남이 막 뒤의 배우처럼 마리토치 사이에 숨어 있네!
+TERESA: Luca, sei dimagrito. Non lo dico da mamma: lo vedo. Siediti, mangia, e dimmi che cosa ti tiene sveglio la notte.
+> 루카, 살이 빠졌구나. 엄마라서 하는 말이 아니라 눈에 보여서 하는 말이야. 앉아서 먹고, 뭐가 밤에 널 깨어 있게 하는지 말해 봐.
+LUCA: Solo lavoro, mamma. Una vecchia storia di carta.
+> 정말 일 때문이에요, 엄마. 종이에 얽힌 오래된 이야기예요.
+TERESA: Il lavoro non fa dimagrire come una donna.
+> 일은 여자만큼 살을 빼 주지 않는다.
+LUCA: Papà, una domanda tecnica: perché i teatri usano carta speciale per i copioni?
+> 아빠, 기술적인 질문 하나만요. 극장은 왜 대본에 특별한 종이를 쓰죠?
+ALDO: Domanda da maestro! Carta spessa, color panna, che non fa rumore quando giri la pagina.
+> 스승다운 질문이구나! 두껍고 크림색이고 책장을 넘길 때 소리가 안 나는 종이란다.
+LUCA: Perché deve essere senza rumore?
+> 왜 소리가 안 나야 하죠?
+ALDO: Il fruscio di un foglio in buca rovina un monologo più di una tosse. Alcuni direttori di scena compravano carta con il marchio del teatro dentro il foglio.
+> 프롬프터 박스의 종이 바스락 소리는 기침보다 독백을 더 망치거든. 어떤 무대감독들은 극장 표시가 종이 속에 든 종이를 샀어.
+LUCA: Parli della filigrana, papà?
+> 워터마크 말씀이에요, 아빠?
+ALDO: Sì! Se un copione finiva da un rigattiere, sapevano da quale armadio era scappato. Era un modo elegante di dire «ladro!» senza urlare.
+> 그래! 대본이 고물 장수에게 나와도 어느 서랍에서 도망쳤는지 알았지. «도둑이야!»를 소리 지르지 않고 우아하게 말하는 방법이었지.
+LUCA: Papà, mi hai regalato una frase che vale una cena.
+> 아빠, 저녁 한 끼만큼 값진 말씀을 해 주셨어요.
+ALDO: Una cena? Voglio anche il vino!
+> 저녁이라고? 와인도 곁들여야지!
+LUCA: Carta con il marchio dentro, comprata a risme da chi gestisce i copioni. Chi la vendeva, a Roma?
+> 표시가 든 종이를 대본 관리하는 사람들이 묶음으로 샀다니. 로마에서는 누가 팔았을까요?
+TERESA: Basta carta, basta lavoro a tavola. Marta, prepara sei maritozzi e due cornetti per questo fratello pericoloso.
+> 종이는 그만, 식탁에서 일 얘기도 그만. 마르타, 마리토초 여섯 개와 위험한 네 오빠 몫의 크루아상 두 개를 담아 줘.
+MARTA: Subito, mamma, ci penso io.
+> 바로요, 엄마, 제가 할게요.
+TERESA: E tu, domenica a pranzo: lasagne, senza scuse e senza telefono.
+> 그리고 너는 일요일에 점심 먹으러 와, 라자냐야. 핑계도 전화기도 없이.
 # SCENE 7 — [일상] IL PRANZO DEL VENERDÌ, CON UN'OSPITE
-VITTORIA: Regola numero uno del venerdì: nessuno dice una parola di lavoro prima dell'arrivo del primo. Dario, so che hai invitato la dottoressa Greco e che sei pallido come una mozzarella: ricordati che le regole valgono anche per gli ospiti.
-> 금요일 규칙 제1조, 첫 접시가 도착하기 전에는 아무도 일 얘기를 하지 않는다. 다리오, 그레코 박사님을 초대한 건 알고 너는 모차렐라처럼 창백하구나. 규칙은 손님에게도 적용된다는 걸 기억해.
-GRECO: Direttrice, la regola mi piace: in laboratorio ho una norma simile, nessuno parla finché non ha finito di respirare con la mascherina. Dottor Fiore, non tema, non farò domande finché non vedo un piatto fumante.
-> 국장님, 규칙이 마음에 듭니다. 제 실험실에도 비슷한 규칙이 있어요, 마스크를 쓰고 숨을 다 쉴 때까지 아무도 말하지 않는다는 거죠. 피오레 박사님, 걱정 마세요, 김이 나는 접시가 보이기 전엔 질문하지 않을게요.
-DARIO: Dottoressa, ma io non ho il cuore di aspettare: ho una lista di cose da dirvi che mi brucia come il peperoncino. Per esempio, guardate questo tovagliolo di carta, sembra un normale tovagliolo ma, secondo me, ha una piccola filigrana in un angolo.
-> 박사님, 그런데 저는 기다릴 마음이 없어요. 고추처럼 입안을 태우는 할 말 목록이 있거든요. 예를 들어 이 종이 냅킨을 보세요, 평범해 보이지만 제 생각엔 한쪽 모서리에 작은 워터마크가 있어요.
-VITTORIA: Dario, un tovagliolo di carta è un oggetto del ristorante, non del fascicolo. Parlare di tovaglioli, di sottobicchieri e di carta da forno rientra nel campo delle conversazioni commestibili, e per questa volta lo concedo: ma se nomini la lanterna, ti tolgo il dolce.
-> 다리오, 종이 냅킨은 식당의 물건이지 서류철의 물건이 아니야. 냅킨, 컵받침, 베이킹 페이퍼 얘기는 먹을 수 있는 대화의 범위에 들어가니 이번엔 허락하지. 하지만 등불을 입에 올리면 디저트는 없다.
-LUCA: Una regola piegata ma non spezzata: la carta da forno, la carta da zucchero, la carta paglia. Dottoressa, lei che è l'esperta, quale di queste carte le dà più soddisfazione quando la guarda da vicino?
-> 구부렸지만 부러뜨리진 않은 규칙이네. 베이킹 페이퍼, 설탕 포장지, 갈색 포장지. 박사님, 전문가로서 이 중 가까이서 볼 때 가장 만족스러운 종이는 뭔가요?
-GRECO: Il pane carasau, direttore: i sardi lo chiamano «carta da musica», e a ragione, perché è sottile, croccante e ha il suono dei fogli di una partitura. Se la carta fosse un cibo, sarebbe lui: leggero, onesto, senza trucchi.
-> 파네 카라자우입니다, 국장님. 사르데냐 사람들은 «악보 종이»라고 부르는데 그럴 만하죠, 얇고 바삭하고 악보 종이처럼 소리가 나니까요. 종이가 음식이라면 그것일 겁니다. 가볍고 정직하고 속임수가 없죠.
-DARIO: Quindi una carta da musica da mangiare: questo è esattamente il mio sogno di vita. Ecco, finalmente arriva il primo: cacio e pepe per tre, un'amatriciana per la direttrice e una zuppa di cicoria per la dottoressa che, giustamente, ha un cuore di sorella monaca.
-> 그러니까 먹을 수 있는 악보 종이라니, 제 인생의 꿈이에요. 아, 드디어 첫 접시가 왔네요. 세 분 몫의 카초 에 페페, 국장님 몫의 아마트리치아나, 그리고 정당하게 수녀님 같은 마음을 가진 박사님 몫의 치코리아 수프요.
-VITTORIA: Ora possiamo parlare. Il primo è sul tavolo, il pane è in cestino, e la regola è soddisfatta. Dottoressa, ha trovato qualcosa che io debba sapere prima di assaggiare questa amatriciana? Sia breve, come una buona battuta.
-> 이제 말해도 돼. 첫 접시가 식탁 위에 있고, 빵은 바구니에 있고, 규칙은 충족됐지. 박사님, 이 아마트리치아나를 맛보기 전에 제가 알아야 할 것을 찾으셨나요? 좋은 농담처럼 간결하게 부탁합니다.
-GRECO: In breve: la carta è del novantatré, di una piccola ditta con la lanterna sulle onde, e fu venduta come carta «anticata». Le prime righe sono in inchiostro ferro-gallico invecchiato, le ultime in un ferro-gallico più recente, e due sigle sono state riscritte sopra le originali.
-> 간단히 말씀드리면, 종이는 93년 것이고 물결 위 등불 표시가 있는 작은 업체 제품이며 «오래 보이게 만든» 종이로 팔렸습니다. 앞쪽 줄은 오래된 철-탄닌 잉크, 마지막 줄들은 더 최근의 철-탄닌 잉크이고, 약호 두 개가 원래 글씨 위에 다시 쓰였습니다.
-VITTORIA: Due sigle riscritte sopra le originali. Mi sembra una buona notizia e una pessima notizia nello stesso piatto, che è il mio sapore preferito. Dario, tu mi hai detto che per tre decenni la lista è stata scritta da una persona sola, giusto?
-> 원래 글씨 위에 다시 쓴 약호 둘이라. 좋은 소식과 나쁜 소식이 한 접시에 담겼네, 내가 제일 좋아하는 맛이야. 다리오, 삼십 년 동안 명단을 한 사람이 썼다고 했지, 맞아?
-DARIO: Era un'ipotesi, direttrice, un'ipotesi ancora tiepida come questa pasta che sto soffiando. Ma la dottoressa ha una bomba, e io l'ho promesso: dopo il primo, ha una cosa sul pezzo di carta più piccolo, quello del biglietto.
-> 가설이었어요, 국장님. 제가 불고 있는 이 파스타처럼 아직 미지근한 가설요. 하지만 박사님한테 폭탄이 있고, 제가 약속했거든요. 첫 접시 후에 가장 작은 종이 조각인 이름표에 관한 것이 있어요.
-GRECO: Non è una bomba, è un confronto, e a quello serve calma. Mi servono ancora tre ore con la lente, un'immagine buona del biglietto e una copia ad alta risoluzione della «V» del novantaquattro. Alle sette, direttrice, avrò una conclusione scritta, con le sue riserve.
-> 폭탄이 아니라 비교이고, 비교에는 침착함이 필요합니다. 돋보기로 세 시간, 이름표의 좋은 이미지, 94년 «V»의 고해상도 사본이 더 필요해요. 일곱 시에 국장님께 유보 조건이 달린 서면 결론을 드리겠습니다.
-LUCA: L'immagine del biglietto ce l'ha Dario: ha trovato nel bollettino della diocesi una fotografia della serata di beneficenza, e se ingrandisci il tavolo si vede la sedia vuota con il cartoncino. Una foto pubblica, quindi nessuno potrà dire che l'abbiamo rubata.
-> 이름표 이미지는 다리오가 갖고 있어요. 교구 소식지에서 자선 만찬 사진을 찾았는데, 식탁을 확대하면 빈 의자와 카드가 보입니다. 공개된 사진이니 훔쳤다고 말할 사람은 없습니다.
-VITTORIA: Pubblica e molto utile: complimenti, Dario, per una volta la tua fame di informazioni ha mangiato qualcosa di buono. Adesso nessuno parli più di lavoro fino al secondo, ché la mia amatriciana si fredda e non mi fido di una carbonara fredda nemmeno dopo l'una.
-> 공개된 데다 아주 유용하네. 축하해, 다리오, 정보에 대한 네 허기가 이번엔 좋은 걸 먹었구나. 이제 두 번째 접시가 나올 때까지 아무도 일 얘기를 하지 마. 내 아마트리치아나가 식고 있고, 한 시 넘어 식은 파스타는 믿을 수가 없거든.
-GRECO: Una cosa sola, che non è lavoro: la prossima volta che mi portate una carta del novantatré, portatemi un pezzo di pecorino, perché la parmigiana era meravigliosa ma un laboratorio che odora di mozzarella fa nascere cattivi pensieri a una perita.
-> 한 가지만, 일이 아닌 얘기입니다. 다음에 93년 종이를 가져오실 땐 페코리노 한 조각도 가져오세요. 파르미자나는 훌륭했지만 모차렐라 냄새가 나는 실험실은 감정인에게 나쁜 생각이 들게 하거든요.
-
+VITTORIA: Regola del venerdì: nessuno parla di lavoro prima dell'arrivo del primo.
+> 금요일 규칙. 첫 접시가 도착하기 전에는 아무도 일 얘기를 하지 않는다.
+LUCA: Regola sacra, a questa tavola.
+> 이 식탁에선 신성한 규칙이죠.
+VITTORIA: Dario, hai invitato la dottoressa Greco e sei pallido come una mozzarella. Le regole valgono anche per gli ospiti.
+> 다리오, 그레코 박사님을 초대했는데 모차렐라처럼 창백하네. 규칙은 손님에게도 적용돼.
+GRECO: Mi piace, direttrice. In laboratorio nessuno parla finché non ha finito di respirare con la mascherina.
+> 마음에 듭니다, 국장님. 제 실험실에선 마스크를 쓰고 숨을 다 쉴 때까지 아무도 말하지 않아요.
+VITTORIA: Che bella regola, dottoressa!
+> 멋진 규칙이네요, 박사님!
+GRECO: Dottor Fiore, non tema: niente domande finché non vedo un piatto fumante.
+> 피오레 박사님, 걱정 마세요. 김 나는 접시가 보이기 전엔 질문하지 않을게요.
+DARIO: Io non ho il cuore di aspettare! Guardate questo tovagliolo di carta: ha una piccola filigrana in un angolo.
+> 저는 기다릴 마음이 없어요! 이 종이 냅킨 보세요, 모서리에 작은 워터마크가 있어요.
+VITTORIA: Un tovagliolo è del ristorante, non del fascicolo. Per questa volta lo concedo. Ma se nomini la lanterna, ti tolgo il dolce.
+> 냅킨은 식당 물건이지 서류철 물건이 아니야. 이번엔 허락하지. 하지만 등불을 입에 올리면 디저트는 없다.
+LUCA: Una regola piegata, ma non spezzata. Dottoressa, quale carta le dà più soddisfazione?
+> 구부렸지만 부러뜨리진 않은 규칙이네요. 박사님, 어떤 종이가 가장 만족스러운가요?
+GRECO: Il pane carasau. I sardi lo chiamano «carta da musica», e a ragione. Sottile, croccante, con il suono dei fogli di una partitura.
+> 파네 카라자우요. 사르데냐 사람들은 «악보 종이»라고 부르는데 그럴 만하죠. 얇고 바삭하고 악보 종이 같은 소리가 나니까요.
+DARIO: Una carta da musica da mangiare: il mio sogno di vita!
+> 먹을 수 있는 악보 종이라니, 제 인생의 꿈이에요!
+GRECO: Se la carta fosse un cibo, sarebbe lui: leggero, onesto, senza trucchi.
+> 종이가 음식이라면 그것일 겁니다. 가볍고 정직하고 속임수가 없죠.
+DARIO: Ecco il primo! Cacio e pepe per tre, amatriciana per la direttrice, cicoria per la dottoressa.
+> 첫 접시가 왔어요! 세 분은 카초 에 페페, 국장님은 아마트리치아나, 박사님은 치코리아 수프요.
+VITTORIA: Ora possiamo parlare. Dottoressa, ha trovato qualcosa che devo sapere prima di assaggiare? Sia breve, come una buona battuta.
+> 이제 말해도 돼. 박사님, 맛보기 전에 제가 알아야 할 걸 찾으셨나요? 좋은 농담처럼 간결하게 부탁합니다.
+GRECO: In breve: carta del novantatré, di una piccola ditta con la lanterna sulle onde, venduta come anticata.
+> 간단히요. 93년 종이이고 물결 위 등불 표시가 있는 작은 업체 제품, «오래 보이게 만든» 종이로 팔렸습니다.
+VITTORIA: E l'inchiostro, che cosa dice?
+> 잉크는 뭐라고 하나요?
+GRECO: Le prime righe hanno inchiostro ferro-gallico invecchiato, le ultime uno più recente. Due sigle sono state riscritte.
+> 앞쪽 줄은 오래된 철-탄닌 잉크, 마지막 줄들은 더 최근 것입니다. 약호 두 개는 다시 쓰였고요.
+VITTORIA: Una buona notizia e una pessima nello stesso piatto: il mio sapore preferito. Dario, avevi detto che la lista era di una persona sola, giusto?
+> 좋은 소식과 나쁜 소식이 한 접시에 담겼네, 내가 제일 좋아하는 맛이야. 다리오, 명단을 한 사람이 썼다고 했지, 맞아?
+DARIO: Un'ipotesi, direttrice, ancora tiepida come questa pasta. Ma la dottoressa ha una bomba sul biglietto, quello più piccolo.
+> 가설이었어요, 국장님. 이 파스타처럼 아직 미지근한 가설요. 하지만 박사님한테 가장 작은 종이 조각인 이름표에 관한 폭탄이 있어요.
+GRECO: Non è una bomba, è un confronto, e serve calma.
+> 폭탄이 아니라 비교이고, 침착함이 필요합니다.
+VITTORIA: Quanto tempo le serve?
+> 얼마나 걸리나요?
+GRECO: Tre ore con la lente. Mi servono una buona immagine del biglietto e una copia ad alta risoluzione della «V» del novantaquattro.
+> 돋보기로 세 시간요. 이름표의 좋은 이미지와 94년 «V»의 고해상도 사본이 필요해요.
+LUCA: L'immagine ce l'ha Dario. L'ha trovata nel bollettino della diocesi: una foto della serata di beneficenza.
+> 이미지는 다리오가 갖고 있어요. 교구 소식지의 자선 만찬 사진에서 찾았어요.
+VITTORIA: Una foto pubblica, quindi legale?
+> 공개된 사진이면 합법이겠네?
+LUCA: Sì: ingrandendo il tavolo, si vede la sedia vuota con il cartoncino. Nessuno dirà che l'abbiamo rubata.
+> 네, 식탁을 확대하면 카드가 놓인 빈 의자가 보입니다. 훔쳤다고 할 사람은 없어요.
+VITTORIA: Bravo, Dario: per una volta la tua fame di informazioni ha mangiato qualcosa di buono. Adesso niente lavoro fino al secondo: la mia amatriciana si fredda.
+> 잘했어, 다리오. 이번엔 정보에 대한 네 허기가 좋은 걸 먹었구나. 이제 두 번째 접시까지 일 얘기는 그만. 내 아마트리치아나가 식고 있어.
+GRECO: Una cosa sola, non di lavoro: la prossima volta portatemi un pezzo di pecorino.
+> 일이 아닌 얘기 하나만요. 다음엔 페코리노 한 조각을 가져와 주세요.
+DARIO: Dica pure, dottoressa, ci mancherebbe.
+> 말씀하세요, 박사님, 당연하죠.
+GRECO: La parmigiana era meravigliosa, ma un laboratorio che odora di mozzarella fa nascere cattivi pensieri.
+> 파르미자나는 훌륭했지만 모차렐라 냄새가 나는 실험실은 나쁜 생각이 들게 하거든요.
 # SCENE 8 — LA MANO DEL MAESTRO
-GRECO: Dottor Benedetti, dottor Fiore, sono le sette meno un quarto e vi ho voluto qui di persona, perché un confronto di scrittura non si fa per telefono. Metto le immagini una accanto all'altra, ingrandite alla stessa scala, sullo schermo grande.
-> 베네데티 박사님, 피오레 박사님, 일곱 시 십오 분 전입니다. 필적 비교는 전화로 하는 게 아니라서 직접 와 주시길 바랐습니다. 같은 배율로 확대한 이미지를 큰 화면에 나란히 놓겠습니다.
-LUCA: Prima di cominciare, dottoressa, una confessione: ho il difetto di desiderare una risposta. Se mi dice una cosa che mi piace, devo diffidare di me stesso, e la prego di avvertirmi quando mi vede sorridere.
-> 시작하기 전에 박사님, 고백 하나. 저는 답을 바라는 결점이 있습니다. 마음에 드는 말을 하시면 저 자신을 의심해야 하니, 제가 웃는 걸 보시면 알려 주세요.
-GRECO: Lei ha già superato metà dell'esame di imparzialità. Ecco la metodologia: non confronto una lettera, confronto un gesto. Guardo l'ordine dei tratti, dove la penna si alza, l'inclinazione, la pressione, la proporzione fra le aste, la forma dell'attacco e della chiusura.
-> 공정성 시험의 절반은 이미 통과하셨네요. 방법론은 이렇습니다. 글자를 비교하는 게 아니라 동작을 비교합니다. 획의 순서, 펜이 들리는 지점, 기울기, 필압, 획 사이의 비율, 시작과 마무리의 모양을 봅니다.
-DARIO: E qui sul lato sinistro abbiamo la «V» del novantaquattro, quella di «gru gialla, vela strappata», e a destra la «V.» del cartoncino della cena. Io, da analista, vedo una V uguale a un'altra V: è questo il guaio dei dilettanti.
-> 그리고 왼쪽에 94년의 «V», «노란 크레인, 찢어진 돛»이 있고 오른쪽에 만찬 카드의 «V.»가 있어요. 분석관 눈에는 V와 V가 똑같이 보여요, 이게 아마추어의 문제죠.
-GRECO: Sì, il dilettante vede la forma, il perito vede il movimento. Osservi l'asta sinistra: parte con un piccolo gancio verso l'alto, una specie di virgola, prima di scendere. Si ripete nelle due immagini, e non è una forma comune: pochi la fanno.
-> 맞아요, 아마추어는 모양을 보고 감정인은 움직임을 봅니다. 왼쪽 획을 보세요. 내려가기 전에 위쪽으로 작은 갈고리, 쉼표 같은 것으로 시작합니다. 두 이미지에서 반복되고 흔한 모양이 아니라 그렇게 쓰는 사람이 적어요.
-LUCA: Ed è il gancio che ho ricordato io stesso quando ho disegnato la lettera in aereo. Un dettaglio che la mia memoria ha conservato prima di capire a che cosa servisse. Mi dica ancora: il punto dopo la «V»?
-> 비행기에서 글자를 그릴 때 제 기억이 간직했던 바로 그 갈고리군요. 쓸모를 알기도 전에 기억이 보존한 세부입니다. 더 말씀해 주세요. «V» 뒤의 점은요?
-GRECO: Non è un punto, è un trattino breve, inclinato a quarantacinque gradi, che nasce dalla fine dell'asta destra senza staccare la penna. Nell'elenco del novantaquattro c'è la stessa «V» con lo stesso trattino, anche se l'inchiostro è vecchio di trent'anni e quello del cartoncino è di pochi giorni.
-> 점이 아니라 오른쪽 획 끝에서 펜을 떼지 않고 이어지는 사십오 도 기울어진 짧은 줄표입니다. 94년 명단에도 같은 줄표가 달린 같은 «V»가 있고, 잉크가 삼십 년 묵었든 카드의 것이 며칠 안 됐든 같습니다.
-LUCA: Quindi, per usare le sue parole prudenti, quali sono le conclusioni? Voglio che la nota possa reggere davanti a un giudice, perché a un certo punto, ne sono quasi sicuro, un giudice la leggerà.
-> 그럼 신중한 표현으로 결론은 무엇인가요? 그 메모는 판사 앞에서도 버틸 수 있어야 합니다. 언젠가 판사가 읽을 거라고 거의 확신하니까요.
-GRECO: Scrivo così: «La V del cartoncino risulta compatibile con la V del 1994, con elementi di concordanza forte nell'attacco, nel tratto finale e nella pressione». Non scrivo «identica», perché per dirlo servirebbero dieci lettere, non una. Ma le assicuro che, per una sola lettera, la concordanza è rara.
-> 이렇게 쓰겠습니다. «카드의 V는 1994년의 V와 양립 가능하며, 시작, 마무리 획, 필압에서 강한 일치 요소를 보인다.» «동일하다»고는 쓰지 않습니다, 그러려면 글자 하나가 아니라 열 개가 필요하니까요. 하지만 글자 하나치고 이 정도 일치는 드뭅니다.
-DARIO: «Compatibile con concordanza forte»: per la mia ricetta personale vale quasi «sì», ma con la pazienza di chi sa che il forno cambia da una casa all'altra. Dottoressa, e la scrittura del Cavaliere? Ho aggiunto un confronto con le sue firme pubbliche.
-> «강한 일치와 양립 가능», 제 개인 레시피로는 거의 «예»지만, 오븐이 집마다 다르다는 걸 아는 사람의 인내심이 있죠. 박사님, 기사의 필적은요? 공개된 서명들과 비교를 덧붙였어요.
-GRECO: Ottima iniziativa, dottor Fiore. La firma «G.» del Cavaliere, quella grande e tonda, con la pressione a destra, non ha niente in comune con quella «V». Sono due mani diverse, e posso dirlo con più sicurezza di quanto non possa dire sull'altra.
-> 훌륭한 시도입니다, 피오레 박사님. 기사의 «G.» 서명은 크고 둥글고 오른쪽으로 필압이 실리는데 그 «V»와는 공통점이 전혀 없습니다. 두 손은 다르고, 다른 비교보다 더 확신하고 말할 수 있어요.
-LUCA: Allora devo correggere una mia ipotesi: ieri sera ho pensato che Galvani avesse scritto lui il cartoncino. Adesso ricordo che l'ho visto portare il biglietto in sala, non scriverlo. Ho dato per scontato quello che non avevo visto.
-> 그럼 제 가설을 정정해야겠네요. 어제저녁 갈바니가 직접 카드를 썼다고 생각했습니다. 지금 기억나는데, 카드를 홀로 가져오는 건 봤지만 쓰는 건 보지 못했어요. 못 본 것을 당연하다고 여겼습니다.
-DARIO: Questo cambia il disegno, Luca. Il Maestro, quello che non viene mai, ma che a fine settembre manda due righe, scrive l'elenco di suo pugno e scrive pure il suo biglietto. Non ha un segretario, non ha un contabile che tiene la penna per lui.
-> 그림이 달라지네요, 루카. 한 번도 오지 않지만 구월 말이면 두 줄을 보내는 마에스트로는 명단을 직접 쓰고 자기 카드도 직접 써요. 대신 펜을 잡는 비서도 회계사도 없어요.
-LUCA: E quella mano, trent'anni fa, ha scritto «V» accanto a una gru gialla, e la settimana scorsa ha scritto «V.» per una sedia vuota. Una persona che scrive per trent'anni la stessa lista e poi corregge due righe: o ha paura, o ha fretta, o ha cambiato idea su due uomini.
-> 그리고 그 손이 삼십 년 전 노란 크레인 옆에 «V»를 썼고, 지난주에는 빈 의자를 위해 «V.»를 썼어요. 삼십 년 동안 같은 명단을 쓰고 두 줄을 고치는 사람은, 두려웠거나 서둘렀거나 두 남자에 대한 생각을 바꾼 거죠.
-GRECO: Su questo non mi esprimo: io leggo la carta e l'inchiostro, non il cuore degli uomini. Ma lasci che le faccia un'osservazione da vecchia restauratrice: chi riscrive una sigla sopra una vecchia lo fa quasi sempre con la stessa mano che l'aveva scritta, perché si fida solo di sé.
-> 그건 의견을 말하지 않겠습니다. 저는 종이와 잉크를 읽지 사람의 마음을 읽지 않으니까요. 하지만 늙은 복원사로서 하나 말씀드리죠. 옛 약호 위에 다시 쓰는 사람은 거의 항상 그것을 쓴 바로 그 손으로 씁니다, 자기 자신만 믿으니까요.
-LUCA: Mi basta, dottoressa, e le giuro che terrò quella frase nel mio corridoio. Ci rimane da stabilire chi può aver comprato quella carta nel novantatré: ho la sensazione che la filigrana sia più importante dell'inchiostro.
-> 충분합니다, 박사님. 그 말은 제 복도에 간직하겠다고 맹세합니다. 93년에 누가 그 종이를 샀는지 알아내는 일이 남았어요. 워터마크가 잉크보다 더 중요할 것 같은 느낌이 듭니다.
-GRECO: È una buona sensazione. Ho cercato nei miei cataloghi: la lanterna sulle onde fu il marchio di una cartotecnica di Bagheria, la «Cartotecnica Ardizzone», chiusa nel duemilauno. Mio nonno comprava da loro i quaderni per il negozio, ed è per questo che il disegno mi ha fatto venire un tuffo al cuore.
-> 좋은 느낌입니다. 제 카탈로그를 뒤졌는데, 물결 위 등불은 바게리아에 있던 문구 공방 «카르토테크니카 아르디초네»의 상표였고 2001년에 문을 닫았습니다. 제 할아버지가 가게 공책을 거기서 사 오셨고, 그래서 그 무늬를 보고 가슴이 철렁했어요.
-DARIO: Bagheria, il paese della dottoressa: in questa storia anche le coincidenze hanno un indirizzo. E se la Cartotecnica ha chiuso nel duemilauno, qualcuno, da qualche parte, ha conservato un registro, una scatola di bolle, almeno una vecchia fattura.
-> 바게리아, 박사님의 고향이네요. 이 이야기에서는 우연에도 주소가 있어요. 문구 공방이 2001년에 문을 닫았다면 누군가 어딘가에 장부나 납품서 상자, 적어도 오래된 송장 하나쯤은 보관했을 거예요.
-GRECO: Chi ha chiuso una bottega come quella lascia sempre le carte al commercialista, o al curatore fallimentare, o a una nipote che non sa che farsene. Se cercate, cercate in tribunale e negli scantinati delle camere di commercio.
-> 그런 가게를 닫은 사람은 늘 서류를 세무사나 파산 관재인, 어디에 쓸지 모르는 손녀에게 남깁니다. 찾으시려면 법원과 상공회의소 지하 창고를 찾아보세요.
-
+GRECO: Dottor Benedetti, dottor Fiore, sono le sette meno un quarto. Un confronto di scrittura non si fa per telefono.
+> 베네데티 박사님, 피오레 박사님, 일곱 시 십오 분 전입니다. 필적 비교는 전화로 하지 않아요.
+LUCA: Siamo pronti, dottoressa, cominci pure.
+> 준비됐습니다, 박사님, 시작하세요.
+GRECO: Metto le immagini una accanto all'altra, alla stessa scala, sullo schermo grande.
+> 같은 배율의 이미지를 큰 화면에 나란히 놓겠습니다.
+LUCA: Prima una confessione, dottoressa: ho il difetto di desiderare una risposta. Se sorrido, mi avverta: vuol dire che devo diffidare di me.
+> 먼저 고백 하나, 박사님. 저는 답을 바라는 결점이 있습니다. 제가 웃으면 알려 주세요. 저 자신을 의심해야 한다는 뜻이니까요.
+GRECO: Ha già superato metà dell'esame di imparzialità. Io non confronto una lettera, confronto un gesto.
+> 공정성 시험의 절반은 통과하셨네요. 저는 글자가 아니라 동작을 비교합니다.
+DARIO: Cioè? Che differenza fa?
+> 그게 무슨 뜻이죠? 뭐가 다르죠?
+GRECO: L'ordine dei tratti, dove la penna si alza, l'inclinazione, la pressione, l'attacco e la chiusura.
+> 획의 순서, 펜이 들리는 지점, 기울기, 필압, 시작과 마무리의 모양입니다.
+DARIO: A sinistra la «V» del novantaquattro, quella di «gru gialla, vela strappata». A destra la «V.» del cartoncino.
+> 왼쪽은 94년의 «V», «노란 크레인, 찢어진 돛»이고 오른쪽은 카드의 «V.»예요.
+GRECO: Cosa vede, dottor Fiore?
+> 무엇이 보이세요, 피오레 박사님?
+DARIO: Io vedo una V uguale a un'altra V. È il guaio dei dilettanti.
+> 저는 V와 V가 똑같아 보여요. 아마추어의 문제죠.
+GRECO: Il dilettante vede la forma, il perito vede il movimento. Osservi l'asta sinistra.
+> 아마추어는 모양을 보고 감정인은 움직임을 봅니다. 왼쪽 획을 보세요.
+DARIO: Vediamo l'asta sinistra... eccola.
+> 왼쪽 획을 보죠... 여기 있네요.
+GRECO: Parte con un piccolo gancio verso l'alto, come una virgola, prima di scendere. Si ripete nelle due immagini, e non è una forma comune.
+> 내려가기 전에 위쪽으로 쉼표 같은 작은 갈고리로 시작합니다. 두 이미지에서 반복되는데 흔한 모양이 아닙니다.
+LUCA: È il gancio che ho ricordato io, quando ho disegnato la lettera in aereo.
+> 비행기에서 글자를 그릴 때 제가 기억한 바로 그 갈고리군요.
+GRECO: Ha una buona memoria visiva.
+> 시각 기억이 좋으시네요.
+LUCA: La mia memoria l'ha conservato prima di capire a cosa servisse. E il punto dopo la «V»?
+> 제 기억은 쓸모를 알기도 전에 그걸 간직했어요. «V» 뒤의 점은요?
+GRECO: Non è un punto: è un trattino breve, inclinato a quarantacinque gradi. Nasce dalla fine dell'asta destra, senza staccare la penna.
+> 점이 아니라 사십오 도로 기울어진 짧은 줄표입니다. 오른쪽 획 끝에서 펜을 떼지 않고 이어져요.
+DARIO: Anche nell'elenco del novantaquattro?
+> 94년 명단에도요?
+GRECO: Sì, la stessa «V» con lo stesso trattino. L'inchiostro ha trent'anni da una parte e pochi giorni dall'altra.
+> 네, 같은 줄표가 달린 같은 «V»입니다. 한쪽 잉크는 삼십 년, 다른 쪽은 며칠 됐는데도요.
+LUCA: Quali sono le conclusioni, con le sue parole prudenti? Voglio una nota che regga davanti a un giudice.
+> 신중한 표현으로 결론은 무엇인가요? 판사 앞에서도 버틸 수 있는 메모를 원합니다.
+GRECO: Scrivo: «La V del cartoncino risulta compatibile con la V del 1994, con elementi di concordanza forte».
+> 이렇게 쓰겠습니다. «카드의 V는 1994년의 V와 양립 가능하며 강한 일치 요소를 보인다.»
+DARIO: Perché non scrive «identica»?
+> 왜 «동일하다»고 안 쓰시나요?
+GRECO: Non scrivo «identica»: servirebbero dieci lettere, non una. Ma per una sola lettera, la concordanza è rara.
+> «동일하다»고는 안 씁니다. 글자 하나가 아니라 열 개가 필요하니까요. 하지만 글자 하나치고 이 일치는 드뭅니다.
+DARIO: Per la mia ricetta personale vale quasi un «sì». E la scrittura del Cavaliere? Ho aggiunto un confronto con le sue firme pubbliche.
+> 제 개인 레시피로는 거의 «예»네요. 기사의 필적은요? 공개된 서명들과의 비교를 덧붙였어요.
+GRECO: Ottima iniziativa. La firma «G.», grande e tonda, non ha niente in comune con quella «V».
+> 훌륭한 시도입니다. 크고 둥근 «G.» 서명은 그 «V»와 공통점이 전혀 없어요.
+LUCA: Quindi non è la stessa mano?
+> 그럼 같은 손이 아니군요?
+GRECO: Sono due mani diverse, e posso dirlo con più sicurezza.
+> 두 손은 다르고, 더 확신하고 말할 수 있습니다.
+LUCA: Allora correggo una mia ipotesi: ieri sera pensavo che Galvani avesse scritto lui il cartoncino.
+> 그럼 제 가설을 정정합니다. 어제저녁 갈바니가 직접 카드를 썼다고 생각했어요.
+DARIO: Davvero? L'hai capito ieri sera?
+> 정말요? 어젯밤에 알았어요?
+LUCA: Ma l'ho visto portare il biglietto in sala, non scriverlo. Ho dato per scontato ciò che non avevo visto.
+> 하지만 카드를 홀로 가져오는 건 봤지만 쓰는 건 못 봤어요. 못 본 것을 당연하다고 여겼습니다.
+DARIO: Questo cambia il disegno, Luca.
+> 이러면 그림이 달라져요, 루카.
+LUCA: In che senso cambia il disegno?
+> 그림이 어떻게 달라진다는 거야?
+DARIO: Il Maestro scrive l'elenco di suo pugno, e anche il suo biglietto. Non ha un segretario.
+> 마에스트로는 명단도 자기 카드도 직접 써요. 비서도 없고요.
+LUCA: Trent'anni fa ha scritto «V» accanto a una gru gialla. La settimana scorsa «V.» per una sedia vuota.
+> 삼십 년 전엔 노란 크레인 옆에 «V»를 썼고, 지난주엔 빈 의자를 위해 «V.»를 썼어요.
+DARIO: E quindi? Cosa significa per noi?
+> 그래서요? 우리에겐 무슨 뜻이죠?
+LUCA: Chi corregge due righe dopo trent'anni ha paura, ha fretta, o ha cambiato idea su due uomini.
+> 삼십 년 뒤 두 줄을 고치는 사람은 두려웠거나 서둘렀거나 두 남자에 대한 생각을 바꾼 겁니다.
+GRECO: Su questo non mi esprimo: io leggo la carta, non il cuore degli uomini.
+> 그건 의견을 말하지 않겠습니다. 저는 종이를 읽지 사람의 마음을 읽지 않아요.
+LUCA: Capisco. Ma una sua osservazione, la prego.
+> 알겠습니다. 그래도 한 말씀만 해 주세요.
+GRECO: Però, da vecchia restauratrice: chi riscrive una sigla sopra una vecchia usa quasi sempre la mano che l'aveva scritta.
+> 하지만 늙은 복원사로서 말하죠. 옛 약호 위에 다시 쓰는 사람은 거의 항상 그것을 쓴 손으로 씁니다.
+LUCA: Perché lo fa, secondo lei?
+> 왜 그렇게 하는 걸까요?
+GRECO: Perché si fida solo di sé.
+> 자기 자신만 믿으니까요.
+LUCA: Mi basta, dottoressa. Resta da capire chi ha comprato quella carta nel novantatré.
+> 충분합니다, 박사님. 93년에 누가 그 종이를 샀는지 알아내는 일이 남았어요.
+GRECO: Ho cercato nei miei cataloghi: la lanterna sulle onde era il marchio della «Cartotecnica Ardizzone», di Bagheria, chiusa nel duemilauno.
+> 제 카탈로그를 뒤졌습니다. 물결 위 등불은 바게리아의 «카르토테크니카 아르디초네» 상표였고 2001년에 문을 닫았어요.
+LUCA: Ardizzone, quella di Bagheria?
+> 바게리아의 그 아르디초네요?
+GRECO: Mio nonno comprava da loro i quaderni per il negozio. Il disegno mi ha fatto un tuffo al cuore.
+> 제 할아버지가 가게 공책을 거기서 사 오셨어요. 그 무늬를 보고 가슴이 철렁했죠.
+DARIO: Bagheria, il suo paese: in questa storia anche le coincidenze hanno un indirizzo. Se hanno chiuso nel duemilauno, qualcuno ha conservato un registro, una fattura, qualcosa.
+> 박사님의 고향이네요. 이 이야기에선 우연에도 주소가 있어요. 2001년에 닫았다면 누군가 장부나 송장 같은 걸 보관했을 거예요.
+GRECO: Chi chiude una bottega così lascia le carte a un commercialista, a un curatore fallimentare, o a una nipote.
+> 그런 가게를 닫은 사람은 서류를 세무사나 파산 관재인, 손녀에게 남깁니다.
+LUCA: Allora dove cerchiamo per primo?
+> 그럼 어디부터 찾죠?
+GRECO: Cercate in tribunale e negli scantinati delle camere di commercio.
+> 법원과 상공회의소 지하 창고를 찾아보세요.
 # SCENE 9 — IL REGISTRO DEL CARTOLAIO
-LO BUE: Luca, sono io, e prima che tu dica una parola: sì, ho avuto la tua busta con la copia della ricevuta e la nota della dottoressa. Una catena perfetta, nemmeno un anello arrugginito. Mi sono commosso, e in Sicilia ci commuoviamo soltanto per i cannoli.
-> 루카, 나야, 네가 말하기 전에 먼저, 그래, 네가 보낸 영수증 사본과 박사님의 메모를 받았어. 완벽한 연쇄야, 녹슨 고리 하나 없어. 감동했어, 시칠리아에서는 칸놀리 앞에서만 감동하는데.
-LUCA: Una buona notizia dopo una settimana di polvere e lenti. Totò, ti dico subito: la cartotecnica era di Bagheria, si chiamava Ardizzone, ha chiuso nel duemilauno. Ti chiedo se hai un amico al tribunale fallimentare.
-> 먼지와 돋보기의 한 주 뒤에 온 좋은 소식이네. 토토, 바로 말할게. 그 문구 공방은 바게리아에 있었고 이름이 아르디초네, 2001년에 문을 닫았어. 파산 법원에 아는 사람 있어?
-LO BUE: Ho di meglio: ho una cugina di mia moglie che fa la cancelliera al tribunale, e che da vent'anni custodisce gli scatoloni dei fallimenti come se fossero reliquie. Le ho telefonato questa mattina con una scusa buona, e le ho portato una cassata come anticipo.
-> 더 좋은 게 있어. 아내의 사촌이 법원 서기인데 이십 년 동안 파산 서류 상자를 성물처럼 지키고 있어. 오늘 아침 그럴듯한 핑계를 대고 전화했고 선금으로 카사타를 갖다줬지.
-LUCA: Una cassata come anticipo: sono impressionato, e lieto di non averti come avversario in un processo. Che cosa ha trovato, tua cugina?
-> 카사타를 선금으로 주다니, 감탄했어. 법정에서 너를 상대하지 않아도 되어 다행이야. 사촌이 뭘 찾았어?
-LO BUE: Il registro delle vendite del novantatré e del novantaquattro, scritto a mano da un vecchio contabile con la calligrafia da pizzo. Ascolta: «dodici ottobre novantatré, quaranta risme di carta vergata anticata, filigrana lanterna e onda, consegna a Roma, Ufficio costumi e attrezzeria, Teatro dei Nobili, pagamento in contanti».
-> 93년과 94년 판매 장부야, 레이스 같은 필체의 늙은 경리가 손으로 쓴 거지. 들어 봐. «93년 10월 12일, 오래 보이게 만든 레이드지 사십 연, 워터마크 등불과 물결, 로마 배송, 극장 의상·소품 사무실, 칸막이석 극장, 현금 지불».
-LUCA: Il Teatro dei Nobili, a Roma. Quaranta risme, in contanti, a un ufficio costumi e attrezzeria: gente che di carta e di inchiostro se ne intende, e che custodisce armadi, bauli, copioni. Totò, ripeti il nome del compratore, per favore, parola per parola.
-> 로마의 칸막이석 극장. 사십 연을 현금으로, 의상·소품 사무실에. 종이와 잉크를 잘 아는 사람들이고 장롱과 궤짝과 대본을 지키는 곳이야. 토토, 구매자 이름을 한 마디씩 다시 말해 줘.
-LO BUE: Sul registro c'è soltanto «Ufficio costumi e attrezzeria», con un timbro rotondo sbiadito che non si legge. Ma in margine, a matita, il vecchio contabile ha scritto un appunto per se stesso: «chiede sempre di sistemare i colli per il guardaroba, non fa mai fattura». Un cliente che non vuole fatture è un cliente che non vuole lasciare un nome.
-> 장부에는 «의상·소품 사무실»뿐이고 읽을 수 없게 바랜 둥근 도장이 찍혀 있어. 하지만 여백에 늙은 경리가 자기를 위해 연필로 메모를 썼어. «늘 의상실용으로 포장해 달라고 하고, 세금계산서는 절대 안 끊는다.» 계산서를 안 끊는 고객은 이름을 남기고 싶지 않은 고객이야.
-LUCA: Un compratore che non lascia nome, e un teatro che per trent'anni è stato il magazzino della carta del Maestro. Totò, dimmi la verità da maresciallo: secondo te, la lanterna sul mare è il simbolo del teatro o della confraternita?
-> 이름을 남기지 않는 구매자, 그리고 삼십 년 동안 마에스트로 종이의 창고였던 극장. 토토, 마레샬로로서 솔직히 말해 줘. 바다 위 등불은 극장의 상징일까, 형제회의 상징일까?
-LO BUE: Io ti dico che un teatro ha il suo bravo lampadario e che i teatri più vecchi di Roma sono pieni di palchetti con la tendina e di porte che nessuno apre. Una confraternita che ama le sedie vuote si troverebbe benissimo in una galleria di sedie vuote.
-> 나는 극장에는 근사한 샹들리에가 있고 로마의 오래된 극장들은 커튼 달린 칸막이석과 아무도 열지 않는 문으로 가득하다고 말하겠어. 빈 의자를 좋아하는 형제회라면 빈 의자들의 회랑에서 아주 편안하겠지.
-LUCA: Una galleria di sedie vuote: il tuo mestiere ti ha reso un poeta, Totò. Passami la copia fotostatica del registro, per piacere, con il numero di pagina e il timbro della cancelleria, e dì a tua cugina che il prossimo anticipo sarà un cannolo mio.
-> 빈 의자들의 회랑이라니, 일이 널 시인으로 만들었네, 토토. 쪽 번호와 법원 서기실 도장이 찍힌 장부 복사본을 보내 줘. 그리고 사촌에게 다음 선금은 내가 칸놀로로 낸다고 전해 줘.
-LO BUE: Sta già partendo per Roma con il corriere dell'Arma, sigillata, con il verbale di prelievo e il nome della cancelliera. E ricordati una cosa che i miei nonni ripetevano sempre: la carta arriva dopo, ma non tradisce mai.
-> 헌병대 택배 편으로 벌써 로마로 가고 있어, 봉인하고 반출 조서와 서기 이름을 붙여서. 그리고 우리 조부모님이 늘 하시던 말씀을 기억해. 종이는 늦게 도착하지만 절대 배신하지 않는다.
-VITTORIA: Luca, scusa se mi intrometto nella vostra conversazione, ma Dario mi ha messo in vivavoce. Ho sentito «Teatro dei Nobili» e vorrei sapere, prima di cena, chi tra noi ha il coraggio di chiedere a tuo padre un'ora del suo tempo.
-> 루카, 대화에 끼어들어 미안하지만 다리오가 스피커폰을 켰어. «칸막이석 극장»이라는 말을 들었고, 저녁 전에 우리 중 누가 아버지께 한 시간만 내 달라고 부탁할 용기가 있는지 알고 싶어.
-LUCA: Io, direttrice, e senza mentire: non gli dirò che cosa stiamo facendo, soltanto che ho incontrato un nome di teatro e che ho bisogno di un suggeritore. Mio padre è un uomo che non resiste a una battuta ben posta, e la battuta è questa: «suggeritore cercasi».
-> 접니다, 국장님, 거짓말은 하지 않고요. 우리가 뭘 하는지는 말씀드리지 않고, 극장 이름을 하나 만났고 프롬프터가 필요하다고만 할게요. 아버지는 잘 놓인 대사를 거부하지 못하시고, 그 대사가 «프롬프터 구함»이거든요.
-VITTORIA: Bene, ma ricordati la mia regola: la tua famiglia non entra nell'operazione, entra nella tua cena. Parlagli come a un padre che ama il teatro, non come a una fonte.
-> 좋아, 하지만 내 규칙을 기억해. 네 가족은 작전에 들어오지 않고 네 저녁 식사에 들어올 뿐이야. 아버지에게는 정보원이 아니라 극장을 사랑하는 아버지로서 말해.
-
+LO BUE: Luca, sono io. Ho ricevuto la copia della ricevuta e la nota della dottoressa.
+> 루카, 나야. 영수증 사본과 박사님 메모를 받았어.
+LUCA: Spero tutto in regola.
+> 다 규정대로였길 바라.
+LO BUE: Una catena perfetta, nemmeno un anello arrugginito. In Sicilia ci commuoviamo solo per i cannoli, ma mi sono commosso.
+> 완벽한 연쇄야, 녹슨 고리 하나 없어. 시칠리아에선 칸놀리 앞에서만 감동하는데 감동했어.
+LUCA: Bene. La cartotecnica era di Bagheria, si chiamava Ardizzone, ha chiuso nel duemilauno. Hai un amico al tribunale fallimentare?
+> 좋네. 그 문구 공방은 바게리아의 아르디초네이고 2001년에 문을 닫았어. 파산 법원에 아는 사람 있어?
+LO BUE: Meglio: una cugina di mia moglie fa la cancelliera e custodisce gli scatoloni dei fallimenti come reliquie.
+> 더 좋은 게 있어. 아내의 사촌이 법원 서기인데 파산 서류 상자를 성물처럼 지켜.
+LUCA: Una cancelliera? E poi?
+> 서기라고? 그다음은?
+LO BUE: Stamattina le ho telefonato e le ho portato una cassata come anticipo.
+> 오늘 아침 전화하고 선금으로 카사타를 갖다줬지.
+LUCA: Sono impressionato. Che cosa ha trovato?
+> 감탄했어. 뭘 찾았대?
+LO BUE: Il registro delle vendite del novantatré, scritto a mano da un vecchio contabile. Ascolta.
+> 93년 판매 장부야, 늙은 경리가 손으로 썼지. 들어 봐.
+LUCA: Leggi pure, ti ascolto.
+> 읽어 줘, 듣고 있어.
+LO BUE: «Dodici ottobre novantatré, quaranta risme di carta vergata anticata, filigrana lanterna e onda.»
+> «93년 10월 12일, 오래 보이게 만든 레이드지 사십 연, 워터마크 등불과 물결.»
+LO BUE: «Consegna a Roma, Ufficio costumi e attrezzeria, Teatro dei Nobili. Pagamento in contanti.»
+> «로마 배송, 의상·소품 사무실, 칸막이석 극장. 현금 지불.»
+LUCA: Il Teatro dei Nobili, a Roma. Ripeti il nome del compratore, parola per parola.
+> 로마의 칸막이석 극장이라. 구매자 이름을 한 마디씩 다시 말해 줘.
+LO BUE: C'è solo «Ufficio costumi e attrezzeria», con un timbro rotondo sbiadito. In margine, a matita, il contabile ha scritto: «non fa mai fattura».
+> «의상·소품 사무실»뿐이고, 읽을 수 없게 바랜 둥근 도장이 있어. 여백에 경리가 연필로 썼어. «세금계산서는 절대 안 끊는다.»
+LUCA: Un cliente che non vuole fatture è un cliente che non vuole lasciare un nome.
+> 계산서를 안 끊는 고객은 이름을 남기고 싶지 않은 고객이지.
+LO BUE: Esatto: niente fattura, niente nome.
+> 맞아, 계산서가 없으면 이름도 없지.
+LUCA: Secondo te, la lanterna sul mare è il simbolo del teatro o della confraternita?
+> 마레샬로로서 말해 줘. 바다 위 등불은 극장의 상징일까, 형제회의 상징일까?
+LO BUE: I teatri vecchi di Roma sono pieni di palchetti con la tendina e di porte che nessuno apre.
+> 로마의 오래된 극장들은 커튼 달린 칸막이석과 아무도 안 여는 문으로 가득해.
+LUCA: E per la confraternita che vuol dire?
+> 그럼 형제회에는 무슨 뜻이야?
+LO BUE: Una confraternita che ama le sedie vuote si troverebbe benissimo in una galleria di sedie vuote.
+> 빈 의자를 좋아하는 형제회라면 빈 의자들의 회랑이 아주 편하겠지.
+LUCA: Il tuo mestiere ti ha reso un poeta. Mandami la copia del registro, con il numero di pagina e il timbro.
+> 일이 널 시인으로 만들었네. 쪽 번호와 도장이 찍힌 장부 복사본을 보내 줘.
+LO BUE: Sta già partendo per Roma con il corriere dell'Arma, sigillata, con il verbale di prelievo.
+> 헌병대 택배 편으로 벌써 로마로 가고 있어, 봉인하고 반출 조서를 붙여서.
+LUCA: Grazie, Totò, sei prezioso.
+> 고마워, 토토, 넌 소중해.
+LO BUE: Ricorda quello che dicevano i miei nonni: la carta arriva dopo, ma non tradisce mai.
+> 우리 조부모님 말씀을 기억해. 종이는 늦게 도착하지만 절대 배신하지 않는다.
+VITTORIA: Luca, scusa se mi intrometto: Dario mi ha messo in vivavoce. Ho sentito «Teatro dei Nobili».
+> 루카, 끼어들어 미안해. 다리오가 스피커폰을 켰어. «칸막이석 극장»이라는 말을 들었어.
+LUCA: Sì, direttrice, la sento bene.
+> 네, 국장님, 잘 들려요.
+VITTORIA: Chi di noi ha il coraggio di chiedere a tuo padre un'ora del suo tempo?
+> 우리 중 누가 네 아버지께 한 시간만 내 달라고 부탁할 용기가 있을까?
+LUCA: Io, direttrice, e senza mentire. Gli dirò solo che ho incontrato un nome di teatro e mi serve un suggeritore.
+> 접니다, 국장님, 거짓말은 안 하고요. 극장 이름을 하나 만났고 프롬프터가 필요하다고만 할게요.
+VITTORIA: E come lo convinci?
+> 어떻게 설득할 건데?
+LUCA: Mio padre non resiste a una battuta ben posta: «suggeritore cercasi».
+> 아버지는 잘 놓인 대사를 못 이기세요. «프롬프터 구함».
+VITTORIA: Bene. Ma ricorda: la tua famiglia non entra nell'operazione, entra nella tua cena.
+> 좋아. 하지만 기억해. 네 가족은 작전에 들어오지 않고 네 저녁 식사에 들어올 뿐이야.
+LUCA: Cioè? Spiegami meglio.
+> 무슨 뜻이죠? 더 설명해 주세요.
+VITTORIA: Parlagli come a un padre che ama il teatro, non come a una fonte.
+> 아버지께는 정보원이 아니라 극장을 사랑하는 아버지로서 말해.
 # SCENE 10 — LA TELEFONATA DEL SUGGERITORE
-ALDO: Pronto? Chi parla? Ah, sei tu, Luca, e a quest'ora, prima del telegiornale. Dimmi subito se muore qualcuno, perché a questa età le telefonate della sera sono come i campanelli dei cinema: o annunciano lo spettacolo o chiedono di uscire.
-> 여보세요? 누구세요? 아, 너구나, 루카, 뉴스 시작 전에 이 시간이라니. 누가 죽었는지부터 말해라, 이 나이엔 저녁 전화가 극장의 종소리 같아서 공연을 알리거나 나가라는 뜻이거든.
-LUCA: Nessuno è morto, papà, e per fortuna il sipario è ancora chiuso. Volevo chiederti una cosa da suggeritore a suggeritore, se mi concedi questa spavalderia: conosci un teatro che si chiama Teatro dei Nobili, qui a Roma?
-> 아무도 안 죽었어요, 아빠, 다행히 막은 아직 닫혀 있어요. 뻔뻔하게 말해서 프롬프터끼리 하나 묻고 싶어요. 로마에 «칸막이석 극장»이라는 극장을 아세요?
-ALDO: Il Teatro dei Nobili? Luca, mi hai chiesto se conosco il Colosseo. Era un piccolo teatro all'italiana, tutto a palchetti di legno dipinto, con un lampadario enorme e una buca del suggeritore che sembrava una scatola da gioielli. Ci ho lavorato trent'anni, in buca, e ne conosco ogni asse.
-> 칸막이석 극장? 루카, 콜로세움을 아냐고 물은 거나 마찬가지야. 이탈리아식의 작은 극장이었지, 온통 채색한 나무 칸막이석에 거대한 샹들리에가 있고 프롬프터 박스는 보석함 같았어. 거기서 프롬프터 박스에서 삼십 년을 일했고 판자 하나하나까지 안단다.
-LUCA: Trent'anni, e non me l'hai mai detto. Dimmi un'altra cosa, papà, senza che ti spieghi il perché: in quel teatro, l'ufficio costumi e attrezzeria chi lo gestiva? E se ci compravano carta per i copioni, chi decideva quale?
-> 삼십 년이나 일하셨는데 말씀 안 하셨네요. 하나 더 말씀해 주세요, 왜인지는 설명 안 드리고요. 그 극장의 의상·소품 사무실은 누가 운영했나요? 그리고 대본용 종이를 샀다면 누가 어떤 걸 정했죠?
-ALDO: L'ufficio costumi era un regno, e il re era un vecchio sarto di nome Orlando, che teneva le chiavi dei bauli e non parlava con nessuno, nemmeno con il direttore. Quanto alla carta, aspetta, aspetta, mi ricordo qualcosa: carta color panna, pesante, con una lanterna sul mare, perché il primo direttore di scena era un marinaio mancato.
-> 의상 사무실은 왕국이었고 왕은 올란도라는 늙은 재단사였어. 궤짝 열쇠를 쥐고 아무와도, 심지어 극장장과도 말을 안 했지. 종이는, 잠깐, 잠깐, 뭔가 기억나는구나. 크림색 두꺼운 종이, 바다 위 등불, 첫 무대감독이 못 이룬 선원이었으니까.
-LUCA: Papà, ti prego, ripeti quello che hai appena detto, e se puoi, scrivilo, perché sto per scrivere io. Una lanterna sul mare. Il primo direttore di scena era un marinaio mancato: ricordi come si chiamava?
-> 아빠, 방금 하신 말씀을 다시 해 주세요, 가능하면 쓰세요, 저도 쓰려고 하니까요. 바다 위 등불. 첫 무대감독이 못 이룬 선원이었다고요. 이름이 기억나세요?
-ALDO: Mi stai facendo un interrogatorio, figlio mio, e io sono uno di quelli che rispondono meglio davanti a un piatto. Domenica, dopo le lasagne di tua madre, io ti racconto tutto: il teatro, i palchetti, gli armadi, e una porta piccola dietro il palco che non apriva mai nessuno.
-> 날 심문하는구나, 아들아, 난 접시를 앞에 두고 더 잘 대답하는 사람이다. 일요일에 네 엄마 라자냐를 먹고 나서 전부 이야기해 주마. 극장, 칸막이석, 장롱들, 그리고 무대 뒤의 아무도 안 여는 작은 문까지.
-LUCA: Una porta piccola dietro il palco: papà, me lo ricorderò finché campo. Domenica sarò lì con una bottiglia di vino e il quaderno, e ti prego solo di non dire niente di questa telefonata a nessuno, nemmeno a mamma.
-> 무대 뒤의 작은 문이라, 아빠, 평생 기억할게요. 일요일에 와인 한 병과 공책을 들고 갈게요. 그리고 이 전화는 누구에게도, 엄마에게도 말하지 말아 주세요.
-ALDO: Sono un uomo di teatro, Luca: ho tenuto per quarant'anni il segreto di mille battute dimenticate dagli attori, quindi un segreto di mia moglie è il minimo che io possa fare. Ma ti avviso: se tua madre ci scopre, la colpa sarà tua e l'applauso mio.
-> 난 극장 사람이다, 루카. 사십 년 동안 배우들이 잊은 천 개의 대사를 비밀로 지켜 왔으니 아내 몰래 하는 비밀쯤은 기본이지. 하지만 미리 말해 둔다, 네 엄마에게 들키면 잘못은 네 것이고 박수는 내 것이다.
-LUCA: Accetto la parte del colpevole, e ti prometto che lo spettacolo valga il biglietto. Buonanotte, papà, e se senti rumori nel palazzo, non aprire a nessuno, nemmeno al postino, finché non hai sentito la parola «Sipario».
-> 죄인 역을 맡을게요, 공연이 입장권 값을 하도록 약속하죠. 안녕히 주무세요, 아빠. 그리고 건물에서 소리가 나더라도 «시파리오»라는 말을 듣기 전에는 우편배달부에게도 열어 주지 마세요.
-ALDO: «Sipario»: la parola d'ordine della nostra famiglia. Mi piace, ha la dignità di una battuta finale e il sapore di un ultimo atto. Dormi bene, figlio mio, e sogna un pubblico gentile.
-> «시파리오», 우리 가족의 암호. 마음에 들어, 마지막 대사 같은 품위와 마지막 막의 맛이 있구나. 잘 자라, 아들아, 그리고 친절한 관객을 꿈꾸렴.
-LUCA: Buonanotte, papà. Sul tavolo ho una busta con la copia del registro del cartolaio, e in testa una lanterna che tremola sulle onde. Un teatro piccolo, una porta che nessuno apre, e una carta che ha aspettato trent'anni per farsi riconoscere: domenica a pranzo comincio da lì.
-> 안녕히 주무세요, 아빠. 탁자 위에는 문구상 장부 사본이 든 봉투가 있고, 머릿속에는 물결 위에서 흔들리는 등불이 있어요. 작은 극장, 아무도 안 여는 문, 그리고 알아봐 주기를 삼십 년 기다린 종이. 일요일 점심 때 거기서 시작할게요.
+ALDO: Pronto? Ah, sei tu, Luca, a quest'ora, prima del telegiornale.
+> 여보세요? 아, 너구나, 루카, 뉴스 시작 전 이 시간에.
+LUCA: Ciao, papà. Spero di non disturbare.
+> 안녕하세요, 아빠. 방해가 아니길 바라요.
+ALDO: Muore qualcuno? A questa età, le telefonate della sera sono come i campanelli dei cinema.
+> 누가 죽었니? 이 나이엔 저녁 전화가 극장의 종소리 같단다.
+LUCA: Nessuno è morto, papà. Il sipario è ancora chiuso. Una domanda da suggeritore a suggeritore: conosci il Teatro dei Nobili, qui a Roma?
+> 아무도 안 죽었어요, 아빠. 막은 아직 닫혀 있어요. 프롬프터끼리 하나 묻고 싶어요. 로마의 «칸막이석 극장»을 아세요?
+ALDO: Il Teatro dei Nobili? Mi chiedi se conosco il Colosseo! Un piccolo teatro all'italiana, tutto a palchetti di legno dipinto, con un lampadario enorme.
+> 칸막이석 극장? 콜로세움을 아냐고 묻는 거나 마찬가지구나! 이탈리아식 작은 극장이었지. 온통 채색한 나무 칸막이석에 거대한 샹들리에가 있었어.
+LUCA: E la buca del suggeritore?
+> 프롬프터 박스는요?
+ALDO: La buca del suggeritore sembrava una scatola da gioielli. Ci ho lavorato trent'anni.
+> 프롬프터 박스는 보석함 같았고. 거기서 삼십 년을 일했단다.
+LUCA: Trent'anni, e non me l'hai mai detto! Chi gestiva l'ufficio costumi e attrezzeria?
+> 삼십 년이나 일하셨는데 말씀 안 하셨네요! 의상·소품 사무실은 누가 운영했어요?
+ALDO: Era un regno. Il re era un vecchio sarto, Orlando, che teneva le chiavi dei bauli. Non parlava con nessuno, nemmeno con il direttore.
+> 왕국이었지. 왕은 올란도라는 늙은 재단사였고 궤짝 열쇠를 쥐고 있었어. 아무와도, 극장장과도 말을 안 했지.
+LUCA: E la carta per i copioni?
+> 대본용 종이는요?
+ALDO: Aspetta, mi ricordo qualcosa: carta color panna, pesante, con una lanterna sul mare. Il primo direttore di scena era un marinaio mancato.
+> 잠깐, 기억나는구나. 크림색 두꺼운 종이, 바다 위 등불이 있었어. 첫 무대감독이 못 이룬 선원이었으니까.
+LUCA: Ricordi come si chiamava?
+> 이름이 기억나세요?
+ALDO: Mi stai facendo un interrogatorio, figlio mio. Rispondo meglio davanti a un piatto.
+> 날 심문하는구나, 아들아. 난 접시 앞에서 더 잘 대답한단다.
+LUCA: Quindi domenica, dopo le lasagne?
+> 그럼 일요일 라자냐 뒤에요?
+ALDO: Domenica, dopo le lasagne di tua madre, ti racconto tutto: i palchetti, gli armadi, e una porta piccola dietro il palco.
+> 일요일에 네 엄마 라자냐를 먹고 전부 얘기해 주마. 칸막이석, 장롱, 그리고 무대 뒤의 작은 문까지.
+LUCA: Una porta piccola dietro il palco. Domenica sarò lì con una bottiglia di vino e il quaderno.
+> 무대 뒤의 작은 문이라. 일요일에 와인 한 병과 공책을 들고 갈게요.
+ALDO: Ti aspetto, con l'appetito.
+> 식욕을 챙겨서 기다리마.
+LUCA: Ti prego solo di non dire niente di questa telefonata a nessuno, nemmeno a mamma.
+> 이 전화는 누구에게도, 엄마에게도 말하지 말아 주세요.
+ALDO: Sono un uomo di teatro: ho tenuto il segreto di mille battute dimenticate. Ma se tua madre ci scopre, la colpa sarà tua e l'applauso mio.
+> 난 극장 사람이다. 천 개의 잊힌 대사를 비밀로 지켜 왔어. 하지만 네 엄마에게 들키면 잘못은 네 것이고 박수는 내 것이다.
+LUCA: Accetto la parte del colpevole. Se senti rumori nel palazzo, non aprire a nessuno, nemmeno al postino. Non finché non senti la parola «Sipario».
+> 죄인 역을 맡을게요. 건물에서 소리가 나도 우편배달부에게도 열어 주지 마세요. «시파리오»라는 말을 듣기 전에는요.
+ALDO: «Sipario»: la parola d'ordine della nostra famiglia. Ha la dignità di una battuta finale. Dormi bene, figlio mio, e sogna un pubblico gentile.
+> «시파리오», 우리 가족의 암호. 마지막 대사 같은 품위가 있구나. 잘 자라, 아들아, 친절한 관객을 꿈꾸렴.
+LUCA: Buonanotte, papà. Sul tavolo ho la copia del registro, e in testa una lanterna sulle onde.
+> 안녕히 주무세요, 아빠. 탁자엔 장부 사본이, 머릿속엔 물결 위에서 흔들리는 등불이 있어요.
+ALDO: Buonanotte, figlio mio. Sipario!
+> 잘 자라, 아들아. 시파리오!
+LUCA: Un teatro piccolo, una porta che nessuno apre, e una carta che ha aspettato trent'anni per farsi riconoscere. Domenica a pranzo comincio da lì.
+> 작은 극장, 아무도 안 여는 문, 알아봐 주기를 삼십 년 기다린 종이. 일요일 점심에 거기서 시작할게요.
 
 # EXPRESSIONS
 non esageri con le metafore | 비유를 과하게 쓰지 마세요 | 정중한 완곡 제지
@@ -369,9 +778,10 @@ catena di custodia | 증거물 보관 연쇄 | 건네줄 때마다 서명을 남
 ricevuta di deposito | 보관 영수증 | 증거물 인계 서류
 compatibile con | ~와 양립 가능한, ~와 부합하는 | 감정서의 신중한 표현
 con le sue riserve | 유보 조건과 함께 | 단정하지 않는 표현
-Mi consegni i fogli in due fasi |  종이를 두 번에 나누어 주세요. | 정중한 지시
-Ci fa una cortesia? | 부탁 하나 들어 주시겠어요? | 정중한 부탁
-Preferisco un «probabilmente» onesto | 정직한 «아마도»가 낫다 | 선호 표현
+mi consegni i fogli in due fasi | 종이를 두 번에 나누어 주세요 | 정중한 지시
+ci fa una cortesia? | 부탁 하나 들어 주시겠어요? | 정중한 부탁
+preferisco un «probabilmente» onesto | 정직한 «아마도»가 낫다 | 선호 표현
 fare il misterioso | 신비로운 척하다 | 일상 관용구
 carta da musica | 악보 종이 (파네 카라자우의 별명) | 먹을 수 있는 종이 농담
 un cliente che non vuole fatture | 계산서를 원하지 않는 고객 | 이름을 남기지 않는 구매자 비유
+
