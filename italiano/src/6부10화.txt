@@ -7,7 +7,7 @@ subtitle: 6월 8~9일 칼라브리아 — 새벽 바의 커피, 현장 수첩의
 level: A2 일상 + B1 서사 + B2 전문(현장 실사)
 setting: 6월 8일(월) 06:40 국도변 바 → 07:30 토렌테 알라코 인근 시범 구간(공사 현장) 앞 → 10:00 차 안 수첩 정리 → 12:30 현장 정문 앞 길가 대화 → 15:00 마을 성당 사제관 → 20:00 농가 식당 저녁 → 22:00 알도의 전화 → 6월 9일(화) 06:15 현장 입구 → 09:30 바 → 14:00 현장 트레일러 옆
 technique: 현장 실사 — ① 서류(안내판·신고 인원·신고 장비)와 현장(실제 인원·장비)을 두 열로 따로 적는다, ② 수첩에는 본 것·들은 것·추측을 구분하고 시각·장소를 기록한다, ③ 인원은 같은 시각 같은 문에서 두 번 센다, ④ 장비의 번호판·제작번호·소유자 스티커는 공공 도로에서 보이는 만큼만 기록한다, ⑤ 안전 표지(헬멧·울타리·통로·소화기)는 «있다/없다»만 적고 판단은 전문가에게 넘긴다, ⑥ 노동자에게는 질문 대신 허락을 먼저 구하고, 이름과 월급 이야기를 강요하지 않으며, 보호할 수 있는 경로를 알려 준다.
-note: 6월 8~9일, 칼라브리아의 토렌테 알라코 인근에서는 입찰과 별개로 먼저 낙찰된 «시범 구간(cantiere pilota)» 공사가 진행 중이고, 루카와 카밀라와 난도는 공공 도로에서 보이는 만큼만 보며 안내판과 실제 인원·장비를 대조합니다. 현장 실사는 서류에 적힌 인원과 장비를 눈으로 본 현장과 나란히 놓고, 노동자의 이야기를 존중하는 말투로 듣되 본 것·들은 것·추측을 수첩에서 분리하는 기술입니다. 모든 인물·기관·기업·사건은 허구이며 실제와 무관하고, 특정 정당이나 인물을 지지하거나 반대하지 않습니다. 표현 초점: 현장을 묘사하는 말(a campione, risulta, dal vivo, in regola)과 조심스럽게 청하는 말(se non le dispiace, posso chiederle, senza impegno).
+note: 6월 8~9일, 칼라브리아의 토렌테 알라코 인근에서는 입찰과 별개로 먼저 낙찰된 «시범 구간(cantiere pilota)» 공사가 진행 중이고, 루카와 카밀라와 난도는 공공 도로에서 보이는 만큼만 보며 안내판과 실제 인원·장비를 대조합니다. 현장 실사는 서류에 적힌 인원과 장비를 눈으로 본 현장과 나란히 놓고, 노동자의 이야기를 존중하는 말투로 듣되 본 것·들은 것·추측을 수첩에서 분리하는 기술입니다. 모든 인물·기관·기업·사건은 허구이며 실제와 무관하고, 특정 정당이나 인물을 지지하거나 반대하지 않습니다. 표현 초점: 현장을 묘사하는 말(a campione, risulta, dal vivo, in regola)과 조심스럽게 청하는 말(se non le dispiace, posso chiederle, senza impegno). 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 6부 «Appalti d'oro» 11화: 6월 15일 월요일 로마. 현장 반장이 건넨 «목요일마다 루가노에서 오는 기술자»라는 말과 트레일러 옆의 스위스 번호판. 팀은 SAAM 내부에서 서류를 아는 사람, 법무 과장 발렌티나 오르시니와 마주 앉아 제보자를 어떻게 보호하며 들을지 배웁니다.
 
 # CAST
@@ -27,311 +27,1043 @@ ADELINA | 아델리나 — 농가 식당 «Agriturismo Il Gelso»의 안주인, 
 ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터, 수첩 이야기에 극장 대본의 «분철 노트»를 끌어오는 사람
 
 # SCENE 1 — L'ALBA AL BAR DELLA FIUMARA [일상]
-TINA: Buongiorno a voi! Ecco due facce che non ho mai visto, ma conosco subito il tipo: il tipo che ha dormito poco e deve guidare molto. Vi faccio due caffè, e con questi, fidatevi, un cornetto alla marmellata di bergamotto che a Roma non esiste.
-> 안녕하세요! 처음 보는 얼굴 두 분인데 어떤 분들인지 금방 알겠어요. 잠은 적게 자고 운전은 많이 해야 하는 분들이죠. 커피 두 잔 드릴게요. 그리고 믿으세요, 로마에는 없는 베르가모트 잼 크루아상도요.
-LUCA: Signora, il caffè lo vorrei bollente, e la tazzina scaldata, non soltanto citata. Il mio amico dice che a quest'ora un uomo vive di caffeina e di speranza, e io, se posso scegliere, preferisco la caffeina.
-> 아주머니, 커피는 뜨겁게 해 주세요. 잔도 그냥 말만 하지 말고 진짜 데워서요. 제 친구 말로는 이 시간에 사람은 카페인과 희망으로 산대요. 고를 수 있다면 저는 카페인이 좋아요.
-NANDO: E io, per rispetto verso il bergamotto, lo prendo con il cornetto e anche con una domanda: signora, il cantiere lungo il torrente, quello nuovo con le reti arancioni, apre sempre a quest'ora? Perché abbiamo un appuntamento con un'amica che deve fotografare un muro, e non vorrei arrivare quando il muro è già sparito.
-> 저는 베르가모트에 대한 예의로 크루아상과 함께 질문도 하나 드시겠어요. 아주머니, 주황색 그물이 둘러진 토렌테 옆의 새 공사 현장은 항상 이 시간에 시작해요? 벽을 촬영해야 하는 친구와 약속이 있는데 벽이 이미 사라진 뒤에 도착하고 싶지는 않아서요.
-TINA: Alle sette in punto, sempre: i camion cominciano a passare davanti al mio bar già alle sei e mezza, e qui bevono tutti il caffè in piedi, in fretta, senza sedersi. Il muro, comunque, tranquilli: è a secco, è della fine dell'Ottocento, e gli operai ci camminano intorno come se fosse una cosa viva.
-> 정각 7시요, 항상요. 트럭은 6시 반부터 우리 바 앞을 지나가고, 다들 앉지도 않고 서서 후다닥 마셔요. 그런데 벽은 걱정 마세요. 마른 돌담이고 19세기 말 것이고, 인부들은 마치 살아 있는 것처럼 그 둘레를 돌아다녀요.
-CAMILLA: Una cosa viva è la definizione più bella che abbia sentito di un muro a secco, signora, e lo dico da persona che i muri li studia con la lente. Mi permette di chiederle una cosa, senza impegno? Gli operai del cantiere vengono qui ogni mattina, oppure hanno un loro posto, un furgone, una mensa?
-> 살아 있는 것이라니, 마른 돌담에 대해 들어 본 가장 아름다운 정의네요, 아주머니. 돌로 벽을 확대경으로 들여다보는 사람으로서 하는 말이에요. 부담 없이 하나 여쭤도 될까요? 현장 인부들은 매일 아침 여기 오나요, 아니면 자기들 자리나 승합차나 식당이 따로 있나요?
-TINA: Alcuni vengono, altri no: i locali passano da me e pagano il caffè con le monetine, quelli che arrivano con il furgone bianco scendono direttamente al cancello. E poi c'è il capo, un uomo serio che si chiama Gregorio, che prende sempre un caffè lungo e lo beve guardando il cielo come se aspettasse una risposta.
-> 일부는 오고 일부는 안 와요. 동네 사람들은 우리 바에 들러 잔돈으로 커피값을 내고, 흰 승합차로 오는 사람들은 곧바로 정문에서 내려요. 그리고 그레고리오라는 진지한 반장이 있는데, 늘 룽고 한 잔을 하늘을 보며 마셔요. 마치 대답을 기다리는 사람처럼요.
-LUCA: Grazie, signora, e mi scusi se faccio il pignolo: il furgone bianco, quello grande, lo vede passare tutti i giorni, o solo certi giorni? Lo chiedo perché, per un rilievo, so che i giorni contano più degli orari.
-> 고맙습니다, 아주머니. 꼼꼼하게 구는 걸 용서하세요. 그 큰 흰 승합차는 매일 지나가는 걸 보세요, 아니면 어떤 날만요? 조사에서는 시간보다 날이 더 중요하다는 걸 알아서 여쭙는 거예요.
-TINA: Tutti i giorni feriali, e il sabato fino a mezzogiorno. Tre mesi fa i furgoni erano due, adesso ne passa uno solo, ma a volte lo vedo fermarsi dietro la curva a far scendere gente, e mi sono sempre chiesta perché non scendano davanti al cancello come tutti.
-> 평일은 매일이고 토요일은 정오까지요. 석 달 전에는 승합차가 두 대였는데 지금은 한 대만 지나가요. 그런데 가끔 커브 뒤에 서서 사람들을 내리게 하는 걸 봐요. 왜 다들처럼 정문 앞에서 내리지 않는지 늘 궁금했어요.
-NANDO: Questo, signora, è il tipo di domanda che a Napoli si risolve con un caffè e che qui probabilmente si risolve con un cornetto in più. Il conto, per favore: due caffè, due cornetti, e metta anche un cornetto per l'amica fotografa, che è la persona più testarda che conosco.
-> 아주머니, 이건 나폴리에서라면 커피 한 잔으로 풀리고 여기서라면 아마 크루아상 하나 더로 풀리는 종류의 질문이에요. 계산서 부탁해요. 커피 두 잔, 크루아상 두 개, 그리고 사진 찍는 친구 몫으로 하나 더요. 제가 아는 가장 고집 센 사람이거든요.
+TINA: Buongiorno a voi! Ecco due facce che non ho mai visto, ma conosco subito il tipo: il tipo che ha dormito poco e deve guidare molto.
+> 안녕하세요! 처음 보는 얼굴 두 분인데 어떤 분들인지 금방 알겠어요. 잠은 적게 자고 운전은 많이 해야 하는 분들이죠.
+TINA: Vi faccio due caffè, e con questi, fidatevi, un cornetto alla marmellata di bergamotto che a Roma non esiste.
+> 커피 두 잔 드릴게요. 그리고 믿으세요, 로마에는 없는 베르가모트 잼 크루아상도요.
+LUCA: Signora, il caffè lo vorrei bollente, e la tazzina scaldata, non soltanto citata.
+> 아주머니, 커피는 뜨겁게 해 주세요. 잔도 그냥 말만 하지 말고 진짜 데워서요.
+LUCA: Il mio amico dice che a quest'ora un uomo vive di caffeina e di speranza, e io, se posso scegliere, preferisco la caffeina.
+> 제 친구 말로는 이 시간에 사람은 카페인과 희망으로 산대요. 고를 수 있다면 저는 카페인이 좋아요.
+NANDO: E io, per rispetto verso il bergamotto, lo prendo con il cornetto e anche con una domanda: signora,
+> 저는 베르가모트에 대한 예의로 크루아상과 함께 질문도 하나 드시겠어요.
+NANDO: il cantiere lungo il torrente, quello nuovo con le reti arancioni, apre sempre a quest'ora?
+> 아주머니, 주황색 그물이 둘러진 토렌테 옆의 새 공사 현장은 항상 이 시간에 시작해요?
+NANDO: Perché abbiamo un appuntamento con un'amica che deve fotografare un muro, e non vorrei arrivare quando il muro è già sparito.
+> 벽을 촬영해야 하는 친구와 약속이 있는데 벽이 이미 사라진 뒤에 도착하고 싶지는 않아서요.
+TINA: Alle sette in punto, sempre: i camion cominciano a passare davanti al mio bar già alle sei e mezza,
+> 정각 7시요, 항상요. 트럭은 6시 반부터 우리 바 앞을 지나가고,
+TINA: e qui bevono tutti il caffè in piedi, in fretta, senza sedersi.
+> 다들 앉지도 않고 서서 후다닥 마셔요. 그런데 벽은 걱정 마세요.
+TINA: Il muro, comunque, tranquilli: è a secco, è della fine dell'Ottocento, e gli operai ci camminano intorno come se fosse una cosa viva.
+> 마른 돌담이고 19세기 말 것이고, 인부들은 마치 살아 있는 것처럼 그 둘레를 돌아다녀요.
+CAMILLA: Una cosa viva è la definizione più bella che abbia sentito di un muro a secco, signora,
+> 살아 있는 것이라니, 마른 돌담에 대해 들어 본 가장 아름다운 정의네요, 아주머니.
+CAMILLA: e lo dico da persona che i muri li studia con la lente.
+> 돌로 벽을 확대경으로 들여다보는 사람으로서 하는 말이에요.
+CAMILLA: Mi permette di chiederle una cosa, senza impegno?
+> 부담 없이 하나 여쭤도 될까요?
+CAMILLA: Gli operai del cantiere vengono qui ogni mattina, oppure hanno un loro posto, un furgone, una mensa?
+> 현장 인부들은 매일 아침 여기 오나요, 아니면 자기들 자리나 승합차나 식당이 따로 있나요?
+TINA: Alcuni vengono, altri no: i locali passano da me e pagano il caffè con le monetine,
+> 일부는 오고 일부는 안 와요. 동네 사람들은 우리 바에 들러 잔돈으로 커피값을 내고,
+TINA: quelli che arrivano con il furgone bianco scendono direttamente al cancello.
+> 흰 승합차로 오는 사람들은 곧바로 정문에서 내려요.
+TINA: E poi c'è il capo, un uomo serio che si chiama Gregorio,
+> 그리고 그레고리오라는 진지한 반장이 있는데,
+TINA: che prende sempre un caffè lungo e lo beve guardando il cielo come se aspettasse una risposta.
+> 늘 룽고 한 잔을 하늘을 보며 마셔요. 마치 대답을 기다리는 사람처럼요.
+LUCA: Grazie, signora, e mi scusi se faccio il pignolo: il furgone bianco, quello grande, lo vede passare tutti i giorni, o solo certi giorni?
+> 고맙습니다, 아주머니. 꼼꼼하게 구는 걸 용서하세요. 그 큰 흰 승합차는 매일 지나가는 걸 보세요, 아니면 어떤 날만요?
+LUCA: Lo chiedo perché, per un rilievo, so che i giorni contano più degli orari.
+> 조사에서는 시간보다 날이 더 중요하다는 걸 알아서 여쭙는 거예요.
+TINA: Tutti i giorni feriali, e il sabato fino a mezzogiorno.
+> 평일은 매일이고 토요일은 정오까지요.
+TINA: Tre mesi fa i furgoni erano due, adesso ne passa uno solo,
+> 석 달 전에는 승합차가 두 대였는데 지금은 한 대만 지나가요.
+TINA: ma a volte lo vedo fermarsi dietro la curva a far scendere gente,
+> 그런데 가끔 커브 뒤에 서서 사람들을 내리게 하는 걸 봐요.
+TINA: e mi sono sempre chiesta perché non scendano davanti al cancello come tutti.
+> 왜 다들처럼 정문 앞에서 내리지 않는지 늘 궁금했어요.
+NANDO: Questo, signora, è il tipo di domanda che a Napoli si risolve con un caffè e che qui probabilmente si risolve con un cornetto in più.
+> 아주머니, 이건 나폴리에서라면 커피 한 잔으로 풀리고 여기서라면 아마 크루아상 하나 더로 풀리는 종류의 질문이에요. 계산서 부탁해요.
+NANDO: Il conto, per favore: due caffè, due cornetti, e metta anche un cornetto per l'amica fotografa, che è la persona più testarda che conosco.
+> 커피 두 잔, 크루아상 두 개, 그리고 사진 찍는 친구 몫으로 하나 더요. 제가 아는 가장 고집 센 사람이거든요.
 
 # SCENE 2 — LA REGOLA DEL QUADERNO
-CAMILLA: Fuori dal bar, due minuti prima di andare, voglio ripetere con voi come si tiene un quaderno di campo, perché lo dico da donna che ha passato la vita a descrivere crepe: un quaderno buono non dice «ho visto un cantiere», dice «alle sette e dodici, dal ciglio della strada comunale, ho contato sei persone entrare dal cancello nord».
-> 바에서 나와 떠나기 2분 전에, 현장 수첩 쓰는 법을 같이 복습하고 싶어요. 평생 균열을 묘사하며 산 사람으로서 말하는 거예요. 좋은 수첩은 «공사 현장을 봤다»라고 쓰지 않아요. «7시 12분, 시도(市道) 갓길에서 북문으로 들어가는 여섯 명을 셌다»라고 써요.
-LUCA: Ti seguo, e aggiungo la regola che ho imparato in anni di verbali: ogni riga ha un orario, un luogo e una fonte, e le righe si dividono in tre colonne. Nella prima scrivo quello che ho visto con i miei occhi, nella seconda quello che mi hanno detto, nella terza quello che penso, e la terza non la mostro a nessuno prima di averla confrontata con le altre due.
-> 따라가겠어요. 그리고 몇 년간의 조서로 배운 규칙을 더할게요. 모든 줄에는 시각과 장소와 출처가 있고, 줄은 세 열로 나뉘어요. 첫 열에는 제 눈으로 본 것, 둘째 열에는 들은 것, 셋째 열에는 제 생각을 적고, 셋째 열은 앞의 두 열과 대조해 보기 전에는 아무에게도 보여 주지 않아요.
-NANDO: Io ho una colonna in più, e mi permetto di aggiungerla: la quarta si chiama «quello che non ho capito». A Napoli diciamo che il dubbio onesto vale più della certezza comoda, e un quaderno senza dubbi, secondo me, è un quaderno scritto da qualcun altro.
-> 저는 열이 하나 더 있고, 감히 추가하겠어요. 넷째 열은 «이해하지 못한 것»이에요. 나폴리에서는 정직한 의심이 편한 확신보다 낫다고 하고, 의심이 없는 수첩은 제 생각에 다른 사람이 쓴 수첩이에요.
-GRAZIANI: Buongiorno a tutti, sono in vivavoce e chiedo scusa se entro come un temporale in un picnic. Prima che passiate il cancello, ripeto tre limiti, e li ripeto una volta sola: primo, osservate dalla strada pubblica o da dove il passaggio è consentito, senza scavalcare reti e senza avvicinarvi ai mezzi in movimento.
-> 모두 안녕하세요. 스피커폰으로 연결했고, 소풍에 폭풍우처럼 끼어들어 미안해요. 정문을 지나시기 전에 세 가지 한계를 한 번만 반복할게요. 첫째, 공공 도로나 통행이 허용된 곳에서 관찰하고, 그물을 넘지 말고, 움직이는 장비에 다가가지 말아요.
-GRAZIANI: Secondo: non vi presentate come ispettori, funzionari o rappresentanti di un ufficio che non siete. Camilla può dire che studia i muri, Luca può dire che raccoglie dati sul territorio per una schedatura, ma nessuno di voi dichiara una qualifica falsa, e nessuno firma o ritira un documento.
-> 둘째, 감독관이나 공무원이나 당신들이 아닌 기관의 대표로 소개하지 말아요. 카밀라는 돌담을 연구한다고, 루카는 지역 조사를 위한 목록을 만든다고 말할 수 있지만, 아무도 거짓 자격을 대지 말고 아무도 문서에 서명하거나 받아 가지 말아요.
-GRAZIANI: Terzo, e per me il più importante: i lavoratori non sono fonti da stringere, sono persone che hanno una paga e una famiglia. Non chiedete nomi se non vengono offerti, non fotografate volti, non promettete protezione che non potete dare, e se qualcuno parla di salari non pagati, fermatevi e dite quali strade esistono: l'ispettorato del lavoro, il sindacato, il patronato.
-> 셋째, 제게는 가장 중요한 것이에요. 노동자는 쥐어짜야 할 정보원이 아니라 월급과 가족이 있는 사람이에요. 상대가 먼저 말하지 않으면 이름을 묻지 말고, 얼굴을 찍지 말고, 줄 수 없는 보호를 약속하지 말아요. 누가 임금 체불을 말하면 멈추고, 어떤 길이 있는지 알려 주세요. 노동 감독청, 노동조합, 패트로나토요.
-LUCA: Ricevuto, avvocato, con una postilla di buon senso: le domande le faccio in forma di permesso e non di interrogatorio, cioè «posso chiederle», «se non le dispiace», «senza impegno». Una domanda che lascia l'altro libero di dire no è la sola che riceva un sì sincero.
-> 알겠습니다, 변호사님. 상식 한 줄을 덧붙이면, 저는 심문이 아니라 허락을 구하는 형태로 질문해요. «여쭤도 될까요», «괜찮으시다면», «부담 없이» 같은 식으로요. 상대가 아니라고 말할 자유를 남기는 질문만이 진심 어린 대답을 받아요.
-CAMILLA: E una cosa sul vestire, che vi dico da perita: niente giubbotti catarifrangenti nuovi, perché chi lavora in un cantiere li riconosce da lontano come si riconosce un invitato che non conosce la casa. Scarpe vecchie, cappello, e il taccuino in mano, non il tablet: un taccuino sembra uno studio, un tablet sembra un controllo.
-> 옷차림에 대해서도 감정사로서 말할게요. 새 반사 조끼는 안 돼요. 현장 사람들은 집을 모르는 손님을 알아보듯 멀리서 알아봐요. 낡은 신발, 모자, 그리고 태블릿 말고 수첩을 손에 들어요. 수첩은 조사처럼 보이고 태블릿은 점검처럼 보이거든요.
-GRAZIANI: Perfetto, e se per qualsiasi ragione l'atmosfera cambia, anche solo di un grado, lo salutate, ringraziate e andate via. Un dato in meno si recupera, una discussione sul cancello no. In bocca al lupo, e Nando, la targa del furgone bianco, se la leggete, la scrivete e basta: niente rincorse.
-> 완벽해요. 분위기가 어떤 이유로든 한 도라도 바뀌면 인사하고 감사하고 떠나세요. 정보 하나 모자란 건 만회할 수 있지만 정문에서의 말다툼은 아니에요. 행운을 빌어요. 그리고 난도, 흰 승합차 번호판이 보이면 적기만 하세요. 쫓아가기는 안 돼요.
-NANDO: Avvocato, io rincorro soltanto i treni e solo quando sono già partiti. Prometto: la leggo, la scrivo, e la lascio andare per la sua strada, come si fa con un cugino in ritardo.
-> 변호사님, 저는 기차만 쫓고, 그것도 이미 떠난 뒤에만 쫓아요. 약속할게요. 읽고, 적고, 그리고 늦은 사촌처럼 자기 길로 가게 놔둘게요.
+CAMILLA: Fuori dal bar, due minuti prima di andare, voglio ripetere con voi come si tiene un quaderno di campo,
+> 바에서 나와 떠나기 2분 전에, 현장 수첩 쓰는 법을 같이 복습하고 싶어요.
+CAMILLA: perché lo dico da donna che ha passato la vita a descrivere crepe:
+> 평생 균열을 묘사하며 산 사람으로서 말하는 거예요.
+CAMILLA: un quaderno buono non dice «ho visto un cantiere», dice «alle sette e dodici,
+> 좋은 수첩은 «공사 현장을 봤다»라고 쓰지 않아요. «7시 12분,
+CAMILLA: dal ciglio della strada comunale, ho contato sei persone entrare dal cancello nord».
+> 시도(市道) 갓길에서 북문으로 들어가는 여섯 명을 셌다»라고 써요.
+LUCA: Ti seguo, e aggiungo la regola che ho imparato in anni di verbali: ogni riga ha un orario, un luogo
+> 따라가겠어요. 그리고 몇 년간의 조서로 배운 규칙을 더할게요. 모든 줄에는 시각과 장소와 출처가
+LUCA: e una fonte, e le righe si dividono in tre colonne. Nella prima scrivo quello
+> 있고, 줄은 세 열로 나뉘어요. 첫 열에는 제 눈으로
+LUCA: che ho visto con i miei occhi, nella seconda quello che mi hanno detto, nella terza quello
+> 본 것, 둘째 열에는 들은 것, 셋째 열에는 제 생각을 적고,
+LUCA: che penso, e la terza non la mostro a nessuno prima di averla confrontata con le altre due.
+> 셋째 열은 앞의 두 열과 대조해 보기 전에는 아무에게도 보여 주지 않아요.
+NANDO: Io ho una colonna in più, e mi permetto di aggiungerla: la quarta si chiama «quello che non ho capito».
+> 저는 열이 하나 더 있고, 감히 추가하겠어요. 넷째 열은 «이해하지 못한 것»이에요.
+NANDO: A Napoli diciamo che il dubbio onesto vale più della certezza comoda, e un quaderno senza dubbi,
+> 나폴리에서는 정직한 의심이 편한 확신보다 낫다고 하고, 의심이 없는 수첩은
+NANDO: secondo me, è un quaderno scritto da qualcun altro.
+> 제 생각에 다른 사람이 쓴 수첩이에요.
+GRAZIANI: Buongiorno a tutti, sono in vivavoce e chiedo scusa se entro come un temporale in un picnic.
+> 모두 안녕하세요. 스피커폰으로 연결했고, 소풍에 폭풍우처럼 끼어들어 미안해요.
+GRAZIANI: Prima che passiate il cancello, ripeto tre limiti, e li ripeto una volta sola: primo,
+> 정문을 지나시기 전에 세 가지 한계를 한 번만 반복할게요.
+GRAZIANI: osservate dalla strada pubblica o da dove il passaggio è consentito,
+> 첫째, 공공 도로나 통행이 허용된 곳에서 관찰하고,
+GRAZIANI: senza scavalcare reti e senza avvicinarvi ai mezzi in movimento.
+> 그물을 넘지 말고, 움직이는 장비에 다가가지 말아요.
+GRAZIANI: Secondo: non vi presentate come ispettori, funzionari o rappresentanti di un ufficio che non siete.
+> 둘째, 감독관이나 공무원이나 당신들이 아닌 기관의 대표로 소개하지 말아요.
+GRAZIANI: Camilla può dire che studia i muri, Luca può dire che raccoglie dati sul territorio per una schedatura,
+> 카밀라는 돌담을 연구한다고, 루카는 지역 조사를 위한 목록을 만든다고 말할 수 있지만,
+GRAZIANI: ma nessuno di voi dichiara una qualifica falsa, e nessuno firma o ritira un documento.
+> 아무도 거짓 자격을 대지 말고 아무도 문서에 서명하거나 받아 가지 말아요.
+GRAZIANI: Terzo, e per me il più importante: i lavoratori non sono fonti da stringere, sono persone che hanno una paga e una famiglia.
+> 셋째, 제게는 가장 중요한 것이에요. 노동자는 쥐어짜야 할 정보원이 아니라 월급과 가족이 있는 사람이에요.
+GRAZIANI: Non chiedete nomi se non vengono offerti, non fotografate volti, non promettete protezione che non potete dare,
+> 상대가 먼저 말하지 않으면 이름을 묻지 말고, 얼굴을 찍지 말고, 줄 수 없는 보호를 약속하지 말아요.
+GRAZIANI: e se qualcuno parla di salari non pagati, fermatevi e dite quali strade esistono: l'ispettorato del lavoro, il sindacato, il patronato.
+> 누가 임금 체불을 말하면 멈추고, 어떤 길이 있는지 알려 주세요. 노동 감독청, 노동조합, 패트로나토요.
+LUCA: Ricevuto, avvocato, con una postilla di buon senso:
+> 알겠습니다, 변호사님. 상식 한 줄을 덧붙이면,
+LUCA: le domande le faccio in forma di permesso e non di interrogatorio, cioè «posso chiederle»,
+> 저는 심문이 아니라 허락을 구하는 형태로 질문해요. «여쭤도 될까요»,
+LUCA: «se non le dispiace», «senza impegno».
+> «괜찮으시다면», «부담 없이» 같은 식으로요.
+LUCA: Una domanda che lascia l'altro libero di dire no è la sola che riceva un sì sincero.
+> 상대가 아니라고 말할 자유를 남기는 질문만이 진심 어린 대답을 받아요.
+CAMILLA: E una cosa sul vestire, che vi dico da perita: niente giubbotti catarifrangenti nuovi,
+> 옷차림에 대해서도 감정사로서 말할게요. 새 반사 조끼는 안 돼요.
+CAMILLA: perché chi lavora in un cantiere li riconosce da lontano come si riconosce un invitato che non conosce la casa.
+> 현장 사람들은 집을 모르는 손님을 알아보듯 멀리서 알아봐요. 낡은 신발, 모자,
+CAMILLA: Scarpe vecchie, cappello, e il taccuino in mano, non il tablet: un taccuino sembra uno studio, un tablet sembra un controllo.
+> 그리고 태블릿 말고 수첩을 손에 들어요. 수첩은 조사처럼 보이고 태블릿은 점검처럼 보이거든요.
+GRAZIANI: Perfetto, e se per qualsiasi ragione l'atmosfera cambia, anche solo di un grado, lo salutate, ringraziate e andate via.
+> 완벽해요. 분위기가 어떤 이유로든 한 도라도 바뀌면 인사하고 감사하고 떠나세요.
+GRAZIANI: Un dato in meno si recupera, una discussione sul cancello no.
+> 정보 하나 모자란 건 만회할 수 있지만 정문에서의 말다툼은 아니에요.
+GRAZIANI: In bocca al lupo, e Nando, la targa del furgone bianco, se la leggete, la scrivete e basta: niente rincorse.
+> 행운을 빌어요. 그리고 난도, 흰 승합차 번호판이 보이면 적기만 하세요. 쫓아가기는 안 돼요.
+NANDO: Avvocato, io rincorro soltanto i treni e solo quando sono già partiti.
+> 변호사님, 저는 기차만 쫓고, 그것도 이미 떠난 뒤에만 쫓아요.
+NANDO: Prometto: la leggo, la scrivo, e la lascio andare per la sua strada, come si fa con un cugino in ritardo.
+> 약속할게요. 읽고, 적고, 그리고 늦은 사촌처럼 자기 길로 가게 놔둘게요.
 
 # SCENE 3 — IL CARTELLO E LE DUE COLONNE
-CAMILLA: Eccoci, sette e dieci, a una ventina di metri dal cancello nord, sul bordo della strada comunale. Il cartello di cantiere è un pannello bianco e blu, due metri per uno e mezzo, e lo leggo per voi a voce alta, perché è la prima pagina di ogni verbale: «Lavori preliminari del tratto pilota Autostrada del Sole Basso, lotto due, chilometro trentotto più duecento».
-> 자, 7시 10분이에요. 북문에서 20미터쯤 떨어진 시도 갓길이에요. 공사 안내판은 폭 2미터, 높이 1.5미터의 흰색과 파란색 패널이고, 제가 큰 소리로 읽어 드릴게요. 모든 조서의 첫 쪽이니까요. «솔레 바소 고속도로 시범 구간 준비 공사, 2공구, 38km 200m 지점».
-LUCA: Scrivo: ore sette e dieci, cartello integro, leggibile, installato sul lato sinistro del cancello. La seconda riga dice «stazione appaltante SAAM», la terza «impresa esecutrice Tirrena Servizi S.p.A.», e la quarta, che io tengo da parte in giallo, dice «progettazione e direzione lavori: Cantarini & Partners SA». Lo annoto come lo leggo, e non come lo interpreto.
-> 적을게요. 7시 10분, 안내판은 온전하고 판독 가능하며 정문 왼쪽에 설치돼 있음. 둘째 줄은 «발주처 SAAM», 셋째 줄은 «시공사 티레나 세르비치 S.r.l.», 넷째 줄은 노란색으로 따로 둬요. «설계 및 공사 감독: 칸타리니 & 파트너스 SA». 읽은 대로 적고, 해석은 하지 않아요.
-CAMILLA: Una cosa sul supporto, sottovoce: il cartello è stampato su pannello in plex, ma la riga della direzione lavori sta su un adesivo bianco incollato sopra una scritta precedente, e i bordi dell'adesivo sono già sollevati dal sole. Non so che cosa ci fosse sotto, e non lo sapremo mai senza toccarlo, ma l'adesivo è più nuovo del pannello.
-> 바탕재에 대해 작게 말할게요. 안내판은 아크릴 패널에 인쇄돼 있는데 공사 감독 줄만 이전 글자 위에 붙인 흰 스티커 위에 있고, 스티커 가장자리는 벌써 햇볕에 들떴어요. 밑에 뭐가 있었는지는 만지지 않고는 영영 모를 거예요. 하지만 스티커가 패널보다 새것이에요.
-LUCA: Questo va nella prima colonna come osservazione fisica, e nella quarta di Nando, quella che non abbiamo capito. Passiamo ai numeri del cartello: «addetti previsti: ventidue; mezzi previsti: tre escavatori, due dumper, un rullo». Da qui in poi ogni cosa che vedo la confronto con questi due numeri, perché sono l'impegno scritto che il cantiere ha preso davanti alla gente.
-> 이건 첫째 열에 물리적 관찰로 넣고, 난도의 넷째 열, 이해하지 못한 것에도 넣을게요. 안내판의 숫자로 가요. «예정 인원 22명, 예정 장비 굴착기 3대, 덤프 2대, 롤러 1대». 이제부터 보이는 모든 것을 이 두 숫자와 대조해요. 이 현장이 사람들 앞에 서서 한 서면 약속이니까요.
-NANDO: Sette e quindici: arriva il furgone bianco, targa italiana, e si ferma proprio davanti al cancello, oggi, senza fare scherzi dietro la curva. Scendono delle persone, io le conto dal finestrino come si contano i cannoli sul vassoio: uno, due, tre, fino a nove, e il decimo è l'autista che resta al volante.
-> 7시 15분, 흰 승합차가 도착해요. 이탈리아 번호판이고, 오늘은 커브 뒤에서 장난치지 않고 정문 바로 앞에 서요. 사람들이 내리는데, 쟁반 위의 카놀리를 세듯 차창으로 세어요. 하나, 둘, 셋, 아홉까지요. 열 번째는 운전대에 남은 운전사예요.
-LUCA: Scrivo: sette e quindici, furgone bianco, nove persone scese, più il conducente, che non è sceso. Adesso la parte difficile della regola: i lavoratori del furgone portano il tesserino di riconoscimento al petto, come impone la legge nei cantieri? Camilla, tu guardi i petti, e io guardo i caschi.
-> 적어요. 7시 15분, 흰 승합차, 아홉 명 하차, 그리고 내리지 않은 운전사. 이제 규칙의 어려운 부분이에요. 승합차의 노동자들은 법이 현장에서 요구하듯 가슴에 신분 확인 카드를 달고 있나요? 카밀라는 가슴을 보고, 저는 헬멧을 볼게요.
-CAMILLA: Dei nove, tre hanno un tesserino visibile con foto e nome della ditta, e gli altri sei no, ma non posso escludere che l'abbiano in tasca o sotto il giubbotto. Il dato che posso scrivere è soltanto questo: tre su nove visibili a venti metri. Non scrivo «sei senza tesserino», perché sarebbe un'accusa e non un'osservazione.
-> 아홉 중 셋은 사진과 회사 이름이 있는 카드가 보여요. 나머지 여섯은 안 보이지만 주머니나 조끼 밑에 갖고 있을 가능성을 배제할 수 없어요. 제가 쓸 수 있는 건 이것뿐이에요. 20미터 거리에서 아홉 중 셋이 보임. «여섯은 카드 없음»이라고 쓰지는 않아요. 그건 관찰이 아니라 고발이 될 테니까요.
-LUCA: Giusto, e ti ringrazio per la differenza. Caschi: sei bianchi, due gialli, uno assente, dal furgone. Sul gate non c'è il cartello dei dispositivi obbligatori, quello con casco, scarpe e guanti, c'è solo il segno rosso del divieto d'accesso ai non addetti, in buono stato. La rete arancione ha due strappi alla base, a sinistra del cancello: la annoto senza commentarla.
-> 맞아요, 그 차이를 알려 줘서 고마워요. 헬멧은 흰색 여섯, 노란색 둘, 한 명은 없음. 정문에는 헬멧·신발·장갑의 필수 보호구 표지판이 없고, 관계자 외 출입 금지의 붉은 표지만 상태 좋게 있어요. 주황색 그물은 정문 왼쪽 아래에 두 군데 찢겨 있어요. 논평 없이 적어요.
-CAMILLA: Aggiungo un dato visivo sulla segnaletica: sul lato destro c'è una freccia gialla verso un percorso pedonale, ma il percorso, dalla strada, non si vede segnato a terra. Non dico che manchi, dico che non lo vedo da qui, e dal prossimo punto, vicino alla curva, proverò a guardare di nuovo.
-> 표지에 대한 시각적 자료를 하나 더해요. 오른쪽에 보행 통로를 가리키는 노란 화살표가 있는데, 도로에서는 그 통로가 바닥에 표시된 것이 보이지 않아요. 없다고 말하는 게 아니라, 여기서는 보이지 않는다고 말하는 거예요. 다음 지점, 커브 근처에서 다시 볼게요.
-NANDO: Sette e venti, e da questo lato vedo i mezzi dentro l'area: un escavatore giallo, un secondo escavatore con il braccio lungo, un terzo più piccolo, poi due dumper con le ruote nuove e altri due dumper di un blu sbiadito. Quindi il conto fa cinque escavatori, uno, due, tre e due che ancora non ho visto bene, e quattro dumper.
-> 7시 20분, 이쪽에서 구역 안의 장비가 보여요. 노란 굴착기 한 대, 팔이 긴 두 번째 굴착기, 더 작은 세 번째, 그리고 새 타이어의 덤프 두 대와 바랜 파란색 덤프 두 대. 그러니 굴착기는 하나, 둘, 셋에 아직 제대로 못 본 둘, 덤프는 네 대예요.
-LUCA: Fermiamoci. Nando, la parola «cinque» non è sicura, quindi la scrivo nella quarta colonna: «escavatori: almeno tre visti, forse cinque». Per i dumper invece scrivo quattro, perché li vedo tutti e quattro nella stessa inquadratura. Il cartello dice due dumper e un rullo: quindi da qui il confronto è già interessante, ma non lo chiamo irregolarità.
-> 멈춰요. 난도, «다섯»이라는 말은 확실하지 않으니 넷째 열에 적을게요. «굴착기 최소 셋 확인, 어쩌면 다섯». 덤프는 같은 시야에 넷이 모두 보이니 넷이라고 적어요. 안내판은 덤프 둘과 롤러 하나라고 했어요. 그래서 여기서의 비교는 벌써 흥미롭지만 위반이라고 부르지는 않아요.
-CAMILLA: Una precisazione utile, perché mi è stata insegnata da un ingegnere: il cartello indica i mezzi previsti per la fase, non necessariamente tutti i mezzi che possono passare in un giorno. Se due dumper sono arrivati in sostituzione di altri, o per un noleggio breve, la differenza potrebbe essere spiegata, e la spiegazione sta in un documento che noi non abbiamo.
-> 유용한 단서를 하나 붙일게요. 어느 기술자에게 배웠어요. 안내판은 그 단계에 예정된 장비를 말하는 것이지 하루에 지나갈 수 있는 모든 장비를 말하는 건 아니에요. 덤프 두 대가 다른 장비를 대체하러 왔거나 단기 임대로 왔다면 차이는 설명될 수 있어요. 그리고 그 설명은 우리에게 없는 서류에 있어요.
-LUCA: Bene, quindi la riga resta così: «dal vivo: quattro dumper, almeno tre escavatori; dal cartello: due dumper, tre escavatori». Si legge dal vivo, si verifica con le carte, e solo allora diventa una parola. Passo ai numeri delle persone: alle sette e venticinque, dal cancello nord, ne ho contate ventidue entrare più le nove del furgone, per un totale di trentuno.
-> 좋아요, 그럼 줄은 이렇게 남아요. «현장 관찰: 덤프 4대, 굴착기 최소 3대. 안내판: 덤프 2대, 굴착기 3대.» 현장에서 읽고, 서류와 확인하고, 그제야 낱말이 되는 거예요. 이제 사람 수로 가요. 7시 25분에 북문으로 스물둘이 들어갔고 승합차의 아홉이 더해져 합계 서른하나예요.
-NANDO: Trentuno contro ventidue. Prendo il fiato e lo dico a bassa voce: nove persone in più del cartello, e sono esattamente le nove del furgone che avevo visto a maggio, vicino alla cava. Ma «nove in più» può voler dire mille cose, dagli artigiani in subappalto ai lavoratori di una ditta che il cartello non nomina.
-> 서른하나 대 스물둘이에요. 숨을 고르고 조용히 말할게요. 안내판보다 아홉 명이 많고, 5월에 채석장 근처에서 본 승합차의 아홉 명과 정확히 같은 수예요. 하지만 «아홉 명 초과»는 하도급 장인들부터 안내판에 이름이 없는 회사의 노동자까지 수많은 뜻일 수 있어요.
-LUCA: Esatto, e per questo ricontiamo domattina alla stessa ora, nello stesso punto, perché un conteggio, per valere qualcosa, deve ripetersi. Per adesso la riga è: «lunedì otto giugno, sette e venticinque, trentuno persone osservate, ventidue previste dal cartello». Non scrivo nessun commento, e andiamo a sentire chi lavora qui.
-> 맞아요. 그래서 내일 아침 같은 시각 같은 지점에서 다시 세요. 센 숫자가 의미를 가지려면 반복돼야 하니까요. 지금 줄은 이래요. «6월 8일 월요일 7시 25분, 관찰 인원 31명, 안내판 예정 22명». 논평은 쓰지 않고, 여기서 일하는 사람에게 들으러 가요.
+CAMILLA: Eccoci, sette e dieci, a una ventina di metri dal cancello nord, sul bordo della strada comunale.
+> 자, 7시 10분이에요. 북문에서 20미터쯤 떨어진 시도 갓길이에요.
+CAMILLA: Il cartello di cantiere è un pannello bianco e blu, due metri per uno e mezzo,
+> 공사 안내판은 폭 2미터, 높이 1.5미터의 흰색과 파란색 패널이고,
+CAMILLA: e lo leggo per voi a voce alta, perché è la prima pagina di ogni verbale:
+> 제가 큰 소리로 읽어 드릴게요. 모든 조서의 첫 쪽이니까요.
+CAMILLA: «Lavori preliminari del tratto pilota Autostrada del Sole Basso, lotto due, chilometro trentotto più duecento».
+> «솔레 바소 고속도로 시범 구간 준비 공사, 2공구, 38km 200m 지점».
+LUCA: Scrivo: ore sette e dieci, cartello integro, leggibile, installato sul lato sinistro del cancello.
+> 적을게요. 7시 10분, 안내판은 온전하고 판독 가능하며 정문 왼쪽에 설치돼 있음.
+LUCA: La seconda riga dice «stazione appaltante SAAM», la terza «impresa esecutrice Tirrena Servizi S.p.A.», e la quarta,
+> 둘째 줄은 «발주처 SAAM», 셋째 줄은 «시공사 티레나 세르비치 S.r.l.»,
+LUCA: che io tengo da parte in giallo, dice «progettazione e direzione lavori: Cantarini & Partners SA».
+> 넷째 줄은 노란색으로 따로 둬요. «설계 및 공사 감독: 칸타리니 & 파트너스 SA».
+LUCA: Lo annoto come lo leggo, e non come lo interpreto.
+> 읽은 대로 적고, 해석은 하지 않아요.
+CAMILLA: Una cosa sul supporto, sottovoce: il cartello è stampato su pannello in plex,
+> 바탕재에 대해 작게 말할게요.
+CAMILLA: ma la riga della direzione lavori sta su un adesivo bianco incollato sopra una scritta precedente,
+> 안내판은 아크릴 패널에 인쇄돼 있는데 공사 감독 줄만 이전 글자 위에 붙인 흰 스티커 위에 있고,
+CAMILLA: e i bordi dell'adesivo sono già sollevati dal sole.
+> 스티커 가장자리는 벌써 햇볕에 들떴어요.
+CAMILLA: Non so che cosa ci fosse sotto, e non lo sapremo mai senza toccarlo, ma l'adesivo è più nuovo del pannello.
+> 밑에 뭐가 있었는지는 만지지 않고는 영영 모를 거예요. 하지만 스티커가 패널보다 새것이에요.
+LUCA: Questo va nella prima colonna come osservazione fisica, e nella quarta di Nando, quella che non abbiamo capito.
+> 이건 첫째 열에 물리적 관찰로 넣고, 난도의 넷째 열, 이해하지 못한 것에도 넣을게요.
+LUCA: Passiamo ai numeri del cartello: «addetti previsti: ventidue; mezzi previsti: tre escavatori, due dumper, un rullo».
+> 안내판의 숫자로 가요. «예정 인원 22명, 예정 장비 굴착기 3대,
+LUCA: Da qui in poi ogni cosa che vedo la confronto con questi due numeri,
+> 덤프 2대, 롤러 1대». 이제부터 보이는 모든 것을 이 두 숫자와 대조해요.
+LUCA: perché sono l'impegno scritto che il cantiere ha preso davanti alla gente.
+> 이 현장이 사람들 앞에 서서 한 서면 약속이니까요.
+NANDO: Sette e quindici: arriva il furgone bianco, targa italiana, e si ferma proprio davanti al cancello, oggi, senza fare scherzi dietro la curva.
+> 7시 15분, 흰 승합차가 도착해요. 이탈리아 번호판이고, 오늘은 커브 뒤에서 장난치지 않고 정문 바로 앞에 서요.
+NANDO: Scendono delle persone, io le conto dal finestrino come si contano i cannoli sul vassoio: uno, due, tre,
+> 사람들이 내리는데, 쟁반 위의 카놀리를 세듯 차창으로 세어요.
+NANDO: fino a nove, e il decimo è l'autista che resta al volante.
+> 하나, 둘, 셋, 아홉까지요. 열 번째는 운전대에 남은 운전사예요.
+LUCA: Scrivo: sette e quindici, furgone bianco, nove persone scese, più il conducente, che non è sceso.
+> 적어요. 7시 15분, 흰 승합차, 아홉 명 하차, 그리고 내리지 않은 운전사.
+LUCA: Adesso la parte difficile della regola: i lavoratori del furgone portano il tesserino di riconoscimento al petto, come impone la legge nei cantieri?
+> 이제 규칙의 어려운 부분이에요. 승합차의 노동자들은 법이 현장에서 요구하듯 가슴에 신분 확인 카드를 달고 있나요?
+LUCA: Camilla, tu guardi i petti, e io guardo i caschi.
+> 카밀라는 가슴을 보고, 저는 헬멧을 볼게요.
+CAMILLA: Dei nove, tre hanno un tesserino visibile con foto e nome della ditta, e gli altri sei no,
+> 아홉 중 셋은 사진과 회사 이름이 있는 카드가 보여요. 나머지 여섯은 안 보이지만 주머니나 조끼
+CAMILLA: ma non posso escludere che l'abbiano in tasca o sotto il giubbotto.
+> 밑에 갖고 있을 가능성을 배제할 수 없어요. 제가 쓸 수 있는 건 이것뿐이에요.
+CAMILLA: Il dato che posso scrivere è soltanto questo: tre su nove visibili a venti metri.
+> 20미터 거리에서 아홉 중 셋이 보임. «여섯은 카드 없음»이라고 쓰지는 않아요.
+CAMILLA: Non scrivo «sei senza tesserino», perché sarebbe un'accusa e non un'osservazione.
+> 그건 관찰이 아니라 고발이 될 테니까요.
+LUCA: Giusto, e ti ringrazio per la differenza. Caschi: sei bianchi, due gialli, uno assente, dal furgone.
+> 맞아요, 그 차이를 알려 줘서 고마워요. 헬멧은 흰색 여섯, 노란색 둘,
+LUCA: Sul gate non c'è il cartello dei dispositivi obbligatori, quello con casco, scarpe e guanti,
+> 한 명은 없음. 정문에는 헬멧·신발·장갑의 필수 보호구 표지판이 없고,
+LUCA: c'è solo il segno rosso del divieto d'accesso ai non addetti, in buono stato.
+> 관계자 외 출입 금지의 붉은 표지만 상태 좋게 있어요.
+LUCA: La rete arancione ha due strappi alla base, a sinistra del cancello: la annoto senza commentarla.
+> 주황색 그물은 정문 왼쪽 아래에 두 군데 찢겨 있어요. 논평 없이 적어요.
+CAMILLA: Aggiungo un dato visivo sulla segnaletica: sul lato destro c'è una freccia gialla verso un percorso pedonale,
+> 표지에 대한 시각적 자료를 하나 더해요. 오른쪽에 보행 통로를 가리키는 노란 화살표가 있는데,
+CAMILLA: ma il percorso, dalla strada, non si vede segnato a terra.
+> 도로에서는 그 통로가 바닥에 표시된 것이 보이지 않아요.
+CAMILLA: Non dico che manchi, dico che non lo vedo da qui, e dal prossimo punto, vicino alla curva, proverò a guardare di nuovo.
+> 없다고 말하는 게 아니라, 여기서는 보이지 않는다고 말하는 거예요. 다음 지점, 커브 근처에서 다시 볼게요.
+NANDO: Sette e venti, e da questo lato vedo i mezzi dentro l'area: un escavatore giallo,
+> 7시 20분, 이쪽에서 구역 안의 장비가 보여요.
+NANDO: un secondo escavatore con il braccio lungo, un terzo più piccolo,
+> 노란 굴착기 한 대, 팔이 긴 두 번째 굴착기, 더 작은 세 번째,
+NANDO: poi due dumper con le ruote nuove e altri due dumper di un blu sbiadito.
+> 그리고 새 타이어의 덤프 두 대와 바랜 파란색 덤프 두 대.
+NANDO: Quindi il conto fa cinque escavatori, uno, due, tre e due che ancora non ho visto bene, e quattro dumper.
+> 그러니 굴착기는 하나, 둘, 셋에 아직 제대로 못 본 둘, 덤프는 네 대예요.
+LUCA: Fermiamoci. Nando, la parola «cinque» non è sicura, quindi la scrivo nella quarta colonna: «escavatori: almeno tre visti, forse cinque».
+> 멈춰요. 난도, «다섯»이라는 말은 확실하지 않으니 넷째 열에 적을게요. «굴착기 최소 셋 확인,
+LUCA: Per i dumper invece scrivo quattro, perché li vedo tutti e quattro nella stessa inquadratura.
+> 어쩌면 다섯». 덤프는 같은 시야에 넷이 모두 보이니 넷이라고 적어요.
+LUCA: Il cartello dice due dumper e un rullo: quindi da qui il confronto è già interessante, ma non lo chiamo irregolarità.
+> 안내판은 덤프 둘과 롤러 하나라고 했어요. 그래서 여기서의 비교는 벌써 흥미롭지만 위반이라고 부르지는 않아요.
+CAMILLA: Una precisazione utile, perché mi è stata insegnata da un ingegnere: il cartello indica i mezzi previsti per la fase,
+> 유용한 단서를 하나 붙일게요. 어느 기술자에게 배웠어요. 안내판은 그 단계에 예정된 장비를 말하는
+CAMILLA: non necessariamente tutti i mezzi che possono passare in un giorno.
+> 것이지 하루에 지나갈 수 있는 모든 장비를 말하는 건 아니에요.
+CAMILLA: Se due dumper sono arrivati in sostituzione di altri, o per un noleggio breve,
+> 덤프 두 대가 다른 장비를 대체하러 왔거나 단기 임대로
+CAMILLA: la differenza potrebbe essere spiegata, e la spiegazione sta in un documento che noi non abbiamo.
+> 왔다면 차이는 설명될 수 있어요. 그리고 그 설명은 우리에게 없는 서류에 있어요.
+LUCA: Bene, quindi la riga resta così: «dal vivo: quattro dumper, almeno tre escavatori; dal cartello: due dumper, tre escavatori».
+> 좋아요, 그럼 줄은 이렇게 남아요. «현장 관찰: 덤프 4대, 굴착기 최소 3대. 안내판: 덤프 2대,
+LUCA: Si legge dal vivo, si verifica con le carte, e solo allora diventa una parola.
+> 굴착기 3대.» 현장에서 읽고, 서류와 확인하고,
+LUCA: Passo ai numeri delle persone: alle sette e venticinque, dal cancello nord,
+> 그제야 낱말이 되는 거예요. 이제 사람 수로 가요.
+LUCA: ne ho contate ventidue entrare più le nove del furgone, per un totale di trentuno.
+> 7시 25분에 북문으로 스물둘이 들어갔고 승합차의 아홉이 더해져 합계 서른하나예요.
+NANDO: Trentuno contro ventidue. Prendo il fiato e lo dico a bassa voce: nove persone in più del cartello,
+> 서른하나 대 스물둘이에요. 숨을 고르고 조용히 말할게요. 안내판보다 아홉 명이 많고,
+NANDO: e sono esattamente le nove del furgone che avevo visto a maggio, vicino alla cava.
+> 5월에 채석장 근처에서 본 승합차의 아홉 명과 정확히 같은 수예요.
+NANDO: Ma «nove in più» può voler dire mille cose, dagli artigiani in subappalto ai lavoratori di una ditta che il cartello non nomina.
+> 하지만 «아홉 명 초과»는 하도급 장인들부터 안내판에 이름이 없는 회사의 노동자까지 수많은 뜻일 수 있어요.
+LUCA: Esatto, e per questo ricontiamo domattina alla stessa ora, nello stesso punto, perché un conteggio, per valere qualcosa, deve ripetersi.
+> 맞아요. 그래서 내일 아침 같은 시각 같은 지점에서 다시 세요. 센 숫자가 의미를 가지려면 반복돼야 하니까요.
+LUCA: Per adesso la riga è: «lunedì otto giugno, sette e venticinque, trentuno persone osservate, ventidue previste dal cartello».
+> 지금 줄은 이래요. «6월 8일 월요일 7시 25분, 관찰 인원 31명, 안내판 예정 22명».
+LUCA: Non scrivo nessun commento, e andiamo a sentire chi lavora qui.
+> 논평은 쓰지 않고, 여기서 일하는 사람에게 들으러 가요.
 
 # SCENE 4 — LE TARGHE E LE MATRICOLE
-NANDO: Mi sposto sulla strada di servizio, quella sterrata, dove la strada comunale gira e si vede il fianco dei mezzi. Camilla, passami il binocolo e metti il cappello, che il sole di giugno qui non perdona nemmeno i periti. Allora: il dumper di destra, con le gomme nuove, ha una targhetta metallica sulla fiancata, sotto il montante, con scritto «matricola cinquemilacinquecentoventuno».
-> 서비스 도로로 옮겨요. 시도가 꺾이면서 장비의 옆면이 보이는 비포장길이에요. 카밀라, 쌍안경 줘요. 모자 쓰고요. 6월 햇볕은 여기서 감정사라고 봐주지 않아요. 자, 오른쪽의 새 타이어 덤프에는 기둥 밑 옆면에 금속 명판이 있고 «제작번호 5521»이라고 적혀 있어요.
-LUCA: Scrivo: ore otto e quaranta, strada di servizio, dumper con ruote nuove, targhetta metallica, matricola cinque-cinque-due-uno, leggibile a occhio e con il binocolo. Nando, hai una fotografia di maggio, quella dall'autoparco: dimmi, quel dumper aveva una targhetta come questa?
-> 적어요. 8시 40분, 서비스 도로, 새 타이어 덤프, 금속 명판, 제작번호 5-5-2-1, 육안과 쌍안경으로 판독 가능. 난도, 5월에 야적장에서 찍은 사진이 있죠. 말해 봐요, 그 덤프에도 이런 명판이 있었어요?
-NANDO: Ho la foto sul telefono, la guardo e ti dico: sì, stessa targhetta, stessi ultimi quattro numeri, cinque-cinque-due-uno, e stesso graffio sul parafango destro, quello a forma di virgola. Era in fondo all'autoparco di Scalfo, dietro la rete, con il fango fresco sul pianale, e io, a maggio, l'avevo scritto sul mio taccuino come «dumper con gomme nuove».
-> 전화기에 사진이 있어서 보고 말할게요. 네, 같은 명판, 같은 마지막 네 자리 5-5-2-1, 그리고 오른쪽 흙받이에 쉼표 모양의 같은 긁힌 자국이에요. 스칼포의 야적장 안쪽, 철망 뒤에서 판 위에 신선한 진흙이 있었고, 저는 5월에 수첩에 «새 타이어 덤프»라고 적었어요.
-CAMILLA: Sul lato posteriore dello stesso dumper c'è un adesivo giallo e nero, quasi illeggibile, con le lettere «Noleggi Io...» e poi un taglio: qualcuno ha raschiato la parte finale. La carta dell'adesivo è lucida, il bordo è pulito, quindi è recente, e il raschiamento è fatto con un oggetto sottile, forse una spatola.
-> 같은 덤프의 뒤쪽에 노랑과 검정 스티커가 있는데 거의 읽을 수 없어요. «놀레지 이오…»까지고 그 뒤는 잘렸어요. 누가 끝부분을 긁어냈어요. 스티커 종이는 광택이 있고 가장자리가 깨끗하니 최근 것이고, 긁은 것은 얇은 물건, 아마 스패출러로 한 거예요.
-LUCA: La scrivo come Camilla la descrive: «adesivo giallo e nero, lettere visibili Noleggi Io, parte finale raschiata, tre quarti visibili, bordo recente». Non scrivo «Noleggi Ionio», perché non si legge tutto, e sul dumper non scrivo «proprietà di Scalfo», perché la targhetta ha solo il numero. Il resto è una catena che si ricostruisce con la visura e con i registri.
-> 카밀라가 묘사한 그대로 적어요. «노랑·검정 스티커, 보이는 글자 놀레지 이오, 끝부분 긁어냄, 4분의 3 보임, 가장자리 최신». «놀레지 이오니오»라고는 쓰지 않아요. 전부 읽히지 않으니까요. 덤프에 «스칼포 소유»라고도 쓰지 않아요. 명판에는 번호만 있으니까요. 나머지는 등기부와 등록부로 재구성할 사슬이에요.
-NANDO: Passo al secondo, il dumper blu con le ruote vecchie: targhetta sul lato sinistro, numero «tremila quattrocento cinquanta», e nessun adesivo. Poi l'escavatore con il braccio lungo, quello che ha il nome del costruttore sul braccio: matricola «zero otto sette tre», e la targa di cantiere con la dicitura «Tirrena Servizi». Questo, almeno, è a posto con il cartello.
-> 두 번째, 낡은 타이어의 파란 덤프로 갈게요. 왼쪽 옆면 명판, 번호 «3450», 스티커 없음. 그다음 팔에 제조사 이름이 있는 팔 긴 굴착기, 제작번호 «0873», 현장 표지판에 «티레나 세르비치»라는 표기가 있어요. 이건 적어도 안내판과 맞아요.
-MARIA: Vi sento in vivavoce e mi inserisco con una cosa da Roma: nel registro pubblico delle notifiche preliminari della ASL, che è consultabile, per questo cantiere compaiono ventidue lavoratori dichiarati e tre ditte indicate come imprese presenti: Tirrena Servizi, una ditta di movimento terra di cui non ha importanza il nome adesso, e Noleggi Ionio, indicata come «fornitore di mezzi».
-> 스피커로 들었고 로마에서 하나 끼어들게요. 열람 가능한 보건소의 사전 신고 공개 등록부에, 이 현장에는 신고된 노동자 22명과 현장 업체로 표시된 회사 세 곳이 나와요. 티레나 세르비치, 이름은 지금 중요하지 않은 토목 업체 하나, 그리고 «장비 공급자»로 표시된 놀레지 이오니오예요.
-LUCA: Quindi, Maria, la risposta alla domanda «chi ha dichiarato chi» è già nei documenti: Noleggi Ionio è dichiarata come fornitore di mezzi, cioè un nolo a freddo, senza operatori. Se i nove del furgone fossero i suoi operatori, la dicitura sarebbe diversa, e il confronto andrebbe fatto con le carte che la ASL custodisce, non con le nostre impressioni.
-> 그러니 마리아, «누가 누구를 신고했나»에 대한 답은 이미 서류에 있어요. 놀레지 이오니오는 장비 공급자, 즉 운전자 없는 임대로 신고돼 있어요. 승합차의 아홉 명이 그 회사의 운전자라면 표기가 달랐을 거예요. 그리고 비교는 우리의 인상이 아니라 보건소가 보관한 서류로 해야 해요.
-MARIA: Esattamente, e lo scrivo nella colonna gialla di Roma: «incongruenza potenziale tra dichiarato, nolo a freddo, e osservato, mezzi con operatori a bordo». Domani cerco il secondo livello, cioè la lista degli abilitati a manovrare le macchine, il patentino per escavatori, e la voglio incrociare con il registro delle assunzioni, se esiste una banca dati aperta a un'analista come me.
-> 맞아요. 로마의 노란 열에 적을게요. «신고된 운전자 없는 임대와 관찰된 운전자 탑승 장비 사이의 잠재적 불일치». 내일은 두 번째 수준, 즉 장비 조종 자격 보유자 목록을 찾아볼게요. 굴착기 면허요. 그리고 저 같은 분석관에게 열린 데이터가 있다면 고용 등록과 대조하고 싶어요.
-CAMILLA: Una cosa meccanica che mi piace segnalare: sul cofano dell'escavatore con il braccio lungo c'è il segno di una vernice più chiara, un rettangolo di circa trenta centimetri per quindici, dove una volta stava, credo, la scritta del proprietario. Qualcuno l'ha coperta con vernice nuova, ma il nuovo strato è meno spesso e si vede il contorno delle lettere.
-> 제가 알려 드리고 싶은 기계적 사실이 하나 있어요. 팔 긴 굴착기의 보닛에 더 밝은 페인트 자국이 있어요. 가로 30센티미터, 세로 15센티미터쯤의 직사각형이고, 예전에 소유자 이름이 있었던 곳 같아요. 누가 새 페인트로 덮었는데 새 층이 더 얇아서 글자의 윤곽이 보여요.
-LUCA: Perfetto: «rettangolo di vernice più chiara, trenta per quindici, contorno di lettere visibile in controluce, non decifrate». Camilla, tu non tocchi, io non tocco, noi guardiamo da dove ci è permesso guardare. E questa riga la spiego a chi leggerà il quaderno: «contorno di lettere» non è «cancellazione di un nome», è «una vernice più sottile in un punto».
-> 완벽해요. «더 밝은 페인트 직사각형, 30×15, 역광에서 글자 윤곽이 보이나 판독 못 함.» 카밀라, 당신도 나도 만지지 않고 보도록 허락된 곳에서 봐요. 그리고 이 줄을 수첩을 읽을 사람에게 설명할게요. «글자 윤곽»은 «이름 지움»이 아니라 «한 곳의 더 얇은 페인트»예요.
+NANDO: Mi sposto sulla strada di servizio, quella sterrata, dove la strada comunale gira e si vede il fianco dei mezzi.
+> 서비스 도로로 옮겨요. 시도가 꺾이면서 장비의 옆면이 보이는 비포장길이에요.
+NANDO: Camilla, passami il binocolo e metti il cappello, che il sole di giugno qui non perdona nemmeno i periti.
+> 카밀라, 쌍안경 줘요. 모자 쓰고요. 6월 햇볕은 여기서 감정사라고 봐주지 않아요.
+NANDO: Allora: il dumper di destra, con le gomme nuove, ha una targhetta metallica sulla fiancata, sotto il montante, con scritto «matricola cinquemilacinquecentoventuno».
+> 자, 오른쪽의 새 타이어 덤프에는 기둥 밑 옆면에 금속 명판이 있고 «제작번호 5521»이라고 적혀 있어요.
+LUCA: Scrivo: ore otto e quaranta, strada di servizio, dumper con ruote nuove, targhetta metallica, matricola cinque-cinque-due-uno, leggibile a occhio e con il binocolo.
+> 적어요. 8시 40분, 서비스 도로, 새 타이어 덤프, 금속 명판, 제작번호 5-5-2-1, 육안과 쌍안경으로 판독 가능.
+LUCA: Nando, hai una fotografia di maggio, quella dall'autoparco: dimmi, quel dumper aveva una targhetta come questa?
+> 난도, 5월에 야적장에서 찍은 사진이 있죠. 말해 봐요, 그 덤프에도 이런 명판이 있었어요?
+NANDO: Ho la foto sul telefono, la guardo e ti dico: sì, stessa targhetta, stessi ultimi quattro numeri, cinque-cinque-due-uno,
+> 전화기에 사진이 있어서 보고 말할게요. 네, 같은 명판, 같은 마지막 네 자리 5-5-2-1,
+NANDO: e stesso graffio sul parafango destro, quello a forma di virgola.
+> 그리고 오른쪽 흙받이에 쉼표 모양의 같은 긁힌 자국이에요.
+NANDO: Era in fondo all'autoparco di Scalfo, dietro la rete, con il fango fresco sul pianale, e io,
+> 스칼포의 야적장 안쪽, 철망 뒤에서 판 위에 신선한 진흙이 있었고,
+NANDO: a maggio, l'avevo scritto sul mio taccuino come «dumper con gomme nuove».
+> 저는 5월에 수첩에 «새 타이어 덤프»라고 적었어요.
+CAMILLA: Sul lato posteriore dello stesso dumper c'è un adesivo giallo e nero, quasi illeggibile,
+> 같은 덤프의 뒤쪽에 노랑과 검정 스티커가 있는데 거의 읽을 수 없어요.
+CAMILLA: con le lettere «Noleggi Io...» e poi un taglio: qualcuno ha raschiato la parte finale.
+> «놀레지 이오…»까지고 그 뒤는 잘렸어요. 누가 끝부분을 긁어냈어요.
+CAMILLA: La carta dell'adesivo è lucida, il bordo è pulito, quindi è recente, e il raschiamento è fatto con un oggetto sottile, forse una spatola.
+> 스티커 종이는 광택이 있고 가장자리가 깨끗하니 최근 것이고, 긁은 것은 얇은 물건, 아마 스패출러로 한 거예요.
+LUCA: La scrivo come Camilla la descrive: «adesivo giallo e nero, lettere visibili Noleggi Io, parte finale raschiata, tre quarti visibili, bordo recente».
+> 카밀라가 묘사한 그대로 적어요. «노랑·검정 스티커, 보이는 글자 놀레지 이오, 끝부분 긁어냄, 4분의 3 보임,
+LUCA: Non scrivo «Noleggi Ionio», perché non si legge tutto, e sul dumper non scrivo «proprietà di Scalfo», perché la targhetta ha solo il numero.
+> 가장자리 최신». «놀레지 이오니오»라고는 쓰지 않아요. 전부 읽히지 않으니까요. 덤프에 «스칼포 소유»라고도 쓰지 않아요.
+LUCA: Il resto è una catena che si ricostruisce con la visura e con i registri.
+> 명판에는 번호만 있으니까요. 나머지는 등기부와 등록부로 재구성할 사슬이에요.
+NANDO: Passo al secondo, il dumper blu con le ruote vecchie: targhetta sul lato sinistro, numero «tremila quattrocento cinquanta», e nessun adesivo.
+> 두 번째, 낡은 타이어의 파란 덤프로 갈게요. 왼쪽 옆면 명판, 번호 «3450», 스티커 없음.
+NANDO: Poi l'escavatore con il braccio lungo, quello che ha il nome del costruttore sul braccio:
+> 그다음 팔에 제조사 이름이 있는 팔 긴 굴착기,
+NANDO: matricola «zero otto sette tre», e la targa di cantiere con la dicitura «Tirrena Servizi».
+> 제작번호 «0873», 현장 표지판에 «티레나 세르비치»라는 표기가 있어요.
+NANDO: Questo, almeno, è a posto con il cartello.
+> 이건 적어도 안내판과 맞아요.
+MARIA: Vi sento in vivavoce e mi inserisco con una cosa da Roma:
+> 스피커로 들었고 로마에서 하나 끼어들게요.
+MARIA: nel registro pubblico delle notifiche preliminari della ASL, che è consultabile,
+> 열람 가능한 보건소의 사전 신고 공개 등록부에, 이 현장에는 신고된
+MARIA: per questo cantiere compaiono ventidue lavoratori dichiarati e tre ditte indicate come imprese presenti: Tirrena Servizi,
+> 노동자 22명과 현장 업체로 표시된 회사 세 곳이 나와요. 티레나 세르비치,
+MARIA: una ditta di movimento terra di cui non ha importanza il nome adesso, e Noleggi Ionio,
+> 이름은 지금 중요하지 않은 토목 업체 하나, 그리고 «장비 공급자»로
+MARIA: indicata come «fornitore di mezzi».
+> 표시된 놀레지 이오니오예요.
+LUCA: Quindi, Maria, la risposta alla domanda «chi ha dichiarato chi» è già nei documenti:
+> 그러니 마리아, «누가 누구를 신고했나»에 대한 답은 이미 서류에 있어요.
+LUCA: Noleggi Ionio è dichiarata come fornitore di mezzi, cioè un nolo a freddo, senza operatori.
+> 놀레지 이오니오는 장비 공급자, 즉 운전자 없는 임대로 신고돼 있어요.
+LUCA: Se i nove del furgone fossero i suoi operatori, la dicitura sarebbe diversa,
+> 승합차의 아홉 명이 그 회사의 운전자라면 표기가 달랐을 거예요.
+LUCA: e il confronto andrebbe fatto con le carte che la ASL custodisce, non con le nostre impressioni.
+> 그리고 비교는 우리의 인상이 아니라 보건소가 보관한 서류로 해야 해요.
+MARIA: Esattamente, e lo scrivo nella colonna gialla di Roma: «incongruenza potenziale tra dichiarato, nolo a freddo, e osservato, mezzi con operatori a bordo».
+> 맞아요. 로마의 노란 열에 적을게요. «신고된 운전자 없는 임대와 관찰된 운전자 탑승 장비 사이의 잠재적 불일치».
+MARIA: Domani cerco il secondo livello, cioè la lista degli abilitati a manovrare le macchine, il patentino per escavatori,
+> 내일은 두 번째 수준, 즉 장비 조종 자격 보유자 목록을 찾아볼게요.
+MARIA: e la voglio incrociare con il registro delle assunzioni, se esiste una banca dati aperta a un'analista come me.
+> 굴착기 면허요. 그리고 저 같은 분석관에게 열린 데이터가 있다면 고용 등록과 대조하고 싶어요.
+CAMILLA: Una cosa meccanica che mi piace segnalare:
+> 제가 알려 드리고 싶은 기계적 사실이 하나 있어요.
+CAMILLA: sul cofano dell'escavatore con il braccio lungo c'è il segno di una vernice più chiara,
+> 팔 긴 굴착기의 보닛에 더 밝은 페인트 자국이 있어요.
+CAMILLA: un rettangolo di circa trenta centimetri per quindici, dove una volta stava, credo, la scritta del proprietario.
+> 가로 30센티미터, 세로 15센티미터쯤의 직사각형이고, 예전에 소유자 이름이 있었던 곳 같아요.
+CAMILLA: Qualcuno l'ha coperta con vernice nuova, ma il nuovo strato è meno spesso e si vede il contorno delle lettere.
+> 누가 새 페인트로 덮었는데 새 층이 더 얇아서 글자의 윤곽이 보여요.
+LUCA: Perfetto: «rettangolo di vernice più chiara, trenta per quindici, contorno di lettere visibile in controluce, non decifrate».
+> 완벽해요. «더 밝은 페인트 직사각형, 30×15, 역광에서 글자 윤곽이 보이나
+LUCA: Camilla, tu non tocchi, io non tocco, noi guardiamo da dove ci è permesso guardare.
+> 판독 못 함.» 카밀라, 당신도 나도 만지지 않고 보도록 허락된 곳에서 봐요.
+LUCA: E questa riga la spiego a chi leggerà il quaderno:
+> 그리고 이 줄을 수첩을 읽을 사람에게 설명할게요.
+LUCA: «contorno di lettere» non è «cancellazione di un nome», è «una vernice più sottile in un punto».
+> «글자 윤곽»은 «이름 지움»이 아니라 «한 곳의 더 얇은 페인트»예요.
 
 # SCENE 5 — GORI, IL CAPOSQUADRA
-GORI: Signori, vi vedo da un'ora che camminate lungo la rete con un taccuino e un binocolo, e io, se devo dirvi la verità, preferisco chiedervi chi siete prima che lo chieda qualcun altro. Questo è un cantiere, e quando una persona guarda da fuori con tanta pazienza, di solito è un ispettore, un giornalista, o un parente di qualcuno.
-> 신사 숙녀분들, 한 시간째 그물을 따라 걸으며 수첩과 쌍안경을 들고 계신 걸 봤어요. 솔직히 말하면 다른 사람이 묻기 전에 제가 먼저 누구신지 묻고 싶어요. 여기는 공사 현장이고, 바깥에서 그렇게 참을성 있게 보는 사람은 보통 감독관이거나 기자거나 누군가의 친척이에요.
-LUCA: Ha ragione a chiederlo, signor capo, e le rispondo con onestà: io raccolgo dati sul territorio per una schedatura dei beni culturali, e la mia collega, qui, studia i muri a secco di questa valle. Non siamo ispettori, e non le chiederò nulla che lei non voglia dirmi. Posso offrirle un caffè, oppure stiamo qui, nel punto più comodo della strada?
-> 물으시는 게 당연합니다, 반장님. 솔직히 대답드릴게요. 저는 문화유산 목록 작성을 위해 지역 자료를 모으고 있고, 여기 동료는 이 골짜기의 마른 돌담을 연구해요. 저희는 감독관이 아니고, 말씀하고 싶지 않은 건 묻지 않겠습니다. 커피를 한 잔 사 드릴까요, 아니면 길에서 가장 편한 이 자리에 그냥 있을까요?
-GORI: Mi chiamo Gregorio, ma qui mi chiamano Gori, e il caffè lo bevo alle sei e mezza al bar di Tina. Non sono il proprietario, sono il caposquadra, e il mio compito è che alle cinque del pomeriggio tutti tornino a casa con le dita al loro posto. Se mi fate domande sul muro, vi rispondo volentieri, perché il muro lo conosco meglio del progetto.
-> 그레고리오지만 여기선 다들 고리라고 불러요. 커피는 6시 반에 티나의 바에서 마셔요. 저는 주인이 아니라 반장이고, 제 임무는 오후 5시에 모두가 손가락 열 개를 제자리에 둔 채 집에 돌아가게 하는 거예요. 돌담에 대한 질문이면 기꺼이 답하지요. 돌담이 설계도보다 더 잘 아는 거라서요.
-CAMILLA: Allora comincio dal muro, e la ringrazio: il tratto lungo la strada, quello con il cartello, è stato spostato per far passare i camion o è rimasto dov'era? Perché le pietre in basso mi sembrano rimesse da poco, con la malta, che in un muro a secco non dovrebbe esserci.
-> 그럼 돌담에서 시작할게요. 고맙습니다. 안내판이 있는 길가의 구간은 트럭이 지나가도록 옮겨졌나요, 아니면 있던 자리 그대로인가요? 아래쪽 돌들이 얼마 전에 모르타르로 다시 얹힌 듯 보이는데, 마른 돌담에는 모르타르가 없어야 하거든요.
-GORI: Occhio da perita, signora. Il muro l'hanno rifatto i miei, a mano, a marzo: avevo detto che si doveva fare a secco, con le pietre incastrate, ma il geometra voleva la malta per fare presto, e io ho cambiato il metodo di nascosto. Alla fine l'ho rimesso a secco da solo, la domenica, con Cataldo, e la malta che vede è un residuo che non ho ancora tolto.
-> 감정사의 눈이네요, 부인. 담은 3월에 제 사람들이 손으로 다시 쌓았어요. 저는 돌을 맞물려 마른 방식으로 해야 한다고 했는데 측량사는 서두르려고 모르타르를 원했고, 저는 몰래 방식을 바꿨어요. 결국 일요일에 카탈도와 혼자 다시 마른 돌담으로 쌓았고, 보이시는 모르타르는 아직 못 뗀 잔여물이에요.
-LUCA: Questa è la risposta migliore che potessi sperare, e la scrivo con le sue parole, in prima colonna. Gori, se non le dispiace, vorrei farle un'altra domanda, e se la risposta è no, mi basta un cenno: quanti siete oggi, in squadra, tra chi lavora con lei e chi con altri capi?
-> 바랄 수 있는 가장 좋은 대답이에요. 말씀하신 그대로 첫째 열에 적을게요. 고리 씨, 괜찮으시다면 다른 질문을 하나 더 하겠습니다. 싫으시면 고갯짓만 해 주세요. 오늘 반장님과 일하는 사람들과 다른 반장들과 일하는 사람들까지 해서 모두 몇 명이에요?
-GORI: Non le dico il numero esatto, perché il numero cambia ogni mattina e io non voglio sbagliare davanti a nessuno. Le dico però una cosa che le servirà: nella mia squadra siamo undici, tutti con contratto e busta paga, e gli altri, quelli che arrivano con il furgone bianco, non sono miei, e io non so chi li paga.
-> 정확한 숫자는 말하지 않겠어요. 숫자는 매일 아침 바뀌고 저는 누구 앞에서도 틀리고 싶지 않아서요. 하지만 도움이 될 말은 해 드릴게요. 제 팀은 열한 명이고 모두 계약과 급여명세서가 있어요. 흰 승합차로 오는 사람들은 제 사람이 아니고, 저는 누가 그들에게 돈을 주는지 몰라요.
-CAMILLA: Capisco, e la ringrazio per la franchezza. Posso chiederle un'ultima cosa, senza impegno, e se ha un problema con la risposta, la lasciamo? Gli uomini della sua squadra ricevono lo stipendio puntuale? Lo chiedo perché in tanti cantieri che conosco, i ritardi nascono da una catena lunga, non da una cattiveria.
-> 이해하고, 솔직함에 감사드려요. 부담 없이 마지막으로 하나만 여쭤도 될까요? 대답이 곤란하시면 그만두고요. 반장님 팀 사람들은 월급을 제때 받나요? 제가 아는 많은 공사 현장에서 지연은 악의가 아니라 긴 사슬에서 생기기 때문에 여쭙는 거예요.
-GORI: Puntuale non è la parola. Io ho avuto la paga di aprile il quindici di maggio, e quella di maggio è ancora da venire, e di questo, signora, non sono io a dover vergognarmi. Ai miei dico ogni giorno «abbiate pazienza», e ogni giorno lo dico con meno voce. Cataldo, il più giovane, ha la mamma malata e dovrebbe pagare una medicina a fine mese.
-> «제때»라는 말은 맞지 않아요. 저는 4월 급여를 5월 15일에 받았고 5월분은 아직 안 나왔어요. 그리고 그건 제가 부끄러워할 일이 아니에요. 제 사람들에게는 매일 «참아 주게»라고 말하는데, 날마다 목소리가 작아져요. 가장 어린 카탈도는 어머니가 아프고 월말에 약값을 내야 해요.
-LUCA: La ringrazio per averlo detto, e le dico una cosa chiara, senza promettere niente che io non possa fare: non sono qui per accusare lei né la sua squadra. Esistono tre strade per chi ha una paga in ritardo, l'ispettorato del lavoro, il sindacato e il patronato, e tutte e tre sono gratuite. Posso lasciarle un foglio con i riferimenti, senza nome mio?
-> 말씀해 주셔서 고맙습니다. 그리고 제가 할 수 없는 건 아무것도 약속하지 않고 분명히 말씀드릴게요. 저는 반장님이나 팀을 고발하러 온 게 아닙니다. 월급이 늦어진 사람에게는 세 가지 길이 있고 노동 감독청, 노동조합, 패트로나토이며 모두 무료예요. 제 이름 없이 연락처가 적힌 종이를 두고 가도 될까요?
-GORI: Lasci pure il foglio, ma non qui, davanti al cancello: lo infili nel messale della chiesa di San Rocco, a Casale Alaco, quella piccola in fondo alla strada. Don Anselmo, il parroco, apre il lunedì una mensa per chi ha bisogno, e molti dei miei ci vanno senza dirlo a nessuno, quindi lì si può parlare con più calma.
-> 종이는 두고 가세요. 하지만 여기 정문 앞 말고요. 길 끝의 작은 교회, 카살레 알라코의 산 로코 성당 미사 경본에 끼워 두세요. 본당 신부 돈 안셀모가 월요일마다 어려운 사람들을 위한 식당을 열고, 제 사람 중 여럿이 아무에게도 말하지 않고 거길 가요. 거기서라면 더 차분히 말할 수 있어요.
-LUCA: Lo farò, e la ringrazio, Gori, per la fiducia e per il tempo. Un ultimo dato per la prima colonna, se mi permette: i suoi undici arrivano a piedi dal paese, e gli altri, quelli del furgone, in che orario escono, di solito? Se non vuole, non risponda.
-> 그렇게 하겠습니다. 신뢰와 시간에 감사해요, 고리 씨. 괜찮으시다면 첫째 열에 넣을 마지막 자료가 하나 있어요. 반장님의 열한 명은 마을에서 걸어 오고, 승합차의 다른 사람들은 보통 몇 시에 나가나요? 원하지 않으시면 답하지 않으셔도 돼요.
-GORI: Alle cinque meno un quarto escono dal cancello nord, e alle cinque il furgone parte. Non mi chieda altro, perché io mi fermo dove la mia squadra finisce. Ma una cosa gliela dico, visto che mi sembra una persona che ascolta: la cosa che mi fa più paura, in questo cantiere, non è il ritardo della paga. È che non so chi comanda.
-> 4시 45분에 북문으로 나가고 5시에 승합차가 떠요. 더는 묻지 마세요. 저는 제 팀이 끝나는 곳에서 멈춰요. 하지만 한 가지는 말씀드릴게요. 들어 주는 사람 같아서요. 이 현장에서 제게 제일 무서운 건 월급이 늦는 게 아니에요. 누가 지시하는지 모른다는 거예요.
+GORI: Signori, vi vedo da un'ora che camminate lungo la rete con un taccuino e un binocolo, e io,
+> 신사 숙녀분들, 한 시간째 그물을 따라 걸으며 수첩과 쌍안경을 들고 계신 걸 봤어요.
+GORI: se devo dirvi la verità, preferisco chiedervi chi siete prima che lo chieda qualcun altro.
+> 솔직히 말하면 다른 사람이 묻기 전에 제가 먼저 누구신지 묻고 싶어요.
+GORI: Questo è un cantiere, e quando una persona guarda da fuori con tanta pazienza,
+> 여기는 공사 현장이고, 바깥에서 그렇게 참을성 있게 보는
+GORI: di solito è un ispettore, un giornalista, o un parente di qualcuno.
+> 사람은 보통 감독관이거나 기자거나 누군가의 친척이에요.
+LUCA: Ha ragione a chiederlo, signor capo, e le rispondo con onestà:
+> 물으시는 게 당연합니다, 반장님. 솔직히 대답드릴게요.
+LUCA: io raccolgo dati sul territorio per una schedatura dei beni culturali, e la mia collega, qui,
+> 저는 문화유산 목록 작성을 위해 지역 자료를 모으고 있고, 여기 동료는 이 골짜기의 마른 돌담을 연구해요.
+LUCA: studia i muri a secco di questa valle.
+> 저희는 감독관이 아니고,
+LUCA: Non siamo ispettori, e non le chiederò nulla che lei non voglia dirmi.
+> 말씀하고 싶지 않은 건 묻지 않겠습니다.
+LUCA: Posso offrirle un caffè, oppure stiamo qui, nel punto più comodo della strada?
+> 커피를 한 잔 사 드릴까요, 아니면 길에서 가장 편한 이 자리에 그냥 있을까요?
+GORI: Mi chiamo Gregorio, ma qui mi chiamano Gori, e il caffè lo bevo alle sei e mezza al bar di Tina.
+> 그레고리오지만 여기선 다들 고리라고 불러요. 커피는 6시 반에 티나의 바에서 마셔요.
+GORI: Non sono il proprietario, sono il caposquadra,
+> 저는 주인이 아니라 반장이고,
+GORI: e il mio compito è che alle cinque del pomeriggio tutti tornino a casa con le dita al loro posto.
+> 제 임무는 오후 5시에 모두가 손가락 열 개를 제자리에 둔 채 집에 돌아가게 하는 거예요.
+GORI: Se mi fate domande sul muro, vi rispondo volentieri, perché il muro lo conosco meglio del progetto.
+> 돌담에 대한 질문이면 기꺼이 답하지요. 돌담이 설계도보다 더 잘 아는 거라서요.
+CAMILLA: Allora comincio dal muro, e la ringrazio: il tratto lungo la strada, quello con il cartello,
+> 그럼 돌담에서 시작할게요. 고맙습니다. 안내판이 있는 길가의 구간은 트럭이
+CAMILLA: è stato spostato per far passare i camion o è rimasto dov'era?
+> 지나가도록 옮겨졌나요, 아니면 있던 자리 그대로인가요?
+CAMILLA: Perché le pietre in basso mi sembrano rimesse da poco, con la malta, che in un muro a secco non dovrebbe esserci.
+> 아래쪽 돌들이 얼마 전에 모르타르로 다시 얹힌 듯 보이는데, 마른 돌담에는 모르타르가 없어야 하거든요.
+GORI: Occhio da perita, signora. Il muro l'hanno rifatto i miei, a mano, a marzo: avevo detto che si doveva fare a secco,
+> 감정사의 눈이네요, 부인. 담은 3월에 제 사람들이 손으로 다시 쌓았어요.
+GORI: con le pietre incastrate, ma il geometra voleva la malta per fare presto,
+> 저는 돌을 맞물려 마른 방식으로 해야 한다고 했는데 측량사는 서두르려고 모르타르를 원했고,
+GORI: e io ho cambiato il metodo di nascosto. Alla fine l'ho rimesso a secco da solo, la domenica, con Cataldo,
+> 저는 몰래 방식을 바꿨어요. 결국 일요일에 카탈도와 혼자 다시 마른 돌담으로 쌓았고,
+GORI: e la malta che vede è un residuo che non ho ancora tolto.
+> 보이시는 모르타르는 아직 못 뗀 잔여물이에요.
+LUCA: Questa è la risposta migliore che potessi sperare, e la scrivo con le sue parole, in prima colonna.
+> 바랄 수 있는 가장 좋은 대답이에요. 말씀하신 그대로 첫째 열에 적을게요.
+LUCA: Gori, se non le dispiace, vorrei farle un'altra domanda, e se la risposta è no,
+> 고리 씨, 괜찮으시다면 다른 질문을 하나 더 하겠습니다. 싫으시면 고갯짓만 해 주세요.
+LUCA: mi basta un cenno: quanti siete oggi, in squadra, tra chi lavora con lei e chi con altri capi?
+> 오늘 반장님과 일하는 사람들과 다른 반장들과 일하는 사람들까지 해서 모두 몇 명이에요?
+GORI: Non le dico il numero esatto, perché il numero cambia ogni mattina e io non voglio sbagliare davanti a nessuno.
+> 정확한 숫자는 말하지 않겠어요. 숫자는 매일 아침 바뀌고 저는 누구 앞에서도 틀리고 싶지 않아서요.
+GORI: Le dico però una cosa che le servirà: nella mia squadra siamo undici,
+> 하지만 도움이 될 말은 해 드릴게요.
+GORI: tutti con contratto e busta paga, e gli altri, quelli che arrivano con il furgone bianco,
+> 제 팀은 열한 명이고 모두 계약과 급여명세서가 있어요. 흰 승합차로 오는 사람들은 제 사람이 아니고,
+GORI: non sono miei, e io non so chi li paga.
+> 저는 누가 그들에게 돈을 주는지 몰라요.
+CAMILLA: Capisco, e la ringrazio per la franchezza.
+> 이해하고, 솔직함에 감사드려요.
+CAMILLA: Posso chiederle un'ultima cosa, senza impegno, e se ha un problema con la risposta, la lasciamo?
+> 부담 없이 마지막으로 하나만 여쭤도 될까요? 대답이 곤란하시면 그만두고요.
+CAMILLA: Gli uomini della sua squadra ricevono lo stipendio puntuale?
+> 반장님 팀 사람들은 월급을 제때 받나요?
+CAMILLA: Lo chiedo perché in tanti cantieri che conosco, i ritardi nascono da una catena lunga, non da una cattiveria.
+> 제가 아는 많은 공사 현장에서 지연은 악의가 아니라 긴 사슬에서 생기기 때문에 여쭙는 거예요.
+GORI: Puntuale non è la parola. Io ho avuto la paga di aprile il quindici di maggio,
+> «제때»라는 말은 맞지 않아요. 저는 4월 급여를 5월 15일에 받았고
+GORI: e quella di maggio è ancora da venire, e di questo, signora, non sono io a dover vergognarmi.
+> 5월분은 아직 안 나왔어요. 그리고 그건 제가 부끄러워할 일이 아니에요.
+GORI: Ai miei dico ogni giorno «abbiate pazienza», e ogni giorno lo dico con meno voce.
+> 제 사람들에게는 매일 «참아 주게»라고 말하는데, 날마다 목소리가 작아져요.
+GORI: Cataldo, il più giovane, ha la mamma malata e dovrebbe pagare una medicina a fine mese.
+> 가장 어린 카탈도는 어머니가 아프고 월말에 약값을 내야 해요.
+LUCA: La ringrazio per averlo detto, e le dico una cosa chiara,
+> 말씀해 주셔서 고맙습니다.
+LUCA: senza promettere niente che io non possa fare: non sono qui per accusare lei né la sua squadra.
+> 그리고 제가 할 수 없는 건 아무것도 약속하지 않고 분명히 말씀드릴게요. 저는 반장님이나 팀을 고발하러 온 게 아닙니다.
+LUCA: Esistono tre strade per chi ha una paga in ritardo, l'ispettorato del lavoro, il sindacato e il patronato, e tutte e tre sono gratuite.
+> 월급이 늦어진 사람에게는 세 가지 길이 있고 노동 감독청, 노동조합, 패트로나토이며 모두 무료예요.
+LUCA: Posso lasciarle un foglio con i riferimenti, senza nome mio?
+> 제 이름 없이 연락처가 적힌 종이를 두고 가도 될까요?
+GORI: Lasci pure il foglio, ma non qui, davanti al cancello:
+> 종이는 두고 가세요. 하지만 여기 정문 앞 말고요.
+GORI: lo infili nel messale della chiesa di San Rocco, a Casale Alaco, quella piccola in fondo alla strada.
+> 길 끝의 작은 교회, 카살레 알라코의 산 로코 성당 미사 경본에 끼워 두세요.
+GORI: Don Anselmo, il parroco, apre il lunedì una mensa per chi ha bisogno,
+> 본당 신부 돈 안셀모가 월요일마다 어려운 사람들을 위한 식당을 열고,
+GORI: e molti dei miei ci vanno senza dirlo a nessuno, quindi lì si può parlare con più calma.
+> 제 사람 중 여럿이 아무에게도 말하지 않고 거길 가요. 거기서라면 더 차분히 말할 수 있어요.
+LUCA: Lo farò, e la ringrazio, Gori, per la fiducia e per il tempo.
+> 그렇게 하겠습니다. 신뢰와 시간에 감사해요, 고리 씨.
+LUCA: Un ultimo dato per la prima colonna, se mi permette: i suoi undici arrivano a piedi dal paese,
+> 괜찮으시다면 첫째 열에 넣을 마지막 자료가 하나 있어요. 반장님의 열한 명은 마을에서 걸어 오고,
+LUCA: e gli altri, quelli del furgone, in che orario escono, di solito? Se non vuole, non risponda.
+> 승합차의 다른 사람들은 보통 몇 시에 나가나요? 원하지 않으시면 답하지 않으셔도 돼요.
+GORI: Alle cinque meno un quarto escono dal cancello nord, e alle cinque il furgone parte.
+> 4시 45분에 북문으로 나가고 5시에 승합차가 떠요.
+GORI: Non mi chieda altro, perché io mi fermo dove la mia squadra finisce.
+> 더는 묻지 마세요. 저는 제 팀이 끝나는 곳에서 멈춰요.
+GORI: Ma una cosa gliela dico, visto che mi sembra una persona che ascolta:
+> 하지만 한 가지는 말씀드릴게요. 들어 주는 사람 같아서요.
+GORI: la cosa che mi fa più paura, in questo cantiere, non è il ritardo della paga.
+> 이 현장에서 제게 제일 무서운 건 월급이 늦는 게 아니에요.
+GORI: È che non so chi comanda.
+> 누가 지시하는지 모른다는 거예요.
 
 # SCENE 6 — LA CANONICA DI DON ANSELMO
-ANSELMO: Entrate, entrate, non fate caso al disordine: la cucina della canonica, il lunedì, somiglia a un teatro dopo una prima, con le sedie dappertutto e le pentole che discutono tra loro. Io sono don Anselmo, e voi dovete essere quelli che Gori ha mandato a mettere un foglio nel messale. Il foglio l'ho già letto, e va benissimo.
-> 들어오세요, 들어오세요. 어질러진 것은 신경 쓰지 마세요. 월요일의 사제관 부엌은 초연 뒤의 극장 같아서 의자가 사방에 있고 냄비들이 서로 수다를 떨어요. 저는 돈 안셀모이고, 여러분은 고리가 미사 경본에 종이를 끼우라고 보낸 분들이겠죠. 종이는 벌써 읽었고 아주 좋아요.
-CAMILLA: Padre, la ringrazio per averci ricevuti senza preavviso. Io sono Camilla, studio i muri a secco, e questo è Luca, che fa una schedatura del territorio. Non siamo qui per chiederle di rompere un segreto: siamo qui per capire, come una vicina di casa che si è accorta di una cosa e non sa se dirla.
-> 신부님, 예고 없이 맞아 주셔서 감사합니다. 저는 카밀라고 마른 돌담을 연구해요. 이쪽은 지역 목록을 만드는 루카예요. 비밀을 깨 달라고 부탁드리려고 온 게 아니에요. 어떤 일을 알아챘지만 말해도 되는지 모르는 이웃처럼 이해하려고 왔어요.
-ANSELMO: Il segreto non è mio, e non lo dico a nessuno: la confessione è una cosa, la mensa un'altra, e alla mensa chi viene lo fa a testa alta. Ma vi posso dire che cosa vedo. Ogni lunedì ho tra le trenta e le quaranta persone, e da aprile ne arrivano di nuove, uomini che lavorano al cantiere e che mangiano un piatto di pasta alle undici e mezza perché a casa non c'è più niente.
-> 비밀은 제 것이 아니고 아무에게도 말하지 않아요. 고해는 하나, 식당은 다른 것이고, 식당에 오는 사람은 고개를 들고 와요. 하지만 제가 보는 것은 말씀드릴 수 있어요. 월요일마다 서른에서 마흔 명이 오고, 4월부터는 새로운 사람들이 와요. 현장에서 일하면서 집에 아무것도 없어서 11시 반에 파스타 한 접시를 먹는 남자들이요.
-LUCA: Padre, io le faccio una domanda solo di metodo: gli uomini che vengono dal cantiere le dicono da chi dipendono, per chi lavorano, quando sono pagati? Se non sono cose che può dire, mi basta il suo sguardo, e il foglio che lei ha già letto.
-> 신부님, 방법에 관한 질문 하나만 드릴게요. 현장에서 오는 남자들은 누구 소속인지, 누구를 위해 일하는지, 언제 급여를 받는지 신부님께 말하나요? 말씀하실 수 없는 것이라면 눈빛과 이미 읽으신 그 종이로 충분해요.
-ANSELMO: Non è un segreto di confessione, e posso dire il senso: molti non sanno per chi lavorano. Dicono «il capo mi ha detto di venire», e il capo è un nome di battesimo, Turi, Mimmo, Ciccio, che ogni mese è un altro. Ricevono la paga a mano, in una busta, a volte da una persona che non hanno mai visto prima, e senza una ricevuta.
-> 고해의 비밀은 아니니 뜻은 말할 수 있어요. 많은 이들이 누구를 위해 일하는지 몰라요. «반장이 오라고 했다»고 하는데 그 반장은 세례명 하나뿐이에요. 투리, 밈모, 치초 같은 이름이 매달 달라지요. 급여는 봉투에 담아 손으로 받고, 가끔 처음 보는 사람에게서 받고, 영수증은 없어요.
-CAMILLA: Padre, questa è una frase che pesa, e la lascio sul tavolo senza toccarla. Posso chiederle: se un lavoratore volesse far valere i suoi diritti, c'è qualcuno, in paese, che può accompagnarlo? Un patronato, un sindacalista, una persona di fiducia che lo ascolti senza fretta?
-> 신부님, 무게가 있는 말씀이라 건드리지 않고 탁자 위에 두겠어요. 여쭤볼게요. 노동자가 자기 권리를 주장하고 싶을 때 마을에 동행해 줄 사람이 있나요? 패트로나토, 노조원, 서두르지 않고 들어 줄 믿을 만한 사람이요.
-ANSELMO: C'è una signora del patronato che viene a Casale Alaco il mercoledì, nella sala sotto la chiesa, e io metto un tavolo e due sedie. Non faccio domande e non tengo elenchi, apro la porta e faccio il caffè. Se mi lasciate quel foglio con i numeri, lo appendo in sacrestia, dove lo vedono soltanto quelli che hanno bisogno di vederlo.
-> 수요일마다 카살레 알라코에 오는 패트로나토의 한 부인이 있고, 성당 아래 방에 제가 탁자 하나와 의자 둘을 놓아 둬요. 저는 질문도 안 하고 명단도 안 만들고, 문을 열고 커피를 끓여요. 그 번호가 적힌 종이를 남겨 주시면 성구실에 붙일게요. 필요가 있는 사람들만 볼 수 있는 곳에요.
-LUCA: Gliene lascio due copie, padre, una per la sacrestia e una per il tavolo del mercoledì, senza nomi e senza segni miei. Una cosa che mi sento di dirle da persona che ha parlato oggi con un caposquadra onesto: il cantiere non ha un solo colpevole, ha una catena lunga, e in una catena lunga chi paga e chi comanda si perdono a metà strada.
-> 두 부 드릴게요, 신부님. 하나는 성구실에, 하나는 수요일 탁자에요. 이름도 제 표시도 없이요. 오늘 정직한 반장과 이야기한 사람으로서 말씀드리고 싶은 것이 있어요. 현장에는 죄인이 한 사람만 있는 게 아니라 긴 사슬이 있고, 긴 사슬에서는 돈을 주는 사람과 지시하는 사람이 중간에서 사라져요.
-ANSELMO: Hai detto una cosa vera, figliolo, e la tengo a mente. Ma ti dico anche, da vecchio parroco, che le catene lunghe non si spezzano da sole: sono fatte di persone, e a volte basta una persona che alza la voce per dire «chi ha dato quest'ordine?». Io non posso essere quella persona, il mio posto è accogliere. Voi, forse, sì.
-> 맞는 말을 했어요, 젊은이. 마음에 두겠어요. 하지만 늙은 신부로서 말하는데, 긴 사슬은 저절로 끊어지지 않아요. 사람들로 이루어져 있고, 때로는 «이 명령은 누가 내렸지?»라고 말하려 목소리를 높이는 한 사람이면 충분해요. 저는 그 사람이 될 수 없어요. 제 자리는 맞이하는 거니까요. 여러분은 어쩌면 될 수 있겠지요.
-CAMILLA: Padre, non promettiamo niente che non possiamo mantenere, e lei lo sa. Ma una cosa possiamo promettere, e la manteniamo: ciò che ha detto oggi, qui, non lo useremo mai per nominare una persona. Lo useremo, se servirà, per far capire a un ufficio competente che una domanda esiste.
-> 신부님, 지킬 수 없는 건 약속하지 않아요. 신부님도 아시고요. 하지만 한 가지는 약속하고 지킬 수 있어요. 오늘 여기서 하신 말씀을 누군가의 이름을 대는 데 쓰지 않겠어요. 필요하다면 한 가지 질문이 존재한다는 것을 관할 기관이 이해하도록 하는 데에만 쓰겠어요.
-ANSELMO: Mi basta, e adesso vi dico una cosa meno solenne: prima di andare, mangiate un piatto di pasta e ceci, che avanza, e che a una persona che viaggia fa sempre bene. A me, a quest'ora, non piace il silenzio a stomaco vuoto, e a Dio, credo, nemmeno.
-> 충분해요. 이제 덜 엄숙한 말을 할게요. 가시기 전에 남은 파스타와 병아리콩 한 접시를 드세요. 여행하는 사람에게는 늘 좋아요. 저는 이 시간에 빈속의 침묵을 좋아하지 않고, 하느님도 아마 그러실 거예요.
+ANSELMO: Entrate, entrate, non fate caso al disordine: la cucina della canonica, il lunedì,
+> 들어오세요, 들어오세요. 어질러진 것은 신경 쓰지 마세요.
+ANSELMO: somiglia a un teatro dopo una prima, con le sedie dappertutto e le pentole che discutono tra loro.
+> 월요일의 사제관 부엌은 초연 뒤의 극장 같아서 의자가 사방에 있고 냄비들이 서로 수다를 떨어요.
+ANSELMO: Io sono don Anselmo, e voi dovete essere quelli che Gori ha mandato a mettere un foglio nel messale.
+> 저는 돈 안셀모이고, 여러분은 고리가 미사 경본에 종이를 끼우라고 보낸 분들이겠죠.
+ANSELMO: Il foglio l'ho già letto, e va benissimo.
+> 종이는 벌써 읽었고 아주 좋아요.
+CAMILLA: Padre, la ringrazio per averci ricevuti senza preavviso.
+> 신부님, 예고 없이 맞아 주셔서 감사합니다.
+CAMILLA: Io sono Camilla, studio i muri a secco, e questo è Luca, che fa una schedatura del territorio.
+> 저는 카밀라고 마른 돌담을 연구해요. 이쪽은 지역 목록을 만드는 루카예요.
+CAMILLA: Non siamo qui per chiederle di rompere un segreto: siamo qui per capire,
+> 비밀을 깨 달라고 부탁드리려고 온 게 아니에요.
+CAMILLA: come una vicina di casa che si è accorta di una cosa e non sa se dirla.
+> 어떤 일을 알아챘지만 말해도 되는지 모르는 이웃처럼 이해하려고 왔어요.
+ANSELMO: Il segreto non è mio, e non lo dico a nessuno: la confessione è una cosa,
+> 비밀은 제 것이 아니고 아무에게도 말하지 않아요. 고해는 하나,
+ANSELMO: la mensa un'altra, e alla mensa chi viene lo fa a testa alta. Ma vi posso dire che cosa vedo.
+> 식당은 다른 것이고, 식당에 오는 사람은 고개를 들고 와요. 하지만 제가 보는 것은 말씀드릴 수 있어요.
+ANSELMO: Ogni lunedì ho tra le trenta e le quaranta persone, e da aprile ne arrivano di nuove,
+> 월요일마다 서른에서 마흔 명이 오고, 4월부터는 새로운 사람들이 와요.
+ANSELMO: uomini che lavorano al cantiere e che mangiano un piatto di pasta alle undici e mezza perché a casa non c'è più niente.
+> 현장에서 일하면서 집에 아무것도 없어서 11시 반에 파스타 한 접시를 먹는 남자들이요.
+LUCA: Padre, io le faccio una domanda solo di metodo:
+> 신부님, 방법에 관한 질문 하나만 드릴게요.
+LUCA: gli uomini che vengono dal cantiere le dicono da chi dipendono, per chi lavorano, quando sono pagati?
+> 현장에서 오는 남자들은 누구 소속인지, 누구를 위해 일하는지,
+LUCA: Se non sono cose che può dire, mi basta il suo sguardo, e il foglio che lei ha già letto.
+> 언제 급여를 받는지 신부님께 말하나요? 말씀하실 수 없는 것이라면 눈빛과 이미 읽으신 그 종이로 충분해요.
+ANSELMO: Non è un segreto di confessione, e posso dire il senso: molti non sanno per chi lavorano.
+> 고해의 비밀은 아니니 뜻은 말할 수 있어요. 많은 이들이 누구를 위해 일하는지 몰라요.
+ANSELMO: Dicono «il capo mi ha detto di venire», e il capo è un nome di battesimo, Turi, Mimmo,
+> «반장이 오라고 했다»고 하는데 그 반장은 세례명 하나뿐이에요.
+ANSELMO: Ciccio, che ogni mese è un altro.
+> 투리, 밈모, 치초 같은 이름이 매달 달라지요.
+ANSELMO: Ricevono la paga a mano, in una busta, a volte da una persona che non hanno mai visto prima, e senza una ricevuta.
+> 급여는 봉투에 담아 손으로 받고, 가끔 처음 보는 사람에게서 받고, 영수증은 없어요.
+CAMILLA: Padre, questa è una frase che pesa, e la lascio sul tavolo senza toccarla.
+> 신부님, 무게가 있는 말씀이라 건드리지 않고 탁자 위에 두겠어요.
+CAMILLA: Posso chiederle: se un lavoratore volesse far valere i suoi diritti, c'è qualcuno, in paese, che può accompagnarlo?
+> 여쭤볼게요. 노동자가 자기 권리를 주장하고 싶을 때 마을에 동행해 줄 사람이 있나요?
+CAMILLA: Un patronato, un sindacalista, una persona di fiducia che lo ascolti senza fretta?
+> 패트로나토, 노조원, 서두르지 않고 들어 줄 믿을 만한 사람이요.
+ANSELMO: C'è una signora del patronato che viene a Casale Alaco il mercoledì, nella sala sotto la chiesa,
+> 수요일마다 카살레 알라코에 오는 패트로나토의 한 부인이 있고, 성당 아래 방에
+ANSELMO: e io metto un tavolo e due sedie.
+> 제가 탁자 하나와 의자 둘을 놓아 둬요.
+ANSELMO: Non faccio domande e non tengo elenchi, apro la porta e faccio il caffè.
+> 저는 질문도 안 하고 명단도 안 만들고, 문을 열고 커피를 끓여요.
+ANSELMO: Se mi lasciate quel foglio con i numeri, lo appendo in sacrestia, dove lo vedono soltanto quelli che hanno bisogno di vederlo.
+> 그 번호가 적힌 종이를 남겨 주시면 성구실에 붙일게요. 필요가 있는 사람들만 볼 수 있는 곳에요.
+LUCA: Gliene lascio due copie, padre, una per la sacrestia e una per il tavolo del mercoledì, senza nomi e senza segni miei.
+> 두 부 드릴게요, 신부님. 하나는 성구실에, 하나는 수요일 탁자에요. 이름도 제 표시도 없이요.
+LUCA: Una cosa che mi sento di dirle da persona che ha parlato oggi con un caposquadra onesto:
+> 오늘 정직한 반장과 이야기한 사람으로서 말씀드리고 싶은 것이 있어요.
+LUCA: il cantiere non ha un solo colpevole, ha una catena lunga,
+> 현장에는 죄인이 한 사람만 있는 게 아니라 긴 사슬이 있고,
+LUCA: e in una catena lunga chi paga e chi comanda si perdono a metà strada.
+> 긴 사슬에서는 돈을 주는 사람과 지시하는 사람이 중간에서 사라져요.
+ANSELMO: Hai detto una cosa vera, figliolo, e la tengo a mente.
+> 맞는 말을 했어요, 젊은이. 마음에 두겠어요.
+ANSELMO: Ma ti dico anche, da vecchio parroco, che le catene lunghe non si spezzano da sole: sono fatte di persone,
+> 하지만 늙은 신부로서 말하는데, 긴 사슬은 저절로 끊어지지 않아요. 사람들로 이루어져 있고, 때로는 «이 명령은 누가
+ANSELMO: e a volte basta una persona che alza la voce per dire «chi ha dato quest'ordine?».
+> 내렸지?»라고 말하려 목소리를 높이는 한 사람이면 충분해요. 저는 그 사람이 될 수 없어요.
+ANSELMO: Io non posso essere quella persona, il mio posto è accogliere. Voi, forse, sì.
+> 제 자리는 맞이하는 거니까요. 여러분은 어쩌면 될 수 있겠지요.
+CAMILLA: Padre, non promettiamo niente che non possiamo mantenere, e lei lo sa.
+> 신부님, 지킬 수 없는 건 약속하지 않아요. 신부님도 아시고요.
+CAMILLA: Ma una cosa possiamo promettere, e la manteniamo: ciò che ha detto oggi, qui, non lo useremo mai per nominare una persona.
+> 하지만 한 가지는 약속하고 지킬 수 있어요. 오늘 여기서 하신 말씀을 누군가의 이름을 대는 데 쓰지 않겠어요.
+CAMILLA: Lo useremo, se servirà, per far capire a un ufficio competente che una domanda esiste.
+> 필요하다면 한 가지 질문이 존재한다는 것을 관할 기관이 이해하도록 하는 데에만 쓰겠어요.
+ANSELMO: Mi basta, e adesso vi dico una cosa meno solenne: prima di andare,
+> 충분해요. 이제 덜 엄숙한 말을 할게요.
+ANSELMO: mangiate un piatto di pasta e ceci, che avanza, e che a una persona che viaggia fa sempre bene.
+> 가시기 전에 남은 파스타와 병아리콩 한 접시를 드세요. 여행하는 사람에게는 늘 좋아요.
+ANSELMO: A me, a quest'ora, non piace il silenzio a stomaco vuoto, e a Dio, credo, nemmeno.
+> 저는 이 시간에 빈속의 침묵을 좋아하지 않고, 하느님도 아마 그러실 거예요.
 
 # SCENE 7 — LA CENA AL GELSO [일상]
-ADELINA: Benvenuti al Gelso, che si chiama così per il gelso in mezzo al cortile, che ha più anni di tutta la mia famiglia. Stasera abbiamo le tagliatelle fatte a mano con la salsiccia piccante, il capretto al forno con le patate, e per i più coraggiosi la ’nduja con il pane caldo. Il vino è del vicino, quindi non fate domande sulla vendemmia.
-> 겔소에 오신 것을 환영합니다. 마당 한가운데 있는 뽕나무 때문에 그렇게 이름 붙였고 그 나무는 우리 가족 전체보다 나이가 많아요. 오늘 저녁에는 손으로 만든 탈리아텔레에 매운 소시지, 오븐에 구운 새끼 염소와 감자, 용감한 분들에겐 따뜻한 빵과 ’두이아가 있어요. 포도주는 이웃 거라 수확 얘기는 묻지 마세요.
-NANDO: Signora Adelina, il suo nome è già una promessa, e io mi fido di una cuoca che parla così del vino. Tagliatelle per tutti, e per me anche la ’nduja, ma portata in una ciotola a parte, perché il peperoncino va ascoltato prima di essere creduto.
-> 아델리나 부인, 이름부터가 벌써 약속이고, 포도주를 그렇게 말하는 요리사는 믿어요. 모두 탈리아텔레, 저는 ’두이아도요. 하지만 따로 그릇에 담아 주세요. 고추는 믿기 전에 먼저 들어야 하거든요.
-CAMILLA: Per me tagliatelle e capretto, e un bicchiere piccolo del vino del vicino, che voglio assaggiare con onestà. Signora, mi dica, il gelso lì fuori fa ancora frutti? Mia nonna, in Umbria, faceva una marmellata di more di gelso che sapeva di un inverno lontano.
-> 저는 탈리아텔레와 새끼 염소, 그리고 이웃의 포도주를 작은 잔으로요. 솔직하게 맛을 보고 싶어서요. 부인, 저기 밖의 뽕나무는 아직 열매를 맺나요? 제 할머니는 움브리아에서 오디잼을 만드셨는데 먼 겨울의 맛이 났어요.
-ADELINA: Fa i frutti a giugno, proprio adesso, e se domani mattina vi alzate presto ve li faccio raccogliere con le mani sporche di viola. Il tavolo vicino alla finestra è il migliore, e vi avviso che lì di solito mangia anche un ingegnere di Cosenza che viene a dormire da me il martedì sera, quando ha i sopralluoghi nella valle.
-> 열매는 6월에 맺어요. 바로 지금이에요. 내일 아침 일찍 일어나시면 보랏빛으로 더러워진 손으로 따게 해 드릴게요. 창가 탁자가 가장 좋고, 거기서는 보통 코센차에서 오는 기술자 한 분도 먹어요. 계곡 점검이 있는 화요일 저녁에 우리 집에서 자거든요.
-LUCA: Signora, un ingegnere che fa sopralluoghi nella valle è proprio il genere di persona che mi piacerebbe incontrare, per la mia schedatura. Ma non voglio disturbare i suoi ospiti: lei sa, per caso, se lavora per l'impresa del cantiere, o per un ufficio pubblico?
-> 부인, 계곡에서 점검하는 기술자라면 제 목록 조사를 위해 꼭 만나 보고 싶은 분이에요. 하지만 손님들을 방해하고 싶지는 않아요. 혹시 그분이 현장 업체 소속인지 공공 사무소 소속인지 아세요?
-ADELINA: Non lo so, e non lo chiedo mai: il mio mestiere è il piatto, non il tesserino. So che si chiama Marcello, che mangia piano e paga con la carta, e che parla poco. Se venite martedì ve lo presento, ma non vi garantisco che risponda, perché con me, di solito, si limita a dire che la salsiccia è troppo piccante.
-> 모르고 묻지도 않아요. 제 직업은 접시지 신분증이 아니거든요. 이름이 마르첼로이고, 천천히 먹고, 카드로 계산하고, 말이 적다는 것만 알아요. 화요일에 오시면 소개해 드리겠지만 대답해 줄지는 장담 못 해요. 저한테는 보통 소시지가 너무 맵다는 말만 하거든요.
-NANDO: Un uomo che si lamenta della salsiccia piccante in Calabria è un uomo che ha scelto la regione sbagliata. Signora, il capretto è perfetto, e io lo dico con la voce che uso soltanto nelle occasioni importanti: a Napoli diremmo che questo piatto ha la coscienza pulita.
-> 칼라브리아에서 매운 소시지에 불평하는 남자는 지역을 잘못 고른 남자예요. 부인, 새끼 염소 요리는 완벽해요. 중요한 일에만 쓰는 목소리로 말하는 거예요. 나폴리에서라면 이 요리는 양심이 깨끗하다고 하겠죠.
-CAMILLA: Luca, questa è la sera in cui mi permetto di essere l'amica noiosa che dice: mangia anche tu, invece di continuare a guardare il quaderno. Sono due ore che non gli dai un bacio, e domani alle sei e un quarto dobbiamo essere di nuovo al cancello, quindi tutto quello che ci serve stasera è un buon sonno.
-> 루카, 오늘 밤은 제가 따분한 친구 노릇을 할게요. 수첩만 계속 보지 말고 당신도 먹어요. 두 시간째 수첩에 입을 맞추고 있잖아요. 그리고 내일 6시 15분에 다시 정문에 가야 하니, 오늘 밤 필요한 건 좋은 잠이에요.
-LUCA: Hai ragione, e lo ammetto con la grazia di chi sa di aver sbagliato. Un quaderno, a tavola, è una brutta compagnia: non mangia, non beve, e ti guarda con aria di rimprovero. Signora Adelina, mi porta ancora una porzione di tagliatelle, e una fetta di pane per pulire il piatto, come si deve?
-> 맞는 말이에요. 잘못을 아는 사람의 우아함으로 인정해요. 식탁에서 수첩은 나쁜 동반자예요. 먹지도 마시지도 않고 나무라는 표정으로 쳐다보니까요. 아델리나 부인, 탈리아텔레 한 접시 더, 그리고 접시를 제대로 닦을 빵 한 조각 부탁해요.
-ADELINA: Subito, e vi porto anche la ricotta con il miele, che non è nel menù ma sta sul banco. Mia madre diceva sempre che chi mangia in fretta mente più facilmente, e chi mangia piano ha il tempo di dire la verità tra un boccone e l'altro. Con questa regola, qui, non ci sono menzogne da anni.
-> 곧 가져올게요. 그리고 메뉴에 없지만 조리대에 있는 꿀 얹은 리코타도요. 제 어머니는 늘 빨리 먹는 사람이 더 쉽게 거짓말한다고, 천천히 먹는 사람은 한입과 한입 사이에 진실을 말할 시간이 있다고 하셨어요. 이 규칙 덕분에 여기서는 몇 해째 거짓말이 없어요.
+ADELINA: Benvenuti al Gelso, che si chiama così per il gelso in mezzo al cortile, che ha più anni di tutta la mia famiglia.
+> 겔소에 오신 것을 환영합니다. 마당 한가운데 있는 뽕나무 때문에 그렇게 이름 붙였고 그 나무는 우리 가족 전체보다 나이가 많아요.
+ADELINA: Stasera abbiamo le tagliatelle fatte a mano con la salsiccia piccante, il capretto al forno con le patate,
+> 오늘 저녁에는 손으로 만든 탈리아텔레에 매운 소시지, 오븐에 구운 새끼
+ADELINA: e per i più coraggiosi la ’nduja con il pane caldo.
+> 염소와 감자, 용감한 분들에겐 따뜻한 빵과 ’두이아가 있어요.
+ADELINA: Il vino è del vicino, quindi non fate domande sulla vendemmia.
+> 포도주는 이웃 거라 수확 얘기는 묻지 마세요.
+NANDO: Signora Adelina, il suo nome è già una promessa, e io mi fido di una cuoca che parla così del vino.
+> 아델리나 부인, 이름부터가 벌써 약속이고, 포도주를 그렇게 말하는 요리사는 믿어요.
+NANDO: Tagliatelle per tutti, e per me anche la ’nduja, ma portata in una ciotola a parte,
+> 모두 탈리아텔레, 저는 ’두이아도요. 하지만 따로 그릇에 담아 주세요.
+NANDO: perché il peperoncino va ascoltato prima di essere creduto.
+> 고추는 믿기 전에 먼저 들어야 하거든요.
+CAMILLA: Per me tagliatelle e capretto, e un bicchiere piccolo del vino del vicino, che voglio assaggiare con onestà.
+> 저는 탈리아텔레와 새끼 염소, 그리고 이웃의 포도주를 작은 잔으로요. 솔직하게 맛을 보고 싶어서요.
+CAMILLA: Signora, mi dica, il gelso lì fuori fa ancora frutti?
+> 부인, 저기 밖의 뽕나무는 아직 열매를 맺나요?
+CAMILLA: Mia nonna, in Umbria, faceva una marmellata di more di gelso che sapeva di un inverno lontano.
+> 제 할머니는 움브리아에서 오디잼을 만드셨는데 먼 겨울의 맛이 났어요.
+ADELINA: Fa i frutti a giugno, proprio adesso, e se domani mattina vi alzate presto ve li faccio raccogliere con le mani sporche di viola.
+> 열매는 6월에 맺어요. 바로 지금이에요. 내일 아침 일찍 일어나시면 보랏빛으로 더러워진 손으로 따게 해 드릴게요.
+ADELINA: Il tavolo vicino alla finestra è il migliore,
+> 창가 탁자가 가장 좋고,
+ADELINA: e vi avviso che lì di solito mangia anche un ingegnere di Cosenza che viene a dormire da me il martedì sera,
+> 거기서는 보통 코센차에서 오는 기술자 한 분도 먹어요. 계곡 점검이 있는 화요일 저녁에
+ADELINA: quando ha i sopralluoghi nella valle.
+> 우리 집에서 자거든요.
+LUCA: Signora, un ingegnere che fa sopralluoghi nella valle è proprio il genere di persona che mi piacerebbe incontrare, per la mia schedatura.
+> 부인, 계곡에서 점검하는 기술자라면 제 목록 조사를 위해 꼭 만나 보고 싶은 분이에요.
+LUCA: Ma non voglio disturbare i suoi ospiti: lei sa, per caso, se lavora per l'impresa del cantiere, o per un ufficio pubblico?
+> 하지만 손님들을 방해하고 싶지는 않아요. 혹시 그분이 현장 업체 소속인지 공공 사무소 소속인지 아세요?
+ADELINA: Non lo so, e non lo chiedo mai: il mio mestiere è il piatto, non il tesserino.
+> 모르고 묻지도 않아요. 제 직업은 접시지 신분증이 아니거든요.
+ADELINA: So che si chiama Marcello, che mangia piano e paga con la carta, e che parla poco.
+> 이름이 마르첼로이고, 천천히 먹고, 카드로 계산하고, 말이 적다는 것만 알아요.
+ADELINA: Se venite martedì ve lo presento, ma non vi garantisco che risponda, perché con me, di solito,
+> 화요일에 오시면 소개해 드리겠지만 대답해 줄지는 장담 못 해요.
+ADELINA: si limita a dire che la salsiccia è troppo piccante.
+> 저한테는 보통 소시지가 너무 맵다는 말만 하거든요.
+NANDO: Un uomo che si lamenta della salsiccia piccante in Calabria è un uomo che ha scelto la regione sbagliata.
+> 칼라브리아에서 매운 소시지에 불평하는 남자는 지역을 잘못 고른 남자예요.
+NANDO: Signora, il capretto è perfetto, e io lo dico con la voce che uso soltanto nelle occasioni importanti:
+> 부인, 새끼 염소 요리는 완벽해요. 중요한 일에만 쓰는 목소리로 말하는 거예요.
+NANDO: a Napoli diremmo che questo piatto ha la coscienza pulita.
+> 나폴리에서라면 이 요리는 양심이 깨끗하다고 하겠죠.
+CAMILLA: Luca, questa è la sera in cui mi permetto di essere l'amica noiosa che dice: mangia anche tu,
+> 루카, 오늘 밤은 제가 따분한 친구 노릇을 할게요.
+CAMILLA: invece di continuare a guardare il quaderno. Sono due ore che non gli dai un bacio,
+> 수첩만 계속 보지 말고 당신도 먹어요. 두 시간째 수첩에 입을 맞추고 있잖아요.
+CAMILLA: e domani alle sei e un quarto dobbiamo essere di nuovo al cancello,
+> 그리고 내일 6시 15분에 다시 정문에 가야 하니,
+CAMILLA: quindi tutto quello che ci serve stasera è un buon sonno.
+> 오늘 밤 필요한 건 좋은 잠이에요.
+LUCA: Hai ragione, e lo ammetto con la grazia di chi sa di aver sbagliato.
+> 맞는 말이에요. 잘못을 아는 사람의 우아함으로 인정해요.
+LUCA: Un quaderno, a tavola, è una brutta compagnia: non mangia, non beve, e ti guarda con aria di rimprovero.
+> 식탁에서 수첩은 나쁜 동반자예요. 먹지도 마시지도 않고 나무라는 표정으로 쳐다보니까요.
+LUCA: Signora Adelina, mi porta ancora una porzione di tagliatelle, e una fetta di pane per pulire il piatto, come si deve?
+> 아델리나 부인, 탈리아텔레 한 접시 더, 그리고 접시를 제대로 닦을 빵 한 조각 부탁해요.
+ADELINA: Subito, e vi porto anche la ricotta con il miele, che non è nel menù ma sta sul banco.
+> 곧 가져올게요. 그리고 메뉴에 없지만 조리대에 있는 꿀 얹은 리코타도요.
+ADELINA: Mia madre diceva sempre che chi mangia in fretta mente più facilmente,
+> 제 어머니는 늘 빨리 먹는 사람이 더 쉽게 거짓말한다고,
+ADELINA: e chi mangia piano ha il tempo di dire la verità tra un boccone e l'altro.
+> 천천히 먹는 사람은 한입과 한입 사이에 진실을 말할 시간이 있다고 하셨어요.
+ADELINA: Con questa regola, qui, non ci sono menzogne da anni.
+> 이 규칙 덕분에 여기서는 몇 해째 거짓말이 없어요.
 
 # SCENE 8 — IL BRIEFING DELLA SERA
-DARIO: Eccomi in collegamento dal Palazzo, con un panino al prosciutto che ho nominato «cena» per motivi di dignità, e con una domanda urgente: quante persone avete contato oggi, e quante ne dichiara il cartello? Perché ho aperto un foglio di calcolo con due colonne vuote, e le colonne vuote mi fanno una tristezza che nessun panino cura.
-> 팔라초에서 연결했어요. 체면상 «저녁»이라 부르기로 한 햄 샌드위치와 급한 질문 하나를 들고요. 오늘 몇 명을 세었고 안내판은 몇 명이라고 하죠? 빈 열 두 개짜리 스프레드시트를 열었는데, 빈 열은 어떤 샌드위치로도 못 고칠 슬픔을 줘요.
-LUCA: Dario, i numeri sono questi: trentuno persone osservate alle sette e venticinque, ventidue dichiarate sul cartello e nella notifica preliminare. Dieci in più, no, nove in più, perché il conto giusto è trentuno meno ventidue, e non mi fido di nessuno che a quest'ora faccia i conti a memoria, nemmeno di me.
-> 다리오, 숫자는 이래. 7시 25분에 관찰한 인원 31명, 안내판과 사전 신고서에 신고된 인원 22명. 열 명 더, 아니, 아홉 명 더야. 정확한 계산은 31 빼기 22이고, 이 시간에 암산하는 사람은 누구도, 나도 믿지 않아.
-MARIA: Confermo da Roma: nella notifica preliminare, pubblica e consultabile, i lavoratori dichiarati sono ventidue, e in quel documento il nominativo del responsabile dei lavori coincide con quello della stazione appaltante. Non c'è nulla di strano in questo, ma c'è un dettaglio che ho segnato in giallo: il coordinatore per la sicurezza in fase di esecuzione risulta nominato soltanto lunedì scorso.
-> 로마에서 확인해요. 공개 열람 가능한 사전 신고서에 신고된 노동자는 22명이고, 그 문서에서 공사 책임자 표기는 발주처와 일치해요. 그건 이상할 게 없지만 제가 노란색으로 표시한 세부가 있어요. 시공 단계 안전 조정자가 지난 월요일에야 지정된 것으로 나와요.
-CAMILLA: Una nota di tempo che aggiungo dal cantiere: il cartello riporta il nome del coordinatore in un adesivo piccolo, applicato sotto la riga della direzione lavori. L'adesivo è nuovo, e il nome dice qualcosa che la notifica preliminare non dice: uno studio di Mendrisio. Non c'è nessuna irregolarità automatica in questo, perché la legge consente incarichi a professionisti fuori regione.
-> 현장에서 시간에 대한 메모를 더할게요. 안내판에는 안전 조정자 이름이 공사 감독 줄 아래에 붙은 작은 스티커에 있어요. 스티커는 새것이고 이름은 사전 신고서가 말하지 않는 걸 말해요. 멘드리시오의 한 사무소예요. 법은 지역 밖 전문가의 위촉을 허용하니 자동적인 위반은 없어요.
-GRAZIANI: Una precisazione di cautela: Mendrisio è in Svizzera, e un professionista straniero può essere nominato soltanto se è abilitato e riconosciuto secondo le regole europee. Se l'incarico è regolare, il dato è neutro. Se non lo è, la competenza è dell'ispettorato, e noi non facciamo altro che scriverlo nella colonna «da verificare» con data e orario.
-> 신중하게 정확히 짚을게요. 멘드리시오는 스위스에 있고, 외국 전문가는 유럽 규칙에 따라 자격이 인정될 때만 위촉될 수 있어요. 위촉이 적법하면 이 자료는 중립이에요. 아니라면 관할은 감독청이고, 우리는 날짜와 시각과 함께 «확인 필요» 열에 적을 뿐이에요.
-DARIO: A questo punto aggiungo una colonna al mio foglio, e la chiamo «anelli», perché una catena, per quanto discreta, è fatta di anelli. Primo anello: Tirrena Servizi sul cartello. Secondo: Noleggi Ionio come fornitore di mezzi. Terzo: la direzione lavori con la sigla di Lugano. Quarto: il coordinatore di Mendrisio. E tutti e quattro, se me lo concedete, guardano nella stessa direzione.
-> 이제 제 시트에 열을 하나 추가해서 «고리»라고 부를게요. 사슬은 아무리 조용해도 고리로 이루어졌으니까요. 첫 고리, 안내판의 티레나 세르비치. 둘째, 장비 공급자 놀레지 이오니오. 셋째, 루가노 표기의 공사 감독. 넷째, 멘드리시오의 조정자. 그리고 넷 모두, 허락하신다면, 같은 방향을 봐요.
-MARIA: Dario, la regola di Graziani è la stessa di sempre: «guardano nella stessa direzione» non è «sono la stessa mano». Quattro anelli vicini sono un indizio di vicinanza geografica, e la Svizzera italiana è piccola, con studi e fiduciarie a pochi chilometri l'uno dall'altro. Io lo metto in giallo, e aspetto un quinto elemento che non sia una vicinanza.
-> 다리오, 그라치아니의 규칙은 늘 같아요. «같은 방향을 본다»는 «같은 손이다»가 아니에요. 가까운 네 고리는 지리적 근접의 징후이고, 이탈리아어권 스위스는 작아서 사무소와 신탁이 몇 킬로미터 안에 있어요. 저는 노란색에 두고 근접이 아닌 다섯째 요소를 기다려요.
-LUCA: E il quinto elemento, Maria, non lo cerchiamo dalla macchina o dal trailer: lo cerchiamo dalle carte che ci arrivano per vie regolari. Stasera, nessuna ricerca nuova. Domani alle sei e un quarto conto ancora una volta, perché una sola giornata fa una fotografia, e due giornate fanno un andamento.
-> 그리고 마리아, 다섯째 요소는 차나 트레일러에서 찾지 않아요. 정식 경로로 오는 서류에서 찾아요. 오늘 밤은 새로운 조사 없음. 내일 6시 15분에 한 번 더 세요. 하루는 사진 한 장을 만들고 이틀은 추세를 만드니까요.
-DARIO: Prendo nota: «una giornata, una fotografia; due giornate, un andamento». La metto sul post-it giallo accanto al monitor, dove tengo anche una frase di mia nonna che dice «chi ha fretta cucina male il sugo». Buonanotte a tutti, e che i cancelli vi siano lievi, come si dice nelle migliori cene d'addio.
-> 적어 둘게요. «하루는 사진, 이틀은 추세.» 모니터 옆 노란 포스트잇에 붙일게요. 거기에 «서두르는 사람은 소스를 망친다»는 할머니의 말도 붙어 있어요. 모두 잘 자요. 최고의 송별 만찬에서 말하듯, 정문들이 여러분에게 가볍기를요.
-GRAZIANI: E un'ultima cosa dal mio lato, per i verbali: tutto ciò che avete visto lunedì e che vedrete martedì viene da un luogo pubblico, senza accesso alle carte interne e senza dichiarazioni false. Se qualcuno, domani, chiedesse chi siete, rispondete con la verità che avete scelto: schedatura territoriale e muri a secco. Sono vere entrambe, e questo, in un dossier, vale più di una buona memoria.
-> 제 쪽에서 조서를 위해 마지막으로 하나요. 월요일에 본 것과 화요일에 볼 것은 모두 공공 장소에서 나오고, 내부 서류 접근도 거짓 진술도 없어요. 내일 누가 누구냐고 물으면 선택한 진실로 답해요. 지역 목록 작성과 마른 돌담이요. 둘 다 사실이고, 서류철에서 이것은 좋은 기억력보다 값져요.
-CAMILLA: E io chiudo con una nota che non è tecnica: oggi ho visto un uomo, Gori, che ha rimesso a posto un muro la domenica pur sapendo che nessuno l'avrebbe pagato. Quando scriveremo il verbale, non cancelliamo questa frase: la mettiamo in fondo, a penna, perché anche questo, in un cantiere, è un dato.
-> 그리고 기술적이지 않은 메모로 마무리할게요. 오늘 저는 아무도 돈을 주지 않을 걸 알면서 일요일에 돌담을 다시 쌓은 사람, 고리를 봤어요. 조서를 쓸 때 이 문장을 지우지 않고 맨 아래에 펜으로 적어요. 이것도 공사 현장에서는 하나의 자료니까요.
-LUCA: Aggiunta accolta, Camilla. E aggiungo una regola mia, che vale per tutti noi: quando qualcuno ci apre una porta senza averne l'obbligo, la prima cosa da fare non è usarla, ma proteggerla. Per Gori, per Cataldo, per Ionut e per don Anselmo, la regola è questa. Buonanotte, e che il caffè di domani sia bollente.
-> 제안 받아들일게요, 카밀라. 그리고 우리 모두에게 해당하는 제 규칙 하나를 더해요. 누군가 의무 없이 문을 열어 주면 먼저 할 일은 그 문을 쓰는 게 아니라 지키는 거예요. 고리, 카탈도, 요누츠, 돈 안셀모에게 규칙은 이거예요. 잘 자요. 내일 커피는 뜨겁기를요.
+DARIO: Eccomi in collegamento dal Palazzo, con un panino al prosciutto che ho nominato «cena» per motivi di dignità,
+> 팔라초에서 연결했어요. 체면상 «저녁»이라 부르기로 한 햄 샌드위치와 급한 질문 하나를 들고요.
+DARIO: e con una domanda urgente: quante persone avete contato oggi, e quante ne dichiara il cartello?
+> 오늘 몇 명을 세었고 안내판은 몇 명이라고 하죠?
+DARIO: Perché ho aperto un foglio di calcolo con due colonne vuote, e le colonne vuote mi fanno una tristezza che nessun panino cura.
+> 빈 열 두 개짜리 스프레드시트를 열었는데, 빈 열은 어떤 샌드위치로도 못 고칠 슬픔을 줘요.
+LUCA: Dario, i numeri sono questi: trentuno persone osservate alle sette e venticinque, ventidue dichiarate sul cartello e nella notifica preliminare.
+> 다리오, 숫자는 이래. 7시 25분에 관찰한 인원 31명, 안내판과 사전 신고서에 신고된 인원 22명.
+LUCA: Dieci in più, no, nove in più, perché il conto giusto è trentuno meno ventidue,
+> 열 명 더, 아니, 아홉 명 더야.
+LUCA: e non mi fido di nessuno che a quest'ora faccia i conti a memoria, nemmeno di me.
+> 정확한 계산은 31 빼기 22이고, 이 시간에 암산하는 사람은 누구도, 나도 믿지 않아.
+MARIA: Confermo da Roma: nella notifica preliminare, pubblica e consultabile, i lavoratori dichiarati sono ventidue,
+> 로마에서 확인해요. 공개 열람 가능한 사전 신고서에 신고된
+MARIA: e in quel documento il nominativo del responsabile dei lavori coincide con quello della stazione appaltante.
+> 노동자는 22명이고, 그 문서에서 공사 책임자 표기는 발주처와 일치해요.
+MARIA: Non c'è nulla di strano in questo, ma c'è un dettaglio che ho segnato in giallo:
+> 그건 이상할 게 없지만 제가 노란색으로 표시한 세부가 있어요.
+MARIA: il coordinatore per la sicurezza in fase di esecuzione risulta nominato soltanto lunedì scorso.
+> 시공 단계 안전 조정자가 지난 월요일에야 지정된 것으로 나와요.
+CAMILLA: Una nota di tempo che aggiungo dal cantiere:
+> 현장에서 시간에 대한 메모를 더할게요.
+CAMILLA: il cartello riporta il nome del coordinatore in un adesivo piccolo, applicato sotto la riga della direzione lavori.
+> 안내판에는 안전 조정자 이름이 공사 감독 줄 아래에 붙은 작은 스티커에 있어요.
+CAMILLA: L'adesivo è nuovo, e il nome dice qualcosa che la notifica preliminare non dice: uno studio di Mendrisio.
+> 스티커는 새것이고 이름은 사전 신고서가 말하지 않는 걸 말해요. 멘드리시오의 한 사무소예요.
+CAMILLA: Non c'è nessuna irregolarità automatica in questo, perché la legge consente incarichi a professionisti fuori regione.
+> 법은 지역 밖 전문가의 위촉을 허용하니 자동적인 위반은 없어요.
+GRAZIANI: Una precisazione di cautela: Mendrisio è in Svizzera,
+> 신중하게 정확히 짚을게요.
+GRAZIANI: e un professionista straniero può essere nominato soltanto se è abilitato e riconosciuto secondo le regole europee.
+> 멘드리시오는 스위스에 있고, 외국 전문가는 유럽 규칙에 따라 자격이 인정될 때만 위촉될 수 있어요.
+GRAZIANI: Se l'incarico è regolare, il dato è neutro.
+> 위촉이 적법하면 이 자료는 중립이에요.
+GRAZIANI: Se non lo è, la competenza è dell'ispettorato, e noi non facciamo altro che scriverlo nella colonna «da verificare» con data e orario.
+> 아니라면 관할은 감독청이고, 우리는 날짜와 시각과 함께 «확인 필요» 열에 적을 뿐이에요.
+DARIO: A questo punto aggiungo una colonna al mio foglio, e la chiamo «anelli», perché una catena, per quanto discreta, è fatta di anelli.
+> 이제 제 시트에 열을 하나 추가해서 «고리»라고 부를게요. 사슬은 아무리 조용해도 고리로 이루어졌으니까요.
+DARIO: Primo anello: Tirrena Servizi sul cartello. Secondo: Noleggi Ionio come fornitore di mezzi.
+> 첫 고리, 안내판의 티레나 세르비치. 둘째, 장비 공급자 놀레지 이오니오.
+DARIO: Terzo: la direzione lavori con la sigla di Lugano. Quarto: il coordinatore di Mendrisio.
+> 셋째, 루가노 표기의 공사 감독. 넷째, 멘드리시오의 조정자.
+DARIO: E tutti e quattro, se me lo concedete, guardano nella stessa direzione.
+> 그리고 넷 모두, 허락하신다면, 같은 방향을 봐요.
+MARIA: Dario, la regola di Graziani è la stessa di sempre: «guardano nella stessa direzione» non è «sono la stessa mano».
+> 다리오, 그라치아니의 규칙은 늘 같아요. «같은 방향을 본다»는 «같은 손이다»가 아니에요.
+MARIA: Quattro anelli vicini sono un indizio di vicinanza geografica, e la Svizzera italiana è piccola, con studi e fiduciarie a pochi chilometri l'uno dall'altro.
+> 가까운 네 고리는 지리적 근접의 징후이고, 이탈리아어권 스위스는 작아서 사무소와 신탁이 몇 킬로미터 안에 있어요.
+MARIA: Io lo metto in giallo, e aspetto un quinto elemento che non sia una vicinanza.
+> 저는 노란색에 두고 근접이 아닌 다섯째 요소를 기다려요.
+LUCA: E il quinto elemento, Maria, non lo cerchiamo dalla macchina
+> 그리고 마리아, 다섯째 요소는 차나 트레일러에서 찾지
+LUCA: o dal trailer: lo cerchiamo dalle carte che ci arrivano per vie regolari. Stasera, nessuna ricerca nuova.
+> 않아요. 정식 경로로 오는 서류에서 찾아요. 오늘 밤은 새로운 조사 없음.
+LUCA: Domani alle sei e un quarto conto ancora una volta, perché una sola giornata fa una fotografia, e due giornate fanno un andamento.
+> 내일 6시 15분에 한 번 더 세요. 하루는 사진 한 장을 만들고 이틀은 추세를 만드니까요.
+DARIO: Prendo nota: «una giornata, una fotografia; due giornate, un andamento». La metto sul post-it giallo accanto al monitor,
+> 적어 둘게요. «하루는 사진, 이틀은 추세.» 모니터 옆 노란 포스트잇에 붙일게요.
+DARIO: dove tengo anche una frase di mia nonna che dice «chi ha fretta cucina male il sugo».
+> 거기에 «서두르는 사람은 소스를 망친다»는 할머니의 말도 붙어 있어요.
+DARIO: Buonanotte a tutti, e che i cancelli vi siano lievi, come si dice nelle migliori cene d'addio.
+> 모두 잘 자요. 최고의 송별 만찬에서 말하듯, 정문들이 여러분에게 가볍기를요.
+GRAZIANI: E un'ultima cosa dal mio lato, per i verbali:
+> 제 쪽에서 조서를 위해 마지막으로 하나요.
+GRAZIANI: tutto ciò che avete visto lunedì e che vedrete martedì viene da un luogo pubblico,
+> 월요일에 본 것과 화요일에 볼 것은 모두 공공 장소에서 나오고,
+GRAZIANI: senza accesso alle carte interne e senza dichiarazioni false.
+> 내부 서류 접근도 거짓 진술도 없어요.
+GRAZIANI: Se qualcuno, domani, chiedesse chi siete, rispondete con la verità che avete scelto: schedatura territoriale e muri a secco.
+> 내일 누가 누구냐고 물으면 선택한 진실로 답해요. 지역 목록 작성과 마른 돌담이요.
+GRAZIANI: Sono vere entrambe, e questo, in un dossier, vale più di una buona memoria.
+> 둘 다 사실이고, 서류철에서 이것은 좋은 기억력보다 값져요.
+CAMILLA: E io chiudo con una nota che non è tecnica: oggi ho visto un uomo, Gori,
+> 그리고 기술적이지 않은 메모로 마무리할게요. 오늘 저는 아무도 돈을 주지
+CAMILLA: che ha rimesso a posto un muro la domenica pur sapendo che nessuno l'avrebbe pagato.
+> 않을 걸 알면서 일요일에 돌담을 다시 쌓은 사람, 고리를 봤어요.
+CAMILLA: Quando scriveremo il verbale, non cancelliamo questa frase: la mettiamo in fondo, a penna, perché anche questo, in un cantiere, è un dato.
+> 조서를 쓸 때 이 문장을 지우지 않고 맨 아래에 펜으로 적어요. 이것도 공사 현장에서는 하나의 자료니까요.
+LUCA: Aggiunta accolta, Camilla. E aggiungo una regola mia, che vale per tutti noi:
+> 제안 받아들일게요, 카밀라. 그리고 우리 모두에게 해당하는 제 규칙 하나를 더해요.
+LUCA: quando qualcuno ci apre una porta senza averne l'obbligo, la prima cosa da fare non è usarla, ma proteggerla.
+> 누군가 의무 없이 문을 열어 주면 먼저 할 일은 그 문을 쓰는 게 아니라 지키는 거예요.
+LUCA: Per Gori, per Cataldo, per Ionut e per don Anselmo, la regola è questa.
+> 고리, 카탈도, 요누츠, 돈 안셀모에게 규칙은 이거예요.
+LUCA: Buonanotte, e che il caffè di domani sia bollente.
+> 잘 자요. 내일 커피는 뜨겁기를요.
 
 # SCENE 9 — TELEFONATA CON ALDO [일상]
-ALDO: Pronto, Luca, sono io, e lo dico con la solennità di chi ha aspettato il suo turno in scena per quarant'anni: «Pronto, qui parla il Padre». Tua madre dorme, o finge di dormire per lasciarmi parlare con te, che è la sua forma più elegante di generosità. Dimmi, come va in quella terra di bergamotto e di peperoncino?
-> 여보세요, 루카, 나다. 40년 동안 무대에서 순서를 기다린 사람의 엄숙함으로 말하마. «여보세요, 아버지다.» 네 엄마는 자고 있거나 나랑 너를 통화하게 하려고 자는 척하는데, 그게 가장 우아한 너그러움의 형태야. 말해 봐, 베르가모트와 고추의 땅에서는 어떠냐?
-LUCA: Bene, papà, stanco e con le scarpe piene di polvere, ma bene. Oggi ho passato il giorno a scrivere in un quaderno, a contare persone che entravano da un cancello, e a leggere targhe di camion. Sembra una cosa noiosa, e invece è la parte del mestiere che mi dà più pace.
-> 잘 있어요, 아버지. 피곤하고 신발은 먼지투성이지만 잘 있어요. 오늘은 하루 종일 수첩에 쓰고, 정문으로 들어가는 사람을 세고, 트럭 번호판을 읽었어요. 지루해 보이지만 이 일에서 가장 평온을 주는 부분이에요.
-ALDO: Un quaderno, hai detto? Ah, figlio mio, tu non sai che il quaderno è il padre di tutto il teatro. Il copione del suggeritore, il «libro di scena», è un quaderno dove ogni battuta ha il suo numero di pagina, il suo segnale, il suo attore, e dove si scrive a matita, perché la matita si può cancellare, ma la pagina rimane.
-> 수첩이라고 했냐? 아, 아들아, 수첩이 모든 연극의 아버지라는 걸 모르는구나. 프롬프터의 대본, «무대 분철 노트»는 모든 대사에 쪽 번호와 신호와 배우가 있는 수첩이고, 연필로 쓴단다. 연필은 지울 수 있지만 쪽은 남으니까.
-LUCA: Papà, questa è esattamente la mia regola, e non pensavo di averla imparata da te. Io scrivo a penna le cose che vedo, a matita quelle che penso, e ogni riga ha un orario, un luogo e una fonte. Se qualcuno vuole correggermi, può cancellare la matita, ma la penna resta, e lì sta la mia credibilità.
-> 아버지, 그게 정확히 제 규칙인데 아버지에게서 배웠을 줄은 몰랐어요. 저는 본 것은 펜으로, 생각한 것은 연필로 쓰고, 모든 줄에 시각과 장소와 출처를 달아요. 누가 저를 고치려 하면 연필은 지울 수 있지만 펜은 남고, 제 신뢰는 거기 있어요.
-ALDO: Allora ho fatto qualcosa di buono nella vita, oltre al fiatare dietro a una quinta. Ma dimmi, figlio, in quel cantiere hai incontrato qualcuno di buono? Perché io credo che in ogni luogo difficile ci sia sempre una persona che regge il tetto con le mani, e che nessuno la ringrazi.
-> 그렇다면 나는 무대 뒤에서 숨죽인 것 말고도 좋은 일을 한 거구나. 그런데 말해 보렴, 그 공사 현장에서 좋은 사람을 만났니? 어떤 어려운 곳에든 손으로 지붕을 받치는 사람이 있기 마련이고, 아무도 그에게 고맙다고 하지 않는다고 나는 믿거든.
-LUCA: Sì, papà, un caposquadra che si chiama Gori e un parroco che si chiama don Anselmo. Il primo ha rimesso a posto un muro a secco di domenica, da solo, perché gli sembrava giusto, e il secondo dà un piatto di pasta a chi non ha una busta paga puntuale. Nessuno dei due me l'ha chiesto: me l'hanno detto perché ho fatto una domanda con garbo.
-> 네, 아버지. 고리라는 반장과 돈 안셀모라는 신부님이요. 첫째 분은 옳아 보여서 일요일에 혼자 마른 돌담을 다시 쌓았고, 둘째 분은 급여가 제때 안 나오는 사람에게 파스타 한 접시를 줘요. 두 분 다 제가 요구하지 않았는데, 제가 예의를 갖춰 물어서 말해 줬어요.
-ALDO: «La gentilezza è la più ostinata delle forze», lo diceva una battuta di un vecchio autore che non ricordo, e io, che sono suggeritore, la ricordo male apposta. Luca, una cosa ancora: tua madre mi ha fatto promettere di dirti di mangiare, di non uscire senza giacca la sera, e di chiamare Marta, che ha un forno nuovo e non sa se è nato bene.
-> «친절은 가장 고집 센 힘이다.» 내가 기억 못 하는 옛 작가의 대사인데, 나는 프롬프터라서 일부러 흐릿하게 기억해. 루카, 하나 더. 네 엄마가 나한테 약속시켰다. 밥 먹으라고, 저녁에 재킷 없이 나가지 말라고, 그리고 새 오븐을 들인 마르타가 잘 샀는지 모르니 전화해 달라고.
-LUCA: Prometto tutto, papà, e di' a mamma che ho appena cenato con tagliatelle, capretto e ricotta con il miele, che è la cena più onesta che abbia fatto da due mesi. Dormite bene, voi due, e non state svegli a sentire la radio: domani ho una levataccia, ma poi vi racconto.
-> 다 약속할게요, 아버지. 엄마께는 방금 탈리아텔레와 새끼 염소와 꿀 리코타로 저녁을 먹었다고 전해 주세요. 두 달 만에 가장 정직한 저녁이에요. 두 분 푹 주무세요. 라디오 들으며 깨어 있지 마시고요. 내일은 일찍 일어나야 하지만, 그 뒤에 이야기해 드릴게요.
-ALDO: Dormiremo, e sognerò una tenda che si alza su un cantiere in cui nessuno si fa male. Buonanotte, Luca, e ricorda: chi scrive piano, scrive giusto. Sipario.
-> 잘 자겠다. 그리고 아무도 다치지 않는 공사 현장 위로 막이 오르는 꿈을 꿀 거다. 잘 자라, 루카. 기억해라. 천천히 쓰는 사람이 바르게 쓴다. 막.
+ALDO: Pronto, Luca, sono io, e lo dico con la solennità di chi ha aspettato il suo turno in scena per quarant'anni: «Pronto, qui parla il Padre».
+> 여보세요, 루카, 나다. 40년 동안 무대에서 순서를 기다린 사람의 엄숙함으로 말하마. «여보세요, 아버지다.» 네
+ALDO: Tua madre dorme, o finge di dormire per lasciarmi parlare con te, che è la sua forma più elegante di generosità.
+> 엄마는 자고 있거나 나랑 너를 통화하게 하려고 자는 척하는데, 그게 가장 우아한 너그러움의 형태야.
+ALDO: Dimmi, come va in quella terra di bergamotto e di peperoncino?
+> 말해 봐, 베르가모트와 고추의 땅에서는 어떠냐?
+LUCA: Bene, papà, stanco e con le scarpe piene di polvere, ma bene.
+> 잘 있어요, 아버지. 피곤하고 신발은 먼지투성이지만 잘 있어요.
+LUCA: Oggi ho passato il giorno a scrivere in un quaderno, a contare persone che entravano da un cancello,
+> 오늘은 하루 종일 수첩에 쓰고, 정문으로 들어가는 사람을 세고,
+LUCA: e a leggere targhe di camion. Sembra una cosa noiosa,
+> 트럭 번호판을 읽었어요.
+LUCA: e invece è la parte del mestiere che mi dà più pace.
+> 지루해 보이지만 이 일에서 가장 평온을 주는 부분이에요.
+ALDO: Un quaderno, hai detto? Ah, figlio mio, tu non sai che il quaderno è il padre di tutto il teatro.
+> 수첩이라고 했냐? 아, 아들아, 수첩이 모든 연극의 아버지라는 걸 모르는구나.
+ALDO: Il copione del suggeritore, il «libro di scena»,
+> 프롬프터의 대본,
+ALDO: è un quaderno dove ogni battuta ha il suo numero di pagina, il suo segnale, il suo attore,
+> «무대 분철 노트»는 모든 대사에 쪽 번호와 신호와 배우가 있는 수첩이고,
+ALDO: e dove si scrive a matita, perché la matita si può cancellare, ma la pagina rimane.
+> 연필로 쓴단다. 연필은 지울 수 있지만 쪽은 남으니까.
+LUCA: Papà, questa è esattamente la mia regola, e non pensavo di averla imparata da te.
+> 아버지, 그게 정확히 제 규칙인데 아버지에게서 배웠을 줄은 몰랐어요.
+LUCA: Io scrivo a penna le cose che vedo, a matita quelle che penso, e ogni riga ha un orario, un luogo e una fonte.
+> 저는 본 것은 펜으로, 생각한 것은 연필로 쓰고, 모든 줄에 시각과 장소와 출처를 달아요.
+LUCA: Se qualcuno vuole correggermi, può cancellare la matita, ma la penna resta, e lì sta la mia credibilità.
+> 누가 저를 고치려 하면 연필은 지울 수 있지만 펜은 남고, 제 신뢰는 거기 있어요.
+ALDO: Allora ho fatto qualcosa di buono nella vita, oltre al fiatare dietro a una quinta.
+> 그렇다면 나는 무대 뒤에서 숨죽인 것 말고도 좋은 일을 한 거구나.
+ALDO: Ma dimmi, figlio, in quel cantiere hai incontrato qualcuno di buono?
+> 그런데 말해 보렴, 그 공사 현장에서 좋은 사람을 만났니?
+ALDO: Perché io credo che in ogni luogo difficile ci sia sempre una persona che regge il tetto con le mani,
+> 어떤 어려운 곳에든 손으로 지붕을 받치는 사람이 있기 마련이고, 아무도 그에게 고맙다고 하지
+ALDO: e che nessuno la ringrazi.
+> 않는다고 나는 믿거든.
+LUCA: Sì, papà, un caposquadra che si chiama Gori e un parroco che si chiama don Anselmo.
+> 네, 아버지. 고리라는 반장과 돈 안셀모라는 신부님이요.
+LUCA: Il primo ha rimesso a posto un muro a secco di domenica, da solo, perché gli sembrava giusto,
+> 첫째 분은 옳아 보여서 일요일에 혼자 마른 돌담을 다시 쌓았고,
+LUCA: e il secondo dà un piatto di pasta a chi non ha una busta paga puntuale.
+> 둘째 분은 급여가 제때 안 나오는 사람에게 파스타 한 접시를 줘요.
+LUCA: Nessuno dei due me l'ha chiesto: me l'hanno detto perché ho fatto una domanda con garbo.
+> 두 분 다 제가 요구하지 않았는데, 제가 예의를 갖춰 물어서 말해 줬어요.
+ALDO: «La gentilezza è la più ostinata delle forze»,
+> «친절은 가장 고집 센 힘이다.»
+ALDO: lo diceva una battuta di un vecchio autore che non ricordo, e io, che sono suggeritore, la ricordo male apposta.
+> 내가 기억 못 하는 옛 작가의 대사인데, 나는 프롬프터라서 일부러 흐릿하게 기억해.
+ALDO: Luca, una cosa ancora: tua madre mi ha fatto promettere di dirti di mangiare,
+> 루카, 하나 더. 네 엄마가 나한테 약속시켰다. 밥 먹으라고,
+ALDO: di non uscire senza giacca la sera, e di chiamare Marta,
+> 저녁에 재킷 없이 나가지 말라고,
+ALDO: che ha un forno nuovo e non sa se è nato bene.
+> 그리고 새 오븐을 들인 마르타가 잘 샀는지 모르니 전화해 달라고.
+LUCA: Prometto tutto, papà, e di' a mamma che ho appena cenato con tagliatelle,
+> 다 약속할게요, 아버지. 엄마께는 방금 탈리아텔레와 새끼 염소와
+LUCA: capretto e ricotta con il miele, che è la cena più onesta che abbia fatto da due mesi.
+> 꿀 리코타로 저녁을 먹었다고 전해 주세요. 두 달 만에 가장 정직한 저녁이에요. 두 분 푹 주무세요.
+LUCA: Dormite bene, voi due, e non state svegli a sentire la radio: domani ho una levataccia, ma poi vi racconto.
+> 라디오 들으며 깨어 있지 마시고요. 내일은 일찍 일어나야 하지만, 그 뒤에 이야기해 드릴게요.
+ALDO: Dormiremo, e sognerò una tenda che si alza su un cantiere in cui nessuno si fa male.
+> 잘 자겠다. 그리고 아무도 다치지 않는 공사 현장 위로 막이 오르는 꿈을 꿀 거다. 잘 자라, 루카.
+ALDO: Buonanotte, Luca, e ricorda: chi scrive piano, scrive giusto. Sipario.
+> 기억해라. 천천히 쓰는 사람이 바르게 쓴다. 막.
 
 # SCENE 10 — MARTEDÌ ALLE SEI E UN QUARTO
-CAMILLA: Sei e quindici, martedì nove giugno, stesso punto di ieri, stesso ciglio di strada, a venti metri dal cancello nord. La luce è più bassa e più bella: vedo meglio i petti e i caschi, e questo è un vantaggio che dobbiamo usare per contare con più cura di ieri.
-> 6시 15분, 6월 9일 화요일, 어제와 같은 지점, 같은 갓길, 북문에서 20미터예요. 빛이 더 낮고 아름다워서 가슴과 헬멧이 더 잘 보여요. 어제보다 더 꼼꼼히 세는 데 써야 할 이점이에요.
-NANDO: Sei e venti, arrivano i locali a piedi, e io li conto uno per uno: uno, due, fino a undici, e riconosco Cataldo, quello giovane, con il casco giallo ammaccato, che saluta il caposquadra con una pacca sulla spalla. Questi sono gli undici di Gori, esattamente come ha detto lui, e nessuno di loro è di troppo.
-> 6시 20분, 동네 사람들이 걸어서 와요. 하나씩 세요. 하나, 둘, 열하나까지요. 헬멧이 찌그러진 젊은 카탈도를 알아보겠어요. 반장 어깨를 툭 치며 인사해요. 이들은 고리가 말한 그대로 열한 명이고, 아무도 남는 사람이 없어요.
-LUCA: Scrivo: sei e venti, undici persone a piedi dal paese, tutte con casco, otto con tesserino visibile. Alle sei e quaranta mi aspetto il furgone bianco: e se il numero di ieri, nove, si ripete, il conteggio diventa due volte lo stesso. Un dato che si ripete ha un peso diverso da un dato isolato.
-> 적어요. 6시 20분, 마을에서 걸어온 열한 명, 전원 헬멧, 여덟 명은 신분 확인 카드가 보임. 6시 40분에는 흰 승합차를 기대해요. 어제의 숫자 아홉이 반복되면 같은 센 숫자가 두 번이 돼요. 반복되는 자료는 고립된 자료와 무게가 달라요.
-NANDO: Sei e quarantadue: il furgone arriva, si ferma davanti al cancello, scendono persone. Conto: otto oggi, non nove, e il decimo, l'autista, è lo stesso uomo con il cappello blu di ieri. Otto invece di nove, quindi, e questo mi piace, perché i numeri troppo perfetti mi sono sempre sembrati preparati.
-> 6시 42분, 승합차가 와서 정문 앞에 서고 사람들이 내려요. 세요. 오늘은 여덟이에요. 아홉이 아니라. 열 번째 운전사는 어제와 같은 파란 모자 쓴 남자예요. 아홉이 아니라 여덟이라 마음에 들어요. 너무 완벽한 숫자는 늘 준비된 것처럼 보였거든요.
-LUCA: Scrivo: martedì, sei e quarantadue, otto persone dal furgone, più il conducente. Totale osservato: undici più otto, diciannove, più gli operatori del reparto macchine che entrano dal cancello sud, che ieri non ho contato. Quindi il conto di lunedì, trentuno, e quello di martedì, trenta o giù di lì, stanno dentro la stessa fascia, e il cartello continua a dire ventidue.
-> 적어요. 화요일, 6시 42분, 승합차에서 여덟 명, 운전사 별도. 관찰된 합계는 열하나 더하기 여덟 해서 열아홉, 그리고 어제 세지 않은 남문의 장비반 운전자들이 더해져요. 그러니 월요일의 서른하나와 화요일의 서른쯤은 같은 구간에 들어오고, 안내판은 여전히 스물둘이라고 해요.
-CAMILLA: E una nota di precisione che mi dà soddisfazione scrivere: «il conteggio di lunedì e il conteggio di martedì si somigliano». Nessuna parola in più. Un risultato che si ripete è un risultato che comincia a non essere un caso, ma non è ancora una prova: è un indizio che meriterebbe una verifica di documenti.
-> 그리고 쓰며 만족스러운 정확성의 메모예요. «월요일의 센 수와 화요일의 센 수가 비슷하다.» 더 보태는 말은 없어요. 반복되는 결과는 우연이 아니기 시작하는 결과지만 아직 증거는 아니에요. 서류 확인을 받을 만한 징후예요.
-CATALDO: Scusate, signori, io sono Cataldo, e Gori mi ha detto che voi siete quelli del muro. Non voglio disturbare, e se non volete rispondere, nessun problema, ma ieri mi ha raccontato che lasciate fogli in chiesa, e volevo ringraziarvi, perché mia madre dice che quando ce n'è bisogno, è sempre qualcuno che arriva da fuori.
-> 실례합니다, 신사 숙녀분. 저는 카탈도이고 고리가 여러분이 돌담 조사하는 분들이라고 했어요. 방해하고 싶지 않고 대답하기 싫으시면 괜찮아요. 하지만 어제 여러분이 교회에 종이를 둔다고 들었고 고맙다고 하고 싶었어요. 제 어머니가 필요할 때는 늘 바깥에서 누군가 온다고 하셔서요.
-LUCA: Cataldo, non c'è niente da ringraziare, e le dico una cosa chiara: non la sto interrogando, e non scrivo il suo nome nel mio quaderno. Se vuole dirci una cosa, la dica come vuole; se non vuole, ci salutiamo con il sorriso, e domani per lei la giornata è la stessa. Posso offrirle un caffè al bar di Tina, quando finisce il turno?
-> 카탈도, 고마워할 일이 아니에요. 분명히 말씀드릴게요. 심문하는 게 아니고 수첩에 이름도 쓰지 않아요. 하고 싶은 말이 있으면 원하는 식으로 하시고, 아니면 웃으며 인사하고 내일도 하루는 같아요. 교대 끝나면 티나의 바에서 커피 한 잔 사 드려도 될까요?
-CATALDO: Un caffè non lo rifiuto, ma ora devo entrare, che alle sette in punto Gori chiude la lista. Le dico solo una cosa, perché mi sembra giusta: a me la paga la dà Gori, in busta e con il foglio, e tardi, ma la dà. Gli altri, quelli del furgone, io non so, ma Ionut, quello che sta sull'escavatore, è l'unico che parla con tutti.
-> 커피는 거절하지 않겠지만 이제 들어가야 해요. 7시 정각에 고리가 명단을 닫아요. 한 가지만 말할게요. 옳은 것 같아서요. 제 월급은 고리가 봉투와 서류와 함께 주고, 늦지만 줘요. 다른 사람들, 승합차 사람들은 모르지만, 굴착기를 모는 요누츠는 모든 사람과 말하는 유일한 사람이에요.
-IONUT: Buongiorno, io sono Ionut, e sì, parlo con tutti, perché sono sull'escavatore da dodici anni e in dodici anni ho imparato che la lingua è più utile del braccio. Non so che cosa cercate, e non lo chiedo. Una cosa però la dico, a voce bassa, perché se la dico a voce alta il caffè di domani mi costa il posto: la macchina che guido non è del cantiere.
-> 안녕하세요, 요누츠입니다. 네, 저는 모든 사람과 말해요. 12년째 굴착기에 앉아 있고 12년 동안 혀가 팔보다 쓸모 있다는 걸 배웠으니까요. 뭘 찾는지는 모르고 묻지도 않아요. 하지만 한 가지는 낮은 목소리로 말할게요. 큰 소리로 말하면 내일 커피값이 제 자리 값이 되거든요. 제가 모는 기계는 현장 것이 아니에요.
-LUCA: La ringrazio per la prudenza e per il coraggio, Ionut, e le dico che questa frase non la scrivo con il suo nome né con il suo viso. La scrivo come «un operatore ha detto che la macchina non è del cantiere», e la lascio nella seconda colonna, quella di ciò che mi hanno detto, con un grande punto interrogativo.
-> 신중함과 용기에 감사해요, 요누츠. 이 말을 당신 이름이나 얼굴과 함께 쓰지 않을게요. «한 운전자가 기계는 현장 것이 아니라고 말했다»라고 쓰고, 큰 물음표와 함께 들은 것의 열인 둘째 열에 둘게요.
-IONUT: Va bene così, e ci ritroviamo al bar, dopo. Un'ultima cosa, signore: ieri sera, dopo che siete andati via, è venuta una macchina scura a farsi vedere vicino al trailer, e a me quella macchina non piace, perché sta ferma con il motore acceso e nessuno scende. Ma ne parlerà meglio Gori, che lo sa da più tempo.
-> 그렇게 하면 좋아요. 나중에 바에서 봐요. 마지막으로 하나, 신사분. 어제 저녁 여러분이 가신 뒤 어두운 차 한 대가 트레일러 근처에 모습을 드러냈고, 저는 그 차가 마음에 안 들어요. 시동을 켠 채 서 있고 아무도 내리지 않거든요. 하지만 더 오래 아는 고리가 더 잘 말해 줄 거예요.
+CAMILLA: Sei e quindici, martedì nove giugno, stesso punto di ieri, stesso ciglio di strada, a venti metri dal cancello nord.
+> 6시 15분, 6월 9일 화요일, 어제와 같은 지점, 같은 갓길, 북문에서 20미터예요.
+CAMILLA: La luce è più bassa e più bella: vedo meglio i petti e i caschi,
+> 빛이 더 낮고 아름다워서 가슴과 헬멧이 더 잘 보여요.
+CAMILLA: e questo è un vantaggio che dobbiamo usare per contare con più cura di ieri.
+> 어제보다 더 꼼꼼히 세는 데 써야 할 이점이에요.
+NANDO: Sei e venti, arrivano i locali a piedi, e io li conto uno per uno: uno, due,
+> 6시 20분, 동네 사람들이 걸어서 와요. 하나씩 세요.
+NANDO: fino a undici, e riconosco Cataldo, quello giovane, con il casco giallo ammaccato,
+> 하나, 둘, 열하나까지요. 헬멧이 찌그러진 젊은 카탈도를 알아보겠어요.
+NANDO: che saluta il caposquadra con una pacca sulla spalla.
+> 반장 어깨를 툭 치며 인사해요.
+NANDO: Questi sono gli undici di Gori, esattamente come ha detto lui, e nessuno di loro è di troppo.
+> 이들은 고리가 말한 그대로 열한 명이고, 아무도 남는 사람이 없어요.
+LUCA: Scrivo: sei e venti, undici persone a piedi dal paese, tutte con casco, otto con tesserino visibile.
+> 적어요. 6시 20분, 마을에서 걸어온 열한 명, 전원 헬멧, 여덟 명은 신분 확인 카드가 보임.
+LUCA: Alle sei e quaranta mi aspetto il furgone bianco: e se il numero di ieri, nove, si ripete,
+> 6시 40분에는 흰 승합차를 기대해요.
+LUCA: il conteggio diventa due volte lo stesso. Un dato che si ripete ha un peso diverso da un dato isolato.
+> 어제의 숫자 아홉이 반복되면 같은 센 숫자가 두 번이 돼요. 반복되는 자료는 고립된 자료와 무게가 달라요.
+NANDO: Sei e quarantadue: il furgone arriva, si ferma davanti al cancello, scendono persone.
+> 6시 42분, 승합차가 와서 정문 앞에 서고 사람들이 내려요.
+NANDO: Conto: otto oggi, non nove, e il decimo, l'autista, è lo stesso uomo con il cappello blu di ieri.
+> 세요. 오늘은 여덟이에요. 아홉이 아니라. 열 번째 운전사는 어제와 같은 파란 모자 쓴 남자예요.
+NANDO: Otto invece di nove, quindi, e questo mi piace, perché i numeri troppo perfetti mi sono sempre sembrati preparati.
+> 아홉이 아니라 여덟이라 마음에 들어요. 너무 완벽한 숫자는 늘 준비된 것처럼 보였거든요.
+LUCA: Scrivo: martedì, sei e quarantadue, otto persone dal furgone, più il conducente.
+> 적어요. 화요일, 6시 42분, 승합차에서 여덟 명,
+LUCA: Totale osservato: undici più otto, diciannove, più gli operatori del reparto macchine che entrano dal cancello sud, che ieri non ho contato.
+> 운전사 별도. 관찰된 합계는 열하나 더하기 여덟 해서 열아홉, 그리고 어제 세지 않은 남문의 장비반 운전자들이 더해져요.
+LUCA: Quindi il conto di lunedì, trentuno, e quello di martedì, trenta o giù di lì,
+> 그러니 월요일의 서른하나와 화요일의 서른쯤은 같은
+LUCA: stanno dentro la stessa fascia, e il cartello continua a dire ventidue.
+> 구간에 들어오고, 안내판은 여전히 스물둘이라고 해요.
+CAMILLA: E una nota di precisione che mi dà soddisfazione scrivere: «il conteggio di lunedì e il conteggio di martedì si somigliano».
+> 그리고 쓰며 만족스러운 정확성의 메모예요. «월요일의 센 수와 화요일의 센 수가
+CAMILLA: Nessuna parola in più. Un risultato che si ripete è un risultato che comincia a non essere un caso,
+> 비슷하다.» 더 보태는 말은 없어요. 반복되는 결과는 우연이 아니기 시작하는 결과지만 아직 증거는 아니에요.
+CAMILLA: ma non è ancora una prova: è un indizio che meriterebbe una verifica di documenti.
+> 서류 확인을 받을 만한 징후예요.
+CATALDO: Scusate, signori, io sono Cataldo, e Gori mi ha detto che voi siete quelli del muro.
+> 실례합니다, 신사 숙녀분. 저는 카탈도이고 고리가 여러분이 돌담 조사하는 분들이라고 했어요.
+CATALDO: Non voglio disturbare, e se non volete rispondere, nessun problema,
+> 방해하고 싶지 않고 대답하기 싫으시면 괜찮아요.
+CATALDO: ma ieri mi ha raccontato che lasciate fogli in chiesa, e volevo ringraziarvi,
+> 하지만 어제 여러분이 교회에 종이를 둔다고 들었고 고맙다고 하고 싶었어요.
+CATALDO: perché mia madre dice che quando ce n'è bisogno, è sempre qualcuno che arriva da fuori.
+> 제 어머니가 필요할 때는 늘 바깥에서 누군가 온다고 하셔서요.
+LUCA: Cataldo, non c'è niente da ringraziare, e le dico una cosa chiara: non la sto interrogando,
+> 카탈도, 고마워할 일이 아니에요. 분명히 말씀드릴게요. 심문하는 게 아니고
+LUCA: e non scrivo il suo nome nel mio quaderno. Se vuole dirci una cosa, la dica
+> 수첩에 이름도 쓰지 않아요. 하고 싶은 말이 있으면 원하는
+LUCA: come vuole; se non vuole, ci salutiamo con il sorriso,
+> 식으로 하시고, 아니면 웃으며 인사하고 내일도
+LUCA: e domani per lei la giornata è la stessa. Posso offrirle un caffè al bar di Tina,
+> 하루는 같아요. 교대 끝나면 티나의 바에서 커피 한 잔 사
+LUCA: quando finisce il turno?
+> 드려도 될까요?
+CATALDO: Un caffè non lo rifiuto, ma ora devo entrare, che alle sette in punto Gori chiude la lista.
+> 커피는 거절하지 않겠지만 이제 들어가야 해요. 7시 정각에 고리가 명단을 닫아요.
+CATALDO: Le dico solo una cosa, perché mi sembra giusta: a me la paga la dà Gori,
+> 한 가지만 말할게요. 옳은 것 같아서요.
+CATALDO: in busta e con il foglio, e tardi, ma la dà.
+> 제 월급은 고리가 봉투와 서류와 함께 주고, 늦지만 줘요. 다른 사람들,
+CATALDO: Gli altri, quelli del furgone, io non so, ma Ionut, quello che sta sull'escavatore, è l'unico che parla con tutti.
+> 승합차 사람들은 모르지만, 굴착기를 모는 요누츠는 모든 사람과 말하는 유일한 사람이에요.
+IONUT: Buongiorno, io sono Ionut, e sì, parlo con tutti,
+> 안녕하세요, 요누츠입니다.
+IONUT: perché sono sull'escavatore da dodici anni e in dodici anni ho imparato che la lingua è più utile del braccio.
+> 네, 저는 모든 사람과 말해요. 12년째 굴착기에 앉아 있고 12년 동안 혀가 팔보다 쓸모 있다는 걸 배웠으니까요.
+IONUT: Non so che cosa cercate, e non lo chiedo. Una cosa però la dico, a voce bassa,
+> 뭘 찾는지는 모르고 묻지도 않아요. 하지만 한 가지는 낮은 목소리로 말할게요.
+IONUT: perché se la dico a voce alta il caffè di domani mi costa il posto:
+> 큰 소리로 말하면 내일 커피값이 제 자리 값이 되거든요.
+IONUT: la macchina che guido non è del cantiere.
+> 제가 모는 기계는 현장 것이 아니에요.
+LUCA: La ringrazio per la prudenza e per il coraggio, Ionut,
+> 신중함과 용기에 감사해요, 요누츠.
+LUCA: e le dico che questa frase non la scrivo con il suo nome né con il suo viso.
+> 이 말을 당신 이름이나 얼굴과 함께 쓰지 않을게요.
+LUCA: La scrivo come «un operatore ha detto che la macchina non è del cantiere»,
+> «한 운전자가 기계는 현장 것이 아니라고 말했다»라고 쓰고,
+LUCA: e la lascio nella seconda colonna, quella di ciò che mi hanno detto, con un grande punto interrogativo.
+> 큰 물음표와 함께 들은 것의 열인 둘째 열에 둘게요.
+IONUT: Va bene così, e ci ritroviamo al bar, dopo. Un'ultima cosa, signore: ieri sera, dopo che siete andati via,
+> 그렇게 하면 좋아요. 나중에 바에서 봐요. 마지막으로 하나, 신사분.
+IONUT: è venuta una macchina scura a farsi vedere vicino al trailer, e a me quella macchina non piace,
+> 어제 저녁 여러분이 가신 뒤 어두운 차 한 대가 트레일러 근처에 모습을 드러냈고, 저는 그 차가 마음에 안 들어요.
+IONUT: perché sta ferma con il motore acceso e nessuno scende.
+> 시동을 켠 채 서 있고 아무도 내리지 않거든요.
+IONUT: Ma ne parlerà meglio Gori, che lo sa da più tempo.
+> 하지만 더 오래 아는 고리가 더 잘 말해 줄 거예요.
 
-LUCA: Ionut, un'ultima cosa, e può non rispondere: la macchina scura che lei ha visto ieri sera, aveva una targa italiana oppure straniera? Non voglio il numero, mi basta sapere se lei, da lontano, ha notato i colori.
-> 요누츠, 마지막으로 하나요. 대답하지 않으셔도 돼요. 어제 저녁에 보신 어두운 차는 이탈리아 번호판이었나요, 외국 번호판이었나요? 숫자는 필요 없고, 멀리서 색깔을 보셨는지만 알고 싶어요.
-IONUT: Ho visto una targa chiara, con del rosso, ma ero sulla macchina e pensavo ad altro. Non metta il mio nome vicino a questa frase, per favore, e se potete, guardate voi stessi: non da me, ma dal bordo della strada, a mezzogiorno, quando il sole è alto e nessuno guarda i cancelli.
-> 밝은 색에 붉은 부분이 있는 번호판을 봤는데 기계 위에서 다른 생각을 하고 있었어요. 이 말 옆에 제 이름은 적지 말아 주세요. 그리고 가능하면 직접 보세요. 저한테서가 아니라 정오에 해가 높고 아무도 정문을 안 보는 때 길가에서요.
-CATALDO: Io non ho visto niente, ma mi viene da dire che l'ingegnere, quando non c'è lui, a Gori non arrivano ordini chiari, e il furgone non parte con la stessa sicurezza. Non so se è vero, è un'idea mia, e la dico soltanto perché lei, signore, ha detto che non scrive il mio nome.
-> 저는 아무것도 못 봤지만 그 기술자가 없을 때는 고리에게 분명한 지시가 오지 않고 승합차도 같은 자신감으로 출발하지 않는다는 생각이 들어요. 사실인지는 몰라요. 제 생각이고, 신사분이 제 이름을 쓰지 않는다고 하셔서 말하는 거예요.
-LUCA: Questa la metto nella terza colonna, quella delle idee, e con la matita: «un giovane lavoratore ritiene che le istruzioni siano più chiare quando l'ingegnere è presente». È un'impressione, e la tratto come tale. Grazie, Cataldo, adesso corra, che Gori la sta guardando dal cancello.
-> 이건 생각의 열인 셋째 열에 연필로 적을게요. «한 젊은 노동자는 기술자가 있을 때 지시가 더 분명하다고 생각한다.» 인상이고 그렇게 다뤄요. 고마워요, 카탈도. 이제 뛰어가세요. 고리가 정문에서 보고 있어요.
+LUCA: Ionut, un'ultima cosa, e può non rispondere: la macchina scura che lei ha visto ieri sera, aveva una targa italiana oppure straniera?
+> 요누츠, 마지막으로 하나요. 대답하지 않으셔도 돼요. 어제 저녁에 보신 어두운 차는 이탈리아 번호판이었나요,
+LUCA: Non voglio il numero, mi basta sapere se lei, da lontano, ha notato i colori.
+> 외국 번호판이었나요? 숫자는 필요 없고, 멀리서 색깔을 보셨는지만 알고 싶어요.
+IONUT: Ho visto una targa chiara, con del rosso, ma ero sulla macchina e pensavo ad altro.
+> 밝은 색에 붉은 부분이 있는 번호판을 봤는데 기계 위에서 다른 생각을 하고 있었어요.
+IONUT: Non metta il mio nome vicino a questa frase, per favore, e se potete, guardate voi stessi:
+> 이 말 옆에 제 이름은 적지 말아 주세요. 그리고 가능하면 직접 보세요.
+IONUT: non da me, ma dal bordo della strada, a mezzogiorno, quando il sole è alto e nessuno guarda i cancelli.
+> 저한테서가 아니라 정오에 해가 높고 아무도 정문을 안 보는 때 길가에서요.
+CATALDO: Io non ho visto niente, ma mi viene da dire che l'ingegnere, quando non c'è lui,
+> 저는 아무것도 못 봤지만 그 기술자가 없을 때는 고리에게 분명한 지시가
+CATALDO: a Gori non arrivano ordini chiari, e il furgone non parte con la stessa sicurezza.
+> 오지 않고 승합차도 같은 자신감으로 출발하지 않는다는 생각이 들어요.
+CATALDO: Non so se è vero, è un'idea mia, e la dico soltanto perché lei, signore, ha detto che non scrive il mio nome.
+> 사실인지는 몰라요. 제 생각이고, 신사분이 제 이름을 쓰지 않는다고 하셔서 말하는 거예요.
+LUCA: Questa la metto nella terza colonna, quella delle idee, e con la matita:
+> 이건 생각의 열인 셋째 열에 연필로 적을게요.
+LUCA: «un giovane lavoratore ritiene che le istruzioni siano più chiare quando l'ingegnere è presente».
+> «한 젊은 노동자는 기술자가 있을 때 지시가 더 분명하다고 생각한다.» 인상이고 그렇게 다뤄요.
+LUCA: È un'impressione, e la tratto come tale. Grazie, Cataldo, adesso corra, che Gori la sta guardando dal cancello.
+> 고마워요, 카탈도. 이제 뛰어가세요. 고리가 정문에서 보고 있어요.
 
 # SCENE 11 — IL BAR, LE CINQUE QUESTIONI
-TINA: Eccovi di nuovo, e questa volta con una faccia meno da notaio e più da gente che ha camminato. Il solito? Due caffè bollenti, e per il tuo amico che li vuole in tazza calda, la tazza l'ho tenuta sul vapore apposta, come da istruzioni di ieri. Il cornetto al bergamotto è l'ultimo, e l'ho tenuto da parte.
-> 또 오셨네요. 이번에는 공증인 얼굴이 덜하고 걸어 다닌 사람 얼굴이에요. 늘 마시던 걸로요? 뜨거운 커피 두 잔이고, 잔을 데워 달라던 친구 분을 위해 어제의 지시대로 일부러 증기 위에 잔을 올려 뒀어요. 베르가모트 크루아상은 마지막 하나인데 따로 남겨 뒀어요.
-LUCA: Signora Tina, lei è la persona più preziosa di tutta la valle, e lo dico senza ironia. Il caffè è proprio come deve essere, e se mi permette un'ultima cosa, vorrei un secondo tavolino fuori, all'ombra, dove io e Camilla possiamo mettere in ordine il quaderno prima di andare dal caposquadra.
-> 티나 부인, 부인은 이 골짜기 전체에서 가장 소중한 분이에요. 반어 없이 하는 말이에요. 커피가 딱 이래야 하는 맛이고, 한 가지만 더 부탁드린다면 바깥 그늘 속 작은 탁자를 하나 더 주세요. 반장님께 가기 전에 카밀라와 수첩을 정리할 수 있게요.
-TINA: Se posso dire la mia, che nessuno mi ha chiesto: quel Gregorio è l'uomo più onesto che passa da questo bancone, e quando lo vedo guardare il cielo, penso che stia contando i giorni alla paga come altri contano le pecore. Io gli faccio il caffè lungo senza che lo ordini, e la domenica, se resta qualcosa, gli lascio un sacchetto di pane per i suoi.
-> 아무도 묻지 않았지만 제 의견을 말해도 된다면, 그 그레고리오는 이 카운터를 지나는 사람 중 가장 정직해요. 하늘을 보는 모습을 보면 다른 사람들이 양을 세듯 월급날까지 날을 세는 것 같아요. 룽고는 주문하지 않아도 내 드리고, 일요일에 남는 게 있으면 그의 식구들 몫으로 빵 한 봉지를 놔 둬요.
-LUCA: È una cosa che non andrà mai in nessun verbale, signora, ma che io scrivo qui, a matita, a margine: in un cantiere ci sono persone che tengono in piedi il lavoro con quello che non è pagato. Scrivo anche che la sua attenzione, al bancone, vale per questa valle quanto un presidio. Non lo dico per cortesia, lo dico perché il quaderno, a margine, è onesto.
-> 어떤 조서에도 들어가지 않을 일이지만 여기 연필로 여백에 적을게요, 부인. 현장에는 보수가 없는 것으로 일을 지탱하는 사람들이 있어요. 카운터에서의 부인의 배려가 이 골짜기에 하나의 거점만큼 값지다고도 적어요. 예의로 하는 말이 아니라, 수첩의 여백은 정직하기 때문이에요.
-TINA: Mi fa piacere, e io al quaderno aggiungo una cosa, se me lo concedete: quando vedete l'uomo con il cappotto leggero, quello che arriva con la macchina scura, non salutatelo. Non perché sia cattivo, non lo so, ma perché a quest'ora, nel mio bar, le persone che salutano troppo sono quelle che vogliono qualcosa.
-> 기쁘네요. 허락하신다면 저도 수첩에 하나 더할게요. 어두운 차를 타고 오는 가벼운 외투의 남자를 보더라도 인사하지 마세요. 나쁜 사람이라서가 아니라, 저는 모르니까요. 하지만 이 시간 제 바에서는 너무 많이 인사하는 사람이 뭔가를 원하는 사람이거든요.
-CAMILLA: Annoto che il consiglio viene da una donna che serve duecento caffè al giorno e che legge le persone meglio di qualsiasi ispettore. Signora Tina, il suo bancone è la migliore postazione di osservazione della valle, e ora sappiamo che l'uomo con il cappotto è già noto anche qui. Non gli diremo nulla, e lei, per piacere, non dica nulla di noi.
-> 하루에 커피 이백 잔을 내고 어떤 감독관보다 사람을 잘 읽는 분의 조언이라고 적을게요. 티나 부인, 부인의 카운터는 이 골짜기에서 가장 좋은 관찰 지점이고, 이제 가벼운 외투의 남자가 여기서도 이미 알려져 있다는 걸 알아요. 우리는 그에게 아무 말도 하지 않을 테니 부인도 우리 이야기를 하지 말아 주세요.
-CAMILLA: Allora, ripassiamo le cinque questioni, una alla volta. Prima: persone, trentuno il lunedì e circa trenta il martedì, contro ventidue sul cartello; di queste, undici sono di Gori, con contratto, e le altre, otto o nove al giorno, arrivano con un furgone e non sappiamo da chi dipendono. Seconda: mezzi, quattro dumper contro due e almeno tre escavatori contro tre.
-> 자, 다섯 가지 문제를 하나씩 복습해요. 첫째 사람이에요. 월요일 31명, 화요일 약 30명, 안내판은 22명. 그중 열한 명은 고리 팀으로 계약이 있고, 나머지 여덟이나 아홉은 승합차로 오며 누구 소속인지 몰라요. 둘째 장비예요. 덤프 4대 대 2대, 굴착기 최소 3대 대 3대.
-LUCA: Terza: targhe e matricole, con il dumper numero cinque-cinque-due-uno già visto a maggio nel parco di Scalfo e ora qui, con un adesivo di «Noleggi Io…» raschiato, e un escavatore con il rettangolo di vernice più sottile. Quarta: sicurezza visibile, cartello dei dispositivi obbligatori assente, due strappi nella rete, percorso pedonale non visibile da fuori, tesserini visibili tre su nove, ma otto su undici nella squadra di Gori.
-> 셋째 번호판과 제작번호예요. 5월에 스칼포 야적장에서 이미 본 5-5-2-1번 덤프가 이제 여기 있고, «놀레지 이오…» 스티커는 긁혀 있으며, 굴착기에는 더 얇은 페인트의 직사각형이 있어요. 넷째 눈에 보이는 안전이에요. 필수 보호구 표지판 없음, 그물에 두 군데 찢김, 보행 통로는 바깥에서 보이지 않음, 카드는 아홉 중 셋이 보이지만 고리 팀은 열하나 중 여덟이에요.
-CAMILLA: Quinta, e secondo me la più importante: il fatto detto da persone che non vogliono essere nominate. Paghe in ritardo, buste consegnate a mano, capi che cambiano nome ogni mese, una macchina che «non è del cantiere». Tutto questo va nella seconda colonna, e nessuno di noi lo scriverà nella prima. È ciò che mi hanno detto, e non ciò che ho visto.
-> 다섯째이고 제게는 가장 중요해요. 이름을 말하고 싶지 않은 사람들이 말한 사실이에요. 늦어진 월급, 손으로 건네는 봉투, 매달 이름이 바뀌는 반장, «현장 것이 아닌» 기계. 이 모든 것은 둘째 열에 들어가고 아무도 첫째 열에 쓰지 않아요. 제가 본 것이 아니라 제가 들은 것이니까요.
-NANDO: E io aggiungo la quarta colonna, quella dei dubbi: «chi sono gli otto o nove, chi li paga, chi dà gli ordini al capo di Gori che non è Gori». E aggiungo una cosa che a me sembra un piccolo regalo del cielo: Ionut ha detto che ieri sera una macchina scura è venuta a farsi vedere vicino al trailer, ferma, con il motore acceso.
-> 저는 의심의 열인 넷째 열을 더해요. «여덟이나 아홉은 누구이고, 누가 돈을 주고, 고리가 아닌 고리의 윗사람에게 누가 지시하는가.» 그리고 제게는 하늘의 작은 선물처럼 보이는 걸 하나 더해요. 요누츠가 어제 저녁 어두운 차 한 대가 트레일러 근처에 와서 시동을 켠 채 서 있었다고 했어요.
-LUCA: Quella la scrivo con attenzione: «seconda colonna, un operatore riferisce che lunedì sera una vettura scura è stata ferma vicino al trailer con il motore acceso». Niente targa, niente descrizione, niente sospetto. E poi, andiamo da Gori, che deve avere la sua parte di questo racconto, e che forse ci dirà qualcosa che nessun registro ci potrà dire.
-> 그 말은 조심스럽게 적어요. «둘째 열, 한 운전자가 월요일 저녁 어두운 차 한 대가 시동을 켠 채 트레일러 근처에 서 있었다고 전함.» 번호판도, 묘사도, 의심도 없이요. 그리고 고리에게 가요. 이 이야기에서 그의 몫이 있을 테고, 어떤 등록부도 말해 주지 못할 이야기를 해 줄 지도 몰라요.
+TINA: Eccovi di nuovo, e questa volta con una faccia meno da notaio e più da gente che ha camminato.
+> 또 오셨네요. 이번에는 공증인 얼굴이 덜하고 걸어 다닌 사람 얼굴이에요. 늘 마시던 걸로요?
+TINA: Il solito? Due caffè bollenti, e per il tuo amico che li vuole in tazza calda,
+> 뜨거운 커피 두 잔이고, 잔을 데워 달라던 친구 분을 위해 어제의
+TINA: la tazza l'ho tenuta sul vapore apposta, come da istruzioni di ieri.
+> 지시대로 일부러 증기 위에 잔을 올려 뒀어요.
+TINA: Il cornetto al bergamotto è l'ultimo, e l'ho tenuto da parte.
+> 베르가모트 크루아상은 마지막 하나인데 따로 남겨 뒀어요.
+LUCA: Signora Tina, lei è la persona più preziosa di tutta la valle, e lo dico senza ironia.
+> 티나 부인, 부인은 이 골짜기 전체에서 가장 소중한 분이에요. 반어 없이 하는 말이에요.
+LUCA: Il caffè è proprio come deve essere, e se mi permette un'ultima cosa, vorrei un secondo tavolino fuori,
+> 커피가 딱 이래야 하는 맛이고, 한 가지만 더 부탁드린다면 바깥 그늘 속 작은 탁자를 하나 더 주세요.
+LUCA: all'ombra, dove io e Camilla possiamo mettere in ordine il quaderno prima di andare dal caposquadra.
+> 반장님께 가기 전에 카밀라와 수첩을 정리할 수 있게요.
+TINA: Se posso dire la mia, che nessuno mi ha chiesto:
+> 아무도 묻지 않았지만 제 의견을 말해도 된다면,
+TINA: quel Gregorio è l'uomo più onesto che passa da questo bancone, e quando lo vedo guardare il cielo,
+> 그 그레고리오는 이 카운터를 지나는 사람 중 가장 정직해요.
+TINA: penso che stia contando i giorni alla paga come altri contano le pecore.
+> 하늘을 보는 모습을 보면 다른 사람들이 양을 세듯 월급날까지 날을 세는 것 같아요.
+TINA: Io gli faccio il caffè lungo senza che lo ordini, e la domenica, se resta qualcosa,
+> 룽고는 주문하지 않아도 내 드리고, 일요일에 남는 게 있으면
+TINA: gli lascio un sacchetto di pane per i suoi.
+> 그의 식구들 몫으로 빵 한 봉지를 놔 둬요.
+LUCA: È una cosa che non andrà mai in nessun verbale, signora, ma che io scrivo qui, a matita, a margine:
+> 어떤 조서에도 들어가지 않을 일이지만 여기 연필로 여백에 적을게요, 부인.
+LUCA: in un cantiere ci sono persone che tengono in piedi il lavoro con quello che non è pagato.
+> 현장에는 보수가 없는 것으로 일을 지탱하는 사람들이 있어요.
+LUCA: Scrivo anche che la sua attenzione, al bancone, vale per questa valle quanto un presidio.
+> 카운터에서의 부인의 배려가 이 골짜기에 하나의 거점만큼 값지다고도 적어요.
+LUCA: Non lo dico per cortesia, lo dico perché il quaderno, a margine, è onesto.
+> 예의로 하는 말이 아니라, 수첩의 여백은 정직하기 때문이에요.
+TINA: Mi fa piacere, e io al quaderno aggiungo una cosa, se me lo concedete:
+> 기쁘네요. 허락하신다면 저도 수첩에 하나 더할게요.
+TINA: quando vedete l'uomo con il cappotto leggero, quello che arriva con la macchina scura, non salutatelo.
+> 어두운 차를 타고 오는 가벼운 외투의 남자를 보더라도 인사하지 마세요.
+TINA: Non perché sia cattivo, non lo so, ma perché a quest'ora, nel mio bar, le persone che salutano troppo sono quelle che vogliono qualcosa.
+> 나쁜 사람이라서가 아니라, 저는 모르니까요. 하지만 이 시간 제 바에서는 너무 많이 인사하는 사람이 뭔가를 원하는 사람이거든요.
+CAMILLA: Annoto che il consiglio viene da una donna che serve duecento caffè al giorno e che legge le persone meglio di qualsiasi ispettore.
+> 하루에 커피 이백 잔을 내고 어떤 감독관보다 사람을 잘 읽는 분의 조언이라고 적을게요. 티나 부인,
+CAMILLA: Signora Tina, il suo bancone è la migliore postazione di osservazione della valle,
+> 부인의 카운터는 이 골짜기에서 가장 좋은 관찰 지점이고, 이제 가벼운 외투의
+CAMILLA: e ora sappiamo che l'uomo con il cappotto è già noto anche qui.
+> 남자가 여기서도 이미 알려져 있다는 걸 알아요.
+CAMILLA: Non gli diremo nulla, e lei, per piacere, non dica nulla di noi.
+> 우리는 그에게 아무 말도 하지 않을 테니 부인도 우리 이야기를 하지 말아 주세요.
+CAMILLA: Allora, ripassiamo le cinque questioni, una alla volta.
+> 자, 다섯 가지 문제를 하나씩 복습해요.
+CAMILLA: Prima: persone, trentuno il lunedì e circa trenta il martedì, contro ventidue sul cartello; di queste,
+> 첫째 사람이에요. 월요일 31명, 화요일 약 30명, 안내판은 22명.
+CAMILLA: undici sono di Gori, con contratto, e le altre, otto o nove al giorno,
+> 그중 열한 명은 고리 팀으로 계약이 있고, 나머지 여덟이나 아홉은
+CAMILLA: arrivano con un furgone e non sappiamo da chi dipendono.
+> 승합차로 오며 누구 소속인지 몰라요. 둘째 장비예요.
+CAMILLA: Seconda: mezzi, quattro dumper contro due e almeno tre escavatori contro tre.
+> 덤프 4대 대 2대, 굴착기 최소 3대 대 3대.
+LUCA: Terza: targhe e matricole, con il dumper numero cinque-cinque-due-uno già visto a maggio nel parco di Scalfo e ora qui,
+> 셋째 번호판과 제작번호예요. 5월에 스칼포 야적장에서 이미 본 5-5-2-1번 덤프가 이제 여기 있고,
+LUCA: con un adesivo di «Noleggi Io…» raschiato, e un escavatore con il rettangolo di vernice più sottile.
+> «놀레지 이오…» 스티커는 긁혀 있으며, 굴착기에는 더 얇은 페인트의 직사각형이 있어요.
+LUCA: Quarta: sicurezza visibile, cartello dei dispositivi obbligatori assente, due strappi nella rete, percorso pedonale non visibile da fuori,
+> 넷째 눈에 보이는 안전이에요. 필수 보호구 표지판 없음, 그물에 두 군데 찢김, 보행 통로는 바깥에서 보이지 않음,
+LUCA: tesserini visibili tre su nove, ma otto su undici nella squadra di Gori.
+> 카드는 아홉 중 셋이 보이지만 고리 팀은 열하나 중 여덟이에요.
+CAMILLA: Quinta, e secondo me la più importante: il fatto detto da persone che non vogliono essere nominate.
+> 다섯째이고 제게는 가장 중요해요. 이름을 말하고 싶지 않은 사람들이 말한 사실이에요.
+CAMILLA: Paghe in ritardo, buste consegnate a mano, capi che cambiano nome ogni mese, una macchina che «non è del cantiere».
+> 늦어진 월급, 손으로 건네는 봉투, 매달 이름이 바뀌는 반장, «현장 것이 아닌» 기계.
+CAMILLA: Tutto questo va nella seconda colonna, e nessuno di noi lo scriverà nella prima.
+> 이 모든 것은 둘째 열에 들어가고 아무도 첫째 열에 쓰지 않아요.
+CAMILLA: È ciò che mi hanno detto, e non ciò che ho visto.
+> 제가 본 것이 아니라 제가 들은 것이니까요.
+NANDO: E io aggiungo la quarta colonna, quella dei dubbi: «chi sono gli otto o nove, chi li paga,
+> 저는 의심의 열인 넷째 열을 더해요. «여덟이나 아홉은 누구이고, 누가 돈을 주고,
+NANDO: chi dà gli ordini al capo di Gori che non è Gori».
+> 고리가 아닌 고리의 윗사람에게 누가 지시하는가.»
+NANDO: E aggiungo una cosa che a me sembra un piccolo regalo del cielo:
+> 그리고 제게는 하늘의 작은 선물처럼 보이는 걸 하나 더해요.
+NANDO: Ionut ha detto che ieri sera una macchina scura è venuta a farsi vedere vicino al trailer, ferma, con il motore acceso.
+> 요누츠가 어제 저녁 어두운 차 한 대가 트레일러 근처에 와서 시동을 켠 채 서 있었다고 했어요.
+LUCA: Quella la scrivo con attenzione: «seconda colonna,
+> 그 말은 조심스럽게 적어요.
+LUCA: un operatore riferisce che lunedì sera una vettura scura è stata ferma vicino al trailer con il motore acceso».
+> «둘째 열, 한 운전자가 월요일 저녁 어두운 차 한 대가 시동을 켠 채 트레일러 근처에 서 있었다고 전함.» 번호판도,
+LUCA: Niente targa, niente descrizione, niente sospetto. E poi, andiamo da Gori, che deve avere la sua parte di questo racconto,
+> 묘사도, 의심도 없이요. 그리고 고리에게 가요. 이 이야기에서 그의 몫이 있을 테고,
+LUCA: e che forse ci dirà qualcosa che nessun registro ci potrà dire.
+> 어떤 등록부도 말해 주지 못할 이야기를 해 줄 지도 몰라요.
 
 # SCENE 12 — IL TRAILER E LA TARGA SVIZZERA
-GORI: Siete tornati, e per me va bene. Vi dico una cosa seria, ma ve la dico a piedi, mentre cammino lungo la rete, perché i discorsi fatti camminando sembrano chiacchiere di muri, e nessuno sospetta niente. Ieri sera, dopo che siete andati via, Ionut vi ha detto della macchina scura, e vi ha detto bene, perché la vedo da tre settimane, ogni martedì e ogni giovedì.
-> 돌아오셨네요. 저는 괜찮아요. 진지한 이야기를 하나 할게요. 하지만 걸으면서 해요. 그물을 따라 걸으며 하는 이야기는 돌담에 관한 수다처럼 보여서 아무도 의심하지 않아요. 어제 저녁 여러분이 가신 뒤 요누츠가 어두운 차를 말했고, 맞는 말이에요. 3주째 매주 화요일과 목요일마다 보거든요.
-LUCA: Posso scriverla, Gori, o preferisce che la tenga a mente? Non le chiedo nome, né modello, né volto: le chiedo soltanto che cosa lei, da caposquadra, può dirmi di quella macchina, con il tono con cui parla del muro.
-> 적어도 될까요, 고리 씨, 아니면 마음에만 담아 둘까요? 이름도 차종도 얼굴도 묻지 않아요. 반장으로서 그 차에 대해 말씀하실 수 있는 것만, 돌담을 말씀하실 때의 말투로 부탁드려요.
-GORI: Scriva pure, ma scriva soltanto quello che le dico, e non lo metta in mezzo a nessuna storia. Quella macchina arriva due volte la settimana, il giovedì sicuramente, e qualche martedì. Scende un uomo, un uomo alto, di una sessantina d'anni, con un cappotto leggero anche d'estate, che entra nel trailer senza salutare e ne esce dopo un'ora.
-> 써도 좋아요. 하지만 제가 말하는 것만 쓰고 어떤 이야기에도 끼워 넣지 마세요. 그 차는 일주일에 두 번, 목요일은 확실히 오고 화요일에도 가끔 와요. 키가 큰 예순쯤 된 남자가 내리는데 여름에도 가벼운 외투를 입고, 인사 없이 트레일러에 들어가 한 시간 뒤에 나와요.
-CAMILLA: Una domanda sola, Gori, e se non vuole rispondere facciamo finta di non averla fatta: come lo chiamate, tra voi? Perché in un cantiere un uomo che arriva sempre lo stesso giorno finisce con avere un soprannome, anche senza un nome.
-> 질문은 하나만요, 고리 씨. 대답하기 싫으시면 묻지 않은 걸로 해요. 당신들끼리는 그분을 뭐라고 불러요? 공사 현장에서는 늘 같은 요일에 오는 남자에게 이름이 없어도 별명이 생기니까요.
-GORI: Lo chiamiamo «l'ingegnere che viene da Lugano il giovedì». Non lo dico per cattiveria, lo dico perché lui, una volta, davanti a un camionista che chiedeva dove scaricare, ha risposto in italiano con un accento che non è di qui, e ha detto: «Io faccio il giro di Lugano il giovedì, e il resto lo decide chi sta sotto di me». Poi non l'ho più sentito parlare.
-> «목요일마다 루가노에서 오는 기술자»라고 불러요. 악의로 하는 말이 아니에요. 한 번은 어디에 짐을 내릴지 묻는 트럭 기사 앞에서 이곳 사람이 아닌 억양의 이탈리아어로 이렇게 대답했어요. «나는 목요일마다 루가노에서 오는 일을 하고, 나머지는 내 아래 있는 사람이 정한다.» 그 뒤로는 그가 말하는 걸 못 들었어요.
-LUCA: Grazie, Gori, e questa frase la scrivo nella seconda colonna, con le parole che ha usato lei, e con un unico commento: «da verificare». Non scrivo «Lugano» in maiuscolo, non scrivo il nome di nessuno studio, non scrivo il nome di nessun ingegnere. Il nome che lei non mi ha dato, io non lo cerco.
-> 고마워요, 고리 씨. 이 말은 둘째 열에 당신이 쓴 말 그대로, 단 하나의 논평 «확인 필요»와 함께 적어요. «루가노»를 대문자로 쓰지 않고, 어느 사무소 이름도, 어느 기술자 이름도 쓰지 않아요. 당신이 주지 않은 이름을 저는 찾지 않아요.
-NANDO: Un momento, vi chiedo scusa se interrompo, ma c'è una cosa che devo dire subito: dall'altra parte del trailer, accanto alla pila di tubi, c'è una macchina scura, ferma, con il muso verso la strada, e la targa non è italiana. È bianca e rossa, con una piccola croce sullo scudo, e la sigla «TI», seguita da sei cifre.
-> 잠깐만요, 끼어들어 죄송하지만 바로 말해야 할 게 있어요. 트레일러 반대편, 파이프 더미 옆에 어두운 차 한 대가 앞을 도로 쪽으로 향한 채 서 있고, 번호판이 이탈리아 것이 아니에요. 흰색과 붉은색이고 방패에 작은 십자가가 있으며 «TI»라는 약호 뒤에 숫자 여섯 개예요.
-LUCA: Non guardatela tutti insieme, e non fotografatela con il telefono in mano: Nando, tu leggi, Camilla scrive a voce bassa, io tengo gli occhi sul muro. La targa svizzera del Ticino è una cosa che si può leggere dalla strada, che è un luogo pubblico, ma non è una cosa su cui mi fermo come un curioso. Nando, i numeri.
-> 다 같이 보지 말고 전화기를 든 채 찍지도 마요. 난도는 읽고, 카밀라는 낮은 목소리로 적고, 저는 돌담에 시선을 둘게요. 티치노의 스위스 번호판은 공공 도로에서 읽을 수 있지만 호기심 많은 사람처럼 멈춰 서서 볼 건 아니에요. 난도, 숫자요.
-NANDO: Due-zero-sette, sei-uno-quattro, TI, e sotto, un adesivo sul vetro, di un parcheggio, con una data di questa mattina. Quindi la macchina è qui da stamattina, anche se oggi è martedì e non giovedì. Nessuno scende, nessuno si muove: il motore è spento, ma le due porte anteriori sono chiuse con il bloccaggio, e questo lo vedo dalla luce rossa del lato.
-> 2-0-7, 6-1-4, TI. 그리고 아래 유리에 주차장 스티커가 있는데 날짜가 오늘 아침이에요. 그러니 오늘이 목요일이 아니라 화요일인데도 차는 오늘 아침부터 여기에 있어요. 아무도 내리지 않고 움직이지 않아요. 시동은 꺼져 있지만 앞문 두 개는 잠금 상태이고, 옆의 붉은 불빛으로 알아요.
-GORI: Non è giovedì, e questa macchina è qui di martedì: non succede, signori, e a me non piace. Se l'ingegnere è qui di martedì, vuol dire che c'è una cosa che non possiamo vedere, nel trailer, o una cosa che non sappiamo ancora, e che gli ha fatto cambiare giorno. Io vado dentro a prendere il registro delle presenze e faccio finta di niente. Voi andate piano.
-> 목요일이 아닌데 이 차가 화요일에 여기 있는 건 여러분, 평소에 없는 일이고 저는 마음에 안 들어요. 기술자가 화요일에 와 있다면 트레일러 안에 우리가 볼 수 없는 무언가가 있거나 우리가 아직 모르는 어떤 일이 그의 요일을 바꾸게 한 거예요. 저는 출근부를 가지러 들어가서 아무 일 없는 척할게요. 여러분은 천천히 가세요.
-LUCA: Camilla, chiudo il quaderno, saluto Gori e il muro, e riprendiamo la strada come due persone che hanno finito. Non ci voltiamo, non ci fermiamo, non facciamo la parte di quelli che scappano. Nando, tieni a mente il numero, duecentosette, seicentoquattordici, e quando siamo in macchina lo scriviamo, ma lo scriviamo in prima colonna, e con l'ora.
-> 카밀라, 수첩을 닫고 고리 씨와 돌담에 인사하고, 일을 마친 두 사람처럼 길로 돌아가요. 돌아보지 않고 멈추지 않고 도망치는 사람 연기도 하지 않아요. 난도, 번호를 기억해요. 207, 614. 차에 타면 적는데, 첫째 열에, 시각과 함께 적어요.
-CAMILLA: E una cosa mi frulla in mente, che dico soltanto a voi due, a voce bassissima: da una settimana ripetiamo che dal chilometro trentotto a Lugano c'è una catena, e ora, nel mezzo di questa valle, a un passo dal muro a secco che amo, c'è una targa che porta lo stesso nome del cantone dove arrivano le fatture. Non è una prova, lo so, ma è la prima volta che vedo una catena camminare su quattro ruote.
-> 마음에 걸리는 게 하나 있는데, 두 분에게만 아주 낮은 목소리로 말할게요. 한 주 내내 38킬로미터 지점에서 루가노까지 사슬이 있다고 되풀이했는데, 이제 이 골짜기 한가운데, 제가 사랑하는 마른 돌담 바로 옆에, 송장이 도착하는 주와 같은 이름을 단 번호판이 있어요. 증거가 아닌 건 알지만 사슬이 네 바퀴로 걸어 다니는 걸 처음 봐요.
-LUCA: Ed è per questo che non dobbiamo correre: una catena si legge un anello alla volta. Stasera chiamiamo Roma, e domani mattina scriviamo tutto, ma stasera, a tavola, nessuna parola ad alta voce su un ingegnere che ha scelto di cambiare giorno proprio quando noi eravamo qui a guardare. Perché una coincidenza si controlla, e una paura no.
-> 그래서 서두르지 말아야 해요. 사슬은 고리 하나씩 읽는 거예요. 오늘 저녁 로마에 전화하고 내일 아침 모두 쓰되, 저녁 식탁에서는 우리가 여기서 보고 있던 바로 그때 요일을 바꾼 기술자에 대해 큰 소리로 한마디도 하지 않아요. 우연은 확인할 수 있지만 두려움은 그럴 수 없으니까요.
-VITTORIA: Vi ho letti tutti nel messaggio di Maria, e rispondo con una frase sola, perché sono in riunione: la vostra osservazione del cantiere è la parte più pulita di questa storia, e tale deve restare. Nessun avvicinamento alla vettura, nessuna fotografia del conducente, nessuna domanda a Gori su quel nome. Rientrate entro sera, e giovedì, quando l'ingegnere tornerà, il Palazzo saprà che cosa fare.
-> 마리아의 메시지로 모두 읽었고 회의 중이라 한 문장으로만 답할게요. 여러분이 한 현장 관찰은 이 이야기에서 가장 깨끗한 부분이고 그렇게 남아야 해요. 차에 다가가지 말고 운전자를 촬영하지 말고 고리에게 그 이름에 대해 묻지 말아요. 저녁까지 돌아오세요. 목요일에 기술자가 다시 오면 팔라초가 무엇을 할지 알 거예요.
+GORI: Siete tornati, e per me va bene.
+> 돌아오셨네요. 저는 괜찮아요.
+GORI: Vi dico una cosa seria, ma ve la dico a piedi, mentre cammino lungo la rete,
+> 진지한 이야기를 하나 할게요. 하지만 걸으면서 해요.
+GORI: perché i discorsi fatti camminando sembrano chiacchiere di muri, e nessuno sospetta niente.
+> 그물을 따라 걸으며 하는 이야기는 돌담에 관한 수다처럼 보여서 아무도 의심하지 않아요.
+GORI: Ieri sera, dopo che siete andati via, Ionut vi ha detto della macchina scura,
+> 어제 저녁 여러분이 가신 뒤 요누츠가 어두운 차를 말했고,
+GORI: e vi ha detto bene, perché la vedo da tre settimane, ogni martedì e ogni giovedì.
+> 맞는 말이에요. 3주째 매주 화요일과 목요일마다 보거든요.
+LUCA: Posso scriverla, Gori, o preferisce che la tenga a mente?
+> 적어도 될까요, 고리 씨, 아니면 마음에만 담아 둘까요?
+LUCA: Non le chiedo nome, né modello, né volto: le chiedo soltanto che cosa lei, da caposquadra,
+> 이름도 차종도 얼굴도 묻지 않아요.
+LUCA: può dirmi di quella macchina, con il tono con cui parla del muro.
+> 반장으로서 그 차에 대해 말씀하실 수 있는 것만, 돌담을 말씀하실 때의 말투로 부탁드려요.
+GORI: Scriva pure, ma scriva soltanto quello che le dico, e non lo metta in mezzo a nessuna storia.
+> 써도 좋아요. 하지만 제가 말하는 것만 쓰고 어떤 이야기에도 끼워 넣지 마세요.
+GORI: Quella macchina arriva due volte la settimana, il giovedì sicuramente, e qualche martedì.
+> 그 차는 일주일에 두 번, 목요일은 확실히 오고 화요일에도 가끔 와요.
+GORI: Scende un uomo, un uomo alto, di una sessantina d'anni, con un cappotto leggero anche d'estate,
+> 키가 큰 예순쯤 된 남자가 내리는데 여름에도 가벼운 외투를 입고,
+GORI: che entra nel trailer senza salutare e ne esce dopo un'ora.
+> 인사 없이 트레일러에 들어가 한 시간 뒤에 나와요.
+CAMILLA: Una domanda sola, Gori, e se non vuole rispondere facciamo finta di non averla fatta: come lo chiamate, tra voi?
+> 질문은 하나만요, 고리 씨. 대답하기 싫으시면 묻지 않은 걸로 해요. 당신들끼리는 그분을 뭐라고 불러요?
+CAMILLA: Perché in un cantiere un uomo che arriva sempre lo stesso giorno finisce con avere un soprannome, anche senza un nome.
+> 공사 현장에서는 늘 같은 요일에 오는 남자에게 이름이 없어도 별명이 생기니까요.
+GORI: Lo chiamiamo «l'ingegnere che viene da Lugano il giovedì». Non lo dico per cattiveria, lo dico perché lui, una volta,
+> «목요일마다 루가노에서 오는 기술자»라고 불러요. 악의로 하는 말이 아니에요.
+GORI: davanti a un camionista che chiedeva dove scaricare,
+> 한 번은 어디에 짐을 내릴지 묻는 트럭 기사 앞에서
+GORI: ha risposto in italiano con un accento che non è di qui, e ha detto:
+> 이곳 사람이 아닌 억양의 이탈리아어로 이렇게 대답했어요.
+GORI: «Io faccio il giro di Lugano il giovedì, e il resto lo decide chi sta sotto di me».
+> «나는 목요일마다 루가노에서 오는 일을 하고, 나머지는 내 아래 있는 사람이 정한다.» 그 뒤로는
+GORI: Poi non l'ho più sentito parlare.
+> 그가 말하는 걸 못 들었어요.
+LUCA: Grazie, Gori, e questa frase la scrivo nella seconda colonna, con le parole che ha usato lei, e con un unico commento: «da verificare».
+> 고마워요, 고리 씨. 이 말은 둘째 열에 당신이 쓴 말 그대로, 단 하나의 논평 «확인 필요»와 함께 적어요.
+LUCA: Non scrivo «Lugano» in maiuscolo, non scrivo il nome di nessuno studio, non scrivo il nome di nessun ingegnere.
+> «루가노»를 대문자로 쓰지 않고, 어느 사무소 이름도, 어느 기술자 이름도 쓰지 않아요.
+LUCA: Il nome che lei non mi ha dato, io non lo cerco.
+> 당신이 주지 않은 이름을 저는 찾지 않아요.
+NANDO: Un momento, vi chiedo scusa se interrompo, ma c'è una cosa che devo dire subito:
+> 잠깐만요, 끼어들어 죄송하지만 바로 말해야 할 게 있어요.
+NANDO: dall'altra parte del trailer, accanto alla pila di tubi, c'è una macchina scura, ferma,
+> 트레일러 반대편, 파이프 더미 옆에 어두운 차 한 대가 앞을 도로 쪽으로
+NANDO: con il muso verso la strada, e la targa non è italiana.
+> 향한 채 서 있고, 번호판이 이탈리아 것이 아니에요.
+NANDO: È bianca e rossa, con una piccola croce sullo scudo, e la sigla «TI», seguita da sei cifre.
+> 흰색과 붉은색이고 방패에 작은 십자가가 있으며 «TI»라는 약호 뒤에 숫자 여섯 개예요.
+LUCA: Non guardatela tutti insieme, e non fotografatela con il telefono in mano: Nando, tu leggi,
+> 다 같이 보지 말고 전화기를 든 채 찍지도 마요.
+LUCA: Camilla scrive a voce bassa, io tengo gli occhi sul muro.
+> 난도는 읽고, 카밀라는 낮은 목소리로 적고, 저는 돌담에 시선을 둘게요.
+LUCA: La targa svizzera del Ticino è una cosa che si può leggere dalla strada,
+> 티치노의 스위스 번호판은 공공 도로에서
+LUCA: che è un luogo pubblico, ma non è una cosa su cui mi fermo come un curioso. Nando, i numeri.
+> 읽을 수 있지만 호기심 많은 사람처럼 멈춰 서서 볼 건 아니에요. 난도, 숫자요.
+NANDO: Due-zero-sette, sei-uno-quattro, TI, e sotto, un adesivo sul vetro, di un parcheggio, con una data di questa mattina.
+> 2-0-7, 6-1-4, TI. 그리고 아래 유리에 주차장 스티커가 있는데 날짜가 오늘 아침이에요.
+NANDO: Quindi la macchina è qui da stamattina, anche se oggi è martedì e non giovedì.
+> 그러니 오늘이 목요일이 아니라 화요일인데도 차는 오늘 아침부터 여기에 있어요.
+NANDO: Nessuno scende, nessuno si muove: il motore è spento, ma le due porte anteriori sono chiuse con il bloccaggio,
+> 아무도 내리지 않고 움직이지 않아요. 시동은 꺼져 있지만 앞문 두 개는
+NANDO: e questo lo vedo dalla luce rossa del lato.
+> 잠금 상태이고, 옆의 붉은 불빛으로 알아요.
+GORI: Non è giovedì, e questa macchina è qui di martedì: non succede, signori, e a me non piace.
+> 목요일이 아닌데 이 차가 화요일에 여기 있는 건 여러분, 평소에 없는 일이고 저는 마음에 안 들어요.
+GORI: Se l'ingegnere è qui di martedì, vuol dire che c'è una cosa che non possiamo vedere, nel trailer,
+> 기술자가 화요일에 와 있다면 트레일러 안에 우리가 볼 수 없는 무언가가
+GORI: o una cosa che non sappiamo ancora, e che gli ha fatto cambiare giorno.
+> 있거나 우리가 아직 모르는 어떤 일이 그의 요일을 바꾸게 한 거예요.
+GORI: Io vado dentro a prendere il registro delle presenze e faccio finta di niente. Voi andate piano.
+> 저는 출근부를 가지러 들어가서 아무 일 없는 척할게요. 여러분은 천천히 가세요.
+LUCA: Camilla, chiudo il quaderno, saluto Gori e il muro, e riprendiamo la strada come due persone che hanno finito.
+> 카밀라, 수첩을 닫고 고리 씨와 돌담에 인사하고, 일을 마친 두 사람처럼 길로 돌아가요.
+LUCA: Non ci voltiamo, non ci fermiamo, non facciamo la parte di quelli che scappano.
+> 돌아보지 않고 멈추지 않고 도망치는 사람 연기도 하지 않아요.
+LUCA: Nando, tieni a mente il numero, duecentosette, seicentoquattordici, e quando siamo in macchina lo scriviamo, ma lo scriviamo in prima colonna, e con l'ora.
+> 난도, 번호를 기억해요. 207, 614. 차에 타면 적는데, 첫째 열에, 시각과 함께 적어요.
+CAMILLA: E una cosa mi frulla in mente, che dico soltanto a voi due, a voce bassissima:
+> 마음에 걸리는 게 하나 있는데, 두 분에게만 아주 낮은 목소리로 말할게요.
+CAMILLA: da una settimana ripetiamo che dal chilometro trentotto a Lugano c'è una catena, e ora,
+> 한 주 내내 38킬로미터 지점에서 루가노까지 사슬이 있다고
+CAMILLA: nel mezzo di questa valle, a un passo dal muro a secco che amo,
+> 되풀이했는데, 이제 이 골짜기 한가운데, 제가 사랑하는 마른
+CAMILLA: c'è una targa che porta lo stesso nome del cantone dove arrivano le fatture.
+> 돌담 바로 옆에, 송장이 도착하는 주와 같은 이름을 단 번호판이 있어요.
+CAMILLA: Non è una prova, lo so, ma è la prima volta che vedo una catena camminare su quattro ruote.
+> 증거가 아닌 건 알지만 사슬이 네 바퀴로 걸어 다니는 걸 처음 봐요.
+LUCA: Ed è per questo che non dobbiamo correre: una catena si legge un anello alla volta.
+> 그래서 서두르지 말아야 해요. 사슬은 고리 하나씩 읽는 거예요.
+LUCA: Stasera chiamiamo Roma, e domani mattina scriviamo tutto, ma stasera, a tavola,
+> 오늘 저녁 로마에 전화하고 내일 아침 모두 쓰되, 저녁 식탁에서는 우리가
+LUCA: nessuna parola ad alta voce su un ingegnere che ha scelto di cambiare giorno proprio quando noi eravamo qui a guardare.
+> 여기서 보고 있던 바로 그때 요일을 바꾼 기술자에 대해 큰 소리로 한마디도 하지 않아요.
+LUCA: Perché una coincidenza si controlla, e una paura no.
+> 우연은 확인할 수 있지만 두려움은 그럴 수 없으니까요.
+VITTORIA: Vi ho letti tutti nel messaggio di Maria, e rispondo con una frase sola, perché sono in riunione:
+> 마리아의 메시지로 모두 읽었고 회의 중이라 한 문장으로만 답할게요.
+VITTORIA: la vostra osservazione del cantiere è la parte più pulita di questa storia, e tale deve restare.
+> 여러분이 한 현장 관찰은 이 이야기에서 가장 깨끗한 부분이고 그렇게 남아야 해요.
+VITTORIA: Nessun avvicinamento alla vettura, nessuna fotografia del conducente, nessuna domanda a Gori su quel nome.
+> 차에 다가가지 말고 운전자를 촬영하지 말고 고리에게 그 이름에 대해 묻지 말아요. 저녁까지 돌아오세요.
+VITTORIA: Rientrate entro sera, e giovedì, quando l'ingegnere tornerà, il Palazzo saprà che cosa fare.
+> 목요일에 기술자가 다시 오면 팔라초가 무엇을 할지 알 거예요.
 
 # EXPRESSIONS
 dal vivo | 현장에서 직접 | «dal vivo» 관찰 대 서류

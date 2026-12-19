@@ -7,7 +7,7 @@ subtitle: 10월 24일 토요일 토스카나 — 포조도로 꽃집의 아침 �
 level: A2 일상 + B1 서사 + B2 전문(은유적 신호 체계 해독, 토스카나 방언 장면 B2)
 setting: 10월 24일(토) 07:10 포조도로 꽃집 «Bottega Fiorile» 아침 → 09:00 별장 아래 길가 정차 구역 → 10:30 예배당 계단 → 13:15 꽃집 부엌의 점심 → 15:20 아버지와 통화 → 17:30 그라치아니와 통화 → 19:00 «Villa Cipressina» 정원 → 20:40 레몬 온실의 만찬 → 22:40 퇴장 → 23:15 정차 구역의 점검
 technique: 은유적 신호 체계 해독 — ① 보내는 이와 받는 이를 먼저 묻는다(누가 누구에게 보이려고 놓았나), ② 신호의 변수를 나눈다(종류·개수·색·높이·방향·놓인 자리), ③ 평소의 모습, 곧 기준선을 먼저 기록한다, ④ 시간에 따른 변화를 본다(지난주와 이번 주의 차이가 신호다), ⑤ 문화적 일상 의미를 먼저 제외한다(국화는 조문, 보라색은 극장의 금기), ⑥ 회의론자의 대안(우연·공급 사정·취향·계급)으로 가설을 시험하고, 증거 등급을 매겨 «가설»이라고만 적는다. 관찰만 하고 묻지 않으며 유도하지 않는다
-note: 10월 24일 토요일, 둘째 모임을 앞두고 팀은 식탁의 검은 장미와 예배당 계단의 꽃다발이 무언가를 알리는 신호 체계가 아닌지 살핍니다. 은유적 신호 체계 해독은 꽃의 개수·색·높이·자리를 변수로 나누고, 기준선과 변화를 비교하고, 회의론자의 반론으로 가설을 시험하는 기술이며, 과잉 해석을 피하려고 증거 등급을 매깁니다. 모든 인물과 기관은 허구이며 접근은 검사의 서면 승인 아래 관찰만으로 이루어집니다. 표현 초점: 가능성과 추측(potrebbe essere, a prima vista, non è detto), 숫자와 순서 말하기, 꽃·식물 어휘와 토스카나 방언.
+note: 10월 24일 토요일, 둘째 모임을 앞두고 팀은 식탁의 검은 장미와 예배당 계단의 꽃다발이 무언가를 알리는 신호 체계가 아닌지 살핍니다. 은유적 신호 체계 해독은 꽃의 개수·색·높이·자리를 변수로 나누고, 기준선과 변화를 비교하고, 회의론자의 반론으로 가설을 시험하는 기술이며, 과잉 해석을 피하려고 증거 등급을 매깁니다. 모든 인물과 기관은 허구이며 접근은 검사의 서면 승인 아래 관찰만으로 이루어집니다. 표현 초점: 가능성과 추측(potrebbe essere, a prima vista, non è detto), 숫자와 순서 말하기, 꽃·식물 어휘와 토스카나 방언. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 7부 «Il Giardino Nero» 10화 «La notte di San Martino»(성 마르티노의 밤): 10월 31일 밤, 토스카나. 빈 의자 위의 흰 장미가 누구의 손에서 왔는지 아무도 말하지 않는 채 다음 만찬이 열립니다. 그날 밤 별장의 불이 갑자기 꺼진다면, 어둠 속에서 무엇을 보고 무엇을 보지 말아야 할까요.
 
 # CAST
@@ -28,314 +28,950 @@ DON ALFREDO | 돈 알프레도 — 은퇴한 사제, 회원
 ROSANNA | 로산나 — 별장의 살림 담당, 식탁과 온실 서빙
 
 # SCENE 1 — COLAZIONE DALLA FIORAIA [일상]
-BIANCA: Si accomodi, signora Valli, che il cappuccino è pronto e il cornetto è ancora caldo: li faccio io la sera prima e li rinfresco in forno la mattina, e a Poggiodoro, glielo dico subito, nessuno mi ha mai detto che sono meglio quelli del bar. Lei non ha l'aria di una che sa tagliare gambi, ma mi hanno detto che il suo restauratore, per oggi, me la presta volentieri.
-> 편히 앉으세요, 발리 부인. 카푸치노가 준비됐고 크루아상은 아직 따뜻해요. 전날 저녁에 만들어서 아침에 오븐에 데우는데, 포조도로에서 바 것이 더 낫다고 한 사람은 아직 없었답니다. 부인은 줄기를 자를 줄 아는 분 같진 않은데, 복원가 선생님이 오늘은 부인을 기꺼이 빌려주신다고 하더군요.
-TINA: Per i gambi non si preoccupi, Bianca: io, in teatro, taglio da trent'anni stoffe, nastri e qualche pazienza altrui, e una forbice, tra le mie mani, sa dove andare. Il signor Ferrante dice che stamattina il suo lavoro sul soffitto della cappella si ferma per le prove dell'impianto, e così io, invece di stare ferma, vengo a imparare un mestiere nuovo.
-> 줄기는 걱정 마세요, 비안카. 저는 극장에서 삼십 년 동안 천과 리본과 남의 인내심을 잘라 왔고, 가위는 제 손에서 갈 길을 알아요. 페란테 씨 말로는 오늘 아침 예배당 천장 작업이 설비 점검 때문에 멈춘다고 해서, 가만히 있느니 새 직업을 배우러 왔답니다.
-BIANCA: Un mestiere nuovo, e di sabato, con il carico di ottobre: quaranta secchi, i cipressi che pungono e le rose nere che pungono ancora di più, perché quelle le prendo da un coltivatore in fondo alla valle e hanno spine da gatto selvatico. Ma mangi, mangi, che col ventre vuoto le rose non si capiscono.
-> 새 직업, 그것도 토요일에 시월 물량과 함께요. 양동이 마흔 개, 찔러 대는 사이프러스, 더 심하게 찌르는 검은 장미. 장미는 골짜기 끝의 재배업자에게서 받는데 야생 고양이 같은 가시가 있답니다. 그래도 드세요, 드세요, 배가 비면 장미가 이해가 안 가요.
-TINA: Con un cornetto così, Bianca, io le rose le capisco anche a occhi chiusi. Mi dica piuttosto come funziona il sabato della Villa, che io sono qui per essere utile e non per fare domande da signora curiosa: dove metto i mazzi, e quali non devo toccare.
-> 이런 크루아상이면 눈을 감고도 장미를 이해해요, 비안카. 오히려 별장의 토요일이 어떻게 돌아가는지 말해 주세요. 저는 쓸모 있으려고 왔지 호기심 많은 부인처럼 캐물으러 온 게 아니니, 꽃다발을 어디에 놓고 어느 것은 만지지 말아야 하는지만요.
-BIANCA: Brava, questa è la prima domanda giusta che sento da anni. Allora: i centrotavola li faccio io e li porta Cesare con il carretto, i mazzetti per i piatti li lega Rosanna al momento, e quelli della cappella li lascio sempre io, il sabato, sul gradino, perché la chiave la tiene la Contessa e dentro non ci entra nessuno.
-> 브라보, 몇 년 만에 듣는 첫 번째 올바른 질문이에요. 그러니까 센터피스는 제가 만들어 체사레가 손수레로 가져가고, 접시용 작은 다발은 로산나가 그 자리에서 묶고, 예배당 것은 늘 토요일에 제가 계단에 두고 와요. 열쇠는 백작부인이 갖고 있어서 안에는 아무도 못 들어가거든요.
-TINA: Quindi lei lascia i mazzi sul gradino e se ne va, senza vedere chi li prende. Mi sembra una consegna elegante, Bianca: come le cose che si lasciano davanti alle chiese, che sono di tutti e di nessuno, finché qualcuno non allunga la mano.
-> 그러니까 계단에 다발을 두고 가고 누가 가져가는지는 보지 않는군요. 우아한 배달 같아요, 비안카. 교회 앞에 두는 물건들처럼, 누군가 손을 뻗기 전에는 모두의 것이면서 아무의 것도 아닌.
-BIANCA: Esatto, e io non voglio saperlo, che a sapere troppo ci si perde il sonno e il cliente. Mi hanno insegnato una cosa, quando ho aperto: il fioraio vende il fiore e non il perché, e chi lo compra non deve mai sentire che lo guardo. Se la Contessa mi chiede tre mazzi e due cipressi, io le do tre mazzi e due cipressi e mi taccio, anche se poi una mi guarda male, quando non mi vede.
-> 맞아요, 그리고 저는 알고 싶지 않아요. 너무 많이 알면 잠도 손님도 잃으니까요. 가게를 열 때 배운 게 있어요. 꽃집은 꽃을 팔지 이유를 팔지 않고, 사는 사람이 내가 자기를 본다고 느끼면 안 된다는 것. 백작부인이 세 다발과 사이프러스 두 가지를 달라시면 그대로 드리고 입을 다물어요, 나중에 누가 안 보는 줄 알고 저를 흘겨봐도요.
-TINA: Chi la guarda male, scusi, se posso chiederlo senza che sembri un interrogatorio? Io faccio la sarta, e le sarte vogliono sapere chi non si veste bene prima di sapere chi è.
-> 누가 흘겨보나요, 실례지만 심문처럼 들리지 않게 여쭤도 될까요? 저는 재단사라서, 누가 옷을 제대로 못 입는지부터 알고 싶어 하지 누가 누구인지는 나중에 알거든요.
-BIANCA: Ah, nessuno in particolare, e lo dico come uno scherzo: è la signora della cappella, la voce, voglio dire, quella che a volte mi telefona per cambiare un numero all'ultimo minuto, e poi non vuole che io ripeta il numero ad alta voce. Io le dico sempre «signora, io i numeri li scrivo sul bancone con il gesso, e li cancello con il grembiule», e lei ride.
-> 아, 특별히 누구는 아니고 농담이에요. 예배당 쪽 부인, 그러니까 목소리요. 가끔 마지막 순간에 개수를 바꾸려고 전화하면서 제가 그 숫자를 소리 내어 반복하는 걸 싫어하죠. 저는 늘 «부인, 저는 숫자를 카운터에 분필로 쓰고 앞치마로 지웁니다»라고 하고, 그러면 웃으세요.
-TINA: Il gesso e il grembiule: una contabilità perfetta per chi non vuole lasciare traccia. Io, per carità, non ho sentito niente, perché una brava sarta non ha né orecchie né memoria, e sta attenta soltanto agli spilli. Ora mi dia un grembiule anch'io, e mi dica da quale secchio si comincia.
-> 분필과 앞치마, 흔적을 남기기 싫은 사람에게 완벽한 회계네요. 저는 맹세코 아무것도 못 들었어요. 좋은 재단사에게는 귀도 기억도 없고 핀에만 신경을 쓰는 법이니까요. 이제 저에게도 앞치마를 주시고 어느 양동이부터 시작하는지 알려 주세요.
-BIANCA: Si comincia dai cipressi, che sono i più scortesi, e si finisce con le rose, che sono le più vanitose. E si ricordi, signora Valli: guanti spessi, gambo in diagonale, e una rosa nera non la si prende mai per la corolla, perché si offende e sfiorisce prima di sera.
-> 사이프러스부터 시작합니다. 제일 무례하거든요. 그리고 장미로 끝내요, 제일 허영이 많으니까요. 기억하세요, 발리 부인. 두꺼운 장갑, 줄기는 사선으로, 검은 장미는 절대 꽃송이를 잡지 않는다는 것. 기분이 상해서 저녁 전에 시들어 버려요.
+BIANCA: Si accomodi, signora Valli, che il cappuccino è pronto e il cornetto è ancora caldo:
+> 편히 앉으세요, 발리 부인. 카푸치노가 준비됐고 크루아상은 아직 따뜻해요.
+BIANCA: li faccio io la sera prima e li rinfresco in forno la mattina, e a Poggiodoro,
+> 전날 저녁에 만들어서 아침에 오븐에 데우는데,
+BIANCA: glielo dico subito, nessuno mi ha mai detto che sono meglio quelli del bar.
+> 포조도로에서 바 것이 더 낫다고 한 사람은 아직 없었답니다.
+BIANCA: Lei non ha l'aria di una che sa tagliare gambi, ma mi hanno detto che il suo restauratore, per oggi, me la presta volentieri.
+> 부인은 줄기를 자를 줄 아는 분 같진 않은데, 복원가 선생님이 오늘은 부인을 기꺼이 빌려주신다고 하더군요.
+TINA: Per i gambi non si preoccupi, Bianca: io, in teatro, taglio da trent'anni stoffe,
+> 줄기는 걱정 마세요, 비안카. 저는 극장에서 삼십 년 동안
+TINA: nastri e qualche pazienza altrui, e una forbice, tra le mie mani, sa dove andare.
+> 천과 리본과 남의 인내심을 잘라 왔고, 가위는 제 손에서 갈 길을 알아요.
+TINA: Il signor Ferrante dice che stamattina il suo lavoro sul soffitto della cappella si ferma per le prove dell'impianto,
+> 페란테 씨 말로는 오늘 아침 예배당 천장 작업이 설비 점검 때문에 멈춘다고 해서,
+TINA: e così io, invece di stare ferma, vengo a imparare un mestiere nuovo.
+> 가만히 있느니 새 직업을 배우러 왔답니다.
+BIANCA: Un mestiere nuovo, e di sabato, con il carico di ottobre: quaranta secchi,
+> 새 직업, 그것도 토요일에 시월 물량과 함께요.
+BIANCA: i cipressi che pungono e le rose nere che pungono ancora di più,
+> 양동이 마흔 개, 찔러 대는 사이프러스, 더 심하게 찌르는 검은 장미.
+BIANCA: perché quelle le prendo da un coltivatore in fondo alla valle e hanno spine da gatto selvatico.
+> 장미는 골짜기 끝의 재배업자에게서 받는데 야생 고양이 같은 가시가 있답니다.
+BIANCA: Ma mangi, mangi, che col ventre vuoto le rose non si capiscono.
+> 그래도 드세요, 드세요, 배가 비면 장미가 이해가 안 가요.
+TINA: Con un cornetto così, Bianca, io le rose le capisco anche a occhi chiusi.
+> 이런 크루아상이면 눈을 감고도 장미를 이해해요, 비안카.
+TINA: Mi dica piuttosto come funziona il sabato della Villa,
+> 오히려 별장의 토요일이 어떻게 돌아가는지 말해 주세요.
+TINA: che io sono qui per essere utile e non per fare domande da signora curiosa:
+> 저는 쓸모 있으려고 왔지 호기심 많은 부인처럼 캐물으러 온 게 아니니,
+TINA: dove metto i mazzi, e quali non devo toccare.
+> 꽃다발을 어디에 놓고 어느 것은 만지지 말아야 하는지만요.
+BIANCA: Brava, questa è la prima domanda giusta che sento da anni.
+> 브라보, 몇 년 만에 듣는 첫 번째 올바른 질문이에요.
+BIANCA: Allora: i centrotavola li faccio io e li porta Cesare con il carretto,
+> 그러니까 센터피스는 제가 만들어 체사레가 손수레로 가져가고,
+BIANCA: i mazzetti per i piatti li lega Rosanna al momento, e quelli della cappella li lascio sempre io,
+> 접시용 작은 다발은 로산나가 그 자리에서 묶고, 예배당 것은 늘 토요일에 제가 계단에 두고 와요.
+BIANCA: il sabato, sul gradino, perché la chiave la tiene la Contessa e dentro non ci entra nessuno.
+> 열쇠는 백작부인이 갖고 있어서 안에는 아무도 못 들어가거든요.
+TINA: Quindi lei lascia i mazzi sul gradino e se ne va, senza vedere chi li prende.
+> 그러니까 계단에 다발을 두고 가고 누가 가져가는지는 보지 않는군요.
+TINA: Mi sembra una consegna elegante, Bianca: come le cose che si lasciano davanti alle chiese,
+> 우아한 배달 같아요, 비안카. 교회 앞에 두는 물건들처럼,
+TINA: che sono di tutti e di nessuno, finché qualcuno non allunga la mano.
+> 누군가 손을 뻗기 전에는 모두의 것이면서 아무의 것도 아닌.
+BIANCA: Esatto, e io non voglio saperlo, che a sapere troppo ci si perde il sonno e il cliente.
+> 맞아요, 그리고 저는 알고 싶지 않아요. 너무 많이 알면 잠도 손님도 잃으니까요.
+BIANCA: Mi hanno insegnato una cosa, quando ho aperto: il fioraio vende il fiore e non il perché,
+> 가게를 열 때 배운 게 있어요. 꽃집은 꽃을 팔지 이유를 팔지 않고,
+BIANCA: e chi lo compra non deve mai sentire che lo guardo.
+> 사는 사람이 내가 자기를 본다고 느끼면 안 된다는 것.
+BIANCA: Se la Contessa mi chiede tre mazzi e due cipressi,
+> 백작부인이 세 다발과 사이프러스
+BIANCA: io le do tre mazzi e due cipressi e mi taccio, anche se poi una mi guarda male, quando non mi vede.
+> 두 가지를 달라시면 그대로 드리고 입을 다물어요, 나중에 누가 안 보는 줄 알고 저를 흘겨봐도요.
+TINA: Chi la guarda male, scusi, se posso chiederlo senza che sembri un interrogatorio?
+> 누가 흘겨보나요, 실례지만 심문처럼 들리지 않게 여쭤도 될까요?
+TINA: Io faccio la sarta, e le sarte vogliono sapere chi non si veste bene prima di sapere chi è.
+> 저는 재단사라서, 누가 옷을 제대로 못 입는지부터 알고 싶어 하지 누가 누구인지는 나중에 알거든요.
+BIANCA: Ah, nessuno in particolare, e lo dico come uno scherzo: è la signora della cappella, la voce,
+> 아, 특별히 누구는 아니고 농담이에요. 예배당 쪽 부인, 그러니까 목소리요.
+BIANCA: voglio dire, quella che a volte mi telefona per cambiare un numero all'ultimo minuto,
+> 가끔 마지막 순간에 개수를 바꾸려고 전화하면서
+BIANCA: e poi non vuole che io ripeta il numero ad alta voce.
+> 제가 그 숫자를 소리 내어 반복하는 걸 싫어하죠.
+BIANCA: Io le dico sempre «signora, io i numeri li scrivo sul bancone con il gesso, e li cancello con il grembiule», e lei ride.
+> 저는 늘 «부인, 저는 숫자를 카운터에 분필로 쓰고 앞치마로 지웁니다»라고 하고, 그러면 웃으세요.
+TINA: Il gesso e il grembiule: una contabilità perfetta per chi non vuole lasciare traccia.
+> 분필과 앞치마, 흔적을 남기기 싫은 사람에게 완벽한 회계네요.
+TINA: Io, per carità, non ho sentito niente, perché una brava sarta non ha né orecchie né memoria, e sta attenta soltanto agli spilli.
+> 저는 맹세코 아무것도 못 들었어요. 좋은 재단사에게는 귀도 기억도 없고 핀에만 신경을 쓰는 법이니까요.
+TINA: Ora mi dia un grembiule anch'io, e mi dica da quale secchio si comincia.
+> 이제 저에게도 앞치마를 주시고 어느 양동이부터 시작하는지 알려 주세요.
+BIANCA: Si comincia dai cipressi, che sono i più scortesi, e si finisce con le rose, che sono le più vanitose.
+> 사이프러스부터 시작합니다. 제일 무례하거든요. 그리고 장미로 끝내요, 제일 허영이 많으니까요.
+BIANCA: E si ricordi, signora Valli: guanti spessi, gambo in diagonale,
+> 기억하세요, 발리 부인. 두꺼운 장갑,
+BIANCA: e una rosa nera non la si prende mai per la corolla, perché si offende e sfiorisce prima di sera.
+> 줄기는 사선으로, 검은 장미는 절대 꽃송이를 잡지 않는다는 것. 기분이 상해서 저녁 전에 시들어 버려요.
 
-LUCA: Buongiorno, Bianca, e scusate se interrompo la colazione: passavo davanti alla bottega e ho sentito l'odore dei cornetti dalla strada. Signora Valli, mi dica solo se ha bisogno delle mie mani per i secchi più pesanti, perché a mezzogiorno devo tornare in cappella a controllare l'impianto.
-> 안녕하세요, 비안카, 아침 식사를 방해해서 죄송합니다. 가게 앞을 지나다 길까지 퍼진 크루아상 냄새를 맡았어요. 발리 부인, 무거운 양동이에 제 손이 필요한지만 말해 주세요. 정오에 예배당으로 돌아가 설비를 확인해야 하거든요.
-BIANCA: Per i secchi ci penso io, che sono una montanara di fiori, e lei, signor Ferrante, si prenda un cappuccino in piedi come fanno gli uomini seri. Un caffè al banco costa poco e vale tutta la mattina.
-> 양동이는 제가 맡을게요, 저는 꽃의 산사람이거든요. 페란테 씨는 진지한 남자들처럼 서서 카푸치노나 한 잔 하세요. 바에서 마시는 커피는 값은 싸도 아침 내내 값어치를 해요.
+LUCA: Buongiorno, Bianca, e scusate se interrompo la colazione: passavo davanti alla bottega e ho sentito l'odore dei cornetti dalla strada.
+> 안녕하세요, 비안카, 아침 식사를 방해해서 죄송합니다. 가게 앞을 지나다 길까지 퍼진 크루아상 냄새를 맡았어요.
+LUCA: Signora Valli, mi dica solo se ha bisogno delle mie mani per i secchi più pesanti,
+> 발리 부인, 무거운 양동이에 제 손이 필요한지만 말해 주세요.
+LUCA: perché a mezzogiorno devo tornare in cappella a controllare l'impianto.
+> 정오에 예배당으로 돌아가 설비를 확인해야 하거든요.
+BIANCA: Per i secchi ci penso io, che sono una montanara di fiori, e lei, signor Ferrante,
+> 양동이는 제가 맡을게요, 저는 꽃의 산사람이거든요.
+BIANCA: si prenda un cappuccino in piedi come fanno gli uomini seri.
+> 페란테 씨는 진지한 남자들처럼 서서 카푸치노나 한 잔 하세요.
+BIANCA: Un caffè al banco costa poco e vale tutta la mattina.
+> 바에서 마시는 커피는 값은 싸도 아침 내내 값어치를 해요.
 
 # SCENE 2 — LA GRAMMATICA DEI SEGNI
-CAMILLA: Luca, siamo nella piazzola sotto la Villa, il termos è caldo e Nando ha già mangiato il primo panino: ti propongo di non guardare i fiori finché non abbiamo deciso come guardarli. Un sistema di segni si legge come una lingua, e prima di tradurre una parola bisogna sapere chi parla e a chi.
-> 루카, 우리는 별장 아래 정차 구역에 있고 보온병은 따뜻하고 난도는 벌써 첫 샌드위치를 먹었어. 꽃을 어떻게 볼지 정하기 전에는 보지 않기로 하자. 신호 체계는 언어처럼 읽는 거고, 단어를 번역하기 전에 누가 누구에게 말하는지부터 알아야 해.
-NANDO: Io, per la cronaca, ho mangiato mezzo panino, e l'altra metà l'ho guardata con rispetto. Camilla ha ragione: da noi a Napoli, un fiore sul balcone dice cose diversissime, dipende se è un garofano rosso o un crisantemo, e se lo mette la suocera, che poi è la parte più pericolosa del codice.
-> 참고로 저는 반 개만 먹었고 나머지 반은 존경심을 갖고 쳐다봤어요. 카밀라 말이 맞아요. 나폴리에서는 발코니의 꽃이 아주 다른 말을 해요. 붉은 카네이션이냐 국화냐, 그리고 시어머니가 놓았느냐에 따라서요. 그게 암호에서 제일 위험한 부분이죠.
-CAMILLA: Hai appena dato la prima regola, Nando, senza accorgertene: il significato quotidiano va escluso per primo. Il crisantemo bianco, in Italia, parla di lutto e di cimitero, e il viola, per Aldo e per tutto il teatro, porta sfortuna: quello che vediamo non è un codice nascosto soltanto perché è lugubre, o perché è bello.
-> 난도, 너도 모르게 첫 번째 규칙을 말했어. 일상의 의미를 먼저 제외한다는 것. 이탈리아에서 흰 국화는 조문과 묘지를 말하고, 보라색은 알도와 극장 전체에 불운을 가져와. 우리가 보는 것은 음산하거나 아름답다는 이유만으로 숨은 암호가 되지 않아.
-LUCA: Segno la regola: prima il significato di tutti i giorni, poi quello privato. Aggiungo una domanda che per me viene all'inizio di tutto: chi ha interesse a farsi capire? Se un fiore è lì perché la Contessa ama le rose, non c'è un messaggio, c'è un gusto, e un gusto non va decifrato, va rispettato.
-> 규칙을 적을게. 먼저 일상의 의미, 그다음에 사적인 의미. 나에게는 모든 것의 첫머리인 질문을 하나 더 얹을게. 누가 이해받으려는 이익이 있나? 백작부인이 장미를 좋아해서 놓인 꽃이면 메시지가 아니라 취향이고, 취향은 해독할 게 아니라 존중할 대상이야.
-CAMILLA: Bene: mittente e destinatario, quindi, e poi le variabili. Un fiore ha almeno sei modi di cambiare: la specie, il numero, il colore, l'altezza, la direzione verso cui è girato e il posto dove sta. Se due variabili cambiano insieme, non so dire quale parli, perciò ne tocchiamo una alla volta, con la mente e mai con le mani.
-> 좋아, 그러니까 보내는 이와 받는 이, 그다음이 변수. 꽃이 달라질 수 있는 방식은 적어도 여섯 가지야. 종류, 개수, 색, 높이, 향한 방향, 놓인 자리. 두 변수가 동시에 바뀌면 어느 쪽이 말하는지 알 수 없으니까 한 번에 하나씩, 머리로만 만지고 손으로는 절대 만지지 않아.
-LUCA: Allora comincio dalla linea di base, che è la cosa più noiosa e la più preziosa. Sabato scorso, nel mio corridoio della memoria, alla limonaia: ventiquattro piatti e uno vuoto, e su ciascun piatto una sola rosa nera con un rametto di cipresso, tutte alla stessa altezza e girate verso il centro. Il centrotavola era un cipresso basso con rose nere dentro, e la lanterna in mezzo.
-> 그럼 가장 지루하고 가장 귀한 것, 기준선부터 말할게. 지난 토요일 내 기억의 복도, 온실에서는 접시 스물네 개와 빈 접시 하나, 각 접시에 검은 장미 한 송이와 사이프러스 잔가지 하나, 모두 같은 높이에 중심을 향해 놓여 있었어. 센터피스는 검은 장미를 꽂은 낮은 사이프러스, 한가운데에 등불이었고.
-CAMILLA: Una rosa per piatto: quella è la nostra baseline, e nota quanto è bella, perché una baseline perfetta è la prova che il cambiamento, se arriva, vuole dire qualcosa. Ma ti avverto contro la tentazione più comune: quando uno cerca un codice, lo trova anche nelle macchie del caffè, e allora ogni differenza diventa un messaggio.
-> 접시당 장미 한 송이, 그게 우리 기준선이야. 얼마나 아름다운지 주목해. 완벽한 기준선은 변화가 올 때 그것이 뭔가를 뜻한다는 증거니까. 하지만 가장 흔한 유혹을 경고할게. 암호를 찾는 사람은 커피 얼룩에서도 그걸 찾고, 그러면 모든 차이가 메시지가 돼 버려.
-LUCA: Per questo mi serve un avvocato del diavolo, e immagino che stasera sarà Dario al telefono, con le sue metafore di cucina. Io segno tre colonne: ciò che ho visto, ciò che immagino, e ciò che potrebbe essere un'altra spiegazione, e metto accanto a ogni cosa un voto, da A a C, perché «mi sembra» non è un voto.
-> 그래서 악마의 변호인이 필요해. 오늘 밤은 다리오가 전화로 주방 비유를 섞어서 맡겠지. 나는 세 칸을 적어. 본 것, 상상한 것, 다른 설명일 수 있는 것. 그리고 각각 A부터 C까지 등급을 붙여. «그런 것 같다»는 등급이 아니니까.
-NANDO: Io dal mio sedile propongo il voto «D, come disastro», che è quello che metto di solito alle mie previsioni. Però una cosa la dico: se stasera i fiori sono sbagliati, state attenti a non rovinarvi la serata guardandoli troppo, perché una cosa che si guarda troppo, a un certo punto, ti guarda lei.
-> 제 자리에서 «D, 재앙의 D» 등급을 제안해요. 보통 제 예측에 매기는 점수예요. 하지만 한마디 해요. 오늘 밤 꽃이 이상하더라도 너무 쳐다봐서 저녁을 망치지 마세요. 너무 오래 보는 것은 어느 순간 그쪽이 당신을 보거든요.
-CAMILLA: Nando ha ragione in modo fastidioso, e lo dico a mezza voce. Allora il metodo è questo: prima i significati ordinari, poi mittente e destinatario, poi le variabili, poi la baseline, poi il cambiamento nel tempo, e alla fine le alternative dello scettico. Stamattina Tina lavora con la fioraia, e io ti chiedo di non farle domande sul sistema.
-> 난도가 불쾌할 정도로 옳아, 작은 소리로 말하는 거야. 그러니 방법은 이거야. 일상의 의미, 보내는 이와 받는 이, 변수, 기준선, 시간에 따른 변화, 마지막에 회의론자의 대안. 오늘 아침 티나는 꽃집 주인과 일하고, 나는 네가 그 체계에 대해 질문하지 않기를 부탁해.
-LUCA: Non gliene faremo, e lo dico con cognizione di causa: la fioraia vende fiori, non risposte, e chiederle il perché sarebbe indurla a dirci qualcosa che forse non vuole dire. Il mio compito è osservare ciò che è già esposto, come un bouquet in una vetrina, e basta.
-> 묻지 않을 거야. 알고 하는 말이야. 꽃집 주인은 꽃을 팔지 답을 팔지 않고, 이유를 묻는 건 그분이 말하고 싶지 않은 걸 말하게 만드는 일일 테니까. 내 임무는 진열창 속 꽃다발처럼 이미 드러나 있는 것만 관찰하는 거야.
-CAMILLA: Ecco la frase che volevo sentire. Un'ultima cosa sul procedimento: dopo la serata scrivi i numeri entro un'ora, ma scrivi anche ciò che non sei sicuro di aver visto, e lo scrivi con un punto interrogativo. Un buon registro ha sempre una colonna per i dubbi, e quella colonna, alla fine, è la più onesta.
-> 내가 듣고 싶던 문장이야. 절차의 마지막 하나. 저녁 후 한 시간 안에 숫자를 적고, 본 게 확실하지 않은 것도 물음표를 달아 적어. 좋은 기록에는 늘 의심을 위한 칸이 있고 그 칸이 결국 가장 정직해.
+CAMILLA: Luca, siamo nella piazzola sotto la Villa, il termos è caldo e Nando ha già mangiato il primo panino:
+> 루카, 우리는 별장 아래 정차 구역에 있고 보온병은 따뜻하고 난도는 벌써 첫 샌드위치를 먹었어.
+CAMILLA: ti propongo di non guardare i fiori finché non abbiamo deciso come guardarli.
+> 꽃을 어떻게 볼지 정하기 전에는 보지 않기로 하자.
+CAMILLA: Un sistema di segni si legge come una lingua, e prima di tradurre una parola bisogna sapere chi parla e a chi.
+> 신호 체계는 언어처럼 읽는 거고, 단어를 번역하기 전에 누가 누구에게 말하는지부터 알아야 해.
+NANDO: Io, per la cronaca, ho mangiato mezzo panino, e l'altra metà l'ho guardata con rispetto.
+> 참고로 저는 반 개만 먹었고 나머지 반은 존경심을 갖고 쳐다봤어요.
+NANDO: Camilla ha ragione: da noi a Napoli, un fiore sul balcone dice cose diversissime,
+> 카밀라 말이 맞아요. 나폴리에서는 발코니의 꽃이 아주 다른 말을 해요.
+NANDO: dipende se è un garofano rosso o un crisantemo, e se lo mette la suocera,
+> 붉은 카네이션이냐 국화냐, 그리고 시어머니가 놓았느냐에 따라서요.
+NANDO: che poi è la parte più pericolosa del codice.
+> 그게 암호에서 제일 위험한 부분이죠.
+CAMILLA: Hai appena dato la prima regola, Nando, senza accorgertene: il significato quotidiano va escluso per primo.
+> 난도, 너도 모르게 첫 번째 규칙을 말했어. 일상의 의미를 먼저 제외한다는 것.
+CAMILLA: Il crisantemo bianco, in Italia, parla di lutto e di cimitero, e il viola,
+> 이탈리아에서 흰 국화는 조문과 묘지를 말하고,
+CAMILLA: per Aldo e per tutto il teatro, porta sfortuna:
+> 보라색은 알도와 극장 전체에 불운을 가져와.
+CAMILLA: quello che vediamo non è un codice nascosto soltanto perché è lugubre, o perché è bello.
+> 우리가 보는 것은 음산하거나 아름답다는 이유만으로 숨은 암호가 되지 않아.
+LUCA: Segno la regola: prima il significato di tutti i giorni, poi quello privato.
+> 규칙을 적을게. 먼저 일상의 의미, 그다음에 사적인 의미.
+LUCA: Aggiungo una domanda che per me viene all'inizio di tutto: chi ha interesse a farsi capire?
+> 나에게는 모든 것의 첫머리인 질문을 하나 더 얹을게. 누가 이해받으려는 이익이 있나?
+LUCA: Se un fiore è lì perché la Contessa ama le rose, non c'è un messaggio, c'è un gusto,
+> 백작부인이 장미를 좋아해서 놓인 꽃이면 메시지가 아니라 취향이고,
+LUCA: e un gusto non va decifrato, va rispettato.
+> 취향은 해독할 게 아니라 존중할 대상이야.
+CAMILLA: Bene: mittente e destinatario, quindi, e poi le variabili.
+> 좋아, 그러니까 보내는 이와 받는 이, 그다음이 변수.
+CAMILLA: Un fiore ha almeno sei modi di cambiare: la specie, il numero, il colore, l'altezza,
+> 꽃이 달라질 수 있는 방식은 적어도 여섯 가지야.
+CAMILLA: la direzione verso cui è girato e il posto dove sta.
+> 종류, 개수, 색, 높이, 향한 방향, 놓인 자리.
+CAMILLA: Se due variabili cambiano insieme, non so dire quale parli, perciò ne tocchiamo una alla volta, con la mente e mai con le mani.
+> 두 변수가 동시에 바뀌면 어느 쪽이 말하는지 알 수 없으니까 한 번에 하나씩, 머리로만 만지고 손으로는 절대 만지지 않아.
+LUCA: Allora comincio dalla linea di base, che è la cosa più noiosa e la più preziosa.
+> 그럼 가장 지루하고 가장 귀한 것, 기준선부터 말할게.
+LUCA: Sabato scorso, nel mio corridoio della memoria, alla limonaia: ventiquattro piatti e uno vuoto,
+> 지난 토요일 내 기억의 복도, 온실에서는 접시 스물네 개와 빈 접시 하나,
+LUCA: e su ciascun piatto una sola rosa nera con un rametto di cipresso,
+> 각 접시에 검은 장미 한 송이와 사이프러스 잔가지 하나,
+LUCA: tutte alla stessa altezza e girate verso il centro.
+> 모두 같은 높이에 중심을 향해 놓여 있었어.
+LUCA: Il centrotavola era un cipresso basso con rose nere dentro, e la lanterna in mezzo.
+> 센터피스는 검은 장미를 꽂은 낮은 사이프러스, 한가운데에 등불이었고.
+CAMILLA: Una rosa per piatto: quella è la nostra baseline, e nota quanto è bella,
+> 접시당 장미 한 송이, 그게 우리 기준선이야. 얼마나 아름다운지 주목해.
+CAMILLA: perché una baseline perfetta è la prova che il cambiamento, se arriva, vuole dire qualcosa.
+> 완벽한 기준선은 변화가 올 때 그것이 뭔가를 뜻한다는 증거니까.
+CAMILLA: Ma ti avverto contro la tentazione più comune: quando uno cerca un codice,
+> 하지만 가장 흔한 유혹을 경고할게.
+CAMILLA: lo trova anche nelle macchie del caffè, e allora ogni differenza diventa un messaggio.
+> 암호를 찾는 사람은 커피 얼룩에서도 그걸 찾고, 그러면 모든 차이가 메시지가 돼 버려.
+LUCA: Per questo mi serve un avvocato del diavolo, e immagino che stasera sarà Dario al telefono, con le sue metafore di cucina.
+> 그래서 악마의 변호인이 필요해. 오늘 밤은 다리오가 전화로 주방 비유를 섞어서 맡겠지.
+LUCA: Io segno tre colonne: ciò che ho visto, ciò che immagino, e ciò che potrebbe essere un'altra spiegazione,
+> 나는 세 칸을 적어. 본 것, 상상한 것, 다른 설명일 수 있는 것.
+LUCA: e metto accanto a ogni cosa un voto, da A a C, perché «mi sembra» non è un voto.
+> 그리고 각각 A부터 C까지 등급을 붙여. «그런 것 같다»는 등급이 아니니까.
+NANDO: Io dal mio sedile propongo il voto «D, come disastro», che è quello che metto di solito alle mie previsioni.
+> 제 자리에서 «D, 재앙의 D» 등급을 제안해요. 보통 제 예측에 매기는 점수예요.
+NANDO: Però una cosa la dico: se stasera i fiori sono sbagliati,
+> 하지만 한마디 해요.
+NANDO: state attenti a non rovinarvi la serata guardandoli troppo, perché una cosa che si guarda troppo,
+> 오늘 밤 꽃이 이상하더라도 너무 쳐다봐서 저녁을 망치지 마세요. 너무 오래 보는 것은 어느
+NANDO: a un certo punto, ti guarda lei.
+> 순간 그쪽이 당신을 보거든요.
+CAMILLA: Nando ha ragione in modo fastidioso, e lo dico a mezza voce.
+> 난도가 불쾌할 정도로 옳아, 작은 소리로 말하는 거야.
+CAMILLA: Allora il metodo è questo: prima i significati ordinari, poi mittente e destinatario, poi le variabili,
+> 그러니 방법은 이거야. 일상의 의미, 보내는 이와 받는 이, 변수,
+CAMILLA: poi la baseline, poi il cambiamento nel tempo, e alla fine le alternative dello scettico.
+> 기준선, 시간에 따른 변화, 마지막에 회의론자의 대안.
+CAMILLA: Stamattina Tina lavora con la fioraia, e io ti chiedo di non farle domande sul sistema.
+> 오늘 아침 티나는 꽃집 주인과 일하고, 나는 네가 그 체계에 대해 질문하지 않기를 부탁해.
+LUCA: Non gliene faremo, e lo dico con cognizione di causa: la fioraia vende fiori, non risposte,
+> 묻지 않을 거야. 알고 하는 말이야. 꽃집 주인은 꽃을 팔지 답을 팔지 않고,
+LUCA: e chiederle il perché sarebbe indurla a dirci qualcosa che forse non vuole dire.
+> 이유를 묻는 건 그분이 말하고 싶지 않은 걸 말하게 만드는 일일 테니까.
+LUCA: Il mio compito è osservare ciò che è già esposto, come un bouquet in una vetrina, e basta.
+> 내 임무는 진열창 속 꽃다발처럼 이미 드러나 있는 것만 관찰하는 거야.
+CAMILLA: Ecco la frase che volevo sentire. Un'ultima cosa sul procedimento: dopo la serata scrivi i numeri entro un'ora,
+> 내가 듣고 싶던 문장이야. 절차의 마지막 하나.
+CAMILLA: ma scrivi anche ciò che non sei sicuro di aver visto, e lo scrivi con un punto interrogativo.
+> 저녁 후 한 시간 안에 숫자를 적고, 본 게 확실하지 않은 것도 물음표를 달아 적어.
+CAMILLA: Un buon registro ha sempre una colonna per i dubbi, e quella colonna, alla fine, è la più onesta.
+> 좋은 기록에는 늘 의심을 위한 칸이 있고 그 칸이 결국 가장 정직해.
 
-CAMILLA: Luca, la cosa che mi preoccupa non è quello che vediamo ma quello che desideriamo vedere: stamattina ho avuto l'impressione, a prima vista, che ogni fiore volesse dire qualcosa, e ho dovuto ripetermi che a prima vista ci si sbaglia spesso. Un restauratore lo sa meglio di me: il primo giudizio su una tela si cambia sempre dopo la luce del pomeriggio.
-> 루카, 내가 걱정하는 건 보이는 것이 아니라 보고 싶은 것이야. 오늘 아침 첫눈에 모든 꽃이 무슨 말을 하려는 것 같았고, 첫눈에는 자주 틀린다고 스스로 되뇌어야 했어. 복원가는 나보다 잘 알겠지. 그림에 대한 첫 판단은 늘 오후의 빛을 본 뒤 바뀌니까.
-LUCA: È vero, e infatti non ho ancora nessun giudizio: ho tre bouquet con nastri rossi e grigi, un nastro di cipresso da stasera, e un vecchio che mi ha detto di non contare. Tra tutti i consigli di oggi, quello di Cesare è il più pericoloso, perché il suo buon senso potrebbe nascondere proprio ciò che dovrei contare.
-> 맞아, 그래서 아직 판단이 없어. 빨강과 회색 리본의 다발 세 개, 오늘 밤부터의 사이프러스 리본, 세지 말라고 한 노인이 있을 뿐이야. 오늘의 모든 충고 중 체사레의 것이 가장 위험해. 그의 상식이 내가 세어야 할 바로 그것을 감출 수도 있으니까.
+CAMILLA: Luca, la cosa che mi preoccupa non è quello che vediamo ma quello che desideriamo vedere:
+> 루카, 내가 걱정하는 건 보이는 것이 아니라 보고 싶은 것이야.
+CAMILLA: stamattina ho avuto l'impressione, a prima vista, che ogni fiore volesse dire qualcosa,
+> 오늘 아침 첫눈에 모든 꽃이 무슨 말을 하려는 것 같았고,
+CAMILLA: e ho dovuto ripetermi che a prima vista ci si sbaglia spesso.
+> 첫눈에는 자주 틀린다고 스스로 되뇌어야 했어.
+CAMILLA: Un restauratore lo sa meglio di me: il primo giudizio su una tela si cambia sempre dopo la luce del pomeriggio.
+> 복원가는 나보다 잘 알겠지. 그림에 대한 첫 판단은 늘 오후의 빛을 본 뒤 바뀌니까.
+LUCA: È vero, e infatti non ho ancora nessun giudizio: ho tre bouquet con nastri rossi e grigi,
+> 맞아, 그래서 아직 판단이 없어. 빨강과 회색 리본의 다발 세 개,
+LUCA: un nastro di cipresso da stasera, e un vecchio che mi ha detto di non contare.
+> 오늘 밤부터의 사이프러스 리본, 세지 말라고 한 노인이 있을 뿐이야.
+LUCA: Tra tutti i consigli di oggi, quello di Cesare è il più pericoloso,
+> 오늘의 모든 충고 중 체사레의 것이 가장 위험해.
+LUCA: perché il suo buon senso potrebbe nascondere proprio ciò che dovrei contare.
+> 그의 상식이 내가 세어야 할 바로 그것을 감출 수도 있으니까.
 
 # SCENE 3 — I MAZZI SUL GRADINO
-TINA: Cesare, buongiorno: sono la signora Valli, assistente del restauratore, e questa signora con i guanti da muratore è Bianca. Siamo venute a posare i mazzi della cappella, se per Lei va bene che due persone sconosciute passino dal Suo sentiero prima del tè.
-> 체사레 씨, 안녕하세요. 복원가의 조수 발리 부인이고, 이 석공 장갑을 낀 분이 비안카예요. 예배당 다발을 놓으러 왔는데, 차 시간 전에 모르는 두 사람이 선생님의 오솔길로 지나가도 괜찮을까요.
-CESARE: Icché vu' dite, signora? Qui 'un c'è nulla da chiedere: la Bianca la conosco da quand'era 'sta cosina, e le su' rose le portava dietro al babbo con la bicicletta. Mi sa che 'un siete 'n ritardo, ma ho già spazzato i gradini perché 'un voglio foglie sul passaggio.
-> (표준어: Che cosa dite, signora? Qui non c'è niente da chiedere: Bianca la conosco da quando era una bambina così piccola, e le sue rose le portava dietro al padre in bicicletta. Credo che non siate in ritardo, ma ho già spazzato i gradini perché non voglio foglie sul passaggio.) 무슨 말씀이세요, 부인? 여기선 물을 게 없어요. 비안카는 이렇게 작았을 때부터 알아요. 아버지 뒤에서 자전거로 장미를 실어 날랐죠. 늦은 건 아니지만 통로에 낙엽이 없게 계단은 벌써 쓸어 놨어요.
-BIANCA: Cesare, mi fai arrossire davanti alla signora. Ecco i mazzi: tre, come ogni sabato, rose nere e rametti, con il nastro che mi ha dato la Contessa. Il nastro, io lo taglio sempre lungo uguale e lo annodo da sinistra, che la mano mia è fatta così.
-> 체사레, 부인 앞에서 얼굴 붉히게 하지 마세요. 자, 다발이에요. 늘 토요일마다처럼 세 개, 검은 장미와 잔가지, 백작부인이 주신 리본으로요. 리본은 늘 같은 길이로 자르고 왼쪽에서 매요, 제 손이 그렇게 생겼거든요.
-TINA: Tre mazzi sul gradino, e uno già lo vedo: un nastro rosso e due sul legno, uno rosso e uno grigio. Il grigio mi pare fuori posto, ma la mia memoria del colore viene dal teatro, dove il grigio è il colore della polvere.
-> 계단 위 다발 세 개, 그리고 벌써 하나가 보이네요. 빨간 리본 하나, 나무 위에는 빨간 것과 회색이 하나씩. 회색은 어울리지 않는 것 같은데, 제 색깔 기억은 극장에서 온 거라 거기서 회색은 먼지의 색이거든요.
-CESARE: 'Un ve lo sbagliate, signora: il grigio 'un l'avevo mai visto. Da che son qui, ci son sempre stati rossi e verdi, e quest'anno un grigio, 'ome un bagnato di luna. 'Un so che vòle dire, e 'un mi tocca saperlo.
-> (표준어: Non vi sbagliate, signora: il grigio non l'avevo mai visto. Da quando lavoro qui, ci sono sempre stati rossi e verdi, e quest'anno un grigio, come bagnato dalla luna. Non so che cosa voglia dire, e non spetta a me saperlo.) 잘못 보신 게 아니에요. 회색은 처음 봤어요. 제가 일한 뒤로는 늘 빨강과 초록뿐이었는데 올해는 회색이 있어요, 달에 젖은 것 같은. 무슨 뜻인지 모르고 제가 알 일도 아니죠.
-TINA: Una cosa nuova, quindi, e la nuova va guardata e non commentata: me lo ha insegnato mia madre con le stoffe, che si guardano anni prima di dire che una è cambiata. Mi dica però, Cesare, se capita che qualcuno porti altri fiori, oltre ai nostri.
-> 그러니 새로운 것이네요. 새것은 보되 논평하지 않는 법이죠. 어머니가 천으로 가르쳐 주셨어요. 천이 변했다고 말하기 전에 몇 해를 지켜본다고요. 그런데 체사레 씨, 우리 것 말고 다른 꽃을 가져오는 사람도 있나요?
-CESARE: 'Un se ne parla, signora, ma lo dico perché mi sembra giusto: la sera, dopo le cene, qualche invitato scende qui con un fiore 'n mano e lo posa, e la mattina io lo trovo. Li lascio dov'e' stanno finché 'un sono secchi, poi li levo io e li metto 'n quel secchio là, e li brucio coi sarmenti.
-> (표준어: Non se ne parla, signora, ma lo dico perché mi sembra giusto: la sera, dopo le cene, qualche invitato scende qui con un fiore in mano e lo posa, e la mattina io lo trovo. Li lascio dove stanno finché non sono secchi, poi li tolgo io e li metto in quel secchio là, e li brucio con i sarmenti.) 말하지 않는 일이지만 옳은 것 같아서 해요. 저녁 식사 뒤에 손님 몇이 꽃을 한 송이 들고 내려와 놓고 가고, 아침에 제가 발견해요. 마를 때까지 그 자리에 두고, 그다음에 제가 저 양동이에 치워서 포도 가지와 함께 태워요.
-BIANCA: Questo non lo sapevo, Cesare. Io i miei tre mazzi lascio il sabato mattina e non torno più, e se qualcuno porta qualcosa di suo, io non lo vedo. Mi viene però il dubbio che i miei tre mazzi, sul gradino, siano soltanto la parte che dice io.
-> 이건 몰랐어요, 체사레. 저는 제 세 다발을 토요일 아침에 두고 다시 오지 않고, 누가 자기 것을 가져오면 저는 못 봐요. 그래도 계단 위의 제 세 다발이 제가 하는 말, 그 한 부분일 뿐일 거라는 의심이 들어요.
-TINA: Un dubbio bello e molto da fioraia, Bianca: i suoi fiori dicono la prima frase, e gli ospiti rispondono con la loro. Io, per mia parte, non tocco nulla di quello che c'è, e mi occupo soltanto dei suoi tre, che posso mettere dritti, con i nastri tutti dalla parte della cappella.
-> 아름답고 아주 꽃집 주인다운 의심이에요, 비안카. 주인의 꽃이 첫 문장을 말하고 손님들이 자기 문장으로 답하는 거죠. 저는 있는 것은 아무것도 건드리지 않고, 비안카의 세 다발만 똑바로 세울게요. 리본은 전부 예배당 쪽으로 두고요.
-CESARE: Brava, signora. Quel che c'è sul gradino, 'un si tocca: l'ho detto anche a un giovanotto stamani... no, ier l'altro, quello coi vestiti belli, che voleva spostare un mazzo per fare una fotografia. Gli ho detto «'un si fa», e l'ha ripresa 'n tasca, la macchinetta.
-> (표준어: Brava, signora. Quello che c'è sul gradino non si tocca: l'ho detto anche a un giovanotto stamattina... no, l'altro ieri, quello con i vestiti belli, che voleva spostare un mazzo per fare una fotografia. Gli ho detto «non si fa», e l'ha rimessa in tasca, la macchinetta.) 잘하셨어요, 부인. 계단 위에 있는 것은 건드리지 않아요. 오늘 아침, 아니 그저께 멋진 옷을 입은 젊은 양반한테도 그렇게 말했죠. 사진 찍겠다고 다발을 옮기려고 했거든요. «안 됩니다» 했더니 작은 카메라를 도로 주머니에 넣었어요.
-BIANCA: Un giovanotto con i vestiti belli e la macchinetta: nel Giardino, lo sappiamo tutte e due, non sono tanti. Cesare, hai fatto bene, e Le dico io che anche il mio mestiere vive di non spostare quello che non è mio.
-> 멋진 옷에 작은 카메라를 가진 젊은 양반이라, 이 정원에서는 우리 둘 다 알듯이 많지 않아요. 체사레, 잘했어요. 제 직업도 제 것이 아닌 것을 옮기지 않는 데서 먹고사는 거라고 말씀드릴게요.
-TINA: Allora chiudiamo così, signori: i miei tre mazzi, uno a sinistra, uno al centro e uno a destra, con i nastri verso il portale, e quello che c'è già lo lasciamo dov'è. Io esco dal sentiero in punta di piedi e, Cesare, se Le serve una mano per il secchio, mi trova alla limonaia con il signor Ferrante.
-> 그럼 이렇게 마무리해요, 여러분. 제 세 다발은 왼쪽, 가운데, 오른쪽에 리본을 문 쪽으로 해서 놓고, 이미 있는 것은 그대로 둬요. 저는 발끝으로 오솔길을 나가겠습니다. 체사레 씨, 양동이에 일손이 필요하면 온실에서 페란테 씨와 함께 있어요.
-CESARE: Gràzie, signora, e 'un vi dimenticate la sciarpa, che la tramontana sale dalla valle verso le undici e 'un guarda 'n faccia nessuno. Una cosa ancora, ma l'è una cosa da vecchio: 'un contate i fiori, signora, che a contarli troppo si finisce a credere a quel che si conta.
-> (표준어: Grazie, signora, e non dimenticate la sciarpa, perché la tramontana sale dalla valle verso le undici e non guarda in faccia nessuno. Ancora una cosa, ma è una cosa da vecchio: non contate i fiori, signora, perché a contarli troppo si finisce per credere a ciò che si conta.) 고마워요, 부인. 목도리 잊지 마세요. 열한 시쯤 골짜기에서 트라몬타나 북풍이 올라오는데 누구 얼굴도 봐주지 않아요. 하나 더, 노인의 말이지만 꽃을 세지 마세요. 너무 세면 세는 것을 믿게 되거든요.
+TINA: Cesare, buongiorno: sono la signora Valli, assistente del restauratore, e questa signora con i guanti da muratore è Bianca.
+> 체사레 씨, 안녕하세요. 복원가의 조수 발리 부인이고, 이 석공 장갑을 낀 분이 비안카예요.
+TINA: Siamo venute a posare i mazzi della cappella, se per Lei va bene che due persone sconosciute passino dal Suo sentiero prima del tè.
+> 예배당 다발을 놓으러 왔는데, 차 시간 전에 모르는 두 사람이 선생님의 오솔길로 지나가도 괜찮을까요.
+CESARE: Icché vu' dite, signora? Qui 'un c'è nulla da chiedere: la Bianca la conosco da quand'era 'sta cosina,
+> (표준어: Che cosa dite, signora? Qui non c'è niente da chiedere: Bianca la conosco da quando era una bambina così piccola, e le sue rose le portava
+CESARE: e le su' rose le portava dietro al babbo con la bicicletta.
+> dietro al padre in bicicletta. Credo che non siate in ritardo, ma ho già spazzato i gradini
+CESARE: Mi sa che 'un siete 'n ritardo, ma ho già spazzato i gradini perché 'un voglio foglie sul passaggio.
+> perché non voglio foglie sul passaggio.) 무슨 말씀이세요, 부인? 여기선 물을 게 없어요. 비안카는 이렇게 작았을 때부터 알아요. 아버지 뒤에서 자전거로 장미를 실어 날랐죠. 늦은 건 아니지만 통로에 낙엽이 없게 계단은 벌써 쓸어 놨어요.
+BIANCA: Cesare, mi fai arrossire davanti alla signora.
+> 체사레, 부인 앞에서 얼굴 붉히게 하지 마세요.
+BIANCA: Ecco i mazzi: tre, come ogni sabato, rose nere e rametti, con il nastro che mi ha dato la Contessa.
+> 자, 다발이에요. 늘 토요일마다처럼 세 개, 검은 장미와 잔가지, 백작부인이 주신 리본으로요.
+BIANCA: Il nastro, io lo taglio sempre lungo uguale e lo annodo da sinistra, che la mano mia è fatta così.
+> 리본은 늘 같은 길이로 자르고 왼쪽에서 매요, 제 손이 그렇게 생겼거든요.
+TINA: Tre mazzi sul gradino, e uno già lo vedo: un nastro rosso e due sul legno, uno rosso e uno grigio.
+> 계단 위 다발 세 개, 그리고 벌써 하나가 보이네요. 빨간 리본 하나, 나무 위에는 빨간 것과 회색이 하나씩.
+TINA: Il grigio mi pare fuori posto, ma la mia memoria del colore viene dal teatro, dove il grigio è il colore della polvere.
+> 회색은 어울리지 않는 것 같은데, 제 색깔 기억은 극장에서 온 거라 거기서 회색은 먼지의 색이거든요.
+CESARE: 'Un ve lo sbagliate, signora: il grigio 'un l'avevo mai visto.
+> (표준어: Non vi sbagliate, signora: il grigio non l'avevo mai visto. Da quando lavoro qui,
+CESARE: Da che son qui, ci son sempre stati rossi e verdi, e quest'anno un grigio, 'ome un bagnato di luna.
+> ci sono sempre stati rossi e verdi, e quest'anno un grigio, come bagnato dalla luna. Non so che cosa voglia dire, e non spetta a me saperlo.) 잘못 보신 게 아니에요.
+CESARE: 'Un so che vòle dire, e 'un mi tocca saperlo.
+> 회색은 처음 봤어요. 제가 일한 뒤로는 늘 빨강과 초록뿐이었는데 올해는 회색이 있어요, 달에 젖은 것 같은. 무슨 뜻인지 모르고 제가 알 일도 아니죠.
+TINA: Una cosa nuova, quindi, e la nuova va guardata e non commentata:
+> 그러니 새로운 것이네요. 새것은 보되 논평하지 않는 법이죠.
+TINA: me lo ha insegnato mia madre con le stoffe, che si guardano anni prima di dire che una è cambiata.
+> 어머니가 천으로 가르쳐 주셨어요. 천이 변했다고 말하기 전에 몇 해를 지켜본다고요.
+TINA: Mi dica però, Cesare, se capita che qualcuno porti altri fiori, oltre ai nostri.
+> 그런데 체사레 씨, 우리 것 말고 다른 꽃을 가져오는 사람도 있나요?
+CESARE: 'Un se ne parla, signora, ma lo dico perché mi sembra giusto: la sera, dopo le cene,
+> (표준어: Non se ne parla, signora, ma lo dico perché mi sembra giusto: la sera, dopo le cene, qualche invitato scende qui con
+CESARE: qualche invitato scende qui con un fiore 'n mano e lo posa, e la mattina io lo trovo.
+> un fiore in mano e lo posa, e la mattina io lo trovo. Li lascio dove stanno finché non sono secchi, poi li tolgo io e li metto in
+CESARE: Li lascio dov'e' stanno finché 'un sono secchi, poi li levo io e li metto 'n quel secchio là, e li brucio coi sarmenti.
+> quel secchio là, e li brucio con i sarmenti.) 말하지 않는 일이지만 옳은 것 같아서 해요. 저녁 식사 뒤에 손님 몇이 꽃을 한 송이 들고 내려와 놓고 가고, 아침에 제가 발견해요. 마를 때까지 그 자리에 두고, 그다음에 제가 저 양동이에 치워서 포도 가지와 함께 태워요.
+BIANCA: Questo non lo sapevo, Cesare.
+> 이건 몰랐어요, 체사레.
+BIANCA: Io i miei tre mazzi lascio il sabato mattina e non torno più, e se qualcuno porta qualcosa di suo, io non lo vedo.
+> 저는 제 세 다발을 토요일 아침에 두고 다시 오지 않고, 누가 자기 것을 가져오면 저는 못 봐요.
+BIANCA: Mi viene però il dubbio che i miei tre mazzi, sul gradino, siano soltanto la parte che dice io.
+> 그래도 계단 위의 제 세 다발이 제가 하는 말, 그 한 부분일 뿐일 거라는 의심이 들어요.
+TINA: Un dubbio bello e molto da fioraia, Bianca: i suoi fiori dicono la prima frase, e gli ospiti rispondono con la loro.
+> 아름답고 아주 꽃집 주인다운 의심이에요, 비안카. 주인의 꽃이 첫 문장을 말하고 손님들이 자기 문장으로 답하는 거죠.
+TINA: Io, per mia parte, non tocco nulla di quello che c'è, e mi occupo soltanto dei suoi tre,
+> 저는 있는 것은 아무것도 건드리지 않고, 비안카의 세 다발만 똑바로 세울게요.
+TINA: che posso mettere dritti, con i nastri tutti dalla parte della cappella.
+> 리본은 전부 예배당 쪽으로 두고요.
+CESARE: Brava, signora. Quel che c'è sul gradino, 'un si tocca: l'ho detto anche a un giovanotto stamani... no, ier l'altro,
+> (표준어: Brava, signora. Quello che c'è sul gradino non si tocca: l'ho detto anche a un giovanotto stamattina... no, l'altro ieri, quello con i vestiti belli, che voleva spostare
+CESARE: quello coi vestiti belli, che voleva spostare un mazzo per fare una fotografia.
+> un mazzo per fare una fotografia. Gli ho detto «non si fa», e l'ha rimessa in tasca, la macchinetta.) 잘하셨어요, 부인.
+CESARE: Gli ho detto «'un si fa», e l'ha ripresa 'n tasca, la macchinetta.
+> 계단 위에 있는 것은 건드리지 않아요. 오늘 아침, 아니 그저께 멋진 옷을 입은 젊은 양반한테도 그렇게 말했죠. 사진 찍겠다고 다발을 옮기려고 했거든요. «안 됩니다» 했더니 작은 카메라를 도로 주머니에 넣었어요.
+BIANCA: Un giovanotto con i vestiti belli e la macchinetta: nel Giardino, lo sappiamo tutte e due, non sono tanti.
+> 멋진 옷에 작은 카메라를 가진 젊은 양반이라, 이 정원에서는 우리 둘 다 알듯이 많지 않아요.
+BIANCA: Cesare, hai fatto bene, e Le dico io che anche il mio mestiere vive di non spostare quello che non è mio.
+> 체사레, 잘했어요. 제 직업도 제 것이 아닌 것을 옮기지 않는 데서 먹고사는 거라고 말씀드릴게요.
+TINA: Allora chiudiamo così, signori: i miei tre mazzi, uno a sinistra, uno al centro e uno a destra,
+> 그럼 이렇게 마무리해요, 여러분. 제 세 다발은 왼쪽, 가운데,
+TINA: con i nastri verso il portale, e quello che c'è già lo lasciamo dov'è.
+> 오른쪽에 리본을 문 쪽으로 해서 놓고, 이미 있는 것은 그대로 둬요.
+TINA: Io esco dal sentiero in punta di piedi e, Cesare, se Le serve una mano per il secchio,
+> 저는 발끝으로 오솔길을 나가겠습니다. 체사레 씨, 양동이에 일손이 필요하면
+TINA: mi trova alla limonaia con il signor Ferrante.
+> 온실에서 페란테 씨와 함께 있어요.
+CESARE: Gràzie, signora, e 'un vi dimenticate la sciarpa, che la tramontana sale dalla valle verso le undici e 'un guarda 'n faccia nessuno.
+> (표준어: Grazie, signora, e non dimenticate la sciarpa, perché la tramontana sale dalla valle verso le undici e non guarda in faccia nessuno. Ancora una cosa, ma è una cosa da vecchio:
+CESARE: Una cosa ancora, ma l'è una cosa da vecchio: 'un contate i fiori, signora,
+> non contate i fiori, signora, perché a contarli troppo si finisce per credere a ciò che si conta.) 고마워요, 부인.
+CESARE: che a contarli troppo si finisce a credere a quel che si conta.
+> 목도리 잊지 마세요. 열한 시쯤 골짜기에서 트라몬타나 북풍이 올라오는데 누구 얼굴도 봐주지 않아요. 하나 더, 노인의 말이지만 꽃을 세지 마세요. 너무 세면 세는 것을 믿게 되거든요.
 
 # SCENE 4 — PRANZO IN CUCINA CON LA FIORAIA [일상]
-BIANCA: Sedetevi, sedetevi, che la pasta non aspetta nessuno: pici all'aglione, come li faceva mia madre, con la mollica fritta sopra, che è l'unica cosa che faccio meglio di lei. Signor Ferrante, non faccia quella faccia da persona che non vuole disturbare: lei ha riparato la cornice del mio specchio, che non era in programma, e un pranzo, per questo, è il minimo.
-> 앉으세요, 앉으세요, 파스타는 누구도 기다려 주지 않아요. 어머니가 하던 대로 마늘 소스 피치, 위에 튀긴 빵가루를 얹었고 어머니보다 잘하는 건 그것 하나예요. 페란테 씨, 폐 끼치기 싫은 사람 표정은 짓지 마세요. 계획에도 없던 제 거울 틀을 고쳐 주셨으니 점심은 최소한의 인사예요.
-LUCA: La cornice era un lavoro di venti minuti e un po' di colla di coniglio, Bianca, ma accetto il pranzo come un restauratore che sa riconoscere un compenso giusto. Questi pici hanno la consistenza giusta, né troppo cotti né troppo duri: mi dica la verità, a quanti li ha insegnati?
-> 틀은 이십 분 작업과 약간의 토끼 아교면 됐어요, 비안카. 그래도 정당한 보수를 알아보는 복원가로서 점심을 받겠습니다. 이 피치는 식감이 딱 좋네요, 너무 익지도 너무 단단하지도 않아요. 솔직히 말해 주세요, 몇 사람에게 가르쳐 주셨나요?
-BIANCA: A nessuno, e per questo mi tengono la famiglia in ostaggio: mia figlia vive a Torino e ogni volta mi telefona soltanto per chiedermi la ricetta. Ma vi parlo d'altro: stamattina, signora Valli, ha fatto un lavoro da vera fioraia, e io non lo dico mai a nessuno. Le do un compito di domani, se vuole: i garofani per la messa.
-> 아무에게도요, 그래서 가족이 인질이에요. 딸은 토리노에 사는데 전화할 때마다 레시피만 물어봐요. 다른 이야기를 할게요. 발리 부인, 오늘 아침 진짜 꽃집 사람처럼 일하셨어요. 저는 누구에게도 이런 말을 안 해요. 원하시면 내일 일을 드릴게요. 미사용 카네이션이요.
-TINA: Domani, Bianca, a quest'ora io sono in treno a cercare un bottone che manca da una giacca dell'Ottocento: non dica che non le piace il teatro, perché mi serve proprio qualcuno che mi faccia vedere i garofani prima che sia tardi. Ma i suoi pici, per favore, li metta nella lista delle cose per cui vale la pena tornare in Toscana.
-> 내일 이 시간에 저는 십구 세기 재킷에서 빠진 단추를 찾으러 기차를 타고 있을 거예요. 극장이 마음에 안 든다고 하진 마세요, 너무 늦기 전에 카네이션을 보여 줄 사람이 꼭 필요하거든요. 그래도 피치는 토스카나에 다시 올 만한 이유 목록에 넣어 주세요.
-BIANCA: Una lista che aggiungo volentieri. A proposito di liste: lo sa, signor Ferrante, che qui al paese le rose nere sono quasi una leggenda? I miei vecchi clienti, quando ne vedono una, dicono «ah, la Villa», come se fosse un nome di persona. Ma io rispondo sempre che è soltanto una rosa scura, e che la mia parte è tenerla viva fino a sera.
-> 기꺼이 추가할게요. 목록 얘기가 나왔으니, 페란테 씨, 이 마을에서 검은 장미가 거의 전설이란 걸 아세요? 오래된 단골들은 하나를 보면 «아, 별장이군» 하고 마치 사람 이름처럼 말해요. 저는 늘 그냥 어두운 장미일 뿐이고 제 몫은 저녁까지 살려 두는 거라고 대답하죠.
-LUCA: Una rosa scura per tutte le sere, e lei le porta sempre uguali? Lo chiedo da restauratore: nel mio mestiere la ripetizione è una virtù, e mi viene da pensare che anche per i fiori valga la stessa regola, e che un buon fiorista non cambi mai la grammatica di una tavola.
-> 모든 저녁을 위한 어두운 장미인데 늘 똑같이 가져가시나요? 복원가로서 여쭙니다. 제 일에서는 반복이 미덕이라 꽃도 같은 규칙이 있겠다 싶어요. 좋은 꽃집은 식탁의 문법을 바꾸지 않겠지요.
-BIANCA: Le rose nere sì, sono sempre quelle, e il cipresso pure, e quando la Contessa vuole una cosa diversa, me lo dice il venerdì. Bianche, però, non le ho mai portate a quella casa: la Contessa dice che il bianco ha già i suoi funerali e le sue spose, e che nel suo giardino non c'è posto per un fiore che non sa scegliere cosa vuole dire.
-> 검은 장미는 늘 같아요, 사이프러스도요. 백작부인이 다른 걸 원하면 금요일에 말씀하시죠. 하지만 그 집에는 흰 꽃을 가져간 적이 한 번도 없어요. 백작부인 말씀이 흰색은 이미 자기 장례와 신부가 있고, 자기 정원에는 무슨 뜻인지 스스로 못 고르는 꽃을 둘 자리가 없다는 거예요.
-TINA: «Un fiore che non sa scegliere cosa vuole dire»: è bella come battuta, e scommetto che la Contessa la dice con un sorriso di quelli che si finge di non aver visto. Ma lo scrivo nel mio quaderno di sarta, perché qualcuna delle mie battute in teatro mi viene proprio da frasi così.
-> «무슨 뜻인지 스스로 못 고르는 꽃», 대사로 아름답네요. 못 본 척해야 하는 종류의 미소로 말씀하셨을 거예요. 재단사 수첩에 적어 둘게요. 제가 극장에서 쓰는 대사 몇 개가 정확히 이런 문장에서 나오거든요.
-BIANCA: Scriva, scriva, a me non costa niente. Ora il caffè: lo faccio con la moka del nonno, che ha il manico rotto e fa il caffè più forte di quello del bar. Signor Ferrante, lei lo vuole corto, vero? Glielo leggo in faccia, siete tutti uguali, quelli che lavorano sulle impalcature.
-> 적으세요, 적으세요, 저는 손해 볼 게 없어요. 이제 커피요. 할아버지의 모카포트로 내리는데 손잡이가 부러졌지만 바 커피보다 진해요. 페란테 씨는 짧게 드시죠? 얼굴에 쓰여 있어요, 비계 위에서 일하는 사람들은 다 똑같아요.
-LUCA: Corto, e senza zucchero, ma con un dettaglio che Lei non si aspetta: mi piace che la moka sia stata rotta almeno una volta. È un oggetto che è sopravvissuto a se stesso, e il suo caffè lo dimostra.
-> 짧게, 설탕은 없이요. 예상 못 하실 한 가지가 있어요. 모카포트가 적어도 한 번은 부러진 게 마음에 듭니다. 자기 자신을 견뎌 낸 물건이고 커피가 그걸 증명하죠.
-BIANCA: Mi piace, lo ripeterò al nonno quando lo vedo alla messa, ma lui non sente e risponde sempre «grazie, tutto bene». Ora via, via, che alle quattro devo consegnare i centrotavola, e la serata comincia presto: la Contessa non sopporta le cose in ritardo, soprattutto quelle che profumano.
-> 마음에 들어요, 미사에서 할아버지를 보면 그대로 전할게요. 하지만 귀가 안 들리셔서 늘 «고맙다, 다 괜찮다»고 대답하세요. 자, 이제 가세요. 네 시에 센터피스를 배달해야 하고 저녁이 일찍 시작해요. 백작부인은 늦는 걸 못 참으세요, 특히 향기가 나는 것은요.
+BIANCA: Sedetevi, sedetevi, che la pasta non aspetta nessuno: pici all'aglione, come li faceva mia madre,
+> 앉으세요, 앉으세요, 파스타는 누구도 기다려 주지 않아요.
+BIANCA: con la mollica fritta sopra, che è l'unica cosa che faccio meglio di lei.
+> 어머니가 하던 대로 마늘 소스 피치, 위에 튀긴 빵가루를 얹었고 어머니보다
+BIANCA: Signor Ferrante, non faccia quella faccia da persona che non vuole disturbare:
+> 잘하는 건 그것 하나예요. 페란테 씨,
+BIANCA: lei ha riparato la cornice del mio specchio, che non era in programma, e un pranzo, per questo, è il minimo.
+> 폐 끼치기 싫은 사람 표정은 짓지 마세요. 계획에도 없던 제 거울 틀을 고쳐 주셨으니 점심은 최소한의 인사예요.
+LUCA: La cornice era un lavoro di venti minuti e un po' di colla di coniglio, Bianca,
+> 틀은 이십 분 작업과 약간의 토끼 아교면 됐어요, 비안카.
+LUCA: ma accetto il pranzo come un restauratore che sa riconoscere un compenso giusto.
+> 그래도 정당한 보수를 알아보는 복원가로서 점심을 받겠습니다.
+LUCA: Questi pici hanno la consistenza giusta, né troppo cotti né troppo duri: mi dica la verità, a quanti li ha insegnati?
+> 이 피치는 식감이 딱 좋네요, 너무 익지도 너무 단단하지도 않아요. 솔직히 말해 주세요, 몇 사람에게 가르쳐 주셨나요?
+BIANCA: A nessuno, e per questo mi tengono la famiglia in ostaggio:
+> 아무에게도요, 그래서 가족이 인질이에요.
+BIANCA: mia figlia vive a Torino e ogni volta mi telefona soltanto per chiedermi la ricetta.
+> 딸은 토리노에 사는데 전화할 때마다 레시피만 물어봐요. 다른 이야기를 할게요.
+BIANCA: Ma vi parlo d'altro: stamattina, signora Valli, ha fatto un lavoro da vera fioraia, e io non lo dico mai a nessuno.
+> 발리 부인, 오늘 아침 진짜 꽃집 사람처럼 일하셨어요. 저는 누구에게도 이런 말을 안 해요.
+BIANCA: Le do un compito di domani, se vuole: i garofani per la messa.
+> 원하시면 내일 일을 드릴게요. 미사용 카네이션이요.
+TINA: Domani, Bianca, a quest'ora io sono in treno a cercare un bottone che manca da una giacca dell'Ottocento:
+> 내일 이 시간에 저는 십구 세기 재킷에서 빠진 단추를 찾으러 기차를 타고 있을 거예요.
+TINA: non dica che non le piace il teatro,
+> 극장이 마음에 안
+TINA: perché mi serve proprio qualcuno che mi faccia vedere i garofani prima che sia tardi.
+> 든다고 하진 마세요, 너무 늦기 전에 카네이션을 보여 줄 사람이 꼭 필요하거든요.
+TINA: Ma i suoi pici, per favore, li metta nella lista delle cose per cui vale la pena tornare in Toscana.
+> 그래도 피치는 토스카나에 다시 올 만한 이유 목록에 넣어 주세요.
+BIANCA: Una lista che aggiungo volentieri.
+> 기꺼이 추가할게요.
+BIANCA: A proposito di liste: lo sa, signor Ferrante, che qui al paese le rose nere sono quasi una leggenda?
+> 목록 얘기가 나왔으니, 페란테 씨, 이 마을에서 검은 장미가 거의 전설이란 걸 아세요?
+BIANCA: I miei vecchi clienti, quando ne vedono una, dicono «ah, la Villa», come se fosse un nome di persona.
+> 오래된 단골들은 하나를 보면 «아, 별장이군» 하고 마치 사람 이름처럼 말해요.
+BIANCA: Ma io rispondo sempre che è soltanto una rosa scura, e che la mia parte è tenerla viva fino a sera.
+> 저는 늘 그냥 어두운 장미일 뿐이고 제 몫은 저녁까지 살려 두는 거라고 대답하죠.
+LUCA: Una rosa scura per tutte le sere, e lei le porta sempre uguali?
+> 모든 저녁을 위한 어두운 장미인데 늘 똑같이 가져가시나요?
+LUCA: Lo chiedo da restauratore: nel mio mestiere la ripetizione è una virtù,
+> 복원가로서 여쭙니다.
+LUCA: e mi viene da pensare che anche per i fiori valga la stessa regola,
+> 제 일에서는 반복이 미덕이라 꽃도 같은 규칙이 있겠다 싶어요.
+LUCA: e che un buon fiorista non cambi mai la grammatica di una tavola.
+> 좋은 꽃집은 식탁의 문법을 바꾸지 않겠지요.
+BIANCA: Le rose nere sì, sono sempre quelle, e il cipresso pure, e quando la Contessa vuole una cosa diversa, me lo dice il venerdì.
+> 검은 장미는 늘 같아요, 사이프러스도요. 백작부인이 다른 걸 원하면 금요일에 말씀하시죠.
+BIANCA: Bianche, però, non le ho mai portate a quella casa:
+> 하지만 그 집에는 흰 꽃을 가져간 적이 한 번도 없어요.
+BIANCA: la Contessa dice che il bianco ha già i suoi funerali e le sue spose,
+> 백작부인 말씀이 흰색은 이미 자기 장례와 신부가 있고,
+BIANCA: e che nel suo giardino non c'è posto per un fiore che non sa scegliere cosa vuole dire.
+> 자기 정원에는 무슨 뜻인지 스스로 못 고르는 꽃을 둘 자리가 없다는 거예요.
+TINA: «Un fiore che non sa scegliere cosa vuole dire»: è bella come battuta,
+> «무슨 뜻인지 스스로 못 고르는 꽃», 대사로 아름답네요.
+TINA: e scommetto che la Contessa la dice con un sorriso di quelli che si finge di non aver visto.
+> 못 본 척해야 하는 종류의 미소로 말씀하셨을 거예요.
+TINA: Ma lo scrivo nel mio quaderno di sarta, perché qualcuna delle mie battute in teatro mi viene proprio da frasi così.
+> 재단사 수첩에 적어 둘게요. 제가 극장에서 쓰는 대사 몇 개가 정확히 이런 문장에서 나오거든요.
+BIANCA: Scriva, scriva, a me non costa niente. Ora il caffè: lo faccio con la moka del nonno,
+> 적으세요, 적으세요, 저는 손해 볼 게 없어요. 이제 커피요.
+BIANCA: che ha il manico rotto e fa il caffè più forte di quello del bar.
+> 할아버지의 모카포트로 내리는데 손잡이가 부러졌지만 바 커피보다 진해요.
+BIANCA: Signor Ferrante, lei lo vuole corto, vero? Glielo leggo in faccia, siete tutti uguali, quelli che lavorano sulle impalcature.
+> 페란테 씨는 짧게 드시죠? 얼굴에 쓰여 있어요, 비계 위에서 일하는 사람들은 다 똑같아요.
+LUCA: Corto, e senza zucchero, ma con un dettaglio che Lei non si aspetta: mi piace che la moka sia stata rotta almeno una volta.
+> 짧게, 설탕은 없이요. 예상 못 하실 한 가지가 있어요. 모카포트가 적어도 한 번은 부러진 게 마음에 듭니다.
+LUCA: È un oggetto che è sopravvissuto a se stesso, e il suo caffè lo dimostra.
+> 자기 자신을 견뎌 낸 물건이고 커피가 그걸 증명하죠.
+BIANCA: Mi piace, lo ripeterò al nonno quando lo vedo alla messa, ma lui non sente e risponde sempre «grazie, tutto bene».
+> 마음에 들어요, 미사에서 할아버지를 보면 그대로 전할게요. 하지만 귀가 안 들리셔서 늘 «고맙다, 다 괜찮다»고 대답하세요.
+BIANCA: Ora via, via, che alle quattro devo consegnare i centrotavola, e la serata comincia presto:
+> 자, 이제 가세요. 네 시에 센터피스를 배달해야 하고 저녁이 일찍 시작해요.
+BIANCA: la Contessa non sopporta le cose in ritardo, soprattutto quelle che profumano.
+> 백작부인은 늦는 걸 못 참으세요, 특히 향기가 나는 것은요.
 
-TINA: Bianca, un'ultima curiosità da donna di teatro, e non da donna di indagini: il cipresso si lega sempre con lo stesso filo? Lo chiedo perché in scena il filo dice sempre qualcosa, e io non riesco a non guardarlo.
-> 비안카, 수사하는 사람이 아니라 극장 사람으로서 마지막 궁금증이에요. 사이프러스는 늘 같은 실로 묶나요? 무대에서는 실이 늘 뭔가를 말해서 저는 자꾸 보게 되거든요.
-BIANCA: Con lo spago di canapa, sempre, e ve lo dico senza imbarazzo: non ci vuol altro per tenere un ramo. Se un giorno trovassi un nastro di seta sul mio cipresso, penserei prima a un bambino che gioca, poi a un fidanzato che ha sbagliato indirizzo.
-> 삼 끈으로요, 늘 그렇게. 쑥스러움 없이 말씀드려요, 가지를 묶는 데 다른 건 필요 없어요. 어느 날 제 사이프러스에 비단 리본이 묶여 있다면 먼저 노는 아이를 떠올리고, 다음엔 주소를 잘못 안 연인을 떠올리겠죠.
+TINA: Bianca, un'ultima curiosità da donna di teatro, e non da donna di indagini: il cipresso si lega sempre con lo stesso filo?
+> 비안카, 수사하는 사람이 아니라 극장 사람으로서 마지막 궁금증이에요. 사이프러스는 늘 같은 실로 묶나요?
+TINA: Lo chiedo perché in scena il filo dice sempre qualcosa, e io non riesco a non guardarlo.
+> 무대에서는 실이 늘 뭔가를 말해서 저는 자꾸 보게 되거든요.
+BIANCA: Con lo spago di canapa, sempre, e ve lo dico senza imbarazzo: non ci vuol altro per tenere un ramo.
+> 삼 끈으로요, 늘 그렇게. 쑥스러움 없이 말씀드려요, 가지를 묶는 데 다른 건 필요 없어요.
+BIANCA: Se un giorno trovassi un nastro di seta sul mio cipresso, penserei prima a un bambino che gioca,
+> 어느 날 제 사이프러스에 비단 리본이 묶여 있다면 먼저 노는 아이를 떠올리고,
+BIANCA: poi a un fidanzato che ha sbagliato indirizzo.
+> 다음엔 주소를 잘못 안 연인을 떠올리겠죠.
 
 # SCENE 5 — TELEFONATA: I FIORI IN SCENA [일상]
-ALDO: Luca, figlio mio, non ti preoccupare, non sono morto: ti chiamo soltanto perché tua madre ha comprato un vaso nuovo e vuole sapere quali fiori ci stanno bene, e io le ho detto che il figlio, sì, fa il restauratore, ma di fiori ne capisce più di un pittore olandese.
-> 루카, 내 아들아, 걱정 마라, 죽은 게 아니다. 네 엄마가 새 꽃병을 샀고 어떤 꽃이 어울리는지 알고 싶어 해서 전화했다. 아들이 복원가이긴 해도 네덜란드 화가보다 꽃을 잘 안다고 말해 뒀지.
-LUCA: Papà, un pittore olandese si offenderebbe, e anche io: io di fiori capisco soltanto quelli dipinti. Ma ti dico con piacere che stamattina ho passato mezza giornata tra secchi di rose, e sono diventato quasi un esperto per sbaglio. Che vaso è, quello di mamma?
-> 아빠, 네덜란드 화가가 화를 낼 거예요, 저도요. 저는 그려진 꽃만 알아요. 하지만 오늘 아침에 장미 양동이들 사이에서 반나절을 보내서 어쩌다 거의 전문가가 됐다는 건 기쁘게 말씀드려요. 엄마의 꽃병은 어떤 거예요?
-TERESA: È un vaso bianco, alto, con il collo stretto, e io penso a dei crisantemi gialli perché sono forti e durano due settimane. Tuo padre dice di no, e dice anche che bisogna ascoltare il vaso, ma io non ho mai sentito un vaso che parlasse, a parte quello di Marta, che qualche volta ride.
-> 흰색에 키가 크고 목이 좁은 꽃병이야. 나는 노란 국화를 생각해, 튼튼하고 이 주일 가니까. 아빠는 안 된다고 하고 꽃병 말을 들어야 한다는데, 말하는 꽃병은 마르타 것 말고는 들어 본 적이 없어. 마르타 것은 가끔 웃지만.
-ALDO: Teresa, il crisantemo è un fiore bellissimo ma da noi è un fiore per il due novembre, e a teatro, quando lo vedi in scena, il pubblico già capisce che qualcuno sta per morire. Io, in cinquant'anni di suggeritore, ho visto camerini svuotati in dieci minuti per un mazzo viola dimenticato su un tavolo.
-> 테레사, 국화는 아름다운 꽃이지만 우리에겐 십일월 이일의 꽃이고, 극장에서 무대에 그게 나오면 관객은 벌써 누가 죽을 거라는 걸 알아. 나는 프롬프터 오십 년 동안 탁자에 잊힌 보라색 다발 하나 때문에 십 분 만에 분장실이 비는 걸 봤다.
-LUCA: Papà, questa è esattamente la cosa che mi serve: un fiore ha una vita di significati ordinari, che la gente conosce senza pensarci, e prima di cercare un codice segreto bisogna togliere quelli. Mi dici di più? Quali fiori in scena dicono cosa, per la tua esperienza di prompter?
-> 아빠, 바로 제가 필요한 이야기예요. 꽃에는 사람들이 생각 없이 아는 일상의 의미가 있고, 비밀 암호를 찾기 전에 그걸 먼저 지워야 해요. 더 말씀해 주세요. 프롬프터 경험으로는 무대 위의 어느 꽃이 무슨 말을 하나요?
-ALDO: Allora, ascolta il vecchio: la rosa rossa è l'amore e lo sanno tutti, la gialla è la gelosia, o l'addio, a seconda del paese, la bianca è la purezza o il lutto, e la viola, come dicevo, è una maledizione che nessun attore ammette. Ma attento: una cosa è il fiore, e un'altra è chi lo porta, e il fiore regalato dall'amico non è il fiore regalato dal rivale.
-> 그럼 늙은이 말을 들어라. 붉은 장미는 사랑이고 모두 알지, 노란 장미는 질투 아니면 작별, 나라에 따라 다르지. 흰 장미는 순결이거나 애도, 보라색은 말했듯이 어떤 배우도 인정하지 않는 저주다. 하지만 조심해라. 꽃과 그걸 가져온 사람은 다른 문제고, 친구가 준 꽃과 경쟁자가 준 꽃은 달라.
-TERESA: E il fiore comprato dalla fioraia con un pizzico di fretta è un fiore e basta. Luca, per favore, non farti ingannare dal tuo mestiere: non tutto quello che sta in un vaso ha un secondo fondo. A casa nostra, per esempio, una rosa significa che ho potato male.
-> 그리고 급하게 꽃집에서 산 꽃은 그냥 꽃일 뿐이야. 루카, 부탁인데 네 직업에 속지 마. 꽃병에 있는 모든 것에 이중 바닥이 있는 건 아니야. 우리 집에선 예를 들어 장미 한 송이는 내가 가지치기를 잘못했다는 뜻이고.
-LUCA: Mamma, questa è la frase più saggia della giornata, e la metto in cima alla mia lista dei dubbi: non tutto ha un secondo fondo. È proprio il rischio che devo evitare quando guardo una tavola piena di fiori: vedere un messaggio dove c'è soltanto una potatura.
-> 엄마, 오늘 하루 중 가장 현명한 말씀이에요. 제 의심 목록 맨 위에 올릴게요. 모든 것에 이중 바닥이 있는 건 아니라는 것. 꽃이 가득한 식탁을 볼 때 피해야 할 위험이 바로 그거예요. 가지치기일 뿐인 곳에서 메시지를 보는 것.
-ALDO: E io aggiungo una battuta per il tuo quaderno: in teatro, quando un fiore cambia posto da una sera all'altra, il suggeritore se ne accorge subito, perché il fiore è una battuta che si dice con le mani. Se il giorno prima era a sinistra e oggi è a destra, qualcuno ha qualcosa da dire e non ha voluto dirlo con la voce.
-> 그리고 네 수첩에 대사 하나 보태마. 극장에서 꽃이 하루 저녁과 다음 저녁 사이에 자리를 바꾸면 프롬프터는 바로 알아챈다. 꽃은 손으로 하는 대사니까. 어제는 왼쪽에 있었는데 오늘은 오른쪽이면 누군가 할 말이 있는데 목소리로 하고 싶지 않았던 거야.
-LUCA: Cambiare posto da una sera all'altra: papà, ti sei appena guadagnato il pranzo di domenica, e un caffè in più, senza discussione. Ora devo andare, perché tra poco mi aspettano per una telefonata di lavoro, ma voi, per il vaso di mamma, scegliete le gerbere arancioni, che non significano niente e fanno allegria.
-> 하룻밤과 다음 밤 사이에 자리를 바꾼다, 아빠, 방금 일요일 점심과 이의 없는 커피 한 잔을 더 벌었어요. 이제 가야 해요. 곧 업무 전화가 있어서요. 엄마 꽃병에는 주황색 거베라를 고르세요. 아무 뜻도 없고 즐거운 기분을 주니까요.
-TERESA: Le gerbere, va bene, e tu mangia qualcosa che non sia un panino, perché dalla voce ti sento un po' secco. Domenica si fa la ribollita, e quando c'è la ribollita non si accettano scuse né telefonate.
-> 거베라, 알았다. 그리고 너는 샌드위치 말고 뭘 좀 먹어라, 목소리가 좀 마른 것 같아. 일요일에는 리볼리타를 하고, 리볼리타가 있는 날은 변명도 전화도 안 받는다.
-ALDO: Ed è un monologo che non si discute: la ribollita è una cosa seria. Va', Luca, e se vedi un fiore che non c'entra, ricordati che tra i fiori, come in scena, il colpevole è quasi sempre quello che nessuno aveva previsto.
-> 그리고 이건 토론의 여지가 없는 독백이다. 리볼리타는 진지한 일이야. 가거라, 루카. 그리고 맞지 않는 꽃을 보거든 기억해라. 꽃에서나 무대에서나 범인은 거의 늘 아무도 예상하지 못한 쪽이라는 걸.
+ALDO: Luca, figlio mio, non ti preoccupare, non sono morto:
+> 루카, 내 아들아, 걱정 마라,
+ALDO: ti chiamo soltanto perché tua madre ha comprato un vaso nuovo e vuole sapere quali fiori ci stanno bene,
+> 죽은 게 아니다. 네 엄마가 새 꽃병을 샀고 어떤 꽃이 어울리는지 알고 싶어 해서 전화했다.
+ALDO: e io le ho detto che il figlio, sì, fa il restauratore,
+> 아들이 복원가이긴 해도 네덜란드
+ALDO: ma di fiori ne capisce più di un pittore olandese.
+> 화가보다 꽃을 잘 안다고 말해 뒀지.
+LUCA: Papà, un pittore olandese si offenderebbe, e anche io: io di fiori capisco soltanto quelli dipinti.
+> 아빠, 네덜란드 화가가 화를 낼 거예요, 저도요. 저는 그려진 꽃만 알아요.
+LUCA: Ma ti dico con piacere che stamattina ho passato mezza giornata tra secchi di rose, e sono diventato quasi un esperto per sbaglio.
+> 하지만 오늘 아침에 장미 양동이들 사이에서 반나절을 보내서 어쩌다 거의 전문가가 됐다는 건 기쁘게 말씀드려요.
+LUCA: Che vaso è, quello di mamma?
+> 엄마의 꽃병은 어떤 거예요?
+TERESA: È un vaso bianco, alto, con il collo stretto, e io penso a dei crisantemi gialli perché sono forti e durano due settimane.
+> 흰색에 키가 크고 목이 좁은 꽃병이야. 나는 노란 국화를 생각해, 튼튼하고 이 주일 가니까.
+TERESA: Tuo padre dice di no, e dice anche che bisogna ascoltare il vaso,
+> 아빠는 안 된다고 하고 꽃병 말을 들어야 한다는데,
+TERESA: ma io non ho mai sentito un vaso che parlasse, a parte quello di Marta, che qualche volta ride.
+> 말하는 꽃병은 마르타 것 말고는 들어 본 적이 없어. 마르타 것은 가끔 웃지만.
+ALDO: Teresa, il crisantemo è un fiore bellissimo ma da noi è un fiore per il due novembre,
+> 테레사, 국화는 아름다운 꽃이지만 우리에겐 십일월 이일의 꽃이고,
+ALDO: e a teatro, quando lo vedi in scena, il pubblico già capisce che qualcuno sta per morire.
+> 극장에서 무대에 그게 나오면 관객은 벌써 누가 죽을 거라는 걸 알아.
+ALDO: Io, in cinquant'anni di suggeritore, ho visto camerini svuotati in dieci minuti per un mazzo viola dimenticato su un tavolo.
+> 나는 프롬프터 오십 년 동안 탁자에 잊힌 보라색 다발 하나 때문에 십 분 만에 분장실이 비는 걸 봤다.
+LUCA: Papà, questa è esattamente la cosa che mi serve: un fiore ha una vita di significati ordinari,
+> 아빠, 바로 제가 필요한 이야기예요. 꽃에는 사람들이 생각 없이 아는 일상의
+LUCA: che la gente conosce senza pensarci, e prima di cercare un codice segreto bisogna togliere quelli. Mi dici di più?
+> 의미가 있고, 비밀 암호를 찾기 전에 그걸 먼저 지워야 해요. 더 말씀해 주세요.
+LUCA: Quali fiori in scena dicono cosa, per la tua esperienza di prompter?
+> 프롬프터 경험으로는 무대 위의 어느 꽃이 무슨 말을 하나요?
+ALDO: Allora, ascolta il vecchio: la rosa rossa è l'amore e lo sanno tutti, la gialla è la gelosia,
+> 그럼 늙은이 말을 들어라. 붉은 장미는 사랑이고 모두 알지,
+ALDO: o l'addio, a seconda del paese, la bianca è la purezza o il lutto, e la viola,
+> 노란 장미는 질투 아니면 작별, 나라에 따라 다르지. 흰 장미는 순결이거나 애도,
+ALDO: come dicevo, è una maledizione che nessun attore ammette.
+> 보라색은 말했듯이 어떤 배우도 인정하지 않는 저주다.
+ALDO: Ma attento: una cosa è il fiore, e un'altra è chi lo porta,
+> 하지만 조심해라. 꽃과 그걸 가져온 사람은 다른 문제고,
+ALDO: e il fiore regalato dall'amico non è il fiore regalato dal rivale.
+> 친구가 준 꽃과 경쟁자가 준 꽃은 달라.
+TERESA: E il fiore comprato dalla fioraia con un pizzico di fretta è un fiore e basta.
+> 그리고 급하게 꽃집에서 산 꽃은 그냥 꽃일 뿐이야. 루카, 부탁인데 네 직업에 속지 마.
+TERESA: Luca, per favore, non farti ingannare dal tuo mestiere: non tutto quello che sta in un vaso ha un secondo fondo.
+> 꽃병에 있는 모든 것에 이중 바닥이 있는 건 아니야.
+TERESA: A casa nostra, per esempio, una rosa significa che ho potato male.
+> 우리 집에선 예를 들어 장미 한 송이는 내가 가지치기를 잘못했다는 뜻이고.
+LUCA: Mamma, questa è la frase più saggia della giornata,
+> 엄마, 오늘 하루 중 가장 현명한 말씀이에요.
+LUCA: e la metto in cima alla mia lista dei dubbi: non tutto ha un secondo fondo.
+> 제 의심 목록 맨 위에 올릴게요. 모든 것에 이중 바닥이 있는 건 아니라는 것.
+LUCA: È proprio il rischio che devo evitare quando guardo una tavola piena di fiori: vedere un messaggio dove c'è soltanto una potatura.
+> 꽃이 가득한 식탁을 볼 때 피해야 할 위험이 바로 그거예요. 가지치기일 뿐인 곳에서 메시지를 보는 것.
+ALDO: E io aggiungo una battuta per il tuo quaderno: in teatro,
+> 그리고 네 수첩에 대사 하나 보태마.
+ALDO: quando un fiore cambia posto da una sera all'altra, il suggeritore se ne accorge subito,
+> 극장에서 꽃이 하루 저녁과 다음 저녁 사이에 자리를 바꾸면 프롬프터는 바로 알아챈다.
+ALDO: perché il fiore è una battuta che si dice con le mani.
+> 꽃은 손으로 하는 대사니까.
+ALDO: Se il giorno prima era a sinistra e oggi è a destra,
+> 어제는 왼쪽에 있었는데 오늘은 오른쪽이면 누군가
+ALDO: qualcuno ha qualcosa da dire e non ha voluto dirlo con la voce.
+> 할 말이 있는데 목소리로 하고 싶지 않았던 거야.
+LUCA: Cambiare posto da una sera all'altra: papà, ti sei appena guadagnato il pranzo di domenica, e un caffè in più, senza discussione.
+> 하룻밤과 다음 밤 사이에 자리를 바꾼다, 아빠, 방금 일요일 점심과 이의 없는 커피 한 잔을 더 벌었어요.
+LUCA: Ora devo andare, perché tra poco mi aspettano per una telefonata di lavoro, ma voi,
+> 이제 가야 해요. 곧 업무 전화가 있어서요.
+LUCA: per il vaso di mamma, scegliete le gerbere arancioni, che non significano niente e fanno allegria.
+> 엄마 꽃병에는 주황색 거베라를 고르세요. 아무 뜻도 없고 즐거운 기분을 주니까요.
+TERESA: Le gerbere, va bene, e tu mangia qualcosa che non sia un panino, perché dalla voce ti sento un po' secco.
+> 거베라, 알았다. 그리고 너는 샌드위치 말고 뭘 좀 먹어라, 목소리가 좀 마른 것 같아.
+TERESA: Domenica si fa la ribollita, e quando c'è la ribollita non si accettano scuse né telefonate.
+> 일요일에는 리볼리타를 하고, 리볼리타가 있는 날은 변명도 전화도 안 받는다.
+ALDO: Ed è un monologo che non si discute: la ribollita è una cosa seria.
+> 그리고 이건 토론의 여지가 없는 독백이다. 리볼리타는 진지한 일이야.
+ALDO: Va', Luca, e se vedi un fiore che non c'entra, ricordati che tra i fiori, come in scena,
+> 가거라, 루카. 그리고 맞지 않는 꽃을 보거든 기억해라.
+ALDO: il colpevole è quasi sempre quello che nessuno aveva previsto.
+> 꽃에서나 무대에서나 범인은 거의 늘 아무도 예상하지 못한 쪽이라는 걸.
 
-ALDO: Un'ultima battuta, perché sono un uomo di teatro e le uscite si preparano: stasera, quando entri in quella sala, non guardare i fiori come uno che cerca una chiave. Guardali come uno che aspetta un attore: se entra qualcuno che non è nel copione, lo vedrai prima di tutti.
-> 마지막 대사 하나. 나는 극장 사람이라 퇴장은 미리 준비한다. 오늘 밤 그 홀에 들어가면 열쇠를 찾는 사람처럼 꽃을 보지 마라. 배우를 기다리는 사람처럼 봐라. 대본에 없는 누가 들어오면 누구보다 먼저 보게 될 거다.
-LUCA: Ricevuto, papà, e lo mettiamo nel mio taccuino interiore con il nome di «battuta fuori copione». Un abbraccio a mamma e un bacio al vaso nuovo.
-> 알겠어요, 아빠, «대본 밖의 대사»라는 이름으로 제 속의 수첩에 넣을게요. 엄마께 포옹을, 새 꽃병에는 입맞춤을 전해 주세요.
+ALDO: Un'ultima battuta, perché sono un uomo di teatro e le uscite si preparano: stasera,
+> 마지막 대사 하나. 나는 극장 사람이라 퇴장은 미리 준비한다.
+ALDO: quando entri in quella sala, non guardare i fiori come uno che cerca una chiave.
+> 오늘 밤 그 홀에 들어가면 열쇠를 찾는 사람처럼 꽃을 보지 마라.
+ALDO: Guardali come uno che aspetta un attore: se entra qualcuno che non è nel copione, lo vedrai prima di tutti.
+> 배우를 기다리는 사람처럼 봐라. 대본에 없는 누가 들어오면 누구보다 먼저 보게 될 거다.
+LUCA: Ricevuto, papà, e lo mettiamo nel mio taccuino interiore con il nome di «battuta fuori copione».
+> 알겠어요, 아빠, «대본 밖의 대사»라는 이름으로 제 속의 수첩에 넣을게요.
+LUCA: Un abbraccio a mamma e un bacio al vaso nuovo.
+> 엄마께 포옹을, 새 꽃병에는 입맞춤을 전해 주세요.
 
 # SCENE 6 — LA LINEA DI GRAZIANI
-GRAZIANI: Dottor Benedetti, buonasera, ho un quarto d'ora e tre cose da dirLe, la prima delle quali è che il Procuratore Carrera ha letto la Sua relazione di sabato scorso con attenzione e non ha obiezioni. La seconda è una conferma di cornice: osservazione soltanto, nessun fiore spostato, nessuna fotografia, nessuna domanda che spinga qualcuno a dire una cosa che non avrebbe detto da solo.
-> 베네데티 박사님, 안녕하세요. 십오 분 동안 세 가지를 말씀드립니다. 첫째, 카레라 검사님이 지난 토요일 보고서를 주의 깊게 읽으셨고 이의가 없습니다. 둘째는 틀의 확인입니다. 관찰만, 꽃을 옮기지 않고, 사진을 찍지 않고, 누구든 혼자라면 하지 않았을 말을 하도록 떠미는 질문은 하지 않습니다.
-LUCA: Lo ripeto per essere sicuro che sia lo stesso testo: osservare ciò che è esposto, annotare con l'ora, non toccare i fiori né le carte, non chiedere a nessuno a chi appartenga un fiore. Una domanda semplice, avvocato: se un ospite mi dice spontaneamente che cosa significano le sue rose, io posso ascoltarlo?
-> 같은 문구인지 확인하려고 되풀이합니다. 드러난 것만 관찰하고 시각과 함께 적고, 꽃도 서류도 만지지 않고, 누구에게도 꽃이 누구 것인지 묻지 않는다. 간단한 질문입니다, 변호사님. 어떤 손님이 자기 장미의 뜻을 자발적으로 말하면 제가 들어도 됩니까?
-GRAZIANI: Ascoltare sì, a condizione che l'iniziativa sia sua e che la Sua faccia non diventi un invito a continuare. Ascoltare con la faccia di chi sente il tempo e non con quella di chi aspetta il resto: la differenza, in un tribunale, è la distanza che separa un osservatore da un provocatore.
-> 들으셔도 됩니다. 주도권이 그쪽에 있고 박사님의 표정이 계속하라는 초대가 되지 않는다는 조건으로요. 날씨를 듣는 표정으로 듣지 나머지를 기다리는 표정으로 듣지 마십시오. 법정에서 그 차이는 관찰자와 도발자를 가르는 거리입니다.
+GRAZIANI: Dottor Benedetti, buonasera, ho un quarto d'ora e tre cose da dirLe,
+> 베네데티 박사님, 안녕하세요. 십오 분 동안 세 가지를 말씀드립니다.
+GRAZIANI: la prima delle quali è che il Procuratore Carrera ha letto la Sua relazione di sabato scorso con attenzione e non ha obiezioni.
+> 첫째, 카레라 검사님이 지난 토요일 보고서를 주의 깊게 읽으셨고 이의가 없습니다.
+GRAZIANI: La seconda è una conferma di cornice: osservazione soltanto, nessun fiore spostato, nessuna fotografia,
+> 둘째는 틀의 확인입니다. 관찰만, 꽃을 옮기지 않고, 사진을 찍지 않고,
+GRAZIANI: nessuna domanda che spinga qualcuno a dire una cosa che non avrebbe detto da solo.
+> 누구든 혼자라면 하지 않았을 말을 하도록 떠미는 질문은 하지 않습니다.
+LUCA: Lo ripeto per essere sicuro che sia lo stesso testo: osservare ciò che è esposto, annotare con l'ora,
+> 같은 문구인지 확인하려고 되풀이합니다. 드러난 것만 관찰하고 시각과 함께 적고,
+LUCA: non toccare i fiori né le carte, non chiedere a nessuno a chi appartenga un fiore.
+> 꽃도 서류도 만지지 않고, 누구에게도 꽃이 누구 것인지 묻지 않는다.
+LUCA: Una domanda semplice, avvocato: se un ospite mi dice spontaneamente che cosa significano le sue rose, io posso ascoltarlo?
+> 간단한 질문입니다, 변호사님. 어떤 손님이 자기 장미의 뜻을 자발적으로 말하면 제가 들어도 됩니까?
+GRAZIANI: Ascoltare sì, a condizione che l'iniziativa sia sua e che la Sua faccia non diventi un invito a continuare.
+> 들으셔도 됩니다. 주도권이 그쪽에 있고 박사님의 표정이 계속하라는 초대가 되지 않는다는 조건으로요.
+GRAZIANI: Ascoltare con la faccia di chi sente il tempo e non con quella di chi aspetta il resto:
+> 날씨를 듣는 표정으로 듣지 나머지를 기다리는 표정으로 듣지 마십시오.
+GRAZIANI: la differenza, in un tribunale, è la distanza che separa un osservatore da un provocatore.
+> 법정에서 그 차이는 관찰자와 도발자를 가르는 거리입니다.
 LUCA: Ho capito, e la riporto con le mie parole: se parla, ascolto; se tace, tace. Terza cosa, avvocato?
 > 알겠습니다, 제 말로 옮기죠. 말하면 듣고, 입을 다물면 다물게 둔다. 세 번째는요, 변호사님?
-GRAZIANI: La terza è una regola di scrittura, e riguarda proprio i fiori. Quando riferirà il «codice», Le chiedo di non usare mai quella parola nei documenti: scriva «ipotesi di sistema segnaletico», con la gradazione delle fonti accanto. Una cosa che si chiama codice sembra già dimostrata, e un procuratore, ancora prima di un nemico, diffida di chi dà un nome troppo bello a una supposizione.
-> 세 번째는 글쓰기 규칙이고 꽃과 정확히 관련됩니다. «암호»를 보고하실 때 문서에는 그 단어를 절대 쓰지 마시고 «신호 체계 가설»이라고 쓰며 옆에 출처 등급을 붙이십시오. 암호라고 부르면 이미 증명된 것처럼 보이고, 검사는 적보다 먼저 추측에 너무 예쁜 이름을 붙이는 사람을 경계합니다.
-LUCA: «Ipotesi di sistema segnaletico»: lo trascrivo con una sola obiezione, che è di stile e non di sostanza. Mi permetta però una domanda sul rischio: se stasera i fiori cambiano, e io me ne accorgo, e qualcuno me lo vede addosso, che cosa faccio?
-> «신호 체계 가설», 하나만 이의를 달고 받아 적겠습니다. 형식에 관한 것이지 내용은 아닙니다. 그래도 위험에 대해 여쭙겠습니다. 오늘 밤 꽃이 달라지고 제가 그걸 알아채고 누가 제 얼굴에서 그걸 읽는다면 어떻게 합니까?
-GRAZIANI: Fa quello che fa un restauratore quando trova una crepa non prevista: continua la conversazione sul gesso, sorride, e l'indomani descrive la crepa. Se si sente osservato, dica la parola concordata e si ritiri senza spiegazioni: un ospite che esce è una cosa normale, mentre un ospite che spiega è un testimone.
-> 복원가가 예상 못 한 금을 발견했을 때 하는 일을 하십시오. 석고 이야기를 계속하고 웃고 다음 날 금을 기술합니다. 관찰당한다고 느끼면 약속한 말을 하고 설명 없이 물러나십시오. 나가는 손님은 평범하지만 설명하는 손님은 증인입니다.
-LUCA: Ricevuto, avvocato, e grazie del tempo. Una cosa mi ha colpito nel suo ragionamento: «prima di un nemico, diffida chi dà un nome troppo bello». Lo dirò a Camilla, che lo scriverà sulla lavagna.
-> 알겠습니다, 변호사님, 시간 감사합니다. 말씀에서 하나가 와 닿았어요. «적보다 먼저, 너무 예쁜 이름을 붙이는 사람을 경계한다». 카밀라에게 전하겠습니다, 칠판에 적을 겁니다.
+GRAZIANI: La terza è una regola di scrittura, e riguarda proprio i fiori.
+> 세 번째는 글쓰기 규칙이고 꽃과 정확히 관련됩니다.
+GRAZIANI: Quando riferirà il «codice», Le chiedo di non usare mai quella parola nei documenti:
+> «암호»를 보고하실 때 문서에는 그 단어를 절대 쓰지 마시고
+GRAZIANI: scriva «ipotesi di sistema segnaletico», con la gradazione delle fonti accanto.
+> «신호 체계 가설»이라고 쓰며 옆에 출처 등급을 붙이십시오.
+GRAZIANI: Una cosa che si chiama codice sembra già dimostrata, e un procuratore, ancora prima di un nemico,
+> 암호라고 부르면 이미 증명된 것처럼 보이고, 검사는 적보다 먼저
+GRAZIANI: diffida di chi dà un nome troppo bello a una supposizione.
+> 추측에 너무 예쁜 이름을 붙이는 사람을 경계합니다.
+LUCA: «Ipotesi di sistema segnaletico»: lo trascrivo con una sola obiezione, che è di stile e non di sostanza.
+> «신호 체계 가설», 하나만 이의를 달고 받아 적겠습니다. 형식에 관한 것이지 내용은 아닙니다.
+LUCA: Mi permetta però una domanda sul rischio: se stasera i fiori cambiano, e io me ne accorgo,
+> 그래도 위험에 대해 여쭙겠습니다. 오늘 밤 꽃이 달라지고 제가 그걸 알아채고
+LUCA: e qualcuno me lo vede addosso, che cosa faccio?
+> 누가 제 얼굴에서 그걸 읽는다면 어떻게 합니까?
+GRAZIANI: Fa quello che fa un restauratore quando trova una crepa non prevista: continua la conversazione sul gesso, sorride, e l'indomani descrive la crepa.
+> 복원가가 예상 못 한 금을 발견했을 때 하는 일을 하십시오. 석고 이야기를 계속하고 웃고 다음 날 금을 기술합니다.
+GRAZIANI: Se si sente osservato, dica la parola concordata e si ritiri senza spiegazioni:
+> 관찰당한다고 느끼면 약속한 말을 하고 설명 없이 물러나십시오.
+GRAZIANI: un ospite che esce è una cosa normale, mentre un ospite che spiega è un testimone.
+> 나가는 손님은 평범하지만 설명하는 손님은 증인입니다.
+LUCA: Ricevuto, avvocato, e grazie del tempo.
+> 알겠습니다, 변호사님, 시간 감사합니다.
+LUCA: Una cosa mi ha colpito nel suo ragionamento: «prima di un nemico, diffida chi dà un nome troppo bello».
+> 말씀에서 하나가 와 닿았어요. «적보다 먼저, 너무 예쁜 이름을 붙이는 사람을 경계한다».
+LUCA: Lo dirò a Camilla, che lo scriverà sulla lavagna.
+> 카밀라에게 전하겠습니다, 칠판에 적을 겁니다.
 
-GRAZIANI: Ultima precisazione, dottor Benedetti, e poi La libero per la serata: se vedrà qualcosa di inatteso, non lo risolva sul posto. Un'anomalia, in un sistema di segni, è un dato, e un dato si scrive, non si risolve davanti a un tavolo.
-> 마지막 정정, 베네데티 박사님, 그리고 저녁을 위해 놓아 드립니다. 예상 못 한 것을 보더라도 그 자리에서 풀려고 하지 마십시오. 신호 체계에서 이상 현상은 데이터이고, 데이터는 적는 것이지 식탁 앞에서 푸는 게 아닙니다.
-LUCA: Va bene, avvocato: lo scrivo, e lo scrivo con l'ora. Buona serata anche a Lei, e se Camilla Le chiede se sono nervoso, dica che ho il volto di un restauratore che ha davanti una tela da pulire.
-> 알겠습니다, 변호사님. 시각과 함께 적겠습니다. 변호사님도 좋은 저녁 보내세요. 카밀라가 제가 긴장했냐고 물으면 닦아야 할 그림 앞에 선 복원가의 얼굴이라고 전해 주세요.
+GRAZIANI: Ultima precisazione, dottor Benedetti, e poi La libero per la serata: se vedrà qualcosa di inatteso, non lo risolva sul posto.
+> 마지막 정정, 베네데티 박사님, 그리고 저녁을 위해 놓아 드립니다. 예상 못 한 것을 보더라도 그 자리에서 풀려고 하지 마십시오.
+GRAZIANI: Un'anomalia, in un sistema di segni, è un dato, e un dato si scrive, non si risolve davanti a un tavolo.
+> 신호 체계에서 이상 현상은 데이터이고, 데이터는 적는 것이지 식탁 앞에서 푸는 게 아닙니다.
+LUCA: Va bene, avvocato: lo scrivo, e lo scrivo con l'ora.
+> 알겠습니다, 변호사님. 시각과 함께 적겠습니다.
+LUCA: Buona serata anche a Lei, e se Camilla Le chiede se sono nervoso,
+> 변호사님도 좋은 저녁 보내세요.
+LUCA: dica che ho il volto di un restauratore che ha davanti una tela da pulire.
+> 카밀라가 제가 긴장했냐고 물으면 닦아야 할 그림 앞에 선 복원가의 얼굴이라고 전해 주세요.
 
 # SCENE 7 — L'APERITIVO E IL CENTROTAVOLA
-CONTESSA: Signor Ferrante, benvenuto di nuovo, e quest'anno, vede, la seconda sera comincia con meno cerimonie: si dice che dopo la prima, la casa si rilassi e gli ospiti anche. Mi dica del suo pomeriggio, e non mi dica «lavoro», perché ho sentito che la sua assistente è stata vista a posare fiori con la mia fioraia.
-> 페란테 씨, 다시 오신 것을 환영해요. 보다시피 올해 둘째 저녁은 의식이 적게 시작해요. 첫 번째 뒤에는 집도 손님도 느슨해진다고들 하죠. 오후 이야기를 해 주세요, «일»이라고만은 하지 마시고요. 조수 분이 제 꽃집 주인과 꽃 놓는 걸 도왔다고 들었으니까요.
-LUCA: Contessa, mi dichiaro colpevole, e di una colpa piacevole: la mia assistente era senza lavoro per un'ora perché l'impianto sul soffitto della cappella stava testando una tubatura, e ha chiesto alla signora Bianca se poteva rendersi utile. Ha tagliato gambi come una professionista, e Cesare, che non è un uomo generoso con gli elogi, ha detto «brava».
-> 백작부인, 유죄를 인정합니다, 그것도 기분 좋은 죄를요. 제 조수는 예배당 천장의 배관 점검 때문에 한 시간 일이 없었고 비안카 부인에게 도울 일이 있는지 물었어요. 전문가처럼 줄기를 잘랐고, 칭찬에 후하지 않은 체사레가 «잘했다»고 했습니다.
-CONTESSA: «Brava» da Cesare vale quanto una medaglia. Sa, io non sono una donna che si inquieta per un mazzo di fiori, ma mi piace che ogni cosa sia al suo posto: i fiori sono la prima cosa che un ospite guarda e l'ultima che ricorda. Pellegatta, il signor Ferrante ha già visto la limonaia?
-> 체사레의 «잘했다»는 훈장만큼 값져요. 저는 꽃다발 하나로 안달하는 여자는 아니지만 모든 것이 제자리에 있길 좋아해요. 꽃은 손님이 처음 보고 마지막으로 기억하는 것이니까요. 펠레가타, 페란테 씨는 온실을 이미 보셨나요?
-PELLEGATTA: Sabato scorso, Contessa, per tutta la cena, ma stasera la disposizione è diversa e, se permette, vorrei che il signor Ferrante la veda prima degli altri: il posto di ciascuno è stato preparato con cura, e lui, che ha l'occhio del restauratore, saprà apprezzare il lavoro.
-> 지난 토요일 만찬 내내 보셨어요, 백작부인. 하지만 오늘 밤은 배치가 달라서, 허락하신다면 페란테 씨가 다른 분들보다 먼저 보셨으면 합니다. 각자의 자리가 정성껏 준비됐고, 복원가의 눈을 가진 분이라 작업을 알아보실 테니까요.
-LUCA: Sono onorato, dottor Pellegatta, e prometto di non toccare nulla, nemmeno un cipresso. Posso soltanto guardare la sala, dalla porta, come si guarda un affresco da una distanza di sicurezza, e poi tornare ai bicchieri con la Contessa?
-> 영광입니다, 펠레가타 박사님, 사이프러스 한 가지도 건드리지 않겠다고 약속합니다. 문가에서 안전한 거리를 두고 프레스코를 보듯 홀만 보고 백작부인과 잔을 들러 돌아와도 될까요?
-PELLEGATTA: Naturalmente. Il tavolo è lì, davanti a Lei: ventiquattro piatti più uno, per la ragione che Lei sa, e i mazzetti, come sempre, uno per ciascuno. Con una differenza, che è tutta della Contessa: lei ama ogni anno cambiare un dettaglio, e ogni dettaglio, a quanto pare, ha un perché che non spiega a nessuno.
-> 물론이죠. 식탁은 저기 앞에 있습니다. 접시 이십이 개에 하나 더, 아시는 이유로요. 작은 다발은 늘 그렇듯 하나씩. 한 가지 차이는 전부 백작부인의 몫입니다. 해마다 세부 하나를 바꾸기를 좋아하시고, 보기에 그 하나하나에 아무에게도 설명하지 않는 이유가 있습니다.
-LUCA: La tavola mi sembra una partitura in cui ogni strumento ha una nota diversa: sul primo piatto vedo tre rose nere, sul secondo due, e sul piatto più vicino alla porta una rosa sola, ancora chiusa, e un rametto di cipresso. Sono dettagli bellissimi: la Contessa ha un'idea musicale della tavola.
-> 식탁이 악기마다 다른 음을 가진 악보 같네요. 첫 접시에는 검은 장미 세 송이, 두 번째에는 두 송이, 문에 가장 가까운 접시에는 아직 피지 않은 장미 한 송이와 사이프러스 잔가지 하나가 있습니다. 아름다운 세부입니다. 백작부인은 식탁을 음악적으로 생각하시는군요.
-CONTESSA: È una bella immagine, signor Ferrante, e gliela regalo: io non ho mai detto «musicale», ma capisco come lo vede. Chi viene alla Villa un anno, e poi un altro, si accorge che i miei fiori non sono mai uguali, e questo mi dà gioia, perché un tavolo uguale a se stesso è un tavolo morto.
-> 아름다운 이미지네요, 페란테 씨, 선물로 드릴게요. 저는 «음악적»이라고 말한 적이 없지만 어떻게 보시는지는 알겠어요. 한 해, 또 한 해 별장에 오는 사람은 제 꽃이 같은 적이 없다는 걸 알고, 그게 기쁨을 줘요. 자기 자신과 같은 식탁은 죽은 식탁이니까요.
-MATTEO: Contessa, mi scusi l'interruzione: ho appena visto il mio piatto, e ho un bocciolo chiuso, come il signor Ferrante, e mi piace pensare che sia una promessa. Ma mi chiedo se non sia anche una regola: fiori aperti per chi è già dentro, fiori chiusi per chi aspetta. Una metafora da banchiere, lo ammetto.
-> 백작부인, 말을 끊어 죄송합니다. 방금 제 접시를 봤는데 페란테 씨처럼 피지 않은 봉오리가 있고, 약속이라고 생각하고 싶습니다. 그런데 규칙이기도 한 건 아닌지 궁금해요. 이미 안에 있는 사람에게는 핀 꽃, 기다리는 사람에게는 닫힌 꽃. 은행원다운 은유라는 건 인정합니다.
-CONTESSA: Caro Rinaldi, le metafore da banchiere hanno il difetto di contare tutto: io, per carità, i fiori li metto perché sono belli e perché mi piace sorprendere. Se poi qualcuno vi legge un significato, è una cosa che mi lusinga, ma non è affar mio smentirlo, né confermarlo.
-> 리날디, 은행원의 은유는 뭐든 세는 결점이 있어요. 저는 꽃이 예쁘고 사람을 놀라게 하는 게 좋아서 놓는 겁니다. 누가 거기서 의미를 읽는다면 으쓱한 일이지만 부인하거나 확인하는 건 제 소관이 아니에요.
-LUCA: Una risposta che custodisco, Contessa: né smentire né confermare. Io, che non sono banchiere, mi limito a ringraziare chi ha messo un cipresso così ben tagliato: la cosa più difficile del mio mestiere è riconoscere un lavoro che nessuno ha voluto far notare.
-> 간직할 답입니다, 백작부인. 부인도 확인도 하지 않는다는 것. 은행원이 아닌 저는 이렇게 잘 자른 사이프러스를 놓은 분께 감사만 드리겠습니다. 제 일에서 가장 어려운 건 아무도 눈에 띄길 원하지 않은 작업을 알아보는 것이니까요.
+CONTESSA: Signor Ferrante, benvenuto di nuovo, e quest'anno, vede, la seconda sera comincia con meno cerimonie:
+> 페란테 씨, 다시 오신 것을 환영해요. 보다시피 올해 둘째 저녁은 의식이 적게 시작해요.
+CONTESSA: si dice che dopo la prima, la casa si rilassi e gli ospiti anche.
+> 첫 번째 뒤에는 집도 손님도 느슨해진다고들 하죠.
+CONTESSA: Mi dica del suo pomeriggio, e non mi dica «lavoro»,
+> 오후 이야기를 해 주세요, «일»이라고만은 하지 마시고요.
+CONTESSA: perché ho sentito che la sua assistente è stata vista a posare fiori con la mia fioraia.
+> 조수 분이 제 꽃집 주인과 꽃 놓는 걸 도왔다고 들었으니까요.
+LUCA: Contessa, mi dichiaro colpevole, e di una colpa piacevole:
+> 백작부인, 유죄를 인정합니다,
+LUCA: la mia assistente era senza lavoro per un'ora perché l'impianto sul soffitto della cappella stava testando una tubatura,
+> 그것도 기분 좋은 죄를요. 제 조수는 예배당 천장의 배관 점검 때문에 한 시간 일이
+LUCA: e ha chiesto alla signora Bianca se poteva rendersi utile.
+> 없었고 비안카 부인에게 도울 일이 있는지 물었어요.
+LUCA: Ha tagliato gambi come una professionista, e Cesare, che non è un uomo generoso con gli elogi, ha detto «brava».
+> 전문가처럼 줄기를 잘랐고, 칭찬에 후하지 않은 체사레가 «잘했다»고 했습니다.
+CONTESSA: «Brava» da Cesare vale quanto una medaglia.
+> 체사레의 «잘했다»는 훈장만큼 값져요.
+CONTESSA: Sa, io non sono una donna che si inquieta per un mazzo di fiori,
+> 저는 꽃다발 하나로 안달하는 여자는 아니지만
+CONTESSA: ma mi piace che ogni cosa sia al suo posto:
+> 모든 것이 제자리에 있길 좋아해요.
+CONTESSA: i fiori sono la prima cosa che un ospite guarda e l'ultima che ricorda.
+> 꽃은 손님이 처음 보고 마지막으로 기억하는 것이니까요.
+CONTESSA: Pellegatta, il signor Ferrante ha già visto la limonaia?
+> 펠레가타, 페란테 씨는 온실을 이미 보셨나요?
+PELLEGATTA: Sabato scorso, Contessa, per tutta la cena, ma stasera la disposizione è diversa e, se permette,
+> 지난 토요일 만찬 내내 보셨어요, 백작부인. 하지만 오늘 밤은 배치가 달라서,
+PELLEGATTA: vorrei che il signor Ferrante la veda prima degli altri:
+> 허락하신다면 페란테 씨가 다른 분들보다 먼저 보셨으면 합니다.
+PELLEGATTA: il posto di ciascuno è stato preparato con cura, e lui, che ha l'occhio del restauratore, saprà apprezzare il lavoro.
+> 각자의 자리가 정성껏 준비됐고, 복원가의 눈을 가진 분이라 작업을 알아보실 테니까요.
+LUCA: Sono onorato, dottor Pellegatta, e prometto di non toccare nulla, nemmeno un cipresso.
+> 영광입니다, 펠레가타 박사님, 사이프러스 한 가지도 건드리지 않겠다고 약속합니다.
+LUCA: Posso soltanto guardare la sala, dalla porta, come si guarda un affresco da una distanza di sicurezza,
+> 문가에서 안전한 거리를 두고 프레스코를 보듯 홀만 보고
+LUCA: e poi tornare ai bicchieri con la Contessa?
+> 백작부인과 잔을 들러 돌아와도 될까요?
+PELLEGATTA: Naturalmente. Il tavolo è lì, davanti a Lei: ventiquattro piatti più uno, per la ragione che Lei sa,
+> 물론이죠. 식탁은 저기 앞에 있습니다. 접시 이십이 개에 하나 더, 아시는 이유로요.
+PELLEGATTA: e i mazzetti, come sempre, uno per ciascuno.
+> 작은 다발은 늘 그렇듯 하나씩.
+PELLEGATTA: Con una differenza, che è tutta della Contessa: lei ama ogni anno cambiare un dettaglio, e ogni dettaglio,
+> 한 가지 차이는 전부 백작부인의 몫입니다. 해마다 세부 하나를 바꾸기를 좋아하시고,
+PELLEGATTA: a quanto pare, ha un perché che non spiega a nessuno.
+> 보기에 그 하나하나에 아무에게도 설명하지 않는 이유가 있습니다.
+LUCA: La tavola mi sembra una partitura in cui ogni strumento ha una nota diversa:
+> 식탁이 악기마다 다른 음을 가진 악보 같네요. 첫 접시에는 검은 장미 세 송이,
+LUCA: sul primo piatto vedo tre rose nere, sul secondo due,
+> 두 번째에는 두 송이, 문에 가장 가까운
+LUCA: e sul piatto più vicino alla porta una rosa sola, ancora chiusa, e un rametto di cipresso.
+> 접시에는 아직 피지 않은 장미 한 송이와 사이프러스 잔가지 하나가 있습니다. 아름다운 세부입니다.
+LUCA: Sono dettagli bellissimi: la Contessa ha un'idea musicale della tavola.
+> 백작부인은 식탁을 음악적으로 생각하시는군요.
+CONTESSA: È una bella immagine, signor Ferrante, e gliela regalo: io non ho mai detto «musicale», ma capisco come lo vede.
+> 아름다운 이미지네요, 페란테 씨, 선물로 드릴게요. 저는 «음악적»이라고 말한 적이 없지만
+CONTESSA: Chi viene alla Villa un anno, e poi un altro,
+> 어떻게 보시는지는 알겠어요.
+CONTESSA: si accorge che i miei fiori non sono mai uguali, e questo mi dà gioia,
+> 한 해, 또 한 해 별장에 오는 사람은 제 꽃이 같은 적이 없다는 걸 알고, 그게 기쁨을 줘요.
+CONTESSA: perché un tavolo uguale a se stesso è un tavolo morto.
+> 자기 자신과 같은 식탁은 죽은 식탁이니까요.
+MATTEO: Contessa, mi scusi l'interruzione: ho appena visto il mio piatto, e ho un bocciolo chiuso,
+> 백작부인, 말을 끊어 죄송합니다. 방금 제 접시를 봤는데 페란테 씨처럼 피지
+MATTEO: come il signor Ferrante, e mi piace pensare che sia una promessa.
+> 않은 봉오리가 있고, 약속이라고 생각하고 싶습니다.
+MATTEO: Ma mi chiedo se non sia anche una regola: fiori aperti per chi è già dentro, fiori chiusi per chi aspetta.
+> 그런데 규칙이기도 한 건 아닌지 궁금해요. 이미 안에 있는 사람에게는 핀 꽃, 기다리는 사람에게는 닫힌 꽃.
+MATTEO: Una metafora da banchiere, lo ammetto.
+> 은행원다운 은유라는 건 인정합니다.
+CONTESSA: Caro Rinaldi, le metafore da banchiere hanno il difetto di contare tutto: io, per carità,
+> 리날디, 은행원의 은유는 뭐든 세는 결점이 있어요.
+CONTESSA: i fiori li metto perché sono belli e perché mi piace sorprendere.
+> 저는 꽃이 예쁘고 사람을 놀라게 하는 게 좋아서 놓는 겁니다.
+CONTESSA: Se poi qualcuno vi legge un significato, è una cosa che mi lusinga, ma non è affar mio smentirlo, né confermarlo.
+> 누가 거기서 의미를 읽는다면 으쓱한 일이지만 부인하거나 확인하는 건 제 소관이 아니에요.
+LUCA: Una risposta che custodisco, Contessa: né smentire né confermare.
+> 간직할 답입니다, 백작부인. 부인도 확인도 하지 않는다는 것.
+LUCA: Io, che non sono banchiere, mi limito a ringraziare chi ha messo un cipresso così ben tagliato:
+> 은행원이 아닌 저는 이렇게 잘 자른 사이프러스를 놓은 분께 감사만 드리겠습니다.
+LUCA: la cosa più difficile del mio mestiere è riconoscere un lavoro che nessuno ha voluto far notare.
+> 제 일에서 가장 어려운 건 아무도 눈에 띄길 원하지 않은 작업을 알아보는 것이니까요.
 
-PELLEGATTA: Contessa, mi permetto di aggiungere che i boccioli di quest'anno, per Rinaldi e per il signor Ferrante, sono stati scelti con la stessa cura dei fiori aperti: nessuno è in prova, signori, siete tutti ospiti. Una piccola precisazione per evitare che qualcuno si senta in una sala d'attesa.
-> 백작부인, 덧붙여 말씀드리면 올해 리날디 씨와 페란테 씨의 봉오리는 핀 꽃과 같은 정성으로 골랐습니다. 시험 중인 사람은 없어요, 여러분, 모두 손님입니다. 누가 대기실에 있는 기분이 들지 않도록 작은 정정입니다.
-CONTESSA: Dottor Pellegatta, lei ha la tendenza a spiegare ciò che io ho il piacere di lasciare ambiguo. Ma stasera lo perdono, perché ha detto «ospiti», e quella è la parola giusta.
-> 펠레가타 박사님은 제가 기쁘게 모호하게 두는 것을 설명하는 경향이 있어요. 하지만 오늘 밤은 용서합니다. «손님»이라고 했고 그게 맞는 말이니까요.
+PELLEGATTA: Contessa, mi permetto di aggiungere che i boccioli di quest'anno, per Rinaldi e per il signor Ferrante,
+> 백작부인, 덧붙여 말씀드리면 올해 리날디 씨와 페란테 씨의 봉오리는 핀 꽃과
+PELLEGATTA: sono stati scelti con la stessa cura dei fiori aperti: nessuno è in prova, signori, siete tutti ospiti.
+> 같은 정성으로 골랐습니다. 시험 중인 사람은 없어요, 여러분, 모두 손님입니다.
+PELLEGATTA: Una piccola precisazione per evitare che qualcuno si senta in una sala d'attesa.
+> 누가 대기실에 있는 기분이 들지 않도록 작은 정정입니다.
+CONTESSA: Dottor Pellegatta, lei ha la tendenza a spiegare ciò che io ho il piacere di lasciare ambiguo.
+> 펠레가타 박사님은 제가 기쁘게 모호하게 두는 것을 설명하는 경향이 있어요.
+CONTESSA: Ma stasera lo perdono, perché ha detto «ospiti», e quella è la parola giusta.
+> 하지만 오늘 밤은 용서합니다. «손님»이라고 했고 그게 맞는 말이니까요.
 
-LUCA: Contessa, mi permetta una domanda che non vuole essere una domanda: il cipresso che ci sta davanti, tagliato così in diagonale, è opera di Cesare o della fioraia? Lo chiedo per curiosità tecnica, e se la risposta è riservata, la rispetto.
-> 백작부인, 질문이 아닌 질문 하나 허락해 주세요. 우리 앞의 이렇게 사선으로 잘린 사이프러스는 체사레의 작업인가요, 꽃집 주인의 것인가요? 기술적 호기심이고 답이 비밀이면 존중하겠습니다.
-CONTESSA: Tecnicamente è di Cesare, e il rametto del suo piatto è stato scelto da me stamattina alle sette. Come vede, nelle mie case non ci sono segreti per chi sa guardare i tagli: se vuole, glielo faccio sapere ogni sabato.
-> 기술적으로는 체사레의 것이고, 접시의 잔가지는 오늘 아침 일곱 시에 제가 골랐어요. 보시다시피 제 집에는 절단면을 볼 줄 아는 사람에게 비밀이 없고, 원하시면 토요일마다 알려 드릴게요.
+LUCA: Contessa, mi permetta una domanda che non vuole essere una domanda: il cipresso che ci sta davanti,
+> 백작부인, 질문이 아닌 질문 하나 허락해 주세요. 우리 앞의 이렇게 사선으로
+LUCA: tagliato così in diagonale, è opera di Cesare o della fioraia?
+> 잘린 사이프러스는 체사레의 작업인가요, 꽃집 주인의 것인가요?
+LUCA: Lo chiedo per curiosità tecnica, e se la risposta è riservata, la rispetto.
+> 기술적 호기심이고 답이 비밀이면 존중하겠습니다.
+CONTESSA: Tecnicamente è di Cesare, e il rametto del suo piatto è stato scelto da me stamattina alle sette.
+> 기술적으로는 체사레의 것이고, 접시의 잔가지는 오늘 아침 일곱 시에 제가 골랐어요.
+CONTESSA: Come vede, nelle mie case non ci sono segreti per chi sa guardare i tagli: se vuole, glielo faccio sapere ogni sabato.
+> 보시다시피 제 집에는 절단면을 볼 줄 아는 사람에게 비밀이 없고, 원하시면 토요일마다 알려 드릴게요.
 
 # SCENE 8 — LE ROSE SUI PIATTI
-ROSANNA: Signori, prego, si accomodino pure ai loro posti: la Contessa ha deciso che stasera il vino si versa a destra e il pane, come sempre, a sinistra. Signor Ferrante, il Suo posto è questo, tra Don Alfredo e il signor Rinaldi, e, se mi permette, la rosa è chiusa perché il bocciolo, con il caldo della limonaia, si apre da solo durante la cena.
-> 여러분, 자리에 편히 앉으세요. 백작부인께서 오늘은 와인은 오른쪽에서, 빵은 늘 그렇듯 왼쪽에서 따르라고 하셨어요. 페란테 씨 자리는 여기, 돈 알프레도와 리날디 씨 사이입니다. 그리고 장미가 닫혀 있는 건 온실의 열기에 봉오리가 식사 중에 저절로 피기 때문이에요.
-DON ALFREDO: Caro Ferrante, si sieda, che siamo qui per mangiare e non per leggere i fiori. Ma vedo che li guarda, e vedo che li conta: lo fa chi ha l'abitudine di tenere in mente numeri. Io, per esempio, ne ho tre davanti a me, e non so se sia una benedizione o un'ammonizione.
-> 페란테 씨, 앉으세요, 우리는 먹으러 왔지 꽃을 읽으러 온 게 아닙니다. 그래도 보고 세는 게 보이는군요. 숫자를 머릿속에 두는 습관이 있는 사람이 하는 일입니다. 저는 예를 들어 제 앞에 세 송이가 있는데 축복인지 경고인지 모르겠어요.
-LUCA: Ho il vizio dei restauratori, Don Alfredo: contiamo le crepe, le assi, le teste dei chiodi. Di rose ne vedo tre davanti a Lei, e se mi permette un'osservazione da persona che non conosce le tradizioni di casa, mi sembrano ben messe: la terza è appena più alta delle altre, come se facesse da guida.
-> 복원가의 버릇입니다, 돈 알프레도. 금과 널과 못 머리를 세지요. 앞에 세 송이가 보이고, 집안의 전통을 모르는 사람의 관찰을 허락하신다면 잘 놓인 것 같습니다. 세 번째가 조금 더 높아서 안내하는 것 같아요.
-DON ALFREDO: Una guida, che bella immagine, e non lo dico per cortesia. Io ho ricevuto il mio piatto con tre rose per quattro anni di fila, e non ho mai chiesto perché, e Lei, da giovane ospite, sa che chiedere, qui, è un modo per smettere di ricevere. Mi permetta di mangiare il mio brodo, che si fredda.
-> 안내라, 아름다운 이미지네요, 예의로 하는 말이 아닙니다. 저는 사 년 연속 장미 세 송이가 놓인 접시를 받았고 이유를 물은 적이 없습니다. 젊은 손님은 아시겠지만 여기서 묻는다는 건 받기를 그만두는 한 방법이지요. 식어 가는 국물을 먹게 해 주세요.
-MATTEO: Io, invece, ammetto di essere curioso, perché guardando intorno trovo che il numero cambia da persona a persona: la signora in grigio due, l'ingegnere tre, i coniugi di Siena una e una, e la Contessa e il dottor Pellegatta nessuna, soltanto un ramo di cipresso. Sembra una piccola contabilità, no?
-> 저는 호기심을 인정해요. 둘러보니 개수가 사람마다 달라요. 회색 옷의 부인은 둘, 기술자 분은 셋, 시에나에서 온 부부는 하나씩, 백작부인과 펠레가타 박사님은 없고 사이프러스 가지뿐이에요. 작은 회계 같지 않나요?
-LUCA: Una contabilità, Rinaldi, se vuole, ma un conto senza intestazione, e io sono abituato a non fidarmi dei conti che non dicono a chi appartengono. Può darsi che una parte dipenda da quante rose la Contessa aveva ordinato, o dalle mani di Rosanna che le ha divise al momento.
-> 회계라고 하자면 그렇지만 머리글 없는 계산입니다, 리날디 씨. 저는 누구 것인지 말하지 않는 계산은 믿지 않는 데 익숙합니다. 일부는 백작부인이 주문한 장미 수에 달렸을 수도 있고 로산나가 그 자리에서 나눈 손길에 달렸을 수도 있어요.
-MATTEO: Ferrante, Lei è un uomo prudente, e lo prendo come un complimento: la prudenza ha sempre fatto la mia fortuna in banca. Però le dico una cosa che ho visto stamattina, passando davanti alla cappella: un nastro grigio. Mai visto prima.
-> 페란테 씨는 신중한 분이고 칭찬으로 듣겠습니다. 신중함이 은행에서 제 행운을 만들어 왔으니까요. 하지만 오늘 아침 예배당 앞을 지나며 본 걸 말씀드릴게요. 회색 리본이요. 전엔 본 적이 없어요.
-LUCA: Un nastro grigio è un nastro grigio, e prima di chiamarlo segno guardo il suo contorno: se lo ha portato la fioraia o un ospite, se è di seta o di cotone, se il vento lo ha spostato. Io mi guardo bene dall'avere teorie su un nastro, ma mi ricordo il colore e lo scrivo, senza commento, nel mio taccuino interiore.
-> 회색 리본은 회색 리본이고, 신호라고 부르기 전에 그 윤곽을 봅니다. 꽃집 주인이 가져왔는지 손님이 가져왔는지, 비단인지 면인지, 바람이 옮겼는지요. 리본에 이론을 세우지는 않지만 색을 기억하고 논평 없이 제 속의 수첩에 적습니다.
-DON ALFREDO: «Taccuino interiore»: Lei è un restauratore con l'anima di un confessore. Ora basta, ragazzi miei, perché la Contessa sta entrando e quando entra lei, il silenzio è già sui piatti. Guardate tutti la sedia in fondo, e fate come me: chiudete un attimo gli occhi.
-> «내면의 수첩», 복원가에 고해신부의 영혼을 가지셨군요. 이제 그만들 해요. 백작부인이 들어오고 계시고, 부인이 들어오면 침묵은 이미 접시 위에 있습니다. 모두 끝의 의자를 보시고, 저처럼 잠깐 눈을 감으세요.
-CONTESSA: Amici miei, buonasera ancora, e grazie di essere tornati: seconda sera, come da calendario, e come sempre la nostra sedia è con noi. Una nota soltanto: quest'anno ho voluto che alcuni di voi avessero rose diverse dalle altre, e non per distinzione, ma perché una tavola, con venticinque piatti tutti uguali, assomiglia a una cartolina.
-> 친구들, 다시 한번 안녕하세요, 돌아와 줘서 고마워요. 일정대로 둘째 저녁이고 늘 그렇듯 우리의 의자도 함께 있어요. 한 가지만요. 올해는 여러분 중 몇 분에게 다른 사람과 다른 장미를 드리고 싶었어요. 구별하려는 게 아니라 접시 스물다섯 개가 똑같은 식탁은 엽서 같아서입니다.
-LUCA: Una tavola come una cartolina, Contessa: mi sembra una definizione perfetta di ciò che non si vorrebbe mai ricevere. Se mi permette, un brindisi sobrio alla varietà, che porta sorprese e vieta la noia.
-> 엽서 같은 식탁이라, 백작부인, 누구도 받고 싶지 않은 것의 완벽한 정의네요. 허락하신다면 놀라움을 가져오고 지루함을 금하는 다양성을 위해 소박하게 건배를 올리고 싶습니다.
-CONTESSA: Alla varietà, allora, ma sempre in silenzio, come si fa qui: il vetro non suona e lo sguardo basta. Rosanna, il risotto allo zafferano, e che nessuno chieda il bis prima che l'abbia detto Don Alfredo.
-> 그렇다면 다양성을 위하여, 하지만 여기서 하듯 늘 침묵 속에서요. 유리는 소리 내지 않고 눈길이면 충분해요. 로산나, 사프란 리조또를 내고, 돈 알프레도가 말하기 전에는 아무도 더 달라고 하지 마세요.
-DON ALFREDO: Un'autorità che accetto di cuore, Contessa, e, con il Suo permesso, anche di stomaco. Mangiamo, amici, e lasciamo che i fiori ci guardino mangiare.
-> 진심으로, 그리고 허락하신다면 위장으로도 받아들이는 권위예요, 백작부인. 먹읍시다, 친구들, 꽃들이 우리가 먹는 걸 보게 둡시다.
-MATTEO: Una battuta degna di un oratorio: i fiori che ci guardano mangiare, e noi che non sappiamo quanti ne contiamo. Ferrante, al prossimo giro di pane, mi dica se anche a Lei si è aperto il bocciolo, perché il mio, per ora, non si muove.
-> 오라토리오에 어울리는 말이네요. 우리가 먹는 걸 지켜보는 꽃들과, 얼마나 되는지 모르는 채 세는 우리. 페란테 씨, 다음 빵 차례에 당신 봉오리가 피었는지 알려 주세요. 제 건 아직 안 움직이거든요.
-LUCA: Il mio si è appena aperto di un millimetro, Rinaldi, e le dico la verità: non so se sia l'umidità, il caldo o la Sua attenzione. Un fiore che comincia ad aprirsi sotto gli occhi di troppi, di solito, è un fiore che ha capito di essere osservato.
-> 제 건 방금 일 밀리미터 열렸어요, 리날디 씨. 솔직히 습기인지 열기인지 당신의 시선인지 모르겠어요. 너무 많은 눈 아래서 열리기 시작하는 꽃은 보통 자기가 관찰당한다는 걸 안 꽃이죠.
+ROSANNA: Signori, prego, si accomodino pure ai loro posti:
+> 여러분, 자리에 편히 앉으세요.
+ROSANNA: la Contessa ha deciso che stasera il vino si versa a destra e il pane, come sempre, a sinistra.
+> 백작부인께서 오늘은 와인은 오른쪽에서, 빵은 늘 그렇듯 왼쪽에서 따르라고 하셨어요.
+ROSANNA: Signor Ferrante, il Suo posto è questo, tra Don Alfredo e il signor Rinaldi, e, se mi permette,
+> 페란테 씨 자리는 여기, 돈 알프레도와 리날디 씨 사이입니다.
+ROSANNA: la rosa è chiusa perché il bocciolo, con il caldo della limonaia, si apre da solo durante la cena.
+> 그리고 장미가 닫혀 있는 건 온실의 열기에 봉오리가 식사 중에 저절로 피기 때문이에요.
+DON ALFREDO: Caro Ferrante, si sieda, che siamo qui per mangiare e non per leggere i fiori.
+> 페란테 씨, 앉으세요, 우리는 먹으러 왔지 꽃을 읽으러 온 게 아닙니다.
+DON ALFREDO: Ma vedo che li guarda, e vedo che li conta: lo fa chi ha l'abitudine di tenere in mente numeri.
+> 그래도 보고 세는 게 보이는군요. 숫자를 머릿속에 두는 습관이 있는 사람이 하는 일입니다.
+DON ALFREDO: Io, per esempio, ne ho tre davanti a me, e non so se sia una benedizione o un'ammonizione.
+> 저는 예를 들어 제 앞에 세 송이가 있는데 축복인지 경고인지 모르겠어요.
+LUCA: Ho il vizio dei restauratori, Don Alfredo: contiamo le crepe, le assi, le teste dei chiodi.
+> 복원가의 버릇입니다, 돈 알프레도. 금과 널과 못 머리를 세지요.
+LUCA: Di rose ne vedo tre davanti a Lei,
+> 앞에 세 송이가 보이고,
+LUCA: e se mi permette un'osservazione da persona che non conosce le tradizioni di casa, mi sembrano ben messe:
+> 집안의 전통을 모르는 사람의 관찰을 허락하신다면 잘 놓인 것 같습니다.
+LUCA: la terza è appena più alta delle altre, come se facesse da guida.
+> 세 번째가 조금 더 높아서 안내하는 것 같아요.
+DON ALFREDO: Una guida, che bella immagine, e non lo dico per cortesia.
+> 안내라, 아름다운 이미지네요, 예의로 하는 말이 아닙니다.
+DON ALFREDO: Io ho ricevuto il mio piatto con tre rose per quattro anni di fila,
+> 저는 사 년 연속 장미 세 송이가 놓인 접시를 받았고
+DON ALFREDO: e non ho mai chiesto perché, e Lei, da giovane ospite, sa che chiedere, qui,
+> 이유를 물은 적이 없습니다. 젊은 손님은 아시겠지만 여기서
+DON ALFREDO: è un modo per smettere di ricevere. Mi permetta di mangiare il mio brodo, che si fredda.
+> 묻는다는 건 받기를 그만두는 한 방법이지요. 식어 가는 국물을 먹게 해 주세요.
+MATTEO: Io, invece, ammetto di essere curioso, perché guardando intorno trovo che il numero cambia da persona a persona:
+> 저는 호기심을 인정해요. 둘러보니 개수가 사람마다 달라요. 회색 옷의 부인은 둘,
+MATTEO: la signora in grigio due, l'ingegnere tre, i coniugi di Siena una e una,
+> 기술자 분은 셋, 시에나에서 온 부부는 하나씩,
+MATTEO: e la Contessa e il dottor Pellegatta nessuna, soltanto un ramo di cipresso. Sembra una piccola contabilità, no?
+> 백작부인과 펠레가타 박사님은 없고 사이프러스 가지뿐이에요. 작은 회계 같지 않나요?
+LUCA: Una contabilità, Rinaldi, se vuole, ma un conto senza intestazione,
+> 회계라고 하자면 그렇지만 머리글 없는 계산입니다,
+LUCA: e io sono abituato a non fidarmi dei conti che non dicono a chi appartengono.
+> 리날디 씨. 저는 누구 것인지 말하지 않는 계산은 믿지 않는 데 익숙합니다.
+LUCA: Può darsi che una parte dipenda da quante rose la Contessa aveva ordinato, o dalle mani di Rosanna che le ha divise al momento.
+> 일부는 백작부인이 주문한 장미 수에 달렸을 수도 있고 로산나가 그 자리에서 나눈 손길에 달렸을 수도 있어요.
+MATTEO: Ferrante, Lei è un uomo prudente, e lo prendo come un complimento: la prudenza ha sempre fatto la mia fortuna in banca.
+> 페란테 씨는 신중한 분이고 칭찬으로 듣겠습니다. 신중함이 은행에서 제 행운을 만들어 왔으니까요.
+MATTEO: Però le dico una cosa che ho visto stamattina, passando davanti alla cappella: un nastro grigio. Mai visto prima.
+> 하지만 오늘 아침 예배당 앞을 지나며 본 걸 말씀드릴게요. 회색 리본이요. 전엔 본 적이 없어요.
+LUCA: Un nastro grigio è un nastro grigio, e prima di chiamarlo segno guardo il suo contorno:
+> 회색 리본은 회색 리본이고, 신호라고 부르기 전에 그 윤곽을 봅니다.
+LUCA: se lo ha portato la fioraia o un ospite, se è di seta o di cotone,
+> 꽃집 주인이 가져왔는지 손님이 가져왔는지,
+LUCA: se il vento lo ha spostato.
+> 비단인지 면인지, 바람이 옮겼는지요.
+LUCA: Io mi guardo bene dall'avere teorie su un nastro, ma mi ricordo il colore e lo scrivo, senza commento, nel mio taccuino interiore.
+> 리본에 이론을 세우지는 않지만 색을 기억하고 논평 없이 제 속의 수첩에 적습니다.
+DON ALFREDO: «Taccuino interiore»: Lei è un restauratore con l'anima di un confessore.
+> «내면의 수첩», 복원가에 고해신부의 영혼을 가지셨군요.
+DON ALFREDO: Ora basta, ragazzi miei, perché la Contessa sta entrando e quando entra lei, il silenzio è già sui piatti.
+> 이제 그만들 해요. 백작부인이 들어오고 계시고, 부인이 들어오면 침묵은 이미 접시 위에 있습니다.
+DON ALFREDO: Guardate tutti la sedia in fondo, e fate come me: chiudete un attimo gli occhi.
+> 모두 끝의 의자를 보시고, 저처럼 잠깐 눈을 감으세요.
+CONTESSA: Amici miei, buonasera ancora, e grazie di essere tornati: seconda sera, come da calendario, e come sempre la nostra sedia è con noi.
+> 친구들, 다시 한번 안녕하세요, 돌아와 줘서 고마워요. 일정대로 둘째 저녁이고 늘 그렇듯 우리의 의자도 함께 있어요.
+CONTESSA: Una nota soltanto: quest'anno ho voluto che alcuni di voi avessero rose diverse dalle altre,
+> 한 가지만요. 올해는 여러분 중 몇 분에게 다른 사람과 다른 장미를 드리고 싶었어요.
+CONTESSA: e non per distinzione, ma perché una tavola, con venticinque piatti tutti uguali, assomiglia a una cartolina.
+> 구별하려는 게 아니라 접시 스물다섯 개가 똑같은 식탁은 엽서 같아서입니다.
+LUCA: Una tavola come una cartolina, Contessa: mi sembra una definizione perfetta di ciò che non si vorrebbe mai ricevere.
+> 엽서 같은 식탁이라, 백작부인, 누구도 받고 싶지 않은 것의 완벽한 정의네요.
+LUCA: Se mi permette, un brindisi sobrio alla varietà, che porta sorprese e vieta la noia.
+> 허락하신다면 놀라움을 가져오고 지루함을 금하는 다양성을 위해 소박하게 건배를 올리고 싶습니다.
+CONTESSA: Alla varietà, allora, ma sempre in silenzio, come si fa qui: il vetro non suona e lo sguardo basta.
+> 그렇다면 다양성을 위하여, 하지만 여기서 하듯 늘 침묵 속에서요. 유리는 소리 내지 않고 눈길이면 충분해요.
+CONTESSA: Rosanna, il risotto allo zafferano, e che nessuno chieda il bis prima che l'abbia detto Don Alfredo.
+> 로산나, 사프란 리조또를 내고, 돈 알프레도가 말하기 전에는 아무도 더 달라고 하지 마세요.
+DON ALFREDO: Un'autorità che accetto di cuore, Contessa, e, con il Suo permesso, anche di stomaco.
+> 진심으로, 그리고 허락하신다면 위장으로도 받아들이는 권위예요, 백작부인.
+DON ALFREDO: Mangiamo, amici, e lasciamo che i fiori ci guardino mangiare.
+> 먹읍시다, 친구들, 꽃들이 우리가 먹는 걸 보게 둡시다.
+MATTEO: Una battuta degna di un oratorio: i fiori che ci guardano mangiare, e noi che non sappiamo quanti ne contiamo.
+> 오라토리오에 어울리는 말이네요. 우리가 먹는 걸 지켜보는 꽃들과, 얼마나 되는지 모르는 채 세는 우리.
+MATTEO: Ferrante, al prossimo giro di pane, mi dica se anche a Lei si è aperto il bocciolo,
+> 페란테 씨, 다음 빵 차례에 당신 봉오리가 피었는지 알려 주세요.
+MATTEO: perché il mio, per ora, non si muove.
+> 제 건 아직 안 움직이거든요.
+LUCA: Il mio si è appena aperto di un millimetro, Rinaldi, e le dico la verità:
+> 제 건 방금 일 밀리미터 열렸어요, 리날디 씨.
+LUCA: non so se sia l'umidità, il caldo o la Sua attenzione.
+> 솔직히 습기인지 열기인지 당신의 시선인지 모르겠어요.
+LUCA: Un fiore che comincia ad aprirsi sotto gli occhi di troppi, di solito, è un fiore che ha capito di essere osservato.
+> 너무 많은 눈 아래서 열리기 시작하는 꽃은 보통 자기가 관찰당한다는 걸 안 꽃이죠.
 
 # SCENE 9 — LA ROSA BIANCA
-ROSANNA: La Contessa chiede a tutti di alzarsi per il caffè nella sala accanto, e di lasciare i piatti dove sono: stasera, per un'eccezione, le rose del tavolo non si portano via e restano fino a domattina, perché Cesare le raccoglierà lui. Procediamo, signori, in ordine inverso a quello di arrivo, come d'abitudine.
-> 백작부인께서 모두 일어나 옆 홀에서 커피를 들고 접시는 그대로 두라고 하십니다. 오늘 밤은 예외로 식탁의 장미는 가져가지 않고 내일 아침까지 두며, 체사레가 직접 거둘 거예요. 여러분, 늘 그렇듯 도착의 역순으로 가시죠.
-PELLEGATTA: Signor Ferrante, Lei esce per ultimo con Rinaldi, e io con la Contessa, secondo la lista. Le chiedo soltanto di non attardarsi vicino al tavolo: la sala deve essere chiusa prima che la lanterna si spenga, e Cesare è molto puntuale con le chiavi.
-> 페란테 씨, 명단대로 당신은 리날디 씨와 마지막으로 나가시고 저는 백작부인과 함께합니다. 식탁 가까이에서 지체하지 말아 주세요. 등불이 꺼지기 전에 홀을 닫아야 하고 체사레는 열쇠에 아주 정확합니다.
-LUCA: Non mi attardo, dottor Pellegatta, e Le prometto che andrò dritto alla porta senza guardare nessun piatto. Rinaldi, dopo di Lei, che io mi fermo un attimo ad allacciarmi la scarpa.
-> 지체하지 않습니다, 펠레가타 박사님, 어떤 접시도 보지 않고 곧장 문으로 가겠다고 약속드립니다. 리날디 씨, 먼저 가세요. 저는 잠깐 구두끈을 매고 갈게요.
-MATTEO: Si allacci pure, Ferrante, io vado a farmi dare del caffè corto da Rosanna, che qui lo fanno quasi bene. A tra un attimo, e non si perda nella limonaia, che al buio fa un effetto strano.
-> 마음껏 매세요, 페란테 씨. 저는 로산나에게 짧은 커피를 받으러 갑니다. 여기선 거의 제대로 만들거든요. 곧 봬요, 그리고 온실에서 길을 잃지 마세요, 어둠 속에선 이상한 느낌이 드니까요.
-LUCA: Ho tre secondi, quattro al massimo, e non li uso per toccare niente: guardo soltanto, da fermo, quello che la luce della lanterna lascia vedere. La sedia vuota, in fondo al tavolo, è al suo posto, il piatto davanti è lo stesso della scorsa settimana, con il bicchiere pieno. Ma sul sedile, appoggiata di traverso, c'è una rosa. È bianca.
-> 삼 초, 길어야 사 초이고 아무것도 만지지 않고 가만히 서서 등불이 보여 주는 것만 봅니다. 식탁 끝의 빈 의자는 제자리에 있고, 앞의 접시도 지난주와 같으며 잔은 가득합니다. 그런데 좌석 위에 장미 한 송이가 가로로 놓여 있습니다. 흰색이에요.
-CONTESSA: Signor Ferrante, la sala si chiude, e lei è ancora qui con una scarpa slacciata. Non si preoccupi, non c'è fretta, ma c'è un ordine, e l'ordine, nelle case come la mia, è la prima forma di cortesia.
-> 페란테 씨, 홀을 닫는데 구두끈이 풀린 채 아직 여기 계시네요. 걱정 마세요, 서두를 건 없지만 질서가 있고, 제 집 같은 집에서 질서는 예의의 첫 번째 형태예요.
-LUCA: Mi scuso, Contessa, ho fatto più lentamente di quanto volessi: i nodi, come i restauri, si fanno meglio senza fretta. Mi era sembrato di vedere un fiore sul sedile, laggiù, ma con la luce della lanterna può essere un'ombra, e io non vorrei confondere un'ombra con un fiore.
-> 죄송합니다, 백작부인, 생각보다 느리게 했어요. 매듭도 복원도 서두르지 않을 때 더 잘 되니까요. 저기 부인의 자리를 봤다고 확신했는데, 이제 부인과 함께 보니 저든 다른 누구든 거기에 꽃을 놓았다고 말할 수 없겠네요.
-CONTESSA: Quel fiore non l'ho messo io, signor Ferrante, e le dico che, se avesse un'ombra di dubbio, la mia faccia glielo mostrerebbe. Pellegatta, lei ha dato ordini a Rosanna per un fiore bianco?
-> 그 꽃은 제가 놓지 않았어요, 페란테 씨. 의심의 그림자라도 있다면 제 얼굴이 보여 드릴 거예요. 펠레가타, 로산나에게 흰 꽃을 지시한 적이 있나요?
-PELLEGATTA: Nessun ordine, Contessa, né a Rosanna né a Cesare, né ai fornitori: bianche, in questa casa, non ne entrano da quando c'è lei. Qualcuno è stato nella sala dopo le sette, e lei lo sa, e io lo so, ma non vorrei dirlo davanti a un ospite.
-> 지시한 적 없습니다, 백작부인, 로산나에게도 체사레에게도 납품업자에게도요. 부인이 계신 뒤로 이 집에 흰 꽃은 들어온 적이 없습니다. 일곱 시 이후에 누군가 홀에 있었고 부인도 저도 아시지만, 손님 앞에서 말씀드리고 싶지는 않습니다.
-CONTESSA: Allora non lo dica, e lo diremo domani. Signor Ferrante, la prego di uscire con me, e di non raccontare a nessuno, nemmeno al Suo amico Rinaldi, quello che ha visto stasera: gli ospiti, qui, vedono molto e dimenticano, per cortesia, quasi tutto.
-> 그럼 말하지 마시고 내일 하죠. 페란테 씨, 저와 함께 나가 주시고, 오늘 밤 보신 것을 아무에게도, 친구 리날디 씨에게도 이야기하지 말아 주세요. 여기서 손님들은 많은 걸 보고 예의로 거의 전부를 잊습니다.
-ROSANNA: Contessa, scusi, il Suo scialle: la sala è fredda, e la lanterna ha fatto un po' di fumo. Signor Ferrante, prenda anche il suo cappotto, che di notte, sulla strada, il vento della valle ha i denti.
-> 백작부인, 죄송하지만 숄이요. 홀이 차고 등불이 연기를 좀 냈어요. 페란테 씨도 외투를 챙기세요, 밤에 길에서는 골짜기 바람에 이빨이 있어요.
-CONTESSA: Grazie, Rosanna, e porti anche un panno a Cesare per le mani: domattina il lavoro è lungo. E tenga la sala com'è, senza toccare niente, fino a quando lo dirò io.
-> 고마워요, 로산나, 체사레에게도 손 닦을 천을 가져다줘요. 내일 아침 일이 길어요. 홀은 제가 말할 때까지 아무것도 건드리지 말고 지금 그대로 두세요.
+ROSANNA: La Contessa chiede a tutti di alzarsi per il caffè nella sala accanto,
+> 백작부인께서 모두 일어나 옆 홀에서 커피를 들고 접시는
+ROSANNA: e di lasciare i piatti dove sono: stasera, per un'eccezione,
+> 그대로 두라고 하십니다.
+ROSANNA: le rose del tavolo non si portano via e restano fino a domattina, perché Cesare le raccoglierà lui.
+> 오늘 밤은 예외로 식탁의 장미는 가져가지 않고 내일 아침까지 두며, 체사레가 직접 거둘 거예요.
+ROSANNA: Procediamo, signori, in ordine inverso a quello di arrivo, come d'abitudine.
+> 여러분, 늘 그렇듯 도착의 역순으로 가시죠.
+PELLEGATTA: Signor Ferrante, Lei esce per ultimo con Rinaldi, e io con la Contessa, secondo la lista.
+> 페란테 씨, 명단대로 당신은 리날디 씨와 마지막으로 나가시고 저는 백작부인과 함께합니다.
+PELLEGATTA: Le chiedo soltanto di non attardarsi vicino al tavolo: la sala deve essere chiusa prima che la lanterna si spenga,
+> 식탁 가까이에서 지체하지 말아 주세요. 등불이 꺼지기 전에 홀을 닫아야
+PELLEGATTA: e Cesare è molto puntuale con le chiavi.
+> 하고 체사레는 열쇠에 아주 정확합니다.
+LUCA: Non mi attardo, dottor Pellegatta, e Le prometto che andrò dritto alla porta senza guardare nessun piatto.
+> 지체하지 않습니다, 펠레가타 박사님, 어떤 접시도 보지 않고 곧장 문으로 가겠다고 약속드립니다.
+LUCA: Rinaldi, dopo di Lei, che io mi fermo un attimo ad allacciarmi la scarpa.
+> 리날디 씨, 먼저 가세요. 저는 잠깐 구두끈을 매고 갈게요.
+MATTEO: Si allacci pure, Ferrante, io vado a farmi dare del caffè corto da Rosanna, che qui lo fanno quasi bene.
+> 마음껏 매세요, 페란테 씨. 저는 로산나에게 짧은 커피를 받으러 갑니다. 여기선 거의 제대로 만들거든요.
+MATTEO: A tra un attimo, e non si perda nella limonaia, che al buio fa un effetto strano.
+> 곧 봬요, 그리고 온실에서 길을 잃지 마세요, 어둠 속에선 이상한 느낌이 드니까요.
+LUCA: Ho tre secondi, quattro al massimo, e non li uso per toccare niente: guardo soltanto, da fermo,
+> 삼 초, 길어야 사 초이고 아무것도 만지지 않고 가만히 서서 등불이 보여 주는 것만 봅니다.
+LUCA: quello che la luce della lanterna lascia vedere.
+> 식탁 끝의
+LUCA: La sedia vuota, in fondo al tavolo, è al suo posto, il piatto davanti è lo stesso della scorsa settimana, con il bicchiere pieno.
+> 빈 의자는 제자리에 있고, 앞의 접시도 지난주와 같으며 잔은 가득합니다.
+LUCA: Ma sul sedile, appoggiata di traverso, c'è una rosa. È bianca.
+> 그런데 좌석 위에 장미 한 송이가 가로로 놓여 있습니다. 흰색이에요.
+CONTESSA: Signor Ferrante, la sala si chiude, e lei è ancora qui con una scarpa slacciata.
+> 페란테 씨, 홀을 닫는데 구두끈이 풀린 채 아직 여기 계시네요.
+CONTESSA: Non si preoccupi, non c'è fretta, ma c'è un ordine, e l'ordine, nelle case come la mia, è la prima forma di cortesia.
+> 걱정 마세요, 서두를 건 없지만 질서가 있고, 제 집 같은 집에서 질서는 예의의 첫 번째 형태예요.
+LUCA: Mi scuso, Contessa, ho fatto più lentamente di quanto volessi: i nodi, come i restauri, si fanno meglio senza fretta.
+> 죄송합니다, 백작부인, 생각보다 느리게 했어요. 매듭도 복원도 서두르지 않을 때 더 잘 되니까요.
+LUCA: Mi era sembrato di vedere un fiore sul sedile, laggiù,
+> 저기 부인의 자리를 봤다고 확신했는데,
+LUCA: ma con la luce della lanterna può essere un'ombra, e io non vorrei confondere un'ombra con un fiore.
+> 이제 부인과 함께 보니 저든 다른 누구든 거기에 꽃을 놓았다고 말할 수 없겠네요.
+CONTESSA: Quel fiore non l'ho messo io, signor Ferrante, e le dico che, se avesse un'ombra di dubbio, la mia faccia glielo mostrerebbe.
+> 그 꽃은 제가 놓지 않았어요, 페란테 씨. 의심의 그림자라도 있다면 제 얼굴이 보여 드릴 거예요.
+CONTESSA: Pellegatta, lei ha dato ordini a Rosanna per un fiore bianco?
+> 펠레가타, 로산나에게 흰 꽃을 지시한 적이 있나요?
+PELLEGATTA: Nessun ordine, Contessa, né a Rosanna né a Cesare, né ai fornitori: bianche, in questa casa, non ne entrano da quando c'è lei.
+> 지시한 적 없습니다, 백작부인, 로산나에게도 체사레에게도 납품업자에게도요. 부인이 계신 뒤로 이 집에 흰 꽃은 들어온 적이 없습니다.
+PELLEGATTA: Qualcuno è stato nella sala dopo le sette, e lei lo sa, e io lo so, ma non vorrei dirlo davanti a un ospite.
+> 일곱 시 이후에 누군가 홀에 있었고 부인도 저도 아시지만, 손님 앞에서 말씀드리고 싶지는 않습니다.
+CONTESSA: Allora non lo dica, e lo diremo domani.
+> 그럼 말하지 마시고 내일 하죠.
+CONTESSA: Signor Ferrante, la prego di uscire con me, e di non raccontare a nessuno,
+> 페란테 씨, 저와 함께 나가 주시고, 오늘 밤 보신 것을 아무에게도,
+CONTESSA: nemmeno al Suo amico Rinaldi, quello che ha visto stasera: gli ospiti, qui, vedono molto e dimenticano, per cortesia, quasi tutto.
+> 친구 리날디 씨에게도 이야기하지 말아 주세요. 여기서 손님들은 많은 걸 보고 예의로 거의 전부를 잊습니다.
+ROSANNA: Contessa, scusi, il Suo scialle: la sala è fredda, e la lanterna ha fatto un po' di fumo.
+> 백작부인, 죄송하지만 숄이요. 홀이 차고 등불이 연기를 좀 냈어요.
+ROSANNA: Signor Ferrante, prenda anche il suo cappotto, che di notte, sulla strada, il vento della valle ha i denti.
+> 페란테 씨도 외투를 챙기세요, 밤에 길에서는 골짜기 바람에 이빨이 있어요.
+CONTESSA: Grazie, Rosanna, e porti anche un panno a Cesare per le mani: domattina il lavoro è lungo.
+> 고마워요, 로산나, 체사레에게도 손 닦을 천을 가져다줘요. 내일 아침 일이 길어요.
+CONTESSA: E tenga la sala com'è, senza toccare niente, fino a quando lo dirò io.
+> 홀은 제가 말할 때까지 아무것도 건드리지 말고 지금 그대로 두세요.
 
-LUCA: Come desidera, Contessa: io sono un ospite che dimentica con una certa disciplina. Un'ultima parola, se posso, e la dico per una ragione che riguarda i fiori e non i fatti: la rosa non è fresca di giornata, il taglio è più vecchio, e il gambo, se non sbaglio, è stato tenuto in un panno umido.
-> 원하시는 대로 하겠습니다, 백작부인. 저는 나름의 규율로 잊는 손님입니다. 한마디만 더 허락하신다면, 사실이 아니라 꽃에 관한 이유로 말씀드립니다. 그 장미는 오늘 자 것이 아니고 절단면이 더 오래됐으며, 제가 틀리지 않다면 줄기는 젖은 천에 싸여 있었습니다.
-CONTESSA: Quindi qualcuno l'ha portata da fuori, con cura, e l'ha lasciata lì per me, o per lei, o per nessuno. Esca, signor Ferrante, che la lanterna ha già parlato abbastanza per stasera.
-> 그러니 누군가 밖에서 정성스레 가져와서 저를 위해, 아니면 당신을 위해, 아니면 아무도 위하지 않고 거기에 둔 거네요. 나가세요, 페란테 씨, 등불은 오늘 밤 할 말을 이미 충분히 했어요.
+LUCA: Come desidera, Contessa: io sono un ospite che dimentica con una certa disciplina.
+> 원하시는 대로 하겠습니다, 백작부인. 저는 나름의 규율로 잊는 손님입니다.
+LUCA: Un'ultima parola, se posso, e la dico per una ragione che riguarda i fiori e non i fatti:
+> 한마디만 더 허락하신다면, 사실이 아니라 꽃에 관한 이유로 말씀드립니다.
+LUCA: la rosa non è fresca di giornata, il taglio è più vecchio, e il gambo, se non sbaglio,
+> 그 장미는 오늘 자 것이 아니고 절단면이 더 오래됐으며, 제가 틀리지 않다면
+LUCA: è stato tenuto in un panno umido.
+> 줄기는 젖은 천에 싸여 있었습니다.
+CONTESSA: Quindi qualcuno l'ha portata da fuori, con cura, e l'ha lasciata lì per me, o per lei, o per nessuno.
+> 그러니 누군가 밖에서 정성스레 가져와서 저를 위해, 아니면 당신을 위해, 아니면 아무도 위하지 않고 거기에 둔 거네요.
+CONTESSA: Esca, signor Ferrante, che la lanterna ha già parlato abbastanza per stasera.
+> 나가세요, 페란테 씨, 등불은 오늘 밤 할 말을 이미 충분히 했어요.
 
 # SCENE 10 — L'AVVOCATO DEL DIAVOLO
-CAMILLA: Sei uscito alle dieci e quaranta, e ti vedo bianco in volto, Luca: tieni, il termos, bevi, e comincia dalla baseline. Poi ti passo Dario, che ha preparato una lista di obiezioni lunga come un menù di nozze.
-> 열 시 사십 분에 나왔고 얼굴이 하얘, 루카. 자, 보온병, 마시고 기준선부터 시작해. 그다음 결혼식 메뉴만큼 긴 반론 목록을 준비한 다리오에게 넘겨줄게.
-LUCA: Grazie, il caffè lo accetto senza condizioni. La baseline era una rosa nera per piatto, sabato scorso. Stasera, invece: Don Alfredo tre, l'ingegnere tre, la signora in grigio due, un signore con il papillon due, i coniugi di Siena una e una, la Contessa e Pellegatta nessuna rosa e soltanto un ramo di cipresso, e per me e Rinaldi un bocciolo chiuso con cipresso.
-> 고마워, 커피는 조건 없이 받아들일게. 기준선은 지난 토요일 접시당 검은 장미 한 송이였어. 오늘 밤은 돈 알프레도 셋, 기술자 셋, 회색 옷의 부인 둘, 나비넥타이 신사 둘, 시에나 부부 하나씩, 백작부인과 펠레가타는 장미 없이 사이프러스 가지만, 나와 리날디는 닫힌 봉오리와 사이프러스.
-DARIO: Eccomi, Luca, in vivavoce e con la bocca piena di fantasia: la mia prima ipotesi è «la Contessa ha ordinato trenta rose e le ha distribuite finché sono finite», che è la spiegazione più noiosa, e per questo la più forte. Una rosa, in cucina, è come un'acciuga: se è finita, è finita, e nessuno chiede perché.
-> 저 왔어요, 루카, 스피커폰으로, 상상력으로 입이 가득 찬 채로요. 제 첫 가설은 «백작부인이 장미 서른 송이를 주문해서 떨어질 때까지 나눠 줬다»인데, 가장 지루한 설명이라 가장 강해요. 주방에서 장미는 멸치 같아요. 끝나면 끝난 거고 아무도 이유를 묻지 않죠.
-CAMILLA: Va bene, la mettiamo in cima alla colonna dell'alternativa, e la verifichiamo. Se fosse soltanto la scorta, le rose più numerose sarebbero a caso: invece sono quasi tutte da chi siede vicino alla Contessa o da chi ha un'età avanzata, e questo, per un errore di fornitura, sarebbe una coincidenza curiosa.
-> 좋아, 대안 칸 맨 위에 올리고 검증하자. 단순한 재고라면 많은 장미는 무작위로 갔겠지만, 거의 다 백작부인 가까이 앉았거나 나이 많은 사람들한테 갔어. 공급 실수라면 신기한 우연이야.
-DARIO: Seconda ipotesi, allora, e questa è già più piccante: il numero di rose è l'anzianità. Chi c'è da dieci anni ha tre rose, chi da cinque due, chi da uno una, e chi è nuovo un bocciolo. Don Alfredo e l'ingegnere sono vecchi soci, e i coniugi di Siena sono di prima o seconda generazione.
-> 두 번째 가설은 이미 더 매콤해요. 장미 개수는 연륜이에요. 십 년 된 사람은 셋, 오 년은 둘, 일 년은 하나, 새 사람은 봉오리. 돈 알프레도와 기술자 분은 오래된 회원이고 시에나 부부는 일 세대나 이 세대고요.
-LUCA: Una buona ipotesi, e la tengo. Ma mi sembra che non spieghi due cose: la Contessa e Pellegatta, che non hanno rose, e che sono i soci più vecchi di tutti, e il fatto che sabato scorso il numero era uguale per tutti. Se l'anzianità fosse la regola, una settimana fa le rose sarebbero state già diverse.
-> 좋은 가설이고 유지합니다. 하지만 두 가지를 설명하지 못해요. 장미가 없는데 가장 오래된 회원인 백작부인과 펠레가타, 그리고 지난주에는 모두 개수가 같았다는 사실. 연륜이 규칙이었다면 일주일 전에도 장미가 달랐을 거예요.
-CAMILLA: Ecco la forza del cambiamento nel tempo: una settimana fa tutte uguali, oggi tutte diverse, e in mezzo c'è stato soltanto un evento, cioè la prima sera. Qualcosa ha cambiato lo stato di ogni persona, per questo la mia ipotesi è un'altra: il numero di rose indica quanti ospiti ciascuno ha presentato, e il bocciolo chiuso è chi non è ancora stato presentato da nessuno, cioè voi due.
-> 시간에 따른 변화의 힘이 바로 이거야. 일주일 전에는 모두 같았고 오늘은 모두 다른데, 그 사이에는 사건 하나, 첫 저녁뿐이었어. 무언가가 각자의 상태를 바꿨고, 그래서 내 가설은 달라. 장미 개수는 각자가 소개한 손님 수를 나타내고, 닫힌 봉오리는 아직 아무에게도 소개받지 않은 사람, 즉 너희 둘이야.
-DARIO: Una specie di libro mastro in forma di rose. Mi piace come idea, e ho il dovere di attaccarla: se è un registro dei padrini, perché Don Alfredo ne avrebbe tre quando in giro, con l'età che ha, ne conosce molti meno? E chi, tra i presenti, potrebbe averne portati tre senza che noi lo sapessimo?
-> 장미 모양의 장부 같은 거죠. 아이디어로는 마음에 들지만 공격할 의무가 있어요. 후견인 기록이라면 돈 알프레도가 왜 셋이죠? 나이가 있어서 아는 사람이 훨씬 적을 텐데요. 그리고 참석자 중 누가 우리가 모르게 셋을 데려올 수 있었을까요?
-LUCA: Domanda legittima, e la risposta è: non lo so, e voglio che resti scritto «non lo so». Per questo stasera non ho chiesto niente a nessuno, e domattina, dentro i limiti di Graziani, non farò altro che aspettare che qualcuno parli da sé. Don Alfredo ha detto di aver ricevuto tre rose per quattro anni, e questo mi ricorda la mia ipotesi sull'anzianità, più che quella di Camilla.
-> 정당한 질문이고 답은 «모른다»이며, «모른다»고 적혀 있기를 원해요. 그래서 오늘 밤 누구에게도 묻지 않았고, 내일 아침에는 그라치아니의 한계 안에서 누군가 스스로 말하기를 기다리기만 할 겁니다. 돈 알프레도는 사 년 동안 장미 세 송이를 받았다고 했는데, 그건 카밀라의 가설보다 제 연륜 가설을 떠올리게 해요.
-CAMILLA: Bene, perché «quattro anni di fila» va contro il cambiamento dell'ultima settimana, e noi lo scriviamo come un dato che non quadra. Un codice onesto ha sempre almeno un dato che non quadra, e se non ce l'ha, vuol dire che ce lo siamo costruiti noi. Il grigio del nastro, poi, lo mettiamo in un'altra colonna: potrebbe essere un nuovo ospite, un lutto o un semplice cambio di fornitura.
-> 좋아, «사 년 연속»은 지난주의 변화와 어긋나니까 맞지 않는 데이터로 적어 두자. 정직한 암호에는 항상 맞지 않는 데이터가 적어도 하나 있고, 없다면 우리가 만들어 낸 거야. 리본의 회색은 다른 칸에 넣자. 새 손님일 수도 조문일 수도 단순한 공급 변경일 수도 있어.
-DARIO: Valutazione finale, da analista affamato: dieci su dieci per l'eleganza di entrambe le ipotesi, quattro su dieci per le prove. Direi gradazione C per «registro dei padrini», B per «rose come scorta», C per «anzianità», e un grande punto interrogativo per il nastro grigio. Domenica, a Todi, tua madre mi darà ragione davanti a un piatto di ribollita.
-> 배고픈 분석관의 최종 평가입니다. 두 가설의 우아함에는 십 점 만점에 십 점, 증거에는 사 점. «후견인 장부»는 C 등급, «재고로서의 장미»는 B 등급, «연륜»은 C 등급, 회색 리본에는 커다란 물음표를 붙이겠습니다. 일요일 토디에서 어머님이 리볼리타 앞에서 제 편을 들어 주실 거예요.
-LUCA: Accetto la gradazione, e aggiungo la frase che mi ha detto mio padre oggi: il fiore è una battuta che si dice con le mani. Il problema è che nessuna delle ipotesi spiega ciò che ho visto alla fine, e cioè la rosa bianca sul sedile della sedia vuota, con il gambo avvolto in un panno umido.
-> 등급은 받아들이고 오늘 아버지가 한 말을 덧붙일게. 꽃은 손으로 하는 대사라는 것. 문제는 어느 가설도 마지막에 본 걸 설명하지 못한다는 거야. 빈 의자 좌석 위의 흰 장미, 젖은 천에 싸인 줄기.
-DARIO: Una cosa da analista, però, prima di innamorarci della rosa bianca: anche la rosa bianca può essere una spiegazione banale, per esempio un'ospite che ha portato un fiore da casa e l'ha lasciato sulla sedia per gentilezza. L'avvocato del diavolo, stasera, è questo: non c'è bisogno di un fantasma per spiegare un fiore.
-> 분석관으로서 하나만요. 흰 장미에 반하기 전에, 흰 장미도 평범한 설명일 수 있어요. 예를 들어 한 손님이 집에서 꽃을 가져와 호의로 의자 위에 두었다든가. 오늘 밤 악마의 변호인은 이거예요. 꽃 하나를 설명하는 데 유령은 필요 없다.
-LUCA: Giusta obiezione, e la tengo: ma una gentilezza si lascia davanti a tutti, non avvolta in un panno umido in una sala chiusa dopo le sette. Dario, la scrivo sotto «non confermata», con la domanda a fianco: chi ha avuto accesso alla sala tra le sette e le nove?
-> 정당한 반론이고 간직합니다. 하지만 호의는 모두 앞에 두지, 일곱 시 이후 닫힌 홀에서 젖은 천에 싸서 두지 않아요. 다리오, «확인되지 않음» 아래 옆에 질문을 달아 적을게. 일곱 시와 아홉 시 사이에 누가 홀에 접근할 수 있었나?
+CAMILLA: Sei uscito alle dieci e quaranta, e ti vedo bianco in volto, Luca: tieni, il termos, bevi, e comincia dalla baseline.
+> 열 시 사십 분에 나왔고 얼굴이 하얘, 루카. 자, 보온병, 마시고 기준선부터 시작해.
+CAMILLA: Poi ti passo Dario, che ha preparato una lista di obiezioni lunga come un menù di nozze.
+> 그다음 결혼식 메뉴만큼 긴 반론 목록을 준비한 다리오에게 넘겨줄게.
+LUCA: Grazie, il caffè lo accetto senza condizioni. La baseline era una rosa nera per piatto, sabato scorso.
+> 고마워, 커피는 조건 없이 받아들일게. 기준선은 지난 토요일 접시당 검은 장미 한 송이였어.
+LUCA: Stasera, invece: Don Alfredo tre, l'ingegnere tre, la signora in grigio due, un signore con il papillon due,
+> 오늘 밤은 돈 알프레도 셋, 기술자 셋, 회색 옷의 부인 둘,
+LUCA: i coniugi di Siena una e una, la Contessa e Pellegatta nessuna rosa e soltanto un ramo di cipresso,
+> 나비넥타이 신사 둘, 시에나 부부 하나씩, 백작부인과 펠레가타는 장미 없이 사이프러스 가지만,
+LUCA: e per me e Rinaldi un bocciolo chiuso con cipresso.
+> 나와 리날디는 닫힌 봉오리와 사이프러스.
+DARIO: Eccomi, Luca, in vivavoce e con la bocca piena di fantasia:
+> 저 왔어요, 루카, 스피커폰으로, 상상력으로 입이 가득 찬 채로요.
+DARIO: la mia prima ipotesi è «la Contessa ha ordinato trenta rose e le ha distribuite finché sono finite»,
+> 제 첫 가설은 «백작부인이 장미 서른 송이를 주문해서 떨어질 때까지
+DARIO: che è la spiegazione più noiosa, e per questo la più forte.
+> 나눠 줬다»인데, 가장 지루한 설명이라 가장 강해요.
+DARIO: Una rosa, in cucina, è come un'acciuga: se è finita, è finita, e nessuno chiede perché.
+> 주방에서 장미는 멸치 같아요. 끝나면 끝난 거고 아무도 이유를 묻지 않죠.
+CAMILLA: Va bene, la mettiamo in cima alla colonna dell'alternativa, e la verifichiamo.
+> 좋아, 대안 칸 맨 위에 올리고 검증하자.
+CAMILLA: Se fosse soltanto la scorta, le rose più numerose sarebbero a caso:
+> 단순한 재고라면 많은 장미는 무작위로 갔겠지만,
+CAMILLA: invece sono quasi tutte da chi siede vicino alla Contessa o da chi ha un'età avanzata, e questo,
+> 거의 다 백작부인 가까이 앉았거나 나이 많은 사람들한테 갔어.
+CAMILLA: per un errore di fornitura, sarebbe una coincidenza curiosa.
+> 공급 실수라면 신기한 우연이야.
+DARIO: Seconda ipotesi, allora, e questa è già più piccante: il numero di rose è l'anzianità.
+> 두 번째 가설은 이미 더 매콤해요. 장미 개수는 연륜이에요.
+DARIO: Chi c'è da dieci anni ha tre rose, chi da cinque due, chi da uno una, e chi è nuovo un bocciolo.
+> 십 년 된 사람은 셋, 오 년은 둘, 일 년은 하나, 새 사람은 봉오리.
+DARIO: Don Alfredo e l'ingegnere sono vecchi soci, e i coniugi di Siena sono di prima o seconda generazione.
+> 돈 알프레도와 기술자 분은 오래된 회원이고 시에나 부부는 일 세대나 이 세대고요.
+LUCA: Una buona ipotesi, e la tengo.
+> 좋은 가설이고 유지합니다.
+LUCA: Ma mi sembra che non spieghi due cose: la Contessa e Pellegatta, che non hanno rose,
+> 하지만 두 가지를 설명하지 못해요.
+LUCA: e che sono i soci più vecchi di tutti,
+> 장미가 없는데 가장 오래된 회원인 백작부인과 펠레가타,
+LUCA: e il fatto che sabato scorso il numero era uguale per tutti.
+> 그리고 지난주에는 모두 개수가 같았다는 사실.
+LUCA: Se l'anzianità fosse la regola, una settimana fa le rose sarebbero state già diverse.
+> 연륜이 규칙이었다면 일주일 전에도 장미가 달랐을 거예요.
+CAMILLA: Ecco la forza del cambiamento nel tempo: una settimana fa tutte uguali, oggi tutte diverse,
+> 시간에 따른 변화의 힘이 바로 이거야. 일주일 전에는 모두 같았고
+CAMILLA: e in mezzo c'è stato soltanto un evento, cioè la prima sera.
+> 오늘은 모두 다른데, 그 사이에는 사건 하나, 첫 저녁뿐이었어.
+CAMILLA: Qualcosa ha cambiato lo stato di ogni persona, per questo la mia ipotesi è un'altra:
+> 무언가가 각자의 상태를 바꿨고, 그래서 내 가설은 달라.
+CAMILLA: il numero di rose indica quanti ospiti ciascuno ha presentato,
+> 장미 개수는 각자가 소개한 손님 수를 나타내고,
+CAMILLA: e il bocciolo chiuso è chi non è ancora stato presentato da nessuno, cioè voi due.
+> 닫힌 봉오리는 아직 아무에게도 소개받지 않은 사람, 즉 너희 둘이야.
+DARIO: Una specie di libro mastro in forma di rose.
+> 장미 모양의 장부 같은 거죠.
+DARIO: Mi piace come idea, e ho il dovere di attaccarla: se è un registro dei padrini,
+> 아이디어로는 마음에 들지만 공격할 의무가 있어요. 후견인 기록이라면 돈 알프레도가 왜 셋이죠?
+DARIO: perché Don Alfredo ne avrebbe tre quando in giro, con l'età che ha, ne conosce molti meno?
+> 나이가 있어서 아는 사람이 훨씬 적을 텐데요.
+DARIO: E chi, tra i presenti, potrebbe averne portati tre senza che noi lo sapessimo?
+> 그리고 참석자 중 누가 우리가 모르게 셋을 데려올 수 있었을까요?
+LUCA: Domanda legittima, e la risposta è: non lo so, e voglio che resti scritto «non lo so».
+> 정당한 질문이고 답은 «모른다»이며, «모른다»고 적혀 있기를 원해요.
+LUCA: Per questo stasera non ho chiesto niente a nessuno, e domattina, dentro i limiti di Graziani,
+> 그래서 오늘 밤 누구에게도 묻지 않았고, 내일 아침에는 그라치아니의 한계 안에서
+LUCA: non farò altro che aspettare che qualcuno parli da sé.
+> 누군가 스스로 말하기를 기다리기만 할 겁니다.
+LUCA: Don Alfredo ha detto di aver ricevuto tre rose per quattro anni,
+> 돈 알프레도는 사 년 동안 장미 세 송이를 받았다고 했는데,
+LUCA: e questo mi ricorda la mia ipotesi sull'anzianità, più che quella di Camilla.
+> 그건 카밀라의 가설보다 제 연륜 가설을 떠올리게 해요.
+CAMILLA: Bene, perché «quattro anni di fila» va contro il cambiamento dell'ultima settimana, e noi lo scriviamo come un dato che non quadra.
+> 좋아, «사 년 연속»은 지난주의 변화와 어긋나니까 맞지 않는 데이터로 적어 두자.
+CAMILLA: Un codice onesto ha sempre almeno un dato che non quadra, e se non ce l'ha, vuol dire che ce lo siamo costruiti noi.
+> 정직한 암호에는 항상 맞지 않는 데이터가 적어도 하나 있고, 없다면 우리가 만들어 낸 거야.
+CAMILLA: Il grigio del nastro, poi, lo mettiamo in un'altra colonna: potrebbe essere un nuovo ospite, un lutto o un semplice cambio di fornitura.
+> 리본의 회색은 다른 칸에 넣자. 새 손님일 수도 조문일 수도 단순한 공급 변경일 수도 있어.
+DARIO: Valutazione finale, da analista affamato: dieci su dieci per l'eleganza di entrambe le ipotesi, quattro su dieci per le prove.
+> 배고픈 분석관의 최종 평가입니다. 두 가설의 우아함에는 십 점 만점에 십 점, 증거에는 사 점.
+DARIO: Direi gradazione C per «registro dei padrini», B per «rose come scorta», C per «anzianità», e un grande punto interrogativo per il nastro grigio.
+> «후견인 장부»는 C 등급, «재고로서의 장미»는 B 등급, «연륜»은 C 등급, 회색 리본에는 커다란 물음표를 붙이겠습니다.
+DARIO: Domenica, a Todi, tua madre mi darà ragione davanti a un piatto di ribollita.
+> 일요일 토디에서 어머님이 리볼리타 앞에서 제 편을 들어 주실 거예요.
+LUCA: Accetto la gradazione, e aggiungo la frase che mi ha detto mio padre oggi:
+> 등급은 받아들이고 오늘 아버지가 한 말을 덧붙일게.
+LUCA: il fiore è una battuta che si dice con le mani.
+> 꽃은 손으로 하는 대사라는 것.
+LUCA: Il problema è che nessuna delle ipotesi spiega ciò che ho visto alla fine,
+> 문제는 어느 가설도 마지막에 본 걸 설명하지 못한다는 거야.
+LUCA: e cioè la rosa bianca sul sedile della sedia vuota, con il gambo avvolto in un panno umido.
+> 빈 의자 좌석 위의 흰 장미, 젖은 천에 싸인 줄기.
+DARIO: Una cosa da analista, però, prima di innamorarci della rosa bianca: anche la rosa bianca può essere una spiegazione banale,
+> 분석관으로서 하나만요. 흰 장미에 반하기 전에, 흰 장미도 평범한 설명일 수 있어요.
+DARIO: per esempio un'ospite che ha portato un fiore da casa e l'ha lasciato sulla sedia per gentilezza.
+> 예를 들어 한 손님이 집에서 꽃을 가져와 호의로 의자 위에 두었다든가.
+DARIO: L'avvocato del diavolo, stasera, è questo: non c'è bisogno di un fantasma per spiegare un fiore.
+> 오늘 밤 악마의 변호인은 이거예요. 꽃 하나를 설명하는 데 유령은 필요 없다.
+LUCA: Giusta obiezione, e la tengo: ma una gentilezza si lascia davanti a tutti,
+> 정당한 반론이고 간직합니다. 하지만 호의는 모두 앞에 두지,
+LUCA: non avvolta in un panno umido in una sala chiusa dopo le sette.
+> 일곱 시 이후 닫힌 홀에서 젖은 천에 싸서 두지 않아요.
+LUCA: Dario, la scrivo sotto «non confermata», con la domanda a fianco: chi ha avuto accesso alla sala tra le sette e le nove?
+> 다리오, «확인되지 않음» 아래 옆에 질문을 달아 적을게. 일곱 시와 아홉 시 사이에 누가 홀에 접근할 수 있었나?
 
-CAMILLA: Questo è il dato più importante della serata, perché la baseline di Bianca, con Tina, dice che la fioraia non ha mai portato fiori bianchi in quella casa. Un fiore fuori da una serie chiusa è il segno più forte che esista: qualcuno, in quella sala, ha parlato senza passare dai canali del giardino.
-> 이게 오늘 밤 가장 중요한 데이터야. 티나와 함께 들은 비안카의 기준선이 꽃집 주인은 그 집에 흰 꽃을 가져간 적이 없다고 말하니까. 닫힌 계열 밖의 꽃은 존재하는 가장 강한 신호야. 그 홀에서 누군가 정원의 경로를 거치지 않고 말했다는.
-CAMILLA: Riassumo per la lavagna, in cinque righe, e voi mi correggete. Uno: la baseline di sabato scorso era una rosa nera per piatto. Due: stasera il numero cambia da piatto a piatto, e il bocciolo chiuso compare soltanto per i candidati. Tre: il nastro grigio è nuovo. Quattro: la rosa bianca non rientra in nessun fornitore noto. Cinque: nessuna delle ipotesi supera la gradazione C.
-> 칠판용으로 다섯 줄로 요약할게, 틀리면 고쳐 줘. 하나, 지난 토요일 기준선은 접시당 검은 장미 한 송이. 둘, 오늘은 접시마다 개수가 바뀌고 닫힌 봉오리는 후보에게만 나타남. 셋, 회색 리본은 새것. 넷, 흰 장미는 알려진 어느 납품업자와도 맞지 않음. 다섯, 어떤 가설도 C 등급을 넘지 못함.
-LUCA: Le cinque righe vanno bene, e ne aggiungo una sesta che riguarda me: stasera non ho chiesto niente, non ho toccato niente e non ho fotografato niente. Se domani qualcuno mi chiede che cosa ho fatto, posso rispondere, a testa alta, che ho guardato e che ho taciuto.
-> 다섯 줄 좋아, 나에 관한 여섯 번째를 보탤게. 오늘 밤 나는 아무것도 묻지 않았고 아무것도 만지지 않았고 아무것도 찍지 않았어. 내일 누가 뭘 했냐고 물으면 고개를 들고 보았고 입을 다물었다고 답할 수 있어.
+CAMILLA: Questo è il dato più importante della serata, perché la baseline di Bianca, con Tina,
+> 이게 오늘 밤 가장 중요한 데이터야. 티나와 함께 들은 비안카의
+CAMILLA: dice che la fioraia non ha mai portato fiori bianchi in quella casa.
+> 기준선이 꽃집 주인은 그 집에 흰 꽃을 가져간 적이 없다고 말하니까.
+CAMILLA: Un fiore fuori da una serie chiusa è il segno più forte che esista: qualcuno, in quella sala,
+> 닫힌 계열 밖의 꽃은 존재하는 가장 강한 신호야.
+CAMILLA: ha parlato senza passare dai canali del giardino.
+> 그 홀에서 누군가 정원의 경로를 거치지 않고 말했다는.
+CAMILLA: Riassumo per la lavagna, in cinque righe, e voi mi correggete.
+> 칠판용으로 다섯 줄로 요약할게, 틀리면 고쳐 줘.
+CAMILLA: Uno: la baseline di sabato scorso era una rosa nera per piatto.
+> 하나, 지난 토요일 기준선은 접시당 검은 장미 한 송이.
+CAMILLA: Due: stasera il numero cambia da piatto a piatto, e il bocciolo chiuso compare soltanto per i candidati.
+> 둘, 오늘은 접시마다 개수가 바뀌고 닫힌 봉오리는 후보에게만 나타남.
+CAMILLA: Tre: il nastro grigio è nuovo. Quattro: la rosa bianca non rientra in nessun fornitore noto.
+> 셋, 회색 리본은 새것. 넷, 흰 장미는 알려진 어느 납품업자와도 맞지 않음.
+CAMILLA: Cinque: nessuna delle ipotesi supera la gradazione C.
+> 다섯, 어떤 가설도 C 등급을 넘지 못함.
+LUCA: Le cinque righe vanno bene, e ne aggiungo una sesta che riguarda me: stasera non ho chiesto niente,
+> 다섯 줄 좋아, 나에 관한 여섯 번째를 보탤게. 오늘 밤 나는 아무것도 묻지
+LUCA: non ho toccato niente e non ho fotografato niente.
+> 않았고 아무것도 만지지 않았고 아무것도 찍지 않았어.
+LUCA: Se domani qualcuno mi chiede che cosa ho fatto, posso rispondere, a testa alta, che ho guardato e che ho taciuto.
+> 내일 누가 뭘 했냐고 물으면 고개를 들고 보았고 입을 다물었다고 답할 수 있어.
 
-NANDO: E io, che sono solo il conducente, dico una cosa semplice: a me il bianco è sempre sembrato un colore da sposa o da defunto, e a una cena mi fa tremare le mani. Luca, la rosa bianca era per la sedia, o per te?
-> 저는 운전사일 뿐이니 간단한 말만 할게요. 저한테 흰색은 늘 신부나 고인의 색이고, 저녁 식사에서는 손이 떨려요. 루카, 흰 장미는 의자를 위한 거였어요, 아니면 당신을 위한 거였어요?
-LUCA: Non lo so, Nando, e se avessi risposto in fretta sarei già caduto nella trappola di tutti i codici. So però che c'è una seconda cosa, e la dico per ultima: quando sono uscito, la Contessa non ha guardato la sedia, né il fiore. Ha guardato me, e per un istante ha avuto la faccia di chi non si aspettava che qualcuno lo vedesse prima di lei.
-> 모르겠어, 난도, 서둘러 대답했다면 모든 암호의 함정에 이미 빠졌을 거야. 하지만 두 번째가 있고 마지막으로 말할게. 내가 나올 때 백작부인은 의자도 꽃도 보지 않았어. 나를 봤고, 한순간 누군가 자기보다 먼저 그걸 봤으리라고 예상하지 못한 사람의 얼굴을 했어.
+NANDO: E io, che sono solo il conducente, dico una cosa semplice:
+> 저는 운전사일 뿐이니 간단한 말만 할게요.
+NANDO: a me il bianco è sempre sembrato un colore da sposa o da defunto,
+> 저한테 흰색은 늘 신부나 고인의 색이고, 저녁 식사에서는 손이 떨려요.
+NANDO: e a una cena mi fa tremare le mani. Luca, la rosa bianca era per la sedia, o per te?
+> 루카, 흰 장미는 의자를 위한 거였어요, 아니면 당신을 위한 거였어요?
+LUCA: Non lo so, Nando, e se avessi risposto in fretta sarei già caduto nella trappola di tutti i codici.
+> 모르겠어, 난도, 서둘러 대답했다면 모든 암호의 함정에 이미 빠졌을 거야.
+LUCA: So però che c'è una seconda cosa, e la dico per ultima: quando sono uscito,
+> 하지만 두 번째가 있고 마지막으로 말할게.
+LUCA: la Contessa non ha guardato la sedia, né il fiore.
+> 내가 나올 때 백작부인은 의자도 꽃도 보지 않았어.
+LUCA: Ha guardato me, e per un istante ha avuto la faccia di chi non si aspettava che qualcuno lo vedesse prima di lei.
+> 나를 봤고, 한순간 누군가 자기보다 먼저 그걸 봤으리라고 예상하지 못한 사람의 얼굴을 했어.
 
 # EXPRESSIONS
 Si accomodi. | 편히 앉으세요. | 손님을 맞이하는 환대의 말

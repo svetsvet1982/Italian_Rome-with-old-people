@@ -7,7 +7,7 @@ subtitle: 1월 14일 목요일 밀라노 브레라 — 비아 마돈니나의 �
 level: A2 일상 + B1 서사 + B2 전문(출처 기록 읽기와 보관 사슬)
 setting: 1월 14일(목) 08:30 비아 마돈니나 카페 → 09:30 비아 피오리 키아리 앞 → 10:00 리브레리아 모란디 → 12:30 브레라 점심 트라토리아 → 14:30 오르토 보타니코 산책 → 16:00 서점 뒷방 → 19:30 숙소 앞 골목 전화(토디) → 20:30 서점 문 앞
 technique: 출처 기록 읽기 — ① 책의 안쪽을 먼저 본다(장서표·소유자 서명·제본소 표찰·경매 도록의 로트 번호) ② 각 표시가 무엇을 증명하는지 구분한다: 장서표는 «누구의 장서였는가»를, 제본소 표찰은 «어디서 묶였는가»를 말할 뿐 «누가 썼는가»는 말하지 않는다 ③ 보관 사슬(누구에게서 누구에게로, 어떤 서류로)을 서면 기록과 맞춰 본다 ④ 필체·잉크가 닮았다는 관찰은 등급을 낮게(C) 둔다 ⑤ 소유자 동의 없이 사진·복사·채취를 하지 않는다
-note: 1월 14일 목요일, 밀라노 브레라의 골목에서 루카는 «제본·고지 복원가 루카 페란테»로서 고서점 주인의 동의를 받아 낮에 장부 제2권을 살펴봅니다. 출처 기록 읽기는 장서표, 제본소 표찰, 소유 기록이 무엇을 증명하고 무엇을 증명하지 못하는지 구분하는 기술입니다. 모든 인물과 장소는 허구이며, 폭력이나 협박은 대화로만 다루고 팀은 약점을 쓰거나 거래하지 않습니다. 표현 초점: 출처와 보관의 어휘(proprietà, custodia, provenienza, con il Suo consenso), 신중한 단정(non prova che, risulta che), 점심과 전화의 일상 대화.
+note: 1월 14일 목요일, 밀라노 브레라의 골목에서 루카는 «제본·고지 복원가 루카 페란테»로서 고서점 주인의 동의를 받아 낮에 장부 제2권을 살펴봅니다. 출처 기록 읽기는 장서표, 제본소 표찰, 소유 기록이 무엇을 증명하고 무엇을 증명하지 못하는지 구분하는 기술입니다. 모든 인물과 장소는 허구이며, 폭력이나 협박은 대화로만 다루고 팀은 약점을 쓰거나 거래하지 않습니다. 표현 초점: 출처와 보관의 어휘(proprietà, custodia, provenienza, con il Suo consenso), 신중한 단정(non prova che, risulta che), 점심과 전화의 일상 대화. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 8부 «Il Libro dei Ricatti» 5화: 2027년 1월 18일 월요일, 로마. 밀라노에서 본 제2권의 장서표와 날짜를 팀이 로마 분석실에서 맞대어 봅니다. 한 사람의 이니셜이 공개 기록의 한 줄과 겹치는 순간, 누구를 먼저 지켜야 하는지가 문제가 됩니다.
 
 # CAST
@@ -25,308 +25,784 @@ GINO | 지노 — 비아 마돈니나 카페 «Caffè dei Tre Fanali»의 바리
 SILVANA | 실바나 — 트라토리아 «Da Silvana in Brera»의 주인 (이번 화 한정)
 
 # SCENE 1 — COLAZIONE IN VIA MADONNINA [일상]
-GINO: Buongiorno, signori, benvenuti a Brera! Se cercate il caffè giusto, siete nel posto giusto: qui in via Madonnina lo facciamo dal tempo in cui i pittori dell'Accademia pagavano con un disegno. Cosa vi porto?
-> 안녕하세요, 어서 오세요, 브레라에! 제대로 된 커피를 찾으신다면 제대로 된 곳에 오셨어요. 여기 비아 마돈니나에서는 아카데미아 화가들이 그림 한 장으로 값을 치르던 때부터 커피를 내렸죠. 뭘 드릴까요?
-NANDO: Per me un cappuccino e una brioche alla crema, ma calda, per favore, perché una brioche fredda al mattino porta sfortuna a tutta la giornata. Lo so che sembra una sciocchezza, però io ho ventisette anni di esperienza con le brioche.
-> 저는 카푸치노에 크림 브리오슈요, 그런데 따뜻한 걸로 부탁해요. 아침의 식은 브리오슈는 하루 종일 재수를 망치거든요. 별것 아닌 소리 같겠지만 저는 브리오슈 경력이 이십칠 년이에요.
-CAMILLA: Un caffè lungo e basta, grazie. Ho già un nodo allo stomaco, e non per colpa del treno: oggi tocchiamo carta vera, e la carta vera ha sempre un carattere.
-> 저는 룽고 커피 하나면 돼요. 이미 속이 좀 조여 오는데 기차 탓은 아니에요. 오늘은 진짜 종이를 만지는 날이고, 진짜 종이는 늘 성격이 있거든요.
-LUCA: Per me un espresso, grazie. E mi dica, Gino: la libreria che sta in via Fiori Chiari, quella con la vetrina piena di carte geografiche, a che ora apre?
-> 저는 에스프레소요. 그리고 말해 주세요, 지노 씨. 비아 피오리 키아리에 있는, 진열창이 지도로 가득한 서점은 몇 시에 열죠?
-GINO: Morandi? Apre alle dieci in punto, mai un minuto prima: il signor Ettore dice che i libri hanno diritto di dormire anche loro. Ma lo troverete già dentro, perché a quell'ora legge il giornale con la sua assistente, e discutono di tutto, dalle elezioni al prezzo del fico secco.
-> 모란디 서점이요? 정각 열 시에 열어요, 일 분도 일찍은 안 열죠. 에토레 씨는 책도 잘 권리가 있다고 하거든요. 하지만 그 시간엔 벌써 안에서 조수와 신문을 읽고 있을 거예요. 선거부터 말린 무화과 값까지 다 토론하면서요.
-NANDO: Hai sentito, Camilla? «Il prezzo del fico secco». Questo è un uomo serio, secondo me. Chi parla del fico secco ha i piedi per terra.
-> 들었어요, 카밀라? «말린 무화과 값». 내 생각엔 진지한 사람이에요. 말린 무화과를 말하는 사람은 두 발이 땅에 붙어 있죠.
-CAMILLA: Nando, tu dei piedi per terra hai un concetto personalissimo. Però sì, è un buon segno: un antiquario che discute di fichi non ha nulla da nascondere, o almeno nasconde meglio degli altri.
-> 난도, 당신의 «두 발이 땅에» 개념은 아주 개인적이에요. 그래도 좋은 신호예요. 무화과를 토론하는 고서 상인은 숨길 게 없거나, 적어도 남들보다 숨기기를 잘하는 사람이죠.
-GINO: Ecco i vostri caffè, e la brioche calda come da ordine. Se girate per Brera prima di entrare, prendete via Fiori Chiari dal lato dell'Accademia: sentirete il rumore delle ruote dei carrelli sul selciato, e vi sembrerà di essere in un altro secolo.
-> 주문하신 커피 나왔고 브리오슈도 요청대로 따뜻해요. 들어가기 전에 브레라를 한 바퀴 도시려면 아카데미아 쪽에서 비아 피오리 키아리로 들어가 보세요. 포석 위로 손수레 바퀴 소리가 들려서 다른 세기에 와 있는 기분일 거예요.
-LUCA: Grazie, lo faremo. Ricordatevi però le regole di oggi: nome di copertura, domande semplici, e niente telefoni in mano dentro la bottega, a meno che il signor Morandi non ci dia il permesso.
-> 고마워요, 그렇게 하죠. 하지만 오늘의 규칙을 기억해요. 가명을 쓰고, 질문은 단순하게, 서점 안에서는 모란디 씨가 허락하지 않는 한 휴대전화를 손에 들지 않습니다.
+GINO: Buongiorno, signori, benvenuti a Brera! Se cercate il caffè giusto, siete nel posto giusto:
+> 안녕하세요, 어서 오세요, 브레라에! 제대로 된 커피를 찾으신다면 제대로 된 곳에 오셨어요.
+GINO: qui in via Madonnina lo facciamo dal tempo in cui i pittori dell'Accademia pagavano con un disegno. Cosa vi porto?
+> 여기 비아 마돈니나에서는 아카데미아 화가들이 그림 한 장으로 값을 치르던 때부터 커피를 내렸죠. 뭘 드릴까요?
+NANDO: Per me un cappuccino e una brioche alla crema, ma calda, per favore,
+> 저는 카푸치노에 크림 브리오슈요, 그런데 따뜻한 걸로 부탁해요.
+NANDO: perché una brioche fredda al mattino porta sfortuna a tutta la giornata.
+> 아침의 식은 브리오슈는 하루 종일 재수를 망치거든요.
+NANDO: Lo so che sembra una sciocchezza, però io ho ventisette anni di esperienza con le brioche.
+> 별것 아닌 소리 같겠지만 저는 브리오슈 경력이 이십칠 년이에요.
+CAMILLA: Un caffè lungo e basta, grazie.
+> 저는 룽고 커피 하나면 돼요.
+CAMILLA: Ho già un nodo allo stomaco, e non per colpa del treno: oggi tocchiamo carta vera, e la carta vera ha sempre un carattere.
+> 이미 속이 좀 조여 오는데 기차 탓은 아니에요. 오늘은 진짜 종이를 만지는 날이고, 진짜 종이는 늘 성격이 있거든요.
+LUCA: Per me un espresso, grazie.
+> 저는 에스프레소요.
+LUCA: E mi dica, Gino: la libreria che sta in via Fiori Chiari, quella con la vetrina piena di carte geografiche, a che ora apre?
+> 그리고 말해 주세요, 지노 씨. 비아 피오리 키아리에 있는, 진열창이 지도로 가득한 서점은 몇 시에 열죠?
+GINO: Morandi? Apre alle dieci in punto, mai un minuto prima: il signor Ettore dice che i libri hanno diritto di dormire anche loro.
+> 모란디 서점이요? 정각 열 시에 열어요, 일 분도 일찍은 안 열죠. 에토레 씨는 책도 잘 권리가 있다고 하거든요.
+GINO: Ma lo troverete già dentro, perché a quell'ora legge il giornale con la sua assistente,
+> 하지만 그 시간엔 벌써 안에서 조수와 신문을 읽고 있을 거예요.
+GINO: e discutono di tutto, dalle elezioni al prezzo del fico secco.
+> 선거부터 말린 무화과 값까지 다 토론하면서요.
+NANDO: Hai sentito, Camilla? «Il prezzo del fico secco». Questo è un uomo serio, secondo me.
+> 들었어요, 카밀라? «말린 무화과 값». 내 생각엔 진지한 사람이에요.
+NANDO: Chi parla del fico secco ha i piedi per terra.
+> 말린 무화과를 말하는 사람은 두 발이 땅에 붙어 있죠.
+CAMILLA: Nando, tu dei piedi per terra hai un concetto personalissimo.
+> 난도, 당신의 «두 발이 땅에» 개념은 아주 개인적이에요.
+CAMILLA: Però sì, è un buon segno: un antiquario che discute di fichi non ha nulla da nascondere, o almeno nasconde meglio degli altri.
+> 그래도 좋은 신호예요. 무화과를 토론하는 고서 상인은 숨길 게 없거나, 적어도 남들보다 숨기기를 잘하는 사람이죠.
+GINO: Ecco i vostri caffè, e la brioche calda come da ordine.
+> 주문하신 커피 나왔고 브리오슈도 요청대로 따뜻해요.
+GINO: Se girate per Brera prima di entrare, prendete via Fiori Chiari dal lato dell'Accademia:
+> 들어가기 전에 브레라를 한 바퀴 도시려면 아카데미아 쪽에서 비아 피오리 키아리로 들어가 보세요.
+GINO: sentirete il rumore delle ruote dei carrelli sul selciato, e vi sembrerà di essere in un altro secolo.
+> 포석 위로 손수레 바퀴 소리가 들려서 다른 세기에 와 있는 기분일 거예요.
+LUCA: Grazie, lo faremo. Ricordatevi però le regole di oggi: nome di copertura, domande semplici,
+> 고마워요, 그렇게 하죠. 하지만 오늘의 규칙을 기억해요. 가명을 쓰고,
+LUCA: e niente telefoni in mano dentro la bottega, a meno che il signor Morandi non ci dia il permesso.
+> 질문은 단순하게, 서점 안에서는 모란디 씨가 허락하지 않는 한 휴대전화를 손에 들지 않습니다.
 NANDO: Capito, capo. Io faccio l'autista e il turista, e sul turista sono bravissimo, perché non devo nemmeno fingere di perdermi.
 > 알겠어요, 대장. 저는 운전사 겸 관광객인데 관광객 역은 최고예요. 길 잃은 척을 할 필요조차 없거든요.
 
 # SCENE 2 — LA REGOLA DELLA PORTA CHIUSA
-GRAZIANI: Benedetti, mi sente? Sono collegato dal telefono di Vittoria, e le ricordo che questa conversazione è breve e senza nomi di persona, tranne quelli di copertura. Lei oggi è «Luca Ferrante», restauratore di libri antichi e di carte, e la signora De Angelis è la Sua consulente di carta.
-> 베네데티, 들립니까? 비토리아의 전화로 연결되어 있고, 이 대화는 짧고 가명 외의 사람 이름은 쓰지 않는다는 점을 상기시킵니다. 오늘 당신은 고서와 고지 복원가 «루카 페란테»이고 데 안젤리스 씨는 당신의 종이 자문입니다.
+GRAZIANI: Benedetti, mi sente? Sono collegato dal telefono di Vittoria, e le ricordo che questa conversazione è breve e senza nomi di persona, tranne quelli di copertura.
+> 베네데티, 들립니까? 비토리아의 전화로 연결되어 있고, 이 대화는 짧고 가명 외의 사람 이름은 쓰지 않는다는 점을 상기시킵니다.
+GRAZIANI: Lei oggi è «Luca Ferrante», restauratore di libri antichi e di carte, e la signora De Angelis è la Sua consulente di carta.
+> 오늘 당신은 고서와 고지 복원가 «루카 페란테»이고 데 안젤리스 씨는 당신의 종이 자문입니다.
 LUCA: Sì, avvocato, La sento bene. Siamo davanti alla libreria, e la vetrina ha ancora la saracinesca a metà.
 > 네, 변호사님, 잘 들립니다. 서점 앞이고 진열창 셔터가 아직 반쯤 내려와 있어요.
-GRAZIANI: Bene. Le regole sono tre, e non sono negoziabili. Prima: entrate solo con il consenso scritto del proprietario, e il consenso lo chiedete voi, con parole semplici. Seconda: nessuna fotografia, nessuna fotocopia, nessun prelievo di materiale senza un secondo consenso, scritto e firmato. Terza: voi leggete, descrivete e riferite, ma non portate via niente, nemmeno una scheggia di carta.
-> 좋습니다. 규칙은 세 가지이고 협상할 수 없습니다. 첫째, 소유자의 서면 동의가 있을 때만 들어갑니다. 동의는 당신들이 쉬운 말로 직접 구하세요. 둘째, 두 번째 서면 서명 동의 없이는 사진도 복사도 시료 채취도 안 됩니다. 셋째, 읽고 묘사하고 보고하되 아무것도 가져오지 않습니다. 종이 부스러기 하나도요.
-CAMILLA: Avvocato, ho nella borsa una lente, una luce fredda e un righello d'avorio sintetico. Se serve guardare una filigrana in controluce, posso farlo alla finestra con la luce del giorno, senza toccare nulla di invasivo?
-> 변호사님, 제 가방에는 돋보기와 차가운 조명, 합성 상아 자가 있어요. 워터마크를 빛에 비춰 봐야 하면 창가에서 자연광으로, 침습적인 건 전혀 건드리지 않고 해도 되나요?
-GRAZIANI: Se il proprietario è d'accordo, sì: osservare alla luce naturale è lecito. Quello che non è lecito è smontare, bagnare, raschiare o forzare. E ricordate che a una finestra aperta si può guardare, ma non si può frugare.
-> 소유자가 동의하면 됩니다. 자연광 관찰은 합법이에요. 합법이 아닌 건 분해하고 적시고 긁고 억지로 여는 거죠. 열린 창으로는 보는 것은 되지만 뒤지는 것은 안 된다는 걸 기억하세요.
-VITTORIA: Luca, ti ricordo anche la cosa più importante: noi non andiamo a prendere il libro. Andiamo a capire come è arrivato fin qui, e a fare in modo che la persona che lo custodisce non si senta mai minacciata da noi.
-> 루카, 가장 중요한 것도 다시 말할게. 우리는 책을 가지러 가는 게 아니야. 이게 어떻게 여기까지 왔는지 이해하러 가고, 그걸 보관하는 사람이 우리 때문에 위협받는다고 느끼지 않게 하는 거야.
+GRAZIANI: Bene. Le regole sono tre, e non sono negoziabili.
+> 좋습니다. 규칙은 세 가지이고 협상할 수 없습니다.
+GRAZIANI: Prima: entrate solo con il consenso scritto del proprietario, e il consenso lo chiedete voi, con parole semplici.
+> 첫째, 소유자의 서면 동의가 있을 때만 들어갑니다. 동의는 당신들이 쉬운 말로 직접 구하세요.
+GRAZIANI: Seconda: nessuna fotografia, nessuna fotocopia, nessun prelievo di materiale senza un secondo consenso, scritto e firmato.
+> 둘째, 두 번째 서면 서명 동의 없이는 사진도 복사도 시료 채취도 안 됩니다.
+GRAZIANI: Terza: voi leggete, descrivete e riferite, ma non portate via niente, nemmeno una scheggia di carta.
+> 셋째, 읽고 묘사하고 보고하되 아무것도 가져오지 않습니다. 종이 부스러기 하나도요.
+CAMILLA: Avvocato, ho nella borsa una lente, una luce fredda e un righello d'avorio sintetico.
+> 변호사님, 제 가방에는 돋보기와 차가운 조명, 합성 상아 자가 있어요.
+CAMILLA: Se serve guardare una filigrana in controluce, posso farlo alla finestra con la luce del giorno, senza toccare nulla di invasivo?
+> 워터마크를 빛에 비춰 봐야 하면 창가에서 자연광으로, 침습적인 건 전혀 건드리지 않고 해도 되나요?
+GRAZIANI: Se il proprietario è d'accordo, sì: osservare alla luce naturale è lecito.
+> 소유자가 동의하면 됩니다. 자연광 관찰은 합법이에요.
+GRAZIANI: Quello che non è lecito è smontare, bagnare, raschiare o forzare.
+> 합법이 아닌 건 분해하고 적시고 긁고 억지로 여는 거죠.
+GRAZIANI: E ricordate che a una finestra aperta si può guardare, ma non si può frugare.
+> 열린 창으로는 보는 것은 되지만 뒤지는 것은 안 된다는 걸 기억하세요.
+VITTORIA: Luca, ti ricordo anche la cosa più importante: noi non andiamo a prendere il libro.
+> 루카, 가장 중요한 것도 다시 말할게. 우리는 책을 가지러 가는 게 아니야.
+VITTORIA: Andiamo a capire come è arrivato fin qui,
+> 이게 어떻게 여기까지 왔는지 이해하러 가고,
+VITTORIA: e a fare in modo che la persona che lo custodisce non si senta mai minacciata da noi.
+> 그걸 보관하는 사람이 우리 때문에 위협받는다고 느끼지 않게 하는 거야.
 LUCA: Lo so, Vittoria. Anzi, penso che il modo migliore sia dirgli la verità sulla nostra parte: siamo restauratori, e ci interessa un libro, non un nome.
 > 알아, 비토리아. 오히려 우리 쪽 사정은 사실대로 말하는 게 가장 좋다고 생각해. 우리는 복원가고 우리가 관심 있는 건 책이지 이름이 아니라고.
-GRAZIANI: Giusto, ma attenzione: verità non vuol dire tutta la verità. Se gli dite «siamo qui per un ricatto», lo spaventate e lo trasformate in un testimone. Se gli dite «siamo qui per una provenienza», aprite una conversazione. E la provenienza, dopotutto, è esattamente il nostro oggetto.
-> 맞습니다, 다만 주의하세요. 사실이라고 해서 전부 말하라는 뜻은 아닙니다. «협박 건으로 왔다»고 하면 그를 겁주고 증인으로 만들어 버려요. «출처 때문에 왔다»고 하면 대화가 열립니다. 그리고 출처야말로 정확히 우리의 대상이죠.
-DARIO: Eccomi, Luca, sono io! Ho sentito la parola «provenienza» e mi sono materializzato, come il ragù quando si sente il profumo di domenica. Ti ho preparato una scheda sulla libreria dal registro delle imprese: attività dal tempo di suo padre, nessun procedimento, nessun debito, una piccola società a nome di lui.
-> 나야, 루카! «출처»라는 말을 듣고 나타났지, 일요일 냄새가 나면 생기는 라구처럼. 상업등기에서 서점 정보를 뽑아 뒀어. 아버지 때부터 이어진 영업, 소송 없음, 부채 없음, 그의 이름으로 된 작은 회사 하나.
-LUCA: Perfetto, Dario. Questo mi basta per entrare con rispetto, e non mi serve altro: su una persona perbene non voglio sapere di più di quanto lei mi dirà da sola.
-> 완벽해, 다리오. 존중하며 들어가기엔 그걸로 충분하고 더는 필요 없어. 점잖은 사람에 대해서는 그가 스스로 말해 주는 것 이상을 알고 싶지 않아.
+GRAZIANI: Giusto, ma attenzione: verità non vuol dire tutta la verità.
+> 맞습니다, 다만 주의하세요.
+GRAZIANI: Se gli dite «siamo qui per un ricatto», lo spaventate e lo trasformate in un testimone.
+> 사실이라고 해서 전부 말하라는 뜻은 아닙니다. «협박 건으로 왔다»고 하면 그를 겁주고 증인으로 만들어 버려요.
+GRAZIANI: Se gli dite «siamo qui per una provenienza», aprite una conversazione. E la provenienza, dopotutto, è esattamente il nostro oggetto.
+> «출처 때문에 왔다»고 하면 대화가 열립니다. 그리고 출처야말로 정확히 우리의 대상이죠.
+DARIO: Eccomi, Luca, sono io! Ho sentito la parola «provenienza» e mi sono materializzato, come il ragù quando si sente il profumo di domenica.
+> 나야, 루카! «출처»라는 말을 듣고 나타났지, 일요일 냄새가 나면 생기는 라구처럼.
+DARIO: Ti ho preparato una scheda sulla libreria dal registro delle imprese: attività dal tempo di suo padre,
+> 상업등기에서 서점 정보를 뽑아 뒀어. 아버지 때부터 이어진 영업, 소송 없음,
+DARIO: nessun procedimento, nessun debito, una piccola società a nome di lui.
+> 부채 없음, 그의 이름으로 된 작은 회사 하나.
+LUCA: Perfetto, Dario. Questo mi basta per entrare con rispetto, e non mi serve altro:
+> 완벽해, 다리오. 존중하며 들어가기엔 그걸로 충분하고 더는 필요 없어.
+LUCA: su una persona perbene non voglio sapere di più di quanto lei mi dirà da sola.
+> 점잖은 사람에 대해서는 그가 스스로 말해 주는 것 이상을 알고 싶지 않아.
 
 # SCENE 3 — LA LIBRERIA DI VIA FIORI CHIARI
-MORANDI: Buongiorno, signor Ferrante, e bentornata, dottoressa. Attenti al gradino, che l'ho fatto rialzare apposta nel 1994 per scoraggiare i clienti frettolosi: lunedì vi ha risparmiati, ma non si sa mai. Clara, la mia assistente, il mio braccio destro e, quando serve, anche quello sinistro, vi guarda con la stessa aria di sospetto di tre giorni fa.
-> 어서 오세요, 페란테 씨, 박사님도 다시 오셨군요. 계단 한 칸 조심하세요. 급한 손님을 말리려고 일부러 1994년에 높여 놨는데 월요일엔 봐주었지만 모를 일이죠. 제 조수 클라라는 제 오른팔이고 필요하면 왼팔도 되는데, 사흘 전과 똑같이 의심스러운 눈으로 보고 있네요.
-CLARA: Buongiorno. Non è sospetto, è prudenza: lunedì sono venuti due restauratori a comprare carta, e oggi tornano per un volume di cui il signor Ettore ha parlato solo dopo il tè, con un terzo signore che aspetta in macchina.
-> 안녕하세요. 의심이 아니라 신중함이에요. 월요일엔 복원가 두 분이 종이를 사러 오셨고, 오늘은 에토레 씨가 차를 마신 뒤에야 꺼낸 책 때문에 차에서 기다리는 세 번째 분과 함께 다시 오셨으니까요.
-LUCA: Ha ragione, signorina, e ci scusiamo. Lunedì ci siamo presentati in fretta: io sono Luca Ferrante, restauro libri antichi e carte a Roma, ho una bottega di legatoria vicino a Campo de' Fiori; lei è la dottoressa De Angelis, la mia esperta di carte. Quello in macchina è un amico che guida e che odia i parcheggi di Brera.
-> 맞는 말씀이고 죄송합니다. 월요일엔 서둘러 인사드렸네요. 저는 루카 페란테이고 로마에서 고서와 고지를 복원하며 캄포 데 피오리 근처에 제본 공방이 있습니다. 이쪽은 종이 전문가 데 안젤리스 박사님이고요. 차에 있는 분은 운전을 하는 친구인데 브레라 주차장을 싫어합니다.
-CAMILLA: Piacere di rivederla, signor Morandi. Lunedì ho visto la sua vetrina e devo dire che quella carta del Settecento di Lombardia con i bordi acquerellati è una meraviglia, e per di più ben conservata.
-> 다시 뵙게 되어 반갑습니다, 모란디 씨. 월요일에 진열창을 봤는데, 가장자리에 수채가 칠해진 18세기 롬바르디아 지도는 정말 경이롭고 보존 상태도 좋네요.
-MORANDI: Grazie, dottoressa, è stata una fatica d'amore: l'ho comprata a un'asta di Bergamo e ci ho messo tre mesi a convincerla a stare piatta. Ma voi non siete tornati per le mie carte geografiche, vero? Lunedì sera ho parlato di un volume, signor Ferrante, un volume con una fascetta e un'etichetta strana, e da allora ho dormito male tre notti.
-> 고맙습니다, 박사님, 사랑의 노력이었죠. 베르가모 경매에서 샀는데 평평하게 눕도록 설득하는 데 석 달 걸렸어요. 그런데 두 분은 제 지도 때문에 다시 오신 게 아니죠? 월요일 저녁 제가 책 한 권, 띠지와 이상한 라벨이 붙은 책 이야기를 했고 그 뒤로 사흘 밤 잠을 설쳤어요, 페란테 씨.
-LUCA: Sì, signor Morandi, ed è per questo che siamo qui con un consenso scritto e non soltanto con la buona educazione. Lei ci ha parlato di un volume con una legatura insolita e un'etichetta. Io lavoro con la legatoria, e le etichette dei legatori e dei proprietari sono la mia passione.
-> 네, 모란디 씨, 그래서 예의만이 아니라 서면 동의서를 가지고 왔습니다. 특이한 제본에 라벨이 붙은 책 이야기를 해 주셨죠. 저는 제본 일을 하는데 제본소와 소유자 라벨이 제 열정입니다.
-MORANDI: Un consenso scritto, dice. Mi piace come usa questa parola: ha il suono di una porta che si apre con il permesso. Va bene, non voglio fare il magistrato con gli ospiti. Il volume ce l'ho, è nel mio armadietto di legno, e non l'ho mai venduto perché non sono riuscito a capire che cosa fosse.
-> 서면 동의라고 하셨군요. 그 단어를 쓰는 방식이 마음에 듭니다. 허락을 받고 열리는 문의 소리가 나서요. 좋습니다, 손님에게 검사 노릇은 하지 않겠어요. 그 책은 있습니다. 제 나무 장에 있고, 도대체 무엇인지 몰라서 한 번도 팔지 않았죠.
-CLARA: Signor Ettore, glielo dico con rispetto: non sappiamo chi sono. Un'etichetta strana, un amico che aspetta in macchina, un cognome di bottega che qualcuno ha pronunciato con troppa disinvoltura. Io non mi fido.
-> 에토레 씨, 존중하는 마음으로 말씀드릴게요. 우리는 이 사람들이 누구인지 몰라요. 이상한 라벨, 차에서 기다리는 친구, 누군가 너무 태연하게 발음한 가게용 성씨까지요. 저는 못 믿겠어요.
-LUCA: Signorina Clara, ha fatto bene a dirlo davanti a me, e La ringrazio. Le propongo una cosa semplice: io Le lascio un recapito scritto, una persona di riferimento a Roma, e non tocco né fotografo nulla senza il vostro consenso scritto. Se all'uscita Lei non è soddisfatta, ci rivediamo in un altro modo.
-> 클라라 씨, 제 앞에서 말씀해 주셔서 잘하셨고 감사합니다. 간단한 제안을 드릴게요. 서면 연락처와 로마의 기준 인물을 남기고, 두 분의 서면 동의 없이는 아무것도 만지거나 찍지 않겠습니다. 나가실 때 만족스럽지 않으시면 다른 방식으로 다시 보죠.
-MORANDI: Vedi, Clara? Un uomo che offre di essere controllato. Non è un titolo che si compra. Apro l'armadietto, ma voglio un caffè prima, perché ai libri antichi si parla solo a stomaco scaldato.
-> 보렴, 클라라? 점검받겠다고 제안하는 사람이야. 돈 주고 살 수 있는 직함이 아니지. 장을 열겠지만 먼저 커피를 한 잔 하고 싶네요. 고서와는 속이 따뜻할 때만 말하는 법이거든요.
+MORANDI: Buongiorno, signor Ferrante, e bentornata, dottoressa.
+> 어서 오세요, 페란테 씨,
+MORANDI: Attenti al gradino, che l'ho fatto rialzare apposta nel 1994 per scoraggiare i clienti frettolosi: lunedì vi ha risparmiati, ma non si sa mai.
+> 박사님도 다시 오셨군요. 계단 한 칸 조심하세요. 급한 손님을 말리려고 일부러 1994년에 높여 놨는데 월요일엔 봐주었지만 모를 일이죠.
+MORANDI: Clara, la mia assistente, il mio braccio destro e, quando serve, anche quello sinistro,
+> 제 조수 클라라는 제 오른팔이고 필요하면 왼팔도 되는데,
+MORANDI: vi guarda con la stessa aria di sospetto di tre giorni fa.
+> 사흘 전과 똑같이 의심스러운 눈으로 보고 있네요.
+CLARA: Buongiorno. Non è sospetto, è prudenza: lunedì sono venuti due restauratori a comprare carta,
+> 안녕하세요. 의심이 아니라 신중함이에요. 월요일엔 복원가 두 분이 종이를
+CLARA: e oggi tornano per un volume di cui il signor Ettore ha parlato solo dopo il tè,
+> 사러 오셨고, 오늘은 에토레 씨가 차를 마신 뒤에야 꺼낸 책 때문에 차에서 기다리는
+CLARA: con un terzo signore che aspetta in macchina.
+> 세 번째 분과 함께 다시 오셨으니까요.
+LUCA: Ha ragione, signorina, e ci scusiamo.
+> 맞는 말씀이고 죄송합니다.
+LUCA: Lunedì ci siamo presentati in fretta: io sono Luca Ferrante, restauro libri antichi e carte a Roma,
+> 월요일엔 서둘러 인사드렸네요. 저는 루카 페란테이고 로마에서 고서와 고지를
+LUCA: ho una bottega di legatoria vicino a Campo de' Fiori; lei è la dottoressa De Angelis,
+> 복원하며 캄포 데 피오리 근처에 제본 공방이 있습니다.
+LUCA: la mia esperta di carte. Quello in macchina è un amico che guida e che odia i parcheggi di Brera.
+> 이쪽은 종이 전문가 데 안젤리스 박사님이고요. 차에 있는 분은 운전을 하는 친구인데 브레라 주차장을 싫어합니다.
+CAMILLA: Piacere di rivederla, signor Morandi.
+> 다시 뵙게 되어 반갑습니다,
+CAMILLA: Lunedì ho visto la sua vetrina e devo dire che quella carta del Settecento di Lombardia con i bordi acquerellati è una meraviglia,
+> 모란디 씨. 월요일에 진열창을 봤는데, 가장자리에 수채가 칠해진 18세기 롬바르디아 지도는 정말
+CAMILLA: e per di più ben conservata.
+> 경이롭고 보존 상태도 좋네요.
+MORANDI: Grazie, dottoressa, è stata una fatica d'amore: l'ho comprata a un'asta di Bergamo e ci ho messo tre mesi a convincerla a stare piatta.
+> 고맙습니다, 박사님, 사랑의 노력이었죠. 베르가모 경매에서 샀는데 평평하게 눕도록 설득하는 데 석 달 걸렸어요.
+MORANDI: Ma voi non siete tornati per le mie carte geografiche, vero?
+> 그런데 두 분은 제 지도 때문에 다시 오신 게 아니죠?
+MORANDI: Lunedì sera ho parlato di un volume, signor Ferrante, un volume con una fascetta e un'etichetta strana,
+> 월요일 저녁 제가 책 한 권, 띠지와 이상한 라벨이 붙은 책 이야기를 했고 그 뒤로
+MORANDI: e da allora ho dormito male tre notti.
+> 사흘 밤 잠을 설쳤어요, 페란테 씨.
+LUCA: Sì, signor Morandi, ed è per questo che siamo qui con un consenso scritto e non soltanto con la buona educazione.
+> 네, 모란디 씨, 그래서 예의만이 아니라 서면 동의서를 가지고 왔습니다.
+LUCA: Lei ci ha parlato di un volume con una legatura insolita e un'etichetta.
+> 특이한 제본에 라벨이 붙은 책 이야기를 해 주셨죠.
+LUCA: Io lavoro con la legatoria, e le etichette dei legatori e dei proprietari sono la mia passione.
+> 저는 제본 일을 하는데 제본소와 소유자 라벨이 제 열정입니다.
+MORANDI: Un consenso scritto, dice. Mi piace come usa questa parola: ha il suono di una porta che si apre con il permesso.
+> 서면 동의라고 하셨군요. 그 단어를 쓰는 방식이 마음에 듭니다. 허락을 받고 열리는 문의 소리가 나서요.
+MORANDI: Va bene, non voglio fare il magistrato con gli ospiti.
+> 좋습니다, 손님에게 검사 노릇은 하지 않겠어요.
+MORANDI: Il volume ce l'ho, è nel mio armadietto di legno, e non l'ho mai venduto perché non sono riuscito a capire che cosa fosse.
+> 그 책은 있습니다. 제 나무 장에 있고, 도대체 무엇인지 몰라서 한 번도 팔지 않았죠.
+CLARA: Signor Ettore, glielo dico con rispetto: non sappiamo chi sono.
+> 에토레 씨, 존중하는 마음으로 말씀드릴게요.
+CLARA: Un'etichetta strana, un amico che aspetta in macchina, un cognome di bottega che qualcuno ha pronunciato con troppa disinvoltura. Io non mi fido.
+> 우리는 이 사람들이 누구인지 몰라요. 이상한 라벨, 차에서 기다리는 친구, 누군가 너무 태연하게 발음한 가게용 성씨까지요. 저는 못 믿겠어요.
+LUCA: Signorina Clara, ha fatto bene a dirlo davanti a me, e La ringrazio.
+> 클라라 씨, 제 앞에서 말씀해 주셔서 잘하셨고 감사합니다.
+LUCA: Le propongo una cosa semplice: io Le lascio un recapito scritto, una persona di riferimento a Roma,
+> 간단한 제안을 드릴게요. 서면 연락처와 로마의 기준 인물을 남기고,
+LUCA: e non tocco né fotografo nulla senza il vostro consenso scritto.
+> 두 분의 서면 동의 없이는 아무것도 만지거나 찍지 않겠습니다.
+LUCA: Se all'uscita Lei non è soddisfatta, ci rivediamo in un altro modo.
+> 나가실 때 만족스럽지 않으시면 다른 방식으로 다시 보죠.
+MORANDI: Vedi, Clara? Un uomo che offre di essere controllato. Non è un titolo che si compra.
+> 보렴, 클라라? 점검받겠다고 제안하는 사람이야. 돈 주고 살 수 있는 직함이 아니지.
+MORANDI: Apro l'armadietto, ma voglio un caffè prima, perché ai libri antichi si parla solo a stomaco scaldato.
+> 장을 열겠지만 먼저 커피를 한 잔 하고 싶네요. 고서와는 속이 따뜻할 때만 말하는 법이거든요.
 
 # SCENE 4 — COME SI LEGGE UNA PROVENIENZA
-LUCA: Camilla, mentre il signor Morandi prepara il caffè, ti spiego come intendo procedere, così Clara può correggermi in qualsiasi momento. Con un libro come questo non comincio dal testo, comincio dall'interno della copertina, perché lì un libro scrive la sua autobiografia.
-> 카밀라, 모란디 씨가 커피를 준비하는 동안 내가 어떻게 진행할지 설명할게. 클라라 씨가 언제든 바로잡을 수 있게. 이런 책은 본문부터 읽지 않고 표지 안쪽부터 봐. 거기에 책이 자기 자서전을 쓰거든.
-CAMILLA: Lo so, ma spiegalo bene, perché Clara non è del mestiere e ha il diritto di capire ogni passaggio. Che cosa cerchi sull'interno del piatto anteriore?
-> 알지만 잘 설명해, 클라라 씨는 업계 사람이 아니니까 모든 단계를 이해할 권리가 있어. 앞표지 안쪽에서 뭘 찾는데?
-LUCA: Quattro cose. La prima è l'ex libris, un'etichetta o un timbro incollato dentro la copertina, che dice a chi apparteneva il libro. La seconda è il biglietto del legatore, un'etichetta minuscola, spesso sul bordo del risguardo, con il nome della bottega che ha rilegato il volume. La terza sono le iscrizioni di possesso, firme e date a penna, e la quarta sono i numeri d'asta, i lotti scritti a matita.
-> 네 가지예요. 첫째, 장서표, 표지 안쪽에 붙인 라벨이나 도장으로 이 책이 누구의 것이었는지 말해 줍니다. 둘째, 제본소 표찰, 면지 가장자리에 있는 아주 작은 라벨로 이 책을 묶은 공방 이름을 적습니다. 셋째, 소유 기재, 펜으로 쓴 서명과 날짜. 넷째, 경매 번호, 연필로 적은 로트 번호입니다.
-CLARA: Va bene, ma che cosa provano? Perché io, lavorando qui, ho visto etichette false incollate da gente furba per far sembrare nobile un libro qualunque.
-> 좋아요, 그런데 그게 뭘 증명하죠? 여기서 일하면서 별것 아닌 책을 귀족 책처럼 보이려고 영리한 사람들이 붙인 가짜 라벨도 많이 봤거든요.
-LUCA: Domanda perfetta, e la risposta è la parte più importante: da sole non provano quasi niente. Un ex libris dice che qualcuno ha incollato quella etichetta, non dice che il proprietario abbia scritto il contenuto. Un biglietto di legatore dice dove è stato rilegato, non chi ha scritto le pagine. E un lotto d'asta dice che il volume è passato di mano, non perché.
-> 완벽한 질문이고 그 답이 가장 중요한 부분이에요. 각각만으로는 거의 아무것도 증명하지 못합니다. 장서표는 누군가 그 라벨을 붙였다는 것만 말하지, 소유자가 내용을 썼다고 말하지 않아요. 제본소 표찰은 어디서 묶었는지를 말하지 누가 썼는지는 말하지 않고요. 경매 로트는 책이 손을 옮겼다는 사실을 말할 뿐 이유는 말하지 않죠.
-CAMILLA: Quindi la provenienza è una catena, non un anello. Un anello solo può essere falso, ma se i tre o quattro anelli si tengono tra loro, e i documenti scritti li confermano, la catena regge.
-> 그러니까 출처는 고리 하나가 아니라 사슬이군요. 고리 하나는 가짜일 수 있지만 서너 개의 고리가 서로 맞물리고 서면 서류가 그걸 확인하면 사슬은 버팁니다.
-LUCA: Esatto, e il documento più utile è spesso quello più noioso: il registro di carico e scarico dell'antiquario, dove ogni libro acquistato ha una data, un venditore, un prezzo. Per questo, se il signor Morandi vorrà, la prima cosa che vorrei vedere non è il volume ma il suo registro, senza leggerne altro che la riga di quel volume.
-> 맞아요. 가장 유용한 서류는 대개 가장 지루한 서류입니다. 고서 상인의 입출고 장부로, 산 책마다 날짜와 판매자와 값이 있죠. 그래서 모란디 씨가 허락하시면 제가 먼저 보고 싶은 건 책이 아니라 그 장부입니다. 그 책의 줄 외에는 읽지 않고요.
-CLARA: Il registro lo tengo io, in realtà. È in ufficio, sul retro, e ogni riga ha la mia calligrafia dal 2023 e quella del signor Ettore prima. Non è un segreto, ma non è nemmeno un libro che si presta.
-> 장부는 사실 제가 관리해요. 뒷사무실에 있고 줄마다 2023년 이후엔 제 글씨, 그 전에는 에토레 씨 글씨죠. 비밀은 아니지만 빌려주는 책도 아니에요.
-LUCA: Non Le chiedo di prestarmelo: Le chiedo di aprirlo davanti a me alla pagina del volume e di leggermi la riga, se Lei e il signor Morandi siete d'accordo. Io ascolto e prendo appunti a mano.
-> 빌려 달라는 게 아니라, 두 분이 동의하시면 그 책 페이지를 제 앞에서 열고 줄을 읽어 달라는 겁니다. 저는 듣고 손으로 메모만 하겠습니다.
-MORANDI: Ecco il caffè, e le tazzine sono quelle buone, quelle che uso solo per gli ospiti importanti. Sedetevi, sedetevi. Clara, porta il registro, e portalo aperto come si deve, con il segnalibro verde che ti ho insegnato.
-> 커피 나왔습니다. 잔은 좋은 것들이에요, 귀한 손님께만 쓰는 잔이죠. 앉으세요, 앉으세요. 클라라, 장부를 가져와라. 내가 가르친 대로 초록 책갈피를 꽂아서 제대로 펼쳐서.
-CLARA: Signor Ettore, Lei dice «ospiti importanti» ogni volta che arriva qualcuno con un cappotto decente. Comunque sì, glielo porto, ma resto in piedi dietro il tavolo per tutto il tempo.
-> 에토레 씨, 괜찮은 코트를 입은 사람이 올 때마다 «귀한 손님»이라고 하시잖아요. 어쨌든 가져올게요, 하지만 내내 탁자 뒤에 서 있을 거예요.
+LUCA: Camilla, mentre il signor Morandi prepara il caffè, ti spiego come intendo procedere, così Clara può correggermi in qualsiasi momento.
+> 카밀라, 모란디 씨가 커피를 준비하는 동안 내가 어떻게 진행할지 설명할게. 클라라 씨가 언제든 바로잡을 수 있게.
+LUCA: Con un libro come questo non comincio dal testo, comincio dall'interno della copertina, perché lì un libro scrive la sua autobiografia.
+> 이런 책은 본문부터 읽지 않고 표지 안쪽부터 봐. 거기에 책이 자기 자서전을 쓰거든.
+CAMILLA: Lo so, ma spiegalo bene, perché Clara non è del mestiere e ha il diritto di capire ogni passaggio.
+> 알지만 잘 설명해, 클라라 씨는 업계 사람이 아니니까 모든 단계를 이해할 권리가 있어.
+CAMILLA: Che cosa cerchi sull'interno del piatto anteriore?
+> 앞표지 안쪽에서 뭘 찾는데?
+LUCA: Quattro cose. La prima è l'ex libris, un'etichetta o un timbro incollato dentro la copertina, che dice a chi apparteneva il libro.
+> 네 가지예요. 첫째, 장서표, 표지 안쪽에 붙인 라벨이나 도장으로 이 책이 누구의 것이었는지 말해 줍니다.
+LUCA: La seconda è il biglietto del legatore, un'etichetta minuscola, spesso sul bordo del risguardo, con il nome della bottega che ha rilegato il volume.
+> 둘째, 제본소 표찰, 면지 가장자리에 있는 아주 작은 라벨로 이 책을 묶은 공방 이름을 적습니다.
+LUCA: La terza sono le iscrizioni di possesso, firme e date a penna, e la quarta sono i numeri d'asta, i lotti scritti a matita.
+> 셋째, 소유 기재, 펜으로 쓴 서명과 날짜. 넷째, 경매 번호, 연필로 적은 로트 번호입니다.
+CLARA: Va bene, ma che cosa provano?
+> 좋아요, 그런데 그게 뭘 증명하죠?
+CLARA: Perché io, lavorando qui, ho visto etichette false incollate da gente furba per far sembrare nobile un libro qualunque.
+> 여기서 일하면서 별것 아닌 책을 귀족 책처럼 보이려고 영리한 사람들이 붙인 가짜 라벨도 많이 봤거든요.
+LUCA: Domanda perfetta, e la risposta è la parte più importante: da sole non provano quasi niente.
+> 완벽한 질문이고 그 답이 가장 중요한 부분이에요. 각각만으로는 거의 아무것도 증명하지 못합니다.
+LUCA: Un ex libris dice che qualcuno ha incollato quella etichetta, non dice che il proprietario abbia scritto il contenuto.
+> 장서표는 누군가 그 라벨을 붙였다는 것만 말하지, 소유자가 내용을 썼다고 말하지 않아요.
+LUCA: Un biglietto di legatore dice dove è stato rilegato, non chi ha scritto le pagine.
+> 제본소 표찰은 어디서 묶었는지를 말하지 누가 썼는지는 말하지 않고요.
+LUCA: E un lotto d'asta dice che il volume è passato di mano, non perché.
+> 경매 로트는 책이 손을 옮겼다는 사실을 말할 뿐 이유는 말하지 않죠.
+CAMILLA: Quindi la provenienza è una catena, non un anello.
+> 그러니까 출처는 고리 하나가 아니라 사슬이군요.
+CAMILLA: Un anello solo può essere falso, ma se i tre o quattro anelli si tengono tra loro,
+> 고리 하나는 가짜일 수 있지만 서너 개의 고리가 서로 맞물리고 서면
+CAMILLA: e i documenti scritti li confermano, la catena regge.
+> 서류가 그걸 확인하면 사슬은 버팁니다.
+LUCA: Esatto, e il documento più utile è spesso quello più noioso: il registro di carico e scarico dell'antiquario,
+> 맞아요. 가장 유용한 서류는 대개 가장 지루한 서류입니다.
+LUCA: dove ogni libro acquistato ha una data, un venditore, un prezzo. Per questo, se il signor Morandi vorrà,
+> 고서 상인의 입출고 장부로, 산 책마다 날짜와 판매자와 값이 있죠.
+LUCA: la prima cosa che vorrei vedere non è il volume ma il suo registro,
+> 그래서 모란디 씨가 허락하시면 제가 먼저 보고 싶은 건 책이 아니라 그 장부입니다.
+LUCA: senza leggerne altro che la riga di quel volume.
+> 그 책의 줄 외에는 읽지 않고요.
+CLARA: Il registro lo tengo io, in realtà.
+> 장부는 사실 제가 관리해요.
+CLARA: È in ufficio, sul retro, e ogni riga ha la mia calligrafia dal 2023 e quella del signor Ettore prima.
+> 뒷사무실에 있고 줄마다 2023년 이후엔 제 글씨, 그 전에는 에토레 씨 글씨죠.
+CLARA: Non è un segreto, ma non è nemmeno un libro che si presta.
+> 비밀은 아니지만 빌려주는 책도 아니에요.
+LUCA: Non Le chiedo di prestarmelo:
+> 빌려 달라는 게 아니라,
+LUCA: Le chiedo di aprirlo davanti a me alla pagina del volume e di leggermi la riga,
+> 두 분이 동의하시면 그 책 페이지를 제 앞에서 열고 줄을 읽어 달라는 겁니다.
+LUCA: se Lei e il signor Morandi siete d'accordo. Io ascolto e prendo appunti a mano.
+> 저는 듣고 손으로 메모만 하겠습니다.
+MORANDI: Ecco il caffè, e le tazzine sono quelle buone, quelle che uso solo per gli ospiti importanti. Sedetevi, sedetevi.
+> 커피 나왔습니다. 잔은 좋은 것들이에요, 귀한 손님께만 쓰는 잔이죠. 앉으세요, 앉으세요.
+MORANDI: Clara, porta il registro, e portalo aperto come si deve, con il segnalibro verde che ti ho insegnato.
+> 클라라, 장부를 가져와라. 내가 가르친 대로 초록 책갈피를 꽂아서 제대로 펼쳐서.
+CLARA: Signor Ettore, Lei dice «ospiti importanti» ogni volta che arriva qualcuno con un cappotto decente.
+> 에토레 씨, 괜찮은 코트를 입은 사람이 올 때마다 «귀한 손님»이라고 하시잖아요.
+CLARA: Comunque sì, glielo porto, ma resto in piedi dietro il tavolo per tutto il tempo.
+> 어쨌든 가져올게요, 하지만 내내 탁자 뒤에 서 있을 거예요.
 LUCA: È la posizione giusta, signorina, e anzi Le chiedo di rimanere così: una testimone in piedi è la migliore garanzia per tutti.
 > 맞는 자리예요, 클라라 씨. 오히려 그대로 계셔 주세요. 서 있는 증인이 모두에게 최고의 보증입니다.
 
 # SCENE 5 — L'ETICHETTA DELLA LANTERNA
-CLARA: Ecco la riga, la leggo come è scritta: «Lotto 41, biblioteca privata di un notaio, vendita a Pavia, un registro cartaceo in mezza pelle, senza titolo, senza autore». Venditore: la famiglia del defunto. Pagato in contanti, ricevuta numero trecentododici dell'anno, e la data è quella dell'inverno di tanti anni fa.
-> 줄을 쓰인 대로 읽을게요. «로트 41, 어느 공증인의 개인 서재, 파비아 경매, 반가죽 장정 종이 장부, 제목 없음, 저자 없음». 판매자는 고인의 가족. 현금 지불, 그 해의 영수증 번호 삼백열둘, 날짜는 아주 여러 해 전 겨울이에요.
-MORANDI: Me lo ricordo bene, anche senza il registro. Era dentro una cassa di libri di diritto che nessuno voleva, e io lo comprai insieme agli altri per il peso della carta. Quando lo aprii mi parve il quaderno di un amministratore di condominio, con tutte quelle sigle e quelle date, e lo misi in armadio.
-> 장부 없이도 잘 기억해요. 아무도 안 사려던 법률 서적 상자 안에 있었고 저는 종이 무게값으로 함께 샀죠. 열어 보니 아파트 관리인의 수첩 같았어요, 온통 약자와 날짜뿐이라서. 그래서 장에 넣어 뒀습니다.
+CLARA: Ecco la riga, la leggo come è scritta: «Lotto 41, biblioteca privata di un notaio, vendita a Pavia,
+> 줄을 쓰인 대로 읽을게요. «로트 41, 어느 공증인의 개인 서재, 파비아 경매,
+CLARA: un registro cartaceo in mezza pelle, senza titolo, senza autore». Venditore: la famiglia del defunto.
+> 반가죽 장정 종이 장부, 제목 없음, 저자 없음». 판매자는 고인의 가족.
+CLARA: Pagato in contanti, ricevuta numero trecentododici dell'anno, e la data è quella dell'inverno di tanti anni fa.
+> 현금 지불, 그 해의 영수증 번호 삼백열둘, 날짜는 아주 여러 해 전 겨울이에요.
+MORANDI: Me lo ricordo bene, anche senza il registro.
+> 장부 없이도 잘 기억해요.
+MORANDI: Era dentro una cassa di libri di diritto che nessuno voleva, e io lo comprai insieme agli altri per il peso della carta.
+> 아무도 안 사려던 법률 서적 상자 안에 있었고 저는 종이 무게값으로 함께 샀죠.
+MORANDI: Quando lo aprii mi parve il quaderno di un amministratore di condominio, con tutte quelle sigle e quelle date, e lo misi in armadio.
+> 열어 보니 아파트 관리인의 수첩 같았어요, 온통 약자와 날짜뿐이라서. 그래서 장에 넣어 뒀습니다.
 CAMILLA: «Il volume due», così lo ha chiamato nella lettera. Quindi esiste anche un volume uno, signor Morandi?
 > «제2권»이라고 편지에 쓰셨죠. 그럼 제1권도 있나요, 모란디 씨?
-MORANDI: Il numero «II» è scritto a mano, in alto sul dorso, con un inchiostro blu. Il «I», io non l'ho mai visto. Nel lotto c'era solo questo, e io non sono uno che cerca ciò che non gli appartiene. Può essere stato perso, bruciato, o può stare in un'altra cassa in un'altra casa.
-> «II»는 책등 위쪽에 파란 잉크로 손글씨로 쓰여 있어요. «I»은 한 번도 못 봤습니다. 그 로트에는 이것뿐이었고 저는 제 것이 아닌 걸 찾아다니는 사람이 아니에요. 잃어버렸을 수도, 태워졌을 수도, 다른 집 다른 상자에 있을 수도 있죠.
-LUCA: Posso guardare l'interno del piatto anteriore, signor Morandi, con le mani coperte dai guanti di cotone, senza aprire il volume oltre il risguardo? E posso chiederLe un consenso scritto, per questa osservazione soltanto?
-> 앞표지 안쪽을 봐도 될까요, 모란디 씨? 면장갑을 낀 손으로, 면지 너머로는 책을 열지 않고요. 그리고 이 관찰에 한해서만 서면 동의를 부탁드려도 될까요?
-MORANDI: Certo. Clara, il foglio di consenso che mi ha preparato il suo avvocato: lo legga e lo firmi anche Lei come testimone. È scritto in modo comprensibile, il che per un documento legale è già un miracolo.
-> 물론입니다. 클라라, 변호사가 준비해 준 동의서를 읽고 증인으로 너도 서명해라. 이해하기 쉽게 쓰여 있어요, 법률 서류로서는 그것만으로 기적이죠.
-CLARA: Lo leggo ad alta voce, così è chiaro. «Il proprietario consente a due professionisti di osservare, alla luce naturale e senza alcun intervento fisico, l'interno della copertina e il risguardo del volume. Non è consentita la fotografia, la fotocopia, il prelievo di materiale o l'asporto». Va bene, firmo.
-> 크게 읽을게요, 분명하도록. «소유자는 전문가 두 사람이 자연광 아래 어떤 물리적 개입도 없이 책의 표지 안쪽과 면지를 관찰하는 것에 동의한다. 사진, 복사, 시료 채취, 반출은 허용되지 않는다». 좋아요, 서명할게요.
-CAMILLA: Il volume è bello, a prima vista: mezza pelle, quasi certamente di vitello, dorso a sei nervi, angoli rinforzati, piatti ricoperti di carta marmorizzata a pettine. È un lavoro dignitoso di una bottega di buon livello, non un quaderno da cancelleria.
-> 책이 아름답네요, 첫눈에. 반가죽, 거의 틀림없이 송아지가죽, 여섯 밴드 책등, 보강된 모서리, 빗 무늬 마블 종이를 입힌 표지. 문구점 노트가 아니라 괜찮은 공방의 품위 있는 작업이에요.
-LUCA: Guardi qui, nell'angolo basso del risguardo anteriore: un biglietto del legatore, ovale, stampato in nero. «Legatoria Brambati, Milano, successori». Ed è un nome di bottega che esisteva nella zona dell'Accademia nella prima metà del Novecento.
-> 여기 보세요, 앞 면지 아래 모서리에 제본소 표찰이 있어요. 타원형이고 검은색으로 인쇄됐죠. «레가토리아 브람바티, 밀라노, 후계자». 20세기 전반에 아카데미아 인근에 있던 공방 이름입니다.
-CAMILLA: E sopra il biglietto c'è l'ex libris, incollato con una colla animale invecchiata: una lanterna disegnata a penna e poi stampata, una piccola cornice ovale, e sotto la scritta «Confraternita della Lanterna» e un motto, in latino. «Custodire è illuminare».
-> 그리고 표찰 위에 장서표가 있어요, 오래된 동물성 풀로 붙였죠. 펜으로 그린 뒤 인쇄한 등불, 작은 타원 틀, 그 아래 «등불 형제회»와 라틴어 표어. «지키는 것은 비추는 것».
-MORANDI: Strano, vero? Io lo avevo guardato mille volte e pensavo a un club di bibliofili, di quelli che si incontrano il sabato a bere vino e a sfogliare incunaboli. Poi Lei mi dice «confraternita», e mi viene un brivido sotto la camicia.
-> 이상하죠? 천 번도 봤는데 토요일마다 모여 와인을 마시고 인큐나불라를 넘기는 애서가 모임인 줄 알았어요. 그런데 당신이 «형제회»라고 하니 셔츠 밑으로 소름이 돋는군요.
-LUCA: Sul risguardo c'è anche una data a stampa, sotto la lanterna: un anno degli anni Cinquanta. È una cifra stampata insieme all'etichetta, non scritta a mano, e questo la rende utile: tuttavia indica quando si stampò l'etichetta, non quando si scrisse nel registro.
-> 면지에는 등불 아래 인쇄된 날짜도 있어요, 1950년대의 어느 해입니다. 라벨과 함께 인쇄된 숫자이지 손으로 쓴 게 아니라서 쓸모가 있지만, 라벨을 찍은 때를 말하는 것이지 장부에 쓴 때를 말하는 건 아닙니다.
-CAMILLA: Dentro il piatto, sotto la luce del giorno, la carta del risguardo porta una filigrana a tre onde: leggera, una lanterna molto piccola nell'angolo. Non voglio dire altro di più, Luca, perché sarei in grado di dire troppo.
-> 표지 안쪽에서 자연광 아래 면지 종이에 세 물결 워터마크가 있어요. 약하게, 모서리에 아주 작은 등불이. 더는 말하지 않을게, 루카, 너무 많이 말하게 될 수도 있으니까.
-LUCA: Hai ragione: osserviamo, ma non concludiamo. Signor Morandi, posso girare la prima pagina interna? Solo la prima, con due dita, come si fa con le foglie secche.
-> 맞아, 관찰하되 결론 내리지 말자. 모란디 씨, 첫 안쪽 장을 넘겨 봐도 될까요? 첫 장만, 마른 잎을 다루듯 손가락 두 개로요.
+MORANDI: Il numero «II» è scritto a mano, in alto sul dorso, con un inchiostro blu.
+> «II»는 책등 위쪽에 파란 잉크로 손글씨로 쓰여 있어요.
+MORANDI: Il «I», io non l'ho mai visto.
+> «I»은 한 번도 못 봤습니다.
+MORANDI: Nel lotto c'era solo questo, e io non sono uno che cerca ciò che non gli appartiene.
+> 그 로트에는 이것뿐이었고 저는 제 것이 아닌 걸 찾아다니는 사람이 아니에요.
+MORANDI: Può essere stato perso, bruciato, o può stare in un'altra cassa in un'altra casa.
+> 잃어버렸을 수도, 태워졌을 수도, 다른 집 다른 상자에 있을 수도 있죠.
+LUCA: Posso guardare l'interno del piatto anteriore, signor Morandi, con le mani coperte dai guanti di cotone, senza aprire il volume oltre il risguardo?
+> 앞표지 안쪽을 봐도 될까요, 모란디 씨? 면장갑을 낀 손으로, 면지 너머로는 책을 열지 않고요.
+LUCA: E posso chiederLe un consenso scritto, per questa osservazione soltanto?
+> 그리고 이 관찰에 한해서만 서면 동의를 부탁드려도 될까요?
+MORANDI: Certo. Clara, il foglio di consenso che mi ha preparato il suo avvocato: lo legga e lo firmi anche Lei come testimone.
+> 물론입니다. 클라라, 변호사가 준비해 준 동의서를 읽고 증인으로 너도 서명해라.
+MORANDI: È scritto in modo comprensibile, il che per un documento legale è già un miracolo.
+> 이해하기 쉽게 쓰여 있어요, 법률 서류로서는 그것만으로 기적이죠.
+CLARA: Lo leggo ad alta voce, così è chiaro.
+> 크게 읽을게요, 분명하도록.
+CLARA: «Il proprietario consente a due professionisti di osservare, alla luce naturale e senza alcun intervento fisico,
+> «소유자는 전문가 두 사람이 자연광 아래 어떤 물리적 개입도 없이 책의 표지
+CLARA: l'interno della copertina e il risguardo del volume. Non è consentita la fotografia, la fotocopia,
+> 안쪽과 면지를 관찰하는 것에 동의한다. 사진, 복사, 시료 채취,
+CLARA: il prelievo di materiale o l'asporto». Va bene, firmo.
+> 반출은 허용되지 않는다». 좋아요, 서명할게요.
+CAMILLA: Il volume è bello, a prima vista: mezza pelle, quasi certamente di vitello, dorso a sei nervi,
+> 책이 아름답네요, 첫눈에. 반가죽, 거의 틀림없이 송아지가죽, 여섯 밴드 책등,
+CAMILLA: angoli rinforzati, piatti ricoperti di carta marmorizzata a pettine.
+> 보강된 모서리, 빗 무늬 마블 종이를 입힌 표지.
+CAMILLA: È un lavoro dignitoso di una bottega di buon livello, non un quaderno da cancelleria.
+> 문구점 노트가 아니라 괜찮은 공방의 품위 있는 작업이에요.
+LUCA: Guardi qui, nell'angolo basso del risguardo anteriore: un biglietto del legatore, ovale, stampato in nero. «Legatoria Brambati, Milano, successori».
+> 여기 보세요, 앞 면지 아래 모서리에 제본소 표찰이 있어요. 타원형이고 검은색으로 인쇄됐죠.
+LUCA: Ed è un nome di bottega che esisteva nella zona dell'Accademia nella prima metà del Novecento.
+> «레가토리아 브람바티, 밀라노, 후계자». 20세기 전반에 아카데미아 인근에 있던 공방 이름입니다.
+CAMILLA: E sopra il biglietto c'è l'ex libris, incollato con una colla animale invecchiata:
+> 그리고 표찰 위에 장서표가 있어요, 오래된 동물성 풀로 붙였죠.
+CAMILLA: una lanterna disegnata a penna e poi stampata, una piccola cornice ovale,
+> 펜으로 그린 뒤 인쇄한 등불, 작은 타원 틀,
+CAMILLA: e sotto la scritta «Confraternita della Lanterna» e un motto, in latino. «Custodire è illuminare».
+> 그 아래 «등불 형제회»와 라틴어 표어. «지키는 것은 비추는 것».
+MORANDI: Strano, vero? Io lo avevo guardato mille volte e pensavo a un club di bibliofili,
+> 이상하죠? 천 번도 봤는데 토요일마다 모여 와인을 마시고
+MORANDI: di quelli che si incontrano il sabato a bere vino e a sfogliare incunaboli.
+> 인큐나불라를 넘기는 애서가 모임인 줄 알았어요.
+MORANDI: Poi Lei mi dice «confraternita», e mi viene un brivido sotto la camicia.
+> 그런데 당신이 «형제회»라고 하니 셔츠 밑으로 소름이 돋는군요.
+LUCA: Sul risguardo c'è anche una data a stampa, sotto la lanterna: un anno degli anni Cinquanta.
+> 면지에는 등불 아래 인쇄된 날짜도 있어요, 1950년대의 어느 해입니다.
+LUCA: È una cifra stampata insieme all'etichetta, non scritta a mano, e questo la rende utile:
+> 라벨과 함께 인쇄된 숫자이지 손으로 쓴 게 아니라서 쓸모가 있지만,
+LUCA: tuttavia indica quando si stampò l'etichetta, non quando si scrisse nel registro.
+> 라벨을 찍은 때를 말하는 것이지 장부에 쓴 때를 말하는 건 아닙니다.
+CAMILLA: Dentro il piatto, sotto la luce del giorno, la carta del risguardo porta una filigrana a tre onde: leggera, una lanterna molto piccola nell'angolo.
+> 표지 안쪽에서 자연광 아래 면지 종이에 세 물결 워터마크가 있어요. 약하게, 모서리에 아주 작은 등불이.
+CAMILLA: Non voglio dire altro di più, Luca, perché sarei in grado di dire troppo.
+> 더는 말하지 않을게, 루카, 너무 많이 말하게 될 수도 있으니까.
+LUCA: Hai ragione: osserviamo, ma non concludiamo. Signor Morandi, posso girare la prima pagina interna?
+> 맞아, 관찰하되 결론 내리지 말자. 모란디 씨, 첫 안쪽 장을 넘겨 봐도 될까요?
+LUCA: Solo la prima, con due dita, come si fa con le foglie secche.
+> 첫 장만, 마른 잎을 다루듯 손가락 두 개로요.
 MORANDI: Faccia pure, ma pianissimo. Io non l'ho mai fatto da quando ho smesso di sperare che fosse un diario.
 > 하세요, 아주 조심스럽게요. 일기이기를 바라는 걸 그만둔 뒤로는 한 번도 안 해 봤어요.
-LUCA: Righe verticali, nomi di persona ridotti a iniziali puntate, accanto una data tra parentesi, e in fondo a ogni riga la parola «saldato» oppure «in corso». Vicino a ogni riga, una lanterna a inchiostro, piccolissima, e un segno ad uncino, una «L» in quattro tratti. È la stessa organizzazione della pagina che ci è arrivata.
-> 세로줄, 점 찍은 이니셜로 줄인 사람 이름, 옆에 괄호 안의 날짜, 줄 끝마다 «saldato» 혹은 «in corso». 각 줄 옆에는 아주 작은 등불이 잉크로, 그리고 갈고리 모양 표시, 네 획의 «L»이에요. 우리에게 온 그 장과 같은 구성이에요.
-CAMILLA: L'inchiostro è blu, di una penna stilografica, con una caratteristica sbavatura all'inizio del tratto. Lo scrivo come osservazione di grado C: somiglia, ma una somiglianza non è una firma e nessuno può dire chi tenesse la penna.
-> 잉크는 파란색 만년필이고 획의 시작에 특징적인 번짐이 있어요. C 등급 관찰로 적어 둘게요. 닮았지만 닮음이 서명은 아니고 누가 펜을 쥐었는지는 아무도 말할 수 없어요.
+LUCA: Righe verticali, nomi di persona ridotti a iniziali puntate, accanto una data tra parentesi,
+> 세로줄, 점 찍은 이니셜로 줄인 사람 이름, 옆에 괄호 안의 날짜,
+LUCA: e in fondo a ogni riga la parola «saldato» oppure «in corso».
+> 줄 끝마다 «saldato» 혹은 «in corso».
+LUCA: Vicino a ogni riga, una lanterna a inchiostro, piccolissima, e un segno ad uncino, una «L» in quattro tratti.
+> 각 줄 옆에는 아주 작은 등불이 잉크로, 그리고 갈고리 모양 표시, 네 획의 «L»이에요.
+LUCA: È la stessa organizzazione della pagina che ci è arrivata.
+> 우리에게 온 그 장과 같은 구성이에요.
+CAMILLA: L'inchiostro è blu, di una penna stilografica, con una caratteristica sbavatura all'inizio del tratto.
+> 잉크는 파란색 만년필이고 획의 시작에 특징적인 번짐이 있어요.
+CAMILLA: Lo scrivo come osservazione di grado C: somiglia, ma una somiglianza non è una firma e nessuno può dire chi tenesse la penna.
+> C 등급 관찰로 적어 둘게요. 닮았지만 닮음이 서명은 아니고 누가 펜을 쥐었는지는 아무도 말할 수 없어요.
 
 # SCENE 6 — PRANZO DA SILVANA [일상]
-SILVANA: Signori, accomodatevi al tavolo vicino alla finestra, quello con la vista sulla bottega del calzolaio. Oggi abbiamo risotto alla milanese con l'ossobuco, minestrone, e polpette di Ettore, che sono sempre le stesse da quando sono qui e che nessuno ha il coraggio di cambiare.
-> 어서 오세요, 구둣방이 내다보이는 창가 자리에 앉으세요. 오늘은 오소부코를 곁들인 밀라노식 리조토, 미네스트로네, 그리고 에토레 씨의 미트볼이 있어요. 제가 온 뒤로 늘 같은 맛이고 아무도 바꿀 용기가 없죠.
-NANDO: Ettore? Ma è lo stesso Ettore della libreria? Allora questo ristorante è già per me un luogo di fiducia, perché un uomo che parla di fichi secchi e fa polpette non può essere cattivo.
-> 에토레요? 서점 그 에토레예요? 그럼 이 식당은 이미 제게 신뢰할 만한 곳이에요. 말린 무화과를 얘기하고 미트볼을 만드는 사람이 나쁠 수는 없죠.
-SILVANA: Le polpette non le fa lui, le fa mia madre, ma lui le ha ispirate: nel 1999 si lamentò che erano troppo sode e lei le ha rifatte morbide. Da allora lo considera un critico gastronomico, e lui si lascia chiamare così con una soddisfazione indecente.
-> 미트볼은 그분이 아니라 제 어머니가 만들지만 영감을 준 건 그분이에요. 1999년에 너무 단단하다고 불평했고 어머니가 부드럽게 다시 만들었죠. 그 뒤로 그분은 미식 비평가라 불리며 민망할 만큼 흐뭇해하세요.
-CAMILLA: Per me il minestrone, grazie, e un bicchiere d'acqua. Quando ho la mente occupata a decifrare una lanterna, preferisco mangiare leggero, per non confondere la memoria con il sonno.
-> 저는 미네스트로네하고 물 한 잔 부탁드려요. 등불을 해독하느라 머리가 바쁠 땐 기억이 졸음과 섞이지 않게 가볍게 먹는 걸 좋아해요.
-LUCA: Io prendo il risotto con l'ossobuco: il risotto di Brera, dopo una mattina di carta, è la ricompensa giusta. E se me lo consigliate, un mezzo litro di vino rosso della casa per tre.
-> 저는 오소부코 곁들인 리조토요. 아침 내내 종이를 본 뒤의 브레라 리조토는 딱 맞는 보상이니까요. 추천해 주신다면 집 와인 레드 반 리터를 세 명이 나눠 마시고요.
-NANDO: Per me il risotto con le polpette, e se ne avete una in più per il caso di necessità, la tengo di scorta. E scusate il tono, ma da quando siamo entrati in questa zona, c'è una cosa che mi stupisce: la gente cammina piano. A Roma si cammina come se ci fosse sempre un autobus da prendere.
-> 저는 리조토에 미트볼이요, 필요할 때를 대비해 하나 더 있으면 비상용으로 둘게요. 그리고 말투는 미안하지만 이 동네에 들어온 뒤로 놀라운 게 하나 있어요. 사람들이 천천히 걸어요. 로마에서는 늘 탈 버스가 있는 것처럼 걷잖아요.
-SILVANA: È l'effetto dei sampietrini e della scuola d'arte: qui si cammina guardando in alto, per vedere i cortili. E poi, signori, Brera ha un suo ritmo, perché alla sera le botteghe chiudono, si accendono le luci del bar, e per due ore tutti parlano a mezza voce.
-> 포석과 미술학교 탓이에요. 여기서는 안뜰을 보려고 위를 보며 걷죠. 그리고 브레라는 자기 리듬이 있어요. 저녁이면 가게들이 닫히고 바의 불이 켜지고 두 시간 동안 모두가 낮은 목소리로 말하니까요.
-LUCA: Silvana, una curiosità: conosce bene il signor Morandi? Per capire che tipo è, perché oggi gli abbiamo chiesto una cosa delicata.
-> 실바나 씨, 궁금해서요. 모란디 씨를 잘 아세요? 어떤 사람인지 알고 싶어서요, 오늘 예민한 걸 부탁드렸거든요.
-SILVANA: Lo conosco da quando ero ragazza, e Le dico solo questo: da quando è rimasto vedovo, mangia qui il giovedì con la sua Clara, e ordina sempre un secondo piatto in più «per Lidia», che non c'è più. Lo mangia lui, naturalmente, ma tiene la sedia di lei libera. Non chieda altro, che non spetta a me.
-> 제가 아가씨였을 때부터 알아요, 이것만 말씀드릴게요. 홀아비가 된 뒤로 목요일마다 클라라와 여기서 먹고 늘 «리디아를 위해» 2인분을 더 시키세요. 이제 없는 분이죠. 물론 본인이 드시지만 그분 의자는 비워 둬요. 더는 묻지 마세요, 제가 말할 일이 아니에요.
+SILVANA: Signori, accomodatevi al tavolo vicino alla finestra, quello con la vista sulla bottega del calzolaio.
+> 어서 오세요, 구둣방이 내다보이는 창가 자리에 앉으세요.
+SILVANA: Oggi abbiamo risotto alla milanese con l'ossobuco, minestrone, e polpette di Ettore,
+> 오늘은 오소부코를 곁들인 밀라노식 리조토, 미네스트로네,
+SILVANA: che sono sempre le stesse da quando sono qui e che nessuno ha il coraggio di cambiare.
+> 그리고 에토레 씨의 미트볼이 있어요. 제가 온 뒤로 늘 같은 맛이고 아무도 바꿀 용기가 없죠.
+NANDO: Ettore? Ma è lo stesso Ettore della libreria? Allora questo ristorante è già per me un luogo di fiducia,
+> 에토레요? 서점 그 에토레예요? 그럼 이 식당은 이미 제게 신뢰할 만한 곳이에요.
+NANDO: perché un uomo che parla di fichi secchi e fa polpette non può essere cattivo.
+> 말린 무화과를 얘기하고 미트볼을 만드는 사람이 나쁠 수는 없죠.
+SILVANA: Le polpette non le fa lui, le fa mia madre, ma lui le ha ispirate:
+> 미트볼은 그분이 아니라 제 어머니가 만들지만 영감을 준 건 그분이에요.
+SILVANA: nel 1999 si lamentò che erano troppo sode e lei le ha rifatte morbide.
+> 1999년에 너무 단단하다고 불평했고 어머니가 부드럽게 다시 만들었죠.
+SILVANA: Da allora lo considera un critico gastronomico, e lui si lascia chiamare così con una soddisfazione indecente.
+> 그 뒤로 그분은 미식 비평가라 불리며 민망할 만큼 흐뭇해하세요.
+CAMILLA: Per me il minestrone, grazie, e un bicchiere d'acqua.
+> 저는 미네스트로네하고 물 한 잔 부탁드려요.
+CAMILLA: Quando ho la mente occupata a decifrare una lanterna, preferisco mangiare leggero, per non confondere la memoria con il sonno.
+> 등불을 해독하느라 머리가 바쁠 땐 기억이 졸음과 섞이지 않게 가볍게 먹는 걸 좋아해요.
+LUCA: Io prendo il risotto con l'ossobuco: il risotto di Brera, dopo una mattina di carta, è la ricompensa giusta.
+> 저는 오소부코 곁들인 리조토요. 아침 내내 종이를 본 뒤의 브레라 리조토는 딱 맞는 보상이니까요.
+LUCA: E se me lo consigliate, un mezzo litro di vino rosso della casa per tre.
+> 추천해 주신다면 집 와인 레드 반 리터를 세 명이 나눠 마시고요.
+NANDO: Per me il risotto con le polpette, e se ne avete una in più per il caso di necessità, la tengo di scorta.
+> 저는 리조토에 미트볼이요, 필요할 때를 대비해 하나 더 있으면 비상용으로 둘게요.
+NANDO: E scusate il tono, ma da quando siamo entrati in questa zona, c'è una cosa che mi stupisce: la gente cammina piano.
+> 그리고 말투는 미안하지만 이 동네에 들어온 뒤로 놀라운 게 하나 있어요. 사람들이 천천히 걸어요.
+NANDO: A Roma si cammina come se ci fosse sempre un autobus da prendere.
+> 로마에서는 늘 탈 버스가 있는 것처럼 걷잖아요.
+SILVANA: È l'effetto dei sampietrini e della scuola d'arte: qui si cammina guardando in alto, per vedere i cortili.
+> 포석과 미술학교 탓이에요. 여기서는 안뜰을 보려고 위를 보며 걷죠.
+SILVANA: E poi, signori, Brera ha un suo ritmo, perché alla sera le botteghe chiudono,
+> 그리고 브레라는 자기 리듬이 있어요.
+SILVANA: si accendono le luci del bar, e per due ore tutti parlano a mezza voce.
+> 저녁이면 가게들이 닫히고 바의 불이 켜지고 두 시간 동안 모두가 낮은 목소리로 말하니까요.
+LUCA: Silvana, una curiosità: conosce bene il signor Morandi?
+> 실바나 씨, 궁금해서요. 모란디 씨를 잘 아세요?
+LUCA: Per capire che tipo è, perché oggi gli abbiamo chiesto una cosa delicata.
+> 어떤 사람인지 알고 싶어서요, 오늘 예민한 걸 부탁드렸거든요.
+SILVANA: Lo conosco da quando ero ragazza, e Le dico solo questo: da quando è rimasto vedovo,
+> 제가 아가씨였을 때부터 알아요, 이것만 말씀드릴게요.
+SILVANA: mangia qui il giovedì con la sua Clara, e ordina sempre un secondo piatto in più «per Lidia»,
+> 홀아비가 된 뒤로 목요일마다 클라라와 여기서 먹고 늘 «리디아를 위해» 2인분을 더 시키세요.
+SILVANA: che non c'è più. Lo mangia lui, naturalmente, ma tiene la sedia di lei libera.
+> 이제 없는 분이죠. 물론 본인이 드시지만 그분 의자는 비워 둬요.
+SILVANA: Non chieda altro, che non spetta a me.
+> 더는 묻지 마세요, 제가 말할 일이 아니에요.
 CAMILLA: Capisco. È un uomo gentile, e lo dico con la mano sul cuore. Luca, non possiamo farlo sentire sotto esame.
 > 알겠어요. 상냥한 사람이고, 진심으로 하는 말이에요. 루카, 그분이 심문받는다고 느끼게 해선 안 돼요.
-LUCA: Hai ragione, e non lo faremo. Oggi siamo ospiti, non ispettori. Nando, passami il pane, per favore, e per una volta lascia perdere la superstizione del sale rovesciato.
-> 맞아요, 그러지 않을 거예요. 오늘 우리는 손님이지 검사관이 아니에요. 난도, 빵 좀 건네줘요. 그리고 이번만은 쏟은 소금 미신은 잊어요.
-NANDO: Il sale non l'ho rovesciato, l'ho solo spostato con un gesto sospetto. E comunque tocco ferro, che qui tutti si preoccupano di cose sbagliate. Buon appetito, e che la lanterna ci illumini senza bruciarci.
-> 소금은 쏟지 않았어요, 수상한 동작으로 옮겼을 뿐이에요. 어쨌든 쇠를 만질게요, 여기선 다들 엉뚱한 걸 걱정하니까. 맛있게 드세요, 그리고 등불이 우리를 데지 않고 비춰 주기를.
+LUCA: Hai ragione, e non lo faremo. Oggi siamo ospiti, non ispettori.
+> 맞아요, 그러지 않을 거예요. 오늘 우리는 손님이지 검사관이 아니에요.
+LUCA: Nando, passami il pane, per favore, e per una volta lascia perdere la superstizione del sale rovesciato.
+> 난도, 빵 좀 건네줘요. 그리고 이번만은 쏟은 소금 미신은 잊어요.
+NANDO: Il sale non l'ho rovesciato, l'ho solo spostato con un gesto sospetto.
+> 소금은 쏟지 않았어요, 수상한 동작으로 옮겼을 뿐이에요.
+NANDO: E comunque tocco ferro, che qui tutti si preoccupano di cose sbagliate.
+> 어쨌든 쇠를 만질게요, 여기선 다들 엉뚱한 걸 걱정하니까.
+NANDO: Buon appetito, e che la lanterna ci illumini senza bruciarci.
+> 맛있게 드세요, 그리고 등불이 우리를 데지 않고 비춰 주기를.
 
 # SCENE 7 — L'ORTO BOTANICO
-CLARA: Signor Ferrante, posso camminare con Lei per cinque minuti? Il signor Ettore dorme dopo pranzo, come ogni giorno, e io preferisco parlare all'aria aperta, dove nessun libro può ascoltarci.
-> 페란테 씨, 오 분만 같이 걸어도 될까요? 에토레 씨는 점심 뒤에 늘 주무시고, 저는 책이 엿들을 수 없는 바깥에서 말하고 싶어요.
-LUCA: Volentieri, signorina Clara. L'Orto Botanico è un buon posto: ci sono i viali, le serre antiche, e il cancello di via Brera che da qui sembra la porta di un altro tempo.
-> 기꺼이요, 클라라 씨. 식물원은 좋은 장소죠. 오솔길도 있고 오래된 온실도 있고, 비아 브레라 쪽 문은 여기서 보면 다른 시대의 문처럼 보여요.
-CLARA: Io lavoro con il signor Ettore da tre anni, e lo conosco più di quanto conosco i miei genitori. Non voglio che Le succeda niente per colpa di un libro che ha preso polvere in un armadio. Mi dica la verità: che cos'è quel registro?
-> 저는 에토레 씨와 삼 년 일했고 부모님보다 더 잘 알아요. 장에서 먼지만 앉던 책 때문에 그분께 무슨 일이 생기는 건 싫어요. 사실대로 말해 주세요, 그 장부는 뭔가요?
-LUCA: Le dico quello che posso dire senza fare danno, e Le dico anche che cosa non so. È probabile che sia un registro di debiti, ma non debiti di denaro: debiti di silenzio. Potrebbe appartenere a un'organizzazione antica che ha segnato su carta quello che sapeva delle persone, e che ha usato quello che sapeva per ottenere favori.
-> 해가 되지 않는 선에서 말할 수 있는 것을 말씀드리고, 모르는 것도 말씀드릴게요. 빚의 장부일 가능성이 높은데 돈의 빚이 아니라 침묵의 빚이에요. 사람들에 대해 알던 것을 종이에 적고 그걸 이용해 호의를 얻어 온 오래된 조직의 것일 수 있습니다.
-CLARA: Una cosa del genere, nel mio armadio. Capisco, e non so se sono più arrabbiata o più spaventata. Ma allora il signor Ettore è in pericolo?
-> 그런 게 우리 장에. 이해했어요, 화가 나는지 무서운지 모르겠네요. 그럼 에토레 씨가 위험한가요?
-LUCA: Non lo so, e non Le dirò una frase rassicurante solo per farla stare meglio: se mente, la fiducia dura poco. So però che il volume non è stato nascosto da lui, che il suo registro lo documenta, e che a oggi nessuno è venuto a cercarlo. Questo è un dato buono, ma è un dato di oggi.
-> 모릅니다. 마음을 달래려고 안심시키는 말은 하지 않을게요, 거짓이면 신뢰는 오래 못 가니까요. 다만 그분이 숨긴 게 아니고 장부가 그걸 기록하고 있고 오늘까지 아무도 찾으러 오지 않았다는 건 압니다. 좋은 사실이지만 오늘의 사실이에요.
-CLARA: Lei dice «oggi» in un modo che non mi piace. Se qualcuno sapesse che il volume è qui, sarebbe già arrivato, o no?
-> «오늘»이라고 말하는 방식이 마음에 안 들어요. 누가 이 책이 여기 있는 걸 안다면 벌써 왔겠죠, 안 그래요?
-LUCA: Dipende. Chi custodisce un archivio così non ha fretta, e chi non ha fretta aspetta che qualcun altro faccia il primo passo. Per questo Le chiedo una cosa pratica: lei è la persona che apre e chiude la bottega, e se un giorno arrivasse un cliente interessato proprio a quell'armadietto, non gli dica niente e mi chiami.
-> 경우에 따라 다릅니다. 이런 보관소를 가진 사람들은 서두르지 않고, 서두르지 않는 사람은 다른 누군가가 먼저 움직이길 기다리죠. 그래서 실용적인 부탁을 드려요. 서점을 열고 닫는 분이 당신이니 만약 그 장에만 관심 있는 손님이 오면 아무 말 하지 말고 저에게 전화하세요.
-CLARA: Lo farò. Ma voglio una cosa in cambio: se il signor Ettore decide di dire no a tutto, Lei non lo convincerà con le parole belle. Lo rispetterà e se ne andrà.
-> 그렇게 할게요. 대신 조건이 있어요. 에토레 씨가 전부 거절하기로 하면 좋은 말로 설득하지 마세요. 존중하고 돌아가세요.
-LUCA: Le do la mia parola, e la scrivo anche sul biglietto con il numero, perché le parole scritte pesano di più. E Le dico una cosa: Lei è la persona più utile che ho incontrato oggi, perché ha fatto le domande che Le servivano e non quelle che Le avrebbero fatto fare bella figura.
-> 약속드립니다, 번호가 적힌 명함에도 적어 드릴게요, 쓰인 말이 더 무게가 있으니까요. 그리고 오늘 만난 사람 중 당신이 가장 도움이 됩니다. 멋져 보일 질문이 아니라 필요한 질문을 하셨으니까요.
-CLARA: Non mi faccia i complimenti, signor Ferrante, mi fanno dubitare ancora di più. Però accetto il biglietto, e mi tengo anche i miei sospetti, perché sono gli unici amici che non mi hanno mai tradito.
-> 칭찬은 하지 마세요, 페란테 씨, 오히려 더 의심스러워져요. 그래도 명함은 받고 제 의심도 간직할게요, 한 번도 저를 배신하지 않은 유일한 친구들이니까요.
-LUCA: Si tenga i sospetti, allora, ma li tenga ben ordinati: sono più utili in fila che in mucchio. Torniamo, che sentire le campane di Brera mi ricorda che il signor Morandi ha finito il suo sonnellino.
-> 그럼 의심은 간직하되 잘 정리해 두세요, 한 무더기보다 한 줄로 서 있을 때 더 쓸모 있으니까요. 돌아가죠. 브레라 종소리를 들으니 모란디 씨의 낮잠이 끝났을 시간이에요.
+CLARA: Signor Ferrante, posso camminare con Lei per cinque minuti?
+> 페란테 씨, 오 분만 같이 걸어도 될까요?
+CLARA: Il signor Ettore dorme dopo pranzo, come ogni giorno, e io preferisco parlare all'aria aperta, dove nessun libro può ascoltarci.
+> 에토레 씨는 점심 뒤에 늘 주무시고, 저는 책이 엿들을 수 없는 바깥에서 말하고 싶어요.
+LUCA: Volentieri, signorina Clara. L'Orto Botanico è un buon posto: ci sono i viali, le serre antiche,
+> 기꺼이요, 클라라 씨. 식물원은 좋은 장소죠. 오솔길도 있고 오래된 온실도 있고,
+LUCA: e il cancello di via Brera che da qui sembra la porta di un altro tempo.
+> 비아 브레라 쪽 문은 여기서 보면 다른 시대의 문처럼 보여요.
+CLARA: Io lavoro con il signor Ettore da tre anni, e lo conosco più di quanto conosco i miei genitori.
+> 저는 에토레 씨와 삼 년 일했고 부모님보다 더 잘 알아요.
+CLARA: Non voglio che Le succeda niente per colpa di un libro che ha preso polvere in un armadio.
+> 장에서 먼지만 앉던 책 때문에 그분께 무슨 일이 생기는 건 싫어요.
+CLARA: Mi dica la verità: che cos'è quel registro?
+> 사실대로 말해 주세요, 그 장부는 뭔가요?
+LUCA: Le dico quello che posso dire senza fare danno, e Le dico anche che cosa non so.
+> 해가 되지 않는 선에서 말할 수 있는 것을 말씀드리고, 모르는 것도 말씀드릴게요.
+LUCA: È probabile che sia un registro di debiti, ma non debiti di denaro: debiti di silenzio.
+> 빚의 장부일 가능성이 높은데 돈의 빚이 아니라 침묵의 빚이에요.
+LUCA: Potrebbe appartenere a un'organizzazione antica che ha segnato su carta quello che sapeva delle persone,
+> 사람들에 대해 알던 것을 종이에 적고 그걸 이용해 호의를
+LUCA: e che ha usato quello che sapeva per ottenere favori.
+> 얻어 온 오래된 조직의 것일 수 있습니다.
+CLARA: Una cosa del genere, nel mio armadio. Capisco, e non so se sono più arrabbiata o più spaventata.
+> 그런 게 우리 장에. 이해했어요, 화가 나는지 무서운지 모르겠네요.
+CLARA: Ma allora il signor Ettore è in pericolo?
+> 그럼 에토레 씨가 위험한가요?
+LUCA: Non lo so, e non Le dirò una frase rassicurante solo per farla stare meglio: se mente, la fiducia dura poco.
+> 모릅니다. 마음을 달래려고 안심시키는 말은 하지 않을게요, 거짓이면 신뢰는 오래 못 가니까요.
+LUCA: So però che il volume non è stato nascosto da lui, che il suo registro lo documenta,
+> 다만 그분이 숨긴 게 아니고 장부가 그걸 기록하고 있고
+LUCA: e che a oggi nessuno è venuto a cercarlo. Questo è un dato buono, ma è un dato di oggi.
+> 오늘까지 아무도 찾으러 오지 않았다는 건 압니다. 좋은 사실이지만 오늘의 사실이에요.
+CLARA: Lei dice «oggi» in un modo che non mi piace.
+> «오늘»이라고 말하는 방식이 마음에 안 들어요.
+CLARA: Se qualcuno sapesse che il volume è qui, sarebbe già arrivato, o no?
+> 누가 이 책이 여기 있는 걸 안다면 벌써 왔겠죠, 안 그래요?
+LUCA: Dipende. Chi custodisce un archivio così non ha fretta, e chi non ha fretta aspetta che qualcun altro faccia il primo passo.
+> 경우에 따라 다릅니다. 이런 보관소를 가진 사람들은 서두르지 않고, 서두르지 않는 사람은 다른 누군가가 먼저 움직이길 기다리죠.
+LUCA: Per questo Le chiedo una cosa pratica: lei è la persona che apre e chiude la bottega,
+> 그래서 실용적인 부탁을 드려요.
+LUCA: e se un giorno arrivasse un cliente interessato proprio a quell'armadietto, non gli dica niente e mi chiami.
+> 서점을 열고 닫는 분이 당신이니 만약 그 장에만 관심 있는 손님이 오면 아무 말 하지 말고 저에게 전화하세요.
+CLARA: Lo farò. Ma voglio una cosa in cambio: se il signor Ettore decide di dire no a tutto, Lei non lo convincerà con le parole belle.
+> 그렇게 할게요. 대신 조건이 있어요. 에토레 씨가 전부 거절하기로 하면 좋은 말로 설득하지 마세요.
+CLARA: Lo rispetterà e se ne andrà.
+> 존중하고 돌아가세요.
+LUCA: Le do la mia parola, e la scrivo anche sul biglietto con il numero, perché le parole scritte pesano di più.
+> 약속드립니다, 번호가 적힌 명함에도 적어 드릴게요, 쓰인 말이 더 무게가 있으니까요.
+LUCA: E Le dico una cosa: Lei è la persona più utile che ho incontrato oggi,
+> 그리고 오늘 만난 사람 중 당신이 가장 도움이 됩니다.
+LUCA: perché ha fatto le domande che Le servivano e non quelle che Le avrebbero fatto fare bella figura.
+> 멋져 보일 질문이 아니라 필요한 질문을 하셨으니까요.
+CLARA: Non mi faccia i complimenti, signor Ferrante, mi fanno dubitare ancora di più.
+> 칭찬은 하지 마세요, 페란테 씨, 오히려 더 의심스러워져요.
+CLARA: Però accetto il biglietto, e mi tengo anche i miei sospetti, perché sono gli unici amici che non mi hanno mai tradito.
+> 그래도 명함은 받고 제 의심도 간직할게요, 한 번도 저를 배신하지 않은 유일한 친구들이니까요.
+LUCA: Si tenga i sospetti, allora, ma li tenga ben ordinati: sono più utili in fila che in mucchio.
+> 그럼 의심은 간직하되 잘 정리해 두세요, 한 무더기보다 한 줄로 서 있을 때 더 쓸모 있으니까요.
+LUCA: Torniamo, che sentire le campane di Brera mi ricorda che il signor Morandi ha finito il suo sonnellino.
+> 돌아가죠. 브레라 종소리를 들으니 모란디 씨의 낮잠이 끝났을 시간이에요.
 
 # SCENE 8 — CUSTODE, NON COMPLICE
-MORANDI: Ho dormito dieci minuti e ho sognato mia moglie che mi rimproverava per la cravatta. Allora, signor Ferrante, siamo arrivati al punto in cui lei mi dice qualcosa che io non voglio sentire, e io devo decidere se ascoltare. Parli pure, che il caffè lo offro io.
-> 십 분 자고 아내가 넥타이 때문에 나무라는 꿈을 꿨어요. 자, 페란테 씨, 제가 듣고 싶지 않은 말을 하시고 제가 들을지 결정해야 하는 지점에 왔군요. 말씀하세요, 커피는 제가 낼게요.
-LUCA: Le dico che il volume è, con ogni probabilità, la seconda parte di un registro più grande, e che registri così sono stati usati per mettere pressione su persone vere. Non Le dico altro, perché non voglio coinvolgerLa più di quanto Lei già non sia.
-> 이 책이 아마도 더 큰 장부의 둘째 부분이고, 이런 장부가 실제 사람들을 압박하는 데 쓰였다고 말씀드립니다. 더는 말씀드리지 않겠어요, 이미 계신 것보다 더 끌어들이고 싶지 않아서요.
-MORANDI: Io non sono coinvolto, signor Ferrante. Sono un custode: un uomo che tiene un oggetto che non ha scelto di avere, e che lo tiene bene. C'è una differenza grande tra custodire e partecipare, e io ho passato la vita a spiegarla ai clienti che volevano comprare «un po' di storia» senza il peso della storia.
-> 저는 연루된 게 아닙니다, 페란테 씨. 저는 보관자예요. 자기가 고르지 않은 물건을 지니고 잘 지키는 사람이죠. 보관과 참여 사이에는 큰 차이가 있고, 저는 평생 «약간의 역사»를 역사의 무게 없이 사려던 손님들에게 그걸 설명해 왔습니다.
-LUCA: Condivido la distinzione, signor Morandi, e penso che sia anche quella che un magistrato userebbe. Ma c'è un punto delicato: se dentro quel registro ci sono persone ancora vive e ancora sotto pressione, il fatto che il volume resti in un armadio può essere, per loro, una cattiva notizia.
-> 그 구분에 동의하고, 판사도 같은 구분을 쓸 거라고 생각합니다. 하지만 민감한 점이 하나 있어요. 그 장부 안에 아직 살아 있고 아직 압박받는 사람들이 있다면 책이 장에 그대로 있다는 것이 그들에게는 나쁜 소식일 수 있습니다.
-MORANDI: Ecco, adesso mi fa male, e le dico con franchezza che me lo aspettavo. Ho settantadue anni, e ho scelto una vita di libri perché i libri non chiedono scelte morali ad alta voce. Poi a un certo punto una scelta mi arriva in bottega, impolverata, con un'etichetta di lanterna.
-> 자, 이제 마음이 아프고, 솔직히 예상은 했습니다. 일흔두 살이고 책들은 도덕적 선택을 큰 소리로 요구하지 않아서 책의 삶을 골랐어요. 그런데 어느 순간 선택 하나가 먼지를 쓴 채 등불 라벨을 달고 가게로 들어옵니다.
-LUCA: Non Le chiedo una scelta oggi. Le chiedo solo di non cambiare nulla: non vendere il volume, non spostarlo, non farlo restaurare, non farlo vedere ad altri. E di segnare nel suo registro, con la data, che oggi due professionisti lo hanno osservato con il Suo consenso.
-> 오늘 선택을 요구하지는 않아요. 아무것도 바꾸지 말아 달라는 것뿐입니다. 팔지 말고, 옮기지 말고, 복원하지 말고, 다른 사람에게 보여 주지 말고요. 그리고 오늘 두 전문가가 동의를 받아 관찰했다고 날짜와 함께 장부에 적어 주세요.
-CLARA: Lo scrivo io, subito dopo. E scrivo anche l'ora in cui siamo entrati e quella in cui siamo usciti, perché un registro vero ha le ore.
-> 제가 바로 쓸게요. 우리가 들어온 시각과 나간 시각도 적어요, 진짜 장부에는 시각이 있으니까요.
-MORANDI: Brava. Io le dico una cosa, signor Ferrante, e la dico anche a Lei, Clara. Non porto rancore a chi custodiva prima di me, perché ogni custode ha le sue ragioni; ma non voglio diventare il custode di una cosa che serve a far paura. Un libro di debiti serve alla gente che ci scrive, non a quella che ci è scritta dentro.
-> 잘했다. 페란테 씨에게도 말하지만 클라라, 너에게도 말한다. 나는 내 앞의 보관자들에게 원한이 없어요, 보관자마다 사정이 있으니까. 하지만 두려움을 주는 데 쓰이는 물건의 보관자가 되고 싶지는 않아요. 빚의 책은 거기에 쓰는 사람들에게 쓸모 있지, 거기에 쓰인 사람들에게는 쓸모가 없죠.
-CAMILLA: Signor Morandi, permetta una domanda da collega: nel suo registro, c'è altro che arrivò dallo stesso lotto di Pavia? Un libro di diritto, una busta, un indirizzo del venditore?
-> 모란디 씨, 동료로서 질문 하나 드릴게요. 장부에 같은 파비아 로트에서 온 다른 것이 있나요? 법률서나 봉투나 판매자 주소 같은 거요.
-CLARA: C'è una riga per un'altra cassa, e a margine il nome della famiglia che vendeva: una semplice sigla, la vedova di un notaio. Il nome per esteso non lo scrivo, non lo scrivevamo mai, perché le ricevute dicevano «famiglia».
-> 다른 상자에 대한 줄이 있고 여백에 판매 가족 이름이 있어요. 단순한 약자, 어느 공증인의 미망인이에요. 풀네임은 안 써요, 우린 한 번도 안 썼죠, 영수증에 «가족»이라고만 적혀 있었으니까요.
-LUCA: Non voglio quella sigla, e non voglio che la leggiate adesso: se un giorno servirà, sarà il magistrato a chiederla con un atto formale. Un nome dato oggi, a me, in una libreria, perderebbe il suo valore. Dato domani, a chi ha il potere di tutelare, lo conserva.
-> 그 약자는 필요 없고 지금 읽지도 마세요. 언젠가 필요하면 판사가 정식 문서로 요구할 겁니다. 오늘 제게 서점에서 주는 이름은 가치를 잃어요. 내일 보호할 권한이 있는 이에게 주면 가치가 보존됩니다.
-MORANDI: Lei parla come uno che ha studiato giurisprudenza e poi ha scelto di fare il legatore. Ma non mi dispiace: a ottantaquattro anni mio padre diceva che la gente seria si riconosce da quello che non chiede.
-> 법학을 공부하고서 제본가를 택한 사람처럼 말하는군요. 하지만 싫지 않습니다. 여든네 살에 우리 아버지는 진지한 사람은 묻지 않는 것으로 알아본다고 하셨죠.
-LUCA: Suo padre aveva ragione, e io Le prometto di non chiederLe più nulla senza una forma corretta. Ora, se permette, vorrei spiegarLe come proteggere il volume da solo, senza rivelare niente: un sacco di tessuto neutro, un'etichetta di manutenzione normale, e il suo solito armadietto chiuso a chiave.
-> 아버님이 옳으셨고, 올바른 형식 없이는 더 묻지 않겠다고 약속합니다. 이제 괜찮으시다면 아무것도 드러내지 않고 책만 보호하는 방법을 설명드릴게요. 중성 천 주머니, 평범한 관리 라벨, 그리고 늘 쓰시던 잠긴 장입니다.
-MORANDI: Va bene, accetto. E accetto anche di tenere l'armadietto chiuso, con la chiave che io solo conosco. Non conosco nessuno, in verità, che la chiave mi chieda: e questo, forse, è l'unico motivo per cui dormo ancora la notte.
-> 좋습니다, 받아들입니다. 저만 아는 열쇠로 장을 잠가 두는 것도요. 사실 제게 열쇠를 달라는 사람은 아무도 없어요. 아마 그것이 제가 아직 밤에 자는 유일한 이유일 겁니다.
-CAMILLA: E io, senza invadere, Le lascio un consiglio di carta: tenga la stanza intorno ai diciotto gradi e il tasso di umidità intorno al cinquanta per cento. Il volume ha una buona salute, e vale la pena di mantenerla.
-> 그리고 저는 침범하지 않고 종이에 관한 조언 하나를 드릴게요. 방은 18도 정도, 습도는 50퍼센트 안팎으로 유지하세요. 책 상태가 좋으니 유지할 가치가 있어요.
+MORANDI: Ho dormito dieci minuti e ho sognato mia moglie che mi rimproverava per la cravatta.
+> 십 분 자고 아내가 넥타이 때문에 나무라는 꿈을 꿨어요.
+MORANDI: Allora, signor Ferrante, siamo arrivati al punto in cui lei mi dice qualcosa che io non voglio sentire, e io devo decidere se ascoltare.
+> 자, 페란테 씨, 제가 듣고 싶지 않은 말을 하시고 제가 들을지 결정해야 하는 지점에 왔군요.
+MORANDI: Parli pure, che il caffè lo offro io.
+> 말씀하세요, 커피는 제가 낼게요.
+LUCA: Le dico che il volume è, con ogni probabilità, la seconda parte di un registro più grande,
+> 이 책이 아마도 더 큰 장부의 둘째 부분이고, 이런 장부가 실제 사람들을
+LUCA: e che registri così sono stati usati per mettere pressione su persone vere.
+> 압박하는 데 쓰였다고 말씀드립니다.
+LUCA: Non Le dico altro, perché non voglio coinvolgerLa più di quanto Lei già non sia.
+> 더는 말씀드리지 않겠어요, 이미 계신 것보다 더 끌어들이고 싶지 않아서요.
+MORANDI: Io non sono coinvolto, signor Ferrante.
+> 저는 연루된 게 아닙니다,
+MORANDI: Sono un custode: un uomo che tiene un oggetto che non ha scelto di avere, e che lo tiene bene.
+> 페란테 씨. 저는 보관자예요. 자기가 고르지 않은 물건을 지니고 잘 지키는 사람이죠.
+MORANDI: C'è una differenza grande tra custodire e partecipare,
+> 보관과 참여 사이에는 큰 차이가 있고,
+MORANDI: e io ho passato la vita a spiegarla ai clienti che volevano comprare «un po' di storia» senza il peso della storia.
+> 저는 평생 «약간의 역사»를 역사의 무게 없이 사려던 손님들에게 그걸 설명해 왔습니다.
+LUCA: Condivido la distinzione, signor Morandi, e penso che sia anche quella che un magistrato userebbe.
+> 그 구분에 동의하고, 판사도 같은 구분을 쓸 거라고 생각합니다.
+LUCA: Ma c'è un punto delicato: se dentro quel registro ci sono persone ancora vive e ancora sotto pressione,
+> 하지만 민감한 점이 하나 있어요. 그 장부 안에 아직 살아 있고 아직 압박받는 사람들이
+LUCA: il fatto che il volume resti in un armadio può essere, per loro, una cattiva notizia.
+> 있다면 책이 장에 그대로 있다는 것이 그들에게는 나쁜 소식일 수 있습니다.
+MORANDI: Ecco, adesso mi fa male, e le dico con franchezza che me lo aspettavo.
+> 자, 이제 마음이 아프고, 솔직히 예상은 했습니다.
+MORANDI: Ho settantadue anni, e ho scelto una vita di libri perché i libri non chiedono scelte morali ad alta voce.
+> 일흔두 살이고 책들은 도덕적 선택을 큰 소리로 요구하지 않아서 책의 삶을 골랐어요.
+MORANDI: Poi a un certo punto una scelta mi arriva in bottega, impolverata, con un'etichetta di lanterna.
+> 그런데 어느 순간 선택 하나가 먼지를 쓴 채 등불 라벨을 달고 가게로 들어옵니다.
+LUCA: Non Le chiedo una scelta oggi.
+> 오늘 선택을 요구하지는 않아요.
+LUCA: Le chiedo solo di non cambiare nulla: non vendere il volume, non spostarlo, non farlo restaurare, non farlo vedere ad altri.
+> 아무것도 바꾸지 말아 달라는 것뿐입니다. 팔지 말고, 옮기지 말고, 복원하지 말고, 다른 사람에게 보여 주지 말고요.
+LUCA: E di segnare nel suo registro, con la data, che oggi due professionisti lo hanno osservato con il Suo consenso.
+> 그리고 오늘 두 전문가가 동의를 받아 관찰했다고 날짜와 함께 장부에 적어 주세요.
+CLARA: Lo scrivo io, subito dopo.
+> 제가 바로 쓸게요.
+CLARA: E scrivo anche l'ora in cui siamo entrati e quella in cui siamo usciti, perché un registro vero ha le ore.
+> 우리가 들어온 시각과 나간 시각도 적어요, 진짜 장부에는 시각이 있으니까요.
+MORANDI: Brava. Io le dico una cosa, signor Ferrante, e la dico anche a Lei, Clara.
+> 잘했다. 페란테 씨에게도 말하지만 클라라, 너에게도 말한다.
+MORANDI: Non porto rancore a chi custodiva prima di me, perché ogni custode ha le sue ragioni;
+> 나는 내 앞의 보관자들에게 원한이 없어요, 보관자마다 사정이 있으니까.
+MORANDI: ma non voglio diventare il custode di una cosa che serve a far paura.
+> 하지만 두려움을 주는 데 쓰이는 물건의 보관자가 되고 싶지는 않아요.
+MORANDI: Un libro di debiti serve alla gente che ci scrive, non a quella che ci è scritta dentro.
+> 빚의 책은 거기에 쓰는 사람들에게 쓸모 있지, 거기에 쓰인 사람들에게는 쓸모가 없죠.
+CAMILLA: Signor Morandi, permetta una domanda da collega: nel suo registro, c'è altro che arrivò dallo stesso lotto di Pavia?
+> 모란디 씨, 동료로서 질문 하나 드릴게요. 장부에 같은 파비아 로트에서 온 다른 것이 있나요?
+CAMILLA: Un libro di diritto, una busta, un indirizzo del venditore?
+> 법률서나 봉투나 판매자 주소 같은 거요.
+CLARA: C'è una riga per un'altra cassa, e a margine il nome della famiglia che vendeva: una semplice sigla, la vedova di un notaio.
+> 다른 상자에 대한 줄이 있고 여백에 판매 가족 이름이 있어요. 단순한 약자, 어느 공증인의 미망인이에요.
+CLARA: Il nome per esteso non lo scrivo, non lo scrivevamo mai, perché le ricevute dicevano «famiglia».
+> 풀네임은 안 써요, 우린 한 번도 안 썼죠, 영수증에 «가족»이라고만 적혀 있었으니까요.
+LUCA: Non voglio quella sigla, e non voglio che la leggiate adesso: se un giorno servirà, sarà il magistrato a chiederla con un atto formale.
+> 그 약자는 필요 없고 지금 읽지도 마세요. 언젠가 필요하면 판사가 정식 문서로 요구할 겁니다.
+LUCA: Un nome dato oggi, a me, in una libreria, perderebbe il suo valore.
+> 오늘 제게 서점에서 주는 이름은 가치를 잃어요.
+LUCA: Dato domani, a chi ha il potere di tutelare, lo conserva.
+> 내일 보호할 권한이 있는 이에게 주면 가치가 보존됩니다.
+MORANDI: Lei parla come uno che ha studiato giurisprudenza e poi ha scelto di fare il legatore.
+> 법학을 공부하고서 제본가를 택한 사람처럼 말하는군요. 하지만 싫지 않습니다.
+MORANDI: Ma non mi dispiace: a ottantaquattro anni mio padre diceva che la gente seria si riconosce da quello che non chiede.
+> 여든네 살에 우리 아버지는 진지한 사람은 묻지 않는 것으로 알아본다고 하셨죠.
+LUCA: Suo padre aveva ragione, e io Le prometto di non chiederLe più nulla senza una forma corretta.
+> 아버님이 옳으셨고, 올바른 형식 없이는 더 묻지 않겠다고 약속합니다.
+LUCA: Ora, se permette, vorrei spiegarLe come proteggere il volume da solo, senza rivelare niente:
+> 이제 괜찮으시다면 아무것도 드러내지 않고 책만 보호하는 방법을 설명드릴게요.
+LUCA: un sacco di tessuto neutro, un'etichetta di manutenzione normale, e il suo solito armadietto chiuso a chiave.
+> 중성 천 주머니, 평범한 관리 라벨, 그리고 늘 쓰시던 잠긴 장입니다.
+MORANDI: Va bene, accetto. E accetto anche di tenere l'armadietto chiuso, con la chiave che io solo conosco.
+> 좋습니다, 받아들입니다. 저만 아는 열쇠로 장을 잠가 두는 것도요.
+MORANDI: Non conosco nessuno, in verità, che la chiave mi chieda: e questo, forse, è l'unico motivo per cui dormo ancora la notte.
+> 사실 제게 열쇠를 달라는 사람은 아무도 없어요. 아마 그것이 제가 아직 밤에 자는 유일한 이유일 겁니다.
+CAMILLA: E io, senza invadere, Le lascio un consiglio di carta:
+> 그리고 저는 침범하지 않고 종이에 관한 조언 하나를 드릴게요.
+CAMILLA: tenga la stanza intorno ai diciotto gradi e il tasso di umidità intorno al cinquanta per cento.
+> 방은 18도 정도, 습도는 50퍼센트 안팎으로 유지하세요.
+CAMILLA: Il volume ha una buona salute, e vale la pena di mantenerla.
+> 책 상태가 좋으니 유지할 가치가 있어요.
 
 # SCENE 9 — IL RAPPORTO SENZA FOTOGRAFIE
-VITTORIA: Eccovi, siete tutti e tre in linea? Sono con Dario e con Graziani nella sala piccola, e io ho il quaderno aperto. Luca, cominciamo dalla cosa che mi interessa di più: che cosa avete visto, e che cosa invece avete soltanto immaginato?
-> 다들 있죠, 셋 다 연결됐나요? 다리오, 그라치아니와 작은 회의실에 있고 저는 수첩을 펼쳤어요. 루카, 제일 궁금한 것부터요. 무엇을 봤고 무엇은 상상만 했죠?
-LUCA: Visto: un volume in mezza pelle, numero «II» a mano sul dorso, ex libris della Confraternita della Lanterna con data a stampa degli anni Cinquanta, biglietto del legatore «Brambati, Milano», filigrana a tre onde sul risguardo, righe con iniziali, date, «saldato» o «in corso», lanterna e «L» a uncino. Immaginato: tutto il resto.
-> 본 것: 반가죽 장정 한 권, 책등에 손으로 쓴 «II», 1950년대 인쇄 날짜가 붙은 «등불 형제회» 장서표, «브람바티, 밀라노» 제본소 표찰, 면지의 세 물결 워터마크, 이니셜·날짜·«saldato» 또는 «in corso»가 적힌 줄, 등불과 갈고리 «L». 상상한 것: 나머지 전부.
-DARIO: Ti dico come la vedo da qui, con una metafora che mi fa venire fame. Il volume due è una seconda pentola dello stesso brodo: stessa carta, stessa mano, stesso sapore. Ma la pentola non dice chi ha fatto il brodo, né chi lo ha mangiato.
-> 여기서 보는 대로 배고파지는 비유로 말할게. 제2권은 같은 육수의 두 번째 냄비야. 같은 종이, 같은 손, 같은 맛이지. 하지만 냄비는 누가 육수를 끓였는지도 누가 먹었는지도 말해 주지 않아.
-GRAZIANI: La Sua metafora, Fiore, è saporita ma corretta. Sul piano dell'evidenza, io distinguo tre cose: la custodia, che è documentata dal registro di Morandi; la somiglianza, che è una vostra osservazione di grado C; e l'autore, che a oggi è assolutamente ignoto. Nessuna delle tre può essere trasformata nell'altra.
-> 당신의 비유는 맛깔나지만 정확합니다, 피오레. 증거 차원에서 저는 세 가지를 구분합니다. 모란디의 장부로 입증된 보관, 당신들의 C등급 관찰인 유사성, 그리고 지금까지는 완전히 미지인 저자. 셋 중 어느 것도 다른 것으로 바뀔 수 없습니다.
-CAMILLA: Aggiungo per la carta: la filigrana a tre onde con la lanterna piccola è identica, nei tratti che ho potuto vedere, a quella della pagina arrivata a Vittoria. Ma per scrivere «identica» in un rapporto avrei bisogno di confrontarle fianco a fianco, con la stessa luce, e per ora non posso.
-> 종이에 대해 덧붙이면, 작은 등불이 있는 세 물결 워터마크는 제가 본 선으로는 비토리아에게 온 장의 것과 같아요. 하지만 보고서에 «동일»이라고 쓰려면 같은 빛에서 나란히 비교해야 하고 지금은 그럴 수 없어요.
-NANDO: Io, che ho guidato e non ho toccato niente, ho una cosa da dire: oggi ho sentito un brivido tre volte. Una, quando Luca ha detto «confraternita». Due, quando il signor Ettore ha detto «vedova». Tre, quando la signorina Clara ha guardato il mio cappotto come se fosse un indizio.
-> 운전만 하고 아무것도 안 만진 저도 한마디 할게요. 오늘 오싹했던 게 세 번이에요. 한 번은 루카가 «형제회»라고 했을 때, 두 번째는 에토레 씨가 «과부»라고 했을 때, 세 번째는 클라라 양이 제 코트를 단서처럼 쳐다볼 때요.
-VITTORIA: Nando, il tuo cappotto è un indizio contro il buon gusto, non contro di noi. Venendo al punto: voi non avete fotografato niente, e questo è un vantaggio, perché il rapporto è pulito. Ma questa pulizia ci costa, perché non abbiamo un'immagine da mostrare al dottor Carrera.
-> 난도, 당신 코트는 우리에 대한 단서가 아니라 좋은 취향에 대한 단서예요. 본론으로 가죠. 아무것도 안 찍었는데 그게 이점이에요, 보고서가 깨끗하니까. 하지만 이 깨끗함에는 대가가 있어요. 카레라 검사에게 보여 줄 이미지가 없다는 것이요.
-GRAZIANI: Ed è un costo accettabile. Il magistrato, se vorrà, potrà disporre un'acquisizione formale con tutte le garanzie: è questo il senso del nostro lavoro. Una fotografia presa oggi di nascosto varrebbe meno di una descrizione onesta, perché si potrebbe contestare come ottenuta senza consenso.
-> 받아들일 수 있는 대가입니다. 판사가 원하면 모든 보장을 갖춘 정식 확보를 명령할 수 있고, 그게 우리 일의 의미입니다. 오늘 몰래 찍은 사진은 정직한 서술보다 가치가 낮을 거예요, 동의 없이 얻었다고 다툴 수 있으니까요.
-LUCA: Aggiungo una cosa sul registro di Morandi: la riga del lotto 41 è una prova di custodia migliore di qualsiasi etichetta, perché è una carta contemporanea, scritta dalla mano di un uomo che non aveva alcun motivo di mentire. Lui compra libri, non storie.
-> 모란디의 장부에 대해 하나 덧붙이면, 로트 41의 줄은 어떤 장서표보다도 좋은 보관 증거예요. 거짓말할 이유가 전혀 없던 사람의 손으로 쓴 동시대 문서니까요. 그는 책을 사지 이야기를 사지 않아요.
-DARIO: Io segno così nella tabella: «Custodia: confermata da registro dell'antiquario. Origine remota: asta di Pavia, biblioteca privata di un notaio, vedova venditrice. Autore: ignoto. Ipotesi di collegamento con la pagina: grado C».
-> 표에 이렇게 적을게. «보관: 고서 상인의 장부로 확인. 먼 출처: 파비아 경매, 어느 공증인의 서재, 판매자는 미망인. 저자: 미상. 낱장과의 연결 가설: C등급».
-VITTORIA: E «Confraternita della Lanterna» la scriviamo come ex libris, non come autore. Il collegamento con la Casa è un'ipotesi che si trova nelle nostre vecchie carte, non una conclusione di oggi. Se vogliamo essere onesti, non abbiamo ancora scoperto niente di nuovo: abbiamo solo reso un'idea più solida.
-> «등불 형제회»는 저자가 아니라 장서표로 적어요. 카사와의 연결은 우리 옛 기록에 있는 가설이지 오늘의 결론이 아니고요. 솔직히 새로 발견한 건 없고 하나의 생각을 더 단단하게 만들었을 뿐이에요.
-GRAZIANI: Una cosa ancora: la lettera a Morandi. La scrivo io stasera, in una forma che gli lasci piena libertà: nessun «dovere», nessun «prego», nessuna scadenza. Soltanto «Lei può dire di no».
-> 한 가지 더, 모란디에게 보낼 편지는 오늘 밤 제가 씁니다. 완전한 자유를 남기는 형식으로요. «의무»도 «청컨대»도 기한도 없이. 오직 «거절하셔도 됩니다».
-CAMILLA: Se mi permetti, Graziani, aggiungi anche una riga pratica: il consiglio sulla temperatura e sull'umidità. È il tipo di cura che fa capire a una persona che non vogliamo soltanto il suo libro.
-> 그라치아니, 괜찮다면 실용적인 한 줄도 넣어 줘요, 온도와 습도 조언을요. 우리가 그분의 책만 원하는 게 아니라는 걸 알려 주는 종류의 배려예요.
-LUCA: Concordo, e aggiungo una cosa che mi preme: Clara. Ha paura, e fa bene, ma è lei che apre la bottega ogni mattina. Se è possibile, vorrei che la lettera fosse indirizzata a tutti e due, con lo stesso peso.
-> 동의하고 마음에 걸리는 걸 하나 더요. 클라라예요. 무서워하는 건 당연하지만 매일 아침 서점을 여는 건 그녀예요. 가능하다면 편지가 두 사람 앞으로, 같은 비중으로 갔으면 해요.
-GRAZIANI: Accolto. Nel testo ci sarà una frase che dica a entrambi di non dover mai decidere da soli: ciascuno può chiedere un consulente legale di sua scelta, anche prima di ricevere il magistrato.
-> 수용합니다. 본문에 두 사람 모두 혼자 결정할 필요가 없다는 문장을 넣겠습니다. 판사를 만나기 전에도 각자 선택한 법률 자문을 구할 수 있다고요.
-VITTORIA: Perfetto. Domani, Luca, Camilla, Nando: giornata libera fino a mezzogiorno, e poi treno per Roma. E per favore, a cena, niente lavoro: mangiate qualcosa di caldo e andate a letto presto.
-> 완벽해요. 내일 루카, 카밀라, 난도는 정오까지 자유이고 그다음 로마행 기차예요. 그리고 저녁엔 부디 일 얘기 없이 따뜻한 걸 먹고 일찍 자요.
+VITTORIA: Eccovi, siete tutti e tre in linea?
+> 다들 있죠, 셋 다 연결됐나요?
+VITTORIA: Sono con Dario e con Graziani nella sala piccola, e io ho il quaderno aperto.
+> 다리오, 그라치아니와 작은 회의실에 있고 저는 수첩을 펼쳤어요.
+VITTORIA: Luca, cominciamo dalla cosa che mi interessa di più: che cosa avete visto, e che cosa invece avete soltanto immaginato?
+> 루카, 제일 궁금한 것부터요. 무엇을 봤고 무엇은 상상만 했죠?
+LUCA: Visto: un volume in mezza pelle, numero «II» a mano sul dorso,
+> 본 것: 반가죽 장정 한 권, 책등에 손으로 쓴 «II»,
+LUCA: ex libris della Confraternita della Lanterna con data a stampa degli anni Cinquanta, biglietto del legatore «Brambati, Milano»,
+> 1950년대 인쇄 날짜가 붙은 «등불 형제회» 장서표, «브람바티, 밀라노» 제본소 표찰, 면지의 세 물결 워터마크,
+LUCA: filigrana a tre onde sul risguardo, righe con iniziali, date, «saldato» o «in corso», lanterna e «L» a uncino. Immaginato: tutto il resto.
+> 이니셜·날짜·«saldato» 또는 «in corso»가 적힌 줄, 등불과 갈고리 «L». 상상한 것: 나머지 전부.
+DARIO: Ti dico come la vedo da qui, con una metafora che mi fa venire fame.
+> 여기서 보는 대로 배고파지는 비유로 말할게.
+DARIO: Il volume due è una seconda pentola dello stesso brodo: stessa carta, stessa mano, stesso sapore.
+> 제2권은 같은 육수의 두 번째 냄비야. 같은 종이, 같은 손, 같은 맛이지.
+DARIO: Ma la pentola non dice chi ha fatto il brodo, né chi lo ha mangiato.
+> 하지만 냄비는 누가 육수를 끓였는지도 누가 먹었는지도 말해 주지 않아.
+GRAZIANI: La Sua metafora, Fiore, è saporita ma corretta.
+> 당신의 비유는 맛깔나지만 정확합니다, 피오레.
+GRAZIANI: Sul piano dell'evidenza, io distinguo tre cose: la custodia, che è documentata dal registro di Morandi; la somiglianza,
+> 증거 차원에서 저는 세 가지를 구분합니다. 모란디의 장부로 입증된 보관,
+GRAZIANI: che è una vostra osservazione di grado C; e l'autore, che a oggi è assolutamente ignoto.
+> 당신들의 C등급 관찰인 유사성, 그리고 지금까지는 완전히 미지인 저자.
+GRAZIANI: Nessuna delle tre può essere trasformata nell'altra.
+> 셋 중 어느 것도 다른 것으로 바뀔 수 없습니다.
+CAMILLA: Aggiungo per la carta: la filigrana a tre onde con la lanterna piccola è identica,
+> 종이에 대해 덧붙이면, 작은 등불이 있는 세 물결 워터마크는
+CAMILLA: nei tratti che ho potuto vedere, a quella della pagina arrivata a Vittoria.
+> 제가 본 선으로는 비토리아에게 온 장의 것과 같아요.
+CAMILLA: Ma per scrivere «identica» in un rapporto avrei bisogno di confrontarle fianco a fianco, con la stessa luce, e per ora non posso.
+> 하지만 보고서에 «동일»이라고 쓰려면 같은 빛에서 나란히 비교해야 하고 지금은 그럴 수 없어요.
+NANDO: Io, che ho guidato e non ho toccato niente, ho una cosa da dire: oggi ho sentito un brivido tre volte.
+> 운전만 하고 아무것도 안 만진 저도 한마디 할게요. 오늘 오싹했던 게 세 번이에요.
+NANDO: Una, quando Luca ha detto «confraternita». Due, quando il signor Ettore ha detto «vedova».
+> 한 번은 루카가 «형제회»라고 했을 때, 두 번째는 에토레 씨가 «과부»라고 했을 때,
+NANDO: Tre, quando la signorina Clara ha guardato il mio cappotto come se fosse un indizio.
+> 세 번째는 클라라 양이 제 코트를 단서처럼 쳐다볼 때요.
+VITTORIA: Nando, il tuo cappotto è un indizio contro il buon gusto, non contro di noi.
+> 난도, 당신 코트는 우리에 대한 단서가 아니라 좋은 취향에 대한 단서예요.
+VITTORIA: Venendo al punto: voi non avete fotografato niente, e questo è un vantaggio, perché il rapporto è pulito.
+> 본론으로 가죠. 아무것도 안 찍었는데 그게 이점이에요, 보고서가 깨끗하니까.
+VITTORIA: Ma questa pulizia ci costa, perché non abbiamo un'immagine da mostrare al dottor Carrera.
+> 하지만 이 깨끗함에는 대가가 있어요. 카레라 검사에게 보여 줄 이미지가 없다는 것이요.
+GRAZIANI: Ed è un costo accettabile.
+> 받아들일 수 있는 대가입니다.
+GRAZIANI: Il magistrato, se vorrà, potrà disporre un'acquisizione formale con tutte le garanzie: è questo il senso del nostro lavoro.
+> 판사가 원하면 모든 보장을 갖춘 정식 확보를 명령할 수 있고, 그게 우리 일의 의미입니다.
+GRAZIANI: Una fotografia presa oggi di nascosto varrebbe meno di una descrizione onesta, perché si potrebbe contestare come ottenuta senza consenso.
+> 오늘 몰래 찍은 사진은 정직한 서술보다 가치가 낮을 거예요, 동의 없이 얻었다고 다툴 수 있으니까요.
+LUCA: Aggiungo una cosa sul registro di Morandi:
+> 모란디의 장부에 대해 하나 덧붙이면,
+LUCA: la riga del lotto 41 è una prova di custodia migliore di qualsiasi etichetta,
+> 로트 41의 줄은 어떤 장서표보다도 좋은 보관 증거예요.
+LUCA: perché è una carta contemporanea, scritta dalla mano di un uomo che non aveva alcun motivo di mentire.
+> 거짓말할 이유가 전혀 없던 사람의 손으로 쓴 동시대 문서니까요.
+LUCA: Lui compra libri, non storie.
+> 그는 책을 사지 이야기를 사지 않아요.
+DARIO: Io segno così nella tabella: «Custodia: confermata da registro dell'antiquario. Origine remota: asta di Pavia,
+> 표에 이렇게 적을게. «보관: 고서 상인의 장부로 확인. 먼 출처: 파비아 경매,
+DARIO: biblioteca privata di un notaio, vedova venditrice. Autore: ignoto. Ipotesi di collegamento con la pagina: grado C».
+> 어느 공증인의 서재, 판매자는 미망인. 저자: 미상. 낱장과의 연결 가설: C등급».
+VITTORIA: E «Confraternita della Lanterna» la scriviamo come ex libris, non come autore.
+> «등불 형제회»는 저자가 아니라 장서표로 적어요.
+VITTORIA: Il collegamento con la Casa è un'ipotesi che si trova nelle nostre vecchie carte, non una conclusione di oggi.
+> 카사와의 연결은 우리 옛 기록에 있는 가설이지 오늘의 결론이 아니고요.
+VITTORIA: Se vogliamo essere onesti, non abbiamo ancora scoperto niente di nuovo: abbiamo solo reso un'idea più solida.
+> 솔직히 새로 발견한 건 없고 하나의 생각을 더 단단하게 만들었을 뿐이에요.
+GRAZIANI: Una cosa ancora: la lettera a Morandi.
+> 한 가지 더, 모란디에게 보낼 편지는 오늘 밤 제가 씁니다.
+GRAZIANI: La scrivo io stasera, in una forma che gli lasci piena libertà: nessun «dovere», nessun «prego», nessuna scadenza.
+> 완전한 자유를 남기는 형식으로요. «의무»도 «청컨대»도 기한도 없이.
+GRAZIANI: Soltanto «Lei può dire di no».
+> 오직 «거절하셔도 됩니다».
+CAMILLA: Se mi permetti, Graziani, aggiungi anche una riga pratica: il consiglio sulla temperatura e sull'umidità.
+> 그라치아니, 괜찮다면 실용적인 한 줄도 넣어 줘요, 온도와 습도 조언을요.
+CAMILLA: È il tipo di cura che fa capire a una persona che non vogliamo soltanto il suo libro.
+> 우리가 그분의 책만 원하는 게 아니라는 걸 알려 주는 종류의 배려예요.
+LUCA: Concordo, e aggiungo una cosa che mi preme: Clara.
+> 동의하고 마음에 걸리는 걸 하나 더요.
+LUCA: Ha paura, e fa bene, ma è lei che apre la bottega ogni mattina.
+> 클라라예요. 무서워하는 건 당연하지만 매일 아침 서점을 여는 건 그녀예요.
+LUCA: Se è possibile, vorrei che la lettera fosse indirizzata a tutti e due, con lo stesso peso.
+> 가능하다면 편지가 두 사람 앞으로, 같은 비중으로 갔으면 해요.
+GRAZIANI: Accolto. Nel testo ci sarà una frase che dica a entrambi di non dover mai decidere da soli:
+> 수용합니다. 본문에 두 사람 모두 혼자 결정할 필요가 없다는 문장을 넣겠습니다.
+GRAZIANI: ciascuno può chiedere un consulente legale di sua scelta, anche prima di ricevere il magistrato.
+> 판사를 만나기 전에도 각자 선택한 법률 자문을 구할 수 있다고요.
+VITTORIA: Perfetto. Domani, Luca, Camilla, Nando: giornata libera fino a mezzogiorno, e poi treno per Roma.
+> 완벽해요. 내일 루카, 카밀라, 난도는 정오까지 자유이고 그다음 로마행 기차예요.
+VITTORIA: E per favore, a cena, niente lavoro: mangiate qualcosa di caldo e andate a letto presto.
+> 그리고 저녁엔 부디 일 얘기 없이 따뜻한 걸 먹고 일찍 자요.
 
 # SCENE 10 — TELEFONATA A TODI [일상]
-ALDO: Pronto, Luca! Sei tu o è un attore che ti imita? Perché la tua voce, stasera, ha l'accento di chi è in trasferta. Dov'è che sei, in Lombardia? Io vedo la nebbia da qui anche solo a sentirti parlare.
-> 여보세요, 루카! 너니, 아니면 널 흉내 내는 배우니? 오늘 밤 네 목소리가 출장 중인 사람 억양이야. 어디니, 롬바르디아? 네가 말하는 것만 들어도 여기서 안개가 보여.
-LUCA: Sono a Milano, papà, in un quartiere che si chiama Brera, e ti assicuro che la nebbia c'è davvero: stasera i lampioni hanno gli aloni, e in via Fiori Chiari sembra di recitare in una commedia d'epoca. Ho mangiato un risotto che avrebbe commosso la mamma.
-> 밀라노예요, 아버지, 브레라라는 동네인데 안개가 정말 있어요. 오늘 밤 가로등에 무리가 져서 비아 피오리 키아리에서는 시대극을 연기하는 기분이에요. 엄마가 감동했을 리조토를 먹었어요.
-ALDO: Brera! Ci sono stato nel '78 con la compagnia, per una tournée al Piccolo, e abbiamo mangiato in una trattoria dove il cameriere ci recitava il menu a memoria, e secondo me era un attore mancato. Tua madre vuole sapere se hai mangiato abbastanza, sennò passo il telefono.
-> 브레라! 78년에 극단과 순회공연으로 피콜로에 갔고 웨이터가 메뉴를 외워서 읊어 주던 식당에서 먹었지. 내 생각엔 배우가 못 된 사람이었어. 네 엄마가 충분히 먹었는지 알고 싶어 해, 아니면 전화를 넘길게.
-TERESA: Luca, caro, sono qui, e non ho sentito niente del tuo respiro: dimmi che non ti sei mangiato un panino in piedi. Mi dicono che a Milano si mangia in fretta, e io non lo credo, perché i milanesi che ho conosciuto, quelli veri, sono persone che sanno godersi un piatto.
-> 루카, 얘야, 나 여기 있다, 네 숨소리가 하나도 안 들렸어. 서서 샌드위치를 먹은 건 아니라고 말해 줘. 밀라노에선 급히 먹는다고들 하는데 난 안 믿어, 내가 만난 진짜 밀라노 사람들은 접시를 즐길 줄 아는 이들이었거든.
-LUCA: Ho mangiato risotto con l'ossobuco, mamma, seduto a un tavolo, con tovagliolo di stoffa e una signora che mi ha raccontato la storia delle polpette. Sono stato perfino bravo, e ho pagato io.
-> 오소부코 곁들인 리조토를 먹었어요, 엄마, 식탁에 앉아서, 천 냅킨에 미트볼 이야기를 들려준 아주머니도 있었고요. 심지어 모범적으로 제가 계산도 했고요.
-ALDO: Bene, bene. Ma dimmi di più della tua giornata, che sento nella voce una cosa che non so dire: come quando un attore ha finito una scena difficile, e si siede dietro le quinte con il respiro lento. Ha a che fare con una persona o con un libro?
-> 좋아, 좋아. 그런데 하루 이야기를 더 해 봐라, 목소리에 말로 못 하는 게 느껴져. 어려운 장면을 끝낸 배우가 무대 뒤에 앉아 천천히 숨 쉬는 때처럼. 사람 때문이니 책 때문이니?
-LUCA: Tutte e due, papà. Ho incontrato un uomo di settantadue anni che custodisce un libro senza averlo scelto, e ho pensato a te e al tuo mestiere: tu hai suggerito per quarant'anni le parole agli altri, senza mai prenderti la scena. Oggi ho capito che anche custodire è una forma di recitare dietro le quinte.
-> 둘 다예요, 아버지. 고르지 않았는데 책 한 권을 지키는 일흔두 살 남자를 만났고, 아버지와 아버지 일이 생각났어요. 사십 년 동안 남들에게 대사를 불러 주면서 한 번도 무대를 차지하지 않으셨죠. 오늘 보관도 무대 뒤에서 연기하는 한 방식이라는 걸 알았어요.
-ALDO: Bravo, figlio mio, hai appena scritto la battuta che avrei voluto sentire in un copione: «Il custode non è il protagonista, ma senza di lui il teatro è un deposito di polvere». Fammela scrivere sul quaderno. E ricordati che dietro le quinte anche il suggeritore ha bisogno di un caffè.
-> 잘했다, 아들아, 대본에서 듣고 싶던 대사를 방금 썼구나. «보관자는 주인공이 아니지만 그가 없으면 극장은 먼지 창고다». 수첩에 적어 둘게. 그리고 무대 뒤에서도 프롬프터는 커피가 필요하다는 걸 기억해.
-TERESA: Luca, mangia bene domani, dormi sette ore e metti il cappotto lungo, quello blu. Domenica a pranzo ci racconti tutto, o almeno quello che puoi, e noi ti diamo l'arrosto con le patate.
-> 루카, 내일도 잘 먹고 일곱 시간 자고 긴 파란 코트 입어라. 일요일 점심 때 다 얘기해 주렴, 아니면 할 수 있는 만큼이라도, 그럼 우린 감자 곁들인 로스트를 줄게.
-LUCA: Va bene, mamma, domenica ci sarò, con l'arrosto o senza, ma con l'arrosto è meglio. Un abbraccio a tutti e due, e dite a papà di non scrivere la mia battuta nel copione senza il mio nome.
-> 알겠어요, 엄마, 일요일엔 갈게요, 로스트가 있든 없든, 있는 게 더 좋고요. 두 분 다 안아 드려요, 아버지께 제 대사를 제 이름 없이 대본에 쓰지 말라고 전해 주세요.
+ALDO: Pronto, Luca! Sei tu o è un attore che ti imita?
+> 여보세요, 루카! 너니, 아니면 널 흉내 내는 배우니?
+ALDO: Perché la tua voce, stasera, ha l'accento di chi è in trasferta. Dov'è che sei, in Lombardia?
+> 오늘 밤 네 목소리가 출장 중인 사람 억양이야. 어디니, 롬바르디아?
+ALDO: Io vedo la nebbia da qui anche solo a sentirti parlare.
+> 네가 말하는 것만 들어도 여기서 안개가 보여.
+LUCA: Sono a Milano, papà, in un quartiere che si chiama Brera,
+> 밀라노예요, 아버지, 브레라라는 동네인데 안개가 정말 있어요.
+LUCA: e ti assicuro che la nebbia c'è davvero: stasera i lampioni hanno gli aloni,
+> 오늘 밤 가로등에 무리가 져서 비아
+LUCA: e in via Fiori Chiari sembra di recitare in una commedia d'epoca.
+> 피오리 키아리에서는 시대극을 연기하는 기분이에요.
+LUCA: Ho mangiato un risotto che avrebbe commosso la mamma.
+> 엄마가 감동했을 리조토를 먹었어요.
+ALDO: Brera! Ci sono stato nel '78 con la compagnia, per una tournée al Piccolo,
+> 브레라! 78년에 극단과 순회공연으로 피콜로에 갔고 웨이터가
+ALDO: e abbiamo mangiato in una trattoria dove il cameriere ci recitava il menu a memoria,
+> 메뉴를 외워서 읊어 주던 식당에서 먹었지. 내 생각엔 배우가 못 된 사람이었어.
+ALDO: e secondo me era un attore mancato. Tua madre vuole sapere se hai mangiato abbastanza, sennò passo il telefono.
+> 네 엄마가 충분히 먹었는지 알고 싶어 해, 아니면 전화를 넘길게.
+TERESA: Luca, caro, sono qui, e non ho sentito niente del tuo respiro: dimmi che non ti sei mangiato un panino in piedi.
+> 루카, 얘야, 나 여기 있다, 네 숨소리가 하나도 안 들렸어. 서서 샌드위치를 먹은 건 아니라고 말해 줘.
+TERESA: Mi dicono che a Milano si mangia in fretta, e io non lo credo,
+> 밀라노에선 급히 먹는다고들 하는데 난 안 믿어,
+TERESA: perché i milanesi che ho conosciuto, quelli veri, sono persone che sanno godersi un piatto.
+> 내가 만난 진짜 밀라노 사람들은 접시를 즐길 줄 아는 이들이었거든.
+LUCA: Ho mangiato risotto con l'ossobuco, mamma, seduto a un tavolo,
+> 오소부코 곁들인 리조토를 먹었어요, 엄마,
+LUCA: con tovagliolo di stoffa e una signora che mi ha raccontato la storia delle polpette.
+> 식탁에 앉아서, 천 냅킨에 미트볼 이야기를 들려준 아주머니도 있었고요.
+LUCA: Sono stato perfino bravo, e ho pagato io.
+> 심지어 모범적으로 제가 계산도 했고요.
+ALDO: Bene, bene. Ma dimmi di più della tua giornata, che sento nella voce una cosa che non so dire:
+> 좋아, 좋아. 그런데 하루 이야기를 더 해 봐라, 목소리에 말로 못 하는 게 느껴져.
+ALDO: come quando un attore ha finito una scena difficile, e si siede dietro le quinte con il respiro lento.
+> 어려운 장면을 끝낸 배우가 무대 뒤에 앉아 천천히 숨 쉬는 때처럼.
+ALDO: Ha a che fare con una persona o con un libro?
+> 사람 때문이니 책 때문이니?
+LUCA: Tutte e due, papà. Ho incontrato un uomo di settantadue anni che custodisce un libro senza averlo scelto,
+> 둘 다예요, 아버지. 고르지 않았는데 책 한 권을 지키는 일흔두 살 남자를 만났고,
+LUCA: e ho pensato a te e al tuo mestiere: tu hai suggerito per quarant'anni le parole agli altri,
+> 아버지와 아버지 일이 생각났어요. 사십 년 동안 남들에게 대사를 불러 주면서 한 번도
+LUCA: senza mai prenderti la scena. Oggi ho capito che anche custodire è una forma di recitare dietro le quinte.
+> 무대를 차지하지 않으셨죠. 오늘 보관도 무대 뒤에서 연기하는 한 방식이라는 걸 알았어요.
+ALDO: Bravo, figlio mio, hai appena scritto la battuta che avrei voluto sentire in un copione:
+> 잘했다, 아들아, 대본에서 듣고 싶던 대사를 방금 썼구나.
+ALDO: «Il custode non è il protagonista, ma senza di lui il teatro è un deposito di polvere».
+> «보관자는 주인공이 아니지만 그가 없으면 극장은 먼지 창고다».
+ALDO: Fammela scrivere sul quaderno. E ricordati che dietro le quinte anche il suggeritore ha bisogno di un caffè.
+> 수첩에 적어 둘게. 그리고 무대 뒤에서도 프롬프터는 커피가 필요하다는 걸 기억해.
+TERESA: Luca, mangia bene domani, dormi sette ore e metti il cappotto lungo, quello blu.
+> 루카, 내일도 잘 먹고 일곱 시간 자고 긴 파란 코트 입어라.
+TERESA: Domenica a pranzo ci racconti tutto, o almeno quello che puoi, e noi ti diamo l'arrosto con le patate.
+> 일요일 점심 때 다 얘기해 주렴, 아니면 할 수 있는 만큼이라도, 그럼 우린 감자 곁들인 로스트를 줄게.
+LUCA: Va bene, mamma, domenica ci sarò, con l'arrosto o senza, ma con l'arrosto è meglio.
+> 알겠어요, 엄마, 일요일엔 갈게요, 로스트가 있든 없든, 있는 게 더 좋고요.
+LUCA: Un abbraccio a tutti e due, e dite a papà di non scrivere la mia battuta nel copione senza il mio nome.
+> 두 분 다 안아 드려요, 아버지께 제 대사를 제 이름 없이 대본에 쓰지 말라고 전해 주세요.
 
 # SCENE 11 — UNA TOGA PER IL VOLUME DUE
-MORANDI: Signor Ferrante, mi scusi se Le chiedo di tornare un attimo, ma Clara mi ha riferito il suo discorso nell'Orto, e devo ammettere che un uomo che promette di non convincere è un uomo che ho voglia di ascoltare. Le offro un ultimo bicchiere di Vin Santo, e ce lo beviamo qui, sul retro, senza testimoni.
-> 페란테 씨, 잠깐 돌아와 달라 청해서 미안합니다. 클라라가 식물원에서 하신 말씀을 전했는데, 설득하지 않겠다고 약속하는 사람이라면 귀 기울이고 싶어지는군요. 마지막으로 빈 산토 한 잔을 대접할게요, 여기 뒷방에서 증인 없이 마십시다.
-LUCA: Grazie, signor Morandi, un solo bicchiere. E prima che beva Le dico che ho scritto, nel mio quaderno, soltanto quello che ho visto: etichetta, biglietto del legatore, data a stampa, inchiostro blu, stile delle righe. Non c'è il nome di nessuno, e non ci sarà.
-> 고맙습니다, 모란디 씨, 딱 한 잔만요. 마시기 전에 말씀드리면 제 수첩에는 본 것만 적었어요. 장서표, 제본소 표찰, 인쇄된 날짜, 파란 잉크, 줄 형식. 누구의 이름도 없고 앞으로도 없을 겁니다.
-MORANDI: Lo so, e Le credo. Allora Le dico io quello che penso, che è questo: il libro, lì dentro, ha dormito tanti anni senza fare danni, e adesso, forse, deve svegliarsi. Ma io non sono un uomo che sveglia le cose da solo, in una libreria, con l'aiuto di un legatore romano.
-> 알아요, 믿습니다. 그럼 제가 생각하는 걸 말씀드리죠. 그 안의 책은 여러 해를 해 없이 잠들어 있었고 이제는 아마 깨어나야 할 겁니다. 하지만 저는 서점에서 로마 제본가의 도움으로 혼자 물건을 깨우는 사람이 아닙니다.
-LUCA: Capisco, e non Le chiedo di farlo. Se Lei decidesse di parlarne, non sarebbe un tradimento verso nessuno: sarebbe la conseguenza di aver capito che un oggetto di quel tipo, in mani oneste, ha un solo destino ragionevole.
-> 이해합니다, 그렇게 하라고 요청하지도 않아요. 말하기로 하신다 해도 누구에 대한 배신이 아닙니다. 그런 물건이 정직한 손에 있을 때의 합리적인 운명이 하나뿐임을 이해한 결과일 뿐이죠.
-CLARA: Signor Ettore, io non voglio che Lei lo faccia davanti a chiunque. Se deve parlare con qualcuno, che sia una persona che ha un nome, un ruolo e una responsabilità, non uno che arriva con un biglietto da visita carino e una storia di legatoria.
-> 에토레 씨, 아무 앞에서나 하시는 건 싫어요. 누군가에게 말해야 한다면 이름과 직책과 책임이 있는 사람이어야지, 예쁜 명함과 제본 이야기를 들고 오는 사람은 안 돼요.
-MORANDI: Clara ha ragione, come sempre, e la sua ragione mi aiuta a decidere. Signor Ferrante, a ottantadue anni mio zio, che era avvocato, mi disse: «Ettore, le cose pesanti si consegnano a chi ha la toga, non a chi ha la buona volontà». Io non ho mai capito se fosse una battuta o un testamento.
-> 클라라가 늘 그렇듯 옳고, 그 말이 제 결정에 도움이 됩니다. 페란테 씨, 변호사였던 삼촌이 여든두 살에 제게 말씀하셨어요. «에토레, 무거운 물건은 토가를 입은 사람에게 넘기는 거지 선의를 가진 사람에게 넘기는 게 아니다.» 농담인지 유언인지 지금도 모르겠어요.
-LUCA: Era una frase molto saggia, signor Morandi, e Le assicuro che un magistrato, per le questioni di custodia, è esattamente la persona giusta. Posso proporLe una cosa, senza impegno: io Le porterò la persona giusta, con un atto scritto, e Lei deciderà sul momento se parlarne o no.
-> 매우 현명한 말씀이고 보관 문제에 대해서는 판사가 정확히 맞는 사람입니다. 약속 없이 하나 제안해도 될까요? 제가 맞는 사람을 서면 문서와 함께 모시고 오겠습니다. 그 자리에서 말씀하실지 아닐지 결정하세요.
-MORANDI: Ecco, adesso capisco quanto è sottile il Suo mestiere: dice «Le porterò» invece di «mi segua». Va bene. Io ci penso, signor Ferrante, e Le dico solo questo: se tornerà con qualcuno che abbia una toga, io penserò a dirgli quello che so, e a cosa fare di quell'armadietto.
-> 이제야 당신 직업이 얼마나 섬세한지 알겠군요. «따라오시오» 대신 «모시고 오겠습니다»라고 하시니. 좋습니다. 생각해 보겠어요, 페란테 씨, 이것만 말씀드립니다. 토가를 입은 사람과 함께 다시 오신다면 제가 아는 것과 그 장을 어떻게 할지 그에게 말씀드리는 걸 생각해 보겠습니다.
-LUCA: Basta questo, signor Morandi, ed è più di quanto sperassi. E non perderò il Suo tempo: Le scriverò io una lettera, tramite il mio avvocato, con una data e un luogo, e Lei potrà dire di no senza spiegazioni.
-> 그거면 충분하고 바랐던 것보다 큽니다. 시간을 낭비하게 하지 않을게요. 제 변호사를 통해 날짜와 장소가 적힌 편지를 드릴 테니 설명 없이 거절하셔도 됩니다.
-CAMILLA: Se posso aggiungere una cosa da donna di carta: per la sicurezza del volume, e per la Sua tranquillità, mettete oggi stesso l'armadietto sotto la chiave che avete, e domani cambiate la serratura. Non per paura: per l'ordine.
-> 종이 사람으로서 한마디 덧붙이면, 책의 안전과 마음의 평화를 위해 오늘 당장 장을 지금 열쇠로 잠그고 내일 자물쇠를 바꾸세요. 두려워서가 아니라 질서 때문에요.
-MORANDI: Lo farò, dottoressa, ma non Le prometto che sarà domani: devo prima trovare un fabbro che non mi chieda perché. In via Fiori Chiari ne conosco due, e di uno mi fido.
-> 그럴게요, 박사님, 하지만 내일이라는 약속은 못 합니다. 먼저 이유를 묻지 않는 열쇠공을 찾아야 하니까요. 비아 피오리 키아리에 둘 알고 한 명은 믿습니다.
-VITTORIA: Luca, sono io, sono rimasta in linea con Graziani per tutta la sera. Ti dico solo una cosa: la parola «toga» l'ha sentita anche Carrera, e domani mattina mi ha già chiesto quando può essere a Milano. Però Graziani dice che a Morandi bisogna scrivere in modo che sappia che può rifiutare.
-> 루카, 나야, 저녁 내내 그라치아니와 통화를 열어 뒀어. 한마디만 할게. «토가»라는 말을 카레라도 들었고 내일 아침이면 벌써 언제 밀라노에 올 수 있는지 물었어. 다만 그라치아니는 모란디에게 거절할 수 있다는 걸 알도록 써야 한다고 해.
-LUCA: Giusto, e la lettera dirà proprio questo: «Lei può dire di no». Signor Morandi, domani mattina Le arriva la lettera, e appena sarà possibile Le porterò chi ha la toga, con un nome vero e una carta vera. Fino ad allora, il volume è Suo, e Suo soltanto.
-> 맞아요, 편지에 바로 그렇게 쓸 거예요. «거절하셔도 됩니다». 모란디 씨, 내일 아침 편지가 갈 거고 가능한 한 빨리 진짜 이름과 진짜 서류를 가진 토가의 사람을 모시고 오겠습니다. 그때까지 책은 당신 것이고 오직 당신 것입니다.
-MORANDI: Allora brindiamo, ma piano, che il Vin Santo è più forte di quello che sembra. Alla provenienza che regge, signor Ferrante, e al giorno in cui un libro così può tornare a essere solo un libro.
-> 그럼 건배하죠, 천천히요, 빈 산토는 보기보다 독하니까. 버티는 출처를 위하여, 페란테 씨, 그리고 이런 책이 다시 한낱 책이 될 수 있는 날을 위하여.
-CLARA: Un'ultima cosa, signor Ferrante, e la dico davanti al signor Ettore perché non voglio segreti tra noi. Se la toga arriva e il signor Ettore parla, io resto accanto a lui, e resto anche se la bottega diventa un luogo di cui tutta Brera parla.
-> 마지막으로 하나만요, 페란테 씨. 에토레 씨 앞에서 말하는 건 우리 사이에 비밀을 두기 싫어서예요. 토가의 사람이 오고 에토레 씨가 말하면 저는 그분 곁에 남을 거예요, 서점이 브레라 전체의 화젯거리가 되더라도요.
-MORANDI: Hai sentito, Luca? Ti chiamo Luca perché ormai sei di famiglia, o quasi. Questa ragazza ha più coraggio di tutta la nostra Accademia messa insieme. Ora andate, che la nebbia si alza, e la via Fiori Chiari di sera è più bella da attraversare che da raccontare.
-> 들었나, 루카? 이제 가족이나 다름없으니 이름으로 부르마. 이 아가씨는 우리 아카데미아 전체를 합친 것보다 용기가 있어. 이제 가요, 안개가 올라오고 저녁의 비아 피오리 키아리는 이야기하는 것보다 건너는 편이 더 아름다우니까.
-LUCA: Buonasera, signor Morandi, e grazie. Clara, a presto, e se la lanterna dovesse tornare nei Suoi pensieri, la chiave la tenga in tasca e il numero sul biglietto sempre sotto mano.
-> 안녕히 계세요, 모란디 씨, 감사합니다. 클라라 씨, 곧 뵙죠. 혹시 등불이 생각에 다시 떠오르면 열쇠는 주머니에, 명함의 번호는 늘 손 닿는 곳에 두세요.
+MORANDI: Signor Ferrante, mi scusi se Le chiedo di tornare un attimo, ma Clara mi ha riferito il suo discorso nell'Orto,
+> 페란테 씨, 잠깐 돌아와 달라 청해서 미안합니다. 클라라가 식물원에서 하신 말씀을 전했는데,
+MORANDI: e devo ammettere che un uomo che promette di non convincere è un uomo che ho voglia di ascoltare.
+> 설득하지 않겠다고 약속하는 사람이라면 귀 기울이고 싶어지는군요.
+MORANDI: Le offro un ultimo bicchiere di Vin Santo, e ce lo beviamo qui, sul retro, senza testimoni.
+> 마지막으로 빈 산토 한 잔을 대접할게요, 여기 뒷방에서 증인 없이 마십시다.
+LUCA: Grazie, signor Morandi, un solo bicchiere.
+> 고맙습니다, 모란디 씨,
+LUCA: E prima che beva Le dico che ho scritto, nel mio quaderno, soltanto quello che ho visto: etichetta,
+> 딱 한 잔만요. 마시기 전에 말씀드리면 제 수첩에는 본 것만 적었어요.
+LUCA: biglietto del legatore, data a stampa, inchiostro blu, stile delle righe.
+> 장서표, 제본소 표찰, 인쇄된 날짜, 파란 잉크, 줄 형식.
+LUCA: Non c'è il nome di nessuno, e non ci sarà.
+> 누구의 이름도 없고 앞으로도 없을 겁니다.
+MORANDI: Lo so, e Le credo. Allora Le dico io quello che penso, che è questo: il libro, lì dentro,
+> 알아요, 믿습니다. 그럼 제가 생각하는 걸 말씀드리죠.
+MORANDI: ha dormito tanti anni senza fare danni, e adesso, forse, deve svegliarsi.
+> 그 안의 책은 여러 해를 해 없이 잠들어 있었고 이제는 아마 깨어나야 할 겁니다.
+MORANDI: Ma io non sono un uomo che sveglia le cose da solo, in una libreria, con l'aiuto di un legatore romano.
+> 하지만 저는 서점에서 로마 제본가의 도움으로 혼자 물건을 깨우는 사람이 아닙니다.
+LUCA: Capisco, e non Le chiedo di farlo. Se Lei decidesse di parlarne, non sarebbe un tradimento verso nessuno:
+> 이해합니다, 그렇게 하라고 요청하지도 않아요. 말하기로 하신다 해도 누구에 대한 배신이 아닙니다.
+LUCA: sarebbe la conseguenza di aver capito che un oggetto di quel tipo, in mani oneste, ha un solo destino ragionevole.
+> 그런 물건이 정직한 손에 있을 때의 합리적인 운명이 하나뿐임을 이해한 결과일 뿐이죠.
+CLARA: Signor Ettore, io non voglio che Lei lo faccia davanti a chiunque.
+> 에토레 씨, 아무 앞에서나 하시는 건 싫어요.
+CLARA: Se deve parlare con qualcuno, che sia una persona che ha un nome, un ruolo e una responsabilità,
+> 누군가에게 말해야 한다면 이름과 직책과 책임이 있는 사람이어야지,
+CLARA: non uno che arriva con un biglietto da visita carino e una storia di legatoria.
+> 예쁜 명함과 제본 이야기를 들고 오는 사람은 안 돼요.
+MORANDI: Clara ha ragione, come sempre, e la sua ragione mi aiuta a decidere.
+> 클라라가 늘 그렇듯 옳고, 그 말이 제 결정에 도움이 됩니다.
+MORANDI: Signor Ferrante, a ottantadue anni mio zio, che era avvocato, mi disse: «Ettore,
+> 페란테 씨, 변호사였던 삼촌이 여든두 살에 제게 말씀하셨어요.
+MORANDI: le cose pesanti si consegnano a chi ha la toga, non a chi ha la buona volontà».
+> «에토레, 무거운 물건은 토가를 입은 사람에게 넘기는 거지 선의를 가진 사람에게
+MORANDI: Io non ho mai capito se fosse una battuta o un testamento.
+> 넘기는 게 아니다.» 농담인지 유언인지 지금도 모르겠어요.
+LUCA: Era una frase molto saggia, signor Morandi, e Le assicuro che un magistrato, per le questioni di custodia, è esattamente la persona giusta.
+> 매우 현명한 말씀이고 보관 문제에 대해서는 판사가 정확히 맞는 사람입니다. 약속 없이 하나 제안해도 될까요?
+LUCA: Posso proporLe una cosa, senza impegno: io Le porterò la persona giusta, con un atto scritto,
+> 제가 맞는 사람을 서면 문서와 함께 모시고 오겠습니다.
+LUCA: e Lei deciderà sul momento se parlarne o no.
+> 그 자리에서 말씀하실지 아닐지 결정하세요.
+MORANDI: Ecco, adesso capisco quanto è sottile il Suo mestiere: dice «Le porterò» invece di «mi segua». Va bene.
+> 이제야 당신 직업이 얼마나 섬세한지 알겠군요. «따라오시오» 대신 «모시고 오겠습니다»라고 하시니.
+MORANDI: Io ci penso, signor Ferrante, e Le dico solo questo: se tornerà con qualcuno che abbia una toga,
+> 좋습니다. 생각해 보겠어요, 페란테 씨, 이것만 말씀드립니다. 토가를 입은 사람과 함께 다시 오신다면 제가
+MORANDI: io penserò a dirgli quello che so, e a cosa fare di quell'armadietto.
+> 아는 것과 그 장을 어떻게 할지 그에게 말씀드리는 걸 생각해 보겠습니다.
+LUCA: Basta questo, signor Morandi, ed è più di quanto sperassi.
+> 그거면 충분하고 바랐던 것보다 큽니다.
+LUCA: E non perderò il Suo tempo: Le scriverò io una lettera, tramite il mio avvocato,
+> 시간을 낭비하게 하지 않을게요.
+LUCA: con una data e un luogo, e Lei potrà dire di no senza spiegazioni.
+> 제 변호사를 통해 날짜와 장소가 적힌 편지를 드릴 테니 설명 없이 거절하셔도 됩니다.
+CAMILLA: Se posso aggiungere una cosa da donna di carta: per la sicurezza del volume,
+> 종이 사람으로서 한마디 덧붙이면, 책의 안전과 마음의 평화를
+CAMILLA: e per la Sua tranquillità, mettete oggi stesso l'armadietto sotto la chiave che avete, e domani cambiate la serratura.
+> 위해 오늘 당장 장을 지금 열쇠로 잠그고 내일 자물쇠를 바꾸세요.
+CAMILLA: Non per paura: per l'ordine.
+> 두려워서가 아니라 질서 때문에요.
+MORANDI: Lo farò, dottoressa, ma non Le prometto che sarà domani: devo prima trovare un fabbro che non mi chieda perché.
+> 그럴게요, 박사님, 하지만 내일이라는 약속은 못 합니다. 먼저 이유를 묻지 않는 열쇠공을 찾아야 하니까요.
+MORANDI: In via Fiori Chiari ne conosco due, e di uno mi fido.
+> 비아 피오리 키아리에 둘 알고 한 명은 믿습니다.
+VITTORIA: Luca, sono io, sono rimasta in linea con Graziani per tutta la sera.
+> 루카, 나야, 저녁 내내 그라치아니와 통화를 열어 뒀어.
+VITTORIA: Ti dico solo una cosa: la parola «toga» l'ha sentita anche Carrera, e domani mattina mi ha già chiesto quando può essere a Milano.
+> 한마디만 할게. «토가»라는 말을 카레라도 들었고 내일 아침이면 벌써 언제 밀라노에 올 수 있는지 물었어.
+VITTORIA: Però Graziani dice che a Morandi bisogna scrivere in modo che sappia che può rifiutare.
+> 다만 그라치아니는 모란디에게 거절할 수 있다는 걸 알도록 써야 한다고 해.
+LUCA: Giusto, e la lettera dirà proprio questo: «Lei può dire di no».
+> 맞아요, 편지에 바로 그렇게 쓸 거예요. «거절하셔도 됩니다».
+LUCA: Signor Morandi, domani mattina Le arriva la lettera, e appena sarà possibile Le porterò chi ha la toga,
+> 모란디 씨, 내일 아침 편지가 갈 거고 가능한 한 빨리 진짜 이름과 진짜 서류를
+LUCA: con un nome vero e una carta vera. Fino ad allora, il volume è Suo, e Suo soltanto.
+> 가진 토가의 사람을 모시고 오겠습니다. 그때까지 책은 당신 것이고 오직 당신 것입니다.
+MORANDI: Allora brindiamo, ma piano, che il Vin Santo è più forte di quello che sembra.
+> 그럼 건배하죠, 천천히요, 빈 산토는 보기보다 독하니까.
+MORANDI: Alla provenienza che regge, signor Ferrante, e al giorno in cui un libro così può tornare a essere solo un libro.
+> 버티는 출처를 위하여, 페란테 씨, 그리고 이런 책이 다시 한낱 책이 될 수 있는 날을 위하여.
+CLARA: Un'ultima cosa, signor Ferrante, e la dico davanti al signor Ettore perché non voglio segreti tra noi.
+> 마지막으로 하나만요, 페란테 씨. 에토레 씨 앞에서 말하는 건 우리 사이에 비밀을 두기 싫어서예요.
+CLARA: Se la toga arriva e il signor Ettore parla, io resto accanto a lui,
+> 토가의 사람이 오고 에토레 씨가 말하면 저는
+CLARA: e resto anche se la bottega diventa un luogo di cui tutta Brera parla.
+> 그분 곁에 남을 거예요, 서점이 브레라 전체의 화젯거리가 되더라도요.
+MORANDI: Hai sentito, Luca? Ti chiamo Luca perché ormai sei di famiglia, o quasi.
+> 들었나, 루카? 이제 가족이나 다름없으니 이름으로 부르마.
+MORANDI: Questa ragazza ha più coraggio di tutta la nostra Accademia messa insieme.
+> 이 아가씨는 우리 아카데미아 전체를 합친 것보다 용기가 있어.
+MORANDI: Ora andate, che la nebbia si alza, e la via Fiori Chiari di sera è più bella da attraversare che da raccontare.
+> 이제 가요, 안개가 올라오고 저녁의 비아 피오리 키아리는 이야기하는 것보다 건너는 편이 더 아름다우니까.
+LUCA: Buonasera, signor Morandi, e grazie. Clara, a presto, e se la lanterna dovesse tornare nei Suoi pensieri,
+> 안녕히 계세요, 모란디 씨, 감사합니다. 클라라 씨, 곧 뵙죠.
+LUCA: la chiave la tenga in tasca e il numero sul biglietto sempre sotto mano.
+> 혹시 등불이 생각에 다시 떠오르면 열쇠는 주머니에, 명함의 번호는 늘 손 닿는 곳에 두세요.
 
 # EXPRESSIONS
 la provenienza | 출처, 유래 | 책·미술품의 소유 이력

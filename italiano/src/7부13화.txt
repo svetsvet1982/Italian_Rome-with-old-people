@@ -7,7 +7,7 @@ subtitle: 11월 21일 토요일 토스카나 — 포조도로 여관의 이른 �
 level: A2 일상 + B1 서사 + B2 전문(위장 노출 대응)
 setting: 11월 21일(토) 07:10 포조도로 «Locanda Il Pozzo Vecchio» 식당 → 08:35 Villa Cipressina 사이프러스 길 → 08:50 백작부인의 아침 식사 → 09:20 회랑 → 09:28 중단 신호 → 09:50 철문 → 09:58 길가 정차 구역의 차 → 11:20 여관 방에서 짐 싸기 → 14:30 비토리아·그라치아니와 보안 통화 → 19:15 알도와 전화 → 21:40 여관 방 문 밑의 쪽지
 technique: 위장 노출 대응 — ① 침착하게, 평소 속도와 목소리를 바꾸지 않는다 ② 새 거짓말을 만들지 않고 진실의 핵으로만 답한다 ③ 미리 준비한 그럴듯한 핑계와 문을 열어 두는 퇴장 ④ 누구에게 어떻게 알리나(암호 문자, 비토리아·그라치아니·검사) ⑤ 증거 보존(기억한 그대로 적기, 시각·증인, 지우거나 뒤지지 않기) + 영웅 행동 금지와 중단 신호
-note: 11월 21일 토요일 아침, 백작부인과의 아침 식사 직전에 총무의 입에서 «시칠리아에서 누군가 당신에 대해 물었다»는 말이 새어 나옵니다. 위장 노출 대응은 의심을 받는 순간 표정과 속도를 바꾸지 않고, 새 거짓말 대신 진실의 핵으로만 답하며, 미리 정한 핑계와 신호로 문을 열어 둔 채 빠져나오고, 누구에게 알릴지와 무엇을 기록할지를 정해 두는 기술입니다. 모든 인물과 장소와 기관은 허구이며, 루카의 활동은 검사의 서면 승인 아래 관찰에만 한정되고 누구도 유도하거나 속여 범죄로 이끌지 않습니다. 표현 초점: 의심과 해명 표현(avere il sospetto, mi risulta, a che titolo), 핑계와 작별 표현(devo scappare, mi scusi se Le rubo), 신호와 침착 표현(mantenere la calma, senza fretta).
+note: 11월 21일 토요일 아침, 백작부인과의 아침 식사 직전에 총무의 입에서 «시칠리아에서 누군가 당신에 대해 물었다»는 말이 새어 나옵니다. 위장 노출 대응은 의심을 받는 순간 표정과 속도를 바꾸지 않고, 새 거짓말 대신 진실의 핵으로만 답하며, 미리 정한 핑계와 신호로 문을 열어 둔 채 빠져나오고, 누구에게 알릴지와 무엇을 기록할지를 정해 두는 기술입니다. 모든 인물과 장소와 기관은 허구이며, 루카의 활동은 검사의 서면 승인 아래 관찰에만 한정되고 누구도 유도하거나 속여 범죄로 이끌지 않습니다. 표현 초점: 의심과 해명 표현(avere il sospetto, mi risulta, a che titolo), 핑계와 작별 표현(devo scappare, mi scusi se Le rubo), 신호와 침착 표현(mantenere la calma, senza fretta). 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 7부 «Il Giardino Nero» 14화 «La contro-lista»(역명부): 11월 28일, 로마. 합법적인 경로로 확보한 회원 명부의 일부를 맞대어 봅니다. 이름과 이름 사이의 선은 누구를 가리킬까요, 그리고 가리켜도 되는 것은 어디까지일까요.
 
 # CAST
@@ -27,306 +27,844 @@ CESARE | 체사레 — 80대 정원사, 토스카나 방언(표준어 풀이 병
 DINA | 디나 — 포조도로 «Il Pozzo Vecchio» 여관의 여주인 (이번 화 한정)
 
 # SCENE 1 — LA COLAZIONE DEL POZZO VECCHIO [일상]
-DINA: Buongiorno, buongiorno, e che nebbia stamattina! Il caffè è sul fuoco da dieci minuti, il pane è quello di ieri sera tostato, e la marmellata di fichi l'ha fatta mia suocera, che a novant'anni ha ancora più carattere di me. Si accomodino qui, vicino alla stufa, che i signori di città il freddo di novembre non lo conoscono.
-> 안녕하세요, 안녕하세요, 오늘 아침은 안개가 대단하네요! 커피는 십 분 전부터 불 위에 있고, 빵은 어젯밤 것을 구운 거고, 무화과 잼은 시어머니가 만드셨어요. 아흔에도 저보다 고집이 세시죠. 여기 난로 옆에 앉으세요, 도시 분들은 십일월 추위를 모르시니까요.
-LUCA: Grazie, signora Dina, e il caffè lo prendo doppio, perché oggi ho una colazione con una contessa e voglio arrivarci con la testa sveglia. Camilla, ti ho visto toccare la tazza per sentire se è calda: è già un modo di lavorare, anche a colazione.
-> 고마워요, 디나 사장님, 커피는 두 배로 주세요, 오늘 백작부인과 아침 식사가 있어서 머리를 깨워서 가고 싶거든요. 카밀라, 네가 잔이 따뜻한지 만져 보는 걸 봤어. 아침 식사 때도 이미 일하는 방식이야.
-CAMILLA: Una tazza fredda è un cattivo segno in qualsiasi mestiere, e la tengo d'occhio. Dina, mi lasci il pane integrale, e quando può, un po' di burro vero: il burro di montagna, non quello del banco frigo.
-> 차가운 잔은 어떤 직업에서든 나쁜 징조라서 눈여겨보는 거예요. 디나 씨, 통밀빵은 놔 두시고, 가능하면 진짜 버터를 조금 주세요. 냉장 진열대 것 말고 산에서 온 버터요.
-DINA: Burro vero, e uno strutto di maiale per i coraggiosi, che qui a Poggiodoro la gente lo mangia sul pane con il sale. Il signore con il cornetto rosso al collo, invece, lo vedo dalla finestra che cammina avanti e indietro nel piazzale: è dei vostri, o aspetta un autobus che non passa?
-> 진짜 버터요, 그리고 용감한 분들을 위해 돼지기름도요, 여기 포조도로 사람들은 빵에 소금 뿌려서 그걸 먹어요. 그런데 목에 빨간 뿔 부적을 건 분이 창으로 보이는데 마당에서 왔다 갔다 하네요. 일행이세요, 아니면 안 오는 버스를 기다리는 건가요?
-NANDO: Eccomi, signora, sono dei loro, e cammino avanti e indietro perché oggi è il ventuno, e ventuno non mi piace: sette per tre, e il tre in autunno porta la nebbia. Mi porti il cappuccino più grande che ha, e un po' di quel pane tostato, e prometto di sedermi senza guardare i numeri sulle pareti.
-> 여기 있어요, 사장님, 일행 맞아요. 마당을 왔다 갔다 한 건 오늘이 이십일일이라서요, 이십일은 마음에 안 들어요. 칠 곱하기 삼인데 가을에는 삼이 안개를 불러오거든요. 가장 큰 카푸치노와 구운 빵을 주시면 벽의 숫자를 안 보고 앉겠다고 약속할게요.
-DINA: Sedetevi, sedetevi, e parlate pure dei fatti vostri: io vado in cucina a girare la minestra, e non ascolto niente, perché una locandiera che ascolta non fa un buon lavoro.
-> 앉으세요, 앉으세요, 용건 얘기는 마음껏 하세요. 저는 부엌에 수프 저으러 가요, 아무것도 안 들어요. 듣는 여관 주인은 일을 잘하는 게 아니니까요.
-LUCA: Bene, ora che siamo soli, ripassiamo la lezione di Graziani, quella che nessuno spera di usare: che cosa si fa quando si capisce che qualcuno ha cominciato a sospettare. Primo, la calma: non cambio il passo, non cambio la voce, non guardo l'orologio, perché il corpo che si agita dice più di dieci bugie.
-> 좋아, 이제 우리끼리니까 그라치아니의 수업을 복습하자. 아무도 쓰게 될 거라고 바라지 않는 수업, 누군가 의심하기 시작했다는 걸 알았을 때 어떻게 하는가. 첫째, 침착. 걸음도 목소리도 바꾸지 않고 시계도 보지 않아. 흥분한 몸은 열 개의 거짓말보다 많은 걸 말하니까.
-CAMILLA: Secondo, niente bugie nuove: rispondo con il nucleo vero, quello che abbiamo costruito a settembre, e quello che non so, lo lascio in bianco. Una bugia improvvisata è un debito, e il debito si paga proprio quando uno ti guarda negli occhi con il sorriso.
-> 둘째, 새 거짓말 금지. 9월에 만든 진실의 핵으로만 답하고, 모르는 건 비워 둬. 즉석 거짓말은 빚이고, 그 빚은 누군가 웃으며 눈을 마주 볼 때 꼭 갚게 돼.
-LUCA: Terzo, il pretesto pronto: il nostro è il cantiere dell'intonaco a Orvieto, una gelata notturna e una squadra che chiama per un parere. È un pretesto vero nel genere, perché a novembre le gelate fanno davvero danni, e lascia la porta aperta: «Torno quando il cantiere è in sicurezza». Nessun addio, solo un rinvio.
-> 셋째, 준비된 핑계. 우리 핑계는 오르비에토의 회반죽 공사장이야. 밤 서리와 의견을 구하는 작업반의 전화. 11월에는 서리가 진짜로 피해를 내니까 종류로 보면 진짜 같은 핑계고, 문을 열어 둬. «공사장이 안전해지면 돌아오겠습니다.» 작별이 아니라 연기일 뿐이야.
-CAMILLA: Quarto, avvisare: il segnale è «il tè è freddo». Lo scrivo io a Nando, senza altre parole, e lui sa che deve chiamarti entro quattro minuti con la storia di Orvieto. Poi arriva in macchina fino al cancello, e noi saliamo, senza fretta e senza correre.
-> 넷째, 알리기. 신호는 «il tè è freddo(차가 식었다)»야. 내가 난도에게 다른 말 없이 이 문장만 보내면, 난도는 사 분 안에 오르비에토 이야기로 너에게 전화해야 해. 그다음 철문까지 차를 몰고 오고, 우리는 서두르거나 뛰지 않고 타.
-NANDO: E io, per cinque minuti prima, sto fermo nella piazzola con il motore spento e con il telefono in mano, e vi dico una cosa: il tè freddo mi piace più di quello caldo, ma per segnale lo accetto soltanto una volta all'anno, e speriamo che oggi non sia la volta.
-> 그리고 저는 오 분 전부터 시동을 끄고 전화기를 든 채 정차 구역에 서 있어요. 한 가지 말하자면 저는 뜨거운 차보다 찬 차가 좋지만, 신호로는 일 년에 한 번만 받아들이겠어요. 오늘이 그 한 번이 아니길 바라요.
-LUCA: Quinto, conservare: se succede qualcosa, non cerco prove nella villa, non apro cassetti, non seguo nessuno, non faccio l'eroe. Scrivo quello che ho sentito parola per parola, con l'ora, appena sono fuori, e lo scrivo con un testimone accanto: non una versione bella, ma una versione giusta.
-> 다섯째, 보존. 무슨 일이 생기면 별장에서 증거를 찾지 않고, 서랍을 열지 않고, 누구를 쫓지 않고, 영웅 노릇을 하지 않아. 들은 것을 한마디 한마디, 시각과 함께, 밖으로 나오자마자 적고, 옆에 증인을 두고 적어. 예쁜 버전이 아니라 올바른 버전으로.
-CAMILLA: E in più c'è la regola che non è nella lista: chi deve sapere, lo sa prima di cena. Vittoria, Graziani, il procuratore tramite Graziani. Oggi non è un giorno in cui qualcuno si prende un segreto da portare in tasca.
-> 그리고 목록에 없는 규칙이 하나 더 있어. 알아야 할 사람은 저녁 전에 알아야 해. 비토리아, 그라치아니, 그라치아니를 통한 검사. 오늘은 누구도 혼자 비밀을 주머니에 넣고 다니는 날이 아니야.
-DINA: Ecco il vostro caffè, il burro e lo strutto, e il cappuccino grande per il signore dei numeri. Mangiate, che l'ospitalità della contessa è lunga, ma una colazione calda alla locanda non l'ha mai battuta nessuno.
-> 커피와 버터와 돼지기름, 그리고 숫자 신사분의 큰 카푸치노 나왔어요. 드세요, 백작부인의 환대는 길지만 여관의 따뜻한 아침 식사를 이긴 적은 없어요.
-LUCA: Dina ha ragione, e lo sappiamo tutti: stasera, qualunque cosa succeda, ceniamo qui. Nando, le chiavi della macchina le tieni in tasca, e i telefoni con la suoneria spenta ma la vibrazione accesa. Alle otto e trenta saliamo.
-> 디나 씨 말이 맞고 우리 모두 알아. 오늘 저녁엔 무슨 일이 있어도 여기서 먹어. 난도, 차 열쇠는 주머니에 두고, 전화는 소리는 끄고 진동은 켜 둬. 여덟 시 반에 올라가.
-NANDO: Ricevuto, capo, e un'ultima cosa scaramantica: se qualcuno vi offre il tè, voi accettate la tazza e guardate prima la temperatura. Non per sospetto, per educazione.
-> 알겠어요, 대장. 마지막 미신 하나, 누가 차를 권하면 잔을 받고 먼저 온도를 보세요. 의심해서가 아니라 예의로요.
+DINA: Buongiorno, buongiorno, e che nebbia stamattina!
+> 안녕하세요, 안녕하세요,
+DINA: Il caffè è sul fuoco da dieci minuti, il pane è quello di ieri sera tostato,
+> 오늘 아침은 안개가 대단하네요! 커피는 십 분 전부터 불 위에 있고,
+DINA: e la marmellata di fichi l'ha fatta mia suocera, che a novant'anni ha ancora più carattere di me.
+> 빵은 어젯밤 것을 구운 거고, 무화과 잼은 시어머니가 만드셨어요. 아흔에도 저보다 고집이 세시죠.
+DINA: Si accomodino qui, vicino alla stufa, che i signori di città il freddo di novembre non lo conoscono.
+> 여기 난로 옆에 앉으세요, 도시 분들은 십일월 추위를 모르시니까요.
+LUCA: Grazie, signora Dina, e il caffè lo prendo doppio, perché oggi ho una colazione con una contessa e voglio arrivarci con la testa sveglia.
+> 고마워요, 디나 사장님, 커피는 두 배로 주세요, 오늘 백작부인과 아침 식사가 있어서 머리를 깨워서 가고 싶거든요.
+LUCA: Camilla, ti ho visto toccare la tazza per sentire se è calda: è già un modo di lavorare, anche a colazione.
+> 카밀라, 네가 잔이 따뜻한지 만져 보는 걸 봤어. 아침 식사 때도 이미 일하는 방식이야.
+CAMILLA: Una tazza fredda è un cattivo segno in qualsiasi mestiere, e la tengo d'occhio.
+> 차가운 잔은 어떤 직업에서든 나쁜 징조라서 눈여겨보는 거예요.
+CAMILLA: Dina, mi lasci il pane integrale, e quando può, un po' di burro vero: il burro di montagna, non quello del banco frigo.
+> 디나 씨, 통밀빵은 놔 두시고, 가능하면 진짜 버터를 조금 주세요. 냉장 진열대 것 말고 산에서 온 버터요.
+DINA: Burro vero, e uno strutto di maiale per i coraggiosi, che qui a Poggiodoro la gente lo mangia sul pane con il sale.
+> 진짜 버터요, 그리고 용감한 분들을 위해 돼지기름도요, 여기 포조도로 사람들은 빵에 소금 뿌려서 그걸 먹어요.
+DINA: Il signore con il cornetto rosso al collo, invece,
+> 그런데 목에 빨간 뿔 부적을 건 분이
+DINA: lo vedo dalla finestra che cammina avanti e indietro nel piazzale: è dei vostri,
+> 창으로 보이는데 마당에서 왔다 갔다 하네요. 일행이세요,
+DINA: o aspetta un autobus che non passa?
+> 아니면 안 오는 버스를 기다리는 건가요?
+NANDO: Eccomi, signora, sono dei loro, e cammino avanti e indietro perché oggi è il ventuno,
+> 여기 있어요, 사장님, 일행 맞아요. 마당을 왔다 갔다 한 건 오늘이
+NANDO: e ventuno non mi piace: sette per tre, e il tre in autunno porta la nebbia.
+> 이십일일이라서요, 이십일은 마음에 안 들어요.
+NANDO: Mi porti il cappuccino più grande che ha, e un po' di quel pane tostato,
+> 칠 곱하기 삼인데 가을에는 삼이 안개를 불러오거든요. 가장 큰 카푸치노와 구운 빵을 주시면
+NANDO: e prometto di sedermi senza guardare i numeri sulle pareti.
+> 벽의 숫자를 안 보고 앉겠다고 약속할게요.
+DINA: Sedetevi, sedetevi, e parlate pure dei fatti vostri: io vado in cucina a girare la minestra,
+> 앉으세요, 앉으세요, 용건 얘기는 마음껏 하세요. 저는 부엌에 수프 저으러 가요,
+DINA: e non ascolto niente, perché una locandiera che ascolta non fa un buon lavoro.
+> 아무것도 안 들어요. 듣는 여관 주인은 일을 잘하는 게 아니니까요.
+LUCA: Bene, ora che siamo soli, ripassiamo la lezione di Graziani, quella che nessuno spera di usare:
+> 좋아, 이제 우리끼리니까 그라치아니의 수업을 복습하자.
+LUCA: che cosa si fa quando si capisce che qualcuno ha cominciato a sospettare.
+> 아무도 쓰게 될 거라고 바라지 않는 수업, 누군가 의심하기 시작했다는 걸 알았을 때 어떻게 하는가.
+LUCA: Primo, la calma: non cambio il passo, non cambio la voce, non guardo l'orologio,
+> 첫째, 침착. 걸음도 목소리도 바꾸지 않고 시계도 보지 않아.
+LUCA: perché il corpo che si agita dice più di dieci bugie.
+> 흥분한 몸은 열 개의 거짓말보다 많은 걸 말하니까.
+CAMILLA: Secondo, niente bugie nuove: rispondo con il nucleo vero, quello che abbiamo costruito a settembre, e quello che non so, lo lascio in bianco.
+> 둘째, 새 거짓말 금지. 9월에 만든 진실의 핵으로만 답하고, 모르는 건 비워 둬.
+CAMILLA: Una bugia improvvisata è un debito, e il debito si paga proprio quando uno ti guarda negli occhi con il sorriso.
+> 즉석 거짓말은 빚이고, 그 빚은 누군가 웃으며 눈을 마주 볼 때 꼭 갚게 돼.
+LUCA: Terzo, il pretesto pronto: il nostro è il cantiere dell'intonaco a Orvieto, una gelata notturna e una squadra che chiama per un parere.
+> 셋째, 준비된 핑계. 우리 핑계는 오르비에토의 회반죽 공사장이야. 밤 서리와 의견을 구하는 작업반의 전화.
+LUCA: È un pretesto vero nel genere, perché a novembre le gelate fanno davvero danni,
+> 11월에는 서리가 진짜로 피해를 내니까 종류로 보면 진짜 같은 핑계고,
+LUCA: e lascia la porta aperta: «Torno quando il cantiere è in sicurezza». Nessun addio, solo un rinvio.
+> 문을 열어 둬. «공사장이 안전해지면 돌아오겠습니다.» 작별이 아니라 연기일 뿐이야.
+CAMILLA: Quarto, avvisare: il segnale è «il tè è freddo».
+> 넷째, 알리기. 신호는 «il tè è freddo(차가 식었다)»야.
+CAMILLA: Lo scrivo io a Nando, senza altre parole, e lui sa che deve chiamarti entro quattro minuti con la storia di Orvieto.
+> 내가 난도에게 다른 말 없이 이 문장만 보내면, 난도는 사 분 안에 오르비에토 이야기로 너에게 전화해야 해.
+CAMILLA: Poi arriva in macchina fino al cancello, e noi saliamo, senza fretta e senza correre.
+> 그다음 철문까지 차를 몰고 오고, 우리는 서두르거나 뛰지 않고 타.
+NANDO: E io, per cinque minuti prima, sto fermo nella piazzola con il motore spento e con il telefono in mano,
+> 그리고 저는 오 분 전부터 시동을 끄고 전화기를 든 채 정차 구역에 서 있어요.
+NANDO: e vi dico una cosa: il tè freddo mi piace più di quello caldo,
+> 한 가지 말하자면 저는 뜨거운 차보다 찬 차가 좋지만,
+NANDO: ma per segnale lo accetto soltanto una volta all'anno, e speriamo che oggi non sia la volta.
+> 신호로는 일 년에 한 번만 받아들이겠어요. 오늘이 그 한 번이 아니길 바라요.
+LUCA: Quinto, conservare: se succede qualcosa, non cerco prove nella villa, non apro cassetti, non seguo nessuno, non faccio l'eroe.
+> 다섯째, 보존. 무슨 일이 생기면 별장에서 증거를 찾지 않고, 서랍을 열지 않고, 누구를 쫓지 않고,
+LUCA: Scrivo quello che ho sentito parola per parola, con l'ora, appena sono fuori,
+> 영웅 노릇을 하지 않아. 들은 것을 한마디 한마디, 시각과 함께,
+LUCA: e lo scrivo con un testimone accanto: non una versione bella, ma una versione giusta.
+> 밖으로 나오자마자 적고, 옆에 증인을 두고 적어. 예쁜 버전이 아니라 올바른 버전으로.
+CAMILLA: E in più c'è la regola che non è nella lista: chi deve sapere, lo sa prima di cena.
+> 그리고 목록에 없는 규칙이 하나 더 있어. 알아야 할 사람은 저녁 전에 알아야 해.
+CAMILLA: Vittoria, Graziani, il procuratore tramite Graziani.
+> 비토리아, 그라치아니, 그라치아니를 통한 검사.
+CAMILLA: Oggi non è un giorno in cui qualcuno si prende un segreto da portare in tasca.
+> 오늘은 누구도 혼자 비밀을 주머니에 넣고 다니는 날이 아니야.
+DINA: Ecco il vostro caffè, il burro e lo strutto, e il cappuccino grande per il signore dei numeri.
+> 커피와 버터와 돼지기름, 그리고 숫자 신사분의 큰 카푸치노 나왔어요.
+DINA: Mangiate, che l'ospitalità della contessa è lunga, ma una colazione calda alla locanda non l'ha mai battuta nessuno.
+> 드세요, 백작부인의 환대는 길지만 여관의 따뜻한 아침 식사를 이긴 적은 없어요.
+LUCA: Dina ha ragione, e lo sappiamo tutti: stasera, qualunque cosa succeda, ceniamo qui.
+> 디나 씨 말이 맞고 우리 모두 알아.
+LUCA: Nando, le chiavi della macchina le tieni in tasca, e i telefoni con la suoneria spenta ma la vibrazione accesa.
+> 오늘 저녁엔 무슨 일이 있어도 여기서 먹어. 난도, 차 열쇠는 주머니에 두고, 전화는 소리는 끄고 진동은 켜 둬.
+LUCA: Alle otto e trenta saliamo.
+> 여덟 시 반에 올라가.
+NANDO: Ricevuto, capo, e un'ultima cosa scaramantica: se qualcuno vi offre il tè, voi accettate la tazza e guardate prima la temperatura.
+> 알겠어요, 대장. 마지막 미신 하나, 누가 차를 권하면 잔을 받고 먼저 온도를 보세요.
+NANDO: Non per sospetto, per educazione.
+> 의심해서가 아니라 예의로요.
 
 # SCENE 2 — IL VIALE DEI CIPRESSI
-PELLEGATTA: Buongiorno, Ferrante, signora Camilla, e che puntualità: sono le otto e trentacinque, e il viale ha ancora la brina sui bordi, come uno zucchero sottile. La Contessa vi aspetta alla colazione nella saletta gialla, a piano terra, con il camino acceso. Prego, il passo lo prendo io, che la ghiaia fa rumore.
-> 안녕하세요, 페란테 씨, 카밀라 부인, 시간 한번 정확하시네요. 여덟 시 삼십오 분인데 길가에는 아직 서리가 가는 설탕처럼 앉아 있어요. 백작부인은 아래층 노란 작은 방에서 벽난로를 피워 놓고 기다리세요. 이쪽으로, 제가 앞서 갈게요, 자갈이 소리가 나서요.
-LUCA: Buongiorno, dottore, e grazie: dopo una settimana di cantiere, una ghiaia che scricchiola e una brina sui cipressi mi sembrano una cartolina. Posso chiederLe una cosa pratica? Oggi, dopo la colazione, la giornata prevede la potatura delle rose con i soci, o è un incontro più intimo?
-> 안녕하세요, 박사님, 감사합니다. 한 주 동안 공사장에 있다 보니 자갈 소리와 사이프러스의 서리가 엽서 같아요. 실용적인 걸 하나 여쭤도 될까요? 오늘 아침 식사 뒤에는 회원들과 장미 가지치기가 있나요, 아니면 더 친밀한 만남인가요?
-PELLEGATTA: La potatura è alle undici, con i soci che hanno la voglia e i guanti: Don Alfredo è ammalato, per ora non viene, ma ha mandato i saluti. Il pranzo è alle tredici e trenta, e la sera una tavola più piccola. Lei, Ferrante, è fra i pochi che hanno ricevuto l'invito per tutta la giornata, e non è una cosa che la Contessa fa spesso.
-> 가지치기는 열한 시에 의욕과 장갑이 있는 회원들과 함께해요. 돈 알프레도는 편찮으셔서 아직 못 오시지만 안부를 보내셨어요. 점심은 열세 시 삼십 분, 저녁은 더 작은 식탁이고요. 페란테 씨는 하루 종일 초대를 받은 몇 안 되는 분이에요, 백작부인이 자주 하시는 일이 아니죠.
-CAMILLA: Una giornata intera è un onore e una fatica, dottore: ma io ho portato le scarpe comode, e a una contessa che offre il pranzo si risponde con le scarpe, non con le scuse. Posso dire una sciocchezza? Questa mattina il giardino sembra più silenzioso del solito.
-> 하루 종일은 영광이자 노동이에요, 박사님. 하지만 저는 편한 신발을 가져왔고, 점심을 내는 백작부인께는 변명이 아니라 신발로 답하죠. 바보 같은 말 하나 해도 될까요? 오늘 아침 정원이 평소보다 조용해 보여요.
-PELLEGATTA: È il sabato di novembre, signora: i cipressi stanno zitti, i merli sono in vacanza e gli ospiti dormono. Ah, a proposito di ospiti, Ferrante, mi hanno raccontato una cosa curiosa ieri sera, e lo dico così, per chiacchiera. Una persona che conosciamo ha chiesto di Lei in Sicilia: ha chiesto se un restauratore di stucchi che si chiama Ferrante avesse mai lavorato a Palermo.
-> 십일월의 토요일이니까요, 부인. 사이프러스는 말이 없고 지빠귀는 휴가 중이고 손님들은 자고 있죠. 아, 손님 이야기가 나와서 말인데 페란테 씨, 어제 저녁 재미있는 얘기를 들었어요, 그냥 수다로 말하는 거예요. 우리가 아는 어떤 분이 시칠리아에서 당신에 대해 물었대요. 페란테라는 스투코 복원가가 팔레르모에서 일한 적이 있느냐고요.
-LUCA: In Sicilia? Che curioso: io a Palermo ci sono stato davvero, qualche anno fa, per una consulenza su un soffitto a stucco in un oratorio, ancora quando lavoravo per l'ente pubblico. Ma ci sono stato come tecnico, senza nome sulla targa, e mi sorprende che qualcuno ricordi un tecnico.
-> 시칠리아에서요? 신기하네요. 저는 팔레르모에 정말 간 적이 있어요, 몇 해 전에 한 예배당 스투코 천장 자문 때문이고, 아직 공공기관에서 일할 때였죠. 하지만 간판에 이름도 없는 기술자로 갔는데 누군가 기술자를 기억한다니 놀랍네요.
-PELLEGATTA: Ecco, appunto: non so altro, non ricordo neppure chi me l'ha detto: forse Matteo, che frequenta un amico di Catania. Dimentichi quello che ho detto, è una voce di corridoio, e non è bello parlare di voci al signore che sta arrivando in una casa dove lo stimano.
-> 그래요, 바로 그거죠. 저도 더는 몰라요, 누가 제게 말했는지도 기억이 안 나요, 카타니아에 친구가 있는 마테오였을 수도 있고요. 제가 한 말은 잊으세요, 복도의 소문일 뿐이고 존중받는 집에 막 오시는 분께 소문 이야기를 하는 건 좋지 않으니까요.
-LUCA: Non c'è problema, dottore, e non c'è niente da dimenticare: anzi, mi fa piacere che qualcuno si interessi al mio lavoro, che di solito non interessa nemmeno ai miei clienti. Se un giorno scopre chi era, mi presenti: un collega di Palermo è sempre un buon incontro.
-> 문제없어요, 박사님, 잊을 것도 없고요. 오히려 누군가 제 일에 관심을 가져 주니 기쁩니다, 보통은 의뢰인들도 관심이 없거든요. 언젠가 누구인지 알게 되시면 소개해 주세요, 팔레르모 동료는 언제나 좋은 만남이니까요.
-CAMILLA: Ed ecco un signore con la giacca azzurra che scende dalla scalinata: Matteo, buongiorno, ci siamo salutati ieri sera davanti al camino, e oggi lei è matinale.
-> 그리고 하늘색 재킷을 입은 분이 계단을 내려오네요. 마테오, 안녕하세요, 어제 저녁 벽난로 앞에서 인사했는데 오늘은 아침형이시네요.
-MATTEO: Buongiorno, signora, e buongiorno, Ferrante: io sono mattiniero per ambizione, non per natura. Dottor Pellegatta, mi scusi, ho lasciato il biglietto con i nomi del pranzo sul tavolo della sala: c'è un posto vuoto in più, e non sono sicuro che sia il mio.
-> 안녕하세요, 부인, 안녕하세요, 페란테 씨. 저는 천성이 아니라 야심으로 아침형이에요. 펠레가타 박사님, 죄송한데 점심 명단 쪽지를 홀 탁자에 두고 왔고, 빈자리가 하나 더 있는데 제 자리인지 확실치 않아요.
-PELLEGATTA: Il posto è il suo, Matteo, e il biglietto lo sistemiamo dopo. Ferrante, signora, mi segua pure: la Contessa non ama aspettare, ma ama ancor meno che si corra.
-> 그 자리는 마테오 씨 거예요, 쪽지는 나중에 정리하죠. 페란테 씨, 부인, 따라오세요. 백작부인은 기다리는 건 싫어하지만 뛰는 건 더 싫어하세요.
-LUCA: Camilla, cammina al mio passo e non voltarti: ho notato che il dottore ha detto «una persona che conosciamo» e non «un amico di Matteo». Da qui in avanti, la regola è una sola: niente di nuovo, niente di meno.
-> 카밀라, 내 걸음에 맞춰 걷고 뒤돌아보지 마. 박사님이 «마테오의 친구»가 아니라 «우리가 아는 어떤 분»이라고 말한 걸 알아챘어. 지금부터 규칙은 하나야. 새로운 것도, 덜한 것도 없다.
-CAMILLA: Lo registro con l'ora: otto e trentotto, sul viale, parole di Pellegatta: «ha chiesto di Lei in Sicilia». Poi è arrivato Matteo, con un'interruzione molto comoda. Io non scrivo che sia un caso, scrivo solo l'ordine dei fatti.
-> 시각과 함께 기록해 둘게. 여덟 시 삼십팔 분, 길에서, 펠레가타의 말 «시칠리아에서 당신에 대해 물었다». 그다음 마테오가 와서 아주 편리하게 끼어들었어. 우연이라고 쓰지는 않고, 사실의 순서만 적을 거야.
+PELLEGATTA: Buongiorno, Ferrante, signora Camilla, e che puntualità: sono le otto e trentacinque,
+> 안녕하세요, 페란테 씨, 카밀라 부인, 시간 한번 정확하시네요.
+PELLEGATTA: e il viale ha ancora la brina sui bordi, come uno zucchero sottile.
+> 여덟 시 삼십오 분인데 길가에는 아직 서리가 가는 설탕처럼 앉아 있어요.
+PELLEGATTA: La Contessa vi aspetta alla colazione nella saletta gialla, a piano terra, con il camino acceso.
+> 백작부인은 아래층 노란 작은 방에서 벽난로를 피워 놓고 기다리세요.
+PELLEGATTA: Prego, il passo lo prendo io, che la ghiaia fa rumore.
+> 이쪽으로, 제가 앞서 갈게요, 자갈이 소리가 나서요.
+LUCA: Buongiorno, dottore, e grazie: dopo una settimana di cantiere, una ghiaia che scricchiola e una brina sui cipressi mi sembrano una cartolina.
+> 안녕하세요, 박사님, 감사합니다. 한 주 동안 공사장에 있다 보니 자갈 소리와 사이프러스의 서리가 엽서 같아요.
+LUCA: Posso chiederLe una cosa pratica?
+> 실용적인 걸 하나 여쭤도 될까요?
+LUCA: Oggi, dopo la colazione, la giornata prevede la potatura delle rose con i soci, o è un incontro più intimo?
+> 오늘 아침 식사 뒤에는 회원들과 장미 가지치기가 있나요, 아니면 더 친밀한 만남인가요?
+PELLEGATTA: La potatura è alle undici, con i soci che hanno la voglia e i guanti:
+> 가지치기는 열한 시에 의욕과 장갑이 있는 회원들과 함께해요.
+PELLEGATTA: Don Alfredo è ammalato, per ora non viene, ma ha mandato i saluti.
+> 돈 알프레도는 편찮으셔서 아직 못 오시지만 안부를 보내셨어요.
+PELLEGATTA: Il pranzo è alle tredici e trenta, e la sera una tavola più piccola.
+> 점심은 열세 시 삼십 분, 저녁은 더 작은 식탁이고요.
+PELLEGATTA: Lei, Ferrante, è fra i pochi che hanno ricevuto l'invito per tutta la giornata, e non è una cosa che la Contessa fa spesso.
+> 페란테 씨는 하루 종일 초대를 받은 몇 안 되는 분이에요, 백작부인이 자주 하시는 일이 아니죠.
+CAMILLA: Una giornata intera è un onore e una fatica, dottore: ma io ho portato le scarpe comode,
+> 하루 종일은 영광이자 노동이에요, 박사님. 하지만 저는 편한 신발을 가져왔고,
+CAMILLA: e a una contessa che offre il pranzo si risponde con le scarpe, non con le scuse.
+> 점심을 내는 백작부인께는 변명이 아니라 신발로 답하죠. 바보 같은 말 하나 해도 될까요?
+CAMILLA: Posso dire una sciocchezza? Questa mattina il giardino sembra più silenzioso del solito.
+> 오늘 아침 정원이 평소보다 조용해 보여요.
+PELLEGATTA: È il sabato di novembre, signora: i cipressi stanno zitti, i merli sono in vacanza e gli ospiti dormono.
+> 십일월의 토요일이니까요, 부인. 사이프러스는 말이 없고 지빠귀는 휴가 중이고 손님들은 자고 있죠.
+PELLEGATTA: Ah, a proposito di ospiti, Ferrante, mi hanno raccontato una cosa curiosa ieri sera, e lo dico così, per chiacchiera.
+> 아, 손님 이야기가 나와서 말인데 페란테 씨, 어제 저녁 재미있는 얘기를 들었어요, 그냥 수다로 말하는 거예요.
+PELLEGATTA: Una persona che conosciamo ha chiesto di Lei in Sicilia:
+> 우리가 아는 어떤 분이 시칠리아에서 당신에 대해 물었대요.
+PELLEGATTA: ha chiesto se un restauratore di stucchi che si chiama Ferrante avesse mai lavorato a Palermo.
+> 페란테라는 스투코 복원가가 팔레르모에서 일한 적이 있느냐고요.
+LUCA: In Sicilia? Che curioso: io a Palermo ci sono stato davvero, qualche anno fa,
+> 시칠리아에서요? 신기하네요. 저는 팔레르모에 정말 간 적이 있어요,
+LUCA: per una consulenza su un soffitto a stucco in un oratorio, ancora quando lavoravo per l'ente pubblico.
+> 몇 해 전에 한 예배당 스투코 천장 자문 때문이고, 아직 공공기관에서 일할 때였죠.
+LUCA: Ma ci sono stato come tecnico, senza nome sulla targa, e mi sorprende che qualcuno ricordi un tecnico.
+> 하지만 간판에 이름도 없는 기술자로 갔는데 누군가 기술자를 기억한다니 놀랍네요.
+PELLEGATTA: Ecco, appunto: non so altro, non ricordo neppure chi me l'ha detto: forse Matteo, che frequenta un amico di Catania.
+> 그래요, 바로 그거죠. 저도 더는 몰라요, 누가 제게 말했는지도 기억이 안 나요, 카타니아에 친구가
+PELLEGATTA: Dimentichi quello che ho detto, è una voce di corridoio,
+> 있는 마테오였을 수도 있고요. 제가 한 말은 잊으세요,
+PELLEGATTA: e non è bello parlare di voci al signore che sta arrivando in una casa dove lo stimano.
+> 복도의 소문일 뿐이고 존중받는 집에 막 오시는 분께 소문 이야기를 하는 건 좋지 않으니까요.
+LUCA: Non c'è problema, dottore, e non c'è niente da dimenticare: anzi,
+> 문제없어요, 박사님, 잊을 것도 없고요.
+LUCA: mi fa piacere che qualcuno si interessi al mio lavoro, che di solito non interessa nemmeno ai miei clienti.
+> 오히려 누군가 제 일에 관심을 가져 주니 기쁩니다, 보통은 의뢰인들도 관심이 없거든요.
+LUCA: Se un giorno scopre chi era, mi presenti: un collega di Palermo è sempre un buon incontro.
+> 언젠가 누구인지 알게 되시면 소개해 주세요, 팔레르모 동료는 언제나 좋은 만남이니까요.
+CAMILLA: Ed ecco un signore con la giacca azzurra che scende dalla scalinata: Matteo, buongiorno,
+> 그리고 하늘색 재킷을 입은 분이 계단을 내려오네요.
+CAMILLA: ci siamo salutati ieri sera davanti al camino, e oggi lei è matinale.
+> 마테오, 안녕하세요, 어제 저녁 벽난로 앞에서 인사했는데 오늘은 아침형이시네요.
+MATTEO: Buongiorno, signora, e buongiorno, Ferrante: io sono mattiniero per ambizione, non per natura.
+> 안녕하세요, 부인, 안녕하세요, 페란테 씨.
+MATTEO: Dottor Pellegatta, mi scusi, ho lasciato il biglietto con i nomi del pranzo sul tavolo della sala:
+> 저는 천성이 아니라 야심으로 아침형이에요. 펠레가타 박사님, 죄송한데 점심 명단 쪽지를 홀 탁자에 두고 왔고,
+MATTEO: c'è un posto vuoto in più, e non sono sicuro che sia il mio.
+> 빈자리가 하나 더 있는데 제 자리인지 확실치 않아요.
+PELLEGATTA: Il posto è il suo, Matteo, e il biglietto lo sistemiamo dopo.
+> 그 자리는 마테오 씨 거예요, 쪽지는 나중에 정리하죠.
+PELLEGATTA: Ferrante, signora, mi segua pure: la Contessa non ama aspettare, ma ama ancor meno che si corra.
+> 페란테 씨, 부인, 따라오세요. 백작부인은 기다리는 건 싫어하지만 뛰는 건 더 싫어하세요.
+LUCA: Camilla, cammina al mio passo e non voltarti:
+> 카밀라, 내 걸음에 맞춰 걷고 뒤돌아보지 마.
+LUCA: ho notato che il dottore ha detto «una persona che conosciamo» e non «un amico di Matteo».
+> 박사님이 «마테오의 친구»가 아니라 «우리가 아는 어떤 분»이라고 말한 걸 알아챘어.
+LUCA: Da qui in avanti, la regola è una sola: niente di nuovo, niente di meno.
+> 지금부터 규칙은 하나야. 새로운 것도, 덜한 것도 없다.
+CAMILLA: Lo registro con l'ora: otto e trentotto, sul viale, parole di Pellegatta: «ha chiesto di Lei in Sicilia».
+> 시각과 함께 기록해 둘게. 여덟 시 삼십팔 분, 길에서, 펠레가타의 말 «시칠리아에서 당신에 대해 물었다».
+CAMILLA: Poi è arrivato Matteo, con un'interruzione molto comoda. Io non scrivo che sia un caso, scrivo solo l'ordine dei fatti.
+> 그다음 마테오가 와서 아주 편리하게 끼어들었어. 우연이라고 쓰지는 않고, 사실의 순서만 적을 거야.
 
 # SCENE 3 — LA COLAZIONE DELLA CONTESSA [일상]
-ROSANNA: Buongiorno, signori, e accomodatevi pure vicino al camino: ho fatto il pane con l'olio nuovo, la ricotta di ieri, due uova alla coque e una crostata di mele che la signora Contessa ha scelto stanotte. Il tè arriva in un minuto, nero, con il limone e il miele di castagno.
-> 안녕하세요, 여러분, 벽난로 곁에 앉으세요. 햇올리브유 빵과 어제 만든 리코타, 반숙 달걀 둘과 백작부인께서 지난밤에 고르신 사과 타르트를 준비했어요. 차는 일 분 뒤에 나와요, 홍차에 레몬과 밤꿀을 곁들여서요.
-CONTESSA: Ferrante, Camilla, finalmente: vi aspettavo con una fame di chiacchiere, e la colazione è l'unico pasto in cui si può parlare davvero, perché a pranzo si fa teatro e a cena si fa diplomazia. Sedetevi, sedetevi, e lasciate stare il «Contessa»: stamattina sono soltanto una vecchia signora con le uova.
-> 페란테, 카밀라, 드디어 오셨네요. 수다에 굶주려서 기다렸어요, 아침이 진짜로 말할 수 있는 유일한 식사거든요. 점심에는 연극을 하고 저녁에는 외교를 하니까요. 앉으세요, 앉으세요, «백작부인»은 잊으세요. 오늘 아침 저는 달걀을 든 늙은 부인일 뿐이에요.
-LUCA: Contessa, mi permetta una sola eccezione: l'abitudine di chiamarla così è l'unica elegante che mi sia rimasta. La crostata ha un profumo che ha già conquistato Camilla, e io mi arrendo prima di assaggiarla.
-> 백작부인, 한 가지 예외만 허락해 주세요. 그렇게 부르는 습관이 제게 남은 유일하게 우아한 습관입니다. 타르트 향이 벌써 카밀라를 사로잡았고, 저는 맛보기도 전에 항복합니다.
-CAMILLA: Confermo: sono già arresa, e sono arresa anche al camino, che ha una pietra serena con un bellissimo ordine di modanature. Contessa, ma quel fregio sopra lo specchio è originale, o è un rifacimento del Novecento?
-> 확인해요, 저는 이미 항복했고 벽난로에도 항복했어요, 장식 몰딩이 아름답게 배열된 세레나 석재군요. 백작부인, 거울 위 프리즈는 원본인가요, 아니면 20세기 복원인가요?
-CONTESSA: È del Settecento, mia cara, e uno stuccatore ambulante lo rifece dopo un'inondazione: lo si capisce dalle foglie, troppo allegre per un'epoca triste. Ma sono felice che l'abbia notato, perché Ferrante mi dice sempre «bello» e basta, e un uomo che dice soltanto «bello» ha il segreto di una persona prudente.
-> 18세기 것이에요, 사랑스러운 이, 떠돌이 스투코 장인이 홍수 뒤에 고쳤어요. 잎사귀가 슬픈 시대에 비해 너무 명랑한 걸로 알 수 있죠. 알아보셔서 기쁘네요, 페란테는 늘 «아름답다»고만 하는데 «아름답다»만 말하는 남자는 신중한 사람의 비밀을 가졌거든요.
-LUCA: Prudente o pigro, Contessa, dipende dalla stagione: a novembre sono più pigro che prudente. Ma l'ho guardato anch'io quel fregio, e per me le foglie troppo allegre sono la firma del pomeriggio in cui lo stuccatore è tornato a casa con un buon vino.
-> 신중한지 게으른지는 계절에 따라 달라요, 백작부인. 십일월에는 신중하기보다 게을러요. 하지만 저도 그 프리즈를 봤고, 너무 명랑한 잎사귀는 스투코 장인이 좋은 포도주를 들고 집에 돌아간 오후의 서명이라고 생각해요.
-CONTESSA: Ah, bellissima, la devo ricordare per il pranzo. Ora, caro, una domanda leggera, e non mi tema: mi diceva Orazio, nell'ingresso, che qualcuno a Palermo avrebbe chiesto del Suo lavoro. Lei lo sa? Io non vorrei che nessuno disturbasse un ospite della mia casa con curiosità fuori posto.
-> 아, 멋지네요, 점심 때 기억해 둬야겠어요. 이제 가벼운 질문 하나, 겁내지 마세요. 오라치오가 입구에서 말하더군요, 팔레르모의 누군가가 당신의 일에 대해 물었다고. 아세요? 제 집의 손님이 엉뚱한 호기심으로 방해받는 건 바라지 않아서요.
-LUCA: Me l'ha accennato anche il dottore sul viale, Contessa, e non so da chi venga: io a Palermo sono stato come tecnico, anni fa, per un soffitto a stucco, ai tempi in cui lavoravo per l'ente pubblico. Se qualcuno mi ricorda per una consulenza di allora, è un complimento, non un fastidio.
-> 길에서 박사님이 살짝 말씀해 주셨어요, 백작부인, 누구에게서 나온 말인지는 몰라요. 저는 몇 해 전 팔레르모에 기술자로 스투코 천장 건으로 간 적이 있고, 공공기관에서 일하던 때였어요. 누군가 그때의 자문으로 저를 기억한다면 방해가 아니라 칭찬입니다.
-CONTESSA: Per quale ente, esattamente? Mi perdoni la domanda, sono una vecchia che ama sapere le cose dal principio: ma credo che Lei non l'abbia mai detto, né a me né a Orazio.
-> 어느 기관이었나요, 정확히? 용서하세요, 저는 처음부터 알고 싶어 하는 늙은이라서요. 그런데 당신은 저에게도 오라치오에게도 한 번도 말한 적이 없는 것 같아요.
-LUCA: Perché è un ente che ho lasciato con qualche stanchezza, Contessa, e preferisco non portarmelo a tavola: era un ufficio di tutela, con molta carta e poca calce. Se Lei lo desidera, un giorno Le racconto le ragioni, ma oggi ho davanti una crostata di mele e una ricotta che non merita un discorso triste.
-> 피로감을 남기고 떠난 기관이라서요, 백작부인, 식탁에 데려오고 싶지 않아요. 보호 업무를 하는 사무실이었고 서류는 많고 석회는 적었죠. 원하시면 언젠가 이유를 말씀드리지만 오늘은 사과 타르트와 슬픈 이야기를 들을 자격이 없는 리코타가 앞에 있어서요.
-CONTESSA: Che risposta educata e che modo elegante di chiudere una porta: la rispetto, e la prendo come un sì alla crostata. Camilla, e Lei? Lei ha un mestiere che si vede dalle mani: ha mai lavorato con Ferrante, prima di venire qui?
-> 얼마나 예의 바른 대답이고 얼마나 우아하게 문을 닫는 방식인지, 존중해요, 그리고 타르트에 대한 «네»로 받아들일게요. 카밀라, 당신은요? 손을 보면 직업이 보이는데, 여기 오기 전에 페란테와 일한 적이 있나요?
-CAMILLA: Una volta sola, Contessa: una cappella a Spoleto, tre anni fa, con una calce che non voleva asciugare. È lì che ho imparato che Luca, quando tace, sta calcolando il tempo di presa. Per il resto, ci siamo ritrovati quest'anno, e io ho smesso di fare domande, perché le risposte, con lui, arrivano sempre alla fine del cantiere.
-> 딱 한 번이요, 백작부인. 3년 전 스폴레토의 예배당에서 마르지 않던 석회와 씨름할 때였어요. 거기서 배웠죠, 루카는 침묵할 때 굳는 시간을 계산하고 있다는 걸요. 그 밖에는 올해 다시 만났고 저는 질문을 그만뒀어요, 그와 있으면 대답은 늘 공사가 끝날 때 오거든요.
-CONTESSA: Che bella coppia di collaboratori, e che bella calma: mi piace chi risponde senza correre. Rosanna, il tè, per favore, e che sia caldo: non sopporto il tè tiepido, mi ricorda le persone che non sanno decidere.
-> 참 좋은 협력자 한 쌍이고 참 좋은 침착함이네요. 서두르지 않고 대답하는 사람이 좋아요. 로산나, 차를 부탁해요, 뜨겁게요. 미지근한 차는 못 참아요, 결정을 못 하는 사람들이 떠올라서요.
-ROSANNA: Subito, signora Contessa: il tè nero è pronto, con il limone e il miele di castagno, e la tazza la scaldo sulla stufa, che l'acqua in questa casa in novembre si raffredda in due minuti.
-> 바로 가져올게요, 백작부인. 홍차는 준비됐고 레몬과 밤꿀도 있어요, 잔은 난로에 데워 놓을게요, 이 집에서는 십일월에 물이 이 분이면 식거든요.
-PELLEGATTA: Contessa, mi permette: Matteo Rinaldi ha chiesto di unirsi alla colazione per due parole sulla potatura. Lo faccio accomodare, o preferisce che aspetti nell'ingresso?
-> 백작부인, 말씀드려도 될까요. 마테오 리날디가 가지치기에 대해 두어 마디 하려고 아침 식사에 합석해도 되는지 묻습니다. 앉게 할까요, 아니면 입구에서 기다리게 할까요?
-CONTESSA: Che aspetti nell'ingresso, Orazio: la colazione è di quattro, e stamattina il quarto posto è del silenzio. Ferrante, io Le chiedo una cosa che chiedo soltanto agli amici: Lei sa che una casa come questa ha tante finestre, e che da ciascuna si vede qualcosa di diverso?
-> 입구에서 기다리게 해요, 오라치오. 아침은 넷이서 하는 것이고 오늘 아침 네 번째 자리는 침묵의 것이에요. 페란테, 친구들에게만 하는 질문을 할게요. 이런 집에는 창이 많고, 창마다 다른 것이 보인다는 걸 아시죠?
-LUCA: Lo so, Contessa, e per questo ho imparato a non rispondere a domande che nessuno mi ha fatto. Se da una finestra qualcuno vede qualcosa che a me sfugge, preferisco che me lo dica in faccia, anche con una crostata in mezzo.
-> 알아요, 백작부인, 그래서 아무도 묻지 않은 질문에는 답하지 않는 법을 배웠어요. 어떤 창에서 누군가 제가 놓치는 것을 본다면 타르트가 사이에 있더라도 정면에서 말해 주길 바랍니다.
-CONTESSA: Vede? Questa è la frase di un uomo che non ha nulla da nascondere o di uno che ha un'ottima educazione: nella mia lunga vita, la differenza l'ho capita soltanto con il tempo. Mangi, caro, mangi: la crostata si raffredda, e i dubbi si scaldano.
-> 보세요? 숨길 것이 없는 사람의 문장이거나 아주 좋은 교육을 받은 사람의 문장이에요. 제 긴 인생에서 그 차이는 시간이 지나서야 알게 되었죠. 드세요, 사랑스러운 분, 타르트는 식고 의심은 데워지니까요.
+ROSANNA: Buongiorno, signori, e accomodatevi pure vicino al camino: ho fatto il pane con l'olio nuovo, la ricotta di ieri,
+> 안녕하세요, 여러분, 벽난로 곁에 앉으세요. 햇올리브유 빵과 어제 만든 리코타,
+ROSANNA: due uova alla coque e una crostata di mele che la signora Contessa ha scelto stanotte.
+> 반숙 달걀 둘과 백작부인께서 지난밤에 고르신 사과 타르트를 준비했어요.
+ROSANNA: Il tè arriva in un minuto, nero, con il limone e il miele di castagno.
+> 차는 일 분 뒤에 나와요, 홍차에 레몬과 밤꿀을 곁들여서요.
+CONTESSA: Ferrante, Camilla, finalmente: vi aspettavo con una fame di chiacchiere,
+> 페란테, 카밀라, 드디어 오셨네요.
+CONTESSA: e la colazione è l'unico pasto in cui si può parlare davvero,
+> 수다에 굶주려서 기다렸어요, 아침이 진짜로 말할 수 있는 유일한 식사거든요.
+CONTESSA: perché a pranzo si fa teatro e a cena si fa diplomazia.
+> 점심에는 연극을 하고 저녁에는 외교를 하니까요.
+CONTESSA: Sedetevi, sedetevi, e lasciate stare il «Contessa»: stamattina sono soltanto una vecchia signora con le uova.
+> 앉으세요, 앉으세요, «백작부인»은 잊으세요. 오늘 아침 저는 달걀을 든 늙은 부인일 뿐이에요.
+LUCA: Contessa, mi permetta una sola eccezione: l'abitudine di chiamarla così è l'unica elegante che mi sia rimasta.
+> 백작부인, 한 가지 예외만 허락해 주세요. 그렇게 부르는 습관이 제게 남은 유일하게 우아한 습관입니다.
+LUCA: La crostata ha un profumo che ha già conquistato Camilla, e io mi arrendo prima di assaggiarla.
+> 타르트 향이 벌써 카밀라를 사로잡았고, 저는 맛보기도 전에 항복합니다.
+CAMILLA: Confermo: sono già arresa, e sono arresa anche al camino, che ha una pietra serena con un bellissimo ordine di modanature.
+> 확인해요, 저는 이미 항복했고 벽난로에도 항복했어요, 장식 몰딩이 아름답게 배열된 세레나 석재군요.
+CAMILLA: Contessa, ma quel fregio sopra lo specchio è originale, o è un rifacimento del Novecento?
+> 백작부인, 거울 위 프리즈는 원본인가요, 아니면 20세기 복원인가요?
+CONTESSA: È del Settecento, mia cara, e uno stuccatore ambulante lo rifece dopo un'inondazione: lo si capisce dalle foglie, troppo allegre per un'epoca triste.
+> 18세기 것이에요, 사랑스러운 이, 떠돌이 스투코 장인이 홍수 뒤에 고쳤어요. 잎사귀가 슬픈 시대에 비해 너무 명랑한 걸로 알 수 있죠.
+CONTESSA: Ma sono felice che l'abbia notato, perché Ferrante mi dice sempre «bello» e basta,
+> 알아보셔서 기쁘네요, 페란테는 늘 «아름답다»고만
+CONTESSA: e un uomo che dice soltanto «bello» ha il segreto di una persona prudente.
+> 하는데 «아름답다»만 말하는 남자는 신중한 사람의 비밀을 가졌거든요.
+LUCA: Prudente o pigro, Contessa, dipende dalla stagione: a novembre sono più pigro che prudente. Ma l'ho guardato anch'io quel fregio,
+> 신중한지 게으른지는 계절에 따라 달라요, 백작부인. 십일월에는 신중하기보다 게을러요.
+LUCA: e per me le foglie troppo allegre sono la firma del pomeriggio in cui lo stuccatore è tornato a casa con un buon vino.
+> 하지만 저도 그 프리즈를 봤고, 너무 명랑한 잎사귀는 스투코 장인이 좋은 포도주를 들고 집에 돌아간 오후의 서명이라고 생각해요.
+CONTESSA: Ah, bellissima, la devo ricordare per il pranzo.
+> 아, 멋지네요, 점심 때 기억해 둬야겠어요.
+CONTESSA: Ora, caro, una domanda leggera, e non mi tema: mi diceva Orazio, nell'ingresso, che qualcuno a Palermo avrebbe chiesto del Suo lavoro.
+> 이제 가벼운 질문 하나, 겁내지 마세요. 오라치오가 입구에서 말하더군요, 팔레르모의 누군가가 당신의 일에 대해 물었다고.
+CONTESSA: Lei lo sa? Io non vorrei che nessuno disturbasse un ospite della mia casa con curiosità fuori posto.
+> 아세요? 제 집의 손님이 엉뚱한 호기심으로 방해받는 건 바라지 않아서요.
+LUCA: Me l'ha accennato anche il dottore sul viale, Contessa, e non so da chi venga:
+> 길에서 박사님이 살짝 말씀해 주셨어요, 백작부인, 누구에게서 나온 말인지는 몰라요.
+LUCA: io a Palermo sono stato come tecnico, anni fa, per un soffitto a stucco,
+> 저는 몇 해 전 팔레르모에 기술자로 스투코 천장 건으로
+LUCA: ai tempi in cui lavoravo per l'ente pubblico.
+> 간 적이 있고, 공공기관에서 일하던 때였어요.
+LUCA: Se qualcuno mi ricorda per una consulenza di allora, è un complimento, non un fastidio.
+> 누군가 그때의 자문으로 저를 기억한다면 방해가 아니라 칭찬입니다.
+CONTESSA: Per quale ente, esattamente? Mi perdoni la domanda, sono una vecchia che ama sapere le cose dal principio:
+> 어느 기관이었나요, 정확히? 용서하세요, 저는 처음부터 알고 싶어 하는 늙은이라서요.
+CONTESSA: ma credo che Lei non l'abbia mai detto, né a me né a Orazio.
+> 그런데 당신은 저에게도 오라치오에게도 한 번도 말한 적이 없는 것 같아요.
+LUCA: Perché è un ente che ho lasciato con qualche stanchezza, Contessa, e preferisco non portarmelo a tavola:
+> 피로감을 남기고 떠난 기관이라서요, 백작부인, 식탁에 데려오고 싶지 않아요.
+LUCA: era un ufficio di tutela, con molta carta e poca calce.
+> 보호 업무를 하는 사무실이었고 서류는 많고 석회는 적었죠.
+LUCA: Se Lei lo desidera, un giorno Le racconto le ragioni,
+> 원하시면 언젠가 이유를 말씀드리지만
+LUCA: ma oggi ho davanti una crostata di mele e una ricotta che non merita un discorso triste.
+> 오늘은 사과 타르트와 슬픈 이야기를 들을 자격이 없는 리코타가 앞에 있어서요.
+CONTESSA: Che risposta educata e che modo elegante di chiudere una porta: la rispetto, e la prendo come un sì alla crostata. Camilla, e Lei?
+> 얼마나 예의 바른 대답이고 얼마나 우아하게 문을 닫는 방식인지, 존중해요, 그리고 타르트에 대한 «네»로 받아들일게요.
+CONTESSA: Lei ha un mestiere che si vede dalle mani: ha mai lavorato con Ferrante, prima di venire qui?
+> 카밀라, 당신은요? 손을 보면 직업이 보이는데, 여기 오기 전에 페란테와 일한 적이 있나요?
+CAMILLA: Una volta sola, Contessa: una cappella a Spoleto, tre anni fa, con una calce che non voleva asciugare.
+> 딱 한 번이요, 백작부인. 3년 전 스폴레토의 예배당에서 마르지 않던 석회와 씨름할 때였어요.
+CAMILLA: È lì che ho imparato che Luca, quando tace, sta calcolando il tempo di presa.
+> 거기서 배웠죠, 루카는 침묵할 때 굳는 시간을 계산하고 있다는 걸요.
+CAMILLA: Per il resto, ci siamo ritrovati quest'anno, e io ho smesso di fare domande, perché le risposte,
+> 그 밖에는 올해 다시 만났고 저는 질문을 그만뒀어요,
+CAMILLA: con lui, arrivano sempre alla fine del cantiere.
+> 그와 있으면 대답은 늘 공사가 끝날 때 오거든요.
+CONTESSA: Che bella coppia di collaboratori, e che bella calma: mi piace chi risponde senza correre.
+> 참 좋은 협력자 한 쌍이고 참 좋은 침착함이네요. 서두르지 않고 대답하는 사람이 좋아요.
+CONTESSA: Rosanna, il tè, per favore, e che sia caldo: non sopporto il tè tiepido, mi ricorda le persone che non sanno decidere.
+> 로산나, 차를 부탁해요, 뜨겁게요. 미지근한 차는 못 참아요, 결정을 못 하는 사람들이 떠올라서요.
+ROSANNA: Subito, signora Contessa: il tè nero è pronto, con il limone e il miele di castagno,
+> 바로 가져올게요, 백작부인. 홍차는 준비됐고 레몬과 밤꿀도 있어요,
+ROSANNA: e la tazza la scaldo sulla stufa, che l'acqua in questa casa in novembre si raffredda in due minuti.
+> 잔은 난로에 데워 놓을게요, 이 집에서는 십일월에 물이 이 분이면 식거든요.
+PELLEGATTA: Contessa, mi permette: Matteo Rinaldi ha chiesto di unirsi alla colazione per due parole sulla potatura.
+> 백작부인, 말씀드려도 될까요. 마테오 리날디가 가지치기에 대해 두어 마디 하려고 아침 식사에 합석해도 되는지 묻습니다.
+PELLEGATTA: Lo faccio accomodare, o preferisce che aspetti nell'ingresso?
+> 앉게 할까요, 아니면 입구에서 기다리게 할까요?
+CONTESSA: Che aspetti nell'ingresso, Orazio: la colazione è di quattro, e stamattina il quarto posto è del silenzio.
+> 입구에서 기다리게 해요, 오라치오. 아침은 넷이서 하는 것이고 오늘 아침 네
+CONTESSA: Ferrante, io Le chiedo una cosa che chiedo soltanto agli amici:
+> 번째 자리는 침묵의 것이에요.
+CONTESSA: Lei sa che una casa come questa ha tante finestre, e che da ciascuna si vede qualcosa di diverso?
+> 페란테, 친구들에게만 하는 질문을 할게요. 이런 집에는 창이 많고, 창마다 다른 것이 보인다는 걸 아시죠?
+LUCA: Lo so, Contessa, e per questo ho imparato a non rispondere a domande che nessuno mi ha fatto.
+> 알아요, 백작부인, 그래서 아무도 묻지 않은 질문에는 답하지 않는 법을 배웠어요.
+LUCA: Se da una finestra qualcuno vede qualcosa che a me sfugge, preferisco che me lo dica in faccia, anche con una crostata in mezzo.
+> 어떤 창에서 누군가 제가 놓치는 것을 본다면 타르트가 사이에 있더라도 정면에서 말해 주길 바랍니다.
+CONTESSA: Vede? Questa è la frase di un uomo che non ha nulla da nascondere o di uno che ha un'ottima educazione:
+> 보세요? 숨길 것이 없는 사람의 문장이거나 아주 좋은 교육을 받은 사람의 문장이에요.
+CONTESSA: nella mia lunga vita, la differenza l'ho capita soltanto con il tempo.
+> 제 긴 인생에서 그 차이는 시간이 지나서야 알게 되었죠.
+CONTESSA: Mangi, caro, mangi: la crostata si raffredda, e i dubbi si scaldano.
+> 드세요, 사랑스러운 분, 타르트는 식고 의심은 데워지니까요.
 
 # SCENE 4 — LE TRE USCITE
-CAMILLA: La Contessa mi ha mandata a prendere lo scialle in loggia, e in tre minuti Orazio è occupato con Matteo: abbiamo il tempo di una sigaretta, che nessuno dei due fuma. Dimmi come lo vedi, a freddo, senza il caffè davanti.
-> 백작부인이 나를 회랑으로 숄을 가지러 보냈고 삼 분 동안 오라치오는 마테오와 바빠. 둘 다 피우지 않는 담배 한 대 피울 시간이 있어. 커피 없이 차갑게 보면 너는 어떻게 봐?
-LUCA: Lo vedo così: tre domande leggere e due frasi precise, «per quale ente» e «che da ogni finestra si vede qualcosa». Non mi hanno accusato di niente, e non hanno detto un nome. Ma la Contessa ha messo una finestra accanto alla parola «Sicilia», e quando una persona così mette una finestra, vuol dire che qualcuno la sta guardando.
-> 이렇게 봐. 가벼운 질문 셋과 정확한 문장 둘, «어느 기관인가»와 «창마다 다른 것이 보인다». 아무것도 비난하지 않았고 이름도 말하지 않았어. 하지만 백작부인이 «시칠리아»라는 단어 곁에 창 하나를 놓았고, 그런 사람이 창을 놓는다는 건 누군가 그녀를 보고 있다는 뜻이야.
-CAMILLA: Allora valutiamo le tre uscite, e senza orgoglio. Uscita uno: restare. Si finisce la colazione, si va alla potatura, si pranza, e si lascia che la giornata scorra: pro, è l'uscita più naturale e non rompe niente; contro, siamo seduti per sette ore dentro una casa dove qualcuno sta facendo domande sul tuo passato, e una sola frase sbagliata a pranzo vale più di tutte quelle giuste di stamattina.
-> 그럼 세 개의 출구를 자존심 없이 따져 보자. 출구 하나, 남기. 아침 식사를 마치고 가지치기에 가고 점심을 먹으며 하루가 흐르게 두는 거야. 장점은 가장 자연스럽고 아무것도 깨지 않는다는 것, 단점은 네 과거에 대해 누군가 묻고 있는 집 안에 일곱 시간을 앉아 있게 되고, 점심 때의 틀린 문장 하나가 오늘 아침의 맞는 문장 전부보다 크다는 거야.
-LUCA: Uscita due: l'uscita morbida, con il pretesto di Orvieto. Si finisce la tazza, squilla il telefono, io dico «devo scappare, la gelata ha rovinato l'intonaco», saluto con calore e prometto di tornare. Pro, chiudiamo senza strappo e lasciamo aperta la porta della prossima volta; contro, una partenza anticipata nel giorno più lungo può dire qualcosa a chi osserva, e la Contessa lo noterà.
-> 출구 둘, 부드러운 출구. 오르비에토 핑계로. 잔을 비우고 전화가 울리면 «가야겠습니다, 서리가 회반죽을 망쳤어요»라고 말하고 따뜻하게 인사하고 돌아오겠다고 약속해. 장점은 찢김 없이 닫고 다음 번의 문을 열어 둔다는 것, 단점은 가장 긴 날의 조기 출발이 관찰하는 사람에게 뭔가 말해 줄 수 있고 백작부인이 알아챌 거라는 거야.
-CAMILLA: Uscita tre: l'uscita dura, il segnale e via, senza pretesto elegante. Pro, è la più sicura se la situazione peggiora; contro, è anche la più rumorosa, brucia la porta del Giardino per questa stagione e forse per sempre. E non abbiamo, adesso, nessun segno di pericolo fisico: abbiamo domande, non minacce.
-> 출구 셋, 단단한 출구. 신호를 보내고 우아한 핑계 없이 떠나는 거야. 장점은 상황이 나빠지면 가장 안전하다는 것, 단점은 가장 시끄럽고 이번 시즌 정원의 문을 태우고 어쩌면 영영일 수도 있다는 거야. 그리고 지금 신체적 위험의 징후는 없어. 우리에게 있는 건 질문이지 위협이 아니야.
-LUCA: Esatto, quindi il criterio è proporzione: a una domanda leggera si risponde con un'uscita leggera. Scelgo la numero due, quella morbida, e ti dico anche quando la sceglierei dura: se qualcuno mi chiama con il nome vero, se mi blocca la strada, se mi chiede di consegnare il telefono, o se Pellegatta dice una frase che dimostra che sa chi sono. Basta una di queste quattro condizioni, e passo alla tre.
-> 맞아, 그러니 기준은 비례야. 가벼운 질문에는 가벼운 출구로 답해. 나는 둘, 부드러운 출구를 고르고 언제 단단한 출구를 고를지도 말해 줄게. 누가 내 진짜 이름으로 부를 때, 길을 막을 때, 전화기를 내놓으라고 할 때, 혹은 펠레가타가 내가 누군지 안다는 걸 보여 주는 문장을 말할 때. 이 넷 중 하나만 있어도 나는 셋으로 넘어가.
-CAMILLA: Va bene, la scelta è tua e la condivido: io metto l'orologio sul polso, a vista. Quando decidi, mi guardi, e io scrivo a Nando soltanto le quattro parole: «il tè è freddo». Non c'è nessun'altra frase, e non c'è nessun'altra scena.
-> 좋아, 선택은 네 것이고 나도 동의해. 나는 시계를 손목에 눈에 띄게 둘게. 네가 결정하면 나를 보고, 나는 난도에게 네 단어만 보내. «il tè è freddo». 다른 문장도 없고 다른 장면도 없어.
-LUCA: Quattro parole: il, tè, è, freddo, sì, sono quattro. Prima di rientrare, dimmi una cosa che ho visto troppo poco: hai notato la cameriera? Rosanna ha mescolato il tè con la mano sinistra, ma ha messo lo zucchero con la destra, e non l'ha fatto per sbaglio. Mi sembra la persona più tranquilla della casa e la più attenta.
-> 네 단어, il, tè, è, freddo, 맞아, 넷이야. 들어가기 전에 내가 충분히 못 본 걸 말해 줘. 시중드는 분을 봤어? 로산나는 왼손으로 차를 젓고 오른손으로 설탕을 넣었는데 실수가 아니었어. 집에서 가장 차분하면서 가장 주의 깊은 사람 같아.
-CAMILLA: L'ho notato e non lo scrivo come indizio: lo scrivo come abitudine di una persona che sa servire. Non facciamo il gioco di vedere una spia dietro a ogni cucchiaino. La regola di questa casa è l'ordine, non la minaccia.
-> 알아챘지만 단서로는 쓰지 않아. 시중을 잘 아는 사람의 습관으로 적을 거야. 모든 찻숟가락 뒤에서 스파이를 보는 놀이는 하지 말자. 이 집의 규칙은 위협이 아니라 질서야.
-LUCA: Giusto, e un'ultima precisione sul lavoro di stamattina: se la Contessa tornasse alla Sicilia, non aggiungo un solo particolare. Una persona che mente allarga il racconto; una persona che dice la verità lo lascia piccolo e lo ripete uguale. Io lo ripeto uguale, con le stesse parole, anche se mi sembrano poche.
-> 맞아, 오늘 아침 일에 대해 마지막 정확한 한마디. 백작부인이 시칠리아로 돌아가면 나는 세부를 하나도 더하지 않아. 거짓말하는 사람은 이야기를 부풀리고 진실을 말하는 사람은 작게 두고 똑같이 반복해. 나는 같은 단어로 똑같이 반복할 거야, 적어 보여도.
-CAMILLA: E io, se mi chiede qualcosa, rispondo di cantiere e di calce, che è la parte più vera di me. Ora andiamo: i tre minuti sono finiti, e uno scialle che non si trova in tre minuti diventa un sospetto.
-> 나는 뭔가 물으면 공사장과 석회 이야기로 답할게, 내 가장 진짜인 부분이니까. 이제 가자, 삼 분이 끝났고 삼 분 안에 못 찾는 숄은 의심이 되거든.
-LUCA: Bene: ora, un respiro lungo, e rientro con la faccia di uno che ha appena trovato una bella modanatura. E tu, con lo scialle in mano: ricordati che sei qui per un fregio del Settecento, non per una storia di Sicilia.
-> 좋아, 이제 긴 숨 하나, 그리고 아름다운 몰딩을 막 발견한 사람의 얼굴로 들어갈게. 너는 숄을 들고, 우리는 시칠리아 이야기가 아니라 18세기 프리즈 때문에 여기 있는 거야.
+CAMILLA: La Contessa mi ha mandata a prendere lo scialle in loggia,
+> 백작부인이 나를 회랑으로 숄을 가지러 보냈고 삼
+CAMILLA: e in tre minuti Orazio è occupato con Matteo: abbiamo il tempo di una sigaretta, che nessuno dei due fuma.
+> 분 동안 오라치오는 마테오와 바빠. 둘 다 피우지 않는 담배 한 대 피울 시간이 있어.
+CAMILLA: Dimmi come lo vedi, a freddo, senza il caffè davanti.
+> 커피 없이 차갑게 보면 너는 어떻게 봐?
+LUCA: Lo vedo così: tre domande leggere e due frasi precise, «per quale ente» e «che da ogni finestra si vede qualcosa».
+> 이렇게 봐. 가벼운 질문 셋과 정확한 문장 둘, «어느 기관인가»와 «창마다 다른 것이 보인다».
+LUCA: Non mi hanno accusato di niente, e non hanno detto un nome.
+> 아무것도 비난하지 않았고 이름도 말하지 않았어.
+LUCA: Ma la Contessa ha messo una finestra accanto alla parola «Sicilia»,
+> 하지만 백작부인이 «시칠리아»라는 단어 곁에 창 하나를 놓았고,
+LUCA: e quando una persona così mette una finestra, vuol dire che qualcuno la sta guardando.
+> 그런 사람이 창을 놓는다는 건 누군가 그녀를 보고 있다는 뜻이야.
+CAMILLA: Allora valutiamo le tre uscite, e senza orgoglio. Uscita uno: restare.
+> 그럼 세 개의 출구를 자존심 없이 따져 보자.
+CAMILLA: Si finisce la colazione, si va alla potatura, si pranza, e si lascia che la giornata scorra: pro,
+> 출구 하나, 남기. 아침 식사를 마치고 가지치기에 가고 점심을 먹으며 하루가 흐르게 두는 거야.
+CAMILLA: è l'uscita più naturale e non rompe niente; contro,
+> 장점은 가장 자연스럽고 아무것도 깨지 않는다는 것,
+CAMILLA: siamo seduti per sette ore dentro una casa dove qualcuno sta facendo domande sul tuo passato,
+> 단점은 네 과거에 대해 누군가 묻고 있는 집 안에 일곱 시간을 앉아 있게 되고,
+CAMILLA: e una sola frase sbagliata a pranzo vale più di tutte quelle giuste di stamattina.
+> 점심 때의 틀린 문장 하나가 오늘 아침의 맞는 문장 전부보다 크다는 거야.
+LUCA: Uscita due: l'uscita morbida, con il pretesto di Orvieto.
+> 출구 둘, 부드러운 출구. 오르비에토 핑계로.
+LUCA: Si finisce la tazza, squilla il telefono, io dico «devo scappare, la gelata ha rovinato l'intonaco», saluto con calore e prometto di tornare.
+> 잔을 비우고 전화가 울리면 «가야겠습니다, 서리가 회반죽을 망쳤어요»라고 말하고 따뜻하게 인사하고 돌아오겠다고 약속해.
+LUCA: Pro, chiudiamo senza strappo e lasciamo aperta la porta della prossima volta; contro,
+> 장점은 찢김 없이 닫고 다음 번의 문을 열어 둔다는 것,
+LUCA: una partenza anticipata nel giorno più lungo può dire qualcosa a chi osserva, e la Contessa lo noterà.
+> 단점은 가장 긴 날의 조기 출발이 관찰하는 사람에게 뭔가 말해 줄 수 있고 백작부인이 알아챌 거라는 거야.
+CAMILLA: Uscita tre: l'uscita dura, il segnale e via, senza pretesto elegante.
+> 출구 셋, 단단한 출구. 신호를 보내고 우아한 핑계 없이 떠나는 거야.
+CAMILLA: Pro, è la più sicura se la situazione peggiora; contro, è anche la più rumorosa,
+> 장점은 상황이 나빠지면 가장 안전하다는 것, 단점은 가장 시끄럽고 이번
+CAMILLA: brucia la porta del Giardino per questa stagione e forse per sempre.
+> 시즌 정원의 문을 태우고 어쩌면 영영일 수도 있다는 거야.
+CAMILLA: E non abbiamo, adesso, nessun segno di pericolo fisico: abbiamo domande, non minacce.
+> 그리고 지금 신체적 위험의 징후는 없어. 우리에게 있는 건 질문이지 위협이 아니야.
+LUCA: Esatto, quindi il criterio è proporzione: a una domanda leggera si risponde con un'uscita leggera.
+> 맞아, 그러니 기준은 비례야. 가벼운 질문에는 가벼운 출구로 답해.
+LUCA: Scelgo la numero due, quella morbida, e ti dico anche quando la sceglierei dura:
+> 나는 둘, 부드러운 출구를 고르고 언제 단단한 출구를 고를지도 말해 줄게.
+LUCA: se qualcuno mi chiama con il nome vero, se mi blocca la strada, se mi chiede di consegnare il telefono,
+> 누가 내 진짜 이름으로 부를 때, 길을 막을 때, 전화기를 내놓으라고 할 때,
+LUCA: o se Pellegatta dice una frase che dimostra che sa chi sono.
+> 혹은 펠레가타가 내가 누군지 안다는 걸 보여 주는 문장을 말할 때.
+LUCA: Basta una di queste quattro condizioni, e passo alla tre.
+> 이 넷 중 하나만 있어도 나는 셋으로 넘어가.
+CAMILLA: Va bene, la scelta è tua e la condivido: io metto l'orologio sul polso, a vista.
+> 좋아, 선택은 네 것이고 나도 동의해. 나는 시계를 손목에 눈에 띄게 둘게.
+CAMILLA: Quando decidi, mi guardi, e io scrivo a Nando soltanto le quattro parole: «il tè è freddo».
+> 네가 결정하면 나를 보고, 나는 난도에게 네 단어만 보내. «il tè è freddo».
+CAMILLA: Non c'è nessun'altra frase, e non c'è nessun'altra scena.
+> 다른 문장도 없고 다른 장면도 없어.
+LUCA: Quattro parole: il, tè, è, freddo, sì, sono quattro.
+> 네 단어, il, tè, è, freddo,
+LUCA: Prima di rientrare, dimmi una cosa che ho visto troppo poco: hai notato la cameriera?
+> 맞아, 넷이야. 들어가기 전에 내가 충분히 못 본 걸 말해 줘.
+LUCA: Rosanna ha mescolato il tè con la mano sinistra, ma ha messo lo zucchero con la destra, e non l'ha fatto per sbaglio.
+> 시중드는 분을 봤어? 로산나는 왼손으로 차를 젓고 오른손으로 설탕을 넣었는데 실수가 아니었어.
+LUCA: Mi sembra la persona più tranquilla della casa e la più attenta.
+> 집에서 가장 차분하면서 가장 주의 깊은 사람 같아.
+CAMILLA: L'ho notato e non lo scrivo come indizio: lo scrivo come abitudine di una persona che sa servire.
+> 알아챘지만 단서로는 쓰지 않아. 시중을 잘 아는 사람의 습관으로 적을 거야.
+CAMILLA: Non facciamo il gioco di vedere una spia dietro a ogni cucchiaino.
+> 모든 찻숟가락 뒤에서 스파이를 보는 놀이는 하지 말자.
+CAMILLA: La regola di questa casa è l'ordine, non la minaccia.
+> 이 집의 규칙은 위협이 아니라 질서야.
+LUCA: Giusto, e un'ultima precisione sul lavoro di stamattina: se la Contessa tornasse alla Sicilia, non aggiungo un solo particolare.
+> 맞아, 오늘 아침 일에 대해 마지막 정확한 한마디. 백작부인이 시칠리아로 돌아가면 나는 세부를 하나도 더하지 않아.
+LUCA: Una persona che mente allarga il racconto; una persona che dice la verità lo lascia piccolo e lo ripete uguale.
+> 거짓말하는 사람은 이야기를 부풀리고 진실을 말하는 사람은 작게 두고 똑같이 반복해.
+LUCA: Io lo ripeto uguale, con le stesse parole, anche se mi sembrano poche.
+> 나는 같은 단어로 똑같이 반복할 거야, 적어 보여도.
+CAMILLA: E io, se mi chiede qualcosa, rispondo di cantiere e di calce, che è la parte più vera di me.
+> 나는 뭔가 물으면 공사장과 석회 이야기로 답할게, 내 가장 진짜인 부분이니까.
+CAMILLA: Ora andiamo: i tre minuti sono finiti, e uno scialle che non si trova in tre minuti diventa un sospetto.
+> 이제 가자, 삼 분이 끝났고 삼 분 안에 못 찾는 숄은 의심이 되거든.
+LUCA: Bene: ora, un respiro lungo, e rientro con la faccia di uno che ha appena trovato una bella modanatura.
+> 좋아, 이제 긴 숨 하나, 그리고 아름다운 몰딩을 막 발견한 사람의 얼굴로 들어갈게.
+LUCA: E tu, con lo scialle in mano: ricordati che sei qui per un fregio del Settecento, non per una storia di Sicilia.
+> 너는 숄을 들고, 우리는 시칠리아 이야기가 아니라 18세기 프리즈 때문에 여기 있는 거야.
 
 # SCENE 5 — IL TÈ È FREDDO
-CONTESSA: Eccoli di ritorno, i miei restauratori: Camilla, ha trovato lo scialle o ha trovato un'altra modanatura? Rosanna, il tè nuovo per tutti, perché quello di prima, ahimè, si è raffreddato.
-> 두 복원가가 돌아왔네요. 카밀라, 숄을 찾으셨어요, 아니면 또 다른 몰딩을 찾으셨어요? 로산나, 모두에게 새 차를 가져와요, 아까 것은 아쉽게도 식었으니까요.
-LUCA: Contessa, ho una piccola confessione: abbiamo trovato lo scialle e una colonnina con la scagliola sbrecciata, che ora non riesco più a non vedere. È un difetto nel mio mestiere: appena vedo una crepa, mi accendo.
-> 백작부인, 작은 고백이 있어요. 숄도 찾았고 스칼리올라가 이가 빠진 작은 기둥도 하나 찾았는데 이제 안 보려야 안 볼 수 없어요. 제 직업의 결점이에요, 금을 보면 바로 불이 붙어요.
-CAMILLA: E io ho un secondo dettaglio, e lo dico ad alta voce perché ormai è una confessione di coppia: il tè, quando arriva, lo voglio caldo, e se è freddo lo dico subito. Contessa, perdoni la franchezza, ma il mio mestiere mi ha insegnato che una cosa fredda non si scalda a parole.
-> 두 번째 디테일이 있는데 이제 한 쌍의 고백이니 큰 소리로 말할게요. 차는 올 때 뜨겁길 바라고 식었으면 바로 말해요. 백작부인, 솔직함을 용서하세요, 제 직업은 식은 것은 말로 데울 수 없다고 가르쳤어요.
-ROSANNA: Ecco il tè nuovo, signora Camilla, ben caldo: la tazza l'ho scaldata io sulla stufa. Se il tè è freddo, qui lo rimandiamo in cucina, e non lo discutiamo.
-> 새 차 여기 있어요, 카밀라 부인, 아주 뜨거워요. 잔은 제가 난로에 데웠어요. 차가 식었다면 이 집에서는 부엌으로 돌려보내고 따지지 않아요.
-LUCA: Camilla, ho una sensazione: guarda il polso, il sole sta salendo sul fregio, e la luce sulla scagliola mi dice che oggi le crepe parlano. Vorrei, con il permesso della Contessa, fare una telefonata brevissima al cantiere di Orvieto, perché la gelata di stanotte mi ha lasciato una cattiva sensazione.
-> 카밀라, 느낌이 있어. 손목을 봐, 해가 프리즈 위로 올라오고 있고 스칼리올라의 빛이 오늘은 금들이 말한다고 알려 줘. 백작부인의 허락을 받고 오르비에토 공사장에 아주 짧게 전화하고 싶어요, 간밤의 서리가 나쁜 느낌을 남겼거든요.
-CAMILLA: Tè freddo, allora: il tè è freddo, Luca. Chiedo il permesso di uscire un minuto, Contessa, per mandare un messaggio alla nostra squadra, così non li lasciamo senza notizie.
-> 차가 식었네, 그럼. il tè è freddo, 루카. 백작부인, 일 분만 나가서 우리 작업반에 메시지를 보내도 될까요, 소식 없이 두지 않으려고요.
-CONTESSA: Ma certo, mia cara, e non si scusi: il cantiere viene prima della colazione, e io ho passato la vita ad ammirare chi lo capisce. Però mi dica, Ferrante, le sue paure sono grandi o piccole? Perché, se sono piccole, il telefono può aspettare il dolce.
-> 물론이죠, 사랑스러운 이, 사과하지 마세요. 공사장이 아침보다 먼저예요, 저는 그걸 아는 사람들을 평생 존경해 왔어요. 그런데 페란테, 걱정이 큰가요 작은가요? 작다면 전화는 디저트를 기다릴 수 있죠.
-LUCA: Piccole nel dettaglio, grandi nella conseguenza, Contessa: un intonaco gelato, se non lo si copre in giornata, non si recupera, e un restauratore che lascia un intonaco gelato non è un restauratore. Mi vergogno di rovinare la colazione, ma preferisco vergognarmi adesso che a dicembre.
-> 세부는 작지만 결과는 큽니다, 백작부인. 언 회반죽은 그날 덮지 않으면 회복이 안 되고 언 회반죽을 방치하는 복원가는 복원가가 아니에요. 아침을 망쳐서 부끄럽지만 십이월보다 지금 부끄러운 편이 낫습니다.
-CONTESSA: La vergogna di un uomo che ha a cuore il lavoro è la sola che accetto in questa casa. Vada, e quando torna, il suo posto sarà ancora al suo posto: non è una frase di cortesia, è proprio quello che sento.
-> 일을 아끼는 사람의 부끄러움은 이 집에서 제가 받아들이는 유일한 것이에요. 가세요, 그리고 돌아오시면 당신 자리는 그 자리에 그대로 있을 거예요. 예의 문장이 아니라 제 진짜 마음이에요.
-NANDO: Pronto, capo, sono io, scusa il disturbo: ti chiamo dal cantiere di Orvieto, qui la squadra dice che l'intonaco della volta ha preso il gelo e che sta già staccandosi in due punti. Il capo cantiere vuole un tuo parere entro mezz'ora, altrimenti chiude il ponteggio e domani è un guaio.
-> 여보세요, 대장, 저예요, 방해해서 미안해요. 오르비에토 공사장에서 전화하는데 작업반 말로는 볼트 회반죽이 서리를 맞아서 벌써 두 군데가 떨어진대요. 현장 소장이 삼십 분 안에 대장 의견을 원하고, 안 그러면 비계를 닫아서 내일 큰일이래요.
-LUCA: Calma, calma, capisco: fate coprire subito con i teli e con i pannelli, e non toccate i punti staccati. Arrivo, sì: sono in colazione dalla Contessa Bardelli, ma faccio presto, e se ci vuole mi fermo dal capo cantiere io stesso.
-> 진정해, 진정해, 알겠어. 바로 천과 패널로 덮고 떨어진 곳은 건드리지 마. 갈게, 응, 바르델리 백작부인 댁에서 아침 먹는 중인데 서둘러 갈게, 필요하면 내가 직접 소장에게 들를게.
-NANDO: Va bene, aspetto in macchina davanti al cancello: sono già in strada, e se vuoi ti porto anche la signora, che ha detto di avere la valigetta. Quando vuoi, io sono a due minuti.
-> 알겠어요, 철문 앞 차에서 기다릴게요. 이미 길에 있고, 원하시면 부인도 모시고 갈게요, 작은 가방이 있다고 하셨거든요. 원하시면 저는 이 분 거리에 있어요.
-LUCA: Contessa, devo scappare, e mi scusi se Le rubo la colazione con una storia di intonaci: il cantiere di Orvieto non aspetta, e se oggi lo salvo, per stasera potrei tornare per la cena, o al più tardi per la prossima occasione, quando Lei vorrà. Mi permette di baciarle la mano?
-> 백작부인, 가야 합니다, 회반죽 이야기로 아침 식사를 빼앗아 죄송해요. 오르비에토 공사장은 기다리지 않고, 오늘 구하면 저녁 식사에 돌아올 수도 있고 늦어도 다음 기회에, 부인이 원하실 때요. 손에 입 맞춰도 될까요?
-CONTESSA: Con piacere, e nessun addio, caro: un restauratore che scappa per un intonaco è un uomo che mi piace più di prima. Camilla, vada con lui, e tornate presto: il Giardino, in autunno, non aspetta nessuno, ma ha sempre una sedia per chi ritorna.
-> 기꺼이요, 작별은 아니에요, 사랑스러운 분. 회반죽 때문에 달려가는 복원가는 전보다 더 마음에 들어요. 카밀라, 함께 가세요, 그리고 일찍 돌아오세요. 가을의 정원은 아무도 기다리지 않지만 돌아오는 사람에게는 늘 의자가 하나 있어요.
+CONTESSA: Eccoli di ritorno, i miei restauratori: Camilla, ha trovato lo scialle o ha trovato un'altra modanatura?
+> 두 복원가가 돌아왔네요. 카밀라, 숄을 찾으셨어요, 아니면 또 다른 몰딩을 찾으셨어요?
+CONTESSA: Rosanna, il tè nuovo per tutti, perché quello di prima, ahimè, si è raffreddato.
+> 로산나, 모두에게 새 차를 가져와요, 아까 것은 아쉽게도 식었으니까요.
+LUCA: Contessa, ho una piccola confessione: abbiamo trovato lo scialle e una colonnina con la scagliola sbrecciata, che ora non riesco più a non vedere.
+> 백작부인, 작은 고백이 있어요. 숄도 찾았고 스칼리올라가 이가 빠진 작은 기둥도 하나 찾았는데 이제 안 보려야 안 볼 수 없어요.
+LUCA: È un difetto nel mio mestiere: appena vedo una crepa, mi accendo.
+> 제 직업의 결점이에요, 금을 보면 바로 불이 붙어요.
+CAMILLA: E io ho un secondo dettaglio,
+> 두 번째 디테일이 있는데
+CAMILLA: e lo dico ad alta voce perché ormai è una confessione di coppia: il tè, quando arriva,
+> 이제 한 쌍의 고백이니 큰 소리로 말할게요.
+CAMILLA: lo voglio caldo, e se è freddo lo dico subito.
+> 차는 올 때 뜨겁길 바라고 식었으면 바로 말해요.
+CAMILLA: Contessa, perdoni la franchezza, ma il mio mestiere mi ha insegnato che una cosa fredda non si scalda a parole.
+> 백작부인, 솔직함을 용서하세요, 제 직업은 식은 것은 말로 데울 수 없다고 가르쳤어요.
+ROSANNA: Ecco il tè nuovo, signora Camilla, ben caldo: la tazza l'ho scaldata io sulla stufa.
+> 새 차 여기 있어요, 카밀라 부인, 아주 뜨거워요. 잔은 제가 난로에 데웠어요.
+ROSANNA: Se il tè è freddo, qui lo rimandiamo in cucina, e non lo discutiamo.
+> 차가 식었다면 이 집에서는 부엌으로 돌려보내고 따지지 않아요.
+LUCA: Camilla, ho una sensazione: guarda il polso, il sole sta salendo sul fregio,
+> 카밀라, 느낌이 있어. 손목을 봐, 해가 프리즈 위로 올라오고
+LUCA: e la luce sulla scagliola mi dice che oggi le crepe parlano.
+> 있고 스칼리올라의 빛이 오늘은 금들이 말한다고 알려 줘.
+LUCA: Vorrei, con il permesso della Contessa, fare una telefonata brevissima al cantiere di Orvieto,
+> 백작부인의 허락을 받고 오르비에토 공사장에 아주 짧게 전화하고 싶어요,
+LUCA: perché la gelata di stanotte mi ha lasciato una cattiva sensazione.
+> 간밤의 서리가 나쁜 느낌을 남겼거든요.
+CAMILLA: Tè freddo, allora: il tè è freddo, Luca.
+> 차가 식었네, 그럼. il tè è freddo, 루카.
+CAMILLA: Chiedo il permesso di uscire un minuto, Contessa, per mandare un messaggio alla nostra squadra, così non li lasciamo senza notizie.
+> 백작부인, 일 분만 나가서 우리 작업반에 메시지를 보내도 될까요, 소식 없이 두지 않으려고요.
+CONTESSA: Ma certo, mia cara, e non si scusi: il cantiere viene prima della colazione,
+> 물론이죠, 사랑스러운 이, 사과하지 마세요.
+CONTESSA: e io ho passato la vita ad ammirare chi lo capisce.
+> 공사장이 아침보다 먼저예요, 저는 그걸 아는 사람들을 평생 존경해 왔어요.
+CONTESSA: Però mi dica, Ferrante, le sue paure sono grandi o piccole?
+> 그런데 페란테, 걱정이 큰가요 작은가요?
+CONTESSA: Perché, se sono piccole, il telefono può aspettare il dolce.
+> 작다면 전화는 디저트를 기다릴 수 있죠.
+LUCA: Piccole nel dettaglio, grandi nella conseguenza, Contessa: un intonaco gelato, se non lo si copre in giornata,
+> 세부는 작지만 결과는 큽니다, 백작부인. 언 회반죽은 그날 덮지 않으면 회복이
+LUCA: non si recupera, e un restauratore che lascia un intonaco gelato non è un restauratore.
+> 안 되고 언 회반죽을 방치하는 복원가는 복원가가 아니에요.
+LUCA: Mi vergogno di rovinare la colazione, ma preferisco vergognarmi adesso che a dicembre.
+> 아침을 망쳐서 부끄럽지만 십이월보다 지금 부끄러운 편이 낫습니다.
+CONTESSA: La vergogna di un uomo che ha a cuore il lavoro è la sola che accetto in questa casa.
+> 일을 아끼는 사람의 부끄러움은 이 집에서 제가 받아들이는 유일한 것이에요.
+CONTESSA: Vada, e quando torna, il suo posto sarà ancora al suo posto: non è una frase di cortesia, è proprio quello che sento.
+> 가세요, 그리고 돌아오시면 당신 자리는 그 자리에 그대로 있을 거예요. 예의 문장이 아니라 제 진짜 마음이에요.
+NANDO: Pronto, capo, sono io, scusa il disturbo: ti chiamo dal cantiere di Orvieto,
+> 여보세요, 대장, 저예요, 방해해서 미안해요.
+NANDO: qui la squadra dice che l'intonaco della volta ha preso il gelo e che sta già staccandosi in due punti.
+> 오르비에토 공사장에서 전화하는데 작업반 말로는 볼트 회반죽이 서리를 맞아서 벌써 두 군데가 떨어진대요.
+NANDO: Il capo cantiere vuole un tuo parere entro mezz'ora, altrimenti chiude il ponteggio e domani è un guaio.
+> 현장 소장이 삼십 분 안에 대장 의견을 원하고, 안 그러면 비계를 닫아서 내일 큰일이래요.
+LUCA: Calma, calma, capisco: fate coprire subito con i teli e con i pannelli, e non toccate i punti staccati.
+> 진정해, 진정해, 알겠어. 바로 천과 패널로 덮고 떨어진 곳은 건드리지 마.
+LUCA: Arrivo, sì: sono in colazione dalla Contessa Bardelli, ma faccio presto, e se ci vuole mi fermo dal capo cantiere io stesso.
+> 갈게, 응, 바르델리 백작부인 댁에서 아침 먹는 중인데 서둘러 갈게, 필요하면 내가 직접 소장에게 들를게.
+NANDO: Va bene, aspetto in macchina davanti al cancello: sono già in strada,
+> 알겠어요, 철문 앞 차에서 기다릴게요. 이미 길에 있고,
+NANDO: e se vuoi ti porto anche la signora, che ha detto di avere la valigetta.
+> 원하시면 부인도 모시고 갈게요, 작은 가방이 있다고 하셨거든요.
+NANDO: Quando vuoi, io sono a due minuti.
+> 원하시면 저는 이 분 거리에 있어요.
+LUCA: Contessa, devo scappare, e mi scusi se Le rubo la colazione con una storia di intonaci:
+> 백작부인, 가야 합니다, 회반죽 이야기로 아침 식사를 빼앗아 죄송해요.
+LUCA: il cantiere di Orvieto non aspetta, e se oggi lo salvo, per stasera potrei tornare per la cena,
+> 오르비에토 공사장은 기다리지 않고, 오늘 구하면 저녁 식사에 돌아올 수도
+LUCA: o al più tardi per la prossima occasione, quando Lei vorrà. Mi permette di baciarle la mano?
+> 있고 늦어도 다음 기회에, 부인이 원하실 때요. 손에 입 맞춰도 될까요?
+CONTESSA: Con piacere, e nessun addio, caro: un restauratore che scappa per un intonaco è un uomo che mi piace più di prima.
+> 기꺼이요, 작별은 아니에요, 사랑스러운 분. 회반죽 때문에 달려가는 복원가는 전보다 더 마음에 들어요.
+CONTESSA: Camilla, vada con lui, e tornate presto: il Giardino, in autunno, non aspetta nessuno, ma ha sempre una sedia per chi ritorna.
+> 카밀라, 함께 가세요, 그리고 일찍 돌아오세요. 가을의 정원은 아무도 기다리지 않지만 돌아오는 사람에게는 늘 의자가 하나 있어요.
 
 # SCENE 6 — IL CANCELLO
-PELLEGATTA: Ferrante, mi dispiace per la fretta: l'accompagno al cancello, perché la ghiaia, con la brina, è traditrice. Posso dire una cosa, a titolo personale? Se mi è sfuggita una frase sulla Sicilia che l'ha messa in disagio, mi dispiace, e non voglio che resti una nuvola.
-> 페란테 씨, 서두르시게 해서 죄송해요. 서리에 자갈이 미끄러우니 철문까지 모실게요. 개인적으로 한 말씀 드려도 될까요? 시칠리아에 관해 새어 나간 말이 불편하게 했다면 죄송하고 구름으로 남지 않았으면 해요.
-LUCA: Nessuna nuvola, dottore, e anzi la ringrazio per averlo detto subito: tra galantuomini è meglio una frase sul viale che un silenzio a pranzo. Chi è questa persona, se posso chiedere? Sa se vuole essere presentata?
-> 구름은 없어요, 박사님, 바로 말씀해 주셔서 오히려 감사합니다. 신사들 사이에서는 점심 때의 침묵보다 길 위의 한마디가 낫죠. 이 사람은 누구인가요, 여쭤봐도 된다면요? 소개받고 싶어 하는지 아시나요?
-PELLEGATTA: Mi risulta soltanto che sia un conoscente di un conoscente, e che la domanda fosse molto cortese. Non so il nome, giuro, e lo dico per una ragione semplice: è meglio non sapere certi nomi, nelle nostre abitudini. Ci sono cose che un segretario riceve e deve tenere in un cassetto.
-> 제가 아는 건 지인의 지인이라는 것과 질문이 아주 공손했다는 것뿐이에요. 이름은 맹세코 몰라요, 이유는 단순해요, 우리 관행에서는 어떤 이름들은 모르는 편이 낫거든요. 비서가 받아서 서랍에 넣어 둬야 하는 것들이 있어요.
-CESARE: O Ferrante! Dove tu vai, ch'e' ti vedo con la fretta? Un si scappa da una colazione di Contessa, un c'è mai stato nessuno che l'ha fatto, e i' vecchio ne ha viste di colazioni!
-> 오 페란테! 어디 가시오, 서두르는 모양이 보이는데? 백작부인 아침 식사에서 도망치는 사람은 없었소, 아무도 그런 적 없고, 늙은 내가 아침 식사를 얼마나 봤는데! (표준어: Dove va, che La vedo con la fretta? Non si scappa da una colazione della Contessa, nessuno l'ha mai fatto.)
-LUCA: Cesare, buongiorno: la gelata di stanotte ha preso un cantiere a Orvieto, e devo correre a salvare una volta d'intonaco. Torno, prometto: la sua pianta di rosmarino la voglio vedere fiorire a marzo.
-> 체사레, 안녕하세요. 간밤의 서리가 오르비에토 공사장을 덮쳐서 회반죽 볼트를 구하러 달려가야 해요. 돌아올게요, 약속해요. 선생님의 로즈마리가 삼월에 피는 걸 보고 싶으니까요.
-CESARE: Icché tu dici, i' rosmarino e' fiorisce quando gli garba. Ma senti a me, un ti spaventare per le chiacchiere: le domande le fanno prima di piantare, e dopo le piante le chiamano per nome. Vai, vai, che il gelo un aspetta.
-> 무슨 소리요, 로즈마리는 마음 내킬 때 피오. 하지만 내 말 들으시오, 수다에 놀라지 마시오. 심기 전에는 묻고, 심고 나면 이름으로 부르는 법이오. 가시오, 가시오, 서리는 기다려 주지 않으니. (표준어: Che cosa dici? Il rosmarino fiorisce quando vuole. Non spaventarti per le chiacchiere: le domande le fanno prima di piantare, e dopo le piante le chiamano per nome.)
-LUCA: Grazie, Cesare, il suo consiglio vale più di tre manuali di botanica. E grazie a Lei, dottor Pellegatta: mi saluti Matteo, e dica alla Contessa che oggi, mentre corro, penserò alla crostata.
-> 고마워요, 체사레, 선생님의 충고는 식물학 교본 세 권보다 값져요. 그리고 박사님도 고맙습니다. 마테오에게 안부 전해 주시고, 백작부인께 달리는 동안 타르트를 생각할 거라고 말씀해 주세요.
-MATTEO: Ferrante, un attimo: Le volevo solo dire che mi dispiace per la gelata, e che alla potatura la aspettiamo, se torna in tempo. Una cosa però: io non c'entro con la voce sulla Sicilia, e lo dico adesso, davanti al dottore, perché non voglio che qualcuno pensi male.
-> 페란테 씨, 잠깐만요. 서리 때문에 유감이고 시간 안에 오시면 가지치기에서 기다리겠다고 말하고 싶었어요. 그리고 한 가지, 저는 시칠리아에 관한 소문과 상관없어요. 지금 박사님 앞에서 말하는 건 누구도 나쁘게 생각하지 않게 하려는 거예요.
-LUCA: Non ho pensato niente, Matteo, e una voce che si smentisce da sola è una voce già sospetta: ma la ringrazio per la franchezza. Buona potatura, e lasci qualche rosa anche a me, che mi ricordo dove sono i guanti.
-> 아무 생각 안 했어요, 마테오, 스스로 부인하는 소문은 이미 수상한 소문이지만 솔직함은 고맙습니다. 가지치기 잘하시고, 제 몫으로 장미도 몇 송이 남겨 두세요, 장갑이 어디 있는지는 기억하니까요.
+PELLEGATTA: Ferrante, mi dispiace per la fretta: l'accompagno al cancello, perché la ghiaia, con la brina, è traditrice.
+> 페란테 씨, 서두르시게 해서 죄송해요. 서리에 자갈이 미끄러우니 철문까지 모실게요.
+PELLEGATTA: Posso dire una cosa, a titolo personale?
+> 개인적으로 한 말씀 드려도 될까요?
+PELLEGATTA: Se mi è sfuggita una frase sulla Sicilia che l'ha messa in disagio, mi dispiace, e non voglio che resti una nuvola.
+> 시칠리아에 관해 새어 나간 말이 불편하게 했다면 죄송하고 구름으로 남지 않았으면 해요.
+LUCA: Nessuna nuvola, dottore, e anzi la ringrazio per averlo detto subito: tra galantuomini è meglio una frase sul viale che un silenzio a pranzo.
+> 구름은 없어요, 박사님, 바로 말씀해 주셔서 오히려 감사합니다. 신사들 사이에서는 점심 때의 침묵보다 길 위의 한마디가 낫죠.
+LUCA: Chi è questa persona, se posso chiedere? Sa se vuole essere presentata?
+> 이 사람은 누구인가요, 여쭤봐도 된다면요? 소개받고 싶어 하는지 아시나요?
+PELLEGATTA: Mi risulta soltanto che sia un conoscente di un conoscente, e che la domanda fosse molto cortese.
+> 제가 아는 건 지인의 지인이라는 것과 질문이 아주 공손했다는 것뿐이에요.
+PELLEGATTA: Non so il nome, giuro, e lo dico per una ragione semplice: è meglio non sapere certi nomi, nelle nostre abitudini.
+> 이름은 맹세코 몰라요, 이유는 단순해요, 우리 관행에서는 어떤 이름들은 모르는 편이 낫거든요.
+PELLEGATTA: Ci sono cose che un segretario riceve e deve tenere in un cassetto.
+> 비서가 받아서 서랍에 넣어 둬야 하는 것들이 있어요.
+CESARE: O Ferrante! Dove tu vai, ch'e' ti vedo con la fretta?
+> 오 페란테! 어디 가시오, 서두르는 모양이 보이는데? 백작부인 아침 식사에서 도망치는 사람은 없었소, 아무도 그런 적 없고,
+CESARE: Un si scappa da una colazione di Contessa, un c'è mai stato nessuno che l'ha fatto, e i' vecchio ne ha viste di colazioni!
+> 늙은 내가 아침 식사를 얼마나 봤는데! (표준어: Dove va, che La vedo con la fretta? Non si scappa da una colazione della Contessa, nessuno l'ha mai fatto.)
+LUCA: Cesare, buongiorno: la gelata di stanotte ha preso un cantiere a Orvieto, e devo correre a salvare una volta d'intonaco.
+> 체사레, 안녕하세요. 간밤의 서리가 오르비에토 공사장을 덮쳐서 회반죽 볼트를 구하러 달려가야 해요.
+LUCA: Torno, prometto: la sua pianta di rosmarino la voglio vedere fiorire a marzo.
+> 돌아올게요, 약속해요. 선생님의 로즈마리가 삼월에 피는 걸 보고 싶으니까요.
+CESARE: Icché tu dici, i' rosmarino e' fiorisce quando gli garba.
+> 무슨 소리요, 로즈마리는 마음 내킬 때 피오. 하지만 내 말 들으시오, 수다에 놀라지 마시오. 심기 전에는 묻고,
+CESARE: Ma senti a me, un ti spaventare per le chiacchiere: le domande le fanno prima di piantare,
+> 심고 나면 이름으로 부르는 법이오. 가시오, 가시오, 서리는 기다려 주지 않으니. (표준어: Che cosa dici? Il rosmarino fiorisce quando vuole. Non spaventarti
+CESARE: e dopo le piante le chiamano per nome. Vai, vai, che il gelo un aspetta.
+> per le chiacchiere: le domande le fanno prima di piantare, e dopo le piante le chiamano per nome.)
+LUCA: Grazie, Cesare, il suo consiglio vale più di tre manuali di botanica.
+> 고마워요, 체사레, 선생님의 충고는 식물학 교본 세 권보다 값져요.
+LUCA: E grazie a Lei, dottor Pellegatta: mi saluti Matteo, e dica alla Contessa che oggi, mentre corro, penserò alla crostata.
+> 그리고 박사님도 고맙습니다. 마테오에게 안부 전해 주시고, 백작부인께 달리는 동안 타르트를 생각할 거라고 말씀해 주세요.
+MATTEO: Ferrante, un attimo: Le volevo solo dire che mi dispiace per la gelata, e che alla potatura la aspettiamo, se torna in tempo.
+> 페란테 씨, 잠깐만요. 서리 때문에 유감이고 시간 안에 오시면 가지치기에서 기다리겠다고 말하고 싶었어요.
+MATTEO: Una cosa però: io non c'entro con la voce sulla Sicilia, e lo dico adesso, davanti al dottore,
+> 그리고 한 가지, 저는 시칠리아에 관한 소문과 상관없어요. 지금 박사님 앞에서 말하는 건 누구도
+MATTEO: perché non voglio che qualcuno pensi male.
+> 나쁘게 생각하지 않게 하려는 거예요.
+LUCA: Non ho pensato niente, Matteo, e una voce che si smentisce da sola è una voce già sospetta: ma la ringrazio per la franchezza.
+> 아무 생각 안 했어요, 마테오, 스스로 부인하는 소문은 이미 수상한 소문이지만 솔직함은 고맙습니다. 가지치기 잘하시고,
+LUCA: Buona potatura, e lasci qualche rosa anche a me, che mi ricordo dove sono i guanti.
+> 제 몫으로 장미도 몇 송이 남겨 두세요, 장갑이 어디 있는지는 기억하니까요.
 
 # SCENE 7 — LA STRADA
-NANDO: Salite, salite, e senza correre: ho il motore acceso, la sciarpa sul sedile dietro e la radio a basso volume, che a un'uscita senza rumore ci vuole un po' di musica per non far sentire il cuore. Camilla, la cintura. Luca, tu davanti: guarda la strada e non guardare indietro, che il tè freddo è ormai una cosa passata.
-> 타요, 타요, 뛰지 말고요. 시동 걸려 있고 뒷좌석에 목도리가 있고 라디오는 낮게 틀었어요, 소리 없는 퇴장에는 심장 소리가 안 들리게 음악이 조금 필요하니까요. 카밀라, 안전벨트. 루카는 앞자리에 앉아서 길만 보고 뒤는 보지 마요, 식은 차는 이제 지나간 일이니까요.
-LUCA: Bravo, Nando: parti piano, tre chilometri alla velocità del limite, e alla prima curva sotto il castagno ci fermiamo. Non voglio che nessuno ci veda fuggire, ma non voglio nemmeno che nessuno ci veda indugiare davanti a un cancello.
-> 잘했어, 난도. 천천히 출발해서 삼 킬로미터는 제한 속도로 가고 밤나무 아래 첫 커브에서 서자. 우리가 도망치는 모습을 아무도 보지 않길 바라지만 철문 앞에서 머뭇거리는 모습도 보이고 싶지 않아.
-CAMILLA: Fermi sotto il castagno: scrivo, scrivo subito, e mi dai tu le parole: «alle otto e trentotto, sul viale, Pellegatta: “una persona che conosciamo ha chiesto di Lei in Sicilia”; ripreso alle otto e cinquantasei dalla Contessa, che ha chiesto “per quale ente”; non ha chiesto il nome, non ha parlato di Roma».
-> 밤나무 아래에서 섰어, 바로 적을게. 말은 네가 불러 줘. «여덟 시 삼십팔 분, 길에서, 펠레가타: “우리가 아는 어떤 분이 시칠리아에서 당신에 대해 물었다”. 여덟 시 오십육 분에 백작부인이 다시 “어느 기관인가”라고 물음. 이름은 묻지 않았고 로마 이야기는 하지 않음.»
-LUCA: Aggiungo: alle nove e quattro, Rosanna, tè caldo; alle nove e dodici, la frase della Contessa: «da ciascuna finestra si vede qualcosa di diverso»; alle nove e cinquanta, Cesare: «le domande le fanno prima di piantare». Scrivi «parole di Cesare, in dialetto, con la traduzione», e tra parentesi «non ho interpretato». Metti le virgolette dove ci sono, e togli gli aggettivi.
-> 덧붙여. 아홉 시 사 분 로산나, 뜨거운 차. 아홉 시 십이 분 백작부인의 문장 «창마다 다른 것이 보인다». 아홉 시 오십 분 체사레 «심기 전에 묻는다». «체사레의 말, 방언, 번역 병기»라고 쓰고 괄호에 «해석하지 않음»이라고 적어. 인용부호가 있는 곳에 넣고 형용사는 빼.
-NANDO: Posso parlare? A me la Contessa ha sempre fatto l'effetto di una zia che vuole bene a tutti e sa tutto di tutti, e oggi, nella teiera, c'era un'altra cosa: una domanda gentile. Una domanda gentile, capo, è la peggiore, perché non puoi dire di no.
-> 말해도 돼요? 저한테 백작부인은 늘 모두를 사랑하고 모두에 대해 다 아는 이모 같았는데, 오늘은 찻주전자 안에 다른 게 있었어요. 다정한 질문이요. 다정한 질문은 대장, 최악이에요, 싫다고 말할 수가 없으니까요.
-LUCA: Hai ragione, e lo segno come impressione, non come fatto: «la domanda era gentile, la forma era protettiva». Nando, una regola per te e per me: non facciamo gli eroi. Non torno indietro per vedere chi ha chiesto di me, non chiamo il Palazzo dal telefono di Ferrante, e non facciamo il giro intorno alla villa per «un'ultima occhiata».
-> 맞아, 그리고 사실이 아니라 인상으로 적어 둘게. «질문은 다정했고 형식은 보호적이었다». 난도, 너와 나를 위한 규칙, 영웅 노릇 하지 않는다. 누가 내 얘기를 물었는지 보러 돌아가지 않고, 페란테의 전화기로 팔라초에 전화하지 않고, «마지막으로 한 번 더 보려고» 별장을 한 바퀴 돌지도 않아.
-CAMILLA: Anche il telefono: dal telefono di Ferrante nessuna parola sulla vera storia. Uso il mio, quello di Camilla, per il messaggio con il codice «P», e poi lo spengo. E io lo dico alla fine del messaggio con la frase di sempre: «tutto in ordine, nessuno ferito, rientro previsto».
-> 전화기도 마찬가지야. 페란테 전화기로는 진짜 이야기를 한마디도 하지 않아. 코드 «P» 메시지는 내 카밀라 전화기로 보내고 그다음 꺼. 마지막에는 늘 하는 문장으로 쓸게. «모두 이상 없음, 다친 사람 없음, 귀환 예정.»
-NANDO: Scrivi che sono bravo a guidare, che almeno per il verbale rimane una cosa vera. Scrivi anche che ho guidato a trentacinque chilometri l'ora per tre curve, e che mi ha preso una paura divina per un tordo.
-> 제가 운전을 잘한다고도 써 주세요, 조서에 적어도 진짜인 게 하나는 남게요. 커브 세 개를 시속 삼십오 킬로미터로 몰았고 개똥지빠귀 한 마리 때문에 엄청 놀랐다고도요.
-LUCA: Te lo scrivo, capo autista. Ora riparti per la locanda: due chilometri, una piazzola in mezzo, e un caffè lungo per tutti, che oggi il tè non è più una bevanda attendibile.
-> 적어 줄게, 운전 대장. 이제 여관으로 출발하자. 이 킬로미터, 중간에 정차 구역 하나, 모두에게 긴 커피 한 잔. 오늘은 차가 믿을 수 있는 음료가 아니니까.
-CAMILLA: Una cosa ancora, prima di ripartire, e la dico per la verità: avevo paura. Non quando Pellegatta ha detto «Sicilia», ma quando la Contessa ha detto «il suo posto sarà ancora al suo posto». Perché non è una minaccia: è una promessa, e le promesse, in questa casa, si pagano.
-> 출발 전에 한 가지 더, 진실을 위해 말할게. 무서웠어. 펠레가타가 «시칠리아»라고 말했을 때가 아니라 백작부인이 «당신 자리는 그 자리에 그대로 있을 것이다»라고 말했을 때. 위협이 아니라 약속이고 이 집에서 약속은 대가를 치르니까.
-LUCA: Lo scrivo anch'io: l'ultima frase della Contessa l'ho sentita nello stesso modo, ed è la ragione per cui ho scelto l'uscita morbida e non quella dura. Una porta chiusa con rumore avrebbe confermato che avevano ragione a chiedere. Una porta chiusa con un sorriso dice soltanto: «Un cantiere, un gelo, e a presto».
-> 나도 써 둘게. 백작부인의 마지막 문장을 나도 같은 식으로 들었고, 그래서 단단한 출구가 아니라 부드러운 출구를 골랐어. 소리 내며 닫은 문은 그들이 물을 이유가 있었다는 걸 확인해 주었을 거야. 미소로 닫은 문은 이렇게만 말해. «공사장, 서리, 그럼 곧 봬요.»
+NANDO: Salite, salite, e senza correre: ho il motore acceso, la sciarpa sul sedile dietro e la radio a basso volume,
+> 타요, 타요, 뛰지 말고요. 시동 걸려 있고 뒷좌석에 목도리가 있고 라디오는 낮게 틀었어요,
+NANDO: che a un'uscita senza rumore ci vuole un po' di musica per non far sentire il cuore. Camilla, la cintura.
+> 소리 없는 퇴장에는 심장 소리가 안 들리게 음악이 조금 필요하니까요. 카밀라, 안전벨트.
+NANDO: Luca, tu davanti: guarda la strada e non guardare indietro, che il tè freddo è ormai una cosa passata.
+> 루카는 앞자리에 앉아서 길만 보고 뒤는 보지 마요, 식은 차는 이제 지나간 일이니까요.
+LUCA: Bravo, Nando: parti piano, tre chilometri alla velocità del limite, e alla prima curva sotto il castagno ci fermiamo.
+> 잘했어, 난도. 천천히 출발해서 삼 킬로미터는 제한 속도로 가고 밤나무 아래 첫 커브에서 서자.
+LUCA: Non voglio che nessuno ci veda fuggire, ma non voglio nemmeno che nessuno ci veda indugiare davanti a un cancello.
+> 우리가 도망치는 모습을 아무도 보지 않길 바라지만 철문 앞에서 머뭇거리는 모습도 보이고 싶지 않아.
+CAMILLA: Fermi sotto il castagno: scrivo, scrivo subito, e mi dai tu le parole: «alle otto e trentotto,
+> 밤나무 아래에서 섰어, 바로 적을게. 말은 네가 불러 줘. «여덟 시 삼십팔 분, 길에서,
+CAMILLA: sul viale, Pellegatta: “una persona che conosciamo ha chiesto di Lei in Sicilia”;
+> 펠레가타: “우리가 아는 어떤 분이 시칠리아에서 당신에 대해
+CAMILLA: ripreso alle otto e cinquantasei dalla Contessa, che ha chiesto “per quale ente”; non ha chiesto il nome,
+> 물었다”. 여덟 시 오십육 분에 백작부인이 다시 “어느 기관인가”라고 물음. 이름은 묻지 않았고
+CAMILLA: non ha parlato di Roma».
+> 로마 이야기는 하지 않음.»
+LUCA: Aggiungo: alle nove e quattro, Rosanna, tè caldo; alle nove e dodici, la frase della Contessa:
+> 덧붙여. 아홉 시 사 분 로산나, 뜨거운 차. 아홉 시 십이 분 백작부인의
+LUCA: «da ciascuna finestra si vede qualcosa di diverso»; alle nove e cinquanta, Cesare: «le domande le fanno prima di piantare».
+> 문장 «창마다 다른 것이 보인다». 아홉 시 오십 분 체사레 «심기 전에 묻는다».
+LUCA: Scrivi «parole di Cesare, in dialetto, con la traduzione», e tra parentesi «non ho interpretato».
+> «체사레의 말, 방언, 번역 병기»라고 쓰고 괄호에 «해석하지 않음»이라고 적어.
+LUCA: Metti le virgolette dove ci sono, e togli gli aggettivi.
+> 인용부호가 있는 곳에 넣고 형용사는 빼.
+NANDO: Posso parlare? A me la Contessa ha sempre fatto l'effetto di una zia che vuole bene a tutti e sa tutto di tutti,
+> 말해도 돼요? 저한테 백작부인은 늘 모두를 사랑하고 모두에 대해 다 아는 이모 같았는데, 오늘은 찻주전자
+NANDO: e oggi, nella teiera, c'era un'altra cosa: una domanda gentile.
+> 안에 다른 게 있었어요. 다정한 질문이요.
+NANDO: Una domanda gentile, capo, è la peggiore, perché non puoi dire di no.
+> 다정한 질문은 대장, 최악이에요, 싫다고 말할 수가 없으니까요.
+LUCA: Hai ragione, e lo segno come impressione, non come fatto: «la domanda era gentile, la forma era protettiva».
+> 맞아, 그리고 사실이 아니라 인상으로 적어 둘게. «질문은 다정했고 형식은 보호적이었다».
+LUCA: Nando, una regola per te e per me: non facciamo gli eroi.
+> 난도, 너와 나를 위한 규칙, 영웅 노릇 하지 않는다.
+LUCA: Non torno indietro per vedere chi ha chiesto di me, non chiamo il Palazzo dal telefono di Ferrante,
+> 누가 내 얘기를 물었는지 보러 돌아가지 않고, 페란테의 전화기로 팔라초에 전화하지 않고,
+LUCA: e non facciamo il giro intorno alla villa per «un'ultima occhiata».
+> «마지막으로 한 번 더 보려고» 별장을 한 바퀴 돌지도 않아.
+CAMILLA: Anche il telefono: dal telefono di Ferrante nessuna parola sulla vera storia.
+> 전화기도 마찬가지야. 페란테 전화기로는 진짜 이야기를 한마디도 하지 않아.
+CAMILLA: Uso il mio, quello di Camilla, per il messaggio con il codice «P», e poi lo spengo.
+> 코드 «P» 메시지는 내 카밀라 전화기로 보내고 그다음 꺼.
+CAMILLA: E io lo dico alla fine del messaggio con la frase di sempre: «tutto in ordine, nessuno ferito, rientro previsto».
+> 마지막에는 늘 하는 문장으로 쓸게. «모두 이상 없음, 다친 사람 없음, 귀환 예정.»
+NANDO: Scrivi che sono bravo a guidare, che almeno per il verbale rimane una cosa vera.
+> 제가 운전을 잘한다고도 써 주세요, 조서에 적어도 진짜인 게 하나는 남게요.
+NANDO: Scrivi anche che ho guidato a trentacinque chilometri l'ora per tre curve, e che mi ha preso una paura divina per un tordo.
+> 커브 세 개를 시속 삼십오 킬로미터로 몰았고 개똥지빠귀 한 마리 때문에 엄청 놀랐다고도요.
+LUCA: Te lo scrivo, capo autista.
+> 적어 줄게, 운전 대장.
+LUCA: Ora riparti per la locanda: due chilometri, una piazzola in mezzo, e un caffè lungo per tutti,
+> 이제 여관으로 출발하자. 이 킬로미터, 중간에 정차 구역 하나, 모두에게 긴 커피 한 잔.
+LUCA: che oggi il tè non è più una bevanda attendibile.
+> 오늘은 차가 믿을 수 있는 음료가 아니니까.
+CAMILLA: Una cosa ancora, prima di ripartire, e la dico per la verità: avevo paura.
+> 출발 전에 한 가지 더, 진실을 위해 말할게. 무서웠어.
+CAMILLA: Non quando Pellegatta ha detto «Sicilia», ma quando la Contessa ha detto «il suo posto sarà ancora al suo posto».
+> 펠레가타가 «시칠리아»라고 말했을 때가 아니라 백작부인이 «당신 자리는 그 자리에 그대로 있을 것이다»라고 말했을 때.
+CAMILLA: Perché non è una minaccia: è una promessa, e le promesse, in questa casa, si pagano.
+> 위협이 아니라 약속이고 이 집에서 약속은 대가를 치르니까.
+LUCA: Lo scrivo anch'io: l'ultima frase della Contessa l'ho sentita nello stesso modo,
+> 나도 써 둘게. 백작부인의 마지막 문장을 나도 같은 식으로 들었고,
+LUCA: ed è la ragione per cui ho scelto l'uscita morbida e non quella dura.
+> 그래서 단단한 출구가 아니라 부드러운 출구를 골랐어.
+LUCA: Una porta chiusa con rumore avrebbe confermato che avevano ragione a chiedere.
+> 소리 내며 닫은 문은 그들이 물을 이유가 있었다는 걸 확인해 주었을 거야.
+LUCA: Una porta chiusa con un sorriso dice soltanto: «Un cantiere, un gelo, e a presto».
+> 미소로 닫은 문은 이렇게만 말해. «공사장, 서리, 그럼 곧 봬요.»
 
 # SCENE 8 — LA VALIGIA [일상]
-DINA: Già di ritorno, signori? Pensavo di vedervi alle otto di sera con le facce piene del pranzo della Contessa, e invece vi vedo alle undici con la faccia di chi ha dimenticato il gas acceso. Un caffè lungo per tutti, e un po' di pane e prosciutto, che a stomaco vuoto non si fa nessuna valigia.
-> 벌써 돌아오셨어요, 여러분? 저녁 여덟 시에 백작부인 점심에 가득 찬 얼굴로 오실 줄 알았는데 열한 시에 가스를 안 끈 사람의 얼굴로 오셨네요. 모두에게 긴 커피 한 잔, 그리고 빵과 햄을 드릴게요, 빈속에 짐을 싸는 법은 없으니까요.
-LUCA: Grazie, signora Dina: un cantiere a Orvieto, una gelata e una telefonata alle nove. La vita del restauratore è fatta di quattro cose: calce, pazienza, caffè e telefonate sbagliate. Dobbiamo lasciare le camere entro l'una, e la stanza di Camilla anche prima.
-> 고마워요, 디나 사장님, 오르비에토 공사장, 서리, 아홉 시의 전화예요. 복원가의 삶은 네 가지로 이루어져요. 석회, 인내, 커피, 그리고 잘못 걸려 온 전화. 방은 한 시까지 비워야 하고 카밀라 방은 더 일찍이에요.
-CAMILLA: Io ho cinque minuti per la mia valigia, e un metodo: tutto quello che è mio, in questa busta; tutto quello che è nostro, nell'altra. Luca, il taccuino con le note del mattino non va nella valigia: va nella tasca interna della giacca, chiuso e firmato con ora e data.
-> 내 짐은 오 분이면 되고 방법이 있어. 내 것은 이 봉투에, 우리 것은 저 봉투에. 루카, 아침 메모 수첩은 가방이 아니라 재킷 안주머니에 넣어, 닫고 시각과 날짜를 적어 서명하고.
-LUCA: Fatto: la data, l'ora, e le mie iniziali sul bordo del taccuino. Il testimone sei tu, e firmi sotto. Nulla di cancellato, nulla di aggiunto: se una frase è venuta male, la lascio male, con una crocetta a margine.
-> 했어, 날짜와 시각, 수첩 가장자리에 내 머리글자. 증인은 너, 아래에 서명해. 지운 것도 덧붙인 것도 없어. 문장이 어색하게 나왔으면 어색한 채로 두고 여백에 작은 십자 표시를 하는 거야.
-CAMILLA: Firmato: «Camilla De Angelis, testimone, ore undici e venti». E aggiungo il mio taccuino con la sezione «fregio e scagliola»: se qualcuno chiedesse perché una restauratrice ha scritto quindici righe sul fregio, ho la risposta.
-> 서명했어. «카밀라 데 안젤리스, 증인, 열한 시 이십 분». 그리고 «프리즈와 스칼리올라» 항목이 있는 내 수첩도 넣어. 누군가 왜 복원가가 프리즈에 대해 열다섯 줄을 썼느냐고 물으면 대답이 있으니까.
-NANDO: Io, nel frattempo, porto fuori le due valigie e il sacchetto dei panini, e con la scusa del cappuccino controllo l'auto: gomme, specchietti, targa. Non perché creda a qualcosa, ma perché un autista che non guarda sotto la macchina dopo una mattina così è un autista che racconta storie.
-> 그동안 저는 가방 둘과 샌드위치 봉지를 밖에 내놓고 카푸치노를 핑계로 차를 점검할게요. 바퀴, 사이드미러, 번호판. 뭔가를 믿어서가 아니라 이런 아침 뒤에 차 밑을 안 보는 운전사는 이야기를 지어내는 운전사니까요.
-LUCA: Va bene, ma niente di esagerato: guardi, e se vedi qualcosa di strano, non lo tocchi, lo fotografi e me lo mostri. Il resto lo lasciamo ai professionisti. E Dina, per il conto: la camera la saldo fino a domani, in modo che nessuno pensi a una fuga.
-> 좋아, 하지만 과하지 않게, 보고 이상한 게 있으면 만지지 말고 찍어서 나에게 보여 줘. 나머지는 전문가들에게 맡기자. 그리고 디나 사장님, 계산은 방을 내일까지 치를게요, 도망쳤다고 생각하는 사람이 없도록요.
-DINA: Che gentilezza, signor Ferrante, ma una camera pagata e vuota è una camera che mi rovina il sonno: se non torna stasera, la tengo senza la tariffa dell'ultima notte, e la prossima volta mi porta un pezzetto di quella calce di cui parla, che mia suocera ha una crepa nel forno da vent'anni.
-> 친절하시네요, 페란테 씨, 하지만 요금을 낸 빈 방은 제 잠을 망쳐요. 오늘 저녁 안 돌아오시면 마지막 밤 요금은 받지 않고 둘게요. 다음에는 말씀하신 석회를 조금 가져다주세요, 시어머니 화덕에 이십 년째 금이 있거든요.
-LUCA: Le porto la calce più buona che ho, e con la ricetta: due parti di sabbia, una di calce grassa e tanta pazienza. Se la crepa è un po' profonda, dopo la riparazione aspettiamo una settimana prima di accendere il forno.
-> 제가 가진 가장 좋은 석회를 레시피와 함께 가져다드릴게요. 모래 두 몫, 기름진 석회 한 몫, 그리고 많은 인내예요. 금이 좀 깊다면 보수 후에 화덕을 지피기 전에 일주일을 기다리세요.
+DINA: Già di ritorno, signori? Pensavo di vedervi alle otto di sera con le facce piene del pranzo della Contessa,
+> 벌써 돌아오셨어요, 여러분? 저녁 여덟 시에 백작부인 점심에 가득 찬 얼굴로
+DINA: e invece vi vedo alle undici con la faccia di chi ha dimenticato il gas acceso.
+> 오실 줄 알았는데 열한 시에 가스를 안 끈 사람의 얼굴로 오셨네요.
+DINA: Un caffè lungo per tutti, e un po' di pane e prosciutto, che a stomaco vuoto non si fa nessuna valigia.
+> 모두에게 긴 커피 한 잔, 그리고 빵과 햄을 드릴게요, 빈속에 짐을 싸는 법은 없으니까요.
+LUCA: Grazie, signora Dina: un cantiere a Orvieto, una gelata e una telefonata alle nove.
+> 고마워요, 디나 사장님, 오르비에토 공사장, 서리, 아홉 시의 전화예요.
+LUCA: La vita del restauratore è fatta di quattro cose: calce, pazienza, caffè e telefonate sbagliate.
+> 복원가의 삶은 네 가지로 이루어져요. 석회, 인내, 커피, 그리고 잘못 걸려 온 전화.
+LUCA: Dobbiamo lasciare le camere entro l'una, e la stanza di Camilla anche prima.
+> 방은 한 시까지 비워야 하고 카밀라 방은 더 일찍이에요.
+CAMILLA: Io ho cinque minuti per la mia valigia, e un metodo: tutto quello che è mio,
+> 내 짐은 오 분이면 되고 방법이 있어. 내 것은 이 봉투에,
+CAMILLA: in questa busta; tutto quello che è nostro, nell'altra.
+> 우리 것은 저 봉투에.
+CAMILLA: Luca, il taccuino con le note del mattino non va nella valigia: va nella tasca interna della giacca,
+> 루카, 아침 메모 수첩은 가방이 아니라 재킷 안주머니에 넣어,
+CAMILLA: chiuso e firmato con ora e data.
+> 닫고 시각과 날짜를 적어 서명하고.
+LUCA: Fatto: la data, l'ora, e le mie iniziali sul bordo del taccuino. Il testimone sei tu, e firmi sotto.
+> 했어, 날짜와 시각, 수첩 가장자리에 내 머리글자. 증인은 너, 아래에 서명해.
+LUCA: Nulla di cancellato, nulla di aggiunto: se una frase è venuta male, la lascio male, con una crocetta a margine.
+> 지운 것도 덧붙인 것도 없어. 문장이 어색하게 나왔으면 어색한 채로 두고 여백에 작은 십자 표시를 하는 거야.
+CAMILLA: Firmato: «Camilla De Angelis, testimone, ore undici e venti». E aggiungo il mio taccuino con la sezione «fregio e scagliola»:
+> 서명했어. «카밀라 데 안젤리스, 증인, 열한 시 이십 분». 그리고 «프리즈와 스칼리올라» 항목이 있는 내 수첩도 넣어.
+CAMILLA: se qualcuno chiedesse perché una restauratrice ha scritto quindici righe sul fregio, ho la risposta.
+> 누군가 왜 복원가가 프리즈에 대해 열다섯 줄을 썼느냐고 물으면 대답이 있으니까.
+NANDO: Io, nel frattempo, porto fuori le due valigie e il sacchetto dei panini, e con la scusa del cappuccino controllo l'auto: gomme, specchietti, targa.
+> 그동안 저는 가방 둘과 샌드위치 봉지를 밖에 내놓고 카푸치노를 핑계로 차를 점검할게요. 바퀴, 사이드미러, 번호판.
+NANDO: Non perché creda a qualcosa,
+> 뭔가를
+NANDO: ma perché un autista che non guarda sotto la macchina dopo una mattina così è un autista che racconta storie.
+> 믿어서가 아니라 이런 아침 뒤에 차 밑을 안 보는 운전사는 이야기를 지어내는 운전사니까요.
+LUCA: Va bene, ma niente di esagerato: guardi, e se vedi qualcosa di strano, non lo tocchi, lo fotografi e me lo mostri.
+> 좋아, 하지만 과하지 않게, 보고 이상한 게 있으면 만지지 말고 찍어서 나에게 보여 줘.
+LUCA: Il resto lo lasciamo ai professionisti.
+> 나머지는 전문가들에게 맡기자.
+LUCA: E Dina, per il conto: la camera la saldo fino a domani, in modo che nessuno pensi a una fuga.
+> 그리고 디나 사장님, 계산은 방을 내일까지 치를게요, 도망쳤다고 생각하는 사람이 없도록요.
+DINA: Che gentilezza, signor Ferrante, ma una camera pagata e vuota è una camera che mi rovina il sonno:
+> 친절하시네요, 페란테 씨, 하지만 요금을 낸 빈 방은 제 잠을 망쳐요.
+DINA: se non torna stasera, la tengo senza la tariffa dell'ultima notte,
+> 오늘 저녁 안 돌아오시면 마지막 밤 요금은 받지 않고 둘게요.
+DINA: e la prossima volta mi porta un pezzetto di quella calce di cui parla,
+> 다음에는 말씀하신 석회를 조금 가져다주세요,
+DINA: che mia suocera ha una crepa nel forno da vent'anni.
+> 시어머니 화덕에 이십 년째 금이 있거든요.
+LUCA: Le porto la calce più buona che ho, e con la ricetta: due parti di sabbia, una di calce grassa e tanta pazienza.
+> 제가 가진 가장 좋은 석회를 레시피와 함께 가져다드릴게요. 모래 두 몫, 기름진 석회 한 몫, 그리고 많은 인내예요.
+LUCA: Se la crepa è un po' profonda, dopo la riparazione aspettiamo una settimana prima di accendere il forno.
+> 금이 좀 깊다면 보수 후에 화덕을 지피기 전에 일주일을 기다리세요.
 
 # SCENE 9 — IL REGISTRO DELLE DECISIONI
-VITTORIA: Sono le quattordici e trenta, la linea è protetta, e questa è una riunione breve con una sola regola: io leggo, voi correggete. Graziani è con me, Dario trascrive. Luca, fammi la cronaca senza aggettivi, e Camilla dopo, per il confronto degli orari.
-> 열네 시 삼십 분이고 회선은 보호됐어요. 짧은 회의에 규칙은 하나, 내가 읽고 여러분이 고쳐요. 그라치아니가 나와 함께 있고 다리오가 받아 적어요. 루카, 형용사 없이 경과를 말해 줘, 그다음 카밀라가 시각 대조를 해 줘요.
-LUCA: Otto e trentotto, viale, Pellegatta: «una persona che conosciamo ha chiesto di Lei in Sicilia, se un restauratore Ferrante avesse lavorato a Palermo». Ripetuto alle otto e cinquantasei dalla Contessa, che ha chiesto «per quale ente». Ho risposto: «un ufficio di tutela, che ho lasciato con stanchezza», senza nome. Alle nove e venticinque, segnale, alle nove e ventotto, la telefonata, alle nove e cinquantuno, cancello.
-> 여덟 시 삼십팔 분 길에서 펠레가타 «우리가 아는 어떤 분이 시칠리아에서 당신에 대해 물었다, 페란테라는 복원가가 팔레르모에서 일한 적 있는지». 여덟 시 오십육 분 백작부인이 «어느 기관인가»라고 반복. 나는 «보호 업무 사무실, 피곤해서 떠났다», 이름 없이 답했어. 아홉 시 이십오 분 신호, 아홉 시 이십팔 분 전화, 아홉 시 오십일 분 철문.
-GRAZIANI: Dal punto di vista giuridico, le tre cose che mi premono sono queste: primo, che a Palermo, per l'autorizzazione del procuratore Carrera, voi non avete detto niente di falso a una persona che poteva essere danneggiata; secondo, che nessuno ha fatto una domanda a cui lei era obbligato a rispondere, né ha accettato nulla; terzo, che il pretesto di Orvieto è stato tecnicamente un pretesto di lavoro e non una dichiarazione falsa a pubblico ufficiale.
-> 법적 관점에서 제가 중시하는 것은 셋입니다. 첫째, 카레라 검사의 승인 아래 팔레르모와 관련해 해를 입을 수 있는 사람에게 거짓을 말하지 않았을 것. 둘째, 누구도 답할 의무가 있는 질문을 하지 않았고 아무것도 받아들이지 않았을 것. 셋째, 오르비에토 핑계는 기술적으로 업무상의 핑계이지 공무원에 대한 허위 진술이 아닐 것.
-LUCA: Avvocato, per il primo, la risposta è sì: ho detto che a Palermo ci sono stato come tecnico, ed è vero, e ho taciuto il nome dell'ente. Per il secondo, nessuno mi ha chiesto di giurare né di firmare niente. Per il terzo, il cantiere di Orvieto esiste ed è reale: la gelata è reale, il telefonino è nostro, la chiamata è stata fatta da un collega.
-> 변호사님, 첫째는 예입니다. 팔레르모에는 기술자로 갔다고 말했는데 사실이고 기관 이름은 말하지 않았습니다. 둘째, 누구도 맹세나 서명을 요구하지 않았습니다. 셋째, 오르비에토 공사장은 실재하고 서리도 실재하고 전화는 우리 쪽 동료가 걸었습니다.
-GRAZIANI: Bene, allora lo scrivo: «uscita avvenuta con pretesto lavorativo ordinario, senza dichiarazioni false rilevanti, senza atti di induzione, senza contatti con persone terze». Il dottor Carrera è stato avvisato alle quattordici e dieci, con una nota breve, e ha risposto: «Confermo la cautela; nessun nuovo atto fino a mio avviso».
-> 좋습니다, 그럼 적겠습니다. «일상적인 업무 핑계로 퇴장, 중대한 허위 진술 없음, 유도 행위 없음, 제삼자 접촉 없음». 카레라 검사에게는 열네 시 십 분에 짧은 메모로 알렸고 답은 «신중함을 확인한다, 내 통지가 있을 때까지 새 조치 없음»이었습니다.
-VITTORIA: Passo ai fatti, e li metto in un elenco, perché è la mia vecchia abitudine. Uno: la domanda sulla Sicilia è un dato, non una diagnosi. Può venire da un controllo di routine del Giardino, da un'indiscrezione del giro di Matteo, o da un altro canale che non conosciamo: non sappiamo e non dobbiamo supporre. Due: la Contessa non ha fatto domande ostili, ma ha chiesto «per quale ente» e ha usato la metafora della finestra.
-> 사실로 넘어가죠, 오랜 습관이라 목록으로 쓸게요. 하나, 시칠리아에 관한 질문은 자료이지 진단이 아니에요. 정원의 일상적 확인에서, 마테오 주변의 흘림에서, 혹은 우리가 모르는 다른 경로에서 나올 수 있고, 우리는 모르고 가정해서도 안 돼요. 둘, 백작부인은 적대적인 질문을 하지 않았지만 «어느 기관인가»를 물었고 창의 비유를 썼어요.
-DARIO: Posso aggiungere una nota di cucina, perché a me un sospetto sembra un ragù: se lo guardi con troppo amore, brucia, se non lo guardi, si attacca. Qui bisogna girare il cucchiaio ogni tre minuti. Intendo dire: controllare le fonti ogni tanto, senza farsi prendere dall'ansia.
-> 부엌 비유를 하나 덧붙여도 될까요, 저한테 의심은 라구 같아요. 너무 사랑하며 보면 타고 안 보면 눌어붙어요. 이번엔 숟가락을 삼 분마다 돌려야 해요. 가끔 출처를 확인하되 불안에 사로잡히지 말자는 뜻이에요.
-LUCA: Dario, il ragù lo accetto, e aggiungo una nota mia: la parola «sospetto» non va scritta accanto a un nome. Va scritta accanto a un fatto, e il fatto qui è una frase detta in un orario preciso da una persona precisa.
-> 다리오, 라구는 받아들이고 내 메모를 덧붙일게. «의심»이라는 단어는 이름 옆에 쓰지 않아. 사실 옆에 쓰고, 여기서 사실은 정확한 시각에 정확한 사람이 한 문장이야.
-DARIO: Annotato: «sospetto» solo accanto ai fatti, mai ai nomi. E tengo il filo di Pellegatta in una cartella a parte, con un'etichetta che dice soltanto: «da non commentare».
-> 적었어요. «의심»은 사실 옆에만, 이름 옆에는 절대 쓰지 않아요. 그리고 펠레가타의 줄은 «논평 금지»라는 라벨만 붙은 별도 폴더에 둘게요.
-VITTORIA: Dario, accetto il ragù e lo trascrivo come «controllo periodico delle fonti». Tre: la scelta dell'uscita morbida è corretta per proporzione, perché non c'è stato nessun segno di pericolo fisico, nessun contatto con il nome vero, e nessuna minaccia. Quattro: nessuno è stato esposto fuori dalla villa, e Nando ha riportato la macchina senza inseguimenti.
-> 다리오, 라구는 받아들여서 «출처의 주기적 점검»으로 적을게요. 셋, 부드러운 출구 선택은 비례상 맞아요, 신체적 위험 징후도 진짜 이름 접촉도 위협도 없었으니까요. 넷, 별장 밖에서 노출된 사람은 없고 난도는 추격 없이 차를 돌려 왔어요.
-CAMILLA: Confermo il quattro: nessuna macchina dietro di noi in tre chilometri, due controlli allo specchietto e uno alla piazzola. Aggiungo una cosa: se la Contessa avesse voluto trattenere Luca, aveva a disposizione dieci modi gentili e non ne ha usato nessuno. Forse perché non c'era niente da trattenere, forse perché ha voluto lasciarlo andare.
-> 넷을 확인해요. 삼 킬로미터 동안 우리 뒤에 차는 없었고 사이드미러 두 번, 정차 구역에서 한 번 확인했어요. 하나 더, 백작부인이 루카를 붙잡고 싶었다면 다정한 방법 열 가지가 있었는데 하나도 쓰지 않았어요. 붙잡을 게 없어서일 수도, 보내 주고 싶어서일 수도 있고요.
-VITTORIA: E questa è la riga che non scrivo come fatto: la lascio come domanda aperta nella colonna «ipotesi». Decisione, adesso, e la dico a voce alta perché resti nel registro. Uno: Luca non torna alla Cipressina fino a nuovo avviso e le mie parole al telefono con il procuratore. Due: nessuna risposta, nessun messaggio al dottor Pellegatta, e niente di nuovo da parte di Ferrante per quarantotto ore, a parte un breve ringraziamento alla Contessa domani.
-> 그리고 이 줄은 사실로 적지 않고 «가설» 열에 열린 질문으로 남겨요. 이제 결정이에요, 기록에 남도록 소리 내어 말할게요. 하나, 루카는 새 통지가 있을 때까지 치프레시나로 돌아가지 않고 이는 검사와의 통화로 확인해요. 둘, 펠레가타 박사에게 답도 메시지도 없고 페란테 쪽의 새로운 행동은 사십팔 시간 동안 없어요, 내일 백작부인께 짧은 감사 인사만 예외로 하고요.
-VITTORIA: Tre: Lo Bue controlla, per vie ufficiali e senza nominare nessuno, se in Sicilia è stata fatta una richiesta formale su un restauratore Ferrante: solo registri e protocolli, nessuna domanda a persone. Quattro: la copertura «Luca Ferrante» è «sospesa, non bruciata». Cinque: il taccuino firmato va a Graziani stasera, sigillato, con i due testimoni. Sei: ceniamo in due turni, e nessuno resta digiuno.
-> 셋, 로 부에가 공식 경로로 이름을 거명하지 않고 시칠리아에서 페란테라는 복원가에 대해 공식 요청이 있었는지만 확인해요. 장부와 문서만 보고 사람에게는 묻지 않아요. 넷, «루카 페란테» 위장은 «정지, 소각 아님». 다섯, 서명된 수첩은 오늘 저녁 두 증인과 함께 봉인해 그라치아니에게 보내요. 여섯, 저녁은 두 번에 나눠 먹고 아무도 굶지 않아요.
-LUCA: Una cosa sola, Vittoria, e non vorrei che passasse per un lamento: io ho scelto l'uscita morbida, e se tu mi avessi detto di scegliere quella dura, avrei sbagliato lo stesso. Il lavoro dell'uscita è diverso da quello del contenuto. L'uscita ha funzionato, ma il contenuto, cioè la domanda sulla Sicilia, rimane aperto.
-> 하나만, 비토리아, 하소연으로 들리지 않았으면 해. 내가 부드러운 출구를 골랐고 네가 단단한 출구를 고르라고 했더라도 마찬가지로 틀렸을 거야. 출구의 일과 내용의 일은 달라. 출구는 통했지만 내용, 즉 시칠리아에 관한 질문은 열린 채로 남아 있어.
-VITTORIA: Lo so, e non è un rimprovero: la mia regola di sempre è che chi ha sbagliato sul contenuto ha ancora il diritto di essere bravo sull'uscita. Oggi lo sei stato. E ora mangia qualcosa, Luca: quella tua voce di cantiere ha l'odore di un digiuno.
-> 알아, 그리고 질책이 아니야. 내 오랜 규칙은 내용에서 틀린 사람도 출구에서는 잘할 권리가 있다는 거야. 오늘 너는 잘했어. 그리고 이제 뭘 좀 먹어, 루카, 네 공사장 목소리에서 굶은 냄새가 나.
+VITTORIA: Sono le quattordici e trenta, la linea è protetta, e questa è una riunione breve con una sola regola: io leggo, voi correggete.
+> 열네 시 삼십 분이고 회선은 보호됐어요. 짧은 회의에 규칙은 하나, 내가 읽고 여러분이 고쳐요.
+VITTORIA: Graziani è con me, Dario trascrive. Luca, fammi la cronaca senza aggettivi, e Camilla dopo, per il confronto degli orari.
+> 그라치아니가 나와 함께 있고 다리오가 받아 적어요. 루카, 형용사 없이 경과를 말해 줘, 그다음 카밀라가 시각 대조를 해 줘요.
+LUCA: Otto e trentotto, viale, Pellegatta: «una persona che conosciamo ha chiesto di Lei in Sicilia, se un restauratore Ferrante avesse lavorato a Palermo».
+> 여덟 시 삼십팔 분 길에서 펠레가타 «우리가 아는 어떤 분이 시칠리아에서 당신에 대해 물었다, 페란테라는 복원가가 팔레르모에서 일한 적 있는지».
+LUCA: Ripetuto alle otto e cinquantasei dalla Contessa, che ha chiesto «per quale ente».
+> 여덟 시 오십육 분 백작부인이 «어느 기관인가»라고 반복.
+LUCA: Ho risposto: «un ufficio di tutela, che ho lasciato con stanchezza», senza nome.
+> 나는 «보호 업무 사무실, 피곤해서 떠났다», 이름 없이 답했어.
+LUCA: Alle nove e venticinque, segnale, alle nove e ventotto, la telefonata, alle nove e cinquantuno, cancello.
+> 아홉 시 이십오 분 신호, 아홉 시 이십팔 분 전화, 아홉 시 오십일 분 철문.
+GRAZIANI: Dal punto di vista giuridico, le tre cose che mi premono sono queste: primo, che a Palermo,
+> 법적 관점에서 제가 중시하는 것은 셋입니다. 첫째, 카레라 검사의 승인
+GRAZIANI: per l'autorizzazione del procuratore Carrera, voi non avete detto niente di falso a una persona che poteva essere danneggiata; secondo,
+> 아래 팔레르모와 관련해 해를 입을 수 있는 사람에게 거짓을 말하지 않았을 것.
+GRAZIANI: che nessuno ha fatto una domanda a cui lei era obbligato a rispondere, né ha accettato nulla; terzo,
+> 둘째, 누구도 답할 의무가 있는 질문을 하지 않았고 아무것도 받아들이지 않았을 것.
+GRAZIANI: che il pretesto di Orvieto è stato tecnicamente un pretesto di lavoro e non una dichiarazione falsa a pubblico ufficiale.
+> 셋째, 오르비에토 핑계는 기술적으로 업무상의 핑계이지 공무원에 대한 허위 진술이 아닐 것.
+LUCA: Avvocato, per il primo, la risposta è sì: ho detto che a Palermo ci sono stato come tecnico,
+> 변호사님, 첫째는 예입니다. 팔레르모에는 기술자로 갔다고 말했는데
+LUCA: ed è vero, e ho taciuto il nome dell'ente.
+> 사실이고 기관 이름은 말하지 않았습니다.
+LUCA: Per il secondo, nessuno mi ha chiesto di giurare né di firmare niente.
+> 둘째, 누구도 맹세나 서명을 요구하지 않았습니다.
+LUCA: Per il terzo, il cantiere di Orvieto esiste ed è reale: la gelata è reale,
+> 셋째, 오르비에토 공사장은 실재하고 서리도
+LUCA: il telefonino è nostro, la chiamata è stata fatta da un collega.
+> 실재하고 전화는 우리 쪽 동료가 걸었습니다.
+GRAZIANI: Bene, allora lo scrivo: «uscita avvenuta con pretesto lavorativo ordinario, senza dichiarazioni false rilevanti, senza atti di induzione, senza contatti con persone terze».
+> 좋습니다, 그럼 적겠습니다. «일상적인 업무 핑계로 퇴장, 중대한 허위 진술 없음, 유도 행위 없음, 제삼자 접촉 없음».
+GRAZIANI: Il dottor Carrera è stato avvisato alle quattordici e dieci, con una nota breve, e ha risposto:
+> 카레라 검사에게는 열네 시 십 분에 짧은 메모로 알렸고 답은 «신중함을 확인한다,
+GRAZIANI: «Confermo la cautela; nessun nuovo atto fino a mio avviso».
+> 내 통지가 있을 때까지 새 조치 없음»이었습니다.
+VITTORIA: Passo ai fatti, e li metto in un elenco, perché è la mia vecchia abitudine.
+> 사실로 넘어가죠, 오랜 습관이라 목록으로 쓸게요.
+VITTORIA: Uno: la domanda sulla Sicilia è un dato, non una diagnosi.
+> 하나, 시칠리아에 관한 질문은 자료이지 진단이 아니에요.
+VITTORIA: Può venire da un controllo di routine del Giardino, da un'indiscrezione del giro di Matteo,
+> 정원의 일상적 확인에서, 마테오 주변의 흘림에서, 혹은 우리가 모르는 다른
+VITTORIA: o da un altro canale che non conosciamo: non sappiamo e non dobbiamo supporre.
+> 경로에서 나올 수 있고, 우리는 모르고 가정해서도 안 돼요.
+VITTORIA: Due: la Contessa non ha fatto domande ostili, ma ha chiesto «per quale ente» e ha usato la metafora della finestra.
+> 둘, 백작부인은 적대적인 질문을 하지 않았지만 «어느 기관인가»를 물었고 창의 비유를 썼어요.
+DARIO: Posso aggiungere una nota di cucina, perché a me un sospetto sembra un ragù:
+> 부엌 비유를 하나 덧붙여도 될까요, 저한테 의심은 라구 같아요.
+DARIO: se lo guardi con troppo amore, brucia, se non lo guardi, si attacca.
+> 너무 사랑하며 보면 타고 안 보면 눌어붙어요.
+DARIO: Qui bisogna girare il cucchiaio ogni tre minuti. Intendo dire: controllare le fonti ogni tanto, senza farsi prendere dall'ansia.
+> 이번엔 숟가락을 삼 분마다 돌려야 해요. 가끔 출처를 확인하되 불안에 사로잡히지 말자는 뜻이에요.
+LUCA: Dario, il ragù lo accetto, e aggiungo una nota mia: la parola «sospetto» non va scritta accanto a un nome.
+> 다리오, 라구는 받아들이고 내 메모를 덧붙일게. «의심»이라는 단어는 이름 옆에 쓰지 않아.
+LUCA: Va scritta accanto a un fatto, e il fatto qui è una frase detta in un orario preciso da una persona precisa.
+> 사실 옆에 쓰고, 여기서 사실은 정확한 시각에 정확한 사람이 한 문장이야.
+DARIO: Annotato: «sospetto» solo accanto ai fatti, mai ai nomi.
+> 적었어요. «의심»은 사실 옆에만,
+DARIO: E tengo il filo di Pellegatta in una cartella a parte, con un'etichetta che dice soltanto: «da non commentare».
+> 이름 옆에는 절대 쓰지 않아요. 그리고 펠레가타의 줄은 «논평 금지»라는 라벨만 붙은 별도 폴더에 둘게요.
+VITTORIA: Dario, accetto il ragù e lo trascrivo come «controllo periodico delle fonti».
+> 다리오, 라구는 받아들여서 «출처의 주기적 점검»으로 적을게요.
+VITTORIA: Tre: la scelta dell'uscita morbida è corretta per proporzione, perché non c'è stato nessun segno di pericolo fisico,
+> 셋, 부드러운 출구 선택은 비례상 맞아요, 신체적 위험 징후도 진짜
+VITTORIA: nessun contatto con il nome vero, e nessuna minaccia.
+> 이름 접촉도 위협도 없었으니까요.
+VITTORIA: Quattro: nessuno è stato esposto fuori dalla villa, e Nando ha riportato la macchina senza inseguimenti.
+> 넷, 별장 밖에서 노출된 사람은 없고 난도는 추격 없이 차를 돌려 왔어요.
+CAMILLA: Confermo il quattro: nessuna macchina dietro di noi in tre chilometri, due controlli allo specchietto e uno alla piazzola.
+> 넷을 확인해요. 삼 킬로미터 동안 우리 뒤에 차는 없었고 사이드미러 두 번, 정차 구역에서 한 번 확인했어요.
+CAMILLA: Aggiungo una cosa: se la Contessa avesse voluto trattenere Luca, aveva a disposizione dieci modi gentili e non ne ha usato nessuno.
+> 하나 더, 백작부인이 루카를 붙잡고 싶었다면 다정한 방법 열 가지가 있었는데 하나도 쓰지 않았어요.
+CAMILLA: Forse perché non c'era niente da trattenere, forse perché ha voluto lasciarlo andare.
+> 붙잡을 게 없어서일 수도, 보내 주고 싶어서일 수도 있고요.
+VITTORIA: E questa è la riga che non scrivo come fatto: la lascio come domanda aperta nella colonna «ipotesi».
+> 그리고 이 줄은 사실로 적지 않고 «가설» 열에 열린 질문으로 남겨요. 이제 결정이에요,
+VITTORIA: Decisione, adesso, e la dico a voce alta perché resti nel registro.
+> 기록에 남도록 소리 내어 말할게요.
+VITTORIA: Uno: Luca non torna alla Cipressina fino a nuovo avviso e le mie parole al telefono con il procuratore.
+> 하나, 루카는 새 통지가 있을 때까지 치프레시나로 돌아가지 않고 이는 검사와의 통화로 확인해요.
+VITTORIA: Due: nessuna risposta, nessun messaggio al dottor Pellegatta, e niente di nuovo da parte di Ferrante per quarantotto ore,
+> 둘, 펠레가타 박사에게 답도 메시지도 없고 페란테 쪽의 새로운 행동은 사십팔 시간 동안 없어요,
+VITTORIA: a parte un breve ringraziamento alla Contessa domani.
+> 내일 백작부인께 짧은 감사 인사만 예외로 하고요.
+VITTORIA: Tre: Lo Bue controlla, per vie ufficiali e senza nominare nessuno,
+> 셋, 로 부에가 공식 경로로 이름을 거명하지 않고 시칠리아에서
+VITTORIA: se in Sicilia è stata fatta una richiesta formale su un restauratore Ferrante: solo registri e protocolli,
+> 페란테라는 복원가에 대해 공식 요청이 있었는지만 확인해요. 장부와 문서만 보고 사람에게는 묻지 않아요.
+VITTORIA: nessuna domanda a persone. Quattro: la copertura «Luca Ferrante» è «sospesa, non bruciata».
+> 넷, «루카 페란테» 위장은 «정지, 소각 아님».
+VITTORIA: Cinque: il taccuino firmato va a Graziani stasera, sigillato, con i due testimoni.
+> 다섯, 서명된 수첩은 오늘 저녁 두 증인과 함께 봉인해 그라치아니에게 보내요.
+VITTORIA: Sei: ceniamo in due turni, e nessuno resta digiuno.
+> 여섯, 저녁은 두 번에 나눠 먹고 아무도 굶지 않아요.
+LUCA: Una cosa sola, Vittoria, e non vorrei che passasse per un lamento: io ho scelto l'uscita morbida,
+> 하나만, 비토리아, 하소연으로 들리지 않았으면 해. 내가 부드러운 출구를 골랐고
+LUCA: e se tu mi avessi detto di scegliere quella dura, avrei sbagliato lo stesso.
+> 네가 단단한 출구를 고르라고 했더라도 마찬가지로 틀렸을 거야.
+LUCA: Il lavoro dell'uscita è diverso da quello del contenuto.
+> 출구의 일과 내용의 일은 달라.
+LUCA: L'uscita ha funzionato, ma il contenuto, cioè la domanda sulla Sicilia, rimane aperto.
+> 출구는 통했지만 내용, 즉 시칠리아에 관한 질문은 열린 채로 남아 있어.
+VITTORIA: Lo so, e non è un rimprovero:
+> 알아, 그리고 질책이 아니야.
+VITTORIA: la mia regola di sempre è che chi ha sbagliato sul contenuto ha ancora il diritto di essere bravo sull'uscita.
+> 내 오랜 규칙은 내용에서 틀린 사람도 출구에서는 잘할 권리가 있다는 거야. 오늘 너는 잘했어.
+VITTORIA: Oggi lo sei stato. E ora mangia qualcosa, Luca: quella tua voce di cantiere ha l'odore di un digiuno.
+> 그리고 이제 뭘 좀 먹어, 루카, 네 공사장 목소리에서 굶은 냄새가 나.
 
 # SCENE 10 — LA TELEFONATA CON ALDO [일상]
-ALDO: Pronto, pronto, qui il teatro di Todi: sala vuota, luci spente, la tua mamma che sbuffa in cucina. Dimmi, figliolo, hai una voce da prima di un secondo atto: è tutto a posto, o sono io che sento male?
-> 여보세요, 여보세요, 여기는 토디 극장이다. 객석 비고 조명 꺼지고 네 엄마는 부엌에서 한숨을 쉬고 있어. 말해 봐, 아들아, 2막 직전의 목소리구나. 다 괜찮니, 아니면 내 귀가 잘못 들은 거니?
-LUCA: Tutto a posto, papà, e non è una frase da attore: sono in una locanda con un camino, Camilla fa i conti dei panini e Nando ha trovato tre cose che gli portano sfortuna. Oggi ho lasciato un cantiere in fretta e voglio solo sentire una voce che non mi chiede niente di tecnico.
-> 다 괜찮아요, 아버지, 배우의 문장이 아니라 진짜예요. 벽난로 있는 여관에 있고 카밀라는 샌드위치 값을 계산하고 난도는 불운을 부르는 것 세 가지를 찾았어요. 오늘 공사장 하나를 급히 떠났고 기술적인 걸 묻지 않는 목소리가 듣고 싶었어요.
-ALDO: Allora ti rispondo con due cose antiche, che a me hanno sempre salvato. La prima è la battuta che non si ricorda: quando un attore si blocca, il suggeritore non dice la frase intera, sussurra la prima parola e basta. Una sola parola: il resto torna da sé.
-> 그럼 오래된 두 가지로 답하마, 늘 나를 살려 줬던 것들이야. 첫째는 기억나지 않는 대사에 관한 것. 배우가 막히면 프롬프터는 문장 전체를 말하지 않고 첫 단어만 속삭여. 한 단어뿐이고 나머지는 저절로 돌아오지.
+ALDO: Pronto, pronto, qui il teatro di Todi: sala vuota, luci spente, la tua mamma che sbuffa in cucina.
+> 여보세요, 여보세요, 여기는 토디 극장이다. 객석 비고 조명 꺼지고 네 엄마는 부엌에서 한숨을 쉬고 있어.
+ALDO: Dimmi, figliolo, hai una voce da prima di un secondo atto: è tutto a posto, o sono io che sento male?
+> 말해 봐, 아들아, 2막 직전의 목소리구나. 다 괜찮니, 아니면 내 귀가 잘못 들은 거니?
+LUCA: Tutto a posto, papà, e non è una frase da attore: sono in una locanda con un camino,
+> 다 괜찮아요, 아버지, 배우의 문장이 아니라 진짜예요.
+LUCA: Camilla fa i conti dei panini e Nando ha trovato tre cose che gli portano sfortuna.
+> 벽난로 있는 여관에 있고 카밀라는 샌드위치 값을 계산하고 난도는 불운을 부르는 것 세 가지를 찾았어요.
+LUCA: Oggi ho lasciato un cantiere in fretta e voglio solo sentire una voce che non mi chiede niente di tecnico.
+> 오늘 공사장 하나를 급히 떠났고 기술적인 걸 묻지 않는 목소리가 듣고 싶었어요.
+ALDO: Allora ti rispondo con due cose antiche, che a me hanno sempre salvato.
+> 그럼 오래된 두 가지로 답하마, 늘 나를 살려 줬던 것들이야.
+ALDO: La prima è la battuta che non si ricorda: quando un attore si blocca,
+> 첫째는 기억나지 않는 대사에 관한 것.
+ALDO: il suggeritore non dice la frase intera, sussurra la prima parola e basta.
+> 배우가 막히면 프롬프터는 문장 전체를 말하지 않고 첫 단어만 속삭여.
+ALDO: Una sola parola: il resto torna da sé.
+> 한 단어뿐이고 나머지는 저절로 돌아오지.
 LUCA: E la seconda?
 > 그리고 둘째는요?
-ALDO: La seconda: quando in scena succede un errore, non si corre mai verso il sipario, perché la corsa dice al pubblico che c'è un errore. Si cammina al passo di prima, si sorride, e si dice la battuta successiva con una piccola pausa. Il pubblico ricorda i passi lenti, non i passi veloci.
-> 둘째는 이거야. 무대에서 실수가 나도 절대 막 쪽으로 뛰지 않아, 뛰면 관객에게 실수가 있다고 알리는 거니까. 전과 같은 걸음으로 걷고 미소 짓고 작은 쉼을 두고 다음 대사를 말해. 관객은 느린 걸음은 기억하고 빠른 걸음은 기억하지 못해.
-LUCA: Papà, mi hai appena raccontato la lezione di stamattina senza sapere niente: «non correre, il passo di prima, la parola giusta». Se mi sentisse Graziani, ti darebbe una consulenza.
-> 아버지, 방금 아무것도 모르시면서 오늘 아침의 수업을 말씀하셨어요. «뛰지 말고 전과 같은 걸음, 맞는 한마디». 그라치아니가 들었다면 아버지께 자문을 맡겼을 거예요.
-ALDO: E il terzo consiglio, che non è del teatro ma della cucina di tua madre: quando una cosa brucia, spegni il fuoco prima di cercare la colpa. La colpa si cerca a pentola fredda, con la testa fredda, e un buon bicchiere di vino rosso.
-> 그리고 셋째 충고는 극장 것이 아니라 네 엄마의 부엌 것이다. 뭔가 타면 잘못을 찾기 전에 불부터 끈다. 잘못은 냄비가 식고 머리가 식었을 때 좋은 붉은 포도주 한 잔과 함께 찾는 거야.
-LUCA: Spegnere il fuoco prima di cercare la colpa: me lo scrivo. Papà, a volte penso che le regole migliori del mio mestiere le hai scritte tu, nei copioni, senza saperlo.
-> 불을 끄고 나서 잘못을 찾는다, 적어 둘게요. 아버지, 가끔 제 직업의 가장 좋은 규칙들은 아버지가 대본 속에서 모르고 쓰셨다는 생각이 들어요.
-ALDO: Io non voglio sapere niente, Luca: ti ho detto già tutto quello che serve a un padre. Aspetta, la mamma ti vuole salutare, e ha in mano il mestolo, quindi ascolta con rispetto.
-> 나는 아무것도 알고 싶지 않아, 루카. 아버지에게 필요한 건 이미 다 말했어. 기다려, 엄마가 인사하고 싶어 해, 국자를 들고 있으니 존중하며 들어라.
-TERESA: Luca, sono qui: hai mangiato? Non rispondere «sì» troppo in fretta, perché una madre capisce la differenza tra un «sì» mangiato e un «sì» per far smettere le domande. Domenica prossima, a Todi, ci sono i cappelletti in brodo, e la torta di noci per quando ti rimetti a posto.
-> 루카, 나야. 먹었니? «응»이라고 너무 빨리 대답하지 마, 엄마는 먹은 «응»과 질문을 멈추게 하려는 «응»의 차이를 아니까. 다음 일요일 토디에는 국물에 카펠레티, 그리고 네가 정리되면 먹을 호두 케이크가 있다.
-LUCA: Ho mangiato pane, prosciutto e un caffè lungo, mamma, e prometto la torta di noci. Per domenica, se riesco, ci sono: e se non riesco, ti telefono io, e chiedo la ricetta dei cappelletti anche se la so già.
-> 빵과 햄과 긴 커피를 먹었어요, 엄마, 호두 케이크는 약속해요. 일요일에는 가능하면 갈게요. 못 가면 제가 전화해서 이미 아는 카펠레티 레시피를 물어볼게요.
-TERESA: Allora vai a letto presto, che il corpo, quando ha paura, sembra stanco prima del tempo. Un bacio, figliolo, e saluta la tua amica Camilla, che mi sta simpatica anche senza averla mai vista.
-> 그럼 일찍 자거라, 몸은 무서울 때 때 이르게 피곤해 보이니까. 뽀뽀를 보낸다, 아들아, 친구 카밀라에게도 안부 전해라, 본 적 없어도 마음에 드는 사람이야.
+ALDO: La seconda: quando in scena succede un errore, non si corre mai verso il sipario,
+> 둘째는 이거야. 무대에서 실수가 나도 절대 막 쪽으로 뛰지 않아,
+ALDO: perché la corsa dice al pubblico che c'è un errore.
+> 뛰면 관객에게 실수가 있다고 알리는 거니까.
+ALDO: Si cammina al passo di prima, si sorride, e si dice la battuta successiva con una piccola pausa.
+> 전과 같은 걸음으로 걷고 미소 짓고 작은 쉼을 두고 다음 대사를 말해.
+ALDO: Il pubblico ricorda i passi lenti, non i passi veloci.
+> 관객은 느린 걸음은 기억하고 빠른 걸음은 기억하지 못해.
+LUCA: Papà, mi hai appena raccontato la lezione di stamattina senza sapere niente: «non correre, il passo di prima, la parola giusta».
+> 아버지, 방금 아무것도 모르시면서 오늘 아침의 수업을 말씀하셨어요. «뛰지 말고 전과 같은 걸음, 맞는 한마디».
+LUCA: Se mi sentisse Graziani, ti darebbe una consulenza.
+> 그라치아니가 들었다면 아버지께 자문을 맡겼을 거예요.
+ALDO: E il terzo consiglio, che non è del teatro ma della cucina di tua madre:
+> 그리고 셋째 충고는 극장 것이 아니라 네 엄마의 부엌 것이다.
+ALDO: quando una cosa brucia, spegni il fuoco prima di cercare la colpa.
+> 뭔가 타면 잘못을 찾기 전에 불부터 끈다.
+ALDO: La colpa si cerca a pentola fredda, con la testa fredda, e un buon bicchiere di vino rosso.
+> 잘못은 냄비가 식고 머리가 식었을 때 좋은 붉은 포도주 한 잔과 함께 찾는 거야.
+LUCA: Spegnere il fuoco prima di cercare la colpa: me lo scrivo.
+> 불을 끄고 나서 잘못을 찾는다, 적어 둘게요.
+LUCA: Papà, a volte penso che le regole migliori del mio mestiere le hai scritte tu, nei copioni, senza saperlo.
+> 아버지, 가끔 제 직업의 가장 좋은 규칙들은 아버지가 대본 속에서 모르고 쓰셨다는 생각이 들어요.
+ALDO: Io non voglio sapere niente, Luca: ti ho detto già tutto quello che serve a un padre.
+> 나는 아무것도 알고 싶지 않아, 루카. 아버지에게 필요한 건 이미 다 말했어.
+ALDO: Aspetta, la mamma ti vuole salutare, e ha in mano il mestolo, quindi ascolta con rispetto.
+> 기다려, 엄마가 인사하고 싶어 해, 국자를 들고 있으니 존중하며 들어라.
+TERESA: Luca, sono qui: hai mangiato?
+> 루카, 나야. 먹었니?
+TERESA: Non rispondere «sì» troppo in fretta, perché una madre capisce la differenza tra un «sì» mangiato e un «sì» per far smettere le domande.
+> «응»이라고 너무 빨리 대답하지 마, 엄마는 먹은 «응»과 질문을 멈추게 하려는 «응»의 차이를 아니까.
+TERESA: Domenica prossima, a Todi, ci sono i cappelletti in brodo, e la torta di noci per quando ti rimetti a posto.
+> 다음 일요일 토디에는 국물에 카펠레티, 그리고 네가 정리되면 먹을 호두 케이크가 있다.
+LUCA: Ho mangiato pane, prosciutto e un caffè lungo, mamma, e prometto la torta di noci.
+> 빵과 햄과 긴 커피를 먹었어요, 엄마, 호두 케이크는 약속해요.
+LUCA: Per domenica, se riesco, ci sono: e se non riesco, ti telefono io, e chiedo la ricetta dei cappelletti anche se la so già.
+> 일요일에는 가능하면 갈게요. 못 가면 제가 전화해서 이미 아는 카펠레티 레시피를 물어볼게요.
+TERESA: Allora vai a letto presto, che il corpo, quando ha paura, sembra stanco prima del tempo.
+> 그럼 일찍 자거라, 몸은 무서울 때 때 이르게 피곤해 보이니까.
+TERESA: Un bacio, figliolo, e saluta la tua amica Camilla, che mi sta simpatica anche senza averla mai vista.
+> 뽀뽀를 보낸다, 아들아, 친구 카밀라에게도 안부 전해라, 본 적 없어도 마음에 드는 사람이야.
 ALDO: E ricordati, Luca: l'ultimo atto non si recita da soli, mai. Buona notte, e che il sipario sia leggero.
 > 그리고 기억해라, 루카, 마지막 막은 혼자 연기하는 게 아니야, 절대로. 잘 자거라, 막이 가볍게 내려오길.
 
 # SCENE 11 — LA ROSA BIANCA
-DINA: Signor Ferrante, scusi se la disturbo a quest'ora, ma stasera il cielo è chiaro e il paese dorme presto: Le ho lasciato la chiave sulla porta e il camino acceso. Se ha bisogno di qualcos'altro, mi trova in cucina fino alle undici, poi sono a letto con il mio gatto e la radio.
-> 페란테 씨, 이 시각에 방해해서 죄송해요, 오늘 밤은 하늘이 맑고 마을은 일찍 자요. 열쇠는 문에 꽂아 두었고 벽난로도 피워 놓았어요. 다른 게 필요하시면 열한 시까지 부엌에 있고 그 뒤에는 고양이와 라디오와 함께 자러 가요.
-LUCA: Grazie, signora Dina, la cena era perfetta e il camino è un regalo. Camilla, la tua stanza è accanto alla mia: se senti qualcosa, bussa due volte, e io rispondo con una sola.
-> 고마워요, 디나 사장님, 저녁은 완벽했고 벽난로는 선물이에요. 카밀라, 네 방이 내 옆이야. 무슨 소리가 들리면 두 번 두드려, 나는 한 번으로 답할게.
-CAMILLA: Va bene, e butto un occhio sul corridoio quando salgo con i guanti di cotone. Luca, aspetta: c'è qualcosa per terra davanti alla tua porta, sotto la soglia. Non lo toccare a mani nude.
-> 좋아, 올라가면서 면장갑을 끼고 복도를 한번 볼게. 루카, 기다려, 네 방문 앞 문턱 아래 바닥에 뭔가 있어. 맨손으로 만지지 마.
-LUCA: Una busta piccola, bianca, infilata sotto la porta a metà: non ha il francobollo, non ha il nome, e su un angolo c'è una macchia scura, forse inchiostro. Prendo i guanti dalla tasca, e tu fai una foto con l'ora sul telefono di Camilla, così abbiamo la posizione esatta.
-> 작은 흰 봉투가 문 밑에 반쯤 끼워져 있어. 우표도 이름도 없고 한 귀퉁이에 어두운 얼룩이 있는데 아마 잉크 같아. 주머니에서 장갑을 꺼낼 테니 너는 카밀라 전화기로 시각이 보이게 사진을 찍어, 정확한 위치를 남기게.
-CAMILLA: Foto fatta: ventuno e quaranta, busta a terra, tre centimetri dalla soglia, angolo con macchia a destra. Nessuno nel corridoio, la scala è vuota, la finestra in fondo è chiusa. Apri tu, con le pinzette di plastica, e io scrivo.
-> 사진 찍었어. 이십일 시 사십 분, 봉투는 바닥에, 문턱에서 삼 센티미터, 얼룩 있는 귀퉁이는 오른쪽. 복도에 아무도 없고 계단은 비었고 끝의 창은 닫혀 있어. 플라스틱 핀셋으로 네가 열어, 나는 적을게.
-LUCA: Dentro c'è un biglietto semplice, un foglio piegato in quattro, con una scrittura in inchiostro blu, e la «L» di un tratto che si piega verso l'alto, come un piccolo gancio. Non è la grafia di Pellegatta: l'ho vista nei suoi biglietti di invito, ed è tondeggiante. E non è la grafia di nessuno che io abbia visto in questa casa.
-> 안에는 소박한 쪽지가 있어, 네 번 접은 종이에 파란 잉크 필체이고 «L»은 한 획이 위로 휘어 작은 갈고리 같아. 펠레가타의 필체가 아니야. 초대 카드에서 본 그의 글씨는 둥글었어. 그리고 이 집에서 내가 본 누구의 글씨도 아니야.
+DINA: Signor Ferrante, scusi se la disturbo a quest'ora, ma stasera il cielo è chiaro e il paese dorme presto:
+> 페란테 씨, 이 시각에 방해해서 죄송해요, 오늘 밤은 하늘이 맑고 마을은 일찍 자요.
+DINA: Le ho lasciato la chiave sulla porta e il camino acceso.
+> 열쇠는 문에 꽂아 두었고 벽난로도 피워 놓았어요.
+DINA: Se ha bisogno di qualcos'altro, mi trova in cucina fino alle undici, poi sono a letto con il mio gatto e la radio.
+> 다른 게 필요하시면 열한 시까지 부엌에 있고 그 뒤에는 고양이와 라디오와 함께 자러 가요.
+LUCA: Grazie, signora Dina, la cena era perfetta e il camino è un regalo.
+> 고마워요, 디나 사장님, 저녁은 완벽했고 벽난로는 선물이에요.
+LUCA: Camilla, la tua stanza è accanto alla mia: se senti qualcosa, bussa due volte, e io rispondo con una sola.
+> 카밀라, 네 방이 내 옆이야. 무슨 소리가 들리면 두 번 두드려, 나는 한 번으로 답할게.
+CAMILLA: Va bene, e butto un occhio sul corridoio quando salgo con i guanti di cotone.
+> 좋아, 올라가면서 면장갑을 끼고 복도를 한번 볼게.
+CAMILLA: Luca, aspetta: c'è qualcosa per terra davanti alla tua porta, sotto la soglia. Non lo toccare a mani nude.
+> 루카, 기다려, 네 방문 앞 문턱 아래 바닥에 뭔가 있어. 맨손으로 만지지 마.
+LUCA: Una busta piccola, bianca, infilata sotto la porta a metà: non ha il francobollo, non ha il nome,
+> 작은 흰 봉투가 문 밑에 반쯤 끼워져 있어. 우표도 이름도 없고 한 귀퉁이에
+LUCA: e su un angolo c'è una macchia scura, forse inchiostro.
+> 어두운 얼룩이 있는데 아마 잉크 같아.
+LUCA: Prendo i guanti dalla tasca, e tu fai una foto con l'ora sul telefono di Camilla, così abbiamo la posizione esatta.
+> 주머니에서 장갑을 꺼낼 테니 너는 카밀라 전화기로 시각이 보이게 사진을 찍어, 정확한 위치를 남기게.
+CAMILLA: Foto fatta: ventuno e quaranta, busta a terra, tre centimetri dalla soglia, angolo con macchia a destra.
+> 사진 찍었어. 이십일 시 사십 분, 봉투는 바닥에, 문턱에서 삼 센티미터, 얼룩 있는 귀퉁이는 오른쪽.
+CAMILLA: Nessuno nel corridoio, la scala è vuota, la finestra in fondo è chiusa.
+> 복도에 아무도 없고 계단은 비었고 끝의 창은 닫혀 있어.
+CAMILLA: Apri tu, con le pinzette di plastica, e io scrivo.
+> 플라스틱 핀셋으로 네가 열어, 나는 적을게.
+LUCA: Dentro c'è un biglietto semplice, un foglio piegato in quattro, con una scrittura in inchiostro blu,
+> 안에는 소박한 쪽지가 있어, 네 번 접은 종이에 파란 잉크
+LUCA: e la «L» di un tratto che si piega verso l'alto, come un piccolo gancio.
+> 필체이고 «L»은 한 획이 위로 휘어 작은 갈고리 같아.
+LUCA: Non è la grafia di Pellegatta: l'ho vista nei suoi biglietti di invito, ed è tondeggiante.
+> 펠레가타의 필체가 아니야. 초대 카드에서 본 그의 글씨는 둥글었어.
+LUCA: E non è la grafia di nessuno che io abbia visto in questa casa.
+> 그리고 이 집에서 내가 본 누구의 글씨도 아니야.
 CAMILLA: Leggilo ad alta voce, parola per parola, e io lo scrivo con le virgolette.
 > 소리 내어 읽어, 한 단어씩, 내가 인용부호를 붙여서 적을게.
-LUCA: «La rosa bianca non è una minaccia. È un invito.» Niente firma, niente data, nessun nome: soltanto quel gancio sulla «L» di «La», e un piccolo segno di penna sotto la parola «invito», come un'unghia.
-> «La rosa bianca non è una minaccia. È un invito.» 서명도 날짜도 이름도 없고 «La»의 «L»에 그 갈고리와 «invito(초대)»라는 단어 밑에 손톱 같은 작은 펜 자국 하나만 있어.
-CAMILLA: La rosa bianca: quella che c'era sulla sedia vuota, il sabato del secondo incontro, e che nessuno ha ammesso di aver messo. Luca, dimmi la verità: chi sapeva che oggi dormivamo qui, in questa stanza, e non altrove?
-> 흰 장미, 두 번째 모임의 토요일에 빈 의자 위에 있었고 아무도 놓았다고 인정하지 않은 그것. 루카, 솔직히 말해 줘. 오늘 우리가 다른 곳이 아니라 이 방에서 잔다는 걸 누가 알았지?
-LUCA: Dina, Nando e tu, e il Palazzo, e la Contessa, che sapeva dal programma e dalla lettera di invito, e Pellegatta, che ha preparato la lista dei posti. Non scrivo il nome di nessuno: scrivo «sette persone, forse otto». Metto il biglietto in una busta pulita, sigillata, con ora e posizione, e chiamo Vittoria con il telefono di Camilla. Non apriamo niente, non cerchiamo nessuno, e stasera nessuno esce di qui.
-> 디나, 난도, 너, 팔라초, 그리고 프로그램과 초대 편지로 알고 있던 백작부인, 좌석 명단을 준비한 펠레가타. 누구의 이름도 적지 않고 «일곱 명, 어쩌면 여덟 명»이라고 적을게. 쪽지는 깨끗한 봉투에 시각과 위치를 붙여 봉인해 넣고, 카밀라의 전화기로 비토리아에게 전화할게. 아무것도 열지 않고 아무도 찾지 않고, 오늘 밤 아무도 여기서 나가지 않아.
+LUCA: «La rosa bianca non è una minaccia. È un invito.» Niente firma, niente data, nessun nome:
+> «La rosa bianca non è una minaccia. È un invito.» 서명도 날짜도
+LUCA: soltanto quel gancio sulla «L» di «La», e un piccolo segno di penna sotto la parola «invito», come un'unghia.
+> 이름도 없고 «La»의 «L»에 그 갈고리와 «invito(초대)»라는 단어 밑에 손톱 같은 작은 펜 자국 하나만 있어.
+CAMILLA: La rosa bianca: quella che c'era sulla sedia vuota, il sabato del secondo incontro, e che nessuno ha ammesso di aver messo.
+> 흰 장미, 두 번째 모임의 토요일에 빈 의자 위에 있었고 아무도 놓았다고 인정하지 않은 그것.
+CAMILLA: Luca, dimmi la verità: chi sapeva che oggi dormivamo qui, in questa stanza, e non altrove?
+> 루카, 솔직히 말해 줘. 오늘 우리가 다른 곳이 아니라 이 방에서 잔다는 걸 누가 알았지?
+LUCA: Dina, Nando e tu, e il Palazzo, e la Contessa,
+> 디나, 난도, 너, 팔라초, 그리고 프로그램과 초대
+LUCA: che sapeva dal programma e dalla lettera di invito, e Pellegatta, che ha preparato la lista dei posti.
+> 편지로 알고 있던 백작부인, 좌석 명단을 준비한 펠레가타. 누구의 이름도 적지 않고 «일곱 명,
+LUCA: Non scrivo il nome di nessuno: scrivo «sette persone, forse otto».
+> 어쩌면 여덟 명»이라고 적을게.
+LUCA: Metto il biglietto in una busta pulita, sigillata, con ora e posizione, e chiamo Vittoria con il telefono di Camilla.
+> 쪽지는 깨끗한 봉투에 시각과 위치를 붙여 봉인해 넣고, 카밀라의 전화기로 비토리아에게 전화할게.
+LUCA: Non apriamo niente, non cerchiamo nessuno, e stasera nessuno esce di qui.
+> 아무것도 열지 않고 아무도 찾지 않고, 오늘 밤 아무도 여기서 나가지 않아.
 
 # EXPRESSIONS
 il tè è freddo | 차가 식었다(중단 신호) | 사전에 정한 암호 문장, 딱 한 번만 쓰는 신호

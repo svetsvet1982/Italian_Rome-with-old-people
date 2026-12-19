@@ -7,7 +7,7 @@ subtitle: 7월 19일 월요일 로마 — 14호실의 «프로필 작업대», �
 level: A2 일상 + B1 서사 + B2 전문(공개 자료 기반 인물 프로파일링·편향의 한계)
 setting: 7월 19일(월) 09:00 로마 팔라초 14호실 → 11:00 기록보관소 → 13:00 에바의 비스코티와 점심 → 14:30 법률 학술지 열람실 → 16:00 14호실 → 17:30 사진 자료실 → 18:30 압흔 분석 책상 → 19:15 비토리아의 «악마의 변호인» → 20:30 에바의 집 저녁 식사 → 22:40 14호실의 마지막 대조
 technique: 공개 자료·기록물 기반 인물 프로파일링 — ① 질문 정하기: 누구를 찾는가가 아니라 어떤 조건을 만족하는 사람이 몇 명인가 ② 공개 출처만: 연감·판결문·논문·행사 사진·협회 명부 ③ 조건 대조표: 항목마다 출처·등급(A/B/C) ④ 편향 점검: 확증 편향·그럴듯한 이야기·후광 ⑤ 악마의 변호인: 반대 가설을 일부러 세운다 ⑥ 결론은 «가능성 높은 후보»이지 판결이 아니다
-note: 7월 19일 월요일, 팀은 «대통령»이 누구일지를 사람이 아니라 조건에서 출발해 좁혀 갑니다. 공개된 연감과 판결문, 1993년 학술 논문, 행사 사진, 봉투에 남은 압흔을 대조하되, 편향을 점검하고 반대 가설을 세우는 법을 배웁니다. 모든 인물·기관·사건은 허구이며 실제 인물·단체와 무관하고, 폭력은 대화와 심리로만 다룹니다. 표현 초점: 추론·유보 표현(a monte, per esclusione, un indizio non è una prova), 자료 표현(fonti aperte, confronto incrociato, a norma di legge), 일상 식탁 표현(sfornare, fare il bis, servirsi).
+note: 7월 19일 월요일, 팀은 «대통령»이 누구일지를 사람이 아니라 조건에서 출발해 좁혀 갑니다. 공개된 연감과 판결문, 1993년 학술 논문, 행사 사진, 봉투에 남은 압흔을 대조하되, 편향을 점검하고 반대 가설을 세우는 법을 배웁니다. 모든 인물·기관·사건은 허구이며 실제 인물·단체와 무관하고, 폭력은 대화와 심리로만 다룹니다. 표현 초점: 추론·유보 표현(a monte, per esclusione, un indizio non è una prova), 자료 표현(fonti aperte, confronto incrociato, a norma di legge), 일상 식탁 표현(sfornare, fare il bis, servirsi). 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 11부 3화 «Il tè delle cinque»(다섯 시의 차): 7월 22일 목요일, 이름 하나가 생기자 이제 «만나러 가는 법»이 문제입니다. 팀은 노멘타나의 빌라와 그 사람의 습관을 법이 허락하는 범위에서만 그려 보고, 루카는 전화도 기록도 없이 들어가는 방 안에서 무엇을 들고 갈지 준비합니다.
 
 # CAST
@@ -23,308 +23,1074 @@ TERESA | 테레사 베네데티 — 루카의 어머니, 토디, 매일 «P» �
 LIDIA | 리디아 — 에바의 언니, 안코나에 사는 은퇴 교사(이번 화에만 전화로 등장)
 
 # SCENE 1 — IL METODO, LUNEDÌ MATTINA
-FOSSATI: Buongiorno a tutti, e prima che qualcuno dica «questa volta ci pensa Marta a dirci chi è»: no. Oggi non cerchiamo un nome, cerchiamo una condizione. L'invito dice «il Presidente», e noi partiamo dalla parola, perché una parola scritta da una persona seria dice sempre più di quanto vorrebbe.
-> 안녕하세요, 모두. 그리고 누가 «이번엔 마르타가 누군지 알려 주겠지»라고 말하기 전에 말해 둡니다. 아닙니다. 오늘 우리는 이름을 찾지 않고 조건을 찾습니다. 초대장에는 «대통령»이라고 쓰여 있고, 우리는 그 단어에서 출발합니다. 진지한 사람이 쓴 단어는 본인이 의도한 것보다 늘 더 많은 걸 말해 주니까요.
-LUCA: Posso fare il primo commento da quello che riceve gli inviti? «Presidente» con la maiuscola è una parola da tribunale prima che da azienda: in un'azienda si dice «presidente» e si tende a dire «il dottore». Chi scrive «il Presidente» di sé in terza persona è abituato a essere chiamato così da chi sta in piedi, mentre lui sta seduto.
-> 초대장을 받는 사람으로서 첫 논평을 해도 될까요? «Presidente»를 대문자로 쓰는 건 회사보다 법정에 가까운 말투예요. 회사에서는 «presidente»라고 쓰고 보통 «박사님»이라고 부르니까요. 자신을 3인칭으로 «대통령»이라고 쓰는 사람은, 남들은 서 있고 자기는 앉아 있는 상황에서 그렇게 불리는 데 익숙한 사람입니다.
-FOSSATI: Annotato, e lo scrivo in matita come ipotesi uno: linguaggio da collegio giudicante, non da consiglio di amministrazione. Ma ricordate la regola della casa: «un indizio non è una prova». Un indizio è una freccia che indica una direzione, e una direzione non è un indirizzo.
-> 기록했어요, 가설 1로 연필로 적습니다. 이사회가 아니라 재판부의 어법이라는 것. 하지만 이 집의 규칙을 기억하세요. «un indizio non è una prova», 정황은 증거가 아닙니다. 정황은 방향을 가리키는 화살표이고, 방향이 곧 주소는 아니니까요.
-VITTORIA: E la mia regola, che è più vecchia della tua e molto meno elegante: chi lavora per sottrazione non sbaglia quasi mai la dieta. Marta, cerchiamo una condizione e poi contiamo quante persone la soddisfano. Se sono tremila, abbiamo sbagliato la condizione; se sono tre, abbiamo un tavolo; se è una sola, dobbiamo avere paura di noi stessi.
-> 그리고 내 규칙은 네 규칙보다 오래됐고 훨씬 덜 우아해. 빼면서 일하는 사람은 식단에서 거의 틀리지 않아. 마르타, 우리는 조건을 정하고 그 조건을 만족하는 사람이 몇 명인지 센다. 삼천 명이면 조건을 잘못 정한 거고, 세 명이면 식탁이 하나 생기는 거고, 딱 한 명이면 우리 자신을 두려워해야 해.
-FOSSATI: Ecco il metodo in quattro mosse, e lo scrivo sulla lavagna con il pennarello nero, quello che non si cancella per sbaglio. Primo: formulare la domanda come un insieme, non come un volto. Secondo: usare solo fonti aperte, cioè quello che qualunque cittadino può leggere in una biblioteca o in un annuario. Terzo: ogni riga ha una fonte, una data di consultazione e un grado, A, B o C. Quarto: alla fine si invita qualcuno a smontare la tesi.
-> 방법은 네 동작입니다. 지워지지 않는 검은 매직으로 칠판에 적을게요. 첫째, 질문을 얼굴이 아니라 집합으로 만든다. 둘째, 공개 출처만 쓴다. 누구든 도서관이나 연감에서 읽을 수 있는 것들요. 셋째, 모든 줄에 출처와 열람 날짜와 A, B, C 등급을 붙인다. 넷째, 마지막에는 누군가에게 그 가설을 부수게 한다.
-EVA: Posso aggiungere una quinta cosa dalla mia parte di carta? Le fonti aperte non sono tutte uguali: una sentenza pubblicata è un documento, un articolo di giornale è un racconto, un ricordo di un collega è una voce. In archivio impariamo a dare a ognuno il suo scaffale, e poi a non mescolare gli scaffali per fare più in fretta.
-> 제 종이 쪽에서 다섯 번째를 하나 보태도 될까요? 공개 출처라고 다 같은 건 아닙니다. 공개된 판결문은 문서이고, 신문 기사는 이야기이고, 동료의 기억은 소문이에요. 기록보관소에서는 각각에게 제 서가를 주고, 서둘러 처리하겠다고 서가를 섞지 않는 걸 배웁니다.
-DARIO: Traduzione per i non iniziati: se la ricetta dice «un cucchiaio di sale», non gli si mettono due cucchiaini di zucchero perché ci piace il dolce. Il bello di questo metodo è che a nessuno è permesso inventare l'ingrediente, e il brutto è che a pranzo ci tocca fare tutto di corsa.
-> 문외한을 위한 번역입니다. 레시피에 «소금 한 숟가락»이라고 쓰여 있으면, 우리가 단 걸 좋아한다고 설탕 두 찻숟가락을 넣지는 않는다는 거예요. 이 방법의 좋은 점은 누구도 재료를 지어낼 수 없다는 것이고, 나쁜 점은 점심 때 우리가 전부 허둥지둥한다는 거죠.
-CAMILLA: Io vengo dal mondo dei dipinti, dove si fa lo stesso lavoro in un altro modo: davanti a un quadro senza firma non si dice «è di tizio», si dice «compatibile con una bottega, con un periodo, con una mano». E si mette in fila tutto quello che si vede: le pennellate, i pigmenti, la preparazione della tela. Se alla fine il quadro e il nome non si incontrano, non si forza l'incontro.
-> 저는 그림 세계에서 왔는데, 거기서도 같은 일을 다른 방식으로 해요. 서명 없는 그림 앞에서는 «누구 거다»라고 하지 않고 «어느 공방, 어느 시기, 어느 손과 양립 가능하다»라고 말합니다. 보이는 걸 전부 줄 세우죠. 붓질, 안료, 캔버스 바탕. 마지막에 그림과 이름이 만나지 않으면 억지로 만나게 하지 않아요.
-MARIA: Io preparo la tabella, e mi permetto di fare una sola richiesta pratica: tre colonne, «condizione», «fonte», «grado». Se una riga non ha la fonte, la riga non esiste. E se qualcuno, per la fretta, vuole scrivere «mi pare», la riga va in fondo alla pagina con un asterisco rosso.
-> 저는 표를 준비하겠어요, 실무적인 요청은 하나만요. 세 칸, «조건», «출처», «등급»입니다. 출처가 없는 줄은 존재하지 않는 줄이에요. 그리고 누가 급해서 «그런 것 같다»라고 쓰고 싶어 하면, 그 줄은 빨간 별표를 달고 페이지 맨 아래로 갑니다.
-LUCA: Prima di cominciare vorrei dire una cosa, e la dico qui, davanti a tutti, perché è meglio che io la dica adesso che a mezzanotte. Giovedì sono stato invitato da una persona che conosce il mio indirizzo di lavoro e quello di Vittoria. Per quanto io abbia voglia di sapere chi è, e ne ho tanta, il mio desiderio non può diventare una fonte.
-> 시작하기 전에 한 가지 말하고 싶고, 자정에 말하는 것보다 지금 모두 앞에서 말하는 게 낫겠어요. 목요일에 저를 초대한 사람은 제 업무 주소와 비토리아의 주소를 알고 있습니다. 그 사람이 누군지 알고 싶은 마음이 아무리 커도, 그리고 정말 크지만, 제 욕망이 출처가 될 수는 없어요.
-VITTORIA: Parole da mettere in cornice, e anche da incollare dietro l'orecchio. Ricordiamoci che l'unico dato che abbiamo di prima mano è la lettera, cioè il modo in cui qualcuno ha scelto di scrivere a noi. Da lì partiamo. Marta, la lavagna è tua.
-> 액자에 넣을 만한 말이고, 귀 뒤에 붙여 둘 만한 말이기도 해. 우리가 가진 유일한 1차 자료는 편지, 곧 누군가가 우리에게 어떻게 쓰기로 했는가라는 걸 기억하자. 거기서 출발한다. 마르타, 칠판은 네 거야.
-LUCA: Una precisazione per il registro, così nessuno dovrà ricostruirla a memoria: l'appuntamento è confermato. Ho scritto la risposta con Graziani accanto, tre righe in tutto, ed è arrivata la conferma con la stessa carta e lo stesso inchiostro blu: giovedì ventidue luglio, alle diciassette, senza autista e senza macchina. Abbiamo tre giorni, e dopo il portone non avremo più nessuna stanza in cui contare i nomi.
-> 기록부에 남길 정리가 하나 있어요. 나중에 아무도 기억에 의존해 복원하지 않도록요. 약속은 확정됐습니다. 그라치아니를 옆에 두고 답장을 세 줄로 썼고, 같은 종이와 같은 파란 잉크로 확인이 왔습니다. 7월 22일 목요일 17시, 운전기사도 차도 없이. 사흘이 있고, 그 정문을 지나면 이름을 세어 볼 방은 더 없어요.
-VITTORIA: Tre giorni sono una lunghezza ragionevole per fare un lavoro serio e una lunghezza crudele per aspettare. Mangiamo bene, dormiamo e lavoriamo con metodo, perché un uomo che si presenta con una lettera così pulita e con una data che conferma con tanta cortesia ha già deciso che noi saremo puntuali.
-> 사흘은 진지한 일을 하기엔 합리적인 길이이고 기다리기엔 잔인한 길이야. 잘 먹고, 자고, 방법을 갖고 일하자. 이렇게 깨끗한 편지를 보내고 날짜를 이토록 정중하게 확인해 주는 사람은 이미 우리가 시간을 지킬 거라고 결정해 둔 사람이니까.
-FOSSATI: Allora scriviamo le righe di partenza, e le divido in due gruppi per non confonderle. Gruppo uno, quello che sappiamo da fonti nostre: la lettera, la carta con la lanterna, la calligrafia con la L ad uncino, il tono. Gruppo due, quello che ci ha detto Torrisi nel verbale: un signore sui settanta, educato, con la sciarpa grigia e la penna blu. Il gruppo due ha un grado più basso, perché Torrisi ha tutti i motivi per dire qualcosa di comodo.
-> 그럼 출발점 줄을 쓰고, 헷갈리지 않게 두 묶음으로 나눌게요. 묶음 1은 우리 자신의 출처에서 아는 것: 편지, 등불이 있는 종이, 갈고리 L 필적, 어조. 묶음 2는 토리시가 조서에서 말한 것: 일흔 즈음의, 예의 바른, 회색 목도리에 파란 펜을 쓰는 신사. 묶음 2는 등급이 한 단계 낮습니다. 토리시에게는 편한 말을 할 이유가 충분하니까요.
-EVA: E io noto una cosa che non dice la lavagna: tutte e due le liste parlano di un uomo che scrive a mano. Chi scrive a mano e usa carta di trentaquattro anni fa conserva, non butta. Una persona così ha quasi certamente un archivio personale, e le persone con un archivio personale lasciano ovunque piccole tracce pubbliche, anche senza volerlo.
-> 그리고 칠판에 없는 걸 하나 알아챘어요. 두 목록 모두 손으로 쓰는 남자 이야기예요. 손으로 쓰고 34년 된 종이를 쓰는 사람은 버리지 않고 보관합니다. 그런 사람은 거의 틀림없이 개인 기록 보관소가 있고, 개인 기록 보관소가 있는 사람은 의도하지 않아도 곳곳에 작은 공개 흔적을 남겨요.
-FOSSATI: Esattamente. Chi conserva lascia indice, ringraziamenti, dediche, annuari. Ed è lì che oggi andiamo a leggere, con calma e con una condizione precisa: tutto quello che apriamo è pubblico e legale, e ogni passaggio finisce nel registro della sala quattordici. Se un giorno qualcuno ci chiederà come abbiamo trovato questo nome, dovremo poter rispondere con un elenco di biblioteche.
-> 바로 그렇습니다. 보관하는 사람은 색인, 감사의 말, 헌사, 연감을 남겨요. 오늘 우리가 읽으러 가는 곳이 거기이고, 조건은 분명합니다. 열람하는 건 전부 공개되어 있고 합법이며, 모든 단계가 14호실 기록부에 남는다는 것. 언젠가 누가 우리가 이 이름을 어떻게 찾았느냐고 물으면, 도서관 목록으로 대답할 수 있어야 해요.
+FOSSATI: Buongiorno a tutti, e prima che qualcuno dica «questa volta ci pensa Marta a dirci chi è»: no.
+> 안녕하세요, 모두. 그리고 누가 «이번엔 마르타가 누군지 알려 주겠지»라고 말하기 전에 말해 둡니다. 아닙니다.
+FOSSATI: Oggi non cerchiamo un nome, cerchiamo una condizione.
+> 오늘 우리는 이름을 찾지 않고 조건을 찾습니다.
+FOSSATI: L'invito dice «il Presidente», e noi partiamo dalla parola, perché una parola scritta da una persona seria dice sempre più di quanto vorrebbe.
+> 초대장에는 «대통령»이라고 쓰여 있고, 우리는 그 단어에서 출발합니다. 진지한 사람이 쓴 단어는 본인이 의도한 것보다 늘 더 많은 걸 말해 주니까요.
+LUCA: Posso fare il primo commento da quello che riceve gli inviti?
+> 초대장을 받는 사람으로서 첫 논평을 해도 될까요?
+LUCA: «Presidente» con la maiuscola è una parola da tribunale prima che da azienda:
+> «Presidente»를 대문자로 쓰는 건 회사보다 법정에 가까운 말투예요.
+LUCA: in un'azienda si dice «presidente» e si tende a dire «il dottore».
+> 회사에서는 «presidente»라고 쓰고 보통 «박사님»이라고 부르니까요.
+LUCA: Chi scrive «il Presidente» di sé in terza persona è abituato a essere chiamato così da chi sta in piedi, mentre lui sta seduto.
+> 자신을 3인칭으로 «대통령»이라고 쓰는 사람은, 남들은 서 있고 자기는 앉아 있는 상황에서 그렇게 불리는 데 익숙한 사람입니다.
+FOSSATI: Annotato, e lo scrivo in matita come ipotesi uno: linguaggio da collegio giudicante, non da consiglio di amministrazione. Ma ricordate la regola della casa: «un indizio non è una prova».
+> 기록했어요, 가설 1로 연필로 적습니다. 이사회가 아니라 재판부의 어법이라는 것. 하지만 이 집의 규칙을 기억하세요. «un indizio non è una prova»,
+FOSSATI: Un indizio è una freccia che indica una direzione, e una direzione non è un indirizzo.
+> 정황은 증거가 아닙니다. 정황은 방향을 가리키는 화살표이고, 방향이 곧 주소는 아니니까요.
+VITTORIA: E la mia regola, che è più vecchia della tua e molto meno elegante: chi lavora per sottrazione non sbaglia quasi mai la dieta.
+> 그리고 내 규칙은 네 규칙보다 오래됐고 훨씬 덜 우아해. 빼면서 일하는 사람은 식단에서 거의 틀리지 않아.
+VITTORIA: Marta, cerchiamo una condizione e poi contiamo quante persone la soddisfano.
+> 마르타, 우리는 조건을 정하고 그 조건을 만족하는 사람이 몇 명인지 센다.
+VITTORIA: Se sono tremila, abbiamo sbagliato la condizione; se sono tre, abbiamo un tavolo; se è una sola, dobbiamo avere paura di noi stessi.
+> 삼천 명이면 조건을 잘못 정한 거고, 세 명이면 식탁이 하나 생기는 거고, 딱 한 명이면 우리 자신을 두려워해야 해.
+FOSSATI: Ecco il metodo in quattro mosse, e lo scrivo sulla lavagna con il pennarello nero, quello che non si cancella per sbaglio.
+> 방법은 네 동작입니다. 지워지지 않는 검은 매직으로 칠판에 적을게요.
+FOSSATI: Primo: formulare la domanda come un insieme, non come un volto.
+> 첫째, 질문을 얼굴이 아니라 집합으로 만든다. 둘째, 공개 출처만 쓴다.
+FOSSATI: Secondo: usare solo fonti aperte, cioè quello che qualunque cittadino può leggere in una biblioteca o in un annuario.
+> 누구든 도서관이나 연감에서 읽을 수 있는 것들요.
+FOSSATI: Terzo: ogni riga ha una fonte, una data di consultazione e un grado, A, B o C.
+> 셋째, 모든 줄에 출처와 열람 날짜와 A, B, C 등급을 붙인다.
+FOSSATI: Quarto: alla fine si invita qualcuno a smontare la tesi.
+> 넷째, 마지막에는 누군가에게 그 가설을 부수게 한다.
+EVA: Posso aggiungere una quinta cosa dalla mia parte di carta?
+> 제 종이 쪽에서 다섯 번째를 하나 보태도 될까요?
+EVA: Le fonti aperte non sono tutte uguali: una sentenza pubblicata è un documento,
+> 공개 출처라고 다 같은 건 아닙니다.
+EVA: un articolo di giornale è un racconto, un ricordo di un collega è una voce.
+> 공개된 판결문은 문서이고, 신문 기사는 이야기이고, 동료의 기억은 소문이에요.
+EVA: In archivio impariamo a dare a ognuno il suo scaffale, e poi a non mescolare gli scaffali per fare più in fretta.
+> 기록보관소에서는 각각에게 제 서가를 주고, 서둘러 처리하겠다고 서가를 섞지 않는 걸 배웁니다.
+DARIO: Traduzione per i non iniziati: se la ricetta dice «un cucchiaio di sale»,
+> 문외한을 위한 번역입니다. 레시피에 «소금 한 숟가락»이라고 쓰여 있으면,
+DARIO: non gli si mettono due cucchiaini di zucchero perché ci piace il dolce.
+> 우리가 단 걸 좋아한다고 설탕 두 찻숟가락을 넣지는 않는다는 거예요.
+DARIO: Il bello di questo metodo è che a nessuno è permesso inventare l'ingrediente,
+> 이 방법의 좋은 점은 누구도 재료를 지어낼 수 없다는 것이고,
+DARIO: e il brutto è che a pranzo ci tocca fare tutto di corsa.
+> 나쁜 점은 점심 때 우리가 전부 허둥지둥한다는 거죠.
+CAMILLA: Io vengo dal mondo dei dipinti, dove si fa lo stesso lavoro in un altro modo:
+> 저는 그림 세계에서 왔는데, 거기서도 같은 일을 다른 방식으로 해요.
+CAMILLA: davanti a un quadro senza firma non si dice «è di tizio», si dice «compatibile con una bottega,
+> 서명 없는 그림 앞에서는 «누구 거다»라고 하지 않고 «어느 공방, 어느 시기,
+CAMILLA: con un periodo, con una mano».
+> 어느 손과 양립 가능하다»라고 말합니다.
+CAMILLA: E si mette in fila tutto quello che si vede: le pennellate, i pigmenti, la preparazione della tela.
+> 보이는 걸 전부 줄 세우죠. 붓질, 안료, 캔버스 바탕.
+CAMILLA: Se alla fine il quadro e il nome non si incontrano, non si forza l'incontro.
+> 마지막에 그림과 이름이 만나지 않으면 억지로 만나게 하지 않아요.
+MARIA: Io preparo la tabella, e mi permetto di fare una sola richiesta pratica: tre colonne, «condizione», «fonte», «grado».
+> 저는 표를 준비하겠어요, 실무적인 요청은 하나만요. 세 칸, «조건», «출처», «등급»입니다.
+MARIA: Se una riga non ha la fonte, la riga non esiste.
+> 출처가 없는 줄은 존재하지 않는 줄이에요.
+MARIA: E se qualcuno, per la fretta, vuole scrivere «mi pare», la riga va in fondo alla pagina con un asterisco rosso.
+> 그리고 누가 급해서 «그런 것 같다»라고 쓰고 싶어 하면, 그 줄은 빨간 별표를 달고 페이지 맨 아래로 갑니다.
+LUCA: Prima di cominciare vorrei dire una cosa, e la dico qui, davanti a tutti,
+> 시작하기 전에 한 가지 말하고 싶고, 자정에 말하는 것보다 지금
+LUCA: perché è meglio che io la dica adesso che a mezzanotte.
+> 모두 앞에서 말하는 게 낫겠어요.
+LUCA: Giovedì sono stato invitato da una persona che conosce il mio indirizzo di lavoro e quello di Vittoria.
+> 목요일에 저를 초대한 사람은 제 업무 주소와 비토리아의 주소를 알고 있습니다.
+LUCA: Per quanto io abbia voglia di sapere chi è, e ne ho tanta, il mio desiderio non può diventare una fonte.
+> 그 사람이 누군지 알고 싶은 마음이 아무리 커도, 그리고 정말 크지만, 제 욕망이 출처가 될 수는 없어요.
+VITTORIA: Parole da mettere in cornice, e anche da incollare dietro l'orecchio.
+> 액자에 넣을 만한 말이고, 귀 뒤에 붙여 둘 만한 말이기도 해.
+VITTORIA: Ricordiamoci che l'unico dato che abbiamo di prima mano è la lettera, cioè il modo in cui qualcuno ha scelto di scrivere a noi.
+> 우리가 가진 유일한 1차 자료는 편지, 곧 누군가가 우리에게 어떻게 쓰기로 했는가라는 걸 기억하자.
+VITTORIA: Da lì partiamo. Marta, la lavagna è tua.
+> 거기서 출발한다. 마르타, 칠판은 네 거야.
+LUCA: Una precisazione per il registro, così nessuno dovrà ricostruirla a memoria: l'appuntamento è confermato.
+> 기록부에 남길 정리가 하나 있어요. 나중에 아무도 기억에 의존해 복원하지 않도록요.
+LUCA: Ho scritto la risposta con Graziani accanto, tre righe in tutto,
+> 약속은 확정됐습니다.
+LUCA: ed è arrivata la conferma con la stessa carta e lo stesso inchiostro blu: giovedì ventidue luglio,
+> 그라치아니를 옆에 두고 답장을 세 줄로 썼고, 같은 종이와 같은 파란 잉크로 확인이 왔습니다.
+LUCA: alle diciassette, senza autista e senza macchina.
+> 7월 22일 목요일 17시,
+LUCA: Abbiamo tre giorni, e dopo il portone non avremo più nessuna stanza in cui contare i nomi.
+> 운전기사도 차도 없이. 사흘이 있고, 그 정문을 지나면 이름을 세어 볼 방은 더 없어요.
+VITTORIA: Tre giorni sono una lunghezza ragionevole per fare un lavoro serio e una lunghezza crudele per aspettare.
+> 사흘은 진지한 일을 하기엔 합리적인 길이이고 기다리기엔 잔인한 길이야.
+VITTORIA: Mangiamo bene, dormiamo e lavoriamo con metodo,
+> 잘 먹고, 자고, 방법을 갖고 일하자.
+VITTORIA: perché un uomo che si presenta con una lettera così pulita
+> 이렇게 깨끗한 편지를 보내고 날짜를 이토록 정중하게
+VITTORIA: e con una data che conferma con tanta cortesia ha già deciso che noi saremo puntuali.
+> 확인해 주는 사람은 이미 우리가 시간을 지킬 거라고 결정해 둔 사람이니까.
+FOSSATI: Allora scriviamo le righe di partenza, e le divido in due gruppi per non confonderle.
+> 그럼 출발점 줄을 쓰고, 헷갈리지 않게 두 묶음으로 나눌게요.
+FOSSATI: Gruppo uno, quello che sappiamo da fonti nostre: la lettera, la carta con la lanterna, la calligrafia con la L ad uncino, il tono.
+> 묶음 1은 우리 자신의 출처에서 아는 것: 편지, 등불이 있는 종이, 갈고리 L 필적, 어조.
+FOSSATI: Gruppo due, quello che ci ha detto Torrisi nel verbale: un signore sui settanta, educato, con la sciarpa grigia e la penna blu.
+> 묶음 2는 토리시가 조서에서 말한 것: 일흔 즈음의, 예의 바른, 회색 목도리에 파란 펜을 쓰는 신사.
+FOSSATI: Il gruppo due ha un grado più basso, perché Torrisi ha tutti i motivi per dire qualcosa di comodo.
+> 묶음 2는 등급이 한 단계 낮습니다. 토리시에게는 편한 말을 할 이유가 충분하니까요.
+EVA: E io noto una cosa che non dice la lavagna: tutte e due le liste parlano di un uomo che scrive a mano.
+> 그리고 칠판에 없는 걸 하나 알아챘어요. 두 목록 모두 손으로 쓰는 남자 이야기예요.
+EVA: Chi scrive a mano e usa carta di trentaquattro anni fa conserva, non butta.
+> 손으로 쓰고 34년 된 종이를 쓰는 사람은 버리지 않고 보관합니다.
+EVA: Una persona così ha quasi certamente un archivio personale, e le persone con un archivio personale lasciano ovunque piccole tracce pubbliche, anche senza volerlo.
+> 그런 사람은 거의 틀림없이 개인 기록 보관소가 있고, 개인 기록 보관소가 있는 사람은 의도하지 않아도 곳곳에 작은 공개 흔적을 남겨요.
+FOSSATI: Esattamente. Chi conserva lascia indice, ringraziamenti, dediche, annuari.
+> 바로 그렇습니다. 보관하는 사람은 색인,
+FOSSATI: Ed è lì che oggi andiamo a leggere, con calma e con una condizione precisa:
+> 감사의 말, 헌사, 연감을 남겨요. 오늘 우리가 읽으러 가는 곳이 거기이고, 조건은 분명합니다.
+FOSSATI: tutto quello che apriamo è pubblico e legale, e ogni passaggio finisce nel registro della sala quattordici.
+> 열람하는 건 전부 공개되어 있고 합법이며, 모든 단계가 14호실 기록부에 남는다는 것.
+FOSSATI: Se un giorno qualcuno ci chiederà come abbiamo trovato questo nome, dovremo poter rispondere con un elenco di biblioteche.
+> 언젠가 누가 우리가 이 이름을 어떻게 찾았느냐고 물으면, 도서관 목록으로 대답할 수 있어야 해요.
 
 # SCENE 2 — I QUATTRO CRITERI
-MARIA: Per i verbali aggiungo un'abitudine mia: ogni criterio ha il suo «perché», scritto in una riga sola, a sinistra. Se, tra un mese, qualcuno ci chiede perché abbiamo scelto settantadue anni e non settanta, la risposta non deve essere «così ci sembrava», ma una frase con una fonte. La mia tabella ha la memoria lunga e la pazienza di una vecchia contabile.
-> 조서를 위해 제 습관을 하나 보태요. 모든 기준에는 «왜»가 있고, 한 줄로 왼쪽에 씁니다. 한 달 뒤 누가 왜 일흔이 아니라 일흔둘로 했느냐고 물으면 대답이 «그렇게 보여서»가 아니라 출처가 있는 문장이어야 하니까요. 제 표는 기억이 길고 늙은 회계사의 인내심이 있어요.
-EVA: Passiamo ai criteri, e li prendo dalla carta più che dalla memoria. Primo criterio: magistrato, in pensione. Lo deduciamo da «il Presidente» e dall'abitudine di scrivere un invito come si scrive un dispositivo, breve, con un verbo al presente e una conseguenza. Secondo: età tra i settantacinque e gli ottanta, perché Torrisi dice «sui settanta» a due anni di distanza e un testimone tende a sottostimare.
-> 기준으로 넘어갈게요. 기억보다 종이에서 가져옵니다. 첫째 기준, 은퇴한 법관. «대통령»이라는 호칭, 그리고 초대장을 주문처럼, 곧 현재형 동사 하나와 결과 하나로 짧게 쓰는 습관에서 추론한 거예요. 둘째, 75세에서 80세 사이. 토리시가 2년 전 시점에 «일흔 즈음»이라고 했는데 증인은 보통 나이를 낮게 보니까요.
-DARIO: Scusa Eva, ma perché dici «tende a sottostimare»? A me pare che se un signore ha una sciarpa, un gilet e una penna stilografica, tutti lo vedono più vecchio, non più giovane.
-> 미안해요 에바, 왜 «낮게 보는 경향이 있다»고 해요? 제가 보기엔 목도리에 조끼에 만년필까지 갖춘 신사는 다들 더 늙어 보지, 더 젊게 보진 않는데요.
-EVA: Bella obiezione, e infatti il grado è B e non A. Ma in Brera Torrisi lo ha incontrato di sera, in un caffè, con luce bassa, e quando una persona ben curata e di buona postura parla con voce calma, noi la collochiamo in un decennio più giovane. È un effetto documentato in molti verbali, non una certezza: quindi allarghiamo il margine invece di restringerlo.
-> 좋은 반론이에요, 그래서 등급은 A가 아니라 B예요. 하지만 토리시는 브레라의 카페에서 저녁에, 어두운 조명 아래 그를 만났고, 몸가짐이 단정한 사람이 차분한 목소리로 말하면 우리는 그를 열 살쯤 젊게 보곤 해요. 많은 조서에서 기록된 효과이지 확실한 건 아니고, 그래서 범위를 좁히지 않고 넓힙니다.
-MARIA: Allora segno il criterio due come «età compresa tra i settantadue e gli ottantacinque», fonte «verbale Torrisi, una dichiarazione», grado B meno. Che cosa è il terzo?
-> 그럼 기준 2는 «72세에서 85세 사이», 출처 «토리시 조서, 진술 1건», 등급 B 마이너스로 적을게요. 셋째는 뭐죠?
-EVA: Il terzo è il più importante e anche il più rischioso: avere sentenze, o ruoli, o cariche, che lo mettano in contatto con la stagione in cui nascono la carta del 1993 e il «Maestro». Dobbiamo cercare qualcuno che nel 1993 fosse già abbastanza alto da avere voce in un collegio e abbastanza vicino a Marinelli da conoscerne le abitudini. Quarto criterio: Roma. Perché la lettera arriva a Roma, la persona sa dove abita Vittoria, e le persone anziane non mandano le buste lontano dal proprio quartiere.
-> 셋째가 가장 중요하고 가장 위험하기도 해요. 1993년의 종이와 «마에스트로»가 태어난 시절과 닿는 판결이나 직책이나 보직이 있어야 합니다. 1993년에 이미 재판부에서 발언권이 있을 만큼 높았고, 마리넬리의 습관을 알 만큼 가까웠던 사람을 찾아야 해요. 넷째 기준은 로마. 편지가 로마로 왔고, 그 사람이 비토리아의 거주지를 알고 있고, 노인은 봉투를 자기 동네에서 멀리 보내지 않으니까요.
-LUCA: Posso introdurre una cautela? Il «quartiere» è una scorciatoia mentale. Il vecchio con il cappello che ha portato la busta può essere un autista, un giardiniere, un nipote, e può abitare ovunque. La persona che scrive può avere una casa a Roma e una al mare, e a Roma può stare soltanto d'inverno. Teniamo il quarto criterio, ma gli diamo la C.
-> 신중론을 하나 넣어도 될까요? «동네»는 사고의 지름길이에요. 봉투를 가져온 모자 쓴 노인은 운전기사일 수도, 정원사일 수도, 손자일 수도 있고 어디에 살아도 됩니다. 편지를 쓴 사람은 로마에 집이 있고 바다에도 집이 있어서, 로마에는 겨울에만 있을 수도 있어요. 네 번째 기준은 유지하되 C를 줍시다.
-FOSSATI: Accolgo la correzione e la scrivo. Quindi: criterio quattro, Roma, grado C, e se per una ragione qualunque il primo nome che troveremo abita a Bologna, non lo scartiamo, lo teniamo in coda. Il metodo è questo, e fa un po' male: serve più a dire quello che non sappiamo che a dire quello che sappiamo.
-> 정정을 받아들여 적어요. 그래서 기준 4는 로마, 등급 C. 만약 우리가 찾는 첫 이름이 볼로냐에 산다 해도 버리지 않고 뒤에 둡니다. 이게 방법이고 조금 아픕니다. 아는 걸 말하기보다 모르는 걸 말하는 데 더 쓸모가 있으니까요.
-MARIA: Perfetto, e adesso ho una domanda da contabile: come si cercano i magistrati andati in pensione senza usare niente di segreto? Mi viene in mente soltanto Internet, e Internet è una cosa che ti dà tutto e non ti dà niente.
-> 좋습니다, 이제 회계 담당의 질문이에요. 비밀 자료를 전혀 쓰지 않고 은퇴한 법관들을 어떻게 찾죠? 제 머리에는 인터넷밖에 안 떠오르는데, 인터넷은 전부 주면서 아무것도 안 주는 물건이잖아요.
-EVA: Le fonti sono tre, tutte di carta e tutte pubbliche. La prima è l'annuario dei collocamenti a riposo, che si legge nella Gazzetta e nelle pubblicazioni degli organi di autogoverno: nome, ruolo, data di cessazione. La seconda è la raccolta delle sentenze pubblicate, dove nel «collegio» compaiono presidente, relatore ed estensore. La terza sono le riviste giuridiche e le opere in ricordo di un collega, dove si scrivono dediche e ringraziamenti.
-> 출처는 셋이고 모두 종이이며 모두 공개되어 있어요. 첫째는 퇴직 발령 연감으로, 관보와 자치기구 간행물에서 볼 수 있고 이름, 직책, 퇴직 날짜가 나옵니다. 둘째는 공개된 판결 모음으로, «재판부»에 재판장, 주심, 기안자의 이름이 나와요. 셋째는 법률 학술지와 동료를 기리는 기념집으로, 거기에 헌사와 감사의 말이 쓰여 있습니다.
-DARIO: Il che significa, in cucina, che abbiamo una dispensa, un frigorifero e una cantina. E con quelli, signori, si fa una cena intera senza dover scassinare la porta del vicino.
-> 부엌으로 말하면 식료품 저장실, 냉장고, 지하 저장고가 있다는 뜻이에요. 그걸로, 여러분, 이웃집 문을 따지 않고도 저녁 한 상을 차릴 수 있습니다.
-FOSSATI: Giacomo ci aiuta con una cosa precisa: non cerca niente di nascosto, non entra in nessuna banca dati riservata. Prende le pubblicazioni digitalizzate delle sentenze e fa girare una ricerca per nome sulla parola «presidente di sezione», sull'intervallo di anni, sulla città. Il risultato è una lista di nomi, e i nomi sono un'altra cosa dagli uomini.
-> 자코모는 정확한 일 하나로 돕습니다. 숨은 건 아무것도 찾지 않고 비공개 데이터베이스에도 들어가지 않아요. 디지털화된 공개 판결 자료를 가져다가 «부장 판사»라는 말, 연도 구간, 도시로 이름 검색을 돌립니다. 결과는 이름 목록이고, 이름은 사람과는 다른 것이에요.
-TESTA: Lo faccio, ma lo dico subito: se mi chiedete di scrivere un programma che indovini chi è «il cattivo», io lo spengo. Un programma che cerca una parola dà una lista, e la lista è piena di brave persone con la stessa carica. Alla fine sarà sempre l'umano a mettere il dito su un nome, e quel dito dovrà tremare almeno un secondo.
-> 합니다. 하지만 먼저 말해 둬요. «악당이 누구인지 맞히는» 프로그램을 짜라고 하면 끄겠습니다. 단어를 찾는 프로그램은 목록을 주고, 그 목록은 같은 직책을 가진 선량한 사람들로 가득합니다. 결국 어떤 이름에 손가락을 얹는 건 사람이고, 그 손가락은 적어도 1초는 떨려야 해요.
-VITTORIA: La frase del giorno è tua, Giacomo, e la trascrivo sul foglio dei pranzi. Vi ricordo che sulla lista finale non avremo «il colpevole», avremo «le persone compatibili con le condizioni»: parole di questo tipo non si dicono per prudenza di stile, si dicono perché poi qualcuno potrebbe leggerle in un'aula.
-> 오늘의 문장은 자코모 거야, 점심 메모지에 옮겨 적을게. 최종 목록에는 «범인»이 없고 «조건과 양립하는 사람들»이 있을 거라는 걸 상기시키자. 이런 말씨는 문체상의 조심이 아니라, 나중에 누가 법정에서 읽을지도 모르기 때문이야.
-TESTA: Tre ore e vi porto la lista, con un asterisco per ogni nome che compare in più di una fonte. E se per caso trovo un solo nome che compare in tutte e tre, non lo dico: lo guardo e vado a prendere un caffè.
-> 세 시간이면 목록을 가져옵니다. 출처 하나 이상에 나오는 이름마다 별표 하나씩 붙여서요. 만약 세 곳 모두에 나오는 이름 하나를 찾으면 말하지 않을 거예요. 쳐다보다가 커피를 마시러 갑니다.
+MARIA: Per i verbali aggiungo un'abitudine mia: ogni criterio ha il suo «perché», scritto in una riga sola, a sinistra.
+> 조서를 위해 제 습관을 하나 보태요. 모든 기준에는 «왜»가 있고, 한 줄로 왼쪽에 씁니다.
+MARIA: Se, tra un mese, qualcuno ci chiede perché abbiamo scelto settantadue anni e non settanta,
+> 한 달 뒤 누가 왜 일흔이 아니라 일흔둘로 했느냐고 물으면
+MARIA: la risposta non deve essere «così ci sembrava», ma una frase con una fonte.
+> 대답이 «그렇게 보여서»가 아니라 출처가 있는 문장이어야 하니까요.
+MARIA: La mia tabella ha la memoria lunga e la pazienza di una vecchia contabile.
+> 제 표는 기억이 길고 늙은 회계사의 인내심이 있어요.
+EVA: Passiamo ai criteri, e li prendo dalla carta più che dalla memoria. Primo criterio: magistrato, in pensione.
+> 기준으로 넘어갈게요. 기억보다 종이에서 가져옵니다. 첫째 기준, 은퇴한 법관.
+EVA: Lo deduciamo da «il Presidente» e dall'abitudine di scrivere un invito come si scrive un dispositivo, breve,
+> «대통령»이라는 호칭, 그리고 초대장을 주문처럼, 곧 현재형 동사 하나와 결과 하나로
+EVA: con un verbo al presente e una conseguenza.
+> 짧게 쓰는 습관에서 추론한 거예요.
+EVA: Secondo: età tra i settantacinque e gli ottanta, perché Torrisi dice «sui settanta» a due anni di distanza e un testimone tende a sottostimare.
+> 둘째, 75세에서 80세 사이. 토리시가 2년 전 시점에 «일흔 즈음»이라고 했는데 증인은 보통 나이를 낮게 보니까요.
+DARIO: Scusa Eva, ma perché dici «tende a sottostimare»?
+> 미안해요 에바, 왜 «낮게 보는 경향이 있다»고 해요?
+DARIO: A me pare che se un signore ha una sciarpa, un gilet e una penna stilografica, tutti lo vedono più vecchio, non più giovane.
+> 제가 보기엔 목도리에 조끼에 만년필까지 갖춘 신사는 다들 더 늙어 보지, 더 젊게 보진 않는데요.
+EVA: Bella obiezione, e infatti il grado è B e non A.
+> 좋은 반론이에요, 그래서 등급은 A가 아니라 B예요.
+EVA: Ma in Brera Torrisi lo ha incontrato di sera, in un caffè, con luce bassa,
+> 하지만 토리시는 브레라의 카페에서 저녁에, 어두운 조명 아래 그를 만났고,
+EVA: e quando una persona ben curata e di buona postura parla con voce calma,
+> 몸가짐이 단정한 사람이 차분한 목소리로 말하면 우리는
+EVA: noi la collochiamo in un decennio più giovane.
+> 그를 열 살쯤 젊게 보곤 해요.
+EVA: È un effetto documentato in molti verbali, non una certezza: quindi allarghiamo il margine invece di restringerlo.
+> 많은 조서에서 기록된 효과이지 확실한 건 아니고, 그래서 범위를 좁히지 않고 넓힙니다.
+MARIA: Allora segno il criterio due come «età compresa tra i settantadue e gli ottantacinque», fonte «verbale Torrisi, una dichiarazione», grado B meno.
+> 그럼 기준 2는 «72세에서 85세 사이», 출처 «토리시 조서, 진술 1건», 등급 B 마이너스로 적을게요.
+MARIA: Che cosa è il terzo?
+> 셋째는 뭐죠?
+EVA: Il terzo è il più importante e anche il più rischioso: avere sentenze, o ruoli, o cariche,
+> 셋째가 가장 중요하고 가장 위험하기도 해요. 1993년의 종이와 «마에스트로»가
+EVA: che lo mettano in contatto con la stagione in cui nascono la carta del 1993 e il «Maestro».
+> 태어난 시절과 닿는 판결이나 직책이나 보직이 있어야 합니다.
+EVA: Dobbiamo cercare qualcuno che nel 1993 fosse già abbastanza alto da avere voce in un collegio e abbastanza vicino a Marinelli da conoscerne le abitudini. Quarto criterio: Roma.
+> 1993년에 이미 재판부에서 발언권이 있을 만큼 높았고, 마리넬리의 습관을 알 만큼 가까웠던 사람을 찾아야 해요. 넷째 기준은 로마.
+EVA: Perché la lettera arriva a Roma, la persona sa dove abita Vittoria, e le persone anziane non mandano le buste lontano dal proprio quartiere.
+> 편지가 로마로 왔고, 그 사람이 비토리아의 거주지를 알고 있고, 노인은 봉투를 자기 동네에서 멀리 보내지 않으니까요.
+LUCA: Posso introdurre una cautela? Il «quartiere» è una scorciatoia mentale.
+> 신중론을 하나 넣어도 될까요? «동네»는 사고의 지름길이에요.
+LUCA: Il vecchio con il cappello che ha portato la busta può essere un autista, un giardiniere, un nipote, e può abitare ovunque.
+> 봉투를 가져온 모자 쓴 노인은 운전기사일 수도, 정원사일 수도, 손자일 수도 있고 어디에 살아도 됩니다.
+LUCA: La persona che scrive può avere una casa a Roma e una al mare, e a Roma può stare soltanto d'inverno.
+> 편지를 쓴 사람은 로마에 집이 있고 바다에도 집이 있어서, 로마에는 겨울에만 있을 수도 있어요.
+LUCA: Teniamo il quarto criterio, ma gli diamo la C.
+> 네 번째 기준은 유지하되 C를 줍시다.
+FOSSATI: Accolgo la correzione e la scrivo. Quindi: criterio quattro, Roma, grado C,
+> 정정을 받아들여 적어요. 그래서 기준 4는 로마,
+FOSSATI: e se per una ragione qualunque il primo nome che troveremo abita a Bologna, non lo scartiamo, lo teniamo in coda.
+> 등급 C. 만약 우리가 찾는 첫 이름이 볼로냐에 산다 해도 버리지 않고 뒤에 둡니다.
+FOSSATI: Il metodo è questo, e fa un po' male: serve più a dire quello che non sappiamo che a dire quello che sappiamo.
+> 이게 방법이고 조금 아픕니다. 아는 걸 말하기보다 모르는 걸 말하는 데 더 쓸모가 있으니까요.
+MARIA: Perfetto, e adesso ho una domanda da contabile: come si cercano i magistrati andati in pensione senza usare niente di segreto?
+> 좋습니다, 이제 회계 담당의 질문이에요. 비밀 자료를 전혀 쓰지 않고 은퇴한 법관들을 어떻게 찾죠?
+MARIA: Mi viene in mente soltanto Internet, e Internet è una cosa che ti dà tutto e non ti dà niente.
+> 제 머리에는 인터넷밖에 안 떠오르는데, 인터넷은 전부 주면서 아무것도 안 주는 물건이잖아요.
+EVA: Le fonti sono tre, tutte di carta e tutte pubbliche. La prima è l'annuario dei collocamenti a riposo,
+> 출처는 셋이고 모두 종이이며 모두 공개되어 있어요. 첫째는 퇴직 발령 연감으로,
+EVA: che si legge nella Gazzetta e nelle pubblicazioni degli organi di autogoverno: nome, ruolo, data di cessazione.
+> 관보와 자치기구 간행물에서 볼 수 있고 이름, 직책, 퇴직 날짜가 나옵니다.
+EVA: La seconda è la raccolta delle sentenze pubblicate, dove nel «collegio» compaiono presidente, relatore ed estensore.
+> 둘째는 공개된 판결 모음으로, «재판부»에 재판장, 주심, 기안자의 이름이 나와요.
+EVA: La terza sono le riviste giuridiche e le opere in ricordo di un collega, dove si scrivono dediche e ringraziamenti.
+> 셋째는 법률 학술지와 동료를 기리는 기념집으로, 거기에 헌사와 감사의 말이 쓰여 있습니다.
+DARIO: Il che significa, in cucina, che abbiamo una dispensa, un frigorifero e una cantina.
+> 부엌으로 말하면 식료품 저장실, 냉장고, 지하 저장고가 있다는 뜻이에요.
+DARIO: E con quelli, signori, si fa una cena intera senza dover scassinare la porta del vicino.
+> 그걸로, 여러분, 이웃집 문을 따지 않고도 저녁 한 상을 차릴 수 있습니다.
+FOSSATI: Giacomo ci aiuta con una cosa precisa: non cerca niente di nascosto, non entra in nessuna banca dati riservata.
+> 자코모는 정확한 일 하나로 돕습니다. 숨은 건 아무것도 찾지 않고 비공개 데이터베이스에도 들어가지 않아요.
+FOSSATI: Prende le pubblicazioni digitalizzate delle sentenze e fa girare una ricerca per nome sulla parola «presidente di sezione», sull'intervallo di anni, sulla città.
+> 디지털화된 공개 판결 자료를 가져다가 «부장 판사»라는 말, 연도 구간, 도시로 이름 검색을 돌립니다.
+FOSSATI: Il risultato è una lista di nomi, e i nomi sono un'altra cosa dagli uomini.
+> 결과는 이름 목록이고, 이름은 사람과는 다른 것이에요.
+TESTA: Lo faccio, ma lo dico subito: se mi chiedete di scrivere un programma che indovini chi è «il cattivo», io lo spengo.
+> 합니다. 하지만 먼저 말해 둬요. «악당이 누구인지 맞히는» 프로그램을 짜라고 하면 끄겠습니다.
+TESTA: Un programma che cerca una parola dà una lista, e la lista è piena di brave persone con la stessa carica.
+> 단어를 찾는 프로그램은 목록을 주고, 그 목록은 같은 직책을 가진 선량한 사람들로 가득합니다.
+TESTA: Alla fine sarà sempre l'umano a mettere il dito su un nome, e quel dito dovrà tremare almeno un secondo.
+> 결국 어떤 이름에 손가락을 얹는 건 사람이고, 그 손가락은 적어도 1초는 떨려야 해요.
+VITTORIA: La frase del giorno è tua, Giacomo, e la trascrivo sul foglio dei pranzi.
+> 오늘의 문장은 자코모 거야, 점심 메모지에 옮겨 적을게.
+VITTORIA: Vi ricordo che sulla lista finale non avremo «il colpevole», avremo «le persone compatibili con le condizioni»:
+> 최종 목록에는 «범인»이 없고 «조건과 양립하는 사람들»이 있을 거라는 걸 상기시키자.
+VITTORIA: parole di questo tipo non si dicono per prudenza di stile, si dicono perché poi qualcuno potrebbe leggerle in un'aula.
+> 이런 말씨는 문체상의 조심이 아니라, 나중에 누가 법정에서 읽을지도 모르기 때문이야.
+TESTA: Tre ore e vi porto la lista, con un asterisco per ogni nome che compare in più di una fonte.
+> 세 시간이면 목록을 가져옵니다. 출처 하나 이상에 나오는 이름마다 별표 하나씩 붙여서요.
+TESTA: E se per caso trovo un solo nome che compare in tutte e tre, non lo dico:
+> 만약 세 곳 모두에 나오는 이름 하나를 찾으면 말하지 않을 거예요.
+TESTA: lo guardo e vado a prendere un caffè.
+> 쳐다보다가 커피를 마시러 갑니다.
 
 # SCENE 3 — I BISCOTTI DI EVA [일상]
-EVA: Venite, venite, che l'ora giusta per un biscotto è prima che la mente si pianti. Questi li ho sfornati stamattina alle cinque e mezza, con il forno che ormai conosco come un vecchio cane: mandorle intere, scorza di limone e un cucchiaio di vin santo nell'impasto. Servitevi senza complimenti, e non ditemi che è tardi per il dolce, perché per i biscotti non esiste un'ora sbagliata.
-> 오세요, 오세요. 비스코티 먹기 좋은 시간은 머리가 막히기 전이에요. 이건 오늘 아침 다섯 시 반에 구웠어요. 이제 늙은 개처럼 훤히 아는 오븐으로요. 통아몬드에 레몬 껍질, 반죽에 빈산토 한 숟가락. 사양 말고 드세요. 디저트 먹기엔 늦었다고도 하지 마세요, 비스코티에 틀린 시간은 없으니까요.
-DARIO: Eva, io sono qui in veste di critico e di volontario: il primo biscotto è per la scienza, il secondo è per verificare che il primo non fosse un caso, il terzo è per scrupolo professionale. E questo, scusate, lo intingo nel caffè, perché senza intingere è un'opera incompiuta.
-> 에바, 저는 비평가이자 자원봉사자로 왔어요. 첫 번째 비스코티는 과학을 위해, 두 번째는 첫 번째가 우연이 아니었는지 확인하려고, 세 번째는 직업적 양심 때문에요. 그리고 이건 실례지만 커피에 적셔 먹겠습니다. 적시지 않으면 미완성 작품이니까요.
-CAMILLA: Sono i migliori che abbia mai mangiato in questo palazzo, e lo dico da persona che non fa complimenti per educazione. Il vin santo si sente appena, come una nota sotto la melodia, e la scorza di limone non copre le mandorle. Mi dai la ricetta, o è un segreto d'archivio da custodire con la chiave?
-> 이 건물에서 먹어 본 것 중 최고예요. 예의상 칭찬하는 사람이 아닌 제가 말하는 거예요. 빈산토는 멜로디 밑의 음처럼 겨우 느껴지고, 레몬 껍질이 아몬드를 덮지 않아요. 레시피 주실래요, 아니면 열쇠로 지켜야 하는 기록 보관소의 비밀인가요?
-EVA: Non c'è nessun segreto, ma una regola sì: l'impasto va cotto due volte, prima in un filone e poi a fette, e a metà strada bisogna avere il coraggio di spegnere il forno e di aspettare. Mia nonna diceva che un biscotto è come una buona pratica d'ufficio, perché ha bisogno di due passaggi e di una pausa in mezzo. Mia sorella Lidia, che insegnava in una scuola di Ancona, la ripeteva ai suoi allievi con altre parole.
-> 비밀은 없고 규칙은 하나 있어요. 반죽은 두 번 굽는데, 먼저 긴 덩어리로, 그다음 얇게 썰어서요. 그리고 중간에 용기를 내서 오븐을 끄고 기다려야 합니다. 할머니는 비스코티가 좋은 사무 처리와 같다고 하셨어요. 두 단계와 그 사이의 쉼이 필요하니까요. 안코나의 학교에서 가르치던 언니 리디아는 학생들에게 같은 말을 다른 표현으로 해 주곤 했죠.
-LUCA: Di tutta la nostra tavolozza, questa è la regola che mi piace di più. Aspettare a metà strada, per me, è la cosa più difficile, e infatti l'ultimo arrivato in questa sala si è già servito il quarto biscotto senza accorgersene. Posso averne uno da portare con me per il viaggio di giovedì, o sarebbe una violazione del protocollo di Marta?
-> 우리 팔레트 전체 중에서 이게 제일 마음에 드는 규칙이에요. 중간에 기다리는 건 저에게 가장 어려운 일이고, 실제로 이 방의 막내는 어느새 네 번째 비스코티를 집었네요. 목요일 이동 길에 하나 가져가도 될까요, 아니면 마르타의 규정 위반일까요?
-FOSSATI: Un biscotto in una tasca non è un dispositivo di registrazione, quindi lo autorizzo con un verbale mentale. Ma il vin santo lo lasciamo qui, perché a una conversazione con una persona che non conosco io non vorrei far arrivare l'odore del vino.
-> 주머니 속 비스코티는 녹음 장치가 아니니까 머릿속 조서로 허가합니다. 하지만 빈산토는 여기 두세요. 제가 모르는 사람과의 대화에 포도주 냄새를 보내고 싶지는 않으니까요.
-FOSSATI: Non dite ai colleghi del terzo piano che a quest'ora la sala quattordici sembra un salotto di campagna, perché poi tutti vorranno una fetta di casa. Eva, la regola dei biscotti è anche una regola di sicurezza: la pausa è la parte del metodo che non si vede, e i tre minuti in cui nessuno parla di lavoro sono i tre minuti in cui il cervello rimette in ordine il resto.
-> 3층 동료들에게는 이 시간에 14호실이 시골 거실 같다고 말하지 마세요. 그러면 다들 집 한 조각을 원할 테니까요. 에바, 비스코티 규칙은 안전 규칙이기도 해요. 쉼은 방법의 보이지 않는 부분이고, 아무도 일 얘기를 하지 않는 3분은 뇌가 나머지를 정리하는 3분입니다.
-MARIA: Io non ho la mano per fare i biscotti, ma ho una tradizione di famiglia che si chiama «i dolci di Santa Caterina», e se mi date il tempo di una settimana li porto qui e li facciamo insieme. Sono più morbidi e più dolci, più adatti a una giornata in cui bisogna restare calmi.
-> 저는 비스코티를 구울 솜씨는 없지만, «산타 카테리나의 과자»라는 집안 전통이 있어요. 일주일만 주시면 가져와서 같이 먹겠습니다. 더 부드럽고 더 달아서, 침착해야 하는 날에 어울려요.
-EVA: Volentieri, ma intanto mi serve un favore di cucina: se qualcuno vuole portare il cesto dei biscotti a Giacomo, che lavora senza pranzare dalle sette di stamattina, gli faccia un giro con una tazza di caffè e una frase gentile. Un uomo che deve guardare un elenco di magistrati ha bisogno di zucchero più di tutti noi.
-> 기꺼이요. 그런데 부엌 일로 부탁 하나 있어요. 오늘 아침 일곱 시부터 점심도 안 먹고 일하는 자코모에게 누가 비스코티 바구니를 가져다주세요, 커피 한 잔과 다정한 말 한마디랑 같이요. 판사 명단을 봐야 하는 남자에게는 우리 누구보다 설탕이 필요합니다.
-DARIO: Vado io, ma con una condizione: mi lasciate la metà dei biscotti rimasti nel cestino. Giacomo è un uomo di scienza, e non gli fa male una dieta moderata, mentre io sono un uomo di fede, e la mia fede ha sempre un po' di fame.
-> 제가 갈게요. 단 조건이 있어요. 바구니에 남은 비스코티의 절반은 제 몫으로 남겨 주세요. 자코모는 과학의 사람이라 절제된 식단이 해롭지 않고, 저는 신앙의 사람이라 제 신앙은 늘 배가 조금 고프거든요.
-EVA: Accordato, ma ti avverto che li conto: ne ho sfornati quarantaquattro, e se a sera ne tornano meno di venti, faccio un verbale a Marta. Intanto, tutti a tavola con le carte: la pausa dura il tempo di un caffè, e dopo ci aspetta la sala delle riviste.
-> 합의됐어요. 하지만 경고해 두는데, 제가 세어 놓았어요. 마흔네 개를 구웠고, 저녁에 스무 개보다 적게 돌아오면 마르타에게 조서를 쓰겠어요. 그럼 다들 서류를 들고 식탁으로. 쉬는 시간은 커피 한 잔 시간이고, 그다음엔 학술지 열람실이 기다립니다.
-FOSSATI: E per una volta io mi unisco alla pausa, anche se la mia agenda segna «ore tredici, controllo registri». Dopo trent'anni di servizio ho capito che un registro letto con il biscotto in mano si legge meglio di un registro letto a digiuno. Passami il vassoio, Eva, e poi per favore passami anche il segreto della scorza.
-> 이번에는 저도 쉼에 합류합니다. 제 수첩에는 «13시 기록부 점검»이라고 적혀 있지만요. 30년을 근무하고 나서 알았어요. 비스코티를 손에 들고 읽는 기록부가 공복에 읽는 기록부보다 더 잘 읽힌다는 걸요. 쟁반 좀 건네줘요, 에바, 그리고 레몬 껍질의 비법도 건네주세요.
+EVA: Venite, venite, che l'ora giusta per un biscotto è prima che la mente si pianti.
+> 오세요, 오세요. 비스코티 먹기 좋은 시간은 머리가 막히기 전이에요.
+EVA: Questi li ho sfornati stamattina alle cinque e mezza,
+> 이건 오늘 아침 다섯 시 반에 구웠어요.
+EVA: con il forno che ormai conosco come un vecchio cane: mandorle intere,
+> 이제 늙은 개처럼 훤히 아는 오븐으로요.
+EVA: scorza di limone e un cucchiaio di vin santo nell'impasto.
+> 통아몬드에 레몬 껍질, 반죽에 빈산토 한 숟가락.
+EVA: Servitevi senza complimenti, e non ditemi che è tardi per il dolce, perché per i biscotti non esiste un'ora sbagliata.
+> 사양 말고 드세요. 디저트 먹기엔 늦었다고도 하지 마세요, 비스코티에 틀린 시간은 없으니까요.
+DARIO: Eva, io sono qui in veste di critico e di volontario: il primo biscotto è per la scienza,
+> 에바, 저는 비평가이자 자원봉사자로 왔어요. 첫 번째 비스코티는 과학을 위해,
+DARIO: il secondo è per verificare che il primo non fosse un caso, il terzo è per scrupolo professionale.
+> 두 번째는 첫 번째가 우연이 아니었는지 확인하려고, 세 번째는 직업적 양심 때문에요.
+DARIO: E questo, scusate, lo intingo nel caffè, perché senza intingere è un'opera incompiuta.
+> 그리고 이건 실례지만 커피에 적셔 먹겠습니다. 적시지 않으면 미완성 작품이니까요.
+CAMILLA: Sono i migliori che abbia mai mangiato in questo palazzo, e lo dico da persona che non fa complimenti per educazione.
+> 이 건물에서 먹어 본 것 중 최고예요. 예의상 칭찬하는 사람이 아닌 제가 말하는 거예요.
+CAMILLA: Il vin santo si sente appena, come una nota sotto la melodia, e la scorza di limone non copre le mandorle.
+> 빈산토는 멜로디 밑의 음처럼 겨우 느껴지고, 레몬 껍질이 아몬드를 덮지 않아요.
+CAMILLA: Mi dai la ricetta, o è un segreto d'archivio da custodire con la chiave?
+> 레시피 주실래요, 아니면 열쇠로 지켜야 하는 기록 보관소의 비밀인가요?
+EVA: Non c'è nessun segreto, ma una regola sì: l'impasto va cotto due volte,
+> 비밀은 없고 규칙은 하나 있어요. 반죽은 두 번 굽는데,
+EVA: prima in un filone e poi a fette,
+> 먼저 긴 덩어리로, 그다음 얇게 썰어서요.
+EVA: e a metà strada bisogna avere il coraggio di spegnere il forno e di aspettare.
+> 그리고 중간에 용기를 내서 오븐을 끄고 기다려야 합니다.
+EVA: Mia nonna diceva che un biscotto è come una buona pratica d'ufficio, perché ha bisogno di due passaggi e di una pausa in mezzo.
+> 할머니는 비스코티가 좋은 사무 처리와 같다고 하셨어요. 두 단계와 그 사이의 쉼이 필요하니까요.
+EVA: Mia sorella Lidia, che insegnava in una scuola di Ancona, la ripeteva ai suoi allievi con altre parole.
+> 안코나의 학교에서 가르치던 언니 리디아는 학생들에게 같은 말을 다른 표현으로 해 주곤 했죠.
+LUCA: Di tutta la nostra tavolozza, questa è la regola che mi piace di più.
+> 우리 팔레트 전체 중에서 이게 제일 마음에 드는 규칙이에요.
+LUCA: Aspettare a metà strada, per me, è la cosa più difficile,
+> 중간에 기다리는 건 저에게 가장 어려운 일이고,
+LUCA: e infatti l'ultimo arrivato in questa sala si è già servito il quarto biscotto senza accorgersene.
+> 실제로 이 방의 막내는 어느새 네 번째 비스코티를 집었네요.
+LUCA: Posso averne uno da portare con me per il viaggio di giovedì, o sarebbe una violazione del protocollo di Marta?
+> 목요일 이동 길에 하나 가져가도 될까요, 아니면 마르타의 규정 위반일까요?
+FOSSATI: Un biscotto in una tasca non è un dispositivo di registrazione, quindi lo autorizzo con un verbale mentale.
+> 주머니 속 비스코티는 녹음 장치가 아니니까 머릿속 조서로 허가합니다.
+FOSSATI: Ma il vin santo lo lasciamo qui,
+> 하지만 빈산토는 여기 두세요.
+FOSSATI: perché a una conversazione con una persona che non conosco io non vorrei far arrivare l'odore del vino.
+> 제가 모르는 사람과의 대화에 포도주 냄새를 보내고 싶지는 않으니까요.
+FOSSATI: Non dite ai colleghi del terzo piano che a quest'ora la sala quattordici sembra un salotto di campagna,
+> 3층 동료들에게는 이 시간에 14호실이 시골 거실 같다고 말하지 마세요.
+FOSSATI: perché poi tutti vorranno una fetta di casa. Eva, la regola dei biscotti è anche una regola di sicurezza:
+> 그러면 다들 집 한 조각을 원할 테니까요. 에바, 비스코티 규칙은 안전 규칙이기도 해요.
+FOSSATI: la pausa è la parte del metodo che non si vede,
+> 쉼은 방법의 보이지
+FOSSATI: e i tre minuti in cui nessuno parla di lavoro sono i tre minuti in cui il cervello rimette in ordine il resto.
+> 않는 부분이고, 아무도 일 얘기를 하지 않는 3분은 뇌가 나머지를 정리하는 3분입니다.
+MARIA: Io non ho la mano per fare i biscotti,
+> 저는 비스코티를 구울 솜씨는 없지만,
+MARIA: ma ho una tradizione di famiglia che si chiama «i dolci di Santa Caterina»,
+> «산타 카테리나의 과자»라는 집안 전통이 있어요.
+MARIA: e se mi date il tempo di una settimana li porto qui e li facciamo insieme.
+> 일주일만 주시면 가져와서 같이 먹겠습니다.
+MARIA: Sono più morbidi e più dolci, più adatti a una giornata in cui bisogna restare calmi.
+> 더 부드럽고 더 달아서, 침착해야 하는 날에 어울려요.
+EVA: Volentieri, ma intanto mi serve un favore di cucina:
+> 기꺼이요. 그런데 부엌 일로 부탁 하나 있어요.
+EVA: se qualcuno vuole portare il cesto dei biscotti a Giacomo, che lavora senza pranzare dalle sette di stamattina,
+> 오늘 아침 일곱 시부터 점심도 안 먹고 일하는 자코모에게 누가 비스코티
+EVA: gli faccia un giro con una tazza di caffè e una frase gentile.
+> 바구니를 가져다주세요, 커피 한 잔과 다정한 말 한마디랑 같이요.
+EVA: Un uomo che deve guardare un elenco di magistrati ha bisogno di zucchero più di tutti noi.
+> 판사 명단을 봐야 하는 남자에게는 우리 누구보다 설탕이 필요합니다.
+DARIO: Vado io, ma con una condizione: mi lasciate la metà dei biscotti rimasti nel cestino.
+> 제가 갈게요. 단 조건이 있어요. 바구니에 남은 비스코티의 절반은
+DARIO: Giacomo è un uomo di scienza, e non gli fa male una dieta moderata,
+> 제 몫으로 남겨 주세요. 자코모는 과학의 사람이라 절제된 식단이
+DARIO: mentre io sono un uomo di fede, e la mia fede ha sempre un po' di fame.
+> 해롭지 않고, 저는 신앙의 사람이라 제 신앙은 늘 배가 조금 고프거든요.
+EVA: Accordato, ma ti avverto che li conto: ne ho sfornati quarantaquattro,
+> 합의됐어요. 하지만 경고해 두는데, 제가 세어 놓았어요.
+EVA: e se a sera ne tornano meno di venti, faccio un verbale a Marta.
+> 마흔네 개를 구웠고, 저녁에 스무 개보다 적게 돌아오면 마르타에게 조서를 쓰겠어요.
+EVA: Intanto, tutti a tavola con le carte: la pausa dura il tempo di un caffè, e dopo ci aspetta la sala delle riviste.
+> 그럼 다들 서류를 들고 식탁으로. 쉬는 시간은 커피 한 잔 시간이고, 그다음엔 학술지 열람실이 기다립니다.
+FOSSATI: E per una volta io mi unisco alla pausa, anche se la mia agenda segna «ore tredici, controllo registri».
+> 이번에는 저도 쉼에 합류합니다. 제 수첩에는 «13시 기록부 점검»이라고 적혀 있지만요.
+FOSSATI: Dopo trent'anni di servizio ho capito che un registro letto con il biscotto in mano si legge meglio di un registro letto a digiuno.
+> 30년을 근무하고 나서 알았어요. 비스코티를 손에 들고 읽는 기록부가 공복에 읽는 기록부보다 더 잘 읽힌다는 걸요.
+FOSSATI: Passami il vassoio, Eva, e poi per favore passami anche il segreto della scorza.
+> 쟁반 좀 건네줘요, 에바, 그리고 레몬 껍질의 비법도 건네주세요.
 
 # SCENE 4 — LA SALA DELLE RIVISTE
-CAMILLA: Eccoci nel mio territorio preferito dopo i laboratori di restauro: una stanza dove il tempo ha lo stesso odore della carta. Eva, mi hai indicato lo scaffale delle riviste giuridiche degli anni Novanta, e io farò quello che faccio con i dipinti, cioè guardo prima l'indice e poi il colophon, e solo alla fine le pagine.
-> 복원 작업실 다음으로 제가 좋아하는 영토에 왔네요. 시간이 종이와 같은 냄새를 가진 방이에요. 에바, 90년대 법률 학술지 서가를 알려 줬으니 저는 그림에 하듯 먼저 목차를, 그다음 판권면을, 마지막에 본문을 보겠습니다.
-EVA: Il colophon è il documento di identità di una rivista: tipografia, anno, tiratura, a volte il nome di chi ha curato l'impaginazione. Cerchiamo l'annata del 1993, quella dei «Quaderni» e non quella degli «Annali», perché i Quaderni, a quel tempo, pubblicavano relazioni di convegno e note di giovani magistrati che volevano farsi notare.
-> 판권면은 학술지의 신분증이에요. 인쇄소, 연도, 부수, 때로는 조판한 사람의 이름도 있죠. 1993년 호를 찾읍시다. «연보(Annali)»가 아니라 «논집(Quaderni)»로요. 그 시절 논집은 학술대회 보고와, 눈에 띄고 싶던 젊은 법관들의 주석을 실었으니까요.
-CAMILLA: Eccola, sulla terza fila dall'alto: «Quaderni di Diritto e Società», annata 1993, fascicolo due. La rilegatura è in tela grigia, e sul dorso c'è un'etichetta bianca con un timbro di biblioteca di un ente che oggi non esiste più. Mi dà l'impressione di un oggetto che nessuno ha toccato da più di trent'anni.
-> 여기 있어요. 위에서 세 번째 줄, «법과 사회 논집», 1993년 2호. 제본은 회색 천이고, 책등에 흰 라벨과 지금은 없는 기관의 도서관 도장이 있어요. 30년 넘게 아무도 만지지 않은 물건 같은 인상이에요.
-EVA: Perfetto, e non toccate subito: i fogli sono acidi e si spezzano. Metto i guanti di cotone, e voi mi dite i titoli dell'indice mentre io sfoglio. Non cerchiamo il nome di Marinelli e nemmeno il nome dell'uomo che Luca sta immaginando: cerchiamo un tema. Se la «Casa» ha fatto del debito il suo sistema, qualcuno potrebbe aver scritto, trent'anni fa, un saggio sul debito.
-> 완벽해요. 바로 만지지 마세요. 종이가 산성이라 부스러져요. 면장갑을 낄 테니 제가 넘기는 동안 목차의 제목을 말해 줘요. 마리넬리의 이름도, 루카가 상상하는 남자의 이름도 찾지 않습니다. 주제를 찾아요. «라 카사»가 부채를 체계로 삼았다면, 누군가 30년 전에 부채에 관한 논문을 썼을지도 모르니까요.
-LUCA: Mi sembra una pista meravigliosa e pericolosa insieme, perché mi dà proprio quello che voglio. Lo dico a voce alta per proteggermi dal desiderio: se il saggio c'è, vuol dire che a uno studioso interessava il tema, non che ha costruito un'organizzazione. Chi scrive di furti nei tribunali non diventa ladro per questo.
-> 놀랍고 위험한 단서 같아요, 제가 원하는 바로 그걸 주니까요. 욕망으로부터 나를 지키려고 소리 내어 말합니다. 논문이 있다면 어떤 학자가 그 주제에 관심이 있었다는 뜻이지, 조직을 만들었다는 뜻은 아니에요. 법원의 절도에 관해 쓴 사람이 그것 때문에 도둑이 되지는 않으니까요.
-CAMILLA: Detto con garbo, Luca, e ti prometto che lo ricorderò quando avrò il titolo davanti. Allora, indice: «La notifica a mezzo posta nel processo civile», «Il danno da ritardo», «Note sul principio di buona fede»... e a pagina centoquattordici, «Il debito e la gratitudine. Sulle obbligazioni che nessuno ha firmato», di Adalberto Sanvitale, consigliere di corte d'appello.
-> 점잖게 말했어요, 루카. 제목을 눈앞에 두면 그 말을 기억하겠다고 약속할게요. 자, 목차예요. «민사소송에서 우편 송달», «지연 손해», «신의성실 원칙에 관한 노트»... 그리고 114쪽에 «부채와 감사. 아무도 서명하지 않은 의무에 관하여», 저자는 아달베르토 산비탈레, 항소법원 판사.
-EVA: Lo conoscevo di nome, perché la sua firma compare spesso nell'indice dei collegi della corte romana. Notate la qualifica: nel 1993 era «consigliere», non ancora «presidente di sezione», e per questo lo si trova nelle note a piè di pagina con il suo cognome in tondo e non in maiuscoletto. Un dettaglio piccolo, ma segna la gerarchia di una tipografia.
-> 이름은 알고 있었어요. 로마 법원 재판부 색인에 그의 서명이 자주 나오니까요. 직함을 보세요. 1993년에는 «판사(consigliere)»였고 아직 «부장(presidente di sezione)»이 아니었어요. 그래서 각주에 성이 대문자가 아니라 보통 서체로 나오죠. 작은 디테일이지만 인쇄소의 위계를 보여 줍니다.
-CAMILLA: Leggo il primo capoverso senza correggere né saltare: «Nel diritto, la gratitudine è un sentimento che non ha forma di contratto, ma ha la forza di un contratto. Chi riceve un favore non ne esce libero del tutto: un debito ben tenuto è la forma più elegante dell'ordine, perché non ha bisogno di essere sorvegliato». E poi, quasi in nota a margine, la frase: «Il registro delle gratitudini è un libro che la società scrive senza saperlo».
-> 첫 단락을 고치지도 건너뛰지도 않고 읽을게요. «법에서 감사는 계약의 형식을 갖지 않지만 계약의 힘을 가진 감정이다. 호의를 받은 사람은 완전히 자유롭게 빠져나오지 못한다. 잘 간수된 부채는 질서의 가장 우아한 형태다. 감시가 필요 없기 때문이다.» 그리고 거의 여백 메모처럼 이런 문장이 있어요. «감사의 장부는 사회가 알지 못한 채 쓰는 책이다.»
-LUCA: Un libro scritto senza saperlo. Se a un lettore distratto sembra una frase letteraria, a me suona come il titolo che manca a quello che abbiamo trovato in Sicilia e a Torino. Ma, per favore, mettete sulla lavagna il mio avvertimento prima del mio entusiasmo: è un saggio accademico, una tesi giuridica in un periodo in cui molti autori scrivevano di obbligazioni naturali.
-> 알지 못한 채 쓰는 책. 산만한 독자에게는 문학적인 문장일 테지만, 제게는 시칠리아와 토리노에서 찾은 것에 빠져 있던 제목처럼 들립니다. 하지만 제 열광보다 제 경고를 먼저 칠판에 써 주세요. 이건 학술 논문이고, 많은 저자가 자연채무에 관해 쓰던 시기의 법리 논문이라는 것을요.
-EVA: Segnato, e lo scrivo in grado B: «il tema è compatibile, e la formula del libro è curiosa, ma il lessico è tipico di un certo ambiente accademico». Uno su tre degli studiosi dell'epoca usava «obbligazione naturale» e «gratitudine», ma pochi parlavano di «ordine senza sorveglianza», e quest'ultima espressione, per me, ha un sapore di conoscenza concreta più che di dottrina.
-> 기록했고 등급 B로 씁니다. «주제는 양립 가능하고 장부라는 표현은 흥미롭지만 어휘는 특정 학계의 전형이다.» 그 시대 학자 셋 중 하나가 «자연채무»와 «감사»라는 말을 썼지만, «감시 없는 질서»를 말한 사람은 드물었고, 이 표현은 제겐 교리라기보다 구체적인 현장 지식의 맛이 나요.
-CAMILLA: Una nota di mestiere, perché lo sguardo è mio: la carta del fascicolo è offset opaco, non la carta con la lanterna che conosciamo, e il carattere è un bodoni leggero. Quindi il saggio non è «dalla stessa mano» in senso fisico: nessuno ha scritto questo con la penna blu. Quello che ci interessa è il pensiero, e il pensiero non lascia filigrana.
-> 직업적인 메모를 하나, 이건 제 영역이니까요. 이 호의 종이는 무광 오프셋이지 우리가 아는 등불 종이가 아니고, 서체는 가벼운 보도니예요. 그러니 이 논문은 물리적 의미에서 «같은 손»이 아닙니다. 아무도 이걸 파란 펜으로 쓰지 않았어요. 우리가 관심 있는 건 사고방식이고, 사고방식은 워터마크를 남기지 않아요.
-EVA: Esatto, e infatti il nostro lavoro è raccogliere tracce che nessuno sa di aver lasciato. Ma c'è una cosa in più: in fondo al saggio, alla pagina centoventi, c'è la dedica: «A mio padre, che mi insegnò a ringraziare, e a chi mi ha insegnato a ricordare». Una dedica a «chi mi ha insegnato a ricordare» non fa un nome, ma lascia la porta socchiusa.
-> 맞아요. 그래서 우리의 일은 아무도 남긴 줄 모르는 흔적을 모으는 거예요. 그런데 하나 더 있어요. 논문 끝, 120쪽에 헌사가 있어요. «감사하는 법을 가르쳐 주신 아버지께, 그리고 기억하는 법을 가르쳐 준 분께.» «기억하는 법을 가르쳐 준 분»이라는 헌사는 이름을 대지 않지만 문을 반쯤 열어 둡니다.
-EVA: C'è un'altra cosa che mi colpisce della prima pagina: la numerazione delle note è scritta a mano, con una matita morbida, da qualcuno che ha letto la rivista in biblioteca. Vicino alla frase del libro, un lettore sconosciuto ha disegnato un piccolo segno a margine, una L con un uncino. Non lo uso per niente, perché un segno a matita non si data e può essere di ieri, ma lo fotografo, e lo scrivo con grado C.
-> 첫 쪽에서 눈에 띄는 게 하나 더 있어요. 각주 번호가 도서관에서 학술지를 읽은 누군가의 부드러운 연필 손글씨로 쓰여 있어요. 장부 문장 옆 여백에 모르는 독자가 작은 표시를 그렸는데, 갈고리 달린 L이에요. 아무 데도 쓰지 않아요. 연필 표시는 날짜를 알 수 없고 어제 것일 수도 있으니까요. 하지만 사진을 찍고 등급 C로 적습니다.
-LUCA: Oppure è un vecchio professore di liceo, o uno zio, o un parroco. Il grado resta B, e prima di sera voglio due fonti indipendenti che dicano la stessa cosa in modo diverso. Eva, lo scatto che hai fatto con il telefono dell'archivio: l'hai mandato nella cartella di sala quattordici, con data e ora?
-> 아니면 옛 고교 은사나 삼촌이나 본당 신부일 수도 있어요. 등급은 B로 두고, 저녁까지 같은 말을 다르게 하는 독립된 출처 두 개를 원합니다. 에바, 기록보관소 휴대폰으로 찍은 사진은 14호실 폴더에 날짜와 시간과 함께 보냈나요?
-EVA: Subito dopo averlo scattato, e il nome del file contiene la segnatura della rivista, l'annata, la pagina e l'ora di consultazione. È la regola della casa per ogni prova che non è una prova: un nome di file che permette a un estraneo di ritrovare lo scaffale con gli occhi chiusi.
-> 찍자마자 보냈고, 파일 이름에는 학술지 청구기호와 연도, 쪽수, 열람 시각이 들어 있어요. 증거가 아닌 모든 자료에 대한 이 집의 규칙이에요. 낯선 사람이 눈을 감고도 서가를 다시 찾을 수 있는 파일 이름이죠.
+CAMILLA: Eccoci nel mio territorio preferito dopo i laboratori di restauro: una stanza dove il tempo ha lo stesso odore della carta.
+> 복원 작업실 다음으로 제가 좋아하는 영토에 왔네요. 시간이 종이와 같은 냄새를 가진 방이에요.
+CAMILLA: Eva, mi hai indicato lo scaffale delle riviste giuridiche degli anni Novanta,
+> 에바, 90년대 법률 학술지 서가를
+CAMILLA: e io farò quello che faccio con i dipinti, cioè guardo prima l'indice e poi il colophon,
+> 알려 줬으니 저는 그림에 하듯 먼저 목차를, 그다음 판권면을,
+CAMILLA: e solo alla fine le pagine.
+> 마지막에 본문을 보겠습니다.
+EVA: Il colophon è il documento di identità di una rivista: tipografia, anno, tiratura, a volte il nome di chi ha curato l'impaginazione.
+> 판권면은 학술지의 신분증이에요. 인쇄소, 연도, 부수, 때로는 조판한 사람의 이름도 있죠. 1993년 호를 찾읍시다.
+EVA: Cerchiamo l'annata del 1993, quella dei «Quaderni» e non quella degli «Annali», perché i Quaderni, a quel tempo,
+> «연보(Annali)»가 아니라 «논집(Quaderni)»로요.
+EVA: pubblicavano relazioni di convegno e note di giovani magistrati che volevano farsi notare.
+> 그 시절 논집은 학술대회 보고와, 눈에 띄고 싶던 젊은 법관들의 주석을 실었으니까요.
+CAMILLA: Eccola, sulla terza fila dall'alto: «Quaderni di Diritto e Società», annata 1993, fascicolo due. La rilegatura è in tela grigia,
+> 여기 있어요. 위에서 세 번째 줄, «법과 사회 논집», 1993년 2호.
+CAMILLA: e sul dorso c'è un'etichetta bianca con un timbro di biblioteca di un ente che oggi non esiste più.
+> 제본은 회색 천이고, 책등에 흰 라벨과 지금은 없는 기관의 도서관 도장이 있어요.
+CAMILLA: Mi dà l'impressione di un oggetto che nessuno ha toccato da più di trent'anni.
+> 30년 넘게 아무도 만지지 않은 물건 같은 인상이에요.
+EVA: Perfetto, e non toccate subito: i fogli sono acidi e si spezzano.
+> 완벽해요. 바로 만지지 마세요. 종이가 산성이라 부스러져요.
+EVA: Metto i guanti di cotone, e voi mi dite i titoli dell'indice mentre io sfoglio.
+> 면장갑을 낄 테니 제가 넘기는 동안 목차의 제목을 말해 줘요.
+EVA: Non cerchiamo il nome di Marinelli e nemmeno il nome dell'uomo che Luca sta immaginando: cerchiamo un tema.
+> 마리넬리의 이름도, 루카가 상상하는 남자의 이름도 찾지 않습니다. 주제를 찾아요.
+EVA: Se la «Casa» ha fatto del debito il suo sistema, qualcuno potrebbe aver scritto, trent'anni fa, un saggio sul debito.
+> «라 카사»가 부채를 체계로 삼았다면, 누군가 30년 전에 부채에 관한 논문을 썼을지도 모르니까요.
+LUCA: Mi sembra una pista meravigliosa e pericolosa insieme, perché mi dà proprio quello che voglio.
+> 놀랍고 위험한 단서 같아요, 제가 원하는 바로 그걸 주니까요.
+LUCA: Lo dico a voce alta per proteggermi dal desiderio: se il saggio c'è,
+> 욕망으로부터 나를 지키려고 소리 내어 말합니다. 논문이 있다면 어떤 학자가 그 주제에
+LUCA: vuol dire che a uno studioso interessava il tema, non che ha costruito un'organizzazione.
+> 관심이 있었다는 뜻이지, 조직을 만들었다는 뜻은 아니에요.
+LUCA: Chi scrive di furti nei tribunali non diventa ladro per questo.
+> 법원의 절도에 관해 쓴 사람이 그것 때문에 도둑이 되지는 않으니까요.
+CAMILLA: Detto con garbo, Luca, e ti prometto che lo ricorderò quando avrò il titolo davanti.
+> 점잖게 말했어요, 루카. 제목을 눈앞에 두면 그 말을 기억하겠다고 약속할게요.
+CAMILLA: Allora, indice: «La notifica a mezzo posta nel processo civile», «Il danno da ritardo»,
+> 자, 목차예요. «민사소송에서 우편 송달», «지연 손해»,
+CAMILLA: «Note sul principio di buona fede»... e a pagina centoquattordici,
+> «신의성실 원칙에 관한 노트»... 그리고 114쪽에 «부채와
+CAMILLA: «Il debito e la gratitudine. Sulle obbligazioni che nessuno ha firmato», di Adalberto Sanvitale, consigliere di corte d'appello.
+> 감사. 아무도 서명하지 않은 의무에 관하여», 저자는 아달베르토 산비탈레, 항소법원 판사.
+EVA: Lo conoscevo di nome, perché la sua firma compare spesso nell'indice dei collegi della corte romana.
+> 이름은 알고 있었어요. 로마 법원 재판부 색인에 그의 서명이 자주 나오니까요.
+EVA: Notate la qualifica: nel 1993 era «consigliere», non ancora «presidente di sezione»,
+> 직함을 보세요. 1993년에는 «판사(consigliere)»였고 아직
+EVA: e per questo lo si trova nelle note a piè di pagina con il suo cognome in tondo e non in maiuscoletto.
+> «부장(presidente di sezione)»이 아니었어요. 그래서 각주에 성이 대문자가 아니라 보통 서체로 나오죠.
+EVA: Un dettaglio piccolo, ma segna la gerarchia di una tipografia.
+> 작은 디테일이지만 인쇄소의 위계를 보여 줍니다.
+CAMILLA: Leggo il primo capoverso senza correggere né saltare: «Nel diritto,
+> 첫 단락을 고치지도 건너뛰지도 않고 읽을게요.
+CAMILLA: la gratitudine è un sentimento che non ha forma di contratto,
+> «법에서 감사는 계약의 형식을 갖지 않지만 계약의
+CAMILLA: ma ha la forza di un contratto. Chi riceve un favore non ne esce libero del tutto:
+> 힘을 가진 감정이다. 호의를 받은 사람은 완전히 자유롭게 빠져나오지 못한다.
+CAMILLA: un debito ben tenuto è la forma più elegante dell'ordine, perché non ha bisogno di essere sorvegliato».
+> 잘 간수된 부채는 질서의 가장 우아한 형태다. 감시가 필요 없기 때문이다.»
+CAMILLA: E poi, quasi in nota a margine, la frase: «Il registro delle gratitudini è un libro che la società scrive senza saperlo».
+> 그리고 거의 여백 메모처럼 이런 문장이 있어요. «감사의 장부는 사회가 알지 못한 채 쓰는 책이다.»
+LUCA: Un libro scritto senza saperlo. Se a un lettore distratto sembra una frase letteraria,
+> 알지 못한 채 쓰는 책. 산만한 독자에게는 문학적인 문장일 테지만,
+LUCA: a me suona come il titolo che manca a quello che abbiamo trovato in Sicilia e a Torino.
+> 제게는 시칠리아와 토리노에서 찾은 것에 빠져 있던 제목처럼 들립니다.
+LUCA: Ma, per favore, mettete sulla lavagna il mio avvertimento prima del mio entusiasmo: è un saggio accademico,
+> 하지만 제 열광보다 제 경고를 먼저 칠판에 써 주세요. 이건 학술 논문이고,
+LUCA: una tesi giuridica in un periodo in cui molti autori scrivevano di obbligazioni naturali.
+> 많은 저자가 자연채무에 관해 쓰던 시기의 법리 논문이라는 것을요.
+EVA: Segnato, e lo scrivo in grado B: «il tema è compatibile, e la formula del libro è curiosa,
+> 기록했고 등급 B로 씁니다. «주제는 양립 가능하고 장부라는 표현은 흥미롭지만 어휘는
+EVA: ma il lessico è tipico di un certo ambiente accademico».
+> 특정 학계의 전형이다.» 그 시대 학자 셋 중
+EVA: Uno su tre degli studiosi dell'epoca usava «obbligazione naturale» e «gratitudine», ma pochi parlavano di «ordine senza sorveglianza»,
+> 하나가 «자연채무»와 «감사»라는 말을 썼지만, «감시 없는 질서»를 말한 사람은 드물었고,
+EVA: e quest'ultima espressione, per me, ha un sapore di conoscenza concreta più che di dottrina.
+> 이 표현은 제겐 교리라기보다 구체적인 현장 지식의 맛이 나요.
+CAMILLA: Una nota di mestiere, perché lo sguardo è mio: la carta del fascicolo è offset opaco,
+> 직업적인 메모를 하나, 이건 제 영역이니까요. 이 호의 종이는 무광 오프셋이지
+CAMILLA: non la carta con la lanterna che conosciamo, e il carattere è un bodoni leggero.
+> 우리가 아는 등불 종이가 아니고, 서체는 가벼운 보도니예요.
+CAMILLA: Quindi il saggio non è «dalla stessa mano» in senso fisico: nessuno ha scritto questo con la penna blu.
+> 그러니 이 논문은 물리적 의미에서 «같은 손»이 아닙니다. 아무도 이걸 파란 펜으로 쓰지 않았어요.
+CAMILLA: Quello che ci interessa è il pensiero, e il pensiero non lascia filigrana.
+> 우리가 관심 있는 건 사고방식이고, 사고방식은 워터마크를 남기지 않아요.
+EVA: Esatto, e infatti il nostro lavoro è raccogliere tracce che nessuno sa di aver lasciato.
+> 맞아요. 그래서 우리의 일은 아무도 남긴 줄 모르는 흔적을 모으는 거예요.
+EVA: Ma c'è una cosa in più: in fondo al saggio, alla pagina centoventi, c'è la dedica:
+> 그런데 하나 더 있어요. 논문 끝, 120쪽에 헌사가 있어요.
+EVA: «A mio padre, che mi insegnò a ringraziare, e a chi mi ha insegnato a ricordare».
+> «감사하는 법을 가르쳐 주신 아버지께, 그리고 기억하는 법을 가르쳐 준 분께.»
+EVA: Una dedica a «chi mi ha insegnato a ricordare» non fa un nome, ma lascia la porta socchiusa.
+> «기억하는 법을 가르쳐 준 분»이라는 헌사는 이름을 대지 않지만 문을 반쯤 열어 둡니다.
+EVA: C'è un'altra cosa che mi colpisce della prima pagina: la numerazione delle note è scritta a mano,
+> 첫 쪽에서 눈에 띄는 게 하나 더 있어요. 각주 번호가 도서관에서 학술지를
+EVA: con una matita morbida, da qualcuno che ha letto la rivista in biblioteca.
+> 읽은 누군가의 부드러운 연필 손글씨로 쓰여 있어요.
+EVA: Vicino alla frase del libro, un lettore sconosciuto ha disegnato un piccolo segno a margine, una L con un uncino.
+> 장부 문장 옆 여백에 모르는 독자가 작은 표시를 그렸는데, 갈고리 달린 L이에요.
+EVA: Non lo uso per niente, perché un segno a matita non si data e può essere di ieri,
+> 아무 데도 쓰지 않아요. 연필 표시는 날짜를 알 수 없고 어제 것일 수도 있으니까요.
+EVA: ma lo fotografo, e lo scrivo con grado C.
+> 하지만 사진을 찍고 등급 C로 적습니다.
+LUCA: Oppure è un vecchio professore di liceo, o uno zio, o un parroco.
+> 아니면 옛 고교 은사나 삼촌이나 본당 신부일 수도 있어요.
+LUCA: Il grado resta B, e prima di sera voglio due fonti indipendenti che dicano la stessa cosa in modo diverso.
+> 등급은 B로 두고, 저녁까지 같은 말을 다르게 하는 독립된 출처 두 개를 원합니다.
+LUCA: Eva, lo scatto che hai fatto con il telefono dell'archivio: l'hai mandato nella cartella di sala quattordici, con data e ora?
+> 에바, 기록보관소 휴대폰으로 찍은 사진은 14호실 폴더에 날짜와 시간과 함께 보냈나요?
+EVA: Subito dopo averlo scattato, e il nome del file contiene la segnatura della rivista, l'annata, la pagina e l'ora di consultazione.
+> 찍자마자 보냈고, 파일 이름에는 학술지 청구기호와 연도, 쪽수, 열람 시각이 들어 있어요.
+EVA: È la regola della casa per ogni prova che non è una prova:
+> 증거가 아닌 모든 자료에 대한 이 집의 규칙이에요.
+EVA: un nome di file che permette a un estraneo di ritrovare lo scaffale con gli occhi chiusi.
+> 낯선 사람이 눈을 감고도 서가를 다시 찾을 수 있는 파일 이름이죠.
 
 # SCENE 5 — UN ALLIEVO CHE RINGRAZIA
-DARIO: Sono tornato dal terzo piano con un vassoio vuoto, un Giacomo di buon umore e un messaggio: la lista dei magistrati in pensione, romani, tra i settantadue e gli ottantacinque anni, che sono stati presidenti di sezione fra il 2000 e il 2014 e che compaiono in almeno due fonti pubbliche, ha quarantuno nomi. Sono tutti uomini e donne rispettabili, e molti di loro, ne sono sicuro, adesso stanno annaffiando le piante.
-> 3층에서 빈 쟁반과 기분 좋은 자코모, 그리고 메시지 하나를 들고 돌아왔어요. 로마 사람이고 72~85세이고 2000~2014년 사이 부장판사였으며 공개 출처 둘 이상에 나오는 은퇴 법관 목록은 마흔한 명입니다. 모두 존경받는 남녀이고 그중 많은 분이 지금쯤 화분에 물을 주고 있을 거라 확신해요.
-MARIA: Applico la prima tabella, e vi mostro come si taglia senza fare danni: tolgo le donne? No, perché Torrisi parla di «un signore», che è un grado B, e io non voglio costruire una lista sul grado B di una persona che ha tutto l'interesse a depistare. Tengo tutti i quarantuno e passo ai criteri che non dipendono da lui: collegio, anno, collegamento con Marinelli.
-> 첫 표를 적용하고 피해 없이 자르는 법을 보여 드릴게요. 여성을 뺄까요? 아니요. 토리시는 «한 신사»라고 했지만 그건 B 등급이고, 혼선을 줄 이유가 충분한 사람의 B 등급 위에 목록을 세우고 싶지 않으니까요. 마흔한 명을 다 두고 그에게 의존하지 않는 기준으로 넘어갑니다. 재판부, 연도, 마리넬리와의 연결이요.
-EVA: Qui entra il mio scaffale più pesante: le sentenze del 1998, l'anno in cui Marinelli era consulente esterno della commissione, e del 2011, dove la sua firma sta sotto una pronuncia pubblica. Cerco i collegi in cui lui è relatore, estensore o consigliere, e guardo chi presiede. In ogni sentenza di collegio, il presidente è il primo nome dell'intestazione, e in una vita il primo nome si ripete più del secondo.
-> 여기서 제 가장 무거운 서가가 나옵니다. 마리넬리가 위원회 외부 자문이던 1998년과 그의 서명이 공개 판결문 아래 놓인 2011년의 판결들요. 그가 주심, 기안자, 배석인 재판부를 찾고 재판장이 누구인지 봅니다. 모든 합의부 판결에서 재판장은 머리글의 첫 이름이고, 한 평생에서 첫 이름은 둘째 이름보다 더 자주 반복돼요.
-CAMILLA: Una cosa mi sorprende, e la dico senza malizia: Marinelli, per quanto ne so, ha qualche anno più dell'uomo che cerchiamo, eppure in tribunale chi presiede può essere più giovane di chi siede ai lati. In una carriera divisa in mestieri diversi succede più spesso di quanto si pensi.
-> 한 가지가 의외인데 악의 없이 말할게요. 제가 알기로 마리넬리는 우리가 찾는 남자보다 몇 살 위인데, 법정에서는 재판장이 곁에 앉은 사람보다 젊을 수 있어요. 직무가 다른 길로 나뉜 경력에서는 생각보다 자주 있는 일이죠.
-EVA: È vero, e lo scrivo proprio come caveat: non assumiamo che l'«allievo» sia più giovane del «Maestro». Nei tribunali, la parola «maestro» spesso indica chi ti ha insegnato la prudenza, non chi ti ha dato la laurea. Se Marinelli ha chiamato un collega «il mio maestro di toga», quella è un'espressione di rispetto, non un documento anagrafico.
-> 맞아요. 단서로 그대로 적습니다. «제자»가 «마에스트로»보다 젊을 거라 전제하지 않는다고요. 법원에서 «스승»이라는 말은 학위를 준 사람이 아니라 신중함을 가르친 사람을 가리킬 때가 많아요. 마리넬리가 동료를 «내 법복의 스승»이라고 불렀다면, 그건 존경의 표현이지 호적 서류가 아닙니다.
-MARIA: Chiaro, scrivo il caveat nel margine della colonna età. E adesso il risultato dopo il taglio: tra i quarantuno, quelli che hanno presieduto almeno una volta un collegio di cui Marinelli faceva parte sono sei.
-> 알겠어요. 나이 칸 여백에 단서를 적어 둡니다. 그리고 거른 결과예요. 마흔한 명 중 마리넬리가 속한 재판부를 한 번이라도 맡은 사람은 여섯 명이에요.
-FOSSATI: Qui si inserisce la parte di lavoro che la gente non vede e che è la più importante, cioè la verifica dei nomi per omonimia. Nell'ambiente giuridico romano ci sono tre Sanvitale, un Marinelli omonimo di Bologna e due Moretti con lo stesso nome di battesimo. Prima di scrivere una riga con un nome, Maria incrocia data di nascita, sede e anno di nomina, perché un errore di persona in una tabella come questa può diventare un danno vero.
-> 여기서 사람들이 보지 못하지만 가장 중요한 작업, 곧 동명이인 확인이 들어갑니다. 로마 법조계에는 산비탈레가 세 명, 볼로냐에 동명의 마리넬리가 한 명, 같은 세례명의 모레티가 두 명 있어요. 이름이 든 줄을 쓰기 전에 마리아가 생년월일, 근무지, 임명 연도를 대조합니다. 이런 표에서 사람을 잘못 짚는 건 실제 피해가 될 수 있으니까요.
-LUCA: Sei persone che hanno lavorato con lui a un tavolo e che possono, in mille modi, essere sia le più innocenti sia le più vicine. Eva, di questi sei, quanti hanno scritto qualcosa, in qualunque forma, in cui compaia una dedica a Marinelli o una dedica di Marinelli a loro?
-> 그와 한 탁자에서 일했고, 가장 결백할 수도 가장 가까울 수도 있는 여섯 사람이군요. 에바, 이 여섯 중 마리넬리에게 바치는 헌사나 마리넬리가 그들에게 바친 헌사가 어떤 형태로든 들어 있는 글을 쓴 사람은 몇 명이죠?
-EVA: Due, e la seconda cosa è la più curiosa: in un volume collettivo del 2011, un'opera in onore di un professore romano, Marinelli firma un contributo e nella nota di apertura scrive: «Al presidente Sanvitale, da cui ho imparato l'arte di sedere in collegio e di non dire tutto quello che si sa». Lo ripeto lentamente, perché ha due metà: la prima è gratitudine pubblica, la seconda è metodo.
-> 두 명이에요. 그리고 둘째가 더 흥미로워요. 2011년 로마의 한 교수를 기리는 공동 저서에서 마리넬리가 글을 하나 싣고 첫 주석에 이렇게 씁니다. «합의부에 앉는 기술, 그리고 아는 것을 다 말하지 않는 기술을 배운 산비탈레 부장님께.» 천천히 다시 읽을게요. 이 문장은 두 절반이에요. 앞은 공개된 감사이고 뒤는 방법입니다.
-LUCA: «L'arte di non dire tutto quello che si sa». In un uomo di tribunale è quasi un complimento, e in un'altra stanza è la prima riga di un manuale per chi custodisce un libro dei debiti. Segnala il grado: noi non possiamo dire di sapere che cosa intendesse Marinelli, soltanto che ha scelto di scriverlo in una nota pubblica.
-> «아는 것을 다 말하지 않는 기술.» 법정 사람에게는 거의 칭찬이고, 다른 방에서는 부채 장부를 지키는 사람의 안내서 첫 줄이에요. 등급을 표시해 주세요. 마리넬리가 무슨 뜻으로 썼는지 안다고는 말할 수 없고, 공개된 주석에 그렇게 쓰기로 했다는 것만 압니다.
-EVA: Grado B. L'indice dei nomi del volume contiene anche Marinelli e Sanvitale nella stessa pagina, ma non dobbiamo dimenticarci che anche altri quattro presidenti, tra i sei, compaiono accanto a Marinelli in libri e giornali. La differenza di Sanvitale è la dedica personale e il saggio del 1993 sul debito: due fili che non sono legati tra loro, e che per caso passano dallo stesso ago.
-> 등급 B입니다. 이 책 인명 색인에는 마리넬리와 산비탈레가 같은 쪽에 있지만, 여섯 중 다른 네 명의 재판장도 책과 신문에서 마리넬리 옆에 나온다는 걸 잊으면 안 돼요. 산비탈레의 차이는 개인적인 헌사와 부채에 관한 1993년 논문입니다. 서로 이어져 있지 않은 두 실이 우연히 같은 바늘을 지나가는 거예요.
-DARIO: Ecco il momento in cui nel mio cervello suona la campanella: tre indizi, una sciarpa possibile, due frasi e un numero. Ma nel mio mestiere, quando l'impasto ha tutti gli ingredienti e lievita bene, è proprio il momento in cui bisogna controllare la temperatura del forno per non farsi ingannare.
-> 제 머리에서 종이 울리는 순간이에요. 정황 셋, 가능한 목도리 하나, 문장 둘, 숫자 하나. 하지만 제 직업에서는 반죽에 재료가 다 들어가 잘 부풀 때가 바로 오븐 온도를 점검해서 속지 말아야 할 때이기도 해요.
-VITTORIA: Un'osservazione di mestiere, e poi vi lascio lavorare. Quando una pista comincia a piacerci, il nostro corpo ci avverte: lo stomaco si allenta, la voce si fa più sicura, si comincia a dire «ormai» e «evidentemente». Chi scrive per l'intelligence deve imparare ad ascoltare proprio quelle due parole come un campanello, e a smettere di parlare appena le sente uscire.
-> 직업적인 관찰 하나 하고 일하게 둘게. 단서가 마음에 들기 시작하면 몸이 알려 줘. 위가 풀리고 목소리가 더 확신에 차고 «이제» «분명히»라는 말을 하기 시작해. 정보를 쓰는 사람은 바로 그 두 단어를 초인종처럼 듣는 법, 그리고 그 말이 입에서 나오자마자 말을 멈추는 법을 배워야 해.
-FOSSATI: Bene, e questa metafora la tengo: se tutto sembra incastrarsi, è il momento di allontanarsi un passo. Mettiamo il nome Sanvitale in una riga con l'etichetta «ipotesi di lavoro 1», non «il Presidente». E aggiungiamo accanto a lui gli altri cinque nomi, con gli stessi criteri applicati senza favoritismi.
-> 좋아요, 그 비유는 간직할게요. 모든 게 맞아떨어지는 것 같을 때가 한 걸음 물러날 때입니다. 산비탈레라는 이름을 «대통령»이 아니라 «작업 가설 1»이라는 라벨로 한 줄에 올립시다. 그리고 그 옆에 다른 다섯 이름을 같은 기준을 편애 없이 적용해서 나란히 둡니다.
-MARIA: Fatto: sei righe, sei colonne, e per ogni nome tre fonti. Su Sanvitale ho tre caselle verdi, che per noi significa «compatibile con dato B», e due caselle gialle, età e residenza. Nessuna casella rossa, ma questo non vuol dire che non ci siano ragioni per metterne una.
-> 완료했어요. 여섯 줄, 여섯 칸, 이름마다 출처 셋이요. 산비탈레에게는 초록 칸 셋, 즉 «B 자료와 양립»이 있고 노랑 칸 둘, 나이와 거주지가 있습니다. 빨간 칸은 없지만, 그렇다고 하나 칠할 이유가 없다는 뜻은 아니에요.
+DARIO: Sono tornato dal terzo piano con un vassoio vuoto, un Giacomo di buon umore e un messaggio:
+> 3층에서 빈 쟁반과 기분 좋은 자코모, 그리고 메시지 하나를 들고 돌아왔어요.
+DARIO: la lista dei magistrati in pensione, romani, tra i settantadue e gli ottantacinque anni,
+> 로마 사람이고 72~85세이고 2000~2014년
+DARIO: che sono stati presidenti di sezione fra il 2000 e il 2014 e che compaiono in almeno due fonti pubbliche, ha quarantuno nomi.
+> 사이 부장판사였으며 공개 출처 둘 이상에 나오는 은퇴 법관 목록은 마흔한 명입니다.
+DARIO: Sono tutti uomini e donne rispettabili, e molti di loro, ne sono sicuro, adesso stanno annaffiando le piante.
+> 모두 존경받는 남녀이고 그중 많은 분이 지금쯤 화분에 물을 주고 있을 거라 확신해요.
+MARIA: Applico la prima tabella, e vi mostro come si taglia senza fare danni: tolgo le donne?
+> 첫 표를 적용하고 피해 없이 자르는 법을 보여 드릴게요. 여성을 뺄까요?
+MARIA: No, perché Torrisi parla di «un signore», che è un grado B,
+> 아니요. 토리시는 «한 신사»라고 했지만 그건 B 등급이고,
+MARIA: e io non voglio costruire una lista sul grado B di una persona che ha tutto l'interesse a depistare.
+> 혼선을 줄 이유가 충분한 사람의 B 등급 위에 목록을 세우고 싶지 않으니까요.
+MARIA: Tengo tutti i quarantuno e passo ai criteri che non dipendono da lui: collegio, anno, collegamento con Marinelli.
+> 마흔한 명을 다 두고 그에게 의존하지 않는 기준으로 넘어갑니다. 재판부, 연도, 마리넬리와의 연결이요.
+EVA: Qui entra il mio scaffale più pesante: le sentenze del 1998,
+> 여기서 제 가장 무거운 서가가 나옵니다.
+EVA: l'anno in cui Marinelli era consulente esterno della commissione, e del 2011,
+> 마리넬리가 위원회 외부 자문이던 1998년과 그의 서명이 공개
+EVA: dove la sua firma sta sotto una pronuncia pubblica.
+> 판결문 아래 놓인 2011년의 판결들요.
+EVA: Cerco i collegi in cui lui è relatore, estensore o consigliere, e guardo chi presiede.
+> 그가 주심, 기안자, 배석인 재판부를 찾고 재판장이 누구인지 봅니다.
+EVA: In ogni sentenza di collegio, il presidente è il primo nome dell'intestazione, e in una vita il primo nome si ripete più del secondo.
+> 모든 합의부 판결에서 재판장은 머리글의 첫 이름이고, 한 평생에서 첫 이름은 둘째 이름보다 더 자주 반복돼요.
+CAMILLA: Una cosa mi sorprende, e la dico senza malizia: Marinelli, per quanto ne so,
+> 한 가지가 의외인데 악의 없이 말할게요.
+CAMILLA: ha qualche anno più dell'uomo che cerchiamo,
+> 제가 알기로 마리넬리는 우리가 찾는 남자보다 몇 살 위인데,
+CAMILLA: eppure in tribunale chi presiede può essere più giovane di chi siede ai lati.
+> 법정에서는 재판장이 곁에 앉은 사람보다 젊을 수 있어요.
+CAMILLA: In una carriera divisa in mestieri diversi succede più spesso di quanto si pensi.
+> 직무가 다른 길로 나뉜 경력에서는 생각보다 자주 있는 일이죠.
+EVA: È vero, e lo scrivo proprio come caveat: non assumiamo che l'«allievo» sia più giovane del «Maestro».
+> 맞아요. 단서로 그대로 적습니다. «제자»가 «마에스트로»보다 젊을 거라 전제하지 않는다고요.
+EVA: Nei tribunali, la parola «maestro» spesso indica chi ti ha insegnato la prudenza, non chi ti ha dato la laurea.
+> 법원에서 «스승»이라는 말은 학위를 준 사람이 아니라 신중함을 가르친 사람을 가리킬 때가 많아요.
+EVA: Se Marinelli ha chiamato un collega «il mio maestro di toga», quella è un'espressione di rispetto, non un documento anagrafico.
+> 마리넬리가 동료를 «내 법복의 스승»이라고 불렀다면, 그건 존경의 표현이지 호적 서류가 아닙니다.
+MARIA: Chiaro, scrivo il caveat nel margine della colonna età. E adesso il risultato dopo il taglio: tra i quarantuno,
+> 알겠어요. 나이 칸 여백에 단서를 적어 둡니다. 그리고 거른 결과예요.
+MARIA: quelli che hanno presieduto almeno una volta un collegio di cui Marinelli faceva parte sono sei.
+> 마흔한 명 중 마리넬리가 속한 재판부를 한 번이라도 맡은 사람은 여섯 명이에요.
+FOSSATI: Qui si inserisce la parte di lavoro che la gente non vede e che è la più importante,
+> 여기서 사람들이 보지 못하지만 가장 중요한 작업, 곧 동명이인 확인이 들어갑니다.
+FOSSATI: cioè la verifica dei nomi per omonimia.
+> 로마 법조계에는 산비탈레가 세 명,
+FOSSATI: Nell'ambiente giuridico romano ci sono tre Sanvitale, un Marinelli omonimo di Bologna e due Moretti con lo stesso nome di battesimo.
+> 볼로냐에 동명의 마리넬리가 한 명, 같은 세례명의 모레티가 두 명 있어요.
+FOSSATI: Prima di scrivere una riga con un nome, Maria incrocia data di nascita, sede e anno di nomina,
+> 이름이 든 줄을 쓰기 전에 마리아가 생년월일, 근무지, 임명 연도를 대조합니다.
+FOSSATI: perché un errore di persona in una tabella come questa può diventare un danno vero.
+> 이런 표에서 사람을 잘못 짚는 건 실제 피해가 될 수 있으니까요.
+LUCA: Sei persone che hanno lavorato con lui a un tavolo e che possono, in mille modi,
+> 그와 한 탁자에서 일했고, 가장 결백할 수도 가장 가까울 수도 있는 여섯 사람이군요.
+LUCA: essere sia le più innocenti sia le più vicine. Eva, di questi sei, quanti hanno scritto qualcosa, in qualunque forma,
+> 에바, 이 여섯 중 마리넬리에게 바치는 헌사나 마리넬리가 그들에게 바친
+LUCA: in cui compaia una dedica a Marinelli o una dedica di Marinelli a loro?
+> 헌사가 어떤 형태로든 들어 있는 글을 쓴 사람은 몇 명이죠?
+EVA: Due, e la seconda cosa è la più curiosa: in un volume collettivo del 2011,
+> 두 명이에요. 그리고 둘째가 더 흥미로워요.
+EVA: un'opera in onore di un professore romano, Marinelli firma un contributo e nella nota di apertura scrive: «Al presidente Sanvitale,
+> 2011년 로마의 한 교수를 기리는 공동 저서에서 마리넬리가 글을 하나 싣고 첫 주석에 이렇게 씁니다. «합의부에 앉는 기술,
+EVA: da cui ho imparato l'arte di sedere in collegio e di non dire tutto quello che si sa».
+> 그리고 아는 것을 다 말하지 않는 기술을 배운 산비탈레 부장님께.» 천천히 다시 읽을게요.
+EVA: Lo ripeto lentamente, perché ha due metà: la prima è gratitudine pubblica, la seconda è metodo.
+> 이 문장은 두 절반이에요. 앞은 공개된 감사이고 뒤는 방법입니다.
+LUCA: «L'arte di non dire tutto quello che si sa». In un uomo di tribunale è quasi un complimento,
+> «아는 것을 다 말하지 않는 기술.» 법정 사람에게는 거의 칭찬이고,
+LUCA: e in un'altra stanza è la prima riga di un manuale per chi custodisce un libro dei debiti.
+> 다른 방에서는 부채 장부를 지키는 사람의 안내서 첫 줄이에요. 등급을 표시해 주세요.
+LUCA: Segnala il grado: noi non possiamo dire di sapere che cosa intendesse Marinelli, soltanto che ha scelto di scriverlo in una nota pubblica.
+> 마리넬리가 무슨 뜻으로 썼는지 안다고는 말할 수 없고, 공개된 주석에 그렇게 쓰기로 했다는 것만 압니다.
+EVA: Grado B. L'indice dei nomi del volume contiene anche Marinelli e Sanvitale nella stessa pagina,
+> 등급 B입니다. 이 책 인명 색인에는 마리넬리와 산비탈레가 같은 쪽에 있지만,
+EVA: ma non dobbiamo dimenticarci che anche altri quattro presidenti, tra i sei, compaiono accanto a Marinelli in libri e giornali.
+> 여섯 중 다른 네 명의 재판장도 책과 신문에서 마리넬리 옆에 나온다는 걸 잊으면 안 돼요.
+EVA: La differenza di Sanvitale è la dedica personale e il saggio del 1993 sul debito:
+> 산비탈레의 차이는 개인적인 헌사와 부채에 관한 1993년 논문입니다.
+EVA: due fili che non sono legati tra loro, e che per caso passano dallo stesso ago.
+> 서로 이어져 있지 않은 두 실이 우연히 같은 바늘을 지나가는 거예요.
+DARIO: Ecco il momento in cui nel mio cervello suona la campanella: tre indizi, una sciarpa possibile, due frasi e un numero.
+> 제 머리에서 종이 울리는 순간이에요. 정황 셋, 가능한 목도리 하나, 문장 둘, 숫자 하나.
+DARIO: Ma nel mio mestiere, quando l'impasto ha tutti gli ingredienti e lievita bene,
+> 하지만 제 직업에서는 반죽에 재료가 다 들어가 잘
+DARIO: è proprio il momento in cui bisogna controllare la temperatura del forno per non farsi ingannare.
+> 부풀 때가 바로 오븐 온도를 점검해서 속지 말아야 할 때이기도 해요.
+VITTORIA: Un'osservazione di mestiere, e poi vi lascio lavorare.
+> 직업적인 관찰 하나 하고 일하게 둘게.
+VITTORIA: Quando una pista comincia a piacerci, il nostro corpo ci avverte: lo stomaco si allenta,
+> 단서가 마음에 들기 시작하면 몸이 알려 줘.
+VITTORIA: la voce si fa più sicura, si comincia a dire «ormai» e «evidentemente».
+> 위가 풀리고 목소리가 더 확신에 차고 «이제» «분명히»라는 말을 하기 시작해.
+VITTORIA: Chi scrive per l'intelligence deve imparare ad ascoltare proprio quelle due parole come un campanello, e a smettere di parlare appena le sente uscire.
+> 정보를 쓰는 사람은 바로 그 두 단어를 초인종처럼 듣는 법, 그리고 그 말이 입에서 나오자마자 말을 멈추는 법을 배워야 해.
+FOSSATI: Bene, e questa metafora la tengo: se tutto sembra incastrarsi, è il momento di allontanarsi un passo.
+> 좋아요, 그 비유는 간직할게요. 모든 게 맞아떨어지는 것 같을 때가 한 걸음 물러날 때입니다.
+FOSSATI: Mettiamo il nome Sanvitale in una riga con l'etichetta «ipotesi di lavoro 1», non «il Presidente».
+> 산비탈레라는 이름을 «대통령»이 아니라 «작업 가설 1»이라는 라벨로 한 줄에 올립시다.
+FOSSATI: E aggiungiamo accanto a lui gli altri cinque nomi, con gli stessi criteri applicati senza favoritismi.
+> 그리고 그 옆에 다른 다섯 이름을 같은 기준을 편애 없이 적용해서 나란히 둡니다.
+MARIA: Fatto: sei righe, sei colonne, e per ogni nome tre fonti.
+> 완료했어요. 여섯 줄, 여섯 칸, 이름마다 출처 셋이요.
+MARIA: Su Sanvitale ho tre caselle verdi, che per noi significa «compatibile con dato B», e due caselle gialle, età e residenza.
+> 산비탈레에게는 초록 칸 셋, 즉 «B 자료와 양립»이 있고 노랑 칸 둘, 나이와 거주지가 있습니다.
+MARIA: Nessuna casella rossa, ma questo non vuol dire che non ci siano ragioni per metterne una.
+> 빨간 칸은 없지만, 그렇다고 하나 칠할 이유가 없다는 뜻은 아니에요.
 
 # SCENE 6 — LA FOTOGRAFIA CON LA SCIARPA
-FOSSATI: Veniamo alle immagini, che sono l'unica cosa che il cervello crede subito. Per questo le tratto con più prudenza di ogni altro documento: una foto è un momento scelto da qualcuno. La fototeca pubblica dell'ente di autogoverno conserva gli scatti delle cerimonie di apertura dell'anno giudiziario, e ogni foto ha una didascalia con nomi e ruoli. La didascalia è la nostra fonte, la faccia è soltanto un'illustrazione.
-> 이제 이미지입니다. 뇌가 곧바로 믿는 유일한 것이라서 다른 어떤 문서보다 조심해서 다룹니다. 사진은 누군가가 고른 한 순간이에요. 자치기구의 공개 사진 자료실에는 사법 연도 개시식 사진이 있고, 모든 사진에 이름과 직책이 적힌 설명문이 있어요. 설명문이 출처이고 얼굴은 삽화일 뿐입니다.
-EVA: Ho tirato fuori le tre cerimonie che interessano, 2009, 2012 e 2014. Quella del 2012 è un'apertura invernale, a gennaio, nell'aula magna, e nella terza fila dall'alto c'è un gruppo di magistrati con la toga nera e l'ermellino. Cerchiamo la didascalia: «Il presidente di sezione Adalberto Sanvitale conversa con il consigliere Ettore Marinelli», con data, luogo e fotografo.
-> 관심 있는 세 번의 행사 사진을 꺼냈어요. 2009년, 2012년, 2014년. 2012년 건 1월의 겨울 개식으로 대강당이고, 위에서 세 번째 줄에 검은 법복과 흰 모피 장식을 한 법관 무리가 있어요. 설명문을 찾습니다. «산비탈레 부장 판사가 에토레 마리넬리 판사와 담소를 나누다», 날짜, 장소, 사진가가 적혀 있어요.
-LUCA: Scusate, posso guardare io con calma lo scatto? Il cuore ha cominciato a battere un po' più forte, e vorrei non farmi guidare da quello. Vedo un uomo alto, magro, con una toga che gli sta troppo larga sulle spalle, e al collo, sotto il collare bianco, un lungo scialle grigio, di lana fine, annodato in un modo preciso: un solo giro e un nodo laterale, quasi trascurato.
-> 제가 사진을 천천히 봐도 될까요? 심장이 조금 더 빨리 뛰기 시작했는데 그게 안내하게 두고 싶지 않아서요. 키가 크고 마른 남자가 보이고, 어깨에 너무 헐렁한 법복을 입었고, 흰 칼라 아래 목에 고운 양모의 긴 회색 목도리를 둘렀어요. 매듭이 독특해요. 한 바퀴를 두르고 옆으로 매듭을 지었는데, 일부러 대충 한 듯해요.
-FOSSATI: Fermati su questo punto, Luca, perché è quello in cui nascono i falsi riconoscimenti. Noi non abbiamo una foto del «Presidente»: abbiamo una descrizione di Torrisi, «sciarpa grigia», e un dettaglio che nessun testimone ha dato. Quello che vedi non può essere «lo riconosco»: può essere «è compatibile con la descrizione».
-> 거기서 멈춰요, 루카. 거짓 식별이 태어나는 지점이니까요. 우리에게는 «대통령»의 사진이 없어요. 토리시의 묘사 «회색 목도리»가 있고 증인이 말하지 않은 디테일 하나가 있을 뿐입니다. 당신이 본 것은 «알아봤다»가 될 수 없고 «묘사와 양립한다»가 될 수 있어요.
-LUCA: Hai ragione, e correggo la frase. Compatibile con la descrizione, e non compatibile con una sola persona, perché a gennaio nell'aula magna di Roma una sciarpa grigia ce l'hanno almeno altre venti persone. Ma il modo di annodarla, il tenere la testa leggermente inclinata mentre ascolta come se pesasse le parole, e la mano sinistra che regge qualcosa di sottile e scuro: una penna? Dimmi se vedo troppo.
-> 맞아요, 문장을 고칠게요. 묘사와 양립하고, 한 사람에게만 양립하는 건 아니에요. 1월의 로마 대강당에서는 적어도 스무 명이 회색 목도리를 둘렀을 테니까요. 하지만 매듭을 지은 방식, 말을 달아 보는 듯 머리를 살짝 기울여 듣는 자세, 가늘고 어두운 무언가를 쥔 왼손. 펜일까요? 내가 너무 많이 보는 건지 말해 줘요.
-CAMILLA: Lo vedo anch'io, ma un restauratore ha un occhio ingannevole: dopo trent'anni, ovunque si guardi, si vedono cretti e craquelure. Ingrandisco l'immagine al duecento per cento: l'oggetto è lungo, scuro, con un anello d'oro vicino alla punta, ma potrebbe essere un occhiale chiuso, una matita, un cappuccio. Non si legge nulla di più, e se lo scrivessimo, scriveremmo una storia.
-> 저도 보이지만 복원가의 눈은 속기 쉬워요. 30년을 하고 나면 어디를 봐도 균열이 보이거든요. 이미지를 200퍼센트로 확대해요. 물건은 길고 어둡고 끝 가까이에 금 고리가 있는데, 접은 안경일 수도, 연필일 수도, 뚜껑일 수도 있어요. 더는 읽히지 않고, 그걸 쓴다면 이야기를 쓰는 셈입니다.
-EVA: E allora il registro dice così: «Fotografia 2012, didascalia A, soggetto identificato per iscritto; sciarpa grigia lunga con nodo laterale, grado B; oggetto nella mano sinistra non identificabile, grado C». Un dettaglio per riga, ciascuno con il suo livello di certezza. Il bello delle tabelle è che ti salvano da te stesso nel momento in cui ti senti più convincente.
-> 그럼 기록부는 이렇게 씁니다. «2012년 사진, 설명문 A, 서면으로 식별된 대상. 옆 매듭의 긴 회색 목도리, 등급 B. 왼손에 든 물건은 식별 불가, 등급 C.» 한 줄에 디테일 하나, 각각 자기 확실성 수준과 함께요. 표의 좋은 점은 자신이 가장 설득력 있다고 느끼는 순간에 자신으로부터 구해 준다는 것이죠.
-DARIO: Io mi fido più dei fatti che dei nodi, però concedetemi un'osservazione culinaria: ho visto altre due foto, 2009 e 2014, e in entrambe quello stesso uomo ha la stessa sciarpa, o una sorella gemella. È la sciarpa di un uomo che si affeziona alle cose e le fa durare, come i miei vecchi tegami.
-> 저는 매듭보다 사실을 더 믿지만 요리 쪽 관찰 하나만 허락해 주세요. 2009년과 2014년 사진도 봤는데 두 장 모두 같은 남자가 같은 목도리, 혹은 쌍둥이 자매를 둘렀어요. 제 오래된 냄비들처럼 물건에 정을 붙이고 오래 쓰는 남자의 목도리예요.
-EVA: E un'ultima cosa sulle immagini: una fotografia sembra un documento, ma è una scelta di cornice. Nella stessa cerimonia del 2012 esistono quarantadue scatti, e la fototeca ne pubblica undici. Chi decide quali undici vanno in archivio decide anche chi siamo in grado di vedere, e in questo senso i nostri occhi sono già guidati da qualcun altro prima ancora di cominciare.
-> 이미지에 대해 마지막으로 하나요. 사진은 문서 같지만 틀을 고른 것입니다. 2012년 같은 행사에는 사진이 마흔두 장 있고 사진 자료실은 그중 열한 장을 공개해요. 어떤 열한 장이 기록에 들어가는지 정하는 사람이 우리가 누구를 볼 수 있는지도 정하는 셈이고, 그런 의미에서 우리 눈은 시작하기도 전에 이미 다른 누군가에 의해 인도되어 있어요.
-FOSSATI: Ottimo, ma attenzione al bias di conferma, che è il rischio principale di oggi. Il bias è quando, avendo già un'idea, scegliamo senza volere i dati che la sostengono e dimentichiamo gli altri. Per evitarlo facciamo una cosa banale e disciplinata: guardiamo con la stessa attenzione le foto degli altri cinque, e vediamo se anche in quelle compare una sciarpa, un gilet o una penna.
-> 좋아요, 하지만 오늘의 주된 위험인 확증 편향을 조심하세요. 이미 생각이 있으면 우리가 의도치 않게 그 생각을 뒷받침하는 자료만 고르고 다른 건 잊는 거예요. 피하려면 평범하고 규율 있는 일을 합니다. 나머지 다섯 명의 사진도 같은 주의로 보고 그들에게도 목도리나 조끼나 펜이 나오는지 확인합니다.
-MARIA: Ho fatto subito: due dei cinque non compaiono mai in foto con una sciarpa, uno la porta in una cerimonia ma è un foulard di seta rossa, e due non sono in nessuna foto pubblica che io abbia potuto trovare. Se togliamo il nostro uomo, in pratica ci resta una probabilità appena superiore a una moneta lanciata.
-> 바로 했어요. 다섯 중 둘은 어떤 사진에도 목도리를 하지 않았고, 한 명은 행사에서 목도리를 하지만 빨간 실크 스카프이고, 둘은 제가 찾을 수 있는 공개 사진이 아예 없어요. 우리의 남자를 빼면 사실상 동전 던지기보다 조금 나은 확률이 남을 뿐이에요.
-LUCA: Quindi la sciarpa non è una prova ma un filtro: ne taglia tre e lascia in piedi tre. Io voglio lasciare scritto anche il motivo per cui oggi non ne parlerò con nessuno fuori da questa stanza: la foto non dice che lui sia l'uomo, dice che in una stanza piena di uomini con la sciarpa nessuno la porta così bene da farsi riconoscere da un testimone a distanza di anni.
-> 그러니 목도리는 증거가 아니라 필터군요. 셋을 자르고 셋을 남겨요. 오늘 이 방 밖의 누구에게도 이 얘기를 하지 않을 이유도 남겨 두고 싶어요. 사진은 그가 그 남자라고 말하지 않습니다. 목도리를 한 남자들로 가득한 방에서, 몇 년 뒤 증인이 알아볼 만큼 목도리를 잘 두르는 사람이 없다는 걸 말할 뿐이에요.
+FOSSATI: Veniamo alle immagini, che sono l'unica cosa che il cervello crede subito.
+> 이제 이미지입니다. 뇌가 곧바로 믿는 유일한 것이라서
+FOSSATI: Per questo le tratto con più prudenza di ogni altro documento: una foto è un momento scelto da qualcuno.
+> 다른 어떤 문서보다 조심해서 다룹니다. 사진은 누군가가 고른 한 순간이에요.
+FOSSATI: La fototeca pubblica dell'ente di autogoverno conserva gli scatti delle cerimonie di apertura dell'anno giudiziario,
+> 자치기구의 공개 사진 자료실에는 사법 연도 개시식 사진이 있고,
+FOSSATI: e ogni foto ha una didascalia con nomi e ruoli.
+> 모든 사진에 이름과 직책이 적힌 설명문이 있어요.
+FOSSATI: La didascalia è la nostra fonte, la faccia è soltanto un'illustrazione.
+> 설명문이 출처이고 얼굴은 삽화일 뿐입니다.
+EVA: Ho tirato fuori le tre cerimonie che interessano, 2009, 2012 e 2014.
+> 관심 있는 세 번의 행사 사진을 꺼냈어요. 2009년, 2012년,
+EVA: Quella del 2012 è un'apertura invernale, a gennaio, nell'aula magna,
+> 2014년. 2012년 건 1월의 겨울 개식으로 대강당이고,
+EVA: e nella terza fila dall'alto c'è un gruppo di magistrati con la toga nera e l'ermellino.
+> 위에서 세 번째 줄에 검은 법복과 흰 모피 장식을 한 법관 무리가 있어요.
+EVA: Cerchiamo la didascalia: «Il presidente di sezione Adalberto Sanvitale conversa con il consigliere Ettore Marinelli», con data, luogo e fotografo.
+> 설명문을 찾습니다. «산비탈레 부장 판사가 에토레 마리넬리 판사와 담소를 나누다», 날짜, 장소, 사진가가 적혀 있어요.
+LUCA: Scusate, posso guardare io con calma lo scatto?
+> 제가 사진을 천천히 봐도 될까요?
+LUCA: Il cuore ha cominciato a battere un po' più forte, e vorrei non farmi guidare da quello.
+> 심장이 조금 더 빨리 뛰기 시작했는데 그게 안내하게 두고 싶지 않아서요.
+LUCA: Vedo un uomo alto, magro, con una toga che gli sta troppo larga sulle spalle, e al collo,
+> 키가 크고 마른 남자가 보이고, 어깨에 너무 헐렁한 법복을 입었고, 흰 칼라 아래 목에 고운
+LUCA: sotto il collare bianco, un lungo scialle grigio, di lana fine, annodato in un modo preciso:
+> 양모의 긴 회색 목도리를 둘렀어요. 매듭이 독특해요.
+LUCA: un solo giro e un nodo laterale, quasi trascurato.
+> 한 바퀴를 두르고 옆으로 매듭을 지었는데, 일부러 대충 한 듯해요.
+FOSSATI: Fermati su questo punto, Luca, perché è quello in cui nascono i falsi riconoscimenti.
+> 거기서 멈춰요, 루카. 거짓 식별이 태어나는 지점이니까요.
+FOSSATI: Noi non abbiamo una foto del «Presidente»: abbiamo una descrizione di Torrisi, «sciarpa grigia», e un dettaglio che nessun testimone ha dato.
+> 우리에게는 «대통령»의 사진이 없어요. 토리시의 묘사 «회색 목도리»가 있고 증인이 말하지 않은 디테일 하나가 있을 뿐입니다.
+FOSSATI: Quello che vedi non può essere «lo riconosco»: può essere «è compatibile con la descrizione».
+> 당신이 본 것은 «알아봤다»가 될 수 없고 «묘사와 양립한다»가 될 수 있어요.
+LUCA: Hai ragione, e correggo la frase. Compatibile con la descrizione, e non compatibile con una sola persona,
+> 맞아요, 문장을 고칠게요. 묘사와 양립하고, 한 사람에게만 양립하는 건 아니에요.
+LUCA: perché a gennaio nell'aula magna di Roma una sciarpa grigia ce l'hanno almeno altre venti persone.
+> 1월의 로마 대강당에서는 적어도 스무 명이 회색 목도리를 둘렀을 테니까요.
+LUCA: Ma il modo di annodarla, il tenere la testa leggermente inclinata mentre ascolta come se pesasse le parole,
+> 하지만 매듭을 지은 방식, 말을 달아 보는 듯 머리를 살짝 기울여 듣는 자세,
+LUCA: e la mano sinistra che regge qualcosa di sottile e scuro: una penna? Dimmi se vedo troppo.
+> 가늘고 어두운 무언가를 쥔 왼손. 펜일까요? 내가 너무 많이 보는 건지 말해 줘요.
+CAMILLA: Lo vedo anch'io, ma un restauratore ha un occhio ingannevole: dopo trent'anni, ovunque si guardi, si vedono cretti e craquelure.
+> 저도 보이지만 복원가의 눈은 속기 쉬워요. 30년을 하고 나면 어디를 봐도 균열이 보이거든요.
+CAMILLA: Ingrandisco l'immagine al duecento per cento: l'oggetto è lungo, scuro, con un anello d'oro vicino alla punta,
+> 이미지를 200퍼센트로 확대해요. 물건은 길고 어둡고 끝 가까이에 금 고리가 있는데,
+CAMILLA: ma potrebbe essere un occhiale chiuso, una matita, un cappuccio.
+> 접은 안경일 수도, 연필일 수도, 뚜껑일 수도 있어요.
+CAMILLA: Non si legge nulla di più, e se lo scrivessimo, scriveremmo una storia.
+> 더는 읽히지 않고, 그걸 쓴다면 이야기를 쓰는 셈입니다.
+EVA: E allora il registro dice così: «Fotografia 2012, didascalia A, soggetto identificato per iscritto;
+> 그럼 기록부는 이렇게 씁니다. «2012년 사진, 설명문 A,
+EVA: sciarpa grigia lunga con nodo laterale, grado B; oggetto nella mano sinistra non identificabile, grado C».
+> 서면으로 식별된 대상. 옆 매듭의 긴 회색 목도리, 등급 B. 왼손에 든 물건은 식별 불가,
+EVA: Un dettaglio per riga, ciascuno con il suo livello di certezza.
+> 등급 C.» 한 줄에 디테일 하나, 각각 자기 확실성 수준과 함께요.
+EVA: Il bello delle tabelle è che ti salvano da te stesso nel momento in cui ti senti più convincente.
+> 표의 좋은 점은 자신이 가장 설득력 있다고 느끼는 순간에 자신으로부터 구해 준다는 것이죠.
+DARIO: Io mi fido più dei fatti che dei nodi, però concedetemi un'osservazione culinaria: ho visto altre due foto,
+> 저는 매듭보다 사실을 더 믿지만 요리 쪽 관찰 하나만 허락해 주세요.
+DARIO: 2009 e 2014, e in entrambe quello stesso uomo ha la stessa sciarpa, o una sorella gemella.
+> 2009년과 2014년 사진도 봤는데 두 장 모두 같은 남자가 같은 목도리, 혹은 쌍둥이 자매를 둘렀어요.
+DARIO: È la sciarpa di un uomo che si affeziona alle cose e le fa durare, come i miei vecchi tegami.
+> 제 오래된 냄비들처럼 물건에 정을 붙이고 오래 쓰는 남자의 목도리예요.
+EVA: E un'ultima cosa sulle immagini: una fotografia sembra un documento, ma è una scelta di cornice.
+> 이미지에 대해 마지막으로 하나요. 사진은 문서 같지만 틀을 고른 것입니다.
+EVA: Nella stessa cerimonia del 2012 esistono quarantadue scatti, e la fototeca ne pubblica undici.
+> 2012년 같은 행사에는 사진이 마흔두 장 있고 사진 자료실은 그중 열한 장을 공개해요.
+EVA: Chi decide quali undici vanno in archivio decide anche chi siamo in grado di vedere,
+> 어떤 열한 장이 기록에 들어가는지 정하는 사람이 우리가 누구를 볼 수 있는지도 정하는 셈이고,
+EVA: e in questo senso i nostri occhi sono già guidati da qualcun altro prima ancora di cominciare.
+> 그런 의미에서 우리 눈은 시작하기도 전에 이미 다른 누군가에 의해 인도되어 있어요.
+FOSSATI: Ottimo, ma attenzione al bias di conferma, che è il rischio principale di oggi.
+> 좋아요, 하지만 오늘의 주된 위험인 확증 편향을 조심하세요.
+FOSSATI: Il bias è quando, avendo già un'idea, scegliamo senza volere i dati che la sostengono e dimentichiamo gli altri.
+> 이미 생각이 있으면 우리가 의도치 않게 그 생각을 뒷받침하는 자료만 고르고 다른 건 잊는 거예요.
+FOSSATI: Per evitarlo facciamo una cosa banale e disciplinata: guardiamo con la stessa attenzione le foto degli altri cinque,
+> 피하려면 평범하고 규율 있는 일을 합니다. 나머지 다섯 명의 사진도 같은
+FOSSATI: e vediamo se anche in quelle compare una sciarpa, un gilet o una penna.
+> 주의로 보고 그들에게도 목도리나 조끼나 펜이 나오는지 확인합니다.
+MARIA: Ho fatto subito: due dei cinque non compaiono mai in foto con una sciarpa,
+> 바로 했어요. 다섯 중 둘은 어떤 사진에도 목도리를 하지 않았고,
+MARIA: uno la porta in una cerimonia ma è un foulard di seta rossa,
+> 한 명은 행사에서 목도리를 하지만 빨간 실크 스카프이고,
+MARIA: e due non sono in nessuna foto pubblica che io abbia potuto trovare.
+> 둘은 제가 찾을 수 있는 공개 사진이 아예 없어요.
+MARIA: Se togliamo il nostro uomo, in pratica ci resta una probabilità appena superiore a una moneta lanciata.
+> 우리의 남자를 빼면 사실상 동전 던지기보다 조금 나은 확률이 남을 뿐이에요.
+LUCA: Quindi la sciarpa non è una prova ma un filtro: ne taglia tre e lascia in piedi tre.
+> 그러니 목도리는 증거가 아니라 필터군요. 셋을 자르고 셋을 남겨요.
+LUCA: Io voglio lasciare scritto anche il motivo per cui oggi non ne parlerò con nessuno fuori da questa stanza:
+> 오늘 이 방 밖의 누구에게도 이 얘기를 하지 않을 이유도 남겨 두고 싶어요.
+LUCA: la foto non dice che lui sia l'uomo,
+> 사진은 그가 그 남자라고 말하지 않습니다.
+LUCA: dice che in una stanza piena di uomini con la sciarpa nessuno la porta così bene da farsi riconoscere da un testimone a distanza di anni.
+> 목도리를 한 남자들로 가득한 방에서, 몇 년 뒤 증인이 알아볼 만큼 목도리를 잘 두르는 사람이 없다는 걸 말할 뿐이에요.
 
 # SCENE 7 — LE TRACCE NELLA CARTA
-FOSSATI: Ora la parte materiale. La busta originale la custodiamo nell'ufficio sigilli, in un sacchetto di carta con nastro rosso, e non la apriamo mai fuori da questa stanza. Eva, stasera ti chiedo di fare la cosa che sai fare meglio e che quasi nessuno ricorda: guardare la carta di lato.
-> 이제 물질적인 부분입니다. 원본 봉투는 봉인 사무실에서 붉은 끈을 맨 종이 봉지에 보관하고, 이 방 밖에서는 절대 열지 않습니다. 에바, 오늘 저녁 당신이 가장 잘하면서 거의 아무도 기억하지 못하는 일을 부탁해요. 종이를 옆에서 보는 것.
-EVA: La luce radente, certo. Con una lampada a led posta quasi parallela al tavolo, a trenta gradi, la superficie del foglio mostra i rilievi invisibili alla luce normale: le impronte che la penna lascia sul foglio sottostante quando si scrive su un blocco. In archivio le chiamiamo «scrittura in negativo», e la usiamo per leggere ciò che qualcuno ha scritto una pagina prima.
-> 사광선이지요. LED 램프를 탁자와 거의 평행하게 30도 각도로 두면 종이 표면에 평소 빛에서는 보이지 않는 요철이 드러나요. 필기 묶음 위에 쓸 때 펜이 아래 종이에 남기는 자국이죠. 기록보관소에서는 «음각 필기»라고 부르고, 누군가가 한 장 앞에 쓴 걸 읽는 데 씁니다.
-LUCA: Dimmi se sono troppo ottimista: l'uomo che ha scritto l'invito ha usato la stilografica su un foglio posato sopra altri fogli, e quello che ha scritto prima, per esempio un indirizzo su un altro biglietto, può essere rimasto impresso sul nostro?
-> 내가 너무 낙관적인지 말해 줘요. 초대장을 쓴 사람이 다른 종이들 위에 놓은 종이에 만년필로 썼다면, 앞서 쓴 것, 예를 들어 다른 쪽지에 쓴 주소가 우리 종이에 눌려 남았을 수 있나요?
-EVA: Può, ma raramente è leggibile, e per una stilografica a pennino morbido, che pesa poco, il rilievo è sottilissimo. Faccio la scansione con la luce radente e la lampada a quindici, trenta e quarantacinque gradi, e poi sovrappongo le tre immagini: ciò che compare in tutte e tre è un rilievo vero, ciò che compare in una sola è un'ombra.
-> 가능하지만 읽히는 경우는 드물고, 무게가 가벼운 부드러운 닙 만년필은 자국이 아주 희미해요. 램프를 15도, 30도, 45도로 두고 스캔한 뒤 세 이미지를 겹칩니다. 세 장 모두에 나타나는 건 진짜 요철이고 한 장에만 나타나는 건 그림자예요.
-CAMILLA: Hai bisogno di una mano per spostare la lampada senza toccare i bordi? Io ho i guanti sottili e il vizio di tenere le mani ferme. Se il foglio ha la filigrana della lanterna e le tre onde, la luce radente la farà risaltare come un dorso di animale sotto la pelliccia.
-> 가장자리를 건드리지 않고 램프를 옮기는 걸 도와줄까요? 저는 얇은 장갑이 있고 손을 가만히 두는 버릇이 있어요. 종이에 등불과 물결 세 개 워터마크가 있다면 사광선이 그걸 털가죽 아래 짐승의 등처럼 도드라지게 할 거예요.
-EVA: Eccola, la lanterna: la vedo anch'io, con le tre onde, nell'angolo basso a destra, come negli altri fogli. E sopra, nel mezzo del foglio, nella striscia bianca sotto la riga stampata, ci sono due segni obliqui paralleli e una fila di piccoli solchi, che possono essere parte di una parola scritta a mano, di quelle che si trascinano. La imposto a trenta gradi e provo.
-> 여기 등불이 있어요. 저도 보여요. 오른쪽 아래 모서리에 물결 세 개가 있고 다른 종이들과 같아요. 그리고 종이 가운데, 인쇄된 줄 아래 흰 띠에 평행한 두 개의 비스듬한 선과 작은 홈의 줄이 있는데, 손으로 쓴 단어의 일부, 끌리는 필기체 같은 것일 수 있어요. 30도로 맞춰 시도해 볼게요.
-LUCA: Prima di leggere, una regola: non voglio sentire cosa «sembra» finché non sono state fatte le tre scansioni. Se una parola mi sale in mente prima del tempo, la mia mente la vedrà da sola anche dove non c'è.
-> 읽기 전에 규칙 하나. 스캔 세 번이 끝날 때까지는 «같아 보이는» 걸 듣고 싶지 않아요. 단어 하나가 미리 떠오르면, 제 머리가 없는 곳에서도 혼자 그걸 보게 될 테니까요.
-EVA: Giusto, ed è la regola che ripeto agli studenti: la lettura viene dopo la misura. Alla terza scansione i solchi sono ancora lì, in tutte e tre le immagini, quindi sono reali. Leggo una N maiuscola con un'asta lunga, poi una lettera che non distinguo, poi «...mentana», dove la «t» ha l'occhiello chiuso, una «t» all'antica, scritta con due tratti.
-> 맞아요, 학생들에게 반복하는 규칙이에요. 읽기는 측정 뒤에 옵니다. 세 번째 스캔에서도 홈은 세 이미지 모두에 있으니 실재합니다. 긴 세로획이 있는 대문자 N, 구별 안 되는 한 글자, 그다음 «...mentana»가 읽혀요. t는 고리가 닫힌 옛 방식으로, 두 획으로 쓴 t예요.
-CAMILLA: Il grado è già B, perché la frase finale, «Nomentana», si ricostruisce quasi da sola: una N, una lettera incerta, un «mentana». Ma attenzione, perché il cervello adora completare una parola come un cruciverba. La stessa sequenza «...mentana» potrebbe essere «Fomentana» o «Armentana», e non conosco nomi del genere, ma la mia ignoranza non è un argomento.
-> 등급은 이미 B예요. 마지막 구절 «Nomentana»가 거의 저절로 복원되니까요. N, 불분명한 한 글자, «mentana». 하지만 뇌는 낱말을 십자말풀이처럼 채우는 걸 좋아한다는 점에 주의하세요. 같은 배열 «...mentana»가 «Fomentana»나 «Armentana»일 수도 있고, 그런 이름은 모르지만 제 무지가 논거는 아니에요.
-DARIO: E per chi si chiede se questa scansione sia una cosa da veri esperti, io rispondo dal punto di vista dell'uomo che mangia: sembra un lavoro da pasticcere, nel senso che si fa con pazienza, con il giusto angolo di luce e con la sensibilità di chi non vuole rovinare la sfoglia. Si guarda un foglio come si guarda una crostata appena sfornata, con rispetto e senza fiato.
-> 이 스캔이 진짜 전문가의 일이냐고 묻는 분께는 먹는 사람의 관점에서 답해요. 제과사의 일 같아요. 인내심, 알맞은 빛의 각도, 반죽을 망치고 싶지 않은 사람의 감각으로 하는 거니까요. 막 구워 낸 크로스타타를 보듯 존중하고 숨죽이며 종이를 보는 거죠.
-FOSSATI: Esatto, e quello che farò è lo strumento che sta sopra tutto il resto: non lo dico a nessuno. Il nome della via sta già nella lettera, ma da oggi non lo scrivo accanto a nessun nome di persona, in nessun messaggio e in nessuna chat: lo lascio nel registro con il numero di scansione. Se un giorno la nostra ipotesi dovesse risultare sbagliata, nessuna via di Roma deve portare il peso di un sospetto che non meritava.
-> 맞아요. 그리고 제가 할 일은 다른 모든 것 위에 있는 도구, 즉 아무에게도 말하지 않는 겁니다. 거리 이름은 이미 편지에 있지만, 오늘부터 어떤 메시지나 채팅에서도 사람 이름 옆에 쓰지 않고 스캔 번호와 함께 기록부에만 둡니다. 언젠가 우리 가설이 틀렸다고 밝혀지더라도, 로마의 어느 거리도 받을 자격 없는 의심의 무게를 질 필요는 없으니까요.
-EVA: Intanto Giacomo mi ha mandato un dato che gli ho chiesto per telefono: l'annuario dell'associazione dei magistrati in quiescenza, edizione 2019, un libretto stampato per i soci e depositato in due biblioteche pubbliche. Alla lettera «S» c'è «Sanvitale Adalberto, già presidente di sezione», con un indirizzo, la «via Nomentana», un numero civico, e una nota stampata «villino». Lo scrivo nel registro con la data di consultazione, grado A per l'esistenza della voce.
-> 그사이 자코모가 전화로 부탁한 자료를 보냈어요. 은퇴 법관 협회의 2019년판 연감으로, 회원용으로 인쇄돼 두 공공 도서관에 납본된 작은 책자예요. «S» 항목에 «산비탈레 아달베르토, 전 부장판사»가 있고 주소는 «노멘타나 거리», 번지, 그리고 인쇄된 주석 «빌라»가 있습니다. 열람 날짜와 함께 기록부에 적고, 항목의 존재에 대해서는 등급 A예요.
-LUCA: E le due cose combaciano: il solco «...mentana» nel foglio e la voce dell'annuario. Non voglio nessun entusiasmo in sala, solo un modo corretto di scrivere: «due fonti indipendenti, una materiale e una a stampa, che concordano con la via scritta nella lettera e danno un nome a quella via, che nessuno di noi aveva dato». Questo non è l'uomo, è un indirizzo possibile dell'uomo.
-> 그리고 두 가지가 맞아떨어져요. 종이의 «...mentana» 홈과 연감의 항목요. 방 안에서 흥분은 원치 않고 올바른 서술 방식만 원합니다. «편지에 적힌 거리와 물질 출처 하나, 인쇄 출처 하나, 독립된 두 출처가 일치하고, 우리 중 누구도 그 거리에 붙여 본 적 없는 이름을 준다.» 이건 그 남자가 아니라 그 남자의 가능한 주소예요.
+FOSSATI: Ora la parte materiale. La busta originale la custodiamo nell'ufficio sigilli, in un sacchetto di carta con nastro rosso, e non la apriamo mai fuori da questa stanza.
+> 이제 물질적인 부분입니다. 원본 봉투는 봉인 사무실에서 붉은 끈을 맨 종이 봉지에 보관하고, 이 방 밖에서는 절대 열지 않습니다.
+FOSSATI: Eva, stasera ti chiedo di fare la cosa che sai fare meglio e che quasi nessuno ricorda: guardare la carta di lato.
+> 에바, 오늘 저녁 당신이 가장 잘하면서 거의 아무도 기억하지 못하는 일을 부탁해요. 종이를 옆에서 보는 것.
+EVA: La luce radente, certo. Con una lampada a led posta quasi parallela al tavolo, a trenta gradi,
+> 사광선이지요. LED 램프를 탁자와 거의 평행하게 30도 각도로 두면 종이
+EVA: la superficie del foglio mostra i rilievi invisibili alla luce normale:
+> 표면에 평소 빛에서는 보이지 않는 요철이 드러나요.
+EVA: le impronte che la penna lascia sul foglio sottostante quando si scrive su un blocco.
+> 필기 묶음 위에 쓸 때 펜이 아래 종이에 남기는 자국이죠.
+EVA: In archivio le chiamiamo «scrittura in negativo», e la usiamo per leggere ciò che qualcuno ha scritto una pagina prima.
+> 기록보관소에서는 «음각 필기»라고 부르고, 누군가가 한 장 앞에 쓴 걸 읽는 데 씁니다.
+LUCA: Dimmi se sono troppo ottimista:
+> 내가 너무 낙관적인지 말해 줘요.
+LUCA: l'uomo che ha scritto l'invito ha usato la stilografica su un foglio posato sopra altri fogli,
+> 초대장을 쓴 사람이 다른 종이들 위에 놓은 종이에 만년필로 썼다면,
+LUCA: e quello che ha scritto prima, per esempio un indirizzo su un altro biglietto, può essere rimasto impresso sul nostro?
+> 앞서 쓴 것, 예를 들어 다른 쪽지에 쓴 주소가 우리 종이에 눌려 남았을 수 있나요?
+EVA: Può, ma raramente è leggibile, e per una stilografica a pennino morbido, che pesa poco, il rilievo è sottilissimo.
+> 가능하지만 읽히는 경우는 드물고, 무게가 가벼운 부드러운 닙 만년필은 자국이 아주 희미해요.
+EVA: Faccio la scansione con la luce radente e la lampada a quindici, trenta e quarantacinque gradi,
+> 램프를 15도, 30도, 45도로 두고 스캔한 뒤 세 이미지를 겹칩니다.
+EVA: e poi sovrappongo le tre immagini: ciò che compare in tutte e tre è un rilievo vero,
+> 세 장 모두에 나타나는 건 진짜 요철이고
+EVA: ciò che compare in una sola è un'ombra.
+> 한 장에만 나타나는 건 그림자예요.
+CAMILLA: Hai bisogno di una mano per spostare la lampada senza toccare i bordi?
+> 가장자리를 건드리지 않고 램프를 옮기는 걸 도와줄까요?
+CAMILLA: Io ho i guanti sottili e il vizio di tenere le mani ferme.
+> 저는 얇은 장갑이 있고 손을 가만히 두는 버릇이 있어요.
+CAMILLA: Se il foglio ha la filigrana della lanterna e le tre onde,
+> 종이에 등불과 물결 세 개 워터마크가 있다면
+CAMILLA: la luce radente la farà risaltare come un dorso di animale sotto la pelliccia.
+> 사광선이 그걸 털가죽 아래 짐승의 등처럼 도드라지게 할 거예요.
+EVA: Eccola, la lanterna: la vedo anch'io, con le tre onde, nell'angolo basso a destra, come negli altri fogli.
+> 여기 등불이 있어요. 저도 보여요. 오른쪽 아래 모서리에 물결 세 개가 있고 다른 종이들과 같아요.
+EVA: E sopra, nel mezzo del foglio, nella striscia bianca sotto la riga stampata,
+> 그리고 종이 가운데, 인쇄된 줄 아래 흰
+EVA: ci sono due segni obliqui paralleli e una fila di piccoli solchi,
+> 띠에 평행한 두 개의 비스듬한 선과 작은 홈의 줄이 있는데,
+EVA: che possono essere parte di una parola scritta a mano, di quelle che si trascinano.
+> 손으로 쓴 단어의 일부, 끌리는 필기체 같은 것일 수 있어요.
+EVA: La imposto a trenta gradi e provo.
+> 30도로 맞춰 시도해 볼게요.
+LUCA: Prima di leggere, una regola: non voglio sentire cosa «sembra» finché non sono state fatte le tre scansioni.
+> 읽기 전에 규칙 하나. 스캔 세 번이 끝날 때까지는 «같아 보이는» 걸 듣고 싶지 않아요.
+LUCA: Se una parola mi sale in mente prima del tempo, la mia mente la vedrà da sola anche dove non c'è.
+> 단어 하나가 미리 떠오르면, 제 머리가 없는 곳에서도 혼자 그걸 보게 될 테니까요.
+EVA: Giusto, ed è la regola che ripeto agli studenti: la lettura viene dopo la misura.
+> 맞아요, 학생들에게 반복하는 규칙이에요. 읽기는 측정 뒤에 옵니다.
+EVA: Alla terza scansione i solchi sono ancora lì, in tutte e tre le immagini, quindi sono reali.
+> 세 번째 스캔에서도 홈은 세 이미지 모두에 있으니 실재합니다.
+EVA: Leggo una N maiuscola con un'asta lunga, poi una lettera che non distinguo, poi «...mentana»,
+> 긴 세로획이 있는 대문자 N, 구별 안 되는 한 글자, 그다음 «...mentana»가 읽혀요.
+EVA: dove la «t» ha l'occhiello chiuso, una «t» all'antica, scritta con due tratti.
+> t는 고리가 닫힌 옛 방식으로, 두 획으로 쓴 t예요.
+CAMILLA: Il grado è già B, perché la frase finale, «Nomentana», si ricostruisce quasi da sola: una N, una lettera incerta, un «mentana».
+> 등급은 이미 B예요. 마지막 구절 «Nomentana»가 거의 저절로 복원되니까요. N, 불분명한 한 글자, «mentana».
+CAMILLA: Ma attenzione, perché il cervello adora completare una parola come un cruciverba.
+> 하지만 뇌는 낱말을 십자말풀이처럼 채우는 걸 좋아한다는 점에 주의하세요.
+CAMILLA: La stessa sequenza «...mentana» potrebbe essere «Fomentana» o «Armentana», e non conosco nomi del genere, ma la mia ignoranza non è un argomento.
+> 같은 배열 «...mentana»가 «Fomentana»나 «Armentana»일 수도 있고, 그런 이름은 모르지만 제 무지가 논거는 아니에요.
+DARIO: E per chi si chiede se questa scansione sia una cosa da veri esperti,
+> 이 스캔이 진짜 전문가의 일이냐고 묻는 분께는 먹는
+DARIO: io rispondo dal punto di vista dell'uomo che mangia: sembra un lavoro da pasticcere,
+> 사람의 관점에서 답해요. 제과사의 일 같아요.
+DARIO: nel senso che si fa con pazienza,
+> 인내심, 알맞은 빛의 각도,
+DARIO: con il giusto angolo di luce e con la sensibilità di chi non vuole rovinare la sfoglia.
+> 반죽을 망치고 싶지 않은 사람의 감각으로 하는 거니까요.
+DARIO: Si guarda un foglio come si guarda una crostata appena sfornata, con rispetto e senza fiato.
+> 막 구워 낸 크로스타타를 보듯 존중하고 숨죽이며 종이를 보는 거죠.
+FOSSATI: Esatto, e quello che farò è lo strumento che sta sopra tutto il resto: non lo dico a nessuno.
+> 맞아요. 그리고 제가 할 일은 다른 모든 것 위에 있는 도구, 즉 아무에게도 말하지 않는 겁니다.
+FOSSATI: Il nome della via sta già nella lettera, ma da oggi non lo scrivo accanto a nessun nome di persona,
+> 거리 이름은 이미 편지에 있지만, 오늘부터 어떤 메시지나 채팅에서도 사람
+FOSSATI: in nessun messaggio e in nessuna chat: lo lascio nel registro con il numero di scansione.
+> 이름 옆에 쓰지 않고 스캔 번호와 함께 기록부에만 둡니다.
+FOSSATI: Se un giorno la nostra ipotesi dovesse risultare sbagliata, nessuna via di Roma deve portare il peso di un sospetto che non meritava.
+> 언젠가 우리 가설이 틀렸다고 밝혀지더라도, 로마의 어느 거리도 받을 자격 없는 의심의 무게를 질 필요는 없으니까요.
+EVA: Intanto Giacomo mi ha mandato un dato che gli ho chiesto per telefono:
+> 그사이 자코모가 전화로 부탁한 자료를 보냈어요.
+EVA: l'annuario dell'associazione dei magistrati in quiescenza, edizione 2019, un libretto stampato per i soci e depositato in due biblioteche pubbliche.
+> 은퇴 법관 협회의 2019년판 연감으로, 회원용으로 인쇄돼 두 공공 도서관에 납본된 작은 책자예요.
+EVA: Alla lettera «S» c'è «Sanvitale Adalberto, già presidente di sezione», con un indirizzo, la «via Nomentana», un numero civico, e una nota stampata «villino».
+> «S» 항목에 «산비탈레 아달베르토, 전 부장판사»가 있고 주소는 «노멘타나 거리», 번지, 그리고 인쇄된 주석 «빌라»가 있습니다.
+EVA: Lo scrivo nel registro con la data di consultazione, grado A per l'esistenza della voce.
+> 열람 날짜와 함께 기록부에 적고, 항목의 존재에 대해서는 등급 A예요.
+LUCA: E le due cose combaciano: il solco «...mentana» nel foglio e la voce dell'annuario.
+> 그리고 두 가지가 맞아떨어져요. 종이의 «...mentana» 홈과 연감의 항목요.
+LUCA: Non voglio nessun entusiasmo in sala, solo un modo corretto di scrivere: «due fonti indipendenti,
+> 방 안에서 흥분은 원치 않고 올바른 서술 방식만 원합니다.
+LUCA: una materiale e una a stampa,
+> «편지에 적힌 거리와 물질 출처 하나,
+LUCA: che concordano con la via scritta nella lettera e danno un nome a quella via,
+> 인쇄 출처 하나, 독립된 두 출처가 일치하고, 우리 중 누구도 그 거리에 붙여
+LUCA: che nessuno di noi aveva dato». Questo non è l'uomo, è un indirizzo possibile dell'uomo.
+> 본 적 없는 이름을 준다.» 이건 그 남자가 아니라 그 남자의 가능한 주소예요.
 
 # SCENE 8 — L'AVVOCATO DEL DIAVOLO
-VITTORIA: Sono le sette e un quarto, e questo è il momento della giornata in cui io faccio il mestiere che mi piace di meno e che, a quanto pare, riesce meglio: l'avvocato del diavolo. Vi presento la tesi opposta, e se qualcuno ha voglia di difendere Sanvitale senza conoscerlo, io ho voglia di accusarlo senza prove, per vedere dove si rompe la sedia.
-> 지금 7시 15분이고, 하루 중 내가 가장 싫어하면서 보아하니 가장 잘하는 일을 하는 시간이야. 악마의 변호인 역할. 반대 논지를 보여 줄게. 누가 산비탈레를 알지도 못하면서 변호하고 싶다면, 나는 증거 없이 기소하면서 의자가 어디서 부러지는지 보고 싶어.
-VITTORIA: Prima ipotesi contraria: Torrisi è un bugiardo professionista e ha inventato «sciarpa grigia» e «penna blu» per farci cercare tra i magistrati, perché sa che il suo vero committente è un funzionario, un avvocato, un banchiere. Se è così, abbiamo costruito un'ottima tabella su una descrizione sbagliata, e il nostro Sanvitale è soltanto un vecchio signore con la sciarpa.
-> 첫 번째 반대 가설. 토리시는 직업적인 거짓말쟁이라서 우리가 법관들 사이에서 찾게 하려고 «회색 목도리»와 «파란 펜»을 지어냈고, 진짜 의뢰인은 공무원이나 변호사나 은행가일 수 있어. 그렇다면 우리는 틀린 묘사 위에 훌륭한 표를 지은 거고, 우리의 산비탈레는 목도리를 한 노신사일 뿐이야.
-FOSSATI: Una risposta: la descrizione di Torrisi non è sola. La penna blu e la «L» ad uncino compaiono anche nella lettera che abbiamo in mano, che è un oggetto fisico, non una dichiarazione. E la carta con la lanterna è di una cartiera che ha chiuso nel 2001. Quindi la seconda e la terza prova hanno vita propria, e la descrizione di Torrisi ci serve soltanto per il tono.
-> 답하겠습니다. 토리시의 묘사는 혼자가 아니에요. 파란 펜과 갈고리 «L»은 우리가 가진 편지에도 있는데, 편지는 진술이 아니라 물리적 물건이에요. 그리고 등불 종이는 2001년에 문을 닫은 제지소 것이고요. 그러니 둘째와 셋째 증거는 독자적인 생명이 있고, 토리시의 묘사는 어조에만 쓰이면 됩니다.
-VITTORIA: Seconda ipotesi: la lettera è stata scritta da una persona che vuole che noi troviamo Sanvitale, cioè è un'esca. Un uomo che ha costruito per trent'anni un sistema basato sul silenzio non lascia un solco di via Nomentana su una busta per sbadataggine: lo lascia perché vuole che il nostro occhio arrivi lì. E allora la domanda è chi ci aspetta alla fine di quella strada, e che cosa vuole che pensiamo.
-> 두 번째 가설. 편지는 우리가 산비탈레를 찾아내길 바라는 사람이 쓴 거야, 즉 미끼야. 30년 동안 침묵에 기반한 체제를 지은 남자가 부주의로 봉투에 노멘타나 거리의 홈을 남기지 않아. 우리 눈이 거기 닿길 원해서 남긴 거지. 그렇다면 그 길 끝에서 누가 우리를 기다리고 우리가 무엇을 생각하길 바라는가가 질문이야.
-LUCA: È l'ipotesi che mi interessa di più, e la prendo sul serio, perché c'è un'altra versione molto elegante: l'invito ha un indirizzo senza civico e un solco sulla carta proprio perché chi lo scrive vuole vedere se lo troviamo. Una prova di competenza, come un maestro che dà un quesito prima dell'esame. In quel caso il nome Sanvitale è esattamente quello che lui vuole che noi scriviamo sulla lavagna.
-> 가장 흥미로운 가설이고 진지하게 받아들여요. 아주 우아한 다른 버전이 있어서요. 초대장에 번지 없는 주소와 종이 위의 홈이 있는 건 쓴 사람이 우리가 그걸 찾는지 보고 싶어서일 수 있습니다. 시험 전에 문제를 내는 스승처럼 능력의 시험이죠. 그 경우 산비탈레라는 이름은 정확히 그가 우리가 칠판에 쓰기를 바라는 이름입니다.
-EVA: Sì, ma anche allora la ricerca non è inutile: se il nome è un'esca, la ragione per cui lo è e il fatto che lui sappia che noi sappiamo diventano elementi di una profilazione di secondo livello. E rispondo con un'osservazione d'archivio: chi vuole farsi trovare, di solito lascia un'impronta evidente. Un solco nel foglio che si vede soltanto con la luce radente è un segno che richiede due ore di lavoro e una lampada particolare.
-> 네, 하지만 그 경우에도 조사는 헛되지 않아요. 이름이 미끼라면 왜 그런지, 그리고 우리가 아는 것을 그가 안다는 사실이 2차 프로파일링의 요소가 되니까요. 기록보관소 관점으로 답하면, 발견되기를 원하는 사람은 보통 뚜렷한 흔적을 남겨요. 사광선에서만 보이는 종이의 홈은 두 시간의 작업과 특별한 램프가 필요한 표지예요.
-VITTORIA: Va bene, tengo la mia ipotesi due come ipotesi viva e chiedo di scrivere accanto al nome una frase: «Possibile esca. Non conferma né smentisce». Terza ipotesi: ho letto una forma di bias che mi preoccupa molto più della sciarpa, cioè l'effetto alone. Una persona che scrive un saggio elegante, che porta una toga ed è ricordata con riverenza dai colleghi, la immaginiamo capace di tutto, perché ci è sempre più facile pensare al male quando ha le buone maniere.
-> 좋아, 내 가설 2는 살아 있는 가설로 두고 이름 옆에 한 문장을 써 줘. «미끼 가능. 확인도 부인도 아님.» 세 번째 가설. 목도리보다 훨씬 더 걱정되는 편향 형태를 읽었어. 후광 효과야. 우아한 논문을 쓰고 법복을 입고 동료들에게 경의 속에 기억되는 사람을 우리는 무엇이든 할 수 있다고 상상하는데, 좋은 매너를 가진 사람일 때 악을 생각하기가 늘 더 쉽기 때문이야.
-FOSSATI: Giusto, e per questo il registro avrà una colonna «che cosa direbbe la difesa». Per ogni indizio scriviamo una spiegazione innocente. Il saggio sul debito: «una tesi di dottrina». La dedica a «chi mi ha insegnato a ricordare»: «un maestro di liceo». La nota di Marinelli: «un complimento a un presidente». La sciarpa: «una sciarpa». L'indirizzo: «la casa di un pensionato».
-> 맞아요, 그래서 기록부에는 «변호인이라면 무엇이라 말하겠는가»라는 칸이 생깁니다. 정황마다 결백한 설명을 적어요. 부채에 관한 논문: «교리 연구». «기억하는 법을 가르쳐 준 분»에 대한 헌사: «고교 은사». 마리넬리의 주석: «재판장에 대한 찬사». 목도리: «목도리». 주소: «연금 생활자의 집».
-EVA: Ho un dettaglio per la colonna della difesa, e voglio che sia onesto: la «t» antica con due tratti la usano anche molte persone anziane che hanno imparato a scrivere a scuola con il pennino. Se il nostro uomo scrive così, siamo di fronte a un gesto generazionale, non a una firma. Lo metto in grado C e accanto scrivo «compatibile con migliaia di persone nate prima del 1955».
-> 변호 칸을 위한 디테일이 하나 있고 정직하게 쓰고 싶어요. 두 획으로 쓰는 옛 방식의 t는 학교에서 펜촉으로 쓰기를 배운 많은 노인들도 써요. 우리 남자가 그렇게 쓴다면 서명이 아니라 세대의 몸짓일 뿐입니다. 등급 C에 두고 옆에 «1955년 이전 출생 수천 명과 양립»이라고 적어요.
-LUCA: Ed è proprio la forza di questa tabella: tutte le spiegazioni innocenti sono vere una per una, e il pericolo sta nel fatto che insieme diventano improbabili. Non è un'accusa, è un conteggio: quante coincidenze sono troppe? Non c'è una soglia scritta in nessun manuale, e per questo scrivo il numero di coincidenze in grassetto e la parola «improbabile» tra virgolette.
-> 그리고 바로 그게 이 표의 힘이에요. 결백한 설명은 하나씩은 다 참이고, 위험은 함께 놓였을 때 개연성이 낮아진다는 점에 있어요. 고발이 아니라 계산입니다. 우연이 몇 개면 너무 많은가? 어느 안내서에도 문턱은 적혀 있지 않아서, 우연의 개수는 굵게 쓰고 «개연성 낮음»이라는 말은 따옴표 안에 둡니다.
-VITTORIA: Perfetto. Allora il verdetto della serata: Sanvitale passa da «compatibile» a «ipotesi di lavoro principale, grado B più», con tre limiti scritti sulla stessa riga. Primo, non abbiamo il suo volto accanto alla parola «Presidente». Secondo, un'esca resta possibile. Terzo, tutto quello che sappiamo di lui è ciò che il pubblico ha scritto, e il pubblico scrive soltanto quello che il suo oggetto è disposto a lasciar scrivere.
-> 완벽해. 그럼 오늘 저녁의 결론이야. 산비탈레는 «양립 가능»에서 «주된 작업 가설, 등급 B 플러스»가 되고, 같은 줄에 세 개의 한계를 쓴다. 첫째, «대통령»이라는 말 옆에 놓을 그의 얼굴이 없다. 둘째, 미끼일 가능성이 남는다. 셋째, 우리가 그에 대해 아는 건 대중이 쓴 것뿐이고, 대중은 대상이 쓰게 허락한 것만 쓴다.
-MARIA: Scritto così, parola per parola, in rosso, nel campo «limiti». E aggiungo una riga che nessuno mi ha chiesto, perché la mia nonna diceva che chi tiene il conto deve anche segnare il resto: «Abbiamo cercato per condizioni, non per simpatia o antipatia, e abbiamo chiesto a una persona esterna al gruppo di rifare la tabella da sola».
-> 그대로 한 마디 한 마디 «한계» 칸에 빨간색으로 적었어요. 그리고 아무도 요청하지 않은 한 줄을 덧붙여요. 할머니는 계산하는 사람은 거스름돈도 적어야 한다고 하셨거든요. «우리는 호감이나 반감이 아닌 조건으로 찾았고, 그룹 밖의 사람에게 혼자 표를 다시 만들어 달라고 요청했다.»
-FOSSATI: Quella persona sarà il dottor Graziani, domani mattina alle nove, con la tabella senza i nomi dei nostri candidati e con le stesse fonti. Se lui arriva alle stesse sei persone, si chiama «replicabilità», ed è l'unico modo che conosco per distinguere un indizio da un'ossessione. Se arriva a sette o a cinque, ne parliamo davanti a un caffè.
-> 그 사람은 그라치아니 박사가 될 겁니다. 내일 아침 아홉 시에 우리 후보들 이름 없이, 같은 출처로요. 그가 같은 여섯 명에 도달하면 «재현 가능성»이라 부르고, 정황과 집착을 구분하는 제가 아는 유일한 방법입니다. 일곱이나 다섯에 도달하면 커피 앞에서 이야기하죠.
+VITTORIA: Sono le sette e un quarto,
+> 지금 7시 15분이고,
+VITTORIA: e questo è il momento della giornata in cui io faccio il mestiere che mi piace di meno e che,
+> 하루 중 내가 가장 싫어하면서 보아하니 가장 잘하는 일을 하는 시간이야.
+VITTORIA: a quanto pare, riesce meglio: l'avvocato del diavolo.
+> 악마의 변호인 역할. 반대 논지를 보여 줄게.
+VITTORIA: Vi presento la tesi opposta, e se qualcuno ha voglia di difendere Sanvitale senza conoscerlo,
+> 누가 산비탈레를 알지도 못하면서 변호하고 싶다면,
+VITTORIA: io ho voglia di accusarlo senza prove, per vedere dove si rompe la sedia.
+> 나는 증거 없이 기소하면서 의자가 어디서 부러지는지 보고 싶어.
+VITTORIA: Prima ipotesi contraria: Torrisi è un bugiardo professionista e ha inventato «sciarpa grigia» e «penna blu» per farci cercare tra i magistrati,
+> 첫 번째 반대 가설. 토리시는 직업적인 거짓말쟁이라서 우리가 법관들 사이에서 찾게 하려고 «회색 목도리»와
+VITTORIA: perché sa che il suo vero committente è un funzionario, un avvocato, un banchiere.
+> «파란 펜»을 지어냈고, 진짜 의뢰인은 공무원이나 변호사나 은행가일 수 있어.
+VITTORIA: Se è così, abbiamo costruito un'ottima tabella su una descrizione sbagliata, e il nostro Sanvitale è soltanto un vecchio signore con la sciarpa.
+> 그렇다면 우리는 틀린 묘사 위에 훌륭한 표를 지은 거고, 우리의 산비탈레는 목도리를 한 노신사일 뿐이야.
+FOSSATI: Una risposta: la descrizione di Torrisi non è sola.
+> 답하겠습니다. 토리시의 묘사는 혼자가 아니에요.
+FOSSATI: La penna blu e la «L» ad uncino compaiono anche nella lettera che abbiamo in mano, che è un oggetto fisico, non una dichiarazione.
+> 파란 펜과 갈고리 «L»은 우리가 가진 편지에도 있는데, 편지는 진술이 아니라 물리적 물건이에요.
+FOSSATI: E la carta con la lanterna è di una cartiera che ha chiuso nel 2001.
+> 그리고 등불 종이는 2001년에 문을 닫은 제지소 것이고요.
+FOSSATI: Quindi la seconda e la terza prova hanno vita propria, e la descrizione di Torrisi ci serve soltanto per il tono.
+> 그러니 둘째와 셋째 증거는 독자적인 생명이 있고, 토리시의 묘사는 어조에만 쓰이면 됩니다.
+VITTORIA: Seconda ipotesi: la lettera è stata scritta da una persona che vuole che noi troviamo Sanvitale, cioè è un'esca.
+> 두 번째 가설. 편지는 우리가 산비탈레를 찾아내길 바라는 사람이 쓴 거야, 즉 미끼야.
+VITTORIA: Un uomo che ha costruito per trent'anni un sistema basato sul silenzio non lascia un solco di via Nomentana su una busta per sbadataggine:
+> 30년 동안 침묵에 기반한 체제를 지은 남자가 부주의로 봉투에 노멘타나 거리의 홈을 남기지 않아.
+VITTORIA: lo lascia perché vuole che il nostro occhio arrivi lì.
+> 우리 눈이 거기 닿길 원해서 남긴 거지.
+VITTORIA: E allora la domanda è chi ci aspetta alla fine di quella strada, e che cosa vuole che pensiamo.
+> 그렇다면 그 길 끝에서 누가 우리를 기다리고 우리가 무엇을 생각하길 바라는가가 질문이야.
+LUCA: È l'ipotesi che mi interessa di più, e la prendo sul serio, perché c'è un'altra versione molto elegante:
+> 가장 흥미로운 가설이고 진지하게 받아들여요. 아주 우아한 다른 버전이 있어서요.
+LUCA: l'invito ha un indirizzo senza civico e un solco sulla carta proprio perché chi lo scrive vuole vedere se lo troviamo.
+> 초대장에 번지 없는 주소와 종이 위의 홈이 있는 건 쓴 사람이 우리가 그걸 찾는지 보고 싶어서일 수 있습니다.
+LUCA: Una prova di competenza, come un maestro che dà un quesito prima dell'esame.
+> 시험 전에 문제를 내는 스승처럼 능력의 시험이죠.
+LUCA: In quel caso il nome Sanvitale è esattamente quello che lui vuole che noi scriviamo sulla lavagna.
+> 그 경우 산비탈레라는 이름은 정확히 그가 우리가 칠판에 쓰기를 바라는 이름입니다.
+EVA: Sì, ma anche allora la ricerca non è inutile: se il nome è un'esca,
+> 네, 하지만 그 경우에도 조사는 헛되지 않아요.
+EVA: la ragione per cui lo è e il fatto che lui sappia che noi sappiamo diventano elementi di una profilazione di secondo livello.
+> 이름이 미끼라면 왜 그런지, 그리고 우리가 아는 것을 그가 안다는 사실이 2차 프로파일링의 요소가 되니까요.
+EVA: E rispondo con un'osservazione d'archivio: chi vuole farsi trovare, di solito lascia un'impronta evidente.
+> 기록보관소 관점으로 답하면, 발견되기를 원하는 사람은 보통 뚜렷한 흔적을 남겨요.
+EVA: Un solco nel foglio che si vede soltanto con la luce radente è un segno che richiede due ore di lavoro e una lampada particolare.
+> 사광선에서만 보이는 종이의 홈은 두 시간의 작업과 특별한 램프가 필요한 표지예요.
+VITTORIA: Va bene, tengo la mia ipotesi due come ipotesi viva e chiedo di scrivere accanto al nome una frase:
+> 좋아, 내 가설 2는 살아 있는 가설로 두고 이름 옆에 한 문장을 써 줘.
+VITTORIA: «Possibile esca. Non conferma né smentisce».
+> «미끼 가능. 확인도 부인도 아님.» 세 번째 가설.
+VITTORIA: Terza ipotesi: ho letto una forma di bias che mi preoccupa molto più della sciarpa, cioè l'effetto alone.
+> 목도리보다 훨씬 더 걱정되는 편향 형태를 읽었어. 후광 효과야.
+VITTORIA: Una persona che scrive un saggio elegante, che porta una toga ed è ricordata con riverenza dai colleghi,
+> 우아한 논문을 쓰고 법복을 입고 동료들에게 경의 속에 기억되는 사람을 우리는 무엇이든 할
+VITTORIA: la immaginiamo capace di tutto, perché ci è sempre più facile pensare al male quando ha le buone maniere.
+> 수 있다고 상상하는데, 좋은 매너를 가진 사람일 때 악을 생각하기가 늘 더 쉽기 때문이야.
+FOSSATI: Giusto, e per questo il registro avrà una colonna «che cosa direbbe la difesa».
+> 맞아요, 그래서 기록부에는 «변호인이라면 무엇이라 말하겠는가»라는 칸이 생깁니다.
+FOSSATI: Per ogni indizio scriviamo una spiegazione innocente. Il saggio sul debito: «una tesi di dottrina».
+> 정황마다 결백한 설명을 적어요. 부채에 관한 논문: «교리 연구».
+FOSSATI: La dedica a «chi mi ha insegnato a ricordare»: «un maestro di liceo».
+> «기억하는 법을 가르쳐 준 분»에 대한 헌사: «고교 은사».
+FOSSATI: La nota di Marinelli: «un complimento a un presidente». La sciarpa: «una sciarpa». L'indirizzo: «la casa di un pensionato».
+> 마리넬리의 주석: «재판장에 대한 찬사». 목도리: «목도리». 주소: «연금 생활자의 집».
+EVA: Ho un dettaglio per la colonna della difesa, e voglio che sia onesto:
+> 변호 칸을 위한 디테일이 하나 있고 정직하게 쓰고 싶어요.
+EVA: la «t» antica con due tratti la usano anche molte persone anziane che hanno imparato a scrivere a scuola con il pennino.
+> 두 획으로 쓰는 옛 방식의 t는 학교에서 펜촉으로 쓰기를 배운 많은 노인들도 써요.
+EVA: Se il nostro uomo scrive così, siamo di fronte a un gesto generazionale, non a una firma.
+> 우리 남자가 그렇게 쓴다면 서명이 아니라 세대의 몸짓일 뿐입니다.
+EVA: Lo metto in grado C e accanto scrivo «compatibile con migliaia di persone nate prima del 1955».
+> 등급 C에 두고 옆에 «1955년 이전 출생 수천 명과 양립»이라고 적어요.
+LUCA: Ed è proprio la forza di questa tabella: tutte le spiegazioni innocenti sono vere una per una,
+> 그리고 바로 그게 이 표의 힘이에요. 결백한 설명은 하나씩은 다 참이고,
+LUCA: e il pericolo sta nel fatto che insieme diventano improbabili. Non è un'accusa, è un conteggio: quante coincidenze sono troppe?
+> 위험은 함께 놓였을 때 개연성이 낮아진다는 점에 있어요. 고발이 아니라 계산입니다. 우연이 몇 개면 너무 많은가?
+LUCA: Non c'è una soglia scritta in nessun manuale, e per questo scrivo il numero di coincidenze in grassetto e la parola «improbabile» tra virgolette.
+> 어느 안내서에도 문턱은 적혀 있지 않아서, 우연의 개수는 굵게 쓰고 «개연성 낮음»이라는 말은 따옴표 안에 둡니다.
+VITTORIA: Perfetto. Allora il verdetto della serata: Sanvitale passa da «compatibile» a «ipotesi di lavoro principale, grado B più», con tre limiti scritti sulla stessa riga.
+> 완벽해. 그럼 오늘 저녁의 결론이야. 산비탈레는 «양립 가능»에서 «주된 작업 가설, 등급 B 플러스»가 되고,
+VITTORIA: Primo, non abbiamo il suo volto accanto alla parola «Presidente». Secondo, un'esca resta possibile.
+> 같은 줄에 세 개의 한계를 쓴다. 첫째, «대통령»이라는 말 옆에 놓을 그의 얼굴이 없다.
+VITTORIA: Terzo, tutto quello che sappiamo di lui è ciò che il pubblico ha scritto,
+> 둘째, 미끼일 가능성이 남는다.
+VITTORIA: e il pubblico scrive soltanto quello che il suo oggetto è disposto a lasciar scrivere.
+> 셋째, 우리가 그에 대해 아는 건 대중이 쓴 것뿐이고, 대중은 대상이 쓰게 허락한 것만 쓴다.
+MARIA: Scritto così, parola per parola, in rosso, nel campo «limiti». E aggiungo una riga che nessuno mi ha chiesto,
+> 그대로 한 마디 한 마디 «한계» 칸에 빨간색으로 적었어요. 그리고 아무도 요청하지 않은 한 줄을 덧붙여요.
+MARIA: perché la mia nonna diceva che chi tiene il conto deve anche segnare il resto:
+> 할머니는 계산하는 사람은 거스름돈도 적어야 한다고 하셨거든요.
+MARIA: «Abbiamo cercato per condizioni, non per simpatia o antipatia,
+> «우리는 호감이나 반감이 아닌 조건으로 찾았고,
+MARIA: e abbiamo chiesto a una persona esterna al gruppo di rifare la tabella da sola».
+> 그룹 밖의 사람에게 혼자 표를 다시 만들어 달라고 요청했다.»
+FOSSATI: Quella persona sarà il dottor Graziani, domani mattina alle nove, con la tabella senza i nomi dei nostri candidati e con le stesse fonti.
+> 그 사람은 그라치아니 박사가 될 겁니다. 내일 아침 아홉 시에 우리 후보들 이름 없이, 같은 출처로요.
+FOSSATI: Se lui arriva alle stesse sei persone, si chiama «replicabilità», ed è l'unico modo che conosco per distinguere un indizio da un'ossessione.
+> 그가 같은 여섯 명에 도달하면 «재현 가능성»이라 부르고, 정황과 집착을 구분하는 제가 아는 유일한 방법입니다.
+FOSSATI: Se arriva a sette o a cinque, ne parliamo davanti a un caffè.
+> 일곱이나 다섯에 도달하면 커피 앞에서 이야기하죠.
 
 # SCENE 9 — CENA A CASA DI EVA [일상]
-EVA: Entrate, entrate, e non guardate l'ingresso: da quando vivo da sola, la casa ha un solo scopo, e cioè avere sempre un posto in più a tavola. Luca, appendi la giacca lì, vicino alla scopa, e Camilla, tu siediti dove ti pare, perché le sedie sono tutte dello stesso periodo e nessuna è antica abbastanza da farti litigare con la tua coscienza di restauratrice.
-> 들어오세요, 들어오세요. 현관은 보지 마세요. 혼자 산 뒤로 이 집의 목적은 하나, 식탁에 늘 자리가 하나 더 있는 거예요. 루카, 재킷은 빗자루 옆에 걸어요. 카밀라는 아무 데나 앉아요. 의자가 모두 같은 시대 거라 복원가의 양심과 다툴 만큼 오래된 건 없으니까요.
-CAMILLA: Che profumo, Eva. Qui dentro sento aglio dolce, sedano, e un tocco di alloro, e un fondo caldo di pomodoro. Se esiste un modo di non pensare ai magistrati per due ore, è questo, e io lo voglio con tutta me stessa.
-> 냄새 정말 좋아요, 에바. 여기서 달콤한 마늘, 셀러리, 월계수 향 한 점, 따뜻한 토마토 바탕이 나요. 두 시간 동안 판사들을 생각하지 않는 방법이 있다면 이거고, 온 마음으로 원해요.
-EVA: Allora il menù è questo, e lo dico con la solennità di un vero oste. Come antipasto, pane tostato con olio nuovo e un po' di sale grosso. Come primo, i tonnarelli con le vongole, che a Roma si fanno senza prezzemolo in abbondanza, perché il prezzemolo è un ospite e non un padrone. Come secondo, un'orata al forno con patate e olive, e come dolce i biscotti avanzati con un bicchiere di vin santo.
-> 그럼 메뉴예요. 진짜 식당 주인의 엄숙함으로 말할게요. 안티파스토는 햇올리브유와 굵은 소금을 곁들인 구운 빵. 첫 접시는 조개를 넣은 토나렐리인데, 로마에서는 파슬리를 많이 넣지 않아요. 파슬리는 손님이지 주인이 아니니까요. 두 번째는 감자와 올리브를 곁들인 도미 오븐구이, 디저트는 남은 비스코티와 빈산토 한 잔입니다.
-LUCA: Un'orata con le olive in un giorno in cui abbiamo tutti parlato di cose pesanti: questa è una forma di misericordia. Io posso apparecchiare, perché a Todi ho imparato a mettere le posate nel verso giusto, la forchetta a sinistra, il coltello a destra, la lama verso il piatto, e il bicchiere sopra il coltello.
-> 우리 모두가 무거운 이야기를 한 날에 올리브를 곁들인 도미라니, 자비의 한 형태예요. 상차림은 제가 할게요. 토디에서 포크는 왼쪽, 나이프는 오른쪽, 날은 접시 쪽, 잔은 나이프 위에 두는 걸 배웠으니까요.
-EVA: Grazie, ma ricorda il segreto della mia tavola: non si parla di lavoro finché non si è fatto il bis. Chi infrange la regola lava i piatti. Quindi, Luca, la tua ultima frase su «la tabella e il verdetto» è una violazione, e ti presento, con tutto l'amore del mondo, la spugna.
-> 고마워요, 하지만 내 식탁의 비밀을 기억해요. 앙코르를 먹기 전에는 일 얘기를 하지 않는다는 것. 규칙을 어기는 사람이 설거지를 해요. 그러니 루카, «표와 결론»이라는 방금 문장은 위반이고, 세상 모든 사랑을 담아 스펀지를 건넵니다.
-LUCA: Accetto la pena con onore. Però, mentre il pane tostato fa il suo lavoro, vorrei brindare, con l'acqua frizzante che ci metti davanti, alla cucina di una casa dove nessuno mi chiede di fare l'analista. Eva, in trent'anni di archivio non ti sei mai stancata di leggere le vite degli altri su carta?
-> 명예롭게 벌을 받아들일게요. 하지만 구운 빵이 제 몫을 하는 동안 탄산수로 건배하고 싶어요. 아무도 제게 분석가 노릇을 시키지 않는 집의 부엌을 위해서요. 에바, 기록보관소 30년 동안 남의 인생을 종이로 읽는 일에 지친 적은 없어요?
-EVA: Qualche volta, e la mia regola contro la stanchezza si chiama «tonnarelli». Quando troppa carta pesa, io faccio la pasta in casa: tiro la sfoglia, la piego, la taglio con il coltello grande, e per venti minuti ho in mano qualcosa che non ha una data di scadenza né un timbro. Mia nonna diceva che chi impasta con la mente piena impasta male, e infatti la farina mi insegna a lasciare le cose fuori dalla porta.
-> 가끔요. 그리고 피로에 대한 제 규칙은 «토나렐리»라고 해요. 종이가 너무 무거울 때는 집에서 파스타를 만들어요. 반죽을 밀어 접고 큰 칼로 자르는 20분 동안, 유통기한도 도장도 없는 걸 손에 쥐고 있죠. 할머니는 머리가 가득 찬 채로 반죽하면 잘 안 된다고 하셨는데, 정말 밀가루가 일을 문밖에 두는 법을 가르쳐 줘요.
-CAMILLA: Io, nei giorni difficili, ripulisco un angolo di tela, piccolissimo, con il cotone e l'acqua distillata, e non lo faccio per il quadro, ma per le mani. Tu, Luca, che cosa fai quando una cosa pesa troppo?
-> 저는 힘든 날에 캔버스의 아주 작은 모서리를 솜과 증류수로 닦아요. 그림을 위해서가 아니라 손을 위해서요. 루카, 당신은 어떤 일이 너무 무거울 때 뭘 해요?
-LUCA: Chiamo mia madre, e mi dà una ricetta in cambio di una risposta. Aspettate, il telefono vibra proprio adesso. Eccola, quando si parla dei Benedetti, la sincronia è sempre un po' teatrale. Rispondo, perché c'è da dire che la «P» di oggi me l'ha già mandata alle sette, quindi è una chiamata vera.
-> 엄마에게 전화하고, 엄마는 대답 대신 요리법 하나를 주세요. 잠깐만요, 마침 지금 전화가 울려요. 보세요, 베네데티 집안 얘기를 하면 싱크로는 늘 좀 연극적이에요. 받을게요. 오늘의 «P»는 이미 일곱 시에 받았으니까 진짜 전화예요.
-TERESA: Luca, sono io, e ti chiamo perché tuo padre ha insistito, e perché io da un'ora cerco di non preoccuparmi, e sai che non mi riesce quando sono sola con un forno acceso. Dove sei, e che cosa stai mangiando, e con chi? Prima rispondi a tutte e tre le domande, poi mi dici che cosa ti serve.
-> 루카, 나야. 네 아빠가 고집을 부려서 전화했고, 한 시간 전부터 걱정하지 않으려고 하는데 불 켜진 오븐과 혼자 있으면 그게 안 돼. 어디고, 뭘 먹고, 누구랑 있니? 세 질문에 먼저 다 대답하고, 그다음 뭐가 필요한지 말해.
-LUCA: Sono in casa di una collega, Eva, quella che fa i biscotti che ti ho portato a Pasqua, e sto mangiando dei tonnarelli con le vongole. Con me c'è Camilla, che conosci, e un'orata in forno che profuma come la tua cucina. Non mi serve niente, mamma, ho voglia soltanto di sentire la tua voce.
-> 동료 에바의 집이에요. 부활절에 가져다드린 비스코티를 구운 분이요. 조개 토나렐리를 먹고 있고, 엄마가 아는 카밀라가 같이 있고, 오븐에서 엄마 부엌 같은 냄새가 나는 도미가 구워지고 있어요. 필요한 건 없어요, 엄마. 그냥 엄마 목소리가 듣고 싶었어요.
-TERESA: Allora lo sento nella tua voce che stai bene, ma anche che qualcosa ti pesa, perché parli piano come quando eri piccolo e avevi preso un brutto voto. Non me lo devi dire, ma devi promettermi due cose: che giovedì mangi qualcosa prima di qualunque appuntamento, e che quando sei in difficoltà la sera ricordi che la «P» non è un saluto, è un filo.
-> 목소리에서 네가 잘 지내는 게 들리지만 뭔가 무겁다는 것도 들려. 어릴 때 나쁜 점수를 받았을 때처럼 조용히 말하니까. 말할 필요는 없지만 두 가지는 약속해. 목요일에 무슨 약속이든 그 전에 뭘 좀 먹을 것, 그리고 힘든 저녁에는 «P»가 인사가 아니라 실이라는 걸 기억할 것.
-LUCA: Prometto, mamma. E dillo a papà che il suggeritore ha lavorato bene, perché stasera ho una battuta in tasca che non so ancora recitare ma che mi pare di conoscere. Passatemi pure il vostro gallo, domattina, che lo ascolto volentieri.
-> 약속해요, 엄마. 그리고 아빠에게 프롬프터가 일을 잘했다고 전해 주세요. 오늘 밤 아직 연기할 줄은 모르지만 알 것 같은 대사 하나가 주머니에 있거든요. 내일 아침엔 두 분의 수탉을 전화로 들려주세요, 기꺼이 들을게요.
-TERESA: Il gallo canta alle cinque, e tuo padre dice che lo fa per onorare la sua vecchia professione, cioè per dare l'attacco al sipario. Mangia, Luca, e ringrazia la signora Eva da parte mia, con un bacio sulla mano, se è il tipo. Buonanotte, tesoro, e domani mattina la mia «P» arriva prima che tu abbia finito il caffè.
-> 수탉은 다섯 시에 울고, 네 아빠는 옛 직업을 기리려고, 곧 막을 올리는 신호를 주려고 그런다고 해. 먹어, 루카, 그리고 에바 부인께 내 몫까지 감사 인사를 전해 줘, 그런 분이라면 손등에 입맞춤도 해서. 잘 자, 우리 아가, 내일 아침 내 «P»는 네가 커피를 다 마시기 전에 도착할 거야.
-EVA: Madre meravigliosa, e non ti chiedo di ripetermi niente. Perché quando una madre chiama durante la cena, nel mio vocabolario il piatto di chi risponde si può mantenere caldo con un coperchio. Lidia, mia sorella, mi ha telefonato ieri esattamente alla stessa ora e, per punizione, mi ha raccontato la sua ricetta di un ragù che io non farò mai, perché non ho cinque ore.
-> 멋진 어머니예요, 되풀이해 달라고 안 할게요. 저녁 먹는 도중 어머니가 전화하면, 제 어휘로는 받은 사람의 접시는 뚜껑으로 덮어 따뜻하게 둘 수 있어요. 제 언니 리디아도 어제 정확히 같은 시간에 전화해서 벌로 제가 절대 만들지 않을 라구 요리법을 들려줬어요, 저는 다섯 시간이 없으니까요.
-CAMILLA: Il vostro modo di parlare delle sorelle mi fa venire voglia di chiamare mia sorella, che abita a Padova e che mi risponde sempre con «sono in riunione». Ho deciso: a fine cena le mando una foto della tua orata, con la scritta «non sei qui».
-> 자매 얘기를 하는 두 분 방식에 제 언니에게 전화하고 싶어졌어요. 파도바에 살고 늘 «회의 중이야»라고 대답하는 언니요. 결정했어요. 식사 끝에 당신 도미 사진을 «너 여기 없네»라는 문구와 함께 보낼 거예요.
-EVA: Ben fatto, ma vi avverto: il bis di tonnarelli non è un'offerta, è un obbligo, e chi ne rifiuta una seconda porzione dopo la telefonata di una madre sta mancando di rispetto a tutta la categoria delle madri. Servitevi, e dopo il secondo, quando la regola cade, possiamo anche parlare di giovedì.
-> 잘했어요, 하지만 경고해요. 토나렐리 앙코르는 제안이 아니라 의무예요. 어머니의 전화 뒤에 두 번째 접시를 거절하는 사람은 어머니라는 범주 전체에 무례한 거예요. 드세요. 두 번째 요리 뒤에는 규칙이 풀리니 목요일 이야기도 할 수 있어요.
+EVA: Entrate, entrate, e non guardate l'ingresso: da quando vivo da sola, la casa ha un solo scopo,
+> 들어오세요, 들어오세요. 현관은 보지 마세요. 혼자 산 뒤로 이 집의 목적은 하나,
+EVA: e cioè avere sempre un posto in più a tavola.
+> 식탁에 늘 자리가 하나 더 있는 거예요.
+EVA: Luca, appendi la giacca lì, vicino alla scopa, e Camilla, tu siediti dove ti pare,
+> 루카, 재킷은 빗자루 옆에 걸어요.
+EVA: perché le sedie sono tutte dello stesso periodo e nessuna è antica abbastanza da farti litigare con la tua coscienza di restauratrice.
+> 카밀라는 아무 데나 앉아요. 의자가 모두 같은 시대 거라 복원가의 양심과 다툴 만큼 오래된 건 없으니까요.
+CAMILLA: Che profumo, Eva. Qui dentro sento aglio dolce, sedano, e un tocco di alloro, e un fondo caldo di pomodoro.
+> 냄새 정말 좋아요, 에바. 여기서 달콤한 마늘, 셀러리, 월계수 향 한 점, 따뜻한 토마토 바탕이 나요.
+CAMILLA: Se esiste un modo di non pensare ai magistrati per due ore, è questo, e io lo voglio con tutta me stessa.
+> 두 시간 동안 판사들을 생각하지 않는 방법이 있다면 이거고, 온 마음으로 원해요.
+EVA: Allora il menù è questo, e lo dico con la solennità di un vero oste.
+> 그럼 메뉴예요. 진짜 식당 주인의 엄숙함으로 말할게요.
+EVA: Come antipasto, pane tostato con olio nuovo e un po' di sale grosso.
+> 안티파스토는 햇올리브유와 굵은 소금을 곁들인 구운 빵.
+EVA: Come primo, i tonnarelli con le vongole, che a Roma si fanno senza prezzemolo in abbondanza,
+> 첫 접시는 조개를 넣은 토나렐리인데, 로마에서는 파슬리를 많이 넣지 않아요.
+EVA: perché il prezzemolo è un ospite e non un padrone.
+> 파슬리는 손님이지 주인이 아니니까요.
+EVA: Come secondo, un'orata al forno con patate e olive, e come dolce i biscotti avanzati con un bicchiere di vin santo.
+> 두 번째는 감자와 올리브를 곁들인 도미 오븐구이, 디저트는 남은 비스코티와 빈산토 한 잔입니다.
+LUCA: Un'orata con le olive in un giorno in cui abbiamo tutti parlato di cose pesanti: questa è una forma di misericordia.
+> 우리 모두가 무거운 이야기를 한 날에 올리브를 곁들인 도미라니, 자비의 한 형태예요.
+LUCA: Io posso apparecchiare, perché a Todi ho imparato a mettere le posate nel verso giusto,
+> 상차림은 제가 할게요. 토디에서 포크는 왼쪽,
+LUCA: la forchetta a sinistra, il coltello a destra, la lama verso il piatto, e il bicchiere sopra il coltello.
+> 나이프는 오른쪽, 날은 접시 쪽, 잔은 나이프 위에 두는 걸 배웠으니까요.
+EVA: Grazie, ma ricorda il segreto della mia tavola: non si parla di lavoro finché non si è fatto il bis.
+> 고마워요, 하지만 내 식탁의 비밀을 기억해요. 앙코르를 먹기 전에는 일 얘기를 하지 않는다는 것.
+EVA: Chi infrange la regola lava i piatti.
+> 규칙을 어기는 사람이 설거지를 해요.
+EVA: Quindi, Luca, la tua ultima frase su «la tabella e il verdetto» è una violazione, e ti presento,
+> 그러니 루카, «표와 결론»이라는 방금 문장은 위반이고,
+EVA: con tutto l'amore del mondo, la spugna.
+> 세상 모든 사랑을 담아 스펀지를 건넵니다.
+LUCA: Accetto la pena con onore.
+> 명예롭게 벌을 받아들일게요.
+LUCA: Però, mentre il pane tostato fa il suo lavoro, vorrei brindare, con l'acqua frizzante che ci metti davanti,
+> 하지만 구운 빵이 제 몫을 하는 동안 탄산수로 건배하고 싶어요.
+LUCA: alla cucina di una casa dove nessuno mi chiede di fare l'analista.
+> 아무도 제게 분석가 노릇을 시키지 않는 집의 부엌을 위해서요.
+LUCA: Eva, in trent'anni di archivio non ti sei mai stancata di leggere le vite degli altri su carta?
+> 에바, 기록보관소 30년 동안 남의 인생을 종이로 읽는 일에 지친 적은 없어요?
+EVA: Qualche volta, e la mia regola contro la stanchezza si chiama «tonnarelli».
+> 가끔요. 그리고 피로에 대한 제 규칙은 «토나렐리»라고 해요.
+EVA: Quando troppa carta pesa, io faccio la pasta in casa: tiro la sfoglia, la piego,
+> 종이가 너무 무거울 때는 집에서 파스타를 만들어요.
+EVA: la taglio con il coltello grande,
+> 반죽을 밀어 접고 큰 칼로
+EVA: e per venti minuti ho in mano qualcosa che non ha una data di scadenza né un timbro.
+> 자르는 20분 동안, 유통기한도 도장도 없는 걸 손에 쥐고 있죠.
+EVA: Mia nonna diceva che chi impasta con la mente piena impasta male,
+> 할머니는 머리가 가득 찬 채로 반죽하면 잘 안 된다고 하셨는데,
+EVA: e infatti la farina mi insegna a lasciare le cose fuori dalla porta.
+> 정말 밀가루가 일을 문밖에 두는 법을 가르쳐 줘요.
+CAMILLA: Io, nei giorni difficili, ripulisco un angolo di tela, piccolissimo, con il cotone e l'acqua distillata,
+> 저는 힘든 날에 캔버스의 아주 작은 모서리를 솜과 증류수로 닦아요.
+CAMILLA: e non lo faccio per il quadro, ma per le mani.
+> 그림을 위해서가 아니라 손을 위해서요.
+CAMILLA: Tu, Luca, che cosa fai quando una cosa pesa troppo?
+> 루카, 당신은 어떤 일이 너무 무거울 때 뭘 해요?
+LUCA: Chiamo mia madre, e mi dà una ricetta in cambio di una risposta. Aspettate, il telefono vibra proprio adesso.
+> 엄마에게 전화하고, 엄마는 대답 대신 요리법 하나를 주세요. 잠깐만요, 마침 지금 전화가 울려요.
+LUCA: Eccola, quando si parla dei Benedetti, la sincronia è sempre un po' teatrale.
+> 보세요, 베네데티 집안 얘기를 하면 싱크로는 늘 좀 연극적이에요.
+LUCA: Rispondo, perché c'è da dire che la «P» di oggi me l'ha già mandata alle sette, quindi è una chiamata vera.
+> 받을게요. 오늘의 «P»는 이미 일곱 시에 받았으니까 진짜 전화예요.
+TERESA: Luca, sono io, e ti chiamo perché tuo padre ha insistito, e perché io da un'ora cerco di non preoccuparmi,
+> 루카, 나야. 네 아빠가 고집을 부려서 전화했고, 한 시간 전부터 걱정하지
+TERESA: e sai che non mi riesce quando sono sola con un forno acceso.
+> 않으려고 하는데 불 켜진 오븐과 혼자 있으면 그게 안 돼.
+TERESA: Dove sei, e che cosa stai mangiando, e con chi?
+> 어디고, 뭘 먹고, 누구랑 있니?
+TERESA: Prima rispondi a tutte e tre le domande, poi mi dici che cosa ti serve.
+> 세 질문에 먼저 다 대답하고, 그다음 뭐가 필요한지 말해.
+LUCA: Sono in casa di una collega, Eva, quella che fa i biscotti che ti ho portato a Pasqua,
+> 동료 에바의 집이에요. 부활절에 가져다드린 비스코티를 구운 분이요.
+LUCA: e sto mangiando dei tonnarelli con le vongole.
+> 조개 토나렐리를 먹고 있고, 엄마가 아는 카밀라가 같이 있고,
+LUCA: Con me c'è Camilla, che conosci, e un'orata in forno che profuma come la tua cucina.
+> 오븐에서 엄마 부엌 같은 냄새가 나는 도미가 구워지고 있어요.
+LUCA: Non mi serve niente, mamma, ho voglia soltanto di sentire la tua voce.
+> 필요한 건 없어요, 엄마. 그냥 엄마 목소리가 듣고 싶었어요.
+TERESA: Allora lo sento nella tua voce che stai bene, ma anche che qualcosa ti pesa,
+> 목소리에서 네가 잘 지내는 게 들리지만 뭔가 무겁다는 것도 들려.
+TERESA: perché parli piano come quando eri piccolo e avevi preso un brutto voto.
+> 어릴 때 나쁜 점수를 받았을 때처럼 조용히 말하니까.
+TERESA: Non me lo devi dire, ma devi promettermi due cose: che giovedì mangi qualcosa prima di qualunque appuntamento,
+> 말할 필요는 없지만 두 가지는 약속해. 목요일에 무슨 약속이든 그 전에 뭘 좀 먹을 것,
+TERESA: e che quando sei in difficoltà la sera ricordi che la «P» non è un saluto, è un filo.
+> 그리고 힘든 저녁에는 «P»가 인사가 아니라 실이라는 걸 기억할 것.
+LUCA: Prometto, mamma. E dillo a papà che il suggeritore ha lavorato bene,
+> 약속해요, 엄마. 그리고 아빠에게 프롬프터가 일을 잘했다고 전해 주세요.
+LUCA: perché stasera ho una battuta in tasca che non so ancora recitare ma che mi pare di conoscere.
+> 오늘 밤 아직 연기할 줄은 모르지만 알 것 같은 대사 하나가 주머니에 있거든요.
+LUCA: Passatemi pure il vostro gallo, domattina, che lo ascolto volentieri.
+> 내일 아침엔 두 분의 수탉을 전화로 들려주세요, 기꺼이 들을게요.
+TERESA: Il gallo canta alle cinque, e tuo padre dice che lo fa per onorare la sua vecchia professione, cioè per dare l'attacco al sipario.
+> 수탉은 다섯 시에 울고, 네 아빠는 옛 직업을 기리려고, 곧 막을 올리는 신호를 주려고 그런다고 해. 먹어, 루카,
+TERESA: Mangia, Luca, e ringrazia la signora Eva da parte mia, con un bacio sulla mano, se è il tipo.
+> 그리고 에바 부인께 내 몫까지 감사 인사를 전해 줘, 그런 분이라면 손등에 입맞춤도 해서.
+TERESA: Buonanotte, tesoro, e domani mattina la mia «P» arriva prima che tu abbia finito il caffè.
+> 잘 자, 우리 아가, 내일 아침 내 «P»는 네가 커피를 다 마시기 전에 도착할 거야.
+EVA: Madre meravigliosa, e non ti chiedo di ripetermi niente.
+> 멋진 어머니예요, 되풀이해 달라고 안 할게요.
+EVA: Perché quando una madre chiama durante la cena, nel mio vocabolario il piatto di chi risponde si può mantenere caldo con un coperchio.
+> 저녁 먹는 도중 어머니가 전화하면, 제 어휘로는 받은 사람의 접시는 뚜껑으로 덮어 따뜻하게 둘 수 있어요.
+EVA: Lidia, mia sorella, mi ha telefonato ieri esattamente alla stessa ora e, per punizione,
+> 제 언니 리디아도 어제 정확히 같은 시간에 전화해서
+EVA: mi ha raccontato la sua ricetta di un ragù che io non farò mai, perché non ho cinque ore.
+> 벌로 제가 절대 만들지 않을 라구 요리법을 들려줬어요, 저는 다섯 시간이 없으니까요.
+CAMILLA: Il vostro modo di parlare delle sorelle mi fa venire voglia di chiamare mia sorella,
+> 자매 얘기를 하는 두 분 방식에 제 언니에게 전화하고 싶어졌어요.
+CAMILLA: che abita a Padova e che mi risponde sempre con «sono in riunione».
+> 파도바에 살고 늘 «회의 중이야»라고 대답하는 언니요.
+CAMILLA: Ho deciso: a fine cena le mando una foto della tua orata, con la scritta «non sei qui».
+> 결정했어요. 식사 끝에 당신 도미 사진을 «너 여기 없네»라는 문구와 함께 보낼 거예요.
+EVA: Ben fatto, ma vi avverto: il bis di tonnarelli non è un'offerta, è un obbligo,
+> 잘했어요, 하지만 경고해요. 토나렐리 앙코르는 제안이 아니라 의무예요.
+EVA: e chi ne rifiuta una seconda porzione dopo la telefonata di una madre sta mancando di rispetto a tutta la categoria delle madri.
+> 어머니의 전화 뒤에 두 번째 접시를 거절하는 사람은 어머니라는 범주 전체에 무례한 거예요. 드세요.
+EVA: Servitevi, e dopo il secondo, quando la regola cade, possiamo anche parlare di giovedì.
+> 두 번째 요리 뒤에는 규칙이 풀리니 목요일 이야기도 할 수 있어요.
 
 # SCENE 10 — VIA NOMENTANA
-LUCA: Vi ringrazio per la cena e per la regola, e infatti prima di tornare in sala quattordici resto un momento in cucina: ho fatto il bis e ho lavato i piatti, quindi adesso mi è consentito. Eva, quando sei tornata dal tavolo hai detto «Sanvitale, via Nomentana, villino». Tre cose che messe insieme sono un indirizzo, e per me un indirizzo è una domanda con le scarpe.
-> 식사와 규칙에 감사해요. 그래서 14호실로 돌아가기 전에 부엌에 잠깐 남았어요. 앙코르도 먹었고 설거지도 했으니 이제 허락됩니다. 에바, 식탁에서 돌아오면서 «산비탈레, 노멘타나 거리, 빌라»라고 했죠. 세 가지를 합치면 주소이고, 제게 주소는 신발을 신은 질문이에요.
-EVA: Lo so, e io ho preparato una piccola scheda, che tengo in tasca invece che nel telefono. L'annuario del 2019 dà «via Nomentana» con il numero civico, ma il nostro solco nella busta mostra soltanto la parola «Nomentana», non il numero. Non lo dico per cavillo, lo dico perché un indirizzo con numero è molto di più di una zona: è la porta di una persona.
-> 알아요, 그래서 작은 카드를 준비해 휴대폰이 아니라 주머니에 넣고 있어요. 2019년 연감에는 «노멘타나 거리»와 번지가 있지만 봉투의 홈에는 «Nomentana»라는 단어만 있고 번지는 없어요. 트집이 아니라, 번지가 있는 주소는 한 구역보다 훨씬 더 큰 것, 곧 한 사람의 문이라서 말하는 거예요.
-LUCA: Quindi ci fermiamo qui. Non andiamo a guardare il portone, non facciamo passare Nando davanti al cancello con il furgone dei pani, non chiediamo al portiere. Prima di ogni passo fisico serve un'autorizzazione: Graziani, Carrera, un registro. Se un giorno mi chiederanno come ho fatto a incontrarlo, la risposta onesta è «una lettera, una lampada e un annuario».
-> 그러니 여기서 멈춰요. 대문을 보러 가지도, 난도가 빵 배달 차로 철문 앞을 지나가게 하지도, 경비에게 묻지도 않습니다. 물리적인 모든 단계 전에는 허가가 필요해요. 그라치아니, 카레라, 기록부. 언젠가 제가 그를 어떻게 만났느냐고 묻는다면 정직한 대답은 «편지 한 통, 램프 하나, 연감 한 권»입니다.
-EVA: Ecco la frase che mi piace di più della giornata, e la metto nel registro come ultima riga. Una domanda sola prima dello spegnimento delle luci: se giovedì Luca arriva senza telefono davanti a una villa su una via di Roma, il suo cervello sarà più forte se avrà letto le righe della tabella o se avrà dimenticato tutto?
-> 오늘 가장 마음에 드는 문장이에요. 기록부 마지막 줄로 넣을게요. 불을 끄기 전 질문 하나만요. 목요일에 루카가 전화 없이 로마의 거리에 있는 저택 앞에 도착한다면, 그의 머리는 표의 줄들을 읽었을 때 더 강할까요, 전부 잊었을 때 더 강할까요?
-LUCA: Sapere aiuta, ma c'è una cosa che Vittoria mi ripete da giorni: la memoria è l'unico oggetto che nessuno può perquisire all'ingresso. Quello che ho letto stasera lo porterò dentro come si porta un libro letto da bambini, senza copertina. Un nome, una frase sul debito, e la sensazione che sia un uomo che ama ascoltare e non dire tutto.
-> 아는 건 도움이 되지만, 비토리아가 며칠째 반복하는 게 있어요. 기억은 입구에서 누구도 수색할 수 없는 유일한 물건이라고요. 오늘 저녁 읽은 건 어릴 때 읽은 책처럼 표지 없이 들고 들어갈 겁니다. 이름 하나, 부채에 관한 문장 하나, 그리고 듣기를 좋아하고 다 말하지는 않는 남자라는 느낌이요.
-CAMILLA: E io ti regalo una frase da portare in tasca: «Dove tutto sembra combaciare, guarda i bordi». In restauro, i bordi sono i punti in cui la vernice è stata ripresa da una mano diversa. Giovedì guarda i bordi di quello che ti dice e di quello che non ti dice, e non guardare soltanto il centro del quadro.
-> 그리고 저는 주머니에 넣을 문장 하나를 선물할게요. «모든 게 맞아떨어지는 곳에서는 가장자리를 봐라.» 복원에서 가장자리는 다른 손이 광택제를 다시 칠한 지점이에요. 목요일에는 그가 말하는 것과 말하지 않는 것의 가장자리를 보고, 그림의 한가운데만 보지 마세요.
-LUCA: La segno, con la mia scrittura peggiore, sul retro di questo tovagliolino di carta, e lo metto nel taschino interno: domani lo butto, ma stasera lo tengo. Torniamo in sala quattordici, che Marta e Maria vogliono controllare la tabella a mente fresca, e porto anch'io a Dario tre biscotti, come garanzia contro le sue prediche.
-> 제 가장 나쁜 글씨로 이 종이 냅킨 뒷면에 적어 안주머니에 넣겠어요. 내일 버리겠지만 오늘 밤은 간직합니다. 14호실로 돌아가요. 마르타와 마리아가 맑은 머리로 표를 확인하고 싶어 하니까요. 저도 다리오의 설교를 막을 보증으로 비스코티 세 개를 가져갑니다.
-FOSSATI: Entrate, vi aspettavo con la lampada accesa, la tabella stampata e due caffè in due tazze diverse. Ho una notizia che vi do secca, e poi vi lascio respirare: Giacomo non ha toccato nessun elenco di abbonati né di utenze, perché non glielo avrei permesso. Ha aperto soltanto un volume di architettura del 2008 sulle ville storiche di Roma, che sta in qualsiasi biblioteca pubblica, e ha cercato la via.
-> 들어오세요, 램프를 켜고 인쇄한 표와 서로 다른 잔 두 개의 커피를 두고 기다렸어요. 소식 하나를 간결하게 드리고 숨 쉬게 해 드릴게요. 자코모는 가입자 명단이나 공공요금 명단은 일절 건드리지 않았어요. 제가 허락하지 않았을 테니까요. 어느 공공 도서관에나 있는 2008년 로마 역사적 빌라에 관한 건축서만 펼쳐서 그 거리를 찾았습니다.
+LUCA: Vi ringrazio per la cena e per la regola,
+> 식사와 규칙에 감사해요.
+LUCA: e infatti prima di tornare in sala quattordici resto un momento in cucina:
+> 그래서 14호실로 돌아가기 전에 부엌에 잠깐 남았어요.
+LUCA: ho fatto il bis e ho lavato i piatti, quindi adesso mi è consentito.
+> 앙코르도 먹었고 설거지도 했으니 이제 허락됩니다.
+LUCA: Eva, quando sei tornata dal tavolo hai detto «Sanvitale, via Nomentana, villino».
+> 에바, 식탁에서 돌아오면서 «산비탈레, 노멘타나 거리, 빌라»라고 했죠.
+LUCA: Tre cose che messe insieme sono un indirizzo, e per me un indirizzo è una domanda con le scarpe.
+> 세 가지를 합치면 주소이고, 제게 주소는 신발을 신은 질문이에요.
+EVA: Lo so, e io ho preparato una piccola scheda, che tengo in tasca invece che nel telefono.
+> 알아요, 그래서 작은 카드를 준비해 휴대폰이 아니라 주머니에 넣고 있어요.
+EVA: L'annuario del 2019 dà «via Nomentana» con il numero civico, ma il nostro solco nella busta mostra soltanto la parola «Nomentana», non il numero.
+> 2019년 연감에는 «노멘타나 거리»와 번지가 있지만 봉투의 홈에는 «Nomentana»라는 단어만 있고 번지는 없어요.
+EVA: Non lo dico per cavillo, lo dico perché un indirizzo con numero è molto di più di una zona:
+> 트집이 아니라, 번지가 있는 주소는 한 구역보다 훨씬 더 큰 것,
+EVA: è la porta di una persona.
+> 곧 한 사람의 문이라서 말하는 거예요.
+LUCA: Quindi ci fermiamo qui. Non andiamo a guardare il portone, non facciamo passare Nando davanti al cancello con il furgone dei pani, non chiediamo al portiere.
+> 그러니 여기서 멈춰요. 대문을 보러 가지도, 난도가 빵 배달 차로 철문 앞을 지나가게 하지도, 경비에게 묻지도 않습니다.
+LUCA: Prima di ogni passo fisico serve un'autorizzazione: Graziani, Carrera, un registro.
+> 물리적인 모든 단계 전에는 허가가 필요해요. 그라치아니, 카레라, 기록부.
+LUCA: Se un giorno mi chiederanno come ho fatto a incontrarlo, la risposta onesta è «una lettera, una lampada e un annuario».
+> 언젠가 제가 그를 어떻게 만났느냐고 묻는다면 정직한 대답은 «편지 한 통, 램프 하나, 연감 한 권»입니다.
+EVA: Ecco la frase che mi piace di più della giornata, e la metto nel registro come ultima riga.
+> 오늘 가장 마음에 드는 문장이에요. 기록부 마지막 줄로 넣을게요.
+EVA: Una domanda sola prima dello spegnimento delle luci:
+> 불을 끄기 전 질문 하나만요.
+EVA: se giovedì Luca arriva senza telefono davanti a una villa su una via di Roma,
+> 목요일에 루카가 전화 없이 로마의 거리에 있는 저택 앞에 도착한다면,
+EVA: il suo cervello sarà più forte se avrà letto le righe della tabella o se avrà dimenticato tutto?
+> 그의 머리는 표의 줄들을 읽었을 때 더 강할까요, 전부 잊었을 때 더 강할까요?
+LUCA: Sapere aiuta, ma c'è una cosa che Vittoria mi ripete da giorni: la memoria è l'unico oggetto che nessuno può perquisire all'ingresso.
+> 아는 건 도움이 되지만, 비토리아가 며칠째 반복하는 게 있어요. 기억은 입구에서 누구도 수색할 수 없는 유일한 물건이라고요.
+LUCA: Quello che ho letto stasera lo porterò dentro come si porta un libro letto da bambini, senza copertina.
+> 오늘 저녁 읽은 건 어릴 때 읽은 책처럼 표지 없이 들고 들어갈 겁니다.
+LUCA: Un nome, una frase sul debito, e la sensazione che sia un uomo che ama ascoltare e non dire tutto.
+> 이름 하나, 부채에 관한 문장 하나, 그리고 듣기를 좋아하고 다 말하지는 않는 남자라는 느낌이요.
+CAMILLA: E io ti regalo una frase da portare in tasca: «Dove tutto sembra combaciare, guarda i bordi».
+> 그리고 저는 주머니에 넣을 문장 하나를 선물할게요.
+CAMILLA: In restauro, i bordi sono i punti in cui la vernice è stata ripresa da una mano diversa.
+> «모든 게 맞아떨어지는 곳에서는 가장자리를 봐라.» 복원에서 가장자리는 다른 손이 광택제를 다시 칠한 지점이에요.
+CAMILLA: Giovedì guarda i bordi di quello che ti dice e di quello che non ti dice, e non guardare soltanto il centro del quadro.
+> 목요일에는 그가 말하는 것과 말하지 않는 것의 가장자리를 보고, 그림의 한가운데만 보지 마세요.
+LUCA: La segno, con la mia scrittura peggiore, sul retro di questo tovagliolino di carta,
+> 제 가장 나쁜 글씨로 이 종이 냅킨 뒷면에 적어 안주머니에 넣겠어요.
+LUCA: e lo metto nel taschino interno: domani lo butto, ma stasera lo tengo.
+> 내일 버리겠지만 오늘 밤은 간직합니다. 14호실로 돌아가요.
+LUCA: Torniamo in sala quattordici, che Marta e Maria vogliono controllare la tabella a mente fresca,
+> 마르타와 마리아가 맑은 머리로 표를 확인하고 싶어 하니까요.
+LUCA: e porto anch'io a Dario tre biscotti, come garanzia contro le sue prediche.
+> 저도 다리오의 설교를 막을 보증으로 비스코티 세 개를 가져갑니다.
+FOSSATI: Entrate, vi aspettavo con la lampada accesa, la tabella stampata e due caffè in due tazze diverse.
+> 들어오세요, 램프를 켜고 인쇄한 표와 서로 다른 잔 두 개의 커피를 두고 기다렸어요.
+FOSSATI: Ho una notizia che vi do secca, e poi vi lascio respirare:
+> 소식 하나를 간결하게 드리고 숨 쉬게 해 드릴게요.
+FOSSATI: Giacomo non ha toccato nessun elenco di abbonati né di utenze, perché non glielo avrei permesso.
+> 자코모는 가입자 명단이나 공공요금 명단은 일절 건드리지 않았어요.
+FOSSATI: Ha aperto soltanto un volume di architettura del 2008 sulle ville storiche di Roma,
+> 제가 허락하지 않았을 테니까요. 어느 공공 도서관에나 있는 2008년 로마 역사적
+FOSSATI: che sta in qualsiasi biblioteca pubblica, e ha cercato la via.
+> 빌라에 관한 건축서만 펼쳐서 그 거리를 찾았습니다.
 LUCA: E che cosa dice un volume di architettura su una via di Roma, di una villa che non conosciamo?
 > 그리고 건축서는 우리가 모르는 빌라에 대해 로마의 거리에 관해 뭐라고 말하죠?
-FOSSATI: Dice una cosa piccola e precisa, e non voglio caricarla di significato. A pagina centosettantadue c'è una fotografia in bianco e nero di un villino liberty con un giardino chiuso da un cancello, e nella didascalia, accanto al nome della proprietà e dell'architetto, c'è una riga: «Nel giardino, un albero di limone, centenario». La scheda è sul tavolo, e il nome del proprietario nell'edizione del 2008 è «famiglia Sanvitale».
-> 작고 정확한 것을 말합니다. 의미를 부여하고 싶지 않아요. 172쪽에 철문으로 닫힌 정원이 있는 리버티 양식 작은 빌라의 흑백 사진이 있고, 설명문에 소유지 이름과 건축가 이름 옆에 한 줄이 있어요. «정원에는 백 년 된 레몬나무 한 그루.» 카드는 탁자 위에 있고 2008년판의 소유자 이름은 «산비탈레 가문»입니다.
-VITTORIA: Allora il quadro si chiude su un punto che non è una prova, ma è un bordo: il nome, la via, il villino e un albero che a quest'ora ha un odore. La lettera dice «il Presidente», e noi abbiamo un indirizzo su via Nomentana che combacia con quello che il foglio ci ha dato senza dircelo. Giovedì, alle diciassette, ti presenterai a quel cancello con le tue gambe e il tuo orologio, e sai già, quasi certamente, dove ti troverai.
-> 그럼 그림은 증거가 아니라 가장자리인 한 지점에서 닫혀. 이름, 거리, 작은 빌라, 이 시각에 냄새가 날 레몬나무. 편지는 «대통령»이라고 말하고, 우리에게는 종이가 말하지 않은 채 준 것과 맞아떨어지는 노멘타나 거리의 주소가 있어. 목요일 17시에 넌 네 두 발과 네 시계로 그 대문 앞에 서게 되고, 어디에 서게 될지 이미 거의 확실히 알고 있어.
-CAMILLA: Eva, prima che spegniamo, una domanda da non addetta ai lavori: quando in un'inchiesta come questa arriva il momento di dire un nome ad alta voce, come lo si dice? Per me, un quadro è «attribuito a» finché un tribunale della critica non lo conferma, e quel «attribuito a» resta stampato nel catalogo per decenni.
-> 에바, 불을 끄기 전에 전문가가 아닌 사람으로서 질문 하나요. 이런 수사에서 이름을 소리 내어 말해야 하는 순간이 오면 어떻게 말하죠? 제게 그림은 비평 재판부가 확인하기 전까지 «~의 작으로 추정»이고, 그 «추정»은 도록에 수십 년 동안 인쇄되어 남아요.
-EVA: Si dice allo stesso modo: «attribuito», «riconducibile», «compatibile». Ma il giorno in cui tocca a un giudice, la frase giusta è «secondo le fonti che abbiamo consultato, e con i limiti indicati». Una frase noiosa, e per questo difficile da usare male. Luca, ricordala, perché giovedì sarà tentante dire «l'ho riconosciuto».
-> 같은 방식으로 말해요. «추정», «~로 귀착 가능», «양립». 하지만 판사 앞에서는 «우리가 열람한 출처에 따르면, 그리고 표시한 한계 안에서»가 맞는 문장입니다. 지루한 문장이고, 그래서 잘못 쓰기 어려워요. 루카, 기억해요. 목요일에는 «알아봤다»고 말하고 싶어질 테니까요.
-LUCA: Quasi, e quella parola la scrivo in maiuscolo sulla mia mano sinistra: QUASI. Perché se l'uomo del cappello è davvero il più abile di tutti, sarà proprio lì, in via Nomentana, che mi aspetta per dirmi che avevamo sbagliato strada. Segna l'ora, Marta: ventidue e quaranta, lunedì, e sotto, in matita, «il Professore ha un limone in giardino».
-> 거의요. 그 단어를 제 왼손에 대문자로 쓸게요. 거의. 모자 쓴 남자가 정말 모두 중에서 가장 솜씨 좋다면, 우리가 길을 잘못 들었다고 말해 주려고 노멘타나 거리에서 바로 저를 기다릴 테니까요. 시간을 적어요, 마르타. 22시 40분, 월요일, 그리고 그 아래 연필로 «교수님의 정원에는 레몬나무가 있다».
+FOSSATI: Dice una cosa piccola e precisa, e non voglio caricarla di significato.
+> 작고 정확한 것을 말합니다. 의미를 부여하고 싶지 않아요.
+FOSSATI: A pagina centosettantadue c'è una fotografia in bianco e nero di un villino liberty con un giardino chiuso da un cancello,
+> 172쪽에 철문으로 닫힌 정원이 있는 리버티 양식 작은 빌라의 흑백 사진이 있고,
+FOSSATI: e nella didascalia, accanto al nome della proprietà e dell'architetto, c'è una riga: «Nel giardino, un albero di limone, centenario».
+> 설명문에 소유지 이름과 건축가 이름 옆에 한 줄이 있어요. «정원에는 백 년 된 레몬나무 한 그루.»
+FOSSATI: La scheda è sul tavolo, e il nome del proprietario nell'edizione del 2008 è «famiglia Sanvitale».
+> 카드는 탁자 위에 있고 2008년판의 소유자 이름은 «산비탈레 가문»입니다.
+VITTORIA: Allora il quadro si chiude su un punto che non è una prova, ma è un bordo:
+> 그럼 그림은 증거가 아니라 가장자리인 한 지점에서 닫혀. 이름, 거리,
+VITTORIA: il nome, la via, il villino e un albero che a quest'ora ha un odore. La lettera dice «il Presidente»,
+> 작은 빌라, 이 시각에 냄새가 날 레몬나무. 편지는 «대통령»이라고 말하고,
+VITTORIA: e noi abbiamo un indirizzo su via Nomentana che combacia con quello che il foglio ci ha dato senza dircelo.
+> 우리에게는 종이가 말하지 않은 채 준 것과 맞아떨어지는 노멘타나 거리의 주소가 있어.
+VITTORIA: Giovedì, alle diciassette, ti presenterai a quel cancello con le tue gambe e il tuo orologio, e sai già, quasi certamente, dove ti troverai.
+> 목요일 17시에 넌 네 두 발과 네 시계로 그 대문 앞에 서게 되고, 어디에 서게 될지 이미 거의 확실히 알고 있어.
+CAMILLA: Eva, prima che spegniamo, una domanda da non addetta ai lavori:
+> 에바, 불을 끄기 전에 전문가가 아닌 사람으로서 질문 하나요.
+CAMILLA: quando in un'inchiesta come questa arriva il momento di dire un nome ad alta voce, come lo si dice?
+> 이런 수사에서 이름을 소리 내어 말해야 하는 순간이 오면 어떻게 말하죠?
+CAMILLA: Per me, un quadro è «attribuito a» finché un tribunale della critica non lo conferma,
+> 제게 그림은 비평 재판부가 확인하기 전까지 «~의 작으로 추정»이고,
+CAMILLA: e quel «attribuito a» resta stampato nel catalogo per decenni.
+> 그 «추정»은 도록에 수십 년 동안 인쇄되어 남아요.
+EVA: Si dice allo stesso modo: «attribuito», «riconducibile», «compatibile».
+> 같은 방식으로 말해요.
+EVA: Ma il giorno in cui tocca a un giudice, la frase giusta è «secondo le fonti che abbiamo consultato, e con i limiti indicati».
+> «추정», «~로 귀착 가능», «양립». 하지만 판사 앞에서는 «우리가 열람한 출처에 따르면, 그리고 표시한 한계 안에서»가 맞는 문장입니다.
+EVA: Una frase noiosa, e per questo difficile da usare male. Luca, ricordala, perché giovedì sarà tentante dire «l'ho riconosciuto».
+> 지루한 문장이고, 그래서 잘못 쓰기 어려워요. 루카, 기억해요. 목요일에는 «알아봤다»고 말하고 싶어질 테니까요.
+LUCA: Quasi, e quella parola la scrivo in maiuscolo sulla mia mano sinistra: QUASI.
+> 거의요. 그 단어를 제 왼손에 대문자로 쓸게요. 거의.
+LUCA: Perché se l'uomo del cappello è davvero il più abile di tutti, sarà proprio lì, in via Nomentana,
+> 모자 쓴 남자가 정말 모두 중에서 가장 솜씨 좋다면, 우리가 길을 잘못 들었다고 말해 주려고 노멘타나 거리에서
+LUCA: che mi aspetta per dirmi che avevamo sbagliato strada.
+> 바로 저를 기다릴 테니까요. 시간을 적어요, 마르타.
+LUCA: Segna l'ora, Marta: ventidue e quaranta, lunedì, e sotto, in matita, «il Professore ha un limone in giardino».
+> 22시 40분, 월요일, 그리고 그 아래 연필로 «교수님의 정원에는 레몬나무가 있다».
 
 # EXPRESSIONS
 fonti aperte | 공개 출처 | 합법적 프로파일링의 첫 조건

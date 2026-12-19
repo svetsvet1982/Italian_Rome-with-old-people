@@ -7,7 +7,7 @@ subtitle: 10월 31일 토요일 토스카나 — 폭풍 경보가 내린 날의 
 level: A2 일상 + B1 서사 + B2 전문(혼란 상황 관찰)
 setting: 10월 31일(토) 12:45 포조도로 «Da Bruna» 점심 → 15:30 별장 아래 길가 정차 구역 → 17:45 아버지와 전화 → 19:00 Villa Cipressina 철문과 도착 → 20:30 큰 홀의 만찬 → 21:40 촛불 디저트 → 21:52 정전 → 21:59 불이 돌아옴
 technique: 혼란 상황 관찰 — ① 안전이 먼저(단단한 벽·기둥 곁에 서고 촛불과 유리에서 떨어지기), ② 시간을 센다(시계와 호흡으로 몇 분인지 기록), ③ 보기 전에 듣는다(문, 발소리, 시동, 목소리의 방향), ④ 누가 움직이고 누가 가만히 있는지 지도 위에 둔다, ⑤ 개입하지도 사적 공간에 들어가지도 않고 눈과 귀로만 기록한다
-note: 10월 31일 토요일 밤, 폭풍우가 «죽은 이들의 밤» 만찬 도중 별장의 전기를 끊습니다. 혼란 상황 관찰은 모두가 흩어지는 몇 분 동안 나는 가만히 서서 안전을 지키며 누가 어디로 움직이고 누가 가만히 있는지를 기억하는 기술이며, 어두운 방에 들어가 뒤지거나 사람을 쫓는 것과는 전혀 다릅니다. 모든 인물과 장소와 기관은 허구이며, 루카의 활동은 검사의 서면 승인 아래 관찰에만 한정됩니다. 표현 초점: 정전과 응급 상황 표현(se ne va la luce, un lume, tenere la calma), 순서와 위치 묘사, 토스카나 방언 몇 마디.
+note: 10월 31일 토요일 밤, 폭풍우가 «죽은 이들의 밤» 만찬 도중 별장의 전기를 끊습니다. 혼란 상황 관찰은 모두가 흩어지는 몇 분 동안 나는 가만히 서서 안전을 지키며 누가 어디로 움직이고 누가 가만히 있는지를 기억하는 기술이며, 어두운 방에 들어가 뒤지거나 사람을 쫓는 것과는 전혀 다릅니다. 모든 인물과 장소와 기관은 허구이며, 루카의 활동은 검사의 서면 승인 아래 관찰에만 한정됩니다. 표현 초점: 정전과 응급 상황 표현(se ne va la luce, un lume, tenere la calma), 순서와 위치 묘사, 토스카나 방언 몇 마디. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 7부 «Il Giardino Nero» 11화 «Il don»(사제): 11월 7일, 로마. 불이 돌아왔을 때 의자 위에 놓인 작은 등불은 누구의 인사였을까요. 정전 내내 가만히 묵주를 쥐고 있던 돈 알프레도가 루카를 로마의 성당으로 부릅니다. 선의의 협조자가 느끼는 압박을 어떻게 읽을까요.
 
 # CAST
@@ -24,313 +24,891 @@ MATTEO | 마테오 리날디 — 30대, 야심 찬 경쟁 후보 회원
 ALFREDO | 돈 알프레도 — 은퇴한 사제, 회원
 
 # SCENE 1 — IL PRANZO DEL TEMPORALE [일상]
-BRUNA: Oh, i' mi' belli, venite dentro, venite dentro, prima che la pioggia vi trovi! La radio ha detto che stasera viene giù il finimondo, e io la ribollita l'ho messa a scaldare dalle sei di stamattina: chi mangia caldo prima di un temporale, dice mia nonna, ha le gambe ferme e la testa a posto.
-> 어머, 우리 귀한 손님들, 안으로 들어오세요, 비가 따라잡기 전에요! 라디오가 오늘 밤 난리가 날 거라고 했고, 저는 리볼리타를 아침 여섯 시부터 데워 놨어요. 우리 할머니 말로는 폭풍 전에 따뜻한 걸 먹으면 다리가 단단해지고 정신이 맑아진대요.
-NANDO: Signora Bruna, mi consenta di dirlo con tutto il rispetto: io ho guardato il cielo alle sette, alle nove e alle undici, e ogni volta era peggio. Sul cruscotto ho il cornetto rosso, in tasca la medaglia di San Cristoforo e nel bagagliaio una candela benedetta, e comunque, con questo grigio, mi sento come un gatto in una lavatrice.
-> 브루나 사장님, 존경을 담아 말씀드리면 저는 일곱 시, 아홉 시, 열한 시에 하늘을 봤는데 볼 때마다 더 나빠졌어요. 계기판에는 빨간 뿔 부적, 주머니에는 성 크리스토포로 메달, 트렁크에는 축복받은 초가 있는데도 이 잿빛 하늘 아래에서는 세탁기 속 고양이가 된 기분이에요.
-CAMILLA: Nando, il gatto nella lavatrice almeno ha un programma, tu invece hai solo le candele: respira e mangia, che la ribollita non guarda le previsioni. Signora Bruna, per favore, ci dica la verità: quando una pioggia così arriva dalle colline, la luce di quassù se ne va spesso?
-> 난도, 세탁기 속 고양이는 적어도 프로그램이 있는데 너는 초밖에 없잖아. 숨 쉬고 먹어, 리볼리타는 일기예보를 안 보니까. 브루나 사장님, 사실대로 말씀해 주세요. 이런 비가 언덕에서 내려오면 이 위쪽은 전기가 자주 나가나요?
-BRUNA: Eh, la luce, figliola, la luce quassù l'è come i' vicino di casa: c'è quando un serve, e un c'è quando serve. Con i' vento forte e' fili sul poggio di Poggiodoro si toccano, e se ne va tutta la zona fino alla villa; l'anno scorso ci è rimasta via per mezz'ora, e io ho fatto i' caffè sul fornello a legna con tutto i' paese in fila.
-> 아, 아가씨, 이 위 전기는 이웃사촌 같아서 필요 없을 땐 있고 필요할 땐 없어요. 바람이 세면 포조도로 언덕의 전선이 서로 닿아서 별장까지 온 지역이 나가요. 작년에는 삼십 분 나가 있었고, 저는 장작 화덕으로 커피를 끓여 마을 사람 전부가 줄을 섰죠. (표준어로: la luce quassù è come il vicino di casa: c'è quando non serve, e non c'è quando serve. Con il vento forte i fili sul poggio si toccano, e se ne va tutta la zona fino alla villa; ... ho fatto il caffè sul fornello a legna con tutto il paese in fila.)
-LUCA: Signora, il Suo caffè sul fornello a legna è già una ragione sufficiente per sperare in un piccolo guasto. Ma intanto, per cortesia, ci porti la ribollita, e un po' di pane toscano senza sale: l'ho visto sul bancone e mi sta chiamando per nome da dieci minuti.
-> 사장님, 장작 화덕 커피만으로도 작은 고장을 바랄 이유가 충분해요. 그건 그렇고 리볼리타와 소금 없는 토스카나 빵을 좀 가져다주세요. 카운터에서 봤는데 십 분째 제 이름을 부르고 있어요.
-BRUNA: Subito, sor Luca, e' pane un'è mai stato così in forma! Vi porto anche un fiasco d'olio nuovo, ché è appena uscito dal frantoio: dateci un giro sopra la zuppa, e vedrete che la tempesta vi fa i' solletico.
-> 바로 가져올게요, 루카 씨, 빵 상태가 이렇게 좋은 적이 없어요! 갓 짠 올리브유 한 병도 드릴게요, 막 방앗간에서 나왔어요. 수프 위에 한 바퀴 둘러 드시면 폭풍이 간지럽게 느껴질 거예요. (표준어로: il pane non è mai stato così in forma! ... il solletico.)
-NANDO: Luca, tu sei di una calma che mi preoccupa. Stasera ci sarà un temporale, ci saranno ventiquattro persone con le candele e un fornello a legna: se la luce se ne va, come ti muovi, e come faccio io a sapere se stai bene, senza telefono e con un cancello di ferro in mezzo?
-> 루카, 너는 걱정될 만큼 침착해. 오늘 밤은 폭풍우에 촛불을 든 사람 스물네 명인데, 전기가 나가면 어떻게 움직일 거고, 전화도 없고 사이에 철문이 있는데 네가 괜찮은지는 내가 어떻게 알아?
-LUCA: Non lo sai, Nando, ed è proprio la regola: se la luce se ne va, io non esco, non chiamo e non vengo a cercarti, e tu non vieni a cercare me. Ti spiego il resto dopo il pane, perché le regole per il buio si capiscono meglio con la pancia piena.
-> 넌 모르지, 난도, 바로 그게 규칙이야. 전기가 나가면 나는 나가지도, 전화하지도, 너를 찾으러 오지도 않고 너도 나를 찾으러 오지 않는 거야. 나머지는 빵을 먹은 뒤에 설명할게, 어둠의 규칙은 배가 부를 때 더 잘 이해되니까.
-CAMILLA: Io ho già preparato il foglio: la pianta della sala grande, le due porte, i corridoi, e ho aggiunto una cosa che mi sembra importante, la sala ha tre porte-finestre sul rosaio. Se c'è un lampo, dalle vetrate vedi il giardino per un secondo, e un secondo è molto per chi sa guardare.
-> 저는 벌써 종이를 준비했어요. 큰 홀의 평면도, 문 두 개, 복도들, 그리고 중요해 보이는 걸 하나 더 적었어요. 홀에는 장미 정원 쪽으로 난 프랑스식 창이 세 개 있어요. 번개가 치면 유리창으로 정원이 일 초 동안 보이는데, 볼 줄 아는 사람에게 일 초는 길죠.
-BRUNA: Ecco la zuppa, belli miei, e un po' di pecorino per i' dopo. Ma voi, che lavoro fate, con tutte queste piante e i fogli? Pare che dobbiate fare un film.
-> 자, 수프 나왔어요, 우리 손님들, 이따 먹을 페코리노도 조금 드릴게요. 그런데 이 도면이랑 종이로 무슨 일을 하세요? 영화라도 찍으실 것 같네요. (표준어로: Ecco la zuppa, ... per il dopo. ...)
-LUCA: Restauri, signora: mettiamo a posto le cose che il tempo ha rovinato, e la prima regola del restauro, come quella della cucina, è non fare mai fretta a chi sta cuocendo. Questa ribollita ha almeno due giorni di pazienza dentro, e si sente.
-> 복원 일이에요, 사장님. 시간이 망가뜨린 것을 제자리에 돌려놓는 일인데 복원의 첫 규칙은 요리와 같아서 익어 가는 것을 재촉하지 않는 거예요. 이 리볼리타에는 적어도 이틀치 인내가 들어 있고, 맛으로 느껴져요.
-BRUNA: Ah, che bella risposta, che i' vorrei dire a mi' marito! Mangiate, mangiate, e se stasera la luce se ne va, tornate qui domani e vi do i' caffè dell'amicizia, quello sul fornello, senza segnare.
-> 아, 정말 좋은 대답이에요, 남편에게 들려주고 싶어요! 드세요, 드세요, 오늘 밤 전기가 나가면 내일 다시 오세요, 화덕에 끓인 우정의 커피를 계산 없이 드릴게요. (표준어로: ... che vorrei dire a mio marito! ...)
-NANDO: Signora, questo è il più bel contratto che mi abbia mai fatto un oste: caffè senza segnare, ribollita, pecorino e tuoni gratis. Luca, dopo il pane dimmi le tue regole, e io le scrivo in stampatello, perché la mia calligrafia peggiora con la paura.
-> 사장님, 이건 제가 식당 주인한테 받은 최고의 계약이에요. 계산 없는 커피, 리볼리타, 페코리노, 거기에 공짜 천둥까지요. 루카, 빵 먹고 규칙을 말해 줘, 인쇄체로 적을게, 내 글씨는 무서우면 더 나빠지거든.
-LUCA: Va bene, ma prima l'ultimo cucchiaio: perché il buio, quando arriva, non vuole che si parli, vuole che si sia già preparati. E noi, oggi, con una zuppa così, siamo preparati a quasi tutto.
-> 좋아, 하지만 먼저 마지막 한 숟갈이야. 어둠은 오면 말하길 원하지 않고 이미 준비돼 있길 원하니까. 그리고 오늘 우리는 이런 수프를 먹었으니 거의 모든 일에 준비된 셈이야.
-CAMILLA: Stasera, dopo cena, il mio cucchiaio sarà la penna che sto zitta e non uso: un po' di zuppa nello stomaco, poi il foglio, poi la strada, poi il silenzio. Nando, passa il pane, e ricordati che San Cristoforo protegge i viaggiatori, non i golosi.
-> 오늘 밤 저녁 후에 제 숟가락은 조용히 쓰지 않을 펜이 될 거예요. 위에 수프를 조금, 그다음 종이, 그다음 길, 그다음 침묵이요. 난도, 빵 좀 건네, 그리고 성 크리스토포로는 여행자를 지키지 먹보를 지키지는 않는다는 걸 기억해.
+BRUNA: Oh, i' mi' belli, venite dentro, venite dentro, prima che la pioggia vi trovi!
+> 어머, 우리 귀한 손님들, 안으로 들어오세요, 비가 따라잡기 전에요!
+BRUNA: La radio ha detto che stasera viene giù il finimondo,
+> 라디오가 오늘 밤 난리가 날 거라고 했고,
+BRUNA: e io la ribollita l'ho messa a scaldare dalle sei di stamattina:
+> 저는 리볼리타를 아침 여섯 시부터 데워 놨어요.
+BRUNA: chi mangia caldo prima di un temporale, dice mia nonna, ha le gambe ferme e la testa a posto.
+> 우리 할머니 말로는 폭풍 전에 따뜻한 걸 먹으면 다리가 단단해지고 정신이 맑아진대요.
+NANDO: Signora Bruna, mi consenta di dirlo con tutto il rispetto: io ho guardato il cielo alle sette,
+> 브루나 사장님, 존경을 담아 말씀드리면 저는 일곱 시, 아홉 시,
+NANDO: alle nove e alle undici, e ogni volta era peggio. Sul cruscotto ho il cornetto rosso,
+> 열한 시에 하늘을 봤는데 볼 때마다 더 나빠졌어요. 계기판에는 빨간 뿔 부적,
+NANDO: in tasca la medaglia di San Cristoforo e nel bagagliaio una candela benedetta, e comunque, con questo grigio,
+> 주머니에는 성 크리스토포로 메달, 트렁크에는 축복받은 초가 있는데도 이 잿빛 하늘 아래에서는
+NANDO: mi sento come un gatto in una lavatrice.
+> 세탁기 속 고양이가 된 기분이에요.
+CAMILLA: Nando, il gatto nella lavatrice almeno ha un programma, tu invece hai solo le candele: respira e mangia,
+> 난도, 세탁기 속 고양이는 적어도 프로그램이 있는데 너는 초밖에 없잖아.
+CAMILLA: che la ribollita non guarda le previsioni.
+> 숨 쉬고 먹어, 리볼리타는 일기예보를 안 보니까.
+CAMILLA: Signora Bruna, per favore, ci dica la verità: quando una pioggia così arriva dalle colline, la luce di quassù se ne va spesso?
+> 브루나 사장님, 사실대로 말씀해 주세요. 이런 비가 언덕에서 내려오면 이 위쪽은 전기가 자주 나가나요?
+BRUNA: Eh, la luce, figliola, la luce quassù l'è come i' vicino di casa: c'è quando un serve, e un c'è quando serve.
+> 아, 아가씨, 이 위 전기는 이웃사촌 같아서 필요 없을 땐 있고 필요할 땐 없어요. 바람이 세면 포조도로 언덕의 전선이 서로 닿아서 별장까지 온 지역이 나가요. 작년에는 삼십 분 나가 있었고, 저는 장작 화덕으로 커피를 끓여 마을 사람 전부가 줄을 섰죠.
+BRUNA: Con i' vento forte e' fili sul poggio di Poggiodoro si toccano, e se ne va tutta la zona fino alla villa;
+> (표준어로: la luce quassù è come il vicino di casa: c'è quando non serve, e non c'è quando serve. Con il vento forte i fili sul
+BRUNA: l'anno scorso ci è rimasta via per mezz'ora, e io ho fatto i' caffè sul fornello a legna con tutto i' paese in fila.
+> poggio si toccano, e se ne va tutta la zona fino alla villa; ... ho fatto il caffè sul fornello a legna con tutto il paese in fila.)
+LUCA: Signora, il Suo caffè sul fornello a legna è già una ragione sufficiente per sperare in un piccolo guasto.
+> 사장님, 장작 화덕 커피만으로도 작은 고장을 바랄 이유가 충분해요.
+LUCA: Ma intanto, per cortesia, ci porti la ribollita, e un po' di pane toscano senza sale:
+> 그건 그렇고 리볼리타와 소금 없는 토스카나 빵을 좀 가져다주세요.
+LUCA: l'ho visto sul bancone e mi sta chiamando per nome da dieci minuti.
+> 카운터에서 봤는데 십 분째 제 이름을 부르고 있어요.
+BRUNA: Subito, sor Luca, e' pane un'è mai stato così in forma!
+> 바로 가져올게요, 루카 씨, 빵 상태가 이렇게 좋은 적이 없어요!
+BRUNA: Vi porto anche un fiasco d'olio nuovo, ché è appena uscito dal frantoio:
+> 갓 짠 올리브유 한 병도 드릴게요, 막 방앗간에서 나왔어요. 수프 위에 한 바퀴 둘러 드시면 폭풍이 간지럽게 느껴질 거예요.
+BRUNA: dateci un giro sopra la zuppa, e vedrete che la tempesta vi fa i' solletico.
+> (표준어로: il pane non è mai stato così in forma! ... il solletico.)
+NANDO: Luca, tu sei di una calma che mi preoccupa.
+> 루카, 너는 걱정될 만큼 침착해.
+NANDO: Stasera ci sarà un temporale, ci saranno ventiquattro persone con le candele e un fornello a legna:
+> 오늘 밤은 폭풍우에 촛불을 든 사람 스물네 명인데,
+NANDO: se la luce se ne va, come ti muovi, e come faccio io a sapere se stai bene,
+> 전기가 나가면 어떻게 움직일 거고, 전화도 없고 사이에 철문이 있는데
+NANDO: senza telefono e con un cancello di ferro in mezzo?
+> 네가 괜찮은지는 내가 어떻게 알아?
+LUCA: Non lo sai, Nando, ed è proprio la regola: se la luce se ne va, io non esco,
+> 넌 모르지, 난도, 바로 그게 규칙이야. 전기가 나가면 나는 나가지도, 전화하지도,
+LUCA: non chiamo e non vengo a cercarti, e tu non vieni a cercare me.
+> 너를 찾으러 오지도 않고 너도 나를 찾으러 오지 않는 거야.
+LUCA: Ti spiego il resto dopo il pane, perché le regole per il buio si capiscono meglio con la pancia piena.
+> 나머지는 빵을 먹은 뒤에 설명할게, 어둠의 규칙은 배가 부를 때 더 잘 이해되니까.
+CAMILLA: Io ho già preparato il foglio: la pianta della sala grande, le due porte, i corridoi,
+> 저는 벌써 종이를 준비했어요. 큰 홀의 평면도, 문 두 개, 복도들,
+CAMILLA: e ho aggiunto una cosa che mi sembra importante, la sala ha tre porte-finestre sul rosaio.
+> 그리고 중요해 보이는 걸 하나 더 적었어요. 홀에는 장미 정원 쪽으로 난 프랑스식 창이 세 개 있어요.
+CAMILLA: Se c'è un lampo, dalle vetrate vedi il giardino per un secondo, e un secondo è molto per chi sa guardare.
+> 번개가 치면 유리창으로 정원이 일 초 동안 보이는데, 볼 줄 아는 사람에게 일 초는 길죠.
+BRUNA: Ecco la zuppa, belli miei, e un po' di pecorino per i' dopo.
+> 자, 수프 나왔어요, 우리 손님들, 이따 먹을 페코리노도 조금 드릴게요.
+BRUNA: Ma voi, che lavoro fate, con tutte queste piante e i fogli? Pare che dobbiate fare un film.
+> 그런데 이 도면이랑 종이로 무슨 일을 하세요? 영화라도 찍으실 것 같네요. (표준어로: Ecco la zuppa, ... per il dopo. ...)
+LUCA: Restauri, signora: mettiamo a posto le cose che il tempo ha rovinato, e la prima regola del restauro,
+> 복원 일이에요, 사장님. 시간이 망가뜨린 것을 제자리에 돌려놓는 일인데 복원의 첫 규칙은
+LUCA: come quella della cucina, è non fare mai fretta a chi sta cuocendo.
+> 요리와 같아서 익어 가는 것을 재촉하지 않는 거예요.
+LUCA: Questa ribollita ha almeno due giorni di pazienza dentro, e si sente.
+> 이 리볼리타에는 적어도 이틀치 인내가 들어 있고, 맛으로 느껴져요.
+BRUNA: Ah, che bella risposta, che i' vorrei dire a mi' marito!
+> 아, 정말 좋은 대답이에요, 남편에게 들려주고 싶어요! 드세요, 드세요,
+BRUNA: Mangiate, mangiate, e se stasera la luce se ne va, tornate qui domani e vi do i' caffè dell'amicizia, quello sul fornello, senza segnare.
+> 오늘 밤 전기가 나가면 내일 다시 오세요, 화덕에 끓인 우정의 커피를 계산 없이 드릴게요. (표준어로: ... che vorrei dire a mio marito! ...)
+NANDO: Signora, questo è il più bel contratto che mi abbia mai fatto un oste: caffè senza segnare, ribollita, pecorino e tuoni gratis.
+> 사장님, 이건 제가 식당 주인한테 받은 최고의 계약이에요. 계산 없는 커피, 리볼리타, 페코리노,
+NANDO: Luca, dopo il pane dimmi le tue regole, e io le scrivo in stampatello, perché la mia calligrafia peggiora con la paura.
+> 거기에 공짜 천둥까지요. 루카, 빵 먹고 규칙을 말해 줘, 인쇄체로 적을게, 내 글씨는 무서우면 더 나빠지거든.
+LUCA: Va bene, ma prima l'ultimo cucchiaio: perché il buio, quando arriva, non vuole che si parli, vuole che si sia già preparati.
+> 좋아, 하지만 먼저 마지막 한 숟갈이야. 어둠은 오면 말하길 원하지 않고 이미 준비돼 있길 원하니까.
+LUCA: E noi, oggi, con una zuppa così, siamo preparati a quasi tutto.
+> 그리고 오늘 우리는 이런 수프를 먹었으니 거의 모든 일에 준비된 셈이야.
+CAMILLA: Stasera, dopo cena, il mio cucchiaio sarà la penna che sto zitta e non uso:
+> 오늘 밤 저녁 후에 제 숟가락은 조용히 쓰지 않을 펜이 될 거예요.
+CAMILLA: un po' di zuppa nello stomaco, poi il foglio, poi la strada, poi il silenzio.
+> 위에 수프를 조금, 그다음 종이, 그다음 길, 그다음 침묵이요. 난도, 빵 좀 건네,
+CAMILLA: Nando, passa il pane, e ricordati che San Cristoforo protegge i viaggiatori, non i golosi.
+> 그리고 성 크리스토포로는 여행자를 지키지 먹보를 지키지는 않는다는 걸 기억해.
 
 # SCENE 2 — LE CINQUE REGOLE DEL BUIO
-LUCA: Ecco il foglio, Nando, ed eccole in ordine, in stampatello come hai chiesto: prima regola, la sicurezza viene prima di tutto, e prima di ogni curiosità. Se la luce se ne va, mi sposto accanto a una colonna o a un muro portante, lontano da candele, da vetri e dalla gente che corre; chi è in un posto affollato e al buio, prima di vedere qualcosa, deve restare intero.
-> 여기 종이야, 난도, 부탁한 대로 인쇄체로 순서대로 적었어. 첫 번째 규칙, 안전이 무엇보다 먼저고 어떤 호기심보다도 먼저야. 전기가 나가면 나는 기둥이나 내력벽 곁으로 가서 촛불과 유리와 뛰는 사람들에게서 떨어져 있어. 어둡고 붐비는 곳에 있는 사람은 무언가를 보기 전에 먼저 온전해야 하니까.
+LUCA: Ecco il foglio, Nando, ed eccole in ordine, in stampatello come hai chiesto: prima regola,
+> 여기 종이야, 난도, 부탁한 대로 인쇄체로 순서대로 적었어.
+LUCA: la sicurezza viene prima di tutto, e prima di ogni curiosità.
+> 첫 번째 규칙, 안전이 무엇보다 먼저고 어떤 호기심보다도 먼저야.
+LUCA: Se la luce se ne va, mi sposto accanto a una colonna o a un muro portante,
+> 전기가 나가면 나는 기둥이나 내력벽 곁으로 가서 촛불과
+LUCA: lontano da candele, da vetri e dalla gente che corre;
+> 유리와 뛰는 사람들에게서 떨어져 있어.
+LUCA: chi è in un posto affollato e al buio, prima di vedere qualcosa, deve restare intero.
+> 어둡고 붐비는 곳에 있는 사람은 무언가를 보기 전에 먼저 온전해야 하니까.
 NANDO: Prima regola: restare interi, e questa mi piace tantissimo, perché è la regola della mia mamma applicata allo spionaggio. E la seconda?
 > 첫 번째 규칙은 온전하기, 이거 정말 마음에 들어, 우리 엄마의 규칙을 첩보에 적용한 거니까. 두 번째는?
-LUCA: La seconda è il tempo: guardo l'orologio e conto, perché al buio tutti sbagliano di molto la durata, e un minuto sembra mezz'ora. Se riesco, segno solo un numero nella testa: quanti minuti dura il buio, e quando succede ogni cosa, rispetto a quel numero.
-> 두 번째는 시간이야. 시계를 보고 세는 거지, 어둠 속에서는 누구나 시간을 크게 틀리게 느끼고 일 분이 삼십 분 같거든. 가능하면 머릿속에 숫자 하나만 적어. 어둠이 몇 분 계속되는지, 그리고 모든 일이 그 숫자에 비해 언제 일어나는지.
-CAMILLA: E io, da fuori, farò lo stesso con il nostro orologio dell'auto, così dopo mettiamo i due numeri uno accanto all'altro. Due orologi che non si sono parlati e che dicono la stessa cosa valgono molto più di un orologio solo, per quanto bello.
-> 저는 밖에서 우리 차 시계로 똑같이 할게요. 그러면 나중에 두 숫자를 나란히 놓을 수 있어요. 서로 말을 맞추지 않은 시계 둘이 같은 말을 하면 시계 하나보다 훨씬 값어치가 있어요, 아무리 멋진 시계라도요.
-LUCA: La terza regola è la più elegante: prima ascolto, poi guardo. Una porta che si apre ha un suono diverso da una porta che si chiude, un passo sul parquet non è un passo sulla pietra, e un motore che parte ha una direzione. Se lo ascolto bene, quando i miei occhi si abituano al buio so già dove guardare.
-> 세 번째 규칙이 가장 우아해. 먼저 듣고 그다음에 보는 거야. 열리는 문의 소리는 닫히는 문과 다르고 마룻바닥의 걸음은 돌바닥의 걸음과 다르고 시동 걸린 엔진에는 방향이 있어. 잘 들으면 눈이 어둠에 익숙해질 때 이미 어디를 봐야 할지 알아.
-NANDO: Un motore che parte ha una direzione: questa me la scrivo due volte. Io la mia parte la faccio con le orecchie, e con le orecchie, vi dico, sono un campione: sento un'accensione a duecento metri, e capisco se è una Panda o una berlina.
-> 시동 걸린 엔진에는 방향이 있다, 이건 두 번 적을게. 내 몫은 귀로 하는 건데 귀로는 챔피언이야. 이백 미터 밖의 시동도 듣고 판다인지 세단인지 알아.
-LUCA: Proprio per questo il tuo posto è nel furgone, con i finestrini chiusi e la luce interna spenta: ascolti, guardi il cancello e il lato di servizio, annoti l'ora, e non scendi, non apri, non segui nessuno. La quarta regola riguarda proprio chi si muove: al buio divido la sala in due gruppi, quelli che si muovono e quelli che restano fermi, e ogni gruppo racconta una storia diversa.
-> 그래서 네 자리가 밴 안이야. 창문을 닫고 실내등을 끄고, 듣고, 철문과 서비스 쪽을 보고, 시각을 적고, 내리지도 문을 열지도 누구를 따라가지도 않는 거야. 네 번째 규칙은 움직이는 사람에 관한 거야. 어둠 속에서 나는 홀을 둘로 나눠, 움직이는 사람과 가만히 있는 사람. 그리고 각 그룹이 서로 다른 이야기를 해.
-CAMILLA: Fammi capire meglio: chi si muove, ad esempio verso un corridoio, non è colpevole di niente, può solo cercare il bagno, un cappotto o la propria paura. Quello che interessa è la direzione, e sono interessanti, soprattutto, quelli che sembravano conoscerla già.
-> 좀 더 이해하게 해 줘. 움직이는 사람, 예를 들어 복도 쪽으로 가는 사람이 잘못한 건 아니야. 화장실이나 외투나 자기 두려움을 찾는 걸 수도 있으니까. 중요한 건 방향이고, 특히 흥미로운 사람은 그 방향을 이미 아는 것처럼 보이는 사람들이야.
-LUCA: Esatto, e lo scrivo con la nostra formula di sempre: fatto visto, detto da, ipotesi. Una persona va verso il corridoio dello studio, è un fatto visto; perché ci va, è un'ipotesi. E chi resta immobile, come chi continua a pregare o chi non sposta nemmeno il bicchiere, anche quello, ricordatelo, è un dato.
-> 맞아, 그리고 늘 쓰던 공식으로 적어. 본 사실, 누구의 말, 가설. 한 사람이 서재 복도 쪽으로 간다는 건 본 사실이고, 왜 가는지는 가설이야. 그리고 가만히 있는 사람, 계속 기도하는 사람이나 잔도 안 옮기는 사람, 그것도 기억해, 하나의 자료야.
+LUCA: La seconda è il tempo: guardo l'orologio e conto, perché al buio tutti sbagliano di molto la durata, e un minuto sembra mezz'ora.
+> 두 번째는 시간이야. 시계를 보고 세는 거지, 어둠 속에서는 누구나 시간을 크게 틀리게 느끼고 일 분이 삼십 분 같거든.
+LUCA: Se riesco, segno solo un numero nella testa: quanti minuti dura il buio, e quando succede ogni cosa, rispetto a quel numero.
+> 가능하면 머릿속에 숫자 하나만 적어. 어둠이 몇 분 계속되는지, 그리고 모든 일이 그 숫자에 비해 언제 일어나는지.
+CAMILLA: E io, da fuori, farò lo stesso con il nostro orologio dell'auto, così dopo mettiamo i due numeri uno accanto all'altro.
+> 저는 밖에서 우리 차 시계로 똑같이 할게요. 그러면 나중에 두 숫자를 나란히 놓을 수 있어요.
+CAMILLA: Due orologi che non si sono parlati e che dicono la stessa cosa valgono molto più di un orologio solo, per quanto bello.
+> 서로 말을 맞추지 않은 시계 둘이 같은 말을 하면 시계 하나보다 훨씬 값어치가 있어요, 아무리 멋진 시계라도요.
+LUCA: La terza regola è la più elegante: prima ascolto, poi guardo.
+> 세 번째 규칙이 가장 우아해.
+LUCA: Una porta che si apre ha un suono diverso da una porta che si chiude,
+> 먼저 듣고 그다음에 보는 거야. 열리는 문의 소리는 닫히는 문과 다르고
+LUCA: un passo sul parquet non è un passo sulla pietra, e un motore che parte ha una direzione.
+> 마룻바닥의 걸음은 돌바닥의 걸음과 다르고 시동 걸린 엔진에는 방향이 있어.
+LUCA: Se lo ascolto bene, quando i miei occhi si abituano al buio so già dove guardare.
+> 잘 들으면 눈이 어둠에 익숙해질 때 이미 어디를 봐야 할지 알아.
+NANDO: Un motore che parte ha una direzione: questa me la scrivo due volte.
+> 시동 걸린 엔진에는 방향이 있다, 이건 두 번 적을게.
+NANDO: Io la mia parte la faccio con le orecchie, e con le orecchie, vi dico, sono un campione:
+> 내 몫은 귀로 하는 건데 귀로는 챔피언이야.
+NANDO: sento un'accensione a duecento metri, e capisco se è una Panda o una berlina.
+> 이백 미터 밖의 시동도 듣고 판다인지 세단인지 알아.
+LUCA: Proprio per questo il tuo posto è nel furgone, con i finestrini chiusi e la luce interna spenta:
+> 그래서 네 자리가 밴 안이야. 창문을 닫고 실내등을 끄고, 듣고, 철문과 서비스 쪽을 보고,
+LUCA: ascolti, guardi il cancello e il lato di servizio, annoti l'ora, e non scendi, non apri, non segui nessuno.
+> 시각을 적고, 내리지도 문을 열지도 누구를 따라가지도 않는 거야.
+LUCA: La quarta regola riguarda proprio chi si muove: al buio divido la sala in due gruppi,
+> 네 번째 규칙은 움직이는 사람에 관한 거야. 어둠 속에서 나는 홀을 둘로 나눠,
+LUCA: quelli che si muovono e quelli che restano fermi, e ogni gruppo racconta una storia diversa.
+> 움직이는 사람과 가만히 있는 사람. 그리고 각 그룹이 서로 다른 이야기를 해.
+CAMILLA: Fammi capire meglio: chi si muove, ad esempio verso un corridoio, non è colpevole di niente,
+> 좀 더 이해하게 해 줘. 움직이는 사람, 예를 들어 복도 쪽으로 가는 사람이 잘못한 건 아니야.
+CAMILLA: può solo cercare il bagno, un cappotto o la propria paura.
+> 화장실이나 외투나 자기 두려움을 찾는 걸 수도 있으니까.
+CAMILLA: Quello che interessa è la direzione, e sono interessanti, soprattutto, quelli che sembravano conoscerla già.
+> 중요한 건 방향이고, 특히 흥미로운 사람은 그 방향을 이미 아는 것처럼 보이는 사람들이야.
+LUCA: Esatto, e lo scrivo con la nostra formula di sempre: fatto visto, detto da, ipotesi.
+> 맞아, 그리고 늘 쓰던 공식으로 적어. 본 사실, 누구의 말, 가설.
+LUCA: Una persona va verso il corridoio dello studio, è un fatto visto; perché ci va, è un'ipotesi.
+> 한 사람이 서재 복도 쪽으로 간다는 건 본 사실이고, 왜 가는지는 가설이야.
+LUCA: E chi resta immobile, come chi continua a pregare o chi non sposta nemmeno il bicchiere, anche quello, ricordatelo, è un dato.
+> 그리고 가만히 있는 사람, 계속 기도하는 사람이나 잔도 안 옮기는 사람, 그것도 기억해, 하나의 자료야.
 NANDO: Ma allora, se uno va verso lo studio, tu lo segui? Dai, dimmi di sì, almeno per un metro.
 > 그런데 누가 서재 쪽으로 가면 따라가? 그래 줘, 적어도 일 미터만이라도.
-LUCA: No, Nando, e questa è la quinta regola, quella che non si discute: non intervengo e non entro in nessuna stanza privata. Il Procuratore ha autorizzato l'osservazione, non l'ingresso, e uno studio chiuso, un cassetto, un cappotto non sono nostri, nemmeno se il buio ci fa l'occhiolino.
-> 아니, 난도, 그게 다섯 번째 규칙이고 토론 불가야. 나는 개입하지 않고 어떤 사적인 방에도 들어가지 않아. 검사님이 허가한 건 관찰이지 출입이 아니고, 닫힌 서재와 서랍과 외투는 우리 것이 아니야, 어둠이 윙크해도 마찬가지야.
-CAMILLA: Ed è anche la regola che ci protegge davanti a un giudice: se un domani dobbiamo dire che cosa abbiamo fatto, vogliamo poter dire che abbiamo guardato e ascoltato, e che quando qualcuno è caduto o si è spaventato, lui lo ha aiutato. Aiutare è sempre permesso.
-> 그리고 판사 앞에서 우리를 지켜 주는 규칙이기도 해. 나중에 우리가 무엇을 했는지 말해야 한다면 보고 들었고 누가 넘어지거나 놀라면 도왔다고 말할 수 있어야 해. 돕는 건 언제나 허용돼.
-LUCA: Esattamente, quindi se un'anziana inciampa, la sostengo, e se qualcuno si fa male, chiamo aiuto con la voce, perché è il mio dovere di persona prima che di agente. Dopo il buio mi guardo la mano: è fermo, il polso? Se è fermo, ho fatto bene.
-> 맞아, 그러니 연로한 분이 비틀거리면 부축하고 누가 다치면 목소리로 도움을 불러, 그건 요원이기 전에 사람으로서의 내 의무니까. 어둠이 끝나고 내 손을 봐. 손이 안 떨리면 잘한 거야.
-NANDO: Lo so, lo so, ma se un giorno ti vedo con la mano ferma durante un terremoto, ti faccio un monumento. Va bene, regole scritte, furgone pronto, e in tasca la candela benedetta, che non si sa mai.
-> 알아, 알아, 하지만 언젠가 지진 중에도 네 손이 안 떨리는 걸 보면 기념비를 세워 줄게. 좋아, 규칙은 적었고 밴은 준비됐고 주머니엔 축복받은 초가 있어, 혹시 모르니까.
-LUCA: E ti dico anche la regola che vale per tutti noi, Nando: se la scena diventa pericolosa davvero, un lampo che rompe un vetro, un'anziana che cade, un incendio, io smetto di essere un osservatore e divento un uomo che aiuta. La nostra tecnica serve a capire il buio, non a nascondersi dentro.
-> 그리고 우리 모두에게 해당하는 규칙을 말해 줄게, 난도. 장면이 정말 위험해지면, 번개에 유리가 깨지거나 노인이 쓰러지거나 불이 나면 나는 관찰자이기를 멈추고 돕는 사람이 돼. 우리 기술은 어둠을 이해하는 데 쓰는 거지 그 속에 숨는 데 쓰는 게 아니야.
-NANDO: Questa me la scrivo in grande: «quando serve, aiuto». E se il Procuratore mi chiede come mi sono comportato stanotte, io rispondo: «Ho sentito, ho guardato, ho respirato, e ho mangiato un panino per non fare il furbo».
-> 이건 크게 적을게. «필요하면 돕는다». 검사님이 오늘 밤 어떻게 행동했냐고 물으면 대답할 거야. «들었고 봤고 숨 쉬었고, 꾀 부리지 않으려고 샌드위치를 먹었습니다».
-CAMILLA: Una piccola aggiunta pratica: sull'orologio la lancetta dei secondi si vede, ma se non la vedi, conta con il respiro, quattro tempi dentro, quattro fuori, sessanta respiri sono circa quindici minuti. Se in sala c'è un orologio a muro, scopri dove si trova prima che si spenga la luce.
-> 실용적인 한 가지를 더할게요. 시계에 초침이 보이면 좋지만 안 보이면 호흡으로 세어요. 네 박자 들이쉬고 네 박자 내쉬고, 이렇게요. 홀에 벽시계가 있으면 불이 꺼지기 전에 어디 있는지 알아 두세요.
+LUCA: No, Nando, e questa è la quinta regola, quella che non si discute: non intervengo e non entro in nessuna stanza privata.
+> 아니, 난도, 그게 다섯 번째 규칙이고 토론 불가야. 나는 개입하지 않고 어떤 사적인 방에도 들어가지 않아.
+LUCA: Il Procuratore ha autorizzato l'osservazione, non l'ingresso, e uno studio chiuso, un cassetto, un cappotto non sono nostri,
+> 검사님이 허가한 건 관찰이지 출입이 아니고, 닫힌 서재와 서랍과 외투는 우리 것이 아니야,
+LUCA: nemmeno se il buio ci fa l'occhiolino.
+> 어둠이 윙크해도 마찬가지야.
+CAMILLA: Ed è anche la regola che ci protegge davanti a un giudice:
+> 그리고 판사 앞에서 우리를 지켜 주는 규칙이기도 해.
+CAMILLA: se un domani dobbiamo dire che cosa abbiamo fatto, vogliamo poter dire che abbiamo guardato e ascoltato,
+> 나중에 우리가 무엇을 했는지 말해야 한다면 보고 들었고 누가
+CAMILLA: e che quando qualcuno è caduto o si è spaventato, lui lo ha aiutato. Aiutare è sempre permesso.
+> 넘어지거나 놀라면 도왔다고 말할 수 있어야 해. 돕는 건 언제나 허용돼.
+LUCA: Esattamente, quindi se un'anziana inciampa, la sostengo, e se qualcuno si fa male, chiamo aiuto con la voce,
+> 맞아, 그러니 연로한 분이 비틀거리면 부축하고 누가 다치면 목소리로 도움을 불러,
+LUCA: perché è il mio dovere di persona prima che di agente.
+> 그건 요원이기 전에 사람으로서의 내 의무니까.
+LUCA: Dopo il buio mi guardo la mano: è fermo, il polso? Se è fermo, ho fatto bene.
+> 어둠이 끝나고 내 손을 봐. 손이 안 떨리면 잘한 거야.
+NANDO: Lo so, lo so, ma se un giorno ti vedo con la mano ferma durante un terremoto, ti faccio un monumento.
+> 알아, 알아, 하지만 언젠가 지진 중에도 네 손이 안 떨리는 걸 보면 기념비를 세워 줄게.
+NANDO: Va bene, regole scritte, furgone pronto, e in tasca la candela benedetta, che non si sa mai.
+> 좋아, 규칙은 적었고 밴은 준비됐고 주머니엔 축복받은 초가 있어, 혹시 모르니까.
+LUCA: E ti dico anche la regola che vale per tutti noi, Nando: se la scena diventa pericolosa davvero,
+> 그리고 우리 모두에게 해당하는 규칙을 말해 줄게, 난도. 장면이 정말 위험해지면,
+LUCA: un lampo che rompe un vetro, un'anziana che cade, un incendio,
+> 번개에 유리가 깨지거나 노인이 쓰러지거나 불이 나면 나는
+LUCA: io smetto di essere un osservatore e divento un uomo che aiuta.
+> 관찰자이기를 멈추고 돕는 사람이 돼.
+LUCA: La nostra tecnica serve a capire il buio, non a nascondersi dentro.
+> 우리 기술은 어둠을 이해하는 데 쓰는 거지 그 속에 숨는 데 쓰는 게 아니야.
+NANDO: Questa me la scrivo in grande: «quando serve, aiuto».
+> 이건 크게 적을게. «필요하면 돕는다».
+NANDO: E se il Procuratore mi chiede come mi sono comportato stanotte, io rispondo: «Ho sentito, ho guardato,
+> 검사님이 오늘 밤 어떻게 행동했냐고 물으면 대답할 거야.
+NANDO: ho respirato, e ho mangiato un panino per non fare il furbo».
+> «들었고 봤고 숨 쉬었고, 꾀 부리지 않으려고 샌드위치를 먹었습니다».
+CAMILLA: Una piccola aggiunta pratica: sull'orologio la lancetta dei secondi si vede, ma se non la vedi,
+> 실용적인 한 가지를 더할게요. 시계에 초침이 보이면 좋지만 안 보이면 호흡으로 세어요.
+CAMILLA: conta con il respiro, quattro tempi dentro, quattro fuori, sessanta respiri sono circa quindici minuti.
+> 네 박자 들이쉬고 네 박자 내쉬고, 이렇게요.
+CAMILLA: Se in sala c'è un orologio a muro, scopri dove si trova prima che si spenga la luce.
+> 홀에 벽시계가 있으면 불이 꺼지기 전에 어디 있는지 알아 두세요.
 
 # SCENE 3 — LA TELEFONATA CON ALDO [일상]
-ALDO: Luca, figliolo, pronto! È quasi buio laggiù, o è solo il mio cuore di vecchio attore che sente il temporale? Tua madre ha acceso la candela benedetta davanti alla finestra e dice che stanotte la tempesta passa su di te: io le ho risposto che i temporali, in teatro, sono sempre un effetto speciale.
-> 루카, 아들, 여보세요! 거기 벌써 어두워지고 있니, 아니면 늙은 배우의 가슴이 폭풍을 느끼는 거니? 네 엄마가 창가에 축복받은 초를 켜 놓고 오늘 밤 폭풍이 너 위로 지나갈 거라고 하는데, 나는 극장에서 폭풍은 늘 특수효과라고 대답했다.
-LUCA: Papà, qui è ancora grigio ma abbastanza luminoso per telefonarti dieci minuti prima di entrare, e sono tranquillo. Come state, a Todi? C'è il vento anche lì, o la mamma ha già dichiarato lo stato d'emergenza dei fornelli?
-> 아빠, 여기는 아직 회색이지만 들어가기 십 분 전에 전화할 만큼은 밝아요, 저는 괜찮아요. 토디는 어때요? 거기도 바람이 부나요, 아니면 엄마가 벌써 화덕 비상사태를 선포했나요?
-ALDO: Tua madre ha dichiarato qualcosa di ancora più grave: le castagne. Domani, dice, saranno pronte, e se la luce se ne va stasera, le arrostisce lo stesso sulla fiamma del gas, perché una donna di Todi il giorno prima di San Martino non si fa fermare da una centralina.
-> 네 엄마는 더 중대한 걸 선포했어, 밤이야. 내일이면 준비된다고, 오늘 밤 전기가 나가도 가스 불에 굽겠대. 토디 여자는 성 마르티노 전에 변전소 따위에 발이 묶이지 않는다고.
-LUCA: Dille che apprezzo, e che per San Martino, quest'anno, voglio una castagna per ogni sera in cui sono stato lontano. Papà, mi spieghi di nuovo il proverbio che dici sempre, quello del vino? Mi serve per fare bella figura con la Contessa.
-> 엄마에게 고맙다고 전해 주세요, 그리고 올해 성 마르티노에는 제가 멀리 있었던 저녁마다 밤 하나씩 먹고 싶다고요. 아빠, 늘 하시던 포도주 속담을 다시 말해 주세요. 백작부인 앞에서 체면을 세우는 데 필요해요.
-ALDO: «A San Martino ogni mosto è vino»: a San Martino, che è l'undici novembre, il mosto nuovo diventa vino, e ogni cosa che era in attesa trova il suo nome. Nelle campagne si dice anche che San Martino divise il mantello con un povero, e per questo, la sera, si divide sempre qualcosa: un pezzo di pane, una storia, un posto vicino al fuoco.
-> «A San Martino ogni mosto è vino». 십일월 십일일인 성 마르티노에는 새 포도즙이 포도주가 되고 기다리던 모든 것이 이름을 얻는다. 시골에서는 성 마르티노가 망토를 반으로 갈라 가난한 이에게 주었다고도 해서, 그날 저녁에는 늘 무언가를 나눈다. 빵 한 조각, 이야기, 불가의 자리 하나.
-LUCA: Dividere un posto vicino al fuoco: mi piace, e stasera potrebbe essere vero alla lettera, se la luce se ne va. Una cosa, papà, per tua cultura teatrale: al buio, in teatro, che cosa fa l'attore che non deve farsi vedere?
-> 불가의 자리를 나눈다, 마음에 들어요, 오늘 밤 전기가 나가면 말 그대로 사실이 될 수도 있겠네요. 아빠의 극장 지식을 위한 질문이 하나 있어요. 극장에서 어둠이 오면 눈에 띄면 안 되는 배우는 무엇을 하나요?
-ALDO: Sta fermo, figliolo, e questo lo imparai da giovane quando saltò la corrente in un teatro di provincia: chi si muove nel buio, quando tutti guardano, diventa una storia; chi resta fermo, quando tutti si muovono, diventa un faro. Tu scegli sempre la seconda cosa, e conta fino a sette, che il sette è il numero dei buoni finali.
-> 가만히 있단다, 아들. 젊을 때 지방 극장에서 전기가 나갔을 때 배운 거야. 모두가 보고 있을 때 어둠에서 움직이는 사람은 이야기가 되고, 모두가 움직일 때 가만히 있는 사람은 등대가 된다. 너는 늘 두 번째를 골라라, 그리고 일곱까지 세어라, 일곱은 좋은 결말의 숫자니까.
-LUCA: Conterò, papà, e domani ti racconto il resto, o quello che posso raccontare. La mia «P» di oggi, appena esco, è «buio», e te la spiego domenica. Un abbraccio forte alla mamma, e ricordale di non bruciare le castagne prima del mio arrivo.
-> 셀게요, 아빠, 내일 나머지를 얘기할게요, 할 수 있는 만큼요. 오늘의 «P»는 나가서 «buio(어둠)»라고 보낼게요, 일요일에 설명드릴게요. 엄마에게 힘껏 안아 드린다고 전해 주시고 제가 오기 전에 밤을 태우지 말라고 해 주세요.
+ALDO: Luca, figliolo, pronto! È quasi buio laggiù, o è solo il mio cuore di vecchio attore che sente il temporale?
+> 루카, 아들, 여보세요! 거기 벌써 어두워지고 있니, 아니면 늙은 배우의 가슴이 폭풍을 느끼는 거니?
+ALDO: Tua madre ha acceso la candela benedetta davanti alla finestra e dice che stanotte la tempesta passa su di te:
+> 네 엄마가 창가에 축복받은 초를 켜 놓고 오늘 밤 폭풍이 너 위로 지나갈 거라고 하는데,
+ALDO: io le ho risposto che i temporali, in teatro, sono sempre un effetto speciale.
+> 나는 극장에서 폭풍은 늘 특수효과라고 대답했다.
+LUCA: Papà, qui è ancora grigio ma abbastanza luminoso per telefonarti dieci minuti prima di entrare, e sono tranquillo.
+> 아빠, 여기는 아직 회색이지만 들어가기 십 분 전에 전화할 만큼은 밝아요, 저는 괜찮아요.
+LUCA: Come state, a Todi? C'è il vento anche lì, o la mamma ha già dichiarato lo stato d'emergenza dei fornelli?
+> 토디는 어때요? 거기도 바람이 부나요, 아니면 엄마가 벌써 화덕 비상사태를 선포했나요?
+ALDO: Tua madre ha dichiarato qualcosa di ancora più grave: le castagne.
+> 네 엄마는 더 중대한 걸 선포했어, 밤이야.
+ALDO: Domani, dice, saranno pronte, e se la luce se ne va stasera, le arrostisce lo stesso sulla fiamma del gas,
+> 내일이면 준비된다고, 오늘 밤 전기가 나가도 가스 불에 굽겠대.
+ALDO: perché una donna di Todi il giorno prima di San Martino non si fa fermare da una centralina.
+> 토디 여자는 성 마르티노 전에 변전소 따위에 발이 묶이지 않는다고.
+LUCA: Dille che apprezzo, e che per San Martino, quest'anno, voglio una castagna per ogni sera in cui sono stato lontano.
+> 엄마에게 고맙다고 전해 주세요, 그리고 올해 성 마르티노에는 제가 멀리 있었던 저녁마다 밤 하나씩 먹고 싶다고요.
+LUCA: Papà, mi spieghi di nuovo il proverbio che dici sempre, quello del vino?
+> 아빠, 늘 하시던 포도주 속담을 다시 말해 주세요.
+LUCA: Mi serve per fare bella figura con la Contessa.
+> 백작부인 앞에서 체면을 세우는 데 필요해요.
+ALDO: «A San Martino ogni mosto è vino»: a San Martino, che è l'undici novembre, il mosto nuovo diventa vino,
+> «A San Martino ogni mosto è vino». 십일월 십일일인 성 마르티노에는 새 포도즙이
+ALDO: e ogni cosa che era in attesa trova il suo nome.
+> 포도주가 되고 기다리던 모든 것이 이름을 얻는다.
+ALDO: Nelle campagne si dice anche che San Martino divise il mantello con un povero, e per questo,
+> 시골에서는 성 마르티노가 망토를 반으로 갈라 가난한 이에게 주었다고도 해서,
+ALDO: la sera, si divide sempre qualcosa: un pezzo di pane, una storia, un posto vicino al fuoco.
+> 그날 저녁에는 늘 무언가를 나눈다. 빵 한 조각, 이야기, 불가의 자리 하나.
+LUCA: Dividere un posto vicino al fuoco: mi piace, e stasera potrebbe essere vero alla lettera, se la luce se ne va.
+> 불가의 자리를 나눈다, 마음에 들어요, 오늘 밤 전기가 나가면 말 그대로 사실이 될 수도 있겠네요.
+LUCA: Una cosa, papà, per tua cultura teatrale: al buio, in teatro, che cosa fa l'attore che non deve farsi vedere?
+> 아빠의 극장 지식을 위한 질문이 하나 있어요. 극장에서 어둠이 오면 눈에 띄면 안 되는 배우는 무엇을 하나요?
+ALDO: Sta fermo, figliolo, e questo lo imparai da giovane quando saltò la corrente in un teatro di provincia:
+> 가만히 있단다, 아들. 젊을 때 지방 극장에서 전기가 나갔을 때 배운 거야.
+ALDO: chi si muove nel buio, quando tutti guardano, diventa una storia; chi resta fermo, quando tutti si muovono, diventa un faro.
+> 모두가 보고 있을 때 어둠에서 움직이는 사람은 이야기가 되고, 모두가 움직일 때 가만히 있는 사람은 등대가 된다.
+ALDO: Tu scegli sempre la seconda cosa, e conta fino a sette, che il sette è il numero dei buoni finali.
+> 너는 늘 두 번째를 골라라, 그리고 일곱까지 세어라, 일곱은 좋은 결말의 숫자니까.
+LUCA: Conterò, papà, e domani ti racconto il resto, o quello che posso raccontare.
+> 셀게요, 아빠, 내일 나머지를 얘기할게요, 할 수 있는 만큼요.
+LUCA: La mia «P» di oggi, appena esco, è «buio», e te la spiego domenica.
+> 오늘의 «P»는 나가서 «buio(어둠)»라고 보낼게요, 일요일에 설명드릴게요.
+LUCA: Un abbraccio forte alla mamma, e ricordale di non bruciare le castagne prima del mio arrivo.
+> 엄마에게 힘껏 안아 드린다고 전해 주시고 제가 오기 전에 밤을 태우지 말라고 해 주세요.
 
 # SCENE 4 — IL CANCELLO E LA LANTERNA
-CESARE: Bonasera, sor Ferrante! I' vento lo sente? Stasera l'è bastardo, e la lanterna la tengo accesa con le mani a coppa come i' lumino a i' morto. La Contessa l'ha detto: «Cesare, fino a che entra l'ultimo, la lanterna un si spegne»: e io, a ottant'anni, mi son rimesso a fare i' lampionaio.
-> 안녕하세요, 페란테 씨! 바람 느끼시죠? 오늘 밤은 고약해서 등불을 죽은 이의 촛불처럼 두 손을 모아 켜 두고 있어요. 백작부인이 «체사레, 마지막 사람이 들어올 때까지 등불을 꺼뜨리지 마»라고 하셨고, 저는 여든에 다시 가로등지기가 됐네요. (표준어로: Buonasera, signor Ferrante! Il vento lo sente? Stasera è cattivo, e la lanterna la tengo accesa con le mani a coppa come il lumino al morto. La Contessa ha detto: «Cesare, finché entra l'ultimo, la lanterna non si spegne»; ... mi son rimesso a fare il lampionaio.)
-LUCA: Buonasera, Cesare, e che le mani a coppa siano benedette: la lanterna ha una fiamma che resiste meglio di tanti caminetti. Mi dica, se la luce se ne va, il gruppo elettrogeno parte da solo? Lo chiedo per curiosità da restauratore: le case antiche, di notte, hanno sempre un cuore nascosto.
-> 안녕하세요, 체사레 씨, 두 손 모은 그 손에 복이 있길요. 등불의 불꽃이 어지간한 벽난로보다 잘 버티네요. 말씀해 주세요, 전기가 나가면 발전기는 저절로 켜지나요? 복원가로서의 호기심이에요, 오래된 집은 밤이 되면 늘 숨은 심장이 있으니까요.
-CESARE: I' gruppo, e' c'è, e' sta sotto i' porticato di dietro, ma la su' testa l'è come quella d'i mi' mulo: parte quando gli garba. Se un parte, tocca dare un colpo a la valvola, e quell'e' lo fo io, con la mi' mano e con i' mi' santo. Ma ora vada, vada dentro, che le signore sono già sedute.
-> 발전기는 있어요, 뒤쪽 회랑 아래에 있는데 머리가 내 노새 같아서 맘 내킬 때 켜져요. 안 켜지면 밸브를 한 번 쳐 줘야 하는데 그건 내가 내 손과 내 성인의 도움으로 하죠. 이제 들어가세요, 들어가요, 부인들은 벌써 앉으셨어요. (표준어로: Il gruppo c'è, sta sotto il porticato di dietro, ma la sua testa è come quella del mio mulo: parte quando gli garba. Se non parte, tocca dare un colpo alla valvola, e quello lo faccio io, con la mia mano e con il mio santo. Ma ora vada, vada dentro, che le signore sono già sedute.)
-ROSANNA: Buonasera, signor Ferrante, e benvenuto in una sera con il vento. Il telefono lo metta qui nel sacchetto di lino, e io lo chiudo con il nastro numero nove, come sabato scorso, e glielo restituisco all'uscita insieme a un ombrello, se lo vuole.
-> 안녕하세요, 페란테 씨, 바람 부는 저녁에 오신 걸 환영해요. 전화는 여기 린넨 주머니에 넣으세요, 지난 토요일처럼 아홉 번 리본으로 묶어 두었다가 나가실 때 우산과 함께 돌려 드릴게요, 원하시면요.
-LUCA: Il nove, come sabato scorso: la Contessa ama le abitudini, vedo, e anche io, con le abitudini, sto sempre meglio. Grazie, signora Rosanna, e mi dica, stasera dove ceneremo? La limonaia mi sembra un posto un po' troppo fatto di vetro per questo cielo.
-> 지난 토요일처럼 아홉 번, 백작부인은 습관을 좋아하시는군요, 저도 습관이 있으면 늘 더 편해요. 고맙습니다, 로산나 씨. 오늘 밤은 어디서 식사하나요? 이 하늘 아래 온실은 유리가 좀 너무 많은 곳 같아서요.
-ROSANNA: Ha ragione, e anche la Contessa: stasera la cena è nella sala grande, accanto al camino, con le tre porte-finestre sul rosaio, e tutti i lumi accesi in fila lungo la tavola. È la notte dei morti, signor Ferrante, e per i nostri vecchi non si cena sotto un tetto di vetro, ma sotto un tetto che ricorda.
-> 맞아요, 백작부인도 같은 생각이세요. 오늘 밤 식사는 벽난로 옆 큰 홀에서 하고, 장미 정원 쪽 프랑스식 창이 세 개 있고 등불이 식탁을 따라 한 줄로 켜져 있어요. 죽은 이들의 밤이라서요, 페란테 씨. 우리 어른들은 유리 지붕 아래가 아니라 기억하는 지붕 아래서 식사한다고 했어요.
-CONTESSA: Ferrante, che bella pioggia che ci ha portato! Entri, entri, con quel cappotto leggero: in questa sera i morti sono i nostri ospiti più numerosi, e a nessuno piace trovare un ospite bagnato. Lei è puntuale come un orologio e asciutto come una statua: a che santo deve questo miracolo?
-> 페란테 씨, 정말 멋진 비를 가져오셨네요! 들어오세요, 들어오세요, 얇은 외투로요. 오늘 밤 우리 손님 중 가장 많은 건 죽은 이들인데 아무도 젖은 손님은 반기지 않죠. 시계처럼 정확하고 조각상처럼 말라 계시네요, 어느 성인 덕분이죠?
-LUCA: A San Cristoforo, Contessa, per interposta persona: un mio collega superstizioso me lo porta sempre con sé, e finora la sua protezione ha funzionato con tutti tranne che con la sua ansia. Il suo vestito di stasera, se mi permette, ha il colore delle rose nere.
-> 성 크리스토포로 덕분이에요, 백작부인, 간접적으로요. 미신을 믿는 제 동료가 늘 지니고 다니는데 그의 불안만 빼고 모두에게 효과가 있었어요. 괜찮으시다면 오늘 밤 드레스가 검은 장미 색이에요.
-CONTESSA: Un complimento ben fatto, Ferrante, come un buon stucco: non si vede la mano. Vada alla sala e si sieda dove la signora Rosanna le indicherà: stasera, per la burrasca, abbiamo riordinato i posti, e Pellegatta ha avuto una crisi di nervi con la pianta del tavolo, ma io sono sicura che ne sarà uscito con onore.
-> 잘 만든 칭찬이네요, 페란테 씨, 좋은 스투코처럼 손길이 안 보여요. 홀로 가서 로산나 씨가 알려 주는 자리에 앉으세요. 오늘 밤은 폭풍 때문에 자리를 다시 짰고 펠레가타가 식탁 배치도 때문에 신경이 곤두섰지만, 명예롭게 끝냈을 거라고 확신해요.
-PELLEGATTA: Contessa, mi permetta di correggere: non una crisi di nervi, una revisione di precisione. Signor Ferrante, il Suo posto è il nono a sinistra, tra la signora Lenzi e la colonna, che è un posto di tutto riguardo: da lì si vede il camino, la porta del corridoio, e la prima delle tre porte-finestre.
-> 백작부인, 정정하겠습니다. 신경 위기가 아니라 정밀 수정이었습니다. 페란테 씨, 자리는 왼쪽 아홉 번째이고 렌치 부인과 기둥 사이로, 아주 존중받는 자리입니다. 거기서는 벽난로와 복도 문과 세 개의 프랑스식 창 중 첫 번째가 보입니다.
-LUCA: Il nono a sinistra, tra la signora Lenzi e la colonna: Dottore, lei ha un'intelligenza geografica che avrei voluto avere io quando ho fatto il liceo. Grazie, e se posso, mi permetta di tenere il tovagliolo piegato in tre: è una vecchia abitudine da restauratore, per non perdere il punto dove ho smesso di guardare.
-> 왼쪽 아홉 번째, 렌치 부인과 기둥 사이라니요, 박사님은 제가 고등학교 때 갖고 싶던 지리적 지능을 갖고 계시네요. 감사합니다, 그리고 괜찮다면 냅킨을 세 번 접어 두게 해 주세요. 보던 곳을 잃지 않기 위한 복원가의 오랜 습관이에요.
+CESARE: Bonasera, sor Ferrante! I' vento lo sente?
+> 안녕하세요, 페란테 씨! 바람 느끼시죠? 오늘 밤은 고약해서 등불을 죽은 이의 촛불처럼 두 손을 모아 켜 두고 있어요.
+CESARE: Stasera l'è bastardo, e la lanterna la tengo accesa con le mani a coppa come i' lumino a i' morto. La Contessa l'ha detto:
+> 백작부인이 «체사레, 마지막 사람이 들어올 때까지 등불을 꺼뜨리지 마»라고 하셨고, 저는 여든에 다시 가로등지기가 됐네요. (표준어로: Buonasera, signor Ferrante! Il vento lo sente? Stasera è cattivo, e la lanterna la tengo accesa con le
+CESARE: «Cesare, fino a che entra l'ultimo, la lanterna un si spegne»: e io, a ottant'anni, mi son rimesso a fare i' lampionaio.
+> mani a coppa come il lumino al morto. La Contessa ha detto: «Cesare, finché entra l'ultimo, la lanterna non si spegne»; ... mi son rimesso a fare il lampionaio.)
+LUCA: Buonasera, Cesare, e che le mani a coppa siano benedette: la lanterna ha una fiamma che resiste meglio di tanti caminetti.
+> 안녕하세요, 체사레 씨, 두 손 모은 그 손에 복이 있길요. 등불의 불꽃이 어지간한 벽난로보다 잘 버티네요.
+LUCA: Mi dica, se la luce se ne va, il gruppo elettrogeno parte da solo?
+> 말씀해 주세요, 전기가 나가면 발전기는 저절로 켜지나요?
+LUCA: Lo chiedo per curiosità da restauratore: le case antiche, di notte, hanno sempre un cuore nascosto.
+> 복원가로서의 호기심이에요, 오래된 집은 밤이 되면 늘 숨은 심장이 있으니까요.
+CESARE: I' gruppo, e' c'è, e' sta sotto i' porticato di dietro,
+> 발전기는 있어요, 뒤쪽 회랑 아래에 있는데 머리가 내 노새 같아서 맘 내킬 때 켜져요. 안 켜지면 밸브를 한 번 쳐 줘야 하는데 그건 내가
+CESARE: ma la su' testa l'è come quella d'i mi' mulo: parte quando gli garba. Se un parte, tocca dare un colpo a la valvola,
+> 내 손과 내 성인의 도움으로 하죠. 이제 들어가세요, 들어가요, 부인들은 벌써 앉으셨어요. (표준어로: Il gruppo c'è, sta sotto il porticato di dietro, ma la sua testa è come quella del mio mulo: parte quando gli
+CESARE: e quell'e' lo fo io, con la mi' mano e con i' mi' santo. Ma ora vada, vada dentro, che le signore sono già sedute.
+> garba. Se non parte, tocca dare un colpo alla valvola, e quello lo faccio io, con la mia mano e con il mio santo. Ma ora vada, vada dentro, che le signore sono già sedute.)
+ROSANNA: Buonasera, signor Ferrante, e benvenuto in una sera con il vento.
+> 안녕하세요, 페란테 씨, 바람 부는 저녁에 오신 걸 환영해요.
+ROSANNA: Il telefono lo metta qui nel sacchetto di lino, e io lo chiudo con il nastro numero nove,
+> 전화는 여기 린넨 주머니에 넣으세요, 지난 토요일처럼 아홉 번 리본으로
+ROSANNA: come sabato scorso, e glielo restituisco all'uscita insieme a un ombrello, se lo vuole.
+> 묶어 두었다가 나가실 때 우산과 함께 돌려 드릴게요, 원하시면요.
+LUCA: Il nove, come sabato scorso: la Contessa ama le abitudini, vedo, e anche io, con le abitudini, sto sempre meglio.
+> 지난 토요일처럼 아홉 번, 백작부인은 습관을 좋아하시는군요, 저도 습관이 있으면 늘 더 편해요.
+LUCA: Grazie, signora Rosanna, e mi dica, stasera dove ceneremo?
+> 고맙습니다, 로산나 씨.
+LUCA: La limonaia mi sembra un posto un po' troppo fatto di vetro per questo cielo.
+> 오늘 밤은 어디서 식사하나요? 이 하늘 아래 온실은 유리가 좀 너무 많은 곳 같아서요.
+ROSANNA: Ha ragione, e anche la Contessa: stasera la cena è nella sala grande, accanto al camino,
+> 맞아요, 백작부인도 같은 생각이세요. 오늘 밤 식사는 벽난로 옆 큰 홀에서 하고,
+ROSANNA: con le tre porte-finestre sul rosaio, e tutti i lumi accesi in fila lungo la tavola.
+> 장미 정원 쪽 프랑스식 창이 세 개 있고 등불이 식탁을 따라 한 줄로 켜져 있어요.
+ROSANNA: È la notte dei morti, signor Ferrante, e per i nostri vecchi non si cena sotto un tetto di vetro,
+> 죽은 이들의 밤이라서요, 페란테 씨. 우리 어른들은 유리 지붕 아래가 아니라 기억하는
+ROSANNA: ma sotto un tetto che ricorda.
+> 지붕 아래서 식사한다고 했어요.
+CONTESSA: Ferrante, che bella pioggia che ci ha portato!
+> 페란테 씨, 정말 멋진 비를 가져오셨네요!
+CONTESSA: Entri, entri, con quel cappotto leggero: in questa sera i morti sono i nostri ospiti più numerosi,
+> 들어오세요, 들어오세요, 얇은 외투로요. 오늘 밤 우리 손님 중 가장 많은
+CONTESSA: e a nessuno piace trovare un ospite bagnato.
+> 건 죽은 이들인데 아무도 젖은 손님은 반기지 않죠.
+CONTESSA: Lei è puntuale come un orologio e asciutto come una statua: a che santo deve questo miracolo?
+> 시계처럼 정확하고 조각상처럼 말라 계시네요, 어느 성인 덕분이죠?
+LUCA: A San Cristoforo, Contessa, per interposta persona: un mio collega superstizioso me lo porta sempre con sé,
+> 성 크리스토포로 덕분이에요, 백작부인, 간접적으로요.
+LUCA: e finora la sua protezione ha funzionato con tutti tranne che con la sua ansia.
+> 미신을 믿는 제 동료가 늘 지니고 다니는데 그의 불안만 빼고 모두에게 효과가 있었어요.
+LUCA: Il suo vestito di stasera, se mi permette, ha il colore delle rose nere.
+> 괜찮으시다면 오늘 밤 드레스가 검은 장미 색이에요.
+CONTESSA: Un complimento ben fatto, Ferrante, come un buon stucco: non si vede la mano.
+> 잘 만든 칭찬이네요, 페란테 씨, 좋은 스투코처럼 손길이 안 보여요.
+CONTESSA: Vada alla sala e si sieda dove la signora Rosanna le indicherà: stasera, per la burrasca,
+> 홀로 가서 로산나 씨가 알려 주는 자리에 앉으세요.
+CONTESSA: abbiamo riordinato i posti, e Pellegatta ha avuto una crisi di nervi con la pianta del tavolo,
+> 오늘 밤은 폭풍 때문에 자리를 다시 짰고 펠레가타가 식탁 배치도 때문에 신경이 곤두섰지만,
+CONTESSA: ma io sono sicura che ne sarà uscito con onore.
+> 명예롭게 끝냈을 거라고 확신해요.
+PELLEGATTA: Contessa, mi permetta di correggere: non una crisi di nervi, una revisione di precisione.
+> 백작부인, 정정하겠습니다. 신경 위기가 아니라 정밀 수정이었습니다.
+PELLEGATTA: Signor Ferrante, il Suo posto è il nono a sinistra, tra la signora Lenzi e la colonna,
+> 페란테 씨, 자리는 왼쪽 아홉 번째이고 렌치 부인과 기둥 사이로,
+PELLEGATTA: che è un posto di tutto riguardo: da lì si vede il camino, la porta del corridoio,
+> 아주 존중받는 자리입니다. 거기서는 벽난로와 복도 문과 세 개의 프랑스식
+PELLEGATTA: e la prima delle tre porte-finestre.
+> 창 중 첫 번째가 보입니다.
+LUCA: Il nono a sinistra, tra la signora Lenzi e la colonna: Dottore,
+> 왼쪽 아홉 번째, 렌치 부인과 기둥 사이라니요,
+LUCA: lei ha un'intelligenza geografica che avrei voluto avere io quando ho fatto il liceo.
+> 박사님은 제가 고등학교 때 갖고 싶던 지리적 지능을 갖고 계시네요.
+LUCA: Grazie, e se posso, mi permetta di tenere il tovagliolo piegato in tre:
+> 감사합니다, 그리고 괜찮다면 냅킨을 세 번 접어 두게 해 주세요.
+LUCA: è una vecchia abitudine da restauratore, per non perdere il punto dove ho smesso di guardare.
+> 보던 곳을 잃지 않기 위한 복원가의 오랜 습관이에요.
 
 # SCENE 5 — LA TAVOLA DEI LUMI
-MATTEO: Ferrante, finalmente un uomo con la pioggia sul bavero e il sorriso asciutto! Mi permetta di dirlo, stasera la sala è un teatro, e noi siamo la compagnia che recita la parte dei sopravvissuti: sono già abbastanza emozionato da aver fatto cadere il cucchiaio due volte, e non c'è nemmeno la zuppa.
-> 페란테 씨, 드디어 깃에는 비를 맞고 미소는 마른 사람이 오셨네요! 말씀드리자면 오늘 밤 홀은 극장이고 우리는 생존자 역을 연기하는 극단 같아요. 벌써 감동해서 숟가락을 두 번 떨어뜨렸고 수프는 나오지도 않았어요.
-LUCA: Dottor Rinaldi, in una sala con ventiquattro lumi e una burrasca fuori, anche il cucchiaio ha diritto a un po' di emozione. Mi dica, ha già deciso dove porterà l'attenzione, se lo spettacolo comincia con un lampo?
-> 리날디 씨, 등불 스물네 개와 바깥의 폭풍이 있는 홀에서는 숟가락도 감정을 가질 권리가 있어요. 말씀해 보세요, 쇼가 번개로 시작되면 어디에 주의를 둘지 벌써 정하셨나요?
-MATTEO: Sulla Contessa, naturalmente: se la luce se ne va, so che lei non si sposterà di un centimetro, e chi sta accanto a lei sarà in buone mani. Ho chiesto a Pellegatta il posto più vicino a lei, e lui mi ha guardato come si guarda un bambino che chiede la luna con il cappello.
-> 물론 백작부인에게요. 전기가 나가도 부인은 한 치도 움직이지 않으실 테고 곁에 있는 사람은 안전할 거예요. 펠레가타에게 부인과 가장 가까운 자리를 부탁했는데 모자를 쓰고 달을 달라는 아이를 보듯 보더군요.
-ALFREDO: Caro Rinaldi, i posti non si chiedono, si ereditano, e quello vicino alla Contessa lo ha ereditato il mio ginocchio, con l'ottimo vantaggio che io, da qui, non vedo niente e sento tutto. Ferrante, venga a sedersi vicino alla colonna, che è un posto da buoni osservatori e da cattivi giocatori di carte.
-> 친애하는 리날디 씨, 자리는 청하는 게 아니라 물려받는 거예요. 백작부인 곁 자리는 제 무릎이 물려받았고, 아주 좋은 점은 여기서는 아무것도 안 보이지만 모든 게 들린다는 거죠. 페란테 씨, 기둥 곁으로 와서 앉으세요, 좋은 관찰자와 나쁜 카드놀이꾼을 위한 자리예요.
-LUCA: Don Alfredo, mi lusinga, e prendo atto con piacere: da buon restauratore, preferisco una colonna a un cuscino, perché la prima mi dice dove sta il peso della casa. Ma Lei, mi perdoni, ha detto che da qui non vede niente: davvero sente tutto?
-> 돈 알프레도, 과찬이세요, 기쁘게 받아들입니다. 복원가로서 저는 방석보다 기둥이 좋아요, 기둥은 집의 무게가 어디에 있는지 알려 주니까요. 그런데 용서하세요, 여기서는 아무것도 안 보인다고 하셨는데 정말 모든 게 들리나요?
-ALFREDO: Il silenzio ha un tono, figliolo, ve l'ho già detto, e anche il vento ha un tono: stasera sembra un uomo che bussa a tutte le porte per vedere quale gli apre. Sarà una lunga sera, e io pregherò il rosario sottovoce: non si offenda se la mia mano non lascerà le perle.
-> 침묵에도 음색이 있어요, 이미 말씀드렸죠, 바람에도 음색이 있어요. 오늘 밤은 어떤 문이 열리는지 보려고 모든 문을 두드리는 사람 같군요. 긴 저녁이 될 테고 저는 낮은 소리로 묵주 기도를 드릴 텐데, 제 손이 구슬을 놓지 않아도 언짢아하지 마세요.
-PELLEGATTA: Signori, le candele sono ventiquattro, una per ogni ospite, e le accenderemo con un solo fiammifero, come ha voluto la Contessa. In caso di interruzione di corrente, vi prego di restare ai vostri posti: la signora Rosanna porterà i candelabri, e il gruppo elettrogeno, mi hanno assicurato, partirà in meno di un minuto.
-> 여러분, 초는 스물네 개로 손님마다 하나이고 백작부인의 뜻대로 성냥 하나로 모두 켤 것입니다. 정전이 되면 제발 자리에 계십시오. 로산나 씨가 촛대를 가져올 것이고 발전기는 일 분 안에 켜질 거라고 확인받았습니다.
-MATTEO: Un solo fiammifero per ventiquattro candele: che immagine! E io, dottor Pellegatta, che cosa devo fare, se, per caso, sento freddo o mi sembra di sentire un rumore? Lei sa che sono uno che si agita in fretta.
-> 성냥 하나로 초 스물네 개라니, 얼마나 멋진 그림인가요! 그런데 펠레가타 박사님, 제가 혹시 춥거나 소리가 들리는 것 같으면 어떻게 해야 하나요? 저는 금방 동요하는 사람이라는 걸 아시잖아요.
-PELLEGATTA: Stia seduto, dottor Rinaldi, e beva un po' d'acqua: l'acqua ha una virtù tranquillizzante che nessuno ha mai misurato abbastanza. Il vino rosso, come sempre, per chi vuole, dopo la crostata.
-> 앉아 계십시오, 리날디 씨, 물을 좀 드십시오. 물에는 아무도 충분히 재 보지 못한 진정 효과가 있습니다. 적포도주는 늘 그렇듯 원하시는 분께 크로스타타 후에 드립니다.
-LUCA: Ecco, Matteo, un consiglio da uno che non sa niente: in una sala così, il rumore più rassicurante è quello del proprio respiro, e il più utile è quello di chi non si muove. Si metta comodo, e si goda la zuppa di ceci.
-> 자, 마테오 씨, 아무것도 모르는 사람의 충고예요. 이런 홀에서 가장 안심되는 소리는 자기 숨소리이고 가장 쓸모 있는 건 움직이지 않는 사람의 소리예요. 편히 앉아서 병아리콩 수프를 즐기세요.
-MATTEO: Lei è un uomo che sa calmare le persone, Ferrante: me lo segno. E se la luce se ne va, mi prometta di tenere il suo posto vicino alla colonna, perché la mia impressione è che il buio le piaccia più del sole.
-> 페란테 씨는 사람을 진정시킬 줄 아는 분이네요, 적어 두겠습니다. 전기가 나가면 기둥 곁 자리를 지키겠다고 약속해 주세요. 제 인상으로는 선생님은 해보다 어둠을 더 좋아하시는 것 같거든요.
-LUCA: Prometto di restare al mio posto con il tovagliolo piegato in tre, Dottor Rinaldi, e di non perdere la zuppa per niente al mondo. Ma, per precisione, il buio mi piace soltanto nelle chiese e nei restauri: lì, dopo, c'è sempre qualcosa che si vede meglio.
-> 약속해요, 리날디 씨, 냅킨을 세 번 접어 두고 제 자리에 있겠다고, 그리고 세상 무엇을 위해서도 수프를 놓치지 않겠다고요. 하지만 정확히 말하면 저는 교회와 복원에서만 어둠이 좋아요. 거기서는 나중에 늘 무언가가 더 잘 보이거든요.
-ROSANNA: Prego, si accomodi, ecco la zuppa di ceci con un filo d'olio nuovo e il rosmarino: ma, vi prego, non toccate le candele sul tavolo, che il vento da quella finestra le fa ballare, e io non voglio fare la cameriera del pronto soccorso.
-> 자, 앉으세요, 새 기름 한 줄기와 로즈메리를 얹은 병아리콩 수프예요. 그리고 제발 식탁 위 초는 건드리지 마세요, 저 창의 바람이 불꽃을 춤추게 해서 응급실 웨이트리스가 되고 싶지 않거든요.
-CONTESSA: Cari amici, un brindisi corto, stasera, senza il solito rito: al Giardino, ai nostri morti, e a chi, senza fare rumore, ci ha insegnato a dividere un mantello. Se le luci tremano, non è perché hanno paura: è perché ascoltano.
-> 친애하는 여러분, 오늘 밤은 평소 의례 없이 짧은 건배를 하겠어요. 정원을 위하여, 우리의 죽은 이들을 위하여, 그리고 소리 없이 망토를 나누는 법을 가르쳐 준 이를 위하여. 불빛이 떨린다면 무서워서가 아니라 귀를 기울여서예요.
+MATTEO: Ferrante, finalmente un uomo con la pioggia sul bavero e il sorriso asciutto!
+> 페란테 씨, 드디어 깃에는 비를 맞고 미소는 마른 사람이 오셨네요!
+MATTEO: Mi permetta di dirlo, stasera la sala è un teatro,
+> 말씀드리자면 오늘 밤 홀은
+MATTEO: e noi siamo la compagnia che recita la parte dei sopravvissuti:
+> 극장이고 우리는 생존자 역을 연기하는 극단 같아요.
+MATTEO: sono già abbastanza emozionato da aver fatto cadere il cucchiaio due volte, e non c'è nemmeno la zuppa.
+> 벌써 감동해서 숟가락을 두 번 떨어뜨렸고 수프는 나오지도 않았어요.
+LUCA: Dottor Rinaldi, in una sala con ventiquattro lumi e una burrasca fuori, anche il cucchiaio ha diritto a un po' di emozione.
+> 리날디 씨, 등불 스물네 개와 바깥의 폭풍이 있는 홀에서는 숟가락도 감정을 가질 권리가 있어요.
+LUCA: Mi dica, ha già deciso dove porterà l'attenzione, se lo spettacolo comincia con un lampo?
+> 말씀해 보세요, 쇼가 번개로 시작되면 어디에 주의를 둘지 벌써 정하셨나요?
+MATTEO: Sulla Contessa, naturalmente: se la luce se ne va, so che lei non si sposterà di un centimetro,
+> 물론 백작부인에게요. 전기가 나가도 부인은 한 치도 움직이지 않으실
+MATTEO: e chi sta accanto a lei sarà in buone mani. Ho chiesto a Pellegatta il posto più vicino a lei,
+> 테고 곁에 있는 사람은 안전할 거예요. 펠레가타에게 부인과 가장 가까운
+MATTEO: e lui mi ha guardato come si guarda un bambino che chiede la luna con il cappello.
+> 자리를 부탁했는데 모자를 쓰고 달을 달라는 아이를 보듯 보더군요.
+ALFREDO: Caro Rinaldi, i posti non si chiedono, si ereditano,
+> 친애하는 리날디 씨, 자리는 청하는 게 아니라 물려받는 거예요.
+ALFREDO: e quello vicino alla Contessa lo ha ereditato il mio ginocchio, con l'ottimo vantaggio che io, da qui,
+> 백작부인 곁 자리는 제 무릎이 물려받았고, 아주 좋은 점은 여기서는
+ALFREDO: non vedo niente e sento tutto.
+> 아무것도 안 보이지만 모든 게 들린다는 거죠.
+ALFREDO: Ferrante, venga a sedersi vicino alla colonna, che è un posto da buoni osservatori e da cattivi giocatori di carte.
+> 페란테 씨, 기둥 곁으로 와서 앉으세요, 좋은 관찰자와 나쁜 카드놀이꾼을 위한 자리예요.
+LUCA: Don Alfredo, mi lusinga, e prendo atto con piacere: da buon restauratore, preferisco una colonna a un cuscino,
+> 돈 알프레도, 과찬이세요, 기쁘게 받아들입니다. 복원가로서 저는 방석보다 기둥이 좋아요,
+LUCA: perché la prima mi dice dove sta il peso della casa.
+> 기둥은 집의 무게가 어디에 있는지 알려 주니까요.
+LUCA: Ma Lei, mi perdoni, ha detto che da qui non vede niente: davvero sente tutto?
+> 그런데 용서하세요, 여기서는 아무것도 안 보인다고 하셨는데 정말 모든 게 들리나요?
+ALFREDO: Il silenzio ha un tono, figliolo, ve l'ho già detto, e anche il vento ha un tono:
+> 침묵에도 음색이 있어요, 이미 말씀드렸죠, 바람에도 음색이 있어요.
+ALFREDO: stasera sembra un uomo che bussa a tutte le porte per vedere quale gli apre.
+> 오늘 밤은 어떤 문이 열리는지 보려고 모든 문을 두드리는 사람 같군요.
+ALFREDO: Sarà una lunga sera, e io pregherò il rosario sottovoce: non si offenda se la mia mano non lascerà le perle.
+> 긴 저녁이 될 테고 저는 낮은 소리로 묵주 기도를 드릴 텐데, 제 손이 구슬을 놓지 않아도 언짢아하지 마세요.
+PELLEGATTA: Signori, le candele sono ventiquattro, una per ogni ospite, e le accenderemo con un solo fiammifero, come ha voluto la Contessa.
+> 여러분, 초는 스물네 개로 손님마다 하나이고 백작부인의 뜻대로 성냥 하나로 모두 켤 것입니다.
+PELLEGATTA: In caso di interruzione di corrente, vi prego di restare ai vostri posti:
+> 정전이 되면 제발 자리에 계십시오.
+PELLEGATTA: la signora Rosanna porterà i candelabri, e il gruppo elettrogeno, mi hanno assicurato, partirà in meno di un minuto.
+> 로산나 씨가 촛대를 가져올 것이고 발전기는 일 분 안에 켜질 거라고 확인받았습니다.
+MATTEO: Un solo fiammifero per ventiquattro candele: che immagine!
+> 성냥 하나로 초 스물네 개라니, 얼마나 멋진 그림인가요!
+MATTEO: E io, dottor Pellegatta, che cosa devo fare, se, per caso, sento freddo o mi sembra di sentire un rumore?
+> 그런데 펠레가타 박사님, 제가 혹시 춥거나 소리가 들리는 것 같으면 어떻게 해야 하나요?
+MATTEO: Lei sa che sono uno che si agita in fretta.
+> 저는 금방 동요하는 사람이라는 걸 아시잖아요.
+PELLEGATTA: Stia seduto, dottor Rinaldi, e beva un po' d'acqua: l'acqua ha una virtù tranquillizzante che nessuno ha mai misurato abbastanza.
+> 앉아 계십시오, 리날디 씨, 물을 좀 드십시오. 물에는 아무도 충분히 재 보지 못한 진정 효과가 있습니다.
+PELLEGATTA: Il vino rosso, come sempre, per chi vuole, dopo la crostata.
+> 적포도주는 늘 그렇듯 원하시는 분께 크로스타타 후에 드립니다.
+LUCA: Ecco, Matteo, un consiglio da uno che non sa niente: in una sala così,
+> 자, 마테오 씨, 아무것도 모르는 사람의 충고예요.
+LUCA: il rumore più rassicurante è quello del proprio respiro, e il più utile è quello di chi non si muove.
+> 이런 홀에서 가장 안심되는 소리는 자기 숨소리이고 가장 쓸모 있는 건 움직이지 않는 사람의 소리예요.
+LUCA: Si metta comodo, e si goda la zuppa di ceci.
+> 편히 앉아서 병아리콩 수프를 즐기세요.
+MATTEO: Lei è un uomo che sa calmare le persone, Ferrante: me lo segno.
+> 페란테 씨는 사람을 진정시킬 줄 아는 분이네요, 적어 두겠습니다.
+MATTEO: E se la luce se ne va, mi prometta di tenere il suo posto vicino alla colonna,
+> 전기가 나가면 기둥 곁 자리를 지키겠다고 약속해 주세요.
+MATTEO: perché la mia impressione è che il buio le piaccia più del sole.
+> 제 인상으로는 선생님은 해보다 어둠을 더 좋아하시는 것 같거든요.
+LUCA: Prometto di restare al mio posto con il tovagliolo piegato in tre, Dottor Rinaldi, e di non perdere la zuppa per niente al mondo.
+> 약속해요, 리날디 씨, 냅킨을 세 번 접어 두고 제 자리에 있겠다고, 그리고 세상 무엇을 위해서도 수프를 놓치지 않겠다고요.
+LUCA: Ma, per precisione, il buio mi piace soltanto nelle chiese e nei restauri: lì, dopo, c'è sempre qualcosa che si vede meglio.
+> 하지만 정확히 말하면 저는 교회와 복원에서만 어둠이 좋아요. 거기서는 나중에 늘 무언가가 더 잘 보이거든요.
+ROSANNA: Prego, si accomodi, ecco la zuppa di ceci con un filo d'olio nuovo e il rosmarino: ma,
+> 자, 앉으세요, 새 기름 한 줄기와 로즈메리를 얹은 병아리콩 수프예요.
+ROSANNA: vi prego, non toccate le candele sul tavolo, che il vento da quella finestra le fa ballare,
+> 그리고 제발 식탁 위 초는 건드리지 마세요, 저 창의 바람이 불꽃을 춤추게
+ROSANNA: e io non voglio fare la cameriera del pronto soccorso.
+> 해서 응급실 웨이트리스가 되고 싶지 않거든요.
+CONTESSA: Cari amici, un brindisi corto, stasera, senza il solito rito: al Giardino, ai nostri morti, e a chi,
+> 친애하는 여러분, 오늘 밤은 평소 의례 없이 짧은 건배를 하겠어요. 정원을 위하여, 우리의 죽은 이들을 위하여,
+CONTESSA: senza fare rumore, ci ha insegnato a dividere un mantello.
+> 그리고 소리 없이 망토를 나누는 법을 가르쳐 준 이를 위하여.
+CONTESSA: Se le luci tremano, non è perché hanno paura: è perché ascoltano.
+> 불빛이 떨린다면 무서워서가 아니라 귀를 기울여서예요.
 
 # SCENE 6 — IL DOLCE A LUME DI CANDELA [일상]
-ROSANNA: Ecco il dolce dei morti, signori, come lo faceva la vecchia cuoca della casa: una fetta di castagnaccio con i pinoli e l'uvetta, e accanto, un bicchierino di vin santo e due cantucci. Si mangia piano, e lo si mangia con gli occhi chiusi, almeno al primo morso.
-> 죽은 이들의 디저트예요, 여러분, 이 집의 옛 요리사가 만들던 대로요. 잣과 건포도를 넣은 카스타냐초 한 조각, 옆에 빈 산토 작은 잔과 칸투치 두 개요. 천천히 드시고 첫 입은 적어도 눈을 감고 드세요.
-CONTESSA: Mio marito diceva che il castagnaccio si mangia come si ascolta una confessione: senza fretta e senza commentare. Il conte è morto in una notte come questa, con il vento che sbatteva le persiane, e da allora, la notte dei morti, io faccio accendere le candele prima del dolce, perché mi piace pensare che anche lui, da qualche parte, abbia fame.
-> 제 남편은 카스타냐초는 고해를 듣듯이 서두르지 않고 논평하지 말고 먹는 거라고 했어요. 백작은 이런 밤에 바람이 덧문을 두드리는 가운데 세상을 떠났고, 그 뒤로 죽은 이들의 밤이면 디저트 전에 초를 켜게 해요. 그이도 어딘가에서 배가 고플 거라고 생각하고 싶어서요.
-LUCA: È un'immagine bellissima, Contessa, e il castagnaccio ha il sapore giusto per accompagnarla: dolce senza zucchero, e amaro in fondo, come tutte le cose che durano. Il vin santo, poi, è un vino che si capisce soltanto aspettando.
-> 아름다운 그림이에요, 백작부인, 카스타냐초가 거기에 어울리는 맛이에요. 설탕 없이 달고 끝에는 쓴, 오래가는 모든 것처럼요. 빈 산토는 기다려야만 이해되는 포도주고요.
-ALFREDO: Il vin santo, figliolo, è il solo peccato che mi concedo senza confessarlo, e dato che sono il confessore di me stesso, vi dico che il castagnaccio qui ha un segreto: l'olio del frantoio di Poggiodoro e il rosmarino del vecchio orto. Lo senta, lo senta: sa di tempo ben speso.
-> 빈 산토는 고백하지 않고 허락하는 유일한 죄예요, 젊은이. 제가 저 자신의 고해 신부이니 말씀드리자면 여기 카스타냐초에는 비밀이 있어요, 포조도로 방앗간의 기름과 옛 텃밭의 로즈메리죠. 맡아 보세요, 잘 쓴 시간의 맛이 나요.
-MATTEO: Io, purtroppo, il tempo ben speso lo conosco poco: ne ho speso parecchio a studiare per arrivare qui, e ora non vorrei sbagliare la parte. Contessa, se posso dire una cosa, la sua casa è un posto dove si ha voglia di essere il migliore dei figli, anche quando non si è figlio di nessuno.
-> 저는 불행히도 잘 쓴 시간을 잘 몰라요. 여기까지 오려고 공부하는 데 꽤 썼고 이제 역을 망치고 싶지 않아요. 백작부인, 한 가지 말씀드리자면 부인의 집은 아무의 아들도 아닐 때조차 최고의 아들이 되고 싶어지는 곳이에요.
-CONTESSA: Che frase ben costruita, Rinaldi: si vede che l'ha pensata a lungo, e io ho l'abitudine di apprezzare, anche quando non mi ingannano. Mangi il suo castagnaccio, e non mi guardi come si guarda un esame.
-> 잘 지은 문장이네요, 리날디 씨. 오래 생각한 게 보여요, 그리고 저는 속지 않을 때도 칭찬하는 버릇이 있어요. 카스타냐초를 드세요, 그리고 저를 시험 보듯 쳐다보지 마세요.
-CONTESSA: Ferrante, mi dica, da restauratore: che cosa pensa di questa casa, quando è tutta in candele? Lo chiedo perché ogni notte dei morti me lo domando io, e non trovo mai due risposte uguali.
-> 페란테 씨, 복원가로서 말해 줘요, 이 집이 온통 촛불일 때 어떻게 생각하세요? 죽은 이들의 밤마다 제가 스스로 묻는데 한 번도 같은 대답을 찾은 적이 없어서요.
-LUCA: Penso che la luce delle candele perdoni tutto, Contessa, anche gli intonaci rifatti male, e che per questo, in restauro, la luce vera, quella del mattino, è la più onesta e la più crudele. Stasera, però, preferisco la bugia gentile: la sala è bellissima, e ha l'aria di una casa che sa aspettare.
-> 촛불은 모든 것을 용서한다고 생각해요, 백작부인, 잘못 고친 회벽까지도요. 그래서 복원에서는 아침의 진짜 빛이 가장 정직하고 가장 잔인해요. 하지만 오늘 밤은 다정한 거짓말이 좋아요, 홀은 아름답고 기다릴 줄 아는 집의 표정이에요.
-ROSANNA: Signora Contessa, il vento ha fatto sbattere il lucernario della cucina, e il tuono di prima era più vicino del solito: io, se posso, comincio a mettere i fiammiferi e le torce in fondo alla sala, vicino al camino, così, in caso, sono a portata di mano.
-> 백작부인님, 바람 때문에 주방 채광창이 덜컹거렸고 아까 천둥은 평소보다 가까웠어요. 괜찮으시다면 성냥과 손전등을 홀 안쪽 벽난로 곁에 두겠어요, 만일을 위해 손에 닿게요.
-CONTESSA: Fai bene, Rosanna, e metti anche un candelabro in più accanto a don Alfredo, che alle undici di sera ha sempre più bisogno di luce di quanta ne chieda. Signori, un ultimo cucchiaio e poi, per favore, nessuno si alzi: il temporale è proprio sopra di noi.
-> 잘했어, 로산나, 그리고 돈 알프레도 곁에 촛대를 하나 더 두렴, 밤 열한 시가 되면 늘 청하는 것보다 많은 빛이 필요하신 분이니까. 여러분, 마지막 한 숟갈 하시고 제발 아무도 일어나지 마세요, 폭풍이 바로 우리 위에 있어요.
-LUCA: Contessa, tre lumi alle finestre tremano da due minuti, e la luce elettrica ha cominciato a vibrare con un sibilo basso. Io, se posso, mi tengo pronto: quando il sibilo smette, di solito, la luce non è molto lontana dallo spegnersi.
-> 백작부인, 창가의 등불 세 개가 이 분째 떨리고 전등이 낮은 소리로 윙윙대기 시작했어요. 괜찮으시다면 저는 준비해 두겠어요. 그 소리가 멈추면 보통 불이 꺼지기 직전이니까요.
-ALFREDO: Che orecchio, Ferrante: sarebbe un ottimo sagrestano. Mi dia la mano, se si spegne, e non glielo dico per paura, ma perché i miei piedi, in una sala così grande, e senza luce, non hanno nessuna fiducia nei miei occhi.
-> 대단한 귀예요, 페란테 씨, 훌륭한 성구실 지기가 되겠네요. 불이 꺼지면 손을 주세요. 겁이 나서가 아니라 이렇게 큰 홀에서 빛이 없으면 제 발이 제 눈을 전혀 믿지 않아서예요.
+ROSANNA: Ecco il dolce dei morti, signori, come lo faceva la vecchia cuoca della casa:
+> 죽은 이들의 디저트예요, 여러분, 이 집의 옛 요리사가 만들던 대로요.
+ROSANNA: una fetta di castagnaccio con i pinoli e l'uvetta, e accanto, un bicchierino di vin santo e due cantucci.
+> 잣과 건포도를 넣은 카스타냐초 한 조각, 옆에 빈 산토 작은 잔과 칸투치 두 개요.
+ROSANNA: Si mangia piano, e lo si mangia con gli occhi chiusi, almeno al primo morso.
+> 천천히 드시고 첫 입은 적어도 눈을 감고 드세요.
+CONTESSA: Mio marito diceva che il castagnaccio si mangia come si ascolta una confessione: senza fretta e senza commentare.
+> 제 남편은 카스타냐초는 고해를 듣듯이 서두르지 않고 논평하지 말고 먹는 거라고 했어요.
+CONTESSA: Il conte è morto in una notte come questa, con il vento che sbatteva le persiane,
+> 백작은 이런 밤에 바람이 덧문을 두드리는 가운데 세상을 떠났고,
+CONTESSA: e da allora, la notte dei morti, io faccio accendere le candele prima del dolce,
+> 그 뒤로 죽은 이들의 밤이면 디저트 전에 초를 켜게 해요.
+CONTESSA: perché mi piace pensare che anche lui, da qualche parte, abbia fame.
+> 그이도 어딘가에서 배가 고플 거라고 생각하고 싶어서요.
+LUCA: È un'immagine bellissima, Contessa, e il castagnaccio ha il sapore giusto per accompagnarla: dolce senza zucchero,
+> 아름다운 그림이에요, 백작부인, 카스타냐초가 거기에 어울리는 맛이에요.
+LUCA: e amaro in fondo, come tutte le cose che durano.
+> 설탕 없이 달고 끝에는 쓴, 오래가는 모든 것처럼요.
+LUCA: Il vin santo, poi, è un vino che si capisce soltanto aspettando.
+> 빈 산토는 기다려야만 이해되는 포도주고요.
+ALFREDO: Il vin santo, figliolo, è il solo peccato che mi concedo senza confessarlo,
+> 빈 산토는 고백하지 않고 허락하는 유일한 죄예요, 젊은이.
+ALFREDO: e dato che sono il confessore di me stesso, vi dico che il castagnaccio qui ha un segreto:
+> 제가 저 자신의 고해 신부이니 말씀드리자면 여기 카스타냐초에는 비밀이 있어요,
+ALFREDO: l'olio del frantoio di Poggiodoro e il rosmarino del vecchio orto. Lo senta, lo senta: sa di tempo ben speso.
+> 포조도로 방앗간의 기름과 옛 텃밭의 로즈메리죠. 맡아 보세요, 잘 쓴 시간의 맛이 나요.
+MATTEO: Io, purtroppo, il tempo ben speso lo conosco poco: ne ho speso parecchio a studiare per arrivare qui,
+> 저는 불행히도 잘 쓴 시간을 잘 몰라요. 여기까지 오려고 공부하는 데 꽤
+MATTEO: e ora non vorrei sbagliare la parte. Contessa, se posso dire una cosa,
+> 썼고 이제 역을 망치고 싶지 않아요.
+MATTEO: la sua casa è un posto dove si ha voglia di essere il migliore dei figli,
+> 백작부인, 한 가지 말씀드리자면 부인의 집은 아무의 아들도 아닐 때조차 최고의
+MATTEO: anche quando non si è figlio di nessuno.
+> 아들이 되고 싶어지는 곳이에요.
+CONTESSA: Che frase ben costruita, Rinaldi: si vede che l'ha pensata a lungo, e io ho l'abitudine di apprezzare, anche quando non mi ingannano.
+> 잘 지은 문장이네요, 리날디 씨. 오래 생각한 게 보여요, 그리고 저는 속지 않을 때도 칭찬하는 버릇이 있어요.
+CONTESSA: Mangi il suo castagnaccio, e non mi guardi come si guarda un esame.
+> 카스타냐초를 드세요, 그리고 저를 시험 보듯 쳐다보지 마세요.
+CONTESSA: Ferrante, mi dica, da restauratore: che cosa pensa di questa casa, quando è tutta in candele?
+> 페란테 씨, 복원가로서 말해 줘요, 이 집이 온통 촛불일 때 어떻게 생각하세요?
+CONTESSA: Lo chiedo perché ogni notte dei morti me lo domando io, e non trovo mai due risposte uguali.
+> 죽은 이들의 밤마다 제가 스스로 묻는데 한 번도 같은 대답을 찾은 적이 없어서요.
+LUCA: Penso che la luce delle candele perdoni tutto, Contessa, anche gli intonaci rifatti male, e che per questo,
+> 촛불은 모든 것을 용서한다고 생각해요, 백작부인, 잘못 고친 회벽까지도요.
+LUCA: in restauro, la luce vera, quella del mattino, è la più onesta e la più crudele.
+> 그래서 복원에서는 아침의 진짜 빛이 가장 정직하고 가장 잔인해요.
+LUCA: Stasera, però, preferisco la bugia gentile: la sala è bellissima, e ha l'aria di una casa che sa aspettare.
+> 하지만 오늘 밤은 다정한 거짓말이 좋아요, 홀은 아름답고 기다릴 줄 아는 집의 표정이에요.
+ROSANNA: Signora Contessa, il vento ha fatto sbattere il lucernario della cucina,
+> 백작부인님, 바람 때문에 주방 채광창이
+ROSANNA: e il tuono di prima era più vicino del solito: io, se posso,
+> 덜컹거렸고 아까 천둥은 평소보다 가까웠어요.
+ROSANNA: comincio a mettere i fiammiferi e le torce in fondo alla sala, vicino al camino, così, in caso,
+> 괜찮으시다면 성냥과 손전등을 홀 안쪽 벽난로 곁에 두겠어요,
+ROSANNA: sono a portata di mano.
+> 만일을 위해 손에 닿게요.
+CONTESSA: Fai bene, Rosanna, e metti anche un candelabro in più accanto a don Alfredo,
+> 잘했어, 로산나, 그리고 돈 알프레도 곁에 촛대를 하나 더 두렴,
+CONTESSA: che alle undici di sera ha sempre più bisogno di luce di quanta ne chieda.
+> 밤 열한 시가 되면 늘 청하는 것보다 많은 빛이 필요하신 분이니까.
+CONTESSA: Signori, un ultimo cucchiaio e poi, per favore, nessuno si alzi: il temporale è proprio sopra di noi.
+> 여러분, 마지막 한 숟갈 하시고 제발 아무도 일어나지 마세요, 폭풍이 바로 우리 위에 있어요.
+LUCA: Contessa, tre lumi alle finestre tremano da due minuti, e la luce elettrica ha cominciato a vibrare con un sibilo basso.
+> 백작부인, 창가의 등불 세 개가 이 분째 떨리고 전등이 낮은 소리로 윙윙대기 시작했어요.
+LUCA: Io, se posso, mi tengo pronto: quando il sibilo smette, di solito, la luce non è molto lontana dallo spegnersi.
+> 괜찮으시다면 저는 준비해 두겠어요. 그 소리가 멈추면 보통 불이 꺼지기 직전이니까요.
+ALFREDO: Che orecchio, Ferrante: sarebbe un ottimo sagrestano.
+> 대단한 귀예요, 페란테 씨,
+ALFREDO: Mi dia la mano, se si spegne, e non glielo dico per paura, ma perché i miei piedi,
+> 훌륭한 성구실 지기가 되겠네요. 불이 꺼지면 손을 주세요.
+ALFREDO: in una sala così grande, e senza luce, non hanno nessuna fiducia nei miei occhi.
+> 겁이 나서가 아니라 이렇게 큰 홀에서 빛이 없으면 제 발이 제 눈을 전혀 믿지 않아서예요.
 
 # SCENE 7 — SETTE MINUTI AL BUIO
-CONTESSA: Restate ai vostri posti, signori, e nessuno si spaventi: il temporale ha soltanto spento la luce, e la luce, in questa casa, è già stata spenta da cose peggiori. Rosanna, i fiammiferi, e per favore con calma: una fiamma sola alla volta, e quella del candelabro grande per prima.
-> 자리에 계세요, 여러분, 아무도 놀라지 마세요. 폭풍이 불을 껐을 뿐이고 이 집의 불은 더 나쁜 것들에게도 꺼져 본 적이 있어요. 로산나, 성냥을 가져와, 침착하게. 한 번에 불꽃 하나씩, 큰 촛대가 먼저야.
-LUCA: Ventuno e cinquantadue, dice il mio orologio, e il quadrante luminoso si legge bene. Sono dietro la colonna, a tre passi dalla mia sedia e a un passo dal muro, lontano dal camino e dalle candele: mi sento, per così dire, nel posto più noioso e più sicuro della sala.
-> 제 시계로 이십일 시 오십이 분이고 야광 문자판이 잘 보입니다. 저는 기둥 뒤, 제 의자에서 세 걸음, 벽에서 한 걸음 거리이고 벽난로와 초에서 떨어져 있어요. 말하자면 홀에서 가장 지루하고 가장 안전한 자리에 있는 셈이에요.
-ALFREDO: Ferrante, è dietro la colonna? Non l'ho sentita alzarsi, e questo, per un uomo di una certa età come lei, mi fa pensare a un fantasma o a un diacono. Rimanga lì, e che nessuno corra: i vetri delle porte-finestre, con questo vento, sono più delicati di una coscienza.
-> 페란테 씨, 기둥 뒤에 계세요? 일어나시는 소리를 못 들었는데 당신 같은 나이의 사람에게는 유령이나 부제를 떠올리게 하네요. 거기 계세요, 아무도 뛰지 마세요, 이 바람에 프랑스식 창의 유리는 양심보다 연약하니까요.
-LUCA: Sono qui, don Alfredo, e Le prometto di non diventare né un fantasma né un diacono: la prego di restare seduto, e di dirmi se sente qualcuno vicino. Io conto: uno, due, tre, e a metà di questo minuto la sala ha già smesso di gridare e ha cominciato a respirare.
-> 여기 있어요, 돈 알프레도, 유령도 부제도 되지 않겠다고 약속드립니다. 앉아 계시고 곁에 누가 오면 말씀해 주세요. 저는 셉니다. 하나, 둘, 셋, 이 분의 절반쯤에 홀은 이미 소리 지르기를 멈추고 숨 쉬기 시작했어요.
-CONTESSA: Facciamo una cosa semplice, e vi chiedo la gentilezza di seguirmi: ognuno dica il proprio nome, a voce alta e in ordine, cominciando da chi è alla mia destra. Così, al buio, nessuno resterà senza una voce, e io saprò chi c'è. Cominci lei, don Alfredo.
-> 간단히 하나 하죠, 따라 주시면 고맙겠어요. 각자 오른쪽에 계신 분부터 순서대로 큰 소리로 이름을 말해요. 그러면 어둠 속에서도 아무도 목소리 없이 남지 않고 저는 누가 있는지 알게 돼요. 돈 알프레도부터요.
-ALFREDO: Alfredo, e vivo, con la corona in mano e i piedi sul pavimento. E lo dico come si dice nella prima fila di un funerale: presente, signora Contessa, e senza sorpresa.
-> 알프레도예요, 살아 있고 손에는 묵주를, 발은 바닥에 있어요. 장례식 첫 줄에서 말하듯 말하자면 현재, 백작부인, 놀라지도 않았고요.
-LUCA: Luca Ferrante, qui vicino alla colonna, a tre passi dalla mia sedia e con il tovagliolo in tasca. Nessuno tocchi il camino, vi prego, perché la fiamma è l'unica cosa viva, e io non vorrei mai spegnerla per sbaglio.
-> 루카 페란테입니다, 기둥 곁에, 제 의자에서 세 걸음 거리에 있고 냅킨은 주머니 안에 있어요. 아무도 벽난로를 건드리지 마세요, 불꽃이 유일하게 살아 있는 것이고 실수로 끄고 싶지 않아서요.
-CONTESSA: Bene, e adesso ascoltate: vi chiamo ad uno ad uno dalla mia lista, come si fa a scuola. Rinaldi? Rinaldi, mi sente? Pellegatta? Dottor Pellegatta? Che strano, la sedia a capotavola vuota, proprio la sua, e un uomo con le chiavi in tasca non si dimentica di dire il proprio nome.
-> 좋아요, 이제 들으세요. 학교처럼 제 명단에서 한 명씩 부르겠어요. 리날디 씨? 리날디 씨, 들려요? 펠레가타? 펠레가타 박사? 이상하네요, 식탁 끝의 의자가 비었는데 바로 그의 것이에요, 주머니에 열쇠를 가진 사람이 자기 이름을 말하는 걸 잊을 리 없는데요.
-ROSANNA: Signora Contessa, mi pare che il dottore sia uscito dalla porta del cortile, con la torcia in mano e il cappotto sulle spalle, subito dopo il primo tuono: ha detto soltanto «vado a vedere il contatore» e se ne è andato a passo svelto, senza ombrello.
-> 백작부인님, 박사님은 첫 천둥 직후 손전등을 들고 외투를 어깨에 걸치고 안뜰 쪽 문으로 나가신 것 같아요. 그저 «계량기 보러 간다»고만 하고 우산도 없이 빠른 걸음으로 가셨어요.
-LUCA: Un attimo, signora Rosanna: dalla mia colonna ho sentito la porta del cortile sbattere, poi dei passi veloci sul gradino di pietra, poi più nulla. Il contatore di una casa così, di solito, sta nel locale tecnico vicino al portico, e non serve prendere il cappotto per andarci in tre passi.
-> 잠깐만요, 로산나 씨. 제 기둥에서 안뜰 문이 쾅 닫히는 소리가 들렸고 돌계단에서 빠른 발소리가 난 뒤 아무 소리도 없었어요. 이런 집의 계량기는 보통 회랑 가까운 기술실에 있고 세 걸음 가는 데 외투가 필요하진 않지요.
-CONTESSA: Lei ha un orecchio che mi mette in soggezione, Ferrante, e le sono grata: ha il dono di dire una cosa vera senza accusare nessuno. Aspettiamo con calma. Il dottor Pellegatta tornerà con la luce, o con una buona spiegazione, e io, a dire la verità, preferisco la prima.
-> 귀가 저를 위축시키네요, 페란테 씨, 그리고 감사해요. 아무도 비난하지 않고 사실을 말하는 재능이 있군요. 침착하게 기다려요. 펠레가타 박사는 불과 함께, 아니면 좋은 설명과 함께 돌아올 거고 솔직히 저는 앞의 것이 좋아요.
-LUCA: Un lampo, Contessa, a sinistra: per un secondo ho visto le tre porte-finestre, e fuori, sul sentiero di mattoni tra le due aiuole, una luce in movimento che andava verso la cappella. Non so chi sia, e non lo dico per sospetto: lo dico perché ho il dovere di dire quello che vedo, senza di più.
-> 번개예요, 백작부인, 왼쪽에서요. 일 초 동안 프랑스식 창 세 개가 보였고 밖의 두 화단 사이 벽돌 오솔길에서 예배당 쪽으로 가는 움직이는 불빛이 있었어요. 누구인지는 모르고 의심해서 하는 말이 아니에요. 본 것을 더하지 않고 말하는 게 제 의무라서요.
-CONTESSA: Una luce verso la cappella: ne prendo nota, Ferrante, e non è la prima cosa strana di questa sera. Ma la cappella è chiusa, e la chiave la tengo io: nessuno può entrarci senza di me. Ora, ascoltiamo il vento, che ha smesso di bussare e comincia a spiegarsi.
-> 예배당 쪽 불빛이라니, 적어 두겠어요, 페란테 씨. 오늘 밤 이상한 일이 처음은 아니군요. 하지만 예배당은 잠겨 있고 열쇠는 제가 갖고 있어요. 저 없이는 아무도 들어갈 수 없죠. 이제 바람을 들어요, 두드리기를 멈추고 설명하기 시작했어요.
-MATTEO: Sono qui, sono qui, non spaventatevi: mi ero alzato per cercare il bagno e ho sbagliato porta, il corridoio dello studio è più lungo di quanto sembri. Ho toccato un muro, una maniglia, e poi ho avuto paura di sembrare qualcuno che cerca cose che non gli appartengono, e sono tornato indietro con la mano sulla parete.
-> 여기 있어요, 여기 있어요, 놀라지 마세요. 화장실을 찾으려고 일어났다가 문을 잘못 골랐어요, 서재 복도는 보기보다 길더군요. 벽도 만지고 손잡이도 만졌는데 제 것이 아닌 걸 찾는 사람처럼 보일까 겁이 나서 벽에 손을 짚고 돌아왔어요.
-LUCA: Dottor Rinaldi, ben tornato, e per favore si sieda subito: il corridoio, al buio, è una cosa che chiede un po' di rispetto. Lei non ha fatto niente di male, e le farò solo una domanda pratica: ha sentito o visto qualcuno nel corridoio, o ha sentito soltanto il suo cuore?
-> 리날디 씨, 돌아오셨군요, 바로 앉으세요. 어둠 속 복도는 약간의 존중을 필요로 하니까요. 나쁜 일을 하신 건 없고 실용적인 질문 하나만 하겠어요. 복도에서 누군가를 보거나 들으셨나요, 아니면 심장 소리만 들으셨나요?
-MATTEO: Soltanto il mio cuore, Ferrante, e un odore di carta vecchia e di cera: ma non ho visto una luce, né una persona. Lo giuro sulla Contessa, che in questo momento è la persona più calma e più nobile della sala: io, al suo confronto, sono una candela mezza spenta.
-> 제 심장 소리뿐이에요, 페란테 씨, 그리고 오래된 종이와 밀랍 냄새요. 불빛도 사람도 못 봤어요. 지금 홀에서 가장 침착하고 고귀한 분인 백작부인께 걸고 맹세해요. 부인에 비하면 저는 반쯤 꺼진 초 같아요.
-CONTESSA: Basta, ragazzi, nessuno è sotto processo: un temporale confonde, ma non giudica. Rinaldi, si sieda accanto a don Alfredo e gli tenga il braccio: il don non lo dirà mai, ma a lui i tuoni fanno più effetto di quanto mostra.
-> 그만, 얘들아, 아무도 재판받지 않아요. 폭풍은 혼란스럽게 하지만 판단하지는 않아요. 리날디 씨, 돈 알프레도 곁에 앉아 팔을 잡아 드려요. 돈은 말하지 않겠지만 천둥이 보이는 것보다 훨씬 힘들거든요.
-ALFREDO: Non è del tutto vero, signora Contessa, ma lo lascio passare, perché ho una mano che trema e un'altra che prega. Ferrante, mi sono accorto di una cosa, e la dico solo a voi: qualcuno è passato dietro le sedie, con un passo leggero e un odore di pioggia sulla lana, e si è fermato proprio dalle vostre parti.
-> 완전히 사실은 아니지만 넘어가겠어요, 백작부인, 한 손은 떨리고 다른 손은 기도하고 있으니까요. 페란테 씨, 한 가지를 알아챘는데 당신에게만 말하겠어요. 누군가 의자들 뒤로 가벼운 걸음과 젖은 모직 냄새를 풍기며 지나갔고 바로 당신 근처에서 멈췄어요.
+CONTESSA: Restate ai vostri posti, signori, e nessuno si spaventi: il temporale ha soltanto spento la luce,
+> 자리에 계세요, 여러분, 아무도 놀라지 마세요.
+CONTESSA: e la luce, in questa casa, è già stata spenta da cose peggiori.
+> 폭풍이 불을 껐을 뿐이고 이 집의 불은 더 나쁜 것들에게도 꺼져 본 적이 있어요.
+CONTESSA: Rosanna, i fiammiferi, e per favore con calma: una fiamma sola alla volta, e quella del candelabro grande per prima.
+> 로산나, 성냥을 가져와, 침착하게. 한 번에 불꽃 하나씩, 큰 촛대가 먼저야.
+LUCA: Ventuno e cinquantadue, dice il mio orologio, e il quadrante luminoso si legge bene.
+> 제 시계로 이십일 시 오십이 분이고 야광 문자판이 잘 보입니다.
+LUCA: Sono dietro la colonna, a tre passi dalla mia sedia e a un passo dal muro,
+> 저는 기둥 뒤, 제 의자에서 세 걸음, 벽에서 한 걸음 거리이고 벽난로와 초에서 떨어져 있어요.
+LUCA: lontano dal camino e dalle candele: mi sento, per così dire, nel posto più noioso e più sicuro della sala.
+> 말하자면 홀에서 가장 지루하고 가장 안전한 자리에 있는 셈이에요.
+ALFREDO: Ferrante, è dietro la colonna? Non l'ho sentita alzarsi, e questo, per un uomo di una certa età come lei,
+> 페란테 씨, 기둥 뒤에 계세요? 일어나시는 소리를 못 들었는데 당신 같은 나이의 사람에게는
+ALFREDO: mi fa pensare a un fantasma o a un diacono.
+> 유령이나 부제를 떠올리게 하네요.
+ALFREDO: Rimanga lì, e che nessuno corra: i vetri delle porte-finestre, con questo vento, sono più delicati di una coscienza.
+> 거기 계세요, 아무도 뛰지 마세요, 이 바람에 프랑스식 창의 유리는 양심보다 연약하니까요.
+LUCA: Sono qui, don Alfredo, e Le prometto di non diventare né un fantasma né un diacono:
+> 여기 있어요, 돈 알프레도, 유령도 부제도 되지 않겠다고 약속드립니다.
+LUCA: la prego di restare seduto, e di dirmi se sente qualcuno vicino.
+> 앉아 계시고 곁에 누가 오면 말씀해 주세요.
+LUCA: Io conto: uno, due, tre, e a metà di questo minuto la sala ha già smesso di gridare e ha cominciato a respirare.
+> 저는 셉니다. 하나, 둘, 셋, 이 분의 절반쯤에 홀은 이미 소리 지르기를 멈추고 숨 쉬기 시작했어요.
+CONTESSA: Facciamo una cosa semplice, e vi chiedo la gentilezza di seguirmi: ognuno dica il proprio nome,
+> 간단히 하나 하죠, 따라 주시면 고맙겠어요. 각자 오른쪽에 계신 분부터
+CONTESSA: a voce alta e in ordine, cominciando da chi è alla mia destra.
+> 순서대로 큰 소리로 이름을 말해요.
+CONTESSA: Così, al buio, nessuno resterà senza una voce, e io saprò chi c'è. Cominci lei, don Alfredo.
+> 그러면 어둠 속에서도 아무도 목소리 없이 남지 않고 저는 누가 있는지 알게 돼요. 돈 알프레도부터요.
+ALFREDO: Alfredo, e vivo, con la corona in mano e i piedi sul pavimento.
+> 알프레도예요, 살아 있고 손에는 묵주를, 발은 바닥에 있어요.
+ALFREDO: E lo dico come si dice nella prima fila di un funerale: presente, signora Contessa, e senza sorpresa.
+> 장례식 첫 줄에서 말하듯 말하자면 현재, 백작부인, 놀라지도 않았고요.
+LUCA: Luca Ferrante, qui vicino alla colonna, a tre passi dalla mia sedia e con il tovagliolo in tasca.
+> 루카 페란테입니다, 기둥 곁에, 제 의자에서 세 걸음 거리에 있고 냅킨은 주머니 안에 있어요.
+LUCA: Nessuno tocchi il camino, vi prego, perché la fiamma è l'unica cosa viva, e io non vorrei mai spegnerla per sbaglio.
+> 아무도 벽난로를 건드리지 마세요, 불꽃이 유일하게 살아 있는 것이고 실수로 끄고 싶지 않아서요.
+CONTESSA: Bene, e adesso ascoltate: vi chiamo ad uno ad uno dalla mia lista, come si fa a scuola. Rinaldi?
+> 좋아요, 이제 들으세요. 학교처럼 제 명단에서 한 명씩 부르겠어요. 리날디 씨? 리날디 씨, 들려요?
+CONTESSA: Rinaldi, mi sente? Pellegatta? Dottor Pellegatta? Che strano, la sedia a capotavola vuota, proprio la sua,
+> 펠레가타? 펠레가타 박사? 이상하네요, 식탁 끝의 의자가 비었는데 바로 그의 것이에요,
+CONTESSA: e un uomo con le chiavi in tasca non si dimentica di dire il proprio nome.
+> 주머니에 열쇠를 가진 사람이 자기 이름을 말하는 걸 잊을 리 없는데요.
+ROSANNA: Signora Contessa, mi pare che il dottore sia uscito dalla porta del cortile,
+> 백작부인님, 박사님은 첫 천둥 직후 손전등을 들고
+ROSANNA: con la torcia in mano e il cappotto sulle spalle, subito dopo il primo tuono:
+> 외투를 어깨에 걸치고 안뜰 쪽 문으로 나가신 것 같아요.
+ROSANNA: ha detto soltanto «vado a vedere il contatore» e se ne è andato a passo svelto, senza ombrello.
+> 그저 «계량기 보러 간다»고만 하고 우산도 없이 빠른 걸음으로 가셨어요.
+LUCA: Un attimo, signora Rosanna: dalla mia colonna ho sentito la porta del cortile sbattere,
+> 잠깐만요, 로산나 씨. 제 기둥에서 안뜰 문이 쾅 닫히는
+LUCA: poi dei passi veloci sul gradino di pietra, poi più nulla.
+> 소리가 들렸고 돌계단에서 빠른 발소리가 난 뒤 아무 소리도 없었어요.
+LUCA: Il contatore di una casa così, di solito, sta nel locale tecnico vicino al portico,
+> 이런 집의 계량기는 보통 회랑 가까운 기술실에
+LUCA: e non serve prendere il cappotto per andarci in tre passi.
+> 있고 세 걸음 가는 데 외투가 필요하진 않지요.
+CONTESSA: Lei ha un orecchio che mi mette in soggezione, Ferrante, e le sono grata:
+> 귀가 저를 위축시키네요, 페란테 씨, 그리고 감사해요.
+CONTESSA: ha il dono di dire una cosa vera senza accusare nessuno. Aspettiamo con calma.
+> 아무도 비난하지 않고 사실을 말하는 재능이 있군요. 침착하게 기다려요.
+CONTESSA: Il dottor Pellegatta tornerà con la luce, o con una buona spiegazione, e io, a dire la verità, preferisco la prima.
+> 펠레가타 박사는 불과 함께, 아니면 좋은 설명과 함께 돌아올 거고 솔직히 저는 앞의 것이 좋아요.
+LUCA: Un lampo, Contessa, a sinistra: per un secondo ho visto le tre porte-finestre, e fuori,
+> 번개예요, 백작부인, 왼쪽에서요. 일 초 동안 프랑스식 창 세 개가
+LUCA: sul sentiero di mattoni tra le due aiuole, una luce in movimento che andava verso la cappella.
+> 보였고 밖의 두 화단 사이 벽돌 오솔길에서 예배당 쪽으로 가는 움직이는 불빛이 있었어요.
+LUCA: Non so chi sia, e non lo dico per sospetto: lo dico perché ho il dovere di dire quello che vedo, senza di più.
+> 누구인지는 모르고 의심해서 하는 말이 아니에요. 본 것을 더하지 않고 말하는 게 제 의무라서요.
+CONTESSA: Una luce verso la cappella: ne prendo nota, Ferrante, e non è la prima cosa strana di questa sera.
+> 예배당 쪽 불빛이라니, 적어 두겠어요, 페란테 씨. 오늘 밤 이상한 일이 처음은 아니군요.
+CONTESSA: Ma la cappella è chiusa, e la chiave la tengo io: nessuno può entrarci senza di me.
+> 하지만 예배당은 잠겨 있고 열쇠는 제가 갖고 있어요. 저 없이는 아무도 들어갈 수 없죠.
+CONTESSA: Ora, ascoltiamo il vento, che ha smesso di bussare e comincia a spiegarsi.
+> 이제 바람을 들어요, 두드리기를 멈추고 설명하기 시작했어요.
+MATTEO: Sono qui, sono qui, non spaventatevi: mi ero alzato per cercare il bagno e ho sbagliato porta,
+> 여기 있어요, 여기 있어요, 놀라지 마세요.
+MATTEO: il corridoio dello studio è più lungo di quanto sembri. Ho toccato un muro, una maniglia,
+> 화장실을 찾으려고 일어났다가 문을 잘못 골랐어요, 서재 복도는 보기보다 길더군요.
+MATTEO: e poi ho avuto paura di sembrare qualcuno che cerca cose che non gli appartengono,
+> 벽도 만지고 손잡이도 만졌는데 제 것이 아닌 걸 찾는 사람처럼 보일까
+MATTEO: e sono tornato indietro con la mano sulla parete.
+> 겁이 나서 벽에 손을 짚고 돌아왔어요.
+LUCA: Dottor Rinaldi, ben tornato, e per favore si sieda subito: il corridoio, al buio, è una cosa che chiede un po' di rispetto.
+> 리날디 씨, 돌아오셨군요, 바로 앉으세요. 어둠 속 복도는 약간의 존중을 필요로 하니까요.
+LUCA: Lei non ha fatto niente di male, e le farò solo una domanda pratica:
+> 나쁜 일을 하신 건 없고 실용적인 질문 하나만 하겠어요.
+LUCA: ha sentito o visto qualcuno nel corridoio, o ha sentito soltanto il suo cuore?
+> 복도에서 누군가를 보거나 들으셨나요, 아니면 심장 소리만 들으셨나요?
+MATTEO: Soltanto il mio cuore, Ferrante, e un odore di carta vecchia e di cera: ma non ho visto una luce, né una persona.
+> 제 심장 소리뿐이에요, 페란테 씨, 그리고 오래된 종이와 밀랍 냄새요. 불빛도 사람도 못 봤어요.
+MATTEO: Lo giuro sulla Contessa, che in questo momento è la persona più calma e più nobile della sala:
+> 지금 홀에서 가장 침착하고 고귀한 분인 백작부인께 걸고 맹세해요.
+MATTEO: io, al suo confronto, sono una candela mezza spenta.
+> 부인에 비하면 저는 반쯤 꺼진 초 같아요.
+CONTESSA: Basta, ragazzi, nessuno è sotto processo: un temporale confonde, ma non giudica.
+> 그만, 얘들아, 아무도 재판받지 않아요.
+CONTESSA: Rinaldi, si sieda accanto a don Alfredo e gli tenga il braccio: il don non lo dirà mai,
+> 폭풍은 혼란스럽게 하지만 판단하지는 않아요. 리날디 씨, 돈 알프레도 곁에 앉아 팔을 잡아 드려요.
+CONTESSA: ma a lui i tuoni fanno più effetto di quanto mostra.
+> 돈은 말하지 않겠지만 천둥이 보이는 것보다 훨씬 힘들거든요.
+ALFREDO: Non è del tutto vero, signora Contessa, ma lo lascio passare, perché ho una mano che trema e un'altra che prega.
+> 완전히 사실은 아니지만 넘어가겠어요, 백작부인, 한 손은 떨리고 다른 손은 기도하고 있으니까요.
+ALFREDO: Ferrante, mi sono accorto di una cosa, e la dico solo a voi:
+> 페란테 씨, 한 가지를 알아챘는데 당신에게만 말하겠어요.
+ALFREDO: qualcuno è passato dietro le sedie, con un passo leggero e un odore di pioggia sulla lana,
+> 누군가 의자들 뒤로 가벼운 걸음과 젖은 모직 냄새를 풍기며
+ALFREDO: e si è fermato proprio dalle vostre parti.
+> 지나갔고 바로 당신 근처에서 멈췄어요.
 
 # SCENE 8 — NEL FURGONE, AL BUIO
-NANDO: Camilla, Camilla, Camilla, si è spenta! La villa, tutta la collina, anche il lampione della strada: non c'è un lume, nemmeno un lucino di quelli da presepe, e io, con la mano sul cornetto, ho detto tre volte «San Cristoforo» in una sola respirazione. Che ore sono, e non guardare il mio orologio che è sempre indietro.
-> 카밀라, 카밀라, 카밀라, 꺼졌어요! 별장도 언덕 전체도 길가 가로등도, 불이 하나도 없고 성탄 구유의 작은 불빛조차 없어요. 저는 뿔 부적에 손을 올리고 숨 한 번에 «성 크리스토포로»를 세 번 말했어요. 몇 시죠, 그리고 제 시계는 늘 늦으니까 보지 마세요.
-CAMILLA: Ventuno e cinquantadue, sul cruscotto e sul mio orologio, e sono due orologi che non si sono mai parlati, per questo mi piacciono. Respira, Nando: ora fermo il tempo con la penna, e tu abbassi un po' il vetro soltanto per sentire, perché una finestra chiusa non ascolta nessuna storia.
-> 이십일 시 오십이 분, 계기판과 제 시계가 같아요, 서로 말을 맞춘 적 없는 두 시계라서 마음에 들어요. 숨 쉬어요, 난도. 이제 펜으로 시간을 멈출게요, 당신은 소리만 들으려고 창을 조금 내려요, 닫힌 창은 어떤 이야기도 듣지 못하니까요.
-NANDO: Ho abbassato di due dita, e sento il vento, un cane lontano, e il tuono che mi scuote il sedile. Camilla, la prima regola dice sicurezza, quindi niente scorciatoie: io non scendo, non vado al cancello e non salgo a vedere, anche se mi fanno male le gambe di tenerle ferme.
-> 손가락 두 개만큼 내렸어요, 바람이 들리고 먼 개 소리와 의자를 흔드는 천둥이 들려요. 카밀라, 첫 규칙이 안전이니 지름길은 없어요. 다리가 아플 만큼 가만히 있어도 내려가지 않고 철문으로 가지 않고 올라가 보지 않을게요.
-CAMILLA: Bravo, e annota anche la tua paura, perché è un dato: quando una persona agitata dice «non vado», è molto più affidabile di una persona calma che dice «vado un attimo». Adesso zitto: ho sentito una porta di metallo, in alto, sul lato della villa che guarda il bosco.
-> 잘했어요, 그리고 당신의 두려움도 적어요, 그것도 하나의 자료니까요. 동요한 사람이 «안 가요»라고 하면 침착한 사람이 «잠깐 갈게요»라고 하는 것보다 훨씬 믿을 만해요. 이제 조용히요. 위쪽 숲을 향한 별장 쪽에서 금속 문 소리가 났어요.
-NANDO: Sì, sì, anch'io: la porta di servizio, quella dove ho visto entrare i cestini della cucina. E adesso un motore, un motore che parte senza fari, piano piano, e i fari li accende soltanto sul ponticello, laggiù, dove la strada incontra la provinciale. Una berlina scura, Camilla, non una Panda, lo giuro sulla mia nonna.
-> 네, 네, 저도요. 주방 바구니가 들어가는 걸 본 서비스 문이에요. 그리고 이제 엔진, 전조등 없이 천천히 시동이 걸려 저기 작은 다리, 길이 국도를 만나는 곳에서야 불을 켜요. 어두운 세단이에요, 카밀라, 판다가 아니라, 우리 할머니께 걸고 맹세해요.
-CAMILLA: Ventuno e cinquantaquattro: lo scrivo, e scrivo anche «una berlina scura, un'unica sagoma al volante, targa non leggibile, direzione provinciale, verso Poggiodoro». Dimmi la verità, Nando: sei sicuro che sia una sola sagoma? Perché io, con la pioggia sul parabrezza, ne vedo una e un'ombra.
-> 이십일 시 오십사 분, 적어요, 그리고 «어두운 세단, 운전석에 윤곽 하나, 번호판 판독 불가, 방향은 포조도로 쪽 국도»라고도 써요. 사실대로 말해 줘요, 난도, 윤곽이 하나인 게 확실해요? 저는 앞유리의 비 때문에 하나와 그림자 하나가 보여서요.
-NANDO: Una sola, come un uomo, o come una donna in cappotto, e questo lo dico con onestà: da qui non posso dire altro, e se dicessi altro, mentirei per sembrare importante. Camilla, io ho una voglia tremenda di seguirla, solo per cinque minuti, solo fino al ponticello.
-> 하나예요, 남자일 수도 외투를 입은 여자일 수도 있어요, 정직하게 말하는 거고 여기서는 더 말할 수 없어요. 더 말하면 중요해 보이려고 거짓말하는 거예요. 카밀라, 따라가고 싶어서 미치겠어요, 딱 오 분만, 저 다리까지만요.
-CAMILLA: Lo so, e ti ringrazio di dirmelo: è una buona qualità di un osservatore, ammettere la voglia. Ma no: se lasciamo il punto fisso per seguire una macchina, perdiamo la vista sulla villa, sul cancello, e su Luca. Un'auto che se ne va non è mai l'ultima cosa da guardare: l'ultima è quella che torna.
-> 알아요, 말해 줘서 고마워요, 하고 싶은 마음을 인정하는 건 좋은 관찰자의 자질이에요. 하지만 안 돼요. 고정 지점을 떠나 차를 따라가면 별장도 철문도 루카에 대한 시야도 잃어요. 떠나는 차는 마지막으로 볼 것이 아니고, 마지막은 돌아오는 차예요.
-NANDO: Va bene, resto: «la macchina che torna», e se non torna, fa lo stesso notizia. Quindi ora io ho in mano due fatti: la porta di servizio, e il motore senza fari. Dimmi, secondo te, perché uno parte con il buio spento, e i fari li accende soltanto quando è lontano?
-> 알았어요, 남을게요, «돌아오는 차», 안 돌아오면 그것도 정보죠. 그러니 이제 사실이 둘 있어요. 서비스 문과 전조등 없는 엔진. 말해 보세요, 왜 어둠 속에서 불을 끄고 출발했다가 멀어진 뒤에야 켜는 걸까요?
-CAMILLA: Non lo so, e questo, Nando, è proprio il punto della nostra tecnica: potrebbe non voler svegliare qualcuno, potrebbe avere fretta, potrebbe non aver trovato l'interruttore dei fari, o potrebbe non voler essere visto dalla porta principale. Quattro ipotesi, tutte uguali per ora, e un solo fatto: l'ora.
-> 모르겠어요, 난도, 그리고 바로 그게 우리 기술의 핵심이에요. 누군가를 깨우고 싶지 않았을 수도, 급했을 수도, 전조등 스위치를 못 찾았을 수도, 정문에서 보이고 싶지 않았을 수도 있어요. 지금은 가설 넷이 똑같이 유효하고 사실은 하나, 시각이에요.
-NANDO: Eh, una cosa, Camilla: io non lo dico mai, ma stavolta lo dico, e voglio che lo segni. Ho paura per Luca, non per i cattivi: per lui, perché quando fa quel suo respiro lento, vuol dire che la situazione è più brutta di come la racconta.
-> 카밀라, 한 가지만요. 저는 절대 말 안 하지만 이번엔 말할게요, 적어 두세요. 저는 악당이 아니라 루카가 걱정돼요. 그가 느린 숨을 쉴 땐 상황이 말하는 것보다 더 나쁘다는 뜻이거든요.
-CAMILLA: Lo scrivo, nel margine, a matita, e sotto aggiungo una frase: «Luca sa quello che fa, e noi sappiamo quello che dobbiamo fare». Il nostro lavoro, stanotte, è non fare niente di eroico: guardare, ascoltare, e tenere acceso un cuore che non si spegne.
-> 여백에 연필로 적고 그 아래 한 문장을 더 쓸게요. «루카는 자기 일을 알고, 우리는 우리가 할 일을 안다.» 오늘 밤 우리 일은 영웅적인 일을 하지 않는 것이에요. 보고, 듣고, 꺼지지 않는 마음 하나를 켜 두는 것.
-NANDO: Guarda, guarda lassù, nel bosco dietro la cappella: una piccola luce che si muove, e poi si ferma, e poi non c'è più. Sono sicuro, Camilla, e non è una lucciola: a fine ottobre, con questa pioggia, le lucciole le hanno già chiuse in cantina.
-> 보세요, 저 위, 예배당 뒤 숲에서요. 작은 불빛이 움직이다가 멈추고 사라졌어요. 확실해요, 카밀라, 반딧불이 아니에요. 시월 말에 이런 비에는 반딧불이는 벌써 지하실에 들어갔죠.
-CAMILLA: Ventuno e cinquantasette: una luce piccola vicino alla cappella, dura tre secondi, poi buio. Lo scrivo, grado B, due osservatori, e lo mando domattina a Dario con una domanda semplice, che non è un'accusa: quanti telefoni hanno una torcia, e quanti hanno una torcia a pile?
-> 이십일 시 오십칠 분. 예배당 근처 작은 불빛, 삼 초 지속, 그다음 어둠. 적어요, B 등급, 관찰자 둘이고, 내일 아침 다리오에게 비난이 아닌 단순한 질문과 함께 보내겠어요. 몇 개의 휴대전화에 손전등이 있고 몇 개에 건전지 손전등이 있을까요?
-NANDO: Camilla, guarda la villa! Una finestra, una soltanto, la terza del piano terra: si è accesa, poi due, poi tutte, e il lampione laggiù ha ricominciato a ronzare. Ventuno e cinquantanove, dice il tuo orologio?
-> 카밀라, 별장 좀 봐요! 창 하나, 딱 하나, 일 층 세 번째 창이 켜졌어요, 그다음 둘, 그다음 전부, 저기 가로등도 다시 윙윙대기 시작했고요. 이십일 시 오십구 분인가요, 당신 시계로는?
-NANDO: Camilla, mi viene in mente una cosa che mi ha detto mia nonna: quando la luce se ne va in campagna, la prima persona che si muove è sempre quella che sa dove sono i fiammiferi. Secondo te, chi in quella sala sa dove sono i fiammiferi, e chi invece li cerca per la prima volta?
-> 카밀라, 할머니가 한 말이 생각나요. 시골에서 불이 나가면 제일 먼저 움직이는 사람은 늘 성냥이 어디 있는지 아는 사람이라고요. 홀에서 성냥이 어디 있는지 아는 사람은 누구고 처음 찾는 사람은 누구일까요?
-CAMILLA: Una domanda intelligente, Nando, e la risposta non possiamo darla: sappiamo soltanto che Rosanna ha acceso la prima fiamma, e che chi se ne è andato dal cortile sapeva dove andare. Ma «sapeva dove andare» è una frase da mettere tra virgolette, finché non abbiamo un fatto.
-> 영리한 질문이에요, 난도, 하지만 대답은 줄 수 없어요. 로산나가 첫 불꽃을 켰고 안뜰에서 나간 사람이 어디로 갈지 알았다는 것만 알아요. «어디로 갈지 알았다»는 사실을 얻기 전까지는 따옴표 안에 둘 문장이에요.
-CAMILLA: Ventuno e cinquantanove e dieci secondi: sette minuti, meno cinquanta secondi, e il nostro Luca, adesso, è dentro una sala illuminata. Restiamo qui, Nando, la macchina non è tornata, e questa è la cosa più interessante di tutte.
-> 이십일 시 오십구 분 십 초, 칠 분에서 오십 초 모자라고 이제 우리 루카는 불 켜진 홀 안에 있어요. 여기 있어요, 난도, 차는 돌아오지 않았고 그게 무엇보다 흥미로운 점이에요.
+NANDO: Camilla, Camilla, Camilla, si è spenta! La villa, tutta la collina, anche il lampione della strada: non c'è un lume,
+> 카밀라, 카밀라, 카밀라, 꺼졌어요! 별장도 언덕 전체도 길가 가로등도, 불이 하나도 없고
+NANDO: nemmeno un lucino di quelli da presepe, e io, con la mano sul cornetto,
+> 성탄 구유의 작은 불빛조차 없어요. 저는 뿔 부적에 손을 올리고
+NANDO: ho detto tre volte «San Cristoforo» in una sola respirazione.
+> 숨 한 번에 «성 크리스토포로»를 세 번 말했어요.
+NANDO: Che ore sono, e non guardare il mio orologio che è sempre indietro.
+> 몇 시죠, 그리고 제 시계는 늘 늦으니까 보지 마세요.
+CAMILLA: Ventuno e cinquantadue, sul cruscotto e sul mio orologio, e sono due orologi che non si sono mai parlati, per questo mi piacciono.
+> 이십일 시 오십이 분, 계기판과 제 시계가 같아요, 서로 말을 맞춘 적 없는 두 시계라서 마음에 들어요.
+CAMILLA: Respira, Nando: ora fermo il tempo con la penna,
+> 숨 쉬어요, 난도. 이제 펜으로 시간을 멈출게요,
+CAMILLA: e tu abbassi un po' il vetro soltanto per sentire, perché una finestra chiusa non ascolta nessuna storia.
+> 당신은 소리만 들으려고 창을 조금 내려요, 닫힌 창은 어떤 이야기도 듣지 못하니까요.
+NANDO: Ho abbassato di due dita, e sento il vento, un cane lontano, e il tuono che mi scuote il sedile.
+> 손가락 두 개만큼 내렸어요, 바람이 들리고 먼 개 소리와 의자를 흔드는 천둥이 들려요.
+NANDO: Camilla, la prima regola dice sicurezza, quindi niente scorciatoie: io non scendo,
+> 카밀라, 첫 규칙이 안전이니 지름길은 없어요.
+NANDO: non vado al cancello e non salgo a vedere, anche se mi fanno male le gambe di tenerle ferme.
+> 다리가 아플 만큼 가만히 있어도 내려가지 않고 철문으로 가지 않고 올라가 보지 않을게요.
+CAMILLA: Bravo, e annota anche la tua paura, perché è un dato: quando una persona agitata dice «non vado»,
+> 잘했어요, 그리고 당신의 두려움도 적어요, 그것도 하나의 자료니까요.
+CAMILLA: è molto più affidabile di una persona calma che dice «vado un attimo».
+> 동요한 사람이 «안 가요»라고 하면 침착한 사람이 «잠깐 갈게요»라고 하는 것보다 훨씬 믿을 만해요.
+CAMILLA: Adesso zitto: ho sentito una porta di metallo, in alto, sul lato della villa che guarda il bosco.
+> 이제 조용히요. 위쪽 숲을 향한 별장 쪽에서 금속 문 소리가 났어요.
+NANDO: Sì, sì, anch'io: la porta di servizio, quella dove ho visto entrare i cestini della cucina.
+> 네, 네, 저도요. 주방 바구니가 들어가는 걸 본 서비스 문이에요.
+NANDO: E adesso un motore, un motore che parte senza fari, piano piano,
+> 그리고 이제 엔진, 전조등 없이 천천히 시동이 걸려 저기 작은 다리,
+NANDO: e i fari li accende soltanto sul ponticello, laggiù, dove la strada incontra la provinciale.
+> 길이 국도를 만나는 곳에서야 불을 켜요. 어두운 세단이에요,
+NANDO: Una berlina scura, Camilla, non una Panda, lo giuro sulla mia nonna.
+> 카밀라, 판다가 아니라, 우리 할머니께 걸고 맹세해요.
+CAMILLA: Ventuno e cinquantaquattro: lo scrivo, e scrivo anche «una berlina scura, un'unica sagoma al volante, targa non leggibile, direzione provinciale, verso Poggiodoro».
+> 이십일 시 오십사 분, 적어요, 그리고 «어두운 세단, 운전석에 윤곽 하나, 번호판 판독 불가, 방향은 포조도로 쪽 국도»라고도 써요.
+CAMILLA: Dimmi la verità, Nando: sei sicuro che sia una sola sagoma?
+> 사실대로 말해 줘요, 난도, 윤곽이 하나인 게 확실해요?
+CAMILLA: Perché io, con la pioggia sul parabrezza, ne vedo una e un'ombra.
+> 저는 앞유리의 비 때문에 하나와 그림자 하나가 보여서요.
+NANDO: Una sola, come un uomo, o come una donna in cappotto, e questo lo dico con onestà:
+> 하나예요, 남자일 수도 외투를 입은 여자일 수도 있어요, 정직하게 말하는 거고
+NANDO: da qui non posso dire altro, e se dicessi altro, mentirei per sembrare importante.
+> 여기서는 더 말할 수 없어요. 더 말하면 중요해 보이려고 거짓말하는 거예요.
+NANDO: Camilla, io ho una voglia tremenda di seguirla, solo per cinque minuti, solo fino al ponticello.
+> 카밀라, 따라가고 싶어서 미치겠어요, 딱 오 분만, 저 다리까지만요.
+CAMILLA: Lo so, e ti ringrazio di dirmelo: è una buona qualità di un osservatore, ammettere la voglia.
+> 알아요, 말해 줘서 고마워요, 하고 싶은 마음을 인정하는 건 좋은 관찰자의 자질이에요.
+CAMILLA: Ma no: se lasciamo il punto fisso per seguire una macchina, perdiamo la vista sulla villa, sul cancello, e su Luca.
+> 하지만 안 돼요. 고정 지점을 떠나 차를 따라가면 별장도 철문도 루카에 대한 시야도 잃어요.
+CAMILLA: Un'auto che se ne va non è mai l'ultima cosa da guardare: l'ultima è quella che torna.
+> 떠나는 차는 마지막으로 볼 것이 아니고, 마지막은 돌아오는 차예요.
+NANDO: Va bene, resto: «la macchina che torna», e se non torna, fa lo stesso notizia.
+> 알았어요, 남을게요, «돌아오는 차», 안 돌아오면 그것도 정보죠.
+NANDO: Quindi ora io ho in mano due fatti: la porta di servizio, e il motore senza fari.
+> 그러니 이제 사실이 둘 있어요. 서비스 문과 전조등 없는 엔진.
+NANDO: Dimmi, secondo te, perché uno parte con il buio spento, e i fari li accende soltanto quando è lontano?
+> 말해 보세요, 왜 어둠 속에서 불을 끄고 출발했다가 멀어진 뒤에야 켜는 걸까요?
+CAMILLA: Non lo so, e questo, Nando, è proprio il punto della nostra tecnica: potrebbe non voler svegliare qualcuno,
+> 모르겠어요, 난도, 그리고 바로 그게 우리 기술의 핵심이에요. 누군가를 깨우고 싶지 않았을 수도,
+CAMILLA: potrebbe avere fretta, potrebbe non aver trovato l'interruttore dei fari, o potrebbe non voler essere visto dalla porta principale.
+> 급했을 수도, 전조등 스위치를 못 찾았을 수도, 정문에서 보이고 싶지 않았을 수도 있어요.
+CAMILLA: Quattro ipotesi, tutte uguali per ora, e un solo fatto: l'ora.
+> 지금은 가설 넷이 똑같이 유효하고 사실은 하나, 시각이에요.
+NANDO: Eh, una cosa, Camilla: io non lo dico mai, ma stavolta lo dico, e voglio che lo segni.
+> 카밀라, 한 가지만요. 저는 절대 말 안 하지만 이번엔 말할게요, 적어 두세요.
+NANDO: Ho paura per Luca, non per i cattivi: per lui, perché quando fa quel suo respiro lento,
+> 저는 악당이 아니라 루카가 걱정돼요.
+NANDO: vuol dire che la situazione è più brutta di come la racconta.
+> 그가 느린 숨을 쉴 땐 상황이 말하는 것보다 더 나쁘다는 뜻이거든요.
+CAMILLA: Lo scrivo, nel margine, a matita, e sotto aggiungo una frase: «Luca sa quello che fa, e noi sappiamo quello che dobbiamo fare».
+> 여백에 연필로 적고 그 아래 한 문장을 더 쓸게요. «루카는 자기 일을 알고, 우리는 우리가 할 일을 안다.» 오늘
+CAMILLA: Il nostro lavoro, stanotte, è non fare niente di eroico: guardare, ascoltare, e tenere acceso un cuore che non si spegne.
+> 밤 우리 일은 영웅적인 일을 하지 않는 것이에요. 보고, 듣고, 꺼지지 않는 마음 하나를 켜 두는 것.
+NANDO: Guarda, guarda lassù, nel bosco dietro la cappella: una piccola luce che si muove, e poi si ferma, e poi non c'è più.
+> 보세요, 저 위, 예배당 뒤 숲에서요. 작은 불빛이 움직이다가 멈추고 사라졌어요.
+NANDO: Sono sicuro, Camilla, e non è una lucciola: a fine ottobre, con questa pioggia, le lucciole le hanno già chiuse in cantina.
+> 확실해요, 카밀라, 반딧불이 아니에요. 시월 말에 이런 비에는 반딧불이는 벌써 지하실에 들어갔죠.
+CAMILLA: Ventuno e cinquantasette: una luce piccola vicino alla cappella, dura tre secondi, poi buio.
+> 이십일 시 오십칠 분. 예배당 근처 작은 불빛, 삼 초 지속, 그다음 어둠.
+CAMILLA: Lo scrivo, grado B, due osservatori, e lo mando domattina a Dario con una domanda semplice,
+> 적어요, B 등급, 관찰자 둘이고, 내일 아침 다리오에게 비난이 아닌 단순한 질문과 함께 보내겠어요.
+CAMILLA: che non è un'accusa: quanti telefoni hanno una torcia, e quanti hanno una torcia a pile?
+> 몇 개의 휴대전화에 손전등이 있고 몇 개에 건전지 손전등이 있을까요?
+NANDO: Camilla, guarda la villa! Una finestra, una soltanto, la terza del piano terra: si è accesa,
+> 카밀라, 별장 좀 봐요! 창 하나, 딱 하나, 일 층 세 번째 창이
+NANDO: poi due, poi tutte, e il lampione laggiù ha ricominciato a ronzare.
+> 켜졌어요, 그다음 둘, 그다음 전부, 저기 가로등도 다시 윙윙대기 시작했고요.
+NANDO: Ventuno e cinquantanove, dice il tuo orologio?
+> 이십일 시 오십구 분인가요, 당신 시계로는?
+NANDO: Camilla, mi viene in mente una cosa che mi ha detto mia nonna:
+> 카밀라, 할머니가 한 말이 생각나요.
+NANDO: quando la luce se ne va in campagna,
+> 시골에서 불이 나가면 제일 먼저 움직이는
+NANDO: la prima persona che si muove è sempre quella che sa dove sono i fiammiferi.
+> 사람은 늘 성냥이 어디 있는지 아는 사람이라고요.
+NANDO: Secondo te, chi in quella sala sa dove sono i fiammiferi, e chi invece li cerca per la prima volta?
+> 홀에서 성냥이 어디 있는지 아는 사람은 누구고 처음 찾는 사람은 누구일까요?
+CAMILLA: Una domanda intelligente, Nando, e la risposta non possiamo darla: sappiamo soltanto che Rosanna ha acceso la prima fiamma,
+> 영리한 질문이에요, 난도, 하지만 대답은 줄 수 없어요.
+CAMILLA: e che chi se ne è andato dal cortile sapeva dove andare.
+> 로산나가 첫 불꽃을 켰고 안뜰에서 나간 사람이 어디로 갈지 알았다는 것만 알아요.
+CAMILLA: Ma «sapeva dove andare» è una frase da mettere tra virgolette, finché non abbiamo un fatto.
+> «어디로 갈지 알았다»는 사실을 얻기 전까지는 따옴표 안에 둘 문장이에요.
+CAMILLA: Ventuno e cinquantanove e dieci secondi: sette minuti, meno cinquanta secondi, e il nostro Luca, adesso, è dentro una sala illuminata.
+> 이십일 시 오십구 분 십 초, 칠 분에서 오십 초 모자라고 이제 우리 루카는 불 켜진 홀 안에 있어요.
+CAMILLA: Restiamo qui, Nando, la macchina non è tornata, e questa è la cosa più interessante di tutte.
+> 여기 있어요, 난도, 차는 돌아오지 않았고 그게 무엇보다 흥미로운 점이에요.
 
 # SCENE 9 — CHI SI MUOVE, CHI STA FERMO
-LUCA: Contessa, ho una proposta piccola: se Rosanna mi dà una torcia, io posso controllare la prima e la seconda porta-finestra, perché i vetri con questo vento sono il pericolo vero. Non esco, non apro, e non tocco niente: guardo soltanto che nessuno si avvicini alle vetrate.
-> 백작부인, 작은 제안이 하나 있어요. 로산나 씨가 손전등을 주면 첫 번째와 두 번째 프랑스식 창을 확인하겠어요, 이 바람에 유리가 진짜 위험이니까요. 나가지도 열지도 아무것도 만지지도 않고 아무도 유리창에 다가가지 않게만 볼게요.
-CONTESSA: Prenda la torcia, Ferrante, e la ringrazio: ha una mano ferma, e in una sala di venti persone spaventate ne basta una sola per dare coraggio a tutte. Rosanna, dai la torcia al signor Ferrante e siediti: sei in piedi da tre ore, e i morti, quando sono gentili, sanno aspettare.
-> 손전등을 받으세요, 페란테 씨, 고마워요. 손이 안 떨리는군요, 겁먹은 스무 명이 있는 홀에서는 한 사람만 있으면 모두에게 용기가 돼요. 로산나, 손전등을 페란테 씨에게 주고 앉아, 세 시간째 서 있잖니, 죽은 이들은 친절하면 기다릴 줄 알아.
-ROSANNA: Ecco la torcia, signor Ferrante, e Dio la benedica. Un'altra cosa che ho notato, mentre cercavo i fiammiferi: la porta di fianco al camino, quella dello studio della Contessa, era chiusa a chiave quando ho acceso il primo candelabro, e la chiave, signor Ferrante, a quest'ora, non so chi ce l'abbia.
-> 손전등 여기 있어요, 페란테 씨, 신의 축복이 있길. 성냥을 찾다 알아챈 게 하나 더 있는데, 벽난로 옆 문, 백작부인의 서재 문이 제가 첫 촛대를 켤 때 잠겨 있었어요. 그 열쇠를 지금 누가 갖고 있는지는 저도 몰라요.
-LUCA: Grazie, signora, e questo, mi permetta, lo tengo per me: una porta chiusa a chiave è una porta chiusa, e noi non apriamo le porte che non ci appartengono. Do un'occhiata ai vetri, e cammino piano, con la torcia bassa, perché la luce nel buio, se è alta, abbaglia chi la tiene.
-> 고마워요, 로산나 씨, 그리고 이건 제가 간직하겠어요. 잠긴 문은 잠긴 문이고 우리는 우리 것이 아닌 문을 열지 않으니까요. 유리창을 살펴볼게요, 천천히 걷고 손전등은 낮게 들겠어요, 어둠 속에서 높은 빛은 든 사람의 눈을 부시게 하니까요.
-CESARE: Sor Ferrante, sor Ferrante, un si spaventi, so' io, i' Cesare! Son tutto bagnato come un pulcino, ma i' gruppo un'è partito: l'è fradicio i' gasolio, e allora l'ho lasciato lì. La luce la tornerà da sé, quando i' fili dei' poggio si staccano, e' lo fanno sempre, dopo i' lampo grosso.
-> 페란테 씨, 페란테 씨, 놀라지 마세요, 나예요, 체사레! 병아리처럼 흠뻑 젖었는데 발전기는 안 켜졌어요, 경유가 젖어서요, 그냥 뒀죠. 언덕 전선이 떨어지면 전기는 저절로 돌아와요, 큰 번개 뒤엔 늘 그래요. (표준어로: non si spaventi, sono io, Cesare! Sono tutto bagnato come un pulcino, ma il gruppo non è partito: è fradicio il gasolio, e allora l'ho lasciato lì. La luce tornerà da sé, quando i fili del poggio si staccano, e lo fanno sempre, dopo il lampo grosso.)
-LUCA: Cesare, mi fa piacere sentirla: ha visto qualcuno nel cortile, o sotto il porticato, mentre veniva dal gruppo? Non è una domanda da inquirente: sono io che ho bisogno di sapere se qualcuno sta male fuori, con questo tempo, e se devo avvisare la Contessa.
-> 체사레 씨, 목소리를 들어 기쁩니다. 발전기에서 오시는 길에 안뜰이나 회랑 아래에서 누굴 보셨나요? 수사관의 질문이 아니고 이런 날씨에 밖에서 누가 아픈지, 백작부인께 알려야 하는지 알아야 해서요.
-CESARE: Un'ho visto nessuno, giovanotto, ma l'ho sentito, e questo l'è un'altra cosa: sotto i' portico dietro, i' sor dottore l'avea la torcia accesa e andava via di corsa, con la macchina in moto: e' m'ha fatto un cenno con la mano, come per dire «un c'è niente di che», ma e' non guardava in faccia.
-> 아무도 못 봤어요, 젊은이, 하지만 들었고 그건 또 다른 일이죠. 뒤쪽 회랑 아래에서 박사님이 손전등을 켜고 차에 시동을 건 채 달려가고 있었어요. 손짓으로 «별일 아냐»라고 하는 것 같았는데 얼굴은 안 보더군요. (표준어로: Non ho visto nessuno, giovanotto, ma ho sentito, e questa è un'altra cosa: ... il signor dottore aveva la torcia accesa e andava via di corsa, con la macchina in moto: mi ha fatto un cenno con la mano, come per dire «non c'è niente di che», ma non guardava in faccia.)
-LUCA: La ringrazio, Cesare, e glielo chiedo solo una volta, perché non voglio metterla in difficoltà: il dottore era a piedi o già in macchina? E lei, scusi, ha visto se era da solo?
-> 고맙습니다, 체사레 씨, 곤란하게 하고 싶지 않아 한 번만 여쭤볼게요. 박사님은 걸어서였나요, 이미 차 안이었나요? 그리고 혼자였는지 보셨나요?
-CESARE: Da solo, e dentro la macchina, che i' sor dottore la guida come una bara: piano, con la testa dritta. Ma questo, sor Ferrante, un lo dica alla Contessa, ché i' conto che mi piace di fare io e' lo sbaglio sempre; lo dica a lei come cosa sua.
-> 혼자였고 차 안이었어요, 박사님은 관 운전하듯 천천히 고개를 곧게 세우고 운전하시죠. 하지만 페란테 씨, 이건 백작부인께 제가 한 말이라고 하지 마세요, 제가 하는 셈은 늘 틀려서요. 부인께는 당신 일로 말씀하세요. (표준어로: Da solo, e dentro la macchina, che il signor dottore la guida come una bara: piano, con la testa dritta. Ma questo, signor Ferrante, non lo dica alla Contessa, ché il conto che mi piace fare io lo sbaglio sempre; lo dica a lei come cosa sua.)
-LUCA: Cesare, io dirò alla Contessa soltanto quello che ho visto io e sentito io: la porta, il passo, un motore, e una luce piccola verso la cappella. La parola di un altro la lascio a lui, e il suo nome non entra in nessuna storia che io racconti.
-> 체사레 씨, 저는 제가 본 것과 들은 것만 백작부인께 말씀드리겠어요. 문, 발소리, 엔진, 예배당 쪽의 작은 불빛. 다른 사람의 말은 그 사람에게 맡기고 당신 이름은 제가 이야기하는 어떤 사연에도 들어가지 않아요.
-CESARE: Vo' siete un uomo giusto, sor Ferrante: vi ho visto guardare le rose, a ottobre, come le guardavo io quando avevo vent'anni. E ora, se me lo permette, vado a prendere un'altra torcia per la Contessa, e un panno asciutto per don Alfredo, che e' trema come una foglia.
-> 당신은 올바른 사람이에요, 페란테 씨. 시월에 장미를 바라보는 걸 봤는데 제가 스무 살 때 바라보던 모습 같았어요. 이제 괜찮으시면 백작부인께 다른 손전등을, 잎처럼 떠는 돈 알프레도께 마른 천을 가져다드릴게요. (표준어로: Voi siete un uomo giusto, ...le guardavo io quando avevo vent'anni... un panno asciutto per don Alfredo, che trema come una foglia.)
-ALFREDO: Ferrante, la sua voce, adesso che è lontana, ha una calma diversa da prima: era una calma di chi sta tenendo la bocca chiusa. Capisco, non rispondo e non domando, perché l'unico peccato che non perdono a nessuno, nemmeno a me stesso, è quello di parlare quando si dovrebbe tacere.
-> 페란테 씨, 지금 멀리서 들리는 목소리는 아까와 다른 침착함이에요. 입을 다물고 있는 사람의 침착함이었어요. 이해해요, 대답하지도 묻지도 않겠어요. 제가 누구에게도, 저 자신에게조차 용서하지 않는 유일한 죄는 침묵해야 할 때 말하는 거니까요.
-LUCA: Don Alfredo, la ringrazio, e per la prima volta stasera mi pare che la sua mano che prega e la sua mano che trema siano d'accordo. Io conto: sei minuti e qualche secondo, un respiro lungo, e vedo, vicino al camino, una piccola fiamma che trema meno delle altre.
-> 돈 알프레도, 고맙습니다, 오늘 밤 처음으로 기도하는 손과 떠는 손이 의견이 맞는 것 같아요. 저는 세고 있어요. 육 분 몇 초, 긴 호흡 하나, 그리고 벽난로 곁에서 다른 불꽃보다 덜 떠는 작은 불꽃이 보입니다.
-CONTESSA: Signori, una parola prima che la luce torni, perché sento già il ronzio dei vecchi fili: questa sera nessuno ha fatto niente di male, e se qualcuno ha avuto paura, ha il diritto di dirlo. Chi, invece, ha aperto una porta che non era sua, dovrà dirlo a me, non qui, e non stasera: io ho una pazienza di quarant'anni.
-> 여러분, 불이 돌아오기 전에 한마디 하겠어요, 벌써 낡은 전선의 윙윙 소리가 들리니까요. 오늘 밤 아무도 나쁜 짓을 하지 않았고 겁이 났다면 말할 권리가 있어요. 반대로 자기 것이 아닌 문을 연 사람은 저에게 말해야 해요, 여기서도 오늘 밤에도 아니고요. 저는 사십 년의 인내심을 갖고 있어요.
-LUCA: Sei minuti e cinquanta secondi, Contessa: la luce, se il mio orecchio non sbaglia, torna fra pochissimo, e io sono già in piedi vicino alla mia sedia. Mi permetta soltanto di augurare buona fortuna a chi, in questa sala, ha qualcosa da spiegare.
-> 육 분 오십 초예요, 백작부인. 제 귀가 틀리지 않았다면 불은 곧 돌아오고 저는 이미 제 의자 곁에 서 있어요. 이 홀에서 설명할 것이 있는 분들께 행운을 빈다는 말씀만 드리겠습니다.
+LUCA: Contessa, ho una proposta piccola: se Rosanna mi dà una torcia, io posso controllare la prima e la seconda porta-finestra,
+> 백작부인, 작은 제안이 하나 있어요. 로산나 씨가 손전등을 주면 첫 번째와 두 번째 프랑스식 창을 확인하겠어요,
+LUCA: perché i vetri con questo vento sono il pericolo vero.
+> 이 바람에 유리가 진짜 위험이니까요.
+LUCA: Non esco, non apro, e non tocco niente: guardo soltanto che nessuno si avvicini alle vetrate.
+> 나가지도 열지도 아무것도 만지지도 않고 아무도 유리창에 다가가지 않게만 볼게요.
+CONTESSA: Prenda la torcia, Ferrante, e la ringrazio: ha una mano ferma,
+> 손전등을 받으세요, 페란테 씨, 고마워요.
+CONTESSA: e in una sala di venti persone spaventate ne basta una sola per dare coraggio a tutte.
+> 손이 안 떨리는군요, 겁먹은 스무 명이 있는 홀에서는 한 사람만 있으면 모두에게 용기가 돼요.
+CONTESSA: Rosanna, dai la torcia al signor Ferrante e siediti: sei in piedi da tre ore, e i morti, quando sono gentili, sanno aspettare.
+> 로산나, 손전등을 페란테 씨에게 주고 앉아, 세 시간째 서 있잖니, 죽은 이들은 친절하면 기다릴 줄 알아.
+ROSANNA: Ecco la torcia, signor Ferrante, e Dio la benedica.
+> 손전등 여기 있어요, 페란테 씨, 신의 축복이 있길.
+ROSANNA: Un'altra cosa che ho notato, mentre cercavo i fiammiferi: la porta di fianco al camino,
+> 성냥을 찾다 알아챈 게 하나 더 있는데, 벽난로 옆 문,
+ROSANNA: quella dello studio della Contessa, era chiusa a chiave quando ho acceso il primo candelabro, e la chiave,
+> 백작부인의 서재 문이 제가 첫 촛대를 켤 때 잠겨 있었어요.
+ROSANNA: signor Ferrante, a quest'ora, non so chi ce l'abbia.
+> 그 열쇠를 지금 누가 갖고 있는지는 저도 몰라요.
+LUCA: Grazie, signora, e questo, mi permetta, lo tengo per me: una porta chiusa a chiave è una porta chiusa,
+> 고마워요, 로산나 씨, 그리고 이건 제가 간직하겠어요. 잠긴 문은 잠긴 문이고 우리는
+LUCA: e noi non apriamo le porte che non ci appartengono.
+> 우리 것이 아닌 문을 열지 않으니까요.
+LUCA: Do un'occhiata ai vetri, e cammino piano, con la torcia bassa, perché la luce nel buio, se è alta, abbaglia chi la tiene.
+> 유리창을 살펴볼게요, 천천히 걷고 손전등은 낮게 들겠어요, 어둠 속에서 높은 빛은 든 사람의 눈을 부시게 하니까요.
+CESARE: Sor Ferrante, sor Ferrante, un si spaventi, so' io, i' Cesare!
+> 페란테 씨, 페란테 씨, 놀라지 마세요, 나예요, 체사레! 병아리처럼 흠뻑 젖었는데 발전기는 안 켜졌어요, 경유가 젖어서요, 그냥 뒀죠.
+CESARE: Son tutto bagnato come un pulcino, ma i' gruppo un'è partito: l'è fradicio i' gasolio, e allora l'ho lasciato lì.
+> 언덕 전선이 떨어지면 전기는 저절로 돌아와요, 큰 번개 뒤엔 늘 그래요. (표준어로: non si spaventi, sono io, Cesare! Sono tutto bagnato come un pulcino, ma il gruppo non è partito:
+CESARE: La luce la tornerà da sé, quando i' fili dei' poggio si staccano, e' lo fanno sempre, dopo i' lampo grosso.
+> è fradicio il gasolio, e allora l'ho lasciato lì. La luce tornerà da sé, quando i fili del poggio si staccano, e lo fanno sempre, dopo il lampo grosso.)
+LUCA: Cesare, mi fa piacere sentirla: ha visto qualcuno nel cortile, o sotto il porticato, mentre veniva dal gruppo?
+> 체사레 씨, 목소리를 들어 기쁩니다. 발전기에서 오시는 길에 안뜰이나 회랑 아래에서 누굴 보셨나요?
+LUCA: Non è una domanda da inquirente: sono io che ho bisogno di sapere se qualcuno sta male fuori,
+> 수사관의 질문이 아니고 이런 날씨에 밖에서 누가 아픈지,
+LUCA: con questo tempo, e se devo avvisare la Contessa.
+> 백작부인께 알려야 하는지 알아야 해서요.
+CESARE: Un'ho visto nessuno, giovanotto, ma l'ho sentito, e questo l'è un'altra cosa: sotto i' portico dietro,
+> 아무도 못 봤어요, 젊은이, 하지만 들었고 그건 또 다른 일이죠. 뒤쪽 회랑 아래에서 박사님이 손전등을 켜고 차에 시동을 건 채 달려가고 있었어요. 손짓으로 «별일 아냐»라고 하는 것 같았는데 얼굴은 안 보더군요.
+CESARE: i' sor dottore l'avea la torcia accesa e andava via di corsa, con la macchina in moto:
+> (표준어로: Non ho visto nessuno, giovanotto, ma ho sentito, e questa è un'altra cosa: ... il signor dottore aveva la torcia
+CESARE: e' m'ha fatto un cenno con la mano, come per dire «un c'è niente di che», ma e' non guardava in faccia.
+> accesa e andava via di corsa, con la macchina in moto: mi ha fatto un cenno con la mano, come per dire «non c'è niente di che», ma non guardava in faccia.)
+LUCA: La ringrazio, Cesare, e glielo chiedo solo una volta, perché non voglio metterla in difficoltà: il dottore era a piedi o già in macchina?
+> 고맙습니다, 체사레 씨, 곤란하게 하고 싶지 않아 한 번만 여쭤볼게요. 박사님은 걸어서였나요, 이미 차 안이었나요?
+LUCA: E lei, scusi, ha visto se era da solo?
+> 그리고 혼자였는지 보셨나요?
+CESARE: Da solo, e dentro la macchina, che i' sor dottore la guida come una bara: piano, con la testa dritta. Ma questo, sor Ferrante,
+> 혼자였고 차 안이었어요, 박사님은 관 운전하듯 천천히 고개를 곧게 세우고 운전하시죠. 하지만 페란테 씨, 이건 백작부인께 제가 한 말이라고 하지 마세요, 제가 하는 셈은 늘 틀려서요. 부인께는 당신 일로 말씀하세요. (표준어로: Da solo, e dentro la macchina, che il signor dottore
+CESARE: un lo dica alla Contessa, ché i' conto che mi piace di fare io e' lo sbaglio sempre; lo dica a lei come cosa sua.
+> la guida come una bara: piano, con la testa dritta. Ma questo, signor Ferrante, non lo dica alla Contessa, ché il conto che mi piace fare io lo sbaglio sempre; lo dica a lei come cosa sua.)
+LUCA: Cesare, io dirò alla Contessa soltanto quello che ho visto io e sentito io: la porta, il passo,
+> 체사레 씨, 저는 제가 본 것과 들은 것만 백작부인께 말씀드리겠어요.
+LUCA: un motore, e una luce piccola verso la cappella.
+> 문, 발소리, 엔진, 예배당 쪽의 작은 불빛.
+LUCA: La parola di un altro la lascio a lui, e il suo nome non entra in nessuna storia che io racconti.
+> 다른 사람의 말은 그 사람에게 맡기고 당신 이름은 제가 이야기하는 어떤 사연에도 들어가지 않아요.
+CESARE: Vo' siete un uomo giusto, sor Ferrante: vi ho visto guardare le rose, a ottobre, come le guardavo io quando avevo vent'anni.
+> 당신은 올바른 사람이에요, 페란테 씨. 시월에 장미를 바라보는 걸 봤는데 제가 스무 살 때 바라보던 모습 같았어요. 이제 괜찮으시면 백작부인께 다른 손전등을, 잎처럼 떠는 돈 알프레도께 마른 천을 가져다드릴게요.
+CESARE: E ora, se me lo permette, vado a prendere un'altra torcia per la Contessa, e un panno asciutto per don Alfredo, che e' trema come una foglia.
+> (표준어로: Voi siete un uomo giusto, ...le guardavo io quando avevo vent'anni... un panno asciutto per don Alfredo, che trema come una foglia.)
+ALFREDO: Ferrante, la sua voce, adesso che è lontana, ha una calma diversa da prima: era una calma di chi sta tenendo la bocca chiusa.
+> 페란테 씨, 지금 멀리서 들리는 목소리는 아까와 다른 침착함이에요. 입을 다물고 있는 사람의 침착함이었어요.
+ALFREDO: Capisco, non rispondo e non domando, perché l'unico peccato che non perdono a nessuno, nemmeno a me stesso,
+> 이해해요, 대답하지도 묻지도 않겠어요. 제가 누구에게도, 저 자신에게조차 용서하지 않는 유일한
+ALFREDO: è quello di parlare quando si dovrebbe tacere.
+> 죄는 침묵해야 할 때 말하는 거니까요.
+LUCA: Don Alfredo, la ringrazio, e per la prima volta stasera mi pare che la sua mano che prega e la sua mano che trema siano d'accordo.
+> 돈 알프레도, 고맙습니다, 오늘 밤 처음으로 기도하는 손과 떠는 손이 의견이 맞는 것 같아요. 저는 세고 있어요.
+LUCA: Io conto: sei minuti e qualche secondo, un respiro lungo, e vedo, vicino al camino, una piccola fiamma che trema meno delle altre.
+> 육 분 몇 초, 긴 호흡 하나, 그리고 벽난로 곁에서 다른 불꽃보다 덜 떠는 작은 불꽃이 보입니다.
+CONTESSA: Signori, una parola prima che la luce torni, perché sento già il ronzio dei vecchi fili:
+> 여러분, 불이 돌아오기 전에 한마디 하겠어요, 벌써 낡은 전선의 윙윙 소리가 들리니까요.
+CONTESSA: questa sera nessuno ha fatto niente di male, e se qualcuno ha avuto paura, ha il diritto di dirlo.
+> 오늘 밤 아무도 나쁜 짓을 하지 않았고 겁이 났다면 말할 권리가 있어요.
+CONTESSA: Chi, invece, ha aperto una porta che non era sua, dovrà dirlo a me, non qui,
+> 반대로 자기 것이 아닌 문을 연 사람은 저에게 말해야 해요, 여기서도 오늘 밤에도 아니고요.
+CONTESSA: e non stasera: io ho una pazienza di quarant'anni.
+> 저는 사십 년의 인내심을 갖고 있어요.
+LUCA: Sei minuti e cinquanta secondi, Contessa: la luce, se il mio orecchio non sbaglia, torna fra pochissimo,
+> 육 분 오십 초예요, 백작부인. 제 귀가 틀리지 않았다면 불은 곧 돌아오고
+LUCA: e io sono già in piedi vicino alla mia sedia.
+> 저는 이미 제 의자 곁에 서 있어요.
+LUCA: Mi permetta soltanto di augurare buona fortuna a chi, in questa sala, ha qualcosa da spiegare.
+> 이 홀에서 설명할 것이 있는 분들께 행운을 빈다는 말씀만 드리겠습니다.
 
 # SCENE 10 — LA LANTERNA SULLA SEDIA
-ROSANNA: Ecco, la luce! Sia lodato il cielo, e anche la signora Bruna del bar, che l'aveva detto: tutte le lampade insieme, e il frigorifero che ricomincia a tossire. Signori, un applauso piccolo per la corrente, e uno grande per la Contessa, che non ha mai alzato la voce.
-> 불이에요! 하늘에 찬양을, 그리고 그렇게 말한 바 사장님께도요. 모든 등이 한꺼번에 켜지고 냉장고가 다시 기침을 시작했어요. 여러분, 전기에는 작은 박수를, 한 번도 목소리를 높이지 않은 백작부인께는 큰 박수를 보내요.
-CONTESSA: Basta applausi, Rosanna, che i morti sono già abbastanza commossi. Signori, ci vuole un respiro e un bicchiere d'acqua: tra un quarto d'ora il caffè con i cantucci che restano, e nessuno, vi prego, dica a nessuno che ha avuto paura: ne facciamo un ricordo, non una notizia.
-> 박수는 그만, 로산나, 죽은 이들이 이미 충분히 감동했어요. 여러분, 숨 한 번과 물 한 잔이 필요해요. 십오 분 뒤에 남은 칸투치와 커피예요. 부탁이니 겁먹었다는 말은 아무에게도 하지 마세요, 소식이 아니라 추억으로 만들겠어요.
-MATTEO: Che sollievo, che sollievo! Ferrante, ero sicuro che lei avesse in tasca una candela, e invece ha avuto soltanto una torcia e un tovagliolo: lei è un uomo molto più misterioso di quanto sembri, e dico questo con grande simpatia.
-> 정말 다행이에요, 다행이에요! 페란테 씨, 주머니에 초가 있을 줄 알았는데 손전등과 냅킨뿐이었네요. 겉보기보다 훨씬 신비로운 분이라고 호감을 담아 말씀드려요.
-LUCA: Dottor Rinaldi, il mistero è soltanto la scarsa illuminazione del suo punto di vista: mi dia un attimo, che guardo i vetri. Contessa, scusi, la prima porta-finestra è intatta, la seconda anche, ma la terza ha il vetro in basso incrinato, e fuori, nell'aiuola, la luce del portico mostra qualcosa che, da qui, non mi piace.
-> 리날디 씨, 신비는 시점의 조명이 부족해서일 뿐이에요. 잠깐만요, 유리를 볼게요. 백작부인, 실례합니다, 첫 번째 프랑스식 창은 멀쩡하고 두 번째도 그런데 세 번째는 아래 유리에 금이 갔고 밖의 화단에서 회랑의 불빛이 여기서 보기엔 마음에 안 드는 걸 보여 줘요.
-ROSANNA: Madonna santa, il rosaio! Le rose nere, le sue signore, signora Contessa: l'aiuola grande è pestata, i rami spezzati, il bosso schiacciato come da una mandria, e la terra, dove c'era il tappeto di foglie, è un impasto di fango e di impronte. Chi può aver fatto una cosa così in sette minuti?
-> 맙소사, 장미 정원이! 검은 장미들, 부인의 숙녀들, 백작부인님. 큰 화단이 짓밟혔고 가지는 부러지고 회양목은 소 떼가 지나간 듯 뭉개졌어요, 낙엽 융단이 있던 땅은 진흙과 발자국 반죽이에요. 칠 분 만에 누가 이런 짓을 할 수 있죠?
-CONTESSA: Rosanna, calma, e chiudi per piacere le imposte: non voglio che le rose siano guardate da tutti, ora che soffrono. Ferrante, venga con me un istante accanto alla finestra, e mi dica che cosa vede, con quegli occhi che non toccano.
-> 로산나, 침착해, 부탁이니 덧문을 닫아 줘. 지금 아픈 장미를 모두가 바라보는 걸 원치 않아. 페란테 씨, 잠깐 창가로 와서 만지지 않는 눈으로 보이는 걸 말해 줘요.
-LUCA: Vedo un'aiuola pestata in due punti, Contessa: uno largo, vicino al vetro, e uno stretto, verso la cappella; non mi azzardo a dire di più, perché non so se sono impronte, e di chi, e a che ora. Vedo anche che nessuno, adesso, vi si è avvicinato, e che la cappella, da qui, ha la lanterna accesa: la lanterna del portico, non la piccola.
-> 화단이 두 군데 짓밟힌 게 보여요, 백작부인. 하나는 유리 가까이의 넓은 곳이고 하나는 예배당 쪽의 좁은 곳이에요. 그 이상은 감히 말하지 않겠어요. 발자국인지, 누구의 것인지, 몇 시인지 모르니까요. 지금은 아무도 가까이 가지 않았고 예배당 쪽 회랑의 등불은 켜져 있지만 작은 등불은 아니에요.
-PELLEGATTA: Contessa, perdoni il ritardo e il fango, e anche il cappotto: sono tornato dal contatore e dalla strada, perché dovevo controllare se la linea era caduta davvero, e ho incontrato nel mezzo una pozzanghera con un sorriso. Ma, santo cielo, che cosa è successo al rosaio?
-> 백작부인, 늦은 것과 진흙과 외투를 용서해 주십시오. 계량기와 길에서 돌아왔는데 선이 정말 끊어졌는지 확인해야 했고 도중에 웃는 얼굴의 웅덩이를 만났습니다. 그런데 맙소사, 장미 정원에 무슨 일이 있었죠?
-CONTESSA: Dottor Pellegatta, benvenuto, e vedo che il suo cappotto è asciutto fino alla spalla, ma bagnato soltanto sulle maniche: strano, per un uomo che ha camminato sotto una pioggia così forte. Ne parleremo domani, con calma, e con il caffè: ora, per piacere, si sieda, e beva un bicchiere d'acqua prima di mentire a qualcuno.
-> 펠레가타 박사, 어서 오세요. 외투가 어깨까지는 말랐는데 소매만 젖었네요, 이렇게 센 비 속을 걸은 사람치고는 이상하군요. 내일 침착하게 커피와 함께 이야기해요. 이제 앉아서 누군가에게 거짓말하기 전에 물 한 잔 드세요.
-ROSANNA: Signor Ferrante, mi scusi, il suo posto: sulla sedia, proprio sul tovagliolo piegato in tre, c'è una cosa che prima non c'era. Una piccola lanterna di latta annerita, con il vetro appannato e una candela spenta da poco: la cera, se la tocco, è ancora tiepida.
-> 페란테 씨, 실례합니다, 자리요. 의자 위, 세 번 접힌 냅킨 바로 위에 아까는 없던 게 있어요. 검게 그을린 작은 양철 등불이고 유리는 김이 서렸고 초는 방금 꺼졌어요, 만지면 밀랍이 아직 따뜻해요.
-LUCA: Non la tocchi, per favore, Rosanna: la lasci dov'è, con la sua cera tiepida, e la sua piccola ombra sul tovagliolo. Contessa, la lanterna è sulla mia sedia, e io ero a tre passi, dietro la colonna, a contare: qualcuno è passato vicino a me, nel buio, e ha lasciato questa, e non l'ho sentito.
-> 만지지 마세요, 로산나 씨, 따뜻한 밀랍과 냅킨 위의 작은 그림자와 함께 그대로 두세요. 백작부인, 등불이 제 의자 위에 있는데 저는 세 걸음 떨어진 기둥 뒤에서 세고 있었어요. 누군가 어둠 속에서 제 곁을 지나 이걸 두고 갔는데 저는 듣지 못했어요.
-CONTESSA: Una lanterna sulla sedia, Ferrante: in questa casa, da quarant'anni, si lascia soltanto a chi è atteso, e non l'ho lasciata io. Domattina, prima di partire, venga a salutarmi in giardino: voglio mostrarle quello che le rose hanno visto, e chiederle che cosa, secondo lei, hanno voluto dire.
-> 의자 위의 등불이라, 페란테 씨. 이 집에서 사십 년 동안 그건 기다리던 사람에게만 두는 것이었고, 제가 두지 않았어요. 내일 아침 떠나기 전에 정원으로 인사하러 오세요, 장미가 본 것을 보여 드리고 그것이 무슨 뜻이었다고 생각하는지 묻고 싶어요.
+ROSANNA: Ecco, la luce! Sia lodato il cielo, e anche la signora Bruna del bar, che l'aveva detto: tutte le lampade insieme,
+> 불이에요! 하늘에 찬양을, 그리고 그렇게 말한 바 사장님께도요. 모든 등이 한꺼번에 켜지고
+ROSANNA: e il frigorifero che ricomincia a tossire.
+> 냉장고가 다시 기침을 시작했어요.
+ROSANNA: Signori, un applauso piccolo per la corrente, e uno grande per la Contessa, che non ha mai alzato la voce.
+> 여러분, 전기에는 작은 박수를, 한 번도 목소리를 높이지 않은 백작부인께는 큰 박수를 보내요.
+CONTESSA: Basta applausi, Rosanna, che i morti sono già abbastanza commossi. Signori, ci vuole un respiro e un bicchiere d'acqua:
+> 박수는 그만, 로산나, 죽은 이들이 이미 충분히 감동했어요. 여러분, 숨 한 번과 물 한 잔이 필요해요.
+CONTESSA: tra un quarto d'ora il caffè con i cantucci che restano, e nessuno, vi prego,
+> 십오 분 뒤에 남은 칸투치와 커피예요.
+CONTESSA: dica a nessuno che ha avuto paura: ne facciamo un ricordo, non una notizia.
+> 부탁이니 겁먹었다는 말은 아무에게도 하지 마세요, 소식이 아니라 추억으로 만들겠어요.
+MATTEO: Che sollievo, che sollievo! Ferrante, ero sicuro che lei avesse in tasca una candela,
+> 정말 다행이에요, 다행이에요! 페란테 씨,
+MATTEO: e invece ha avuto soltanto una torcia e un tovagliolo:
+> 주머니에 초가 있을 줄 알았는데 손전등과 냅킨뿐이었네요.
+MATTEO: lei è un uomo molto più misterioso di quanto sembri, e dico questo con grande simpatia.
+> 겉보기보다 훨씬 신비로운 분이라고 호감을 담아 말씀드려요.
+LUCA: Dottor Rinaldi, il mistero è soltanto la scarsa illuminazione del suo punto di vista: mi dia un attimo, che guardo i vetri.
+> 리날디 씨, 신비는 시점의 조명이 부족해서일 뿐이에요. 잠깐만요, 유리를 볼게요. 백작부인, 실례합니다,
+LUCA: Contessa, scusi, la prima porta-finestra è intatta, la seconda anche,
+> 첫 번째 프랑스식 창은 멀쩡하고 두 번째도
+LUCA: ma la terza ha il vetro in basso incrinato, e fuori, nell'aiuola,
+> 그런데 세 번째는 아래 유리에 금이 갔고 밖의 화단에서
+LUCA: la luce del portico mostra qualcosa che, da qui, non mi piace.
+> 회랑의 불빛이 여기서 보기엔 마음에 안 드는 걸 보여 줘요.
+ROSANNA: Madonna santa, il rosaio! Le rose nere, le sue signore, signora Contessa: l'aiuola grande è pestata, i rami spezzati,
+> 맙소사, 장미 정원이! 검은 장미들, 부인의 숙녀들, 백작부인님.
+ROSANNA: il bosso schiacciato come da una mandria, e la terra, dove c'era il tappeto di foglie,
+> 큰 화단이 짓밟혔고 가지는 부러지고 회양목은 소 떼가 지나간 듯 뭉개졌어요,
+ROSANNA: è un impasto di fango e di impronte. Chi può aver fatto una cosa così in sette minuti?
+> 낙엽 융단이 있던 땅은 진흙과 발자국 반죽이에요. 칠 분 만에 누가 이런 짓을 할 수 있죠?
+CONTESSA: Rosanna, calma, e chiudi per piacere le imposte: non voglio che le rose siano guardate da tutti, ora che soffrono.
+> 로산나, 침착해, 부탁이니 덧문을 닫아 줘. 지금 아픈 장미를 모두가 바라보는 걸 원치 않아.
+CONTESSA: Ferrante, venga con me un istante accanto alla finestra, e mi dica che cosa vede, con quegli occhi che non toccano.
+> 페란테 씨, 잠깐 창가로 와서 만지지 않는 눈으로 보이는 걸 말해 줘요.
+LUCA: Vedo un'aiuola pestata in due punti, Contessa: uno largo, vicino al vetro, e uno stretto, verso la cappella;
+> 화단이 두 군데 짓밟힌 게 보여요, 백작부인. 하나는 유리 가까이의 넓은 곳이고
+LUCA: non mi azzardo a dire di più, perché non so se sono impronte, e di chi, e a che ora.
+> 하나는 예배당 쪽의 좁은 곳이에요. 그 이상은 감히 말하지 않겠어요. 발자국인지, 누구의 것인지,
+LUCA: Vedo anche che nessuno, adesso, vi si è avvicinato, e che la cappella, da qui,
+> 몇 시인지 모르니까요. 지금은 아무도 가까이 가지 않았고 예배당
+LUCA: ha la lanterna accesa: la lanterna del portico, non la piccola.
+> 쪽 회랑의 등불은 켜져 있지만 작은 등불은 아니에요.
+PELLEGATTA: Contessa, perdoni il ritardo e il fango, e anche il cappotto: sono tornato dal contatore e dalla strada,
+> 백작부인, 늦은 것과 진흙과 외투를 용서해 주십시오. 계량기와 길에서 돌아왔는데
+PELLEGATTA: perché dovevo controllare se la linea era caduta davvero, e ho incontrato nel mezzo una pozzanghera con un sorriso.
+> 선이 정말 끊어졌는지 확인해야 했고 도중에 웃는 얼굴의 웅덩이를 만났습니다.
+PELLEGATTA: Ma, santo cielo, che cosa è successo al rosaio?
+> 그런데 맙소사, 장미 정원에 무슨 일이 있었죠?
+CONTESSA: Dottor Pellegatta, benvenuto, e vedo che il suo cappotto è asciutto fino alla spalla,
+> 펠레가타 박사, 어서 오세요.
+CONTESSA: ma bagnato soltanto sulle maniche: strano, per un uomo che ha camminato sotto una pioggia così forte.
+> 외투가 어깨까지는 말랐는데 소매만 젖었네요, 이렇게 센 비 속을 걸은 사람치고는 이상하군요.
+CONTESSA: Ne parleremo domani, con calma, e con il caffè: ora, per piacere, si sieda, e beva un bicchiere d'acqua prima di mentire a qualcuno.
+> 내일 침착하게 커피와 함께 이야기해요. 이제 앉아서 누군가에게 거짓말하기 전에 물 한 잔 드세요.
+ROSANNA: Signor Ferrante, mi scusi, il suo posto: sulla sedia, proprio sul tovagliolo piegato in tre, c'è una cosa che prima non c'era.
+> 페란테 씨, 실례합니다, 자리요. 의자 위, 세 번 접힌 냅킨 바로 위에 아까는 없던 게 있어요.
+ROSANNA: Una piccola lanterna di latta annerita, con il vetro appannato e una candela spenta da poco: la cera, se la tocco, è ancora tiepida.
+> 검게 그을린 작은 양철 등불이고 유리는 김이 서렸고 초는 방금 꺼졌어요, 만지면 밀랍이 아직 따뜻해요.
+LUCA: Non la tocchi, per favore, Rosanna: la lasci dov'è, con la sua cera tiepida, e la sua piccola ombra sul tovagliolo.
+> 만지지 마세요, 로산나 씨, 따뜻한 밀랍과 냅킨 위의 작은 그림자와 함께 그대로 두세요.
+LUCA: Contessa, la lanterna è sulla mia sedia, e io ero a tre passi, dietro la colonna, a contare:
+> 백작부인, 등불이 제 의자 위에 있는데 저는 세 걸음 떨어진 기둥 뒤에서 세고 있었어요.
+LUCA: qualcuno è passato vicino a me, nel buio, e ha lasciato questa, e non l'ho sentito.
+> 누군가 어둠 속에서 제 곁을 지나 이걸 두고 갔는데 저는 듣지 못했어요.
+CONTESSA: Una lanterna sulla sedia, Ferrante: in questa casa, da quarant'anni, si lascia soltanto a chi è atteso, e non l'ho lasciata io.
+> 의자 위의 등불이라, 페란테 씨. 이 집에서 사십 년 동안 그건 기다리던 사람에게만 두는 것이었고, 제가 두지 않았어요.
+CONTESSA: Domattina, prima di partire, venga a salutarmi in giardino: voglio mostrarle quello che le rose hanno visto,
+> 내일 아침 떠나기 전에 정원으로 인사하러 오세요, 장미가 본 것을 보여 드리고
+CONTESSA: e chiederle che cosa, secondo lei, hanno voluto dire.
+> 그것이 무슨 뜻이었다고 생각하는지 묻고 싶어요.
 
-LUCA: Contessa, domani sarò puntuale, ma mi permetta una sola domanda stasera, e non è una domanda da curioso: chi, in questa casa, può accendere una lanterna di latta, metterla su una sedia e sparire in una sala buia senza che nessuno senta un passo? Io, con le mie orecchie, ho contato sette minuti e non ho sentito niente.
-> 백작부인, 내일은 정시에 오겠어요, 하지만 오늘 밤 질문 하나만 허락해 주세요, 호기심 많은 사람의 질문이 아니에요. 이 집에서 누가 양철 등불을 켜서 의자 위에 두고 아무도 발소리를 듣지 못한 채 어두운 홀에서 사라질 수 있나요? 저는 제 귀로 칠 분을 세었는데 아무 소리도 못 들었어요.
-CONTESSA: La domanda è giusta, e la risposta è una che non mi piace: ci sono tre persone, in questa casa, che conoscono ogni asse del pavimento, e una non è in questa sala. Ma stasera non faccio nomi, perché i nomi, di notte, si rompono come i rami del rosaio.
-> 질문이 좋고 대답은 제가 좋아하지 않는 것이에요. 이 집에는 바닥 널 하나하나를 아는 사람이 셋 있고 그중 하나는 이 홀에 없어요. 하지만 오늘 밤은 이름을 말하지 않겠어요, 밤의 이름은 장미 가지처럼 부러지니까요.
-ALFREDO: Ferrante, un'ultima cosa da vecchio confessore, e poi la lascio in pace: una lanterna sulla sedia di un ospite, in una casa come questa, è un regalo o una minaccia, e il modo di capirlo è guardare chi la guarda. Guardi la sala: ora che la luce è tornata, chi non sta guardando la sua sedia?
-> 페란테 씨, 늙은 고해 신부의 마지막 한마디를 하고 쉬게 해 드리겠어요. 이런 집에서 손님 의자 위의 등불은 선물이거나 위협이고, 그걸 알아내는 방법은 그것을 바라보는 사람을 바라보는 거예요. 홀을 보세요, 불이 돌아온 지금 당신 의자를 보지 않는 사람이 누구인가요?
-LUCA: Don Alfredo, lo farò, ma con lo stile di sempre: non accuso, non indago, e non tocco. Prendo la mia torcia, la rimetto sul camino, e metto il tovagliolo piegato in tre, come promesso, dove l'avevo lasciato: se qualcuno ha scelto la mia sedia per parlarmi, io, per ora, ascolto in silenzio.
-> 돈 알프레도, 그렇게 하겠어요, 하지만 늘 하던 방식으로요. 비난하지도 캐지도 만지지도 않아요. 손전등을 벽난로에 돌려놓고 약속대로 냅킨을 세 번 접어 두었던 자리에 두겠어요. 누군가 말을 걸려고 제 의자를 골랐다면 저는 지금은 조용히 듣겠어요.
+LUCA: Contessa, domani sarò puntuale, ma mi permetta una sola domanda stasera, e non è una domanda da curioso:
+> 백작부인, 내일은 정시에 오겠어요, 하지만 오늘 밤 질문 하나만 허락해 주세요,
+LUCA: chi, in questa casa, può accendere una lanterna di latta,
+> 호기심 많은 사람의 질문이 아니에요.
+LUCA: metterla su una sedia e sparire in una sala buia senza che nessuno senta un passo?
+> 이 집에서 누가 양철 등불을 켜서 의자 위에 두고 아무도 발소리를 듣지 못한 채 어두운 홀에서 사라질 수 있나요?
+LUCA: Io, con le mie orecchie, ho contato sette minuti e non ho sentito niente.
+> 저는 제 귀로 칠 분을 세었는데 아무 소리도 못 들었어요.
+CONTESSA: La domanda è giusta, e la risposta è una che non mi piace: ci sono tre persone,
+> 질문이 좋고 대답은 제가 좋아하지 않는 것이에요.
+CONTESSA: in questa casa, che conoscono ogni asse del pavimento, e una non è in questa sala.
+> 이 집에는 바닥 널 하나하나를 아는 사람이 셋 있고 그중 하나는 이 홀에 없어요.
+CONTESSA: Ma stasera non faccio nomi, perché i nomi, di notte, si rompono come i rami del rosaio.
+> 하지만 오늘 밤은 이름을 말하지 않겠어요, 밤의 이름은 장미 가지처럼 부러지니까요.
+ALFREDO: Ferrante, un'ultima cosa da vecchio confessore, e poi la lascio in pace:
+> 페란테 씨, 늙은 고해 신부의 마지막 한마디를 하고 쉬게 해 드리겠어요.
+ALFREDO: una lanterna sulla sedia di un ospite, in una casa come questa, è un regalo o una minaccia,
+> 이런 집에서 손님 의자 위의 등불은 선물이거나 위협이고,
+ALFREDO: e il modo di capirlo è guardare chi la guarda.
+> 그걸 알아내는 방법은 그것을 바라보는 사람을 바라보는 거예요.
+ALFREDO: Guardi la sala: ora che la luce è tornata, chi non sta guardando la sua sedia?
+> 홀을 보세요, 불이 돌아온 지금 당신 의자를 보지 않는 사람이 누구인가요?
+LUCA: Don Alfredo, lo farò, ma con lo stile di sempre: non accuso, non indago, e non tocco.
+> 돈 알프레도, 그렇게 하겠어요, 하지만 늘 하던 방식으로요. 비난하지도 캐지도 만지지도 않아요.
+LUCA: Prendo la mia torcia, la rimetto sul camino, e metto il tovagliolo piegato in tre, come promesso,
+> 손전등을 벽난로에 돌려놓고 약속대로 냅킨을 세 번 접어 두었던 자리에 두겠어요.
+LUCA: dove l'avevo lasciato: se qualcuno ha scelto la mia sedia per parlarmi, io, per ora, ascolto in silenzio.
+> 누군가 말을 걸려고 제 의자를 골랐다면 저는 지금은 조용히 듣겠어요.
 
 # EXPRESSIONS
 la notte dei morti | 죽은 이들의 밤(11월 1~2일 전야) | 할로윈 대신 쓰는 전통 표현

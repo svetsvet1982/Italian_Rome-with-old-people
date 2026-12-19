@@ -447,3 +447,7 @@
   - 10부: Carrera 성별(il dottor vs la dottoressa), 1화 «quattro parole» 실제 5단어, 11화 «quattro giorni lavorativi» vs 3일, 8화 작곡 연수(60/40년), 7화 Venturi 그림 구매 모순.
   - 11부: 2화 연령대 범위, 6화 Carrera tu/Lei 혼용, 10화 Aldo 30년 vs 한국어 40년, 13화 vs 14화 Sanvitale 가택수색 설정, 15화 trenta vs trentadue 편지.
   - 연속 동일 화자 턴 점검 필요: 2부16·17화, 8부1화, 9부7·8화, 11부1화. 2부18화 Donati 소령 vs 한국어 «하사관».
+
+### 말하기 연습용 짧은 턴 변환(전체)
+- 규칙: 한 턴 1~2문장(약 20단어 이내). 검증: 4단어 미만 턴 ≤15%, 평균 ≥7단어, 30단어 초과 턴 금지.
+- 1~5부는 LLM으로 청자 반응을 넣어 재구성, 6부 3화~11부는 `tools/split_turns.py`로 기계 분할(동일 화자 연속 턴, 반응 없음).

@@ -7,7 +7,7 @@ subtitle: 2월 4일 목요일 나폴리 — 아순타의 바에서 스폴리아�
 level: A2 일상 + B1 서사 + B2 전문(전달책 사슬 추적과 합법적 관찰)
 setting: 2월 4일(목) 08:00 바 «Il Vesuvio»(via dei Mille) → 09:30 허가·준비 → 11:00 택배 영수증 읽기 → 13:00 점심 → 15:00 맞은편 바 창가 잠복 → 17:30 공공 CCTV 확인 → 18:15 성당 방문 → 21:00 토디와 전화
 technique: 전달책 사슬 추적 — ① 수거 지점·중계 지점·최종 지점을 «세 개의 점»으로 나눠 그린다 ② 소포의 모양(크기·무게·포장)과 운송장·영수증 번호의 규칙을 읽는다 ③ 배달원이 돌아가며 바뀌어도 «경로의 리듬»은 남는다 ④ 공공장소의 CCTV는 검사의 허가를 통해서만 요청한다 ⑤ 관찰만 하고, 접근하거나 열어 보거나 따라 들어가지 않는다
-note: 목요일 아침, 나폴리의 팀은 마리아가 밀라노에서 온 매달의 지불이 택배 회사 «코리에리 델 골포»를 거쳐 나폴리의 한 주소로 간다는 사실을 따라가고, 난도의 고향 사람 아순타가 동네 지식을 보탭니다. 전달책 사슬 추적은 수거·중계·최종 지점을 나누고 소포의 모양과 영수증의 규칙을 읽어 길을 그리는 기술이며, 관찰은 공공장소에서만 합법적으로 합니다. 모든 인물과 기관은 허구이며 실제와 무관합니다. 표현 초점: 소포·배송 표현(il pacco, la ricevuta, il ritiro, la consegna), 관찰 표현(tenere d'occhio, a distanza), 나폴리 일상 표현.
+note: 목요일 아침, 나폴리의 팀은 마리아가 밀라노에서 온 매달의 지불이 택배 회사 «코리에리 델 골포»를 거쳐 나폴리의 한 주소로 간다는 사실을 따라가고, 난도의 고향 사람 아순타가 동네 지식을 보탭니다. 전달책 사슬 추적은 수거·중계·최종 지점을 나누고 소포의 모양과 영수증의 규칙을 읽어 길을 그리는 기술이며, 관찰은 공공장소에서만 합법적으로 합니다. 모든 인물과 기관은 허구이며 실제와 무관합니다. 표현 초점: 소포·배송 표현(il pacco, la ricevuta, il ritiro, la consegna), 관찰 표현(tenere d'occhio, a distanza), 나폴리 일상 표현. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다.
 next: 8부 «Il Libro dei Ricatti» 9화: 2월 11일 목요일. 성구실의 등불 조각 뒤에서 이름 하나가 올라옵니다. 팀은 성당과 «조합» 사이의 오래된 연결을 합법적인 기록으로만 따라가고, 누군가 장부의 다른 쪽을 열려고 합니다.
 
 # CAST
@@ -26,434 +26,982 @@ TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 전화로 
 ALDO | 알도 베네데티 — 루카의 아버지, 극장 대사를 인용함
 
 # SCENE 1 — COLAZIONE AL VESUVIO [일상]
-ASSUNTA: Ué, eccoli qua, i miei romani con la faccia di chi ha dormito poco e pensato troppo! Sedetevi, che le sfogliatelle sono uscite dal forno di Gaetano venti minuti fa, e una sfogliatella fredda a Napoli è peccato mortale, almeno tre Ave Maria.
-> 어머, 저기 오네, 잠은 적게 자고 생각은 너무 많이 한 얼굴의 로마 사람들! 앉아요, 가에타노네 오븐에서 스폴리아텔라가 스무 분 전에 나왔어요. 식은 스폴리아텔라는 나폴리에선 대죄라 적어도 아베 마리아 세 번이에요.
+ASSUNTA: Ué, eccoli qua, i miei romani con la faccia di chi ha dormito poco e pensato troppo!
+> 어머, 저기 오네, 잠은 적게 자고 생각은 너무 많이 한 얼굴의 로마 사람들!
+ASSUNTA: Sedetevi, che le sfogliatelle sono uscite dal forno di Gaetano venti minuti fa,
+> 앉아요, 가에타노네 오븐에서 스폴리아텔라가 스무 분 전에 나왔어요.
+ASSUNTA: e una sfogliatella fredda a Napoli è peccato mortale, almeno tre Ave Maria.
+> 식은 스폴리아텔라는 나폴리에선 대죄라 적어도 아베 마리아 세 번이에요.
 
-NANDO: Assunta, maestra mia, io qui ho fatto due anni di terza media con lei e mi ricordo ancora la bacchetta sul tavolo. Per me una frolla e un caffè, e per il dottor Luca una riccia, perché a un uomo che pensa troppo serve il burro.
-> 아순타 선생님, 저는 여기서 선생님과 중학교 3학년을 두 번 했고 책상 위의 회초리가 아직 기억나요. 저는 프롤라 하나와 커피요, 루카 박사님께는 리차를 주세요. 생각이 너무 많은 사람에게는 버터가 필요하니까요.
+NANDO: Assunta, maestra mia, io qui ho fatto due anni di terza media con lei e mi ricordo ancora la bacchetta sul tavolo.
+> 아순타 선생님, 저는 여기서 선생님과 중학교 3학년을 두 번 했고 책상 위의 회초리가 아직 기억나요.
+NANDO: Per me una frolla e un caffè, e per il dottor Luca una riccia, perché a un uomo che pensa troppo serve il burro.
+> 저는 프롤라 하나와 커피요, 루카 박사님께는 리차를 주세요. 생각이 너무 많은 사람에게는 버터가 필요하니까요.
 
-ASSUNTA: Due volte la terza, Ferdinando, e la seconda l'hai fatta perché ti piaceva la panchina vicino al cancello, non perché non capivi. Con la bacchetta non ti ho mai toccato, l'ho solo battuta sul banco quando dicevi «guagliò» in mezzo ai congiuntivi.
-> 3학년을 두 번 했지, 페르디난도. 그리고 두 번째는 이해를 못 해서가 아니라 교문 옆 벤치가 마음에 들어서였어. 회초리로 건드린 적은 없고 네가 접속법 한가운데 «guagliò»라고 할 때 책상을 두드렸을 뿐이야.
+ASSUNTA: Due volte la terza, Ferdinando, e la seconda l'hai fatta perché ti piaceva la panchina vicino al cancello, non perché non capivi.
+> 3학년을 두 번 했지, 페르디난도. 그리고 두 번째는 이해를 못 해서가 아니라 교문 옆 벤치가 마음에 들어서였어.
+ASSUNTA: Con la bacchetta non ti ho mai toccato, l'ho solo battuta sul banco quando dicevi «guagliò» in mezzo ai congiuntivi.
+> 회초리로 건드린 적은 없고 네가 접속법 한가운데 «guagliò»라고 할 때 책상을 두드렸을 뿐이야.
 
-LUCA: Per me un caffè lungo e una sfogliatella riccia, grazie, Assunta, e non ti preoccupare per il burro: oggi il pensiero lo porta Maria, io devo solo ascoltare. Il bar è sempre pieno così, di mattina?
-> 저는 룽고 커피 하나와 리차 스폴리아텔라요, 고마워요 아순타. 버터는 걱정 마세요, 오늘 생각은 마리아가 가져오고 저는 듣기만 하면 되니까요. 아침엔 늘 이렇게 바가 붐비나요?
+LUCA: Per me un caffè lungo e una sfogliatella riccia, grazie, Assunta, e non ti preoccupare per il burro:
+> 저는 룽고 커피 하나와 리차 스폴리아텔라요, 고마워요 아순타. 버터는 걱정 마세요,
+LUCA: oggi il pensiero lo porta Maria, io devo solo ascoltare. Il bar è sempre pieno così, di mattina?
+> 오늘 생각은 마리아가 가져오고 저는 듣기만 하면 되니까요. 아침엔 늘 이렇게 바가 붐비나요?
 
-ASSUNTA: Sempre, caro, fra le sette e le nove passa mezzo quartiere, e da dietro il banco sento tutto: chi ha litigato, chi si sposa, chi non paga il condominio. Per questo ti dico che un bar buono è un archivio con il caffè, e io, in quarant'anni di scuola e dodici di bar, non ho mai dimenticato un nome.
-> 늘 그래요, 일곱 시와 아홉 시 사이에 동네 절반이 지나가고 카운터 뒤에서 다 들려요. 누가 다퉜는지, 누가 결혼하는지, 누가 관리비를 안 내는지. 그래서 좋은 바는 커피가 있는 기록 보관소라는 거예요. 학교 사십 년, 바 십이 년에 이름 하나 잊은 적이 없어요.
+ASSUNTA: Sempre, caro, fra le sette e le nove passa mezzo quartiere, e da dietro il banco sento tutto:
+> 늘 그래요, 일곱 시와 아홉 시 사이에 동네 절반이 지나가고 카운터 뒤에서 다 들려요.
+ASSUNTA: chi ha litigato, chi si sposa, chi non paga il condominio.
+> 누가 다퉜는지, 누가 결혼하는지,
+ASSUNTA: Per questo ti dico che un bar buono è un archivio con il caffè, e io,
+> 누가 관리비를 안 내는지. 그래서 좋은 바는 커피가 있는 기록 보관소라는 거예요.
+ASSUNTA: in quarant'anni di scuola e dodici di bar, non ho mai dimenticato un nome.
+> 학교 사십 년, 바 십이 년에 이름 하나 잊은 적이 없어요.
 
-MARIA: Allora siamo nel posto giusto, signora Assunta. Io ho portato una cartella, un portatile con lo schermo opaco e una sola domanda: dove va a finire un pacco quando parte da Milano e arriva a Napoli senza mai dire da chi viene?
-> 그럼 제대로 왔네요, 아순타 씨. 저는 서류철 하나, 화면이 흐릿한 노트북 한 대, 그리고 질문 하나를 가져왔어요. 밀라노에서 출발해 누가 보냈는지 말하지 않고 나폴리에 도착하는 소포는 어디로 가나요?
+MARIA: Allora siamo nel posto giusto, signora Assunta.
+> 그럼 제대로 왔네요, 아순타 씨.
+MARIA: Io ho portato una cartella, un portatile con lo schermo opaco e una sola domanda:
+> 저는 서류철 하나, 화면이 흐릿한 노트북 한 대, 그리고 질문 하나를 가져왔어요.
+MARIA: dove va a finire un pacco quando parte da Milano e arriva a Napoli senza mai dire da chi viene?
+> 밀라노에서 출발해 누가 보냈는지 말하지 않고 나폴리에 도착하는 소포는 어디로 가나요?
 
-NANDO: Maria, prima il caffè, poi la domanda: a Napoli le cose importanti si dicono dopo il primo sorso, altrimenti la sfogliatella si offende e il quartiere lo viene a sapere entro mezzogiorno. Assunta, il caffè sospeso di oggi lo pago io.
-> 마리아, 먼저 커피, 그다음 질문이에요. 나폴리에서는 중요한 얘기를 첫 모금 뒤에 해야 해요, 안 그러면 스폴리아텔라가 서운해하고 동네가 점심 전에 다 알게 되거든요. 아순타, 오늘의 맡겨 둔 커피는 제가 낼게요.
+NANDO: Maria, prima il caffè, poi la domanda: a Napoli le cose importanti si dicono dopo il primo sorso,
+> 마리아, 먼저 커피, 그다음 질문이에요. 나폴리에서는 중요한 얘기를 첫 모금 뒤에 해야 해요,
+NANDO: altrimenti la sfogliatella si offende e il quartiere lo viene a sapere entro mezzogiorno.
+> 안 그러면 스폴리아텔라가 서운해하고 동네가 점심 전에 다 알게 되거든요.
+NANDO: Assunta, il caffè sospeso di oggi lo pago io.
+> 아순타, 오늘의 맡겨 둔 커피는 제가 낼게요.
 
-ASSUNTA: Bravo, e ne ho già due sulla lavagna per stamattina: uno per un operaio che non ha ancora la paga del mese, l'altro per una signora che aspetta la pensione. Il caffè sospeso è la parte della città che non si legge sui giornali.
-> 잘했어, 그리고 오늘 아침 칠판에는 벌써 두 잔이 있어. 월급을 아직 못 받은 인부 한 사람, 연금을 기다리는 부인 한 사람 몫이야. 맡겨 둔 커피는 신문에 나오지 않는 도시의 한 부분이지.
+ASSUNTA: Bravo, e ne ho già due sulla lavagna per stamattina:
+> 잘했어, 그리고 오늘 아침 칠판에는 벌써 두 잔이 있어.
+ASSUNTA: uno per un operaio che non ha ancora la paga del mese, l'altro per una signora che aspetta la pensione.
+> 월급을 아직 못 받은 인부 한 사람, 연금을 기다리는 부인 한 사람 몫이야.
+ASSUNTA: Il caffè sospeso è la parte della città che non si legge sui giornali.
+> 맡겨 둔 커피는 신문에 나오지 않는 도시의 한 부분이지.
 
-LUCA: Questo mi piace, e lo dico da romano ritardatario: a Roma di solito si lascia un caffè sospeso soltanto a chi lo merita dopo una lunga discussione, qui basta chiedere con un sorriso. Maria, bevo e poi mi spieghi tutto.
-> 이건 마음에 들어요, 지각쟁이 로마 사람으로서 하는 말이죠. 로마에서는 긴 토론 뒤에야 맡겨 둔 커피를 받을 자격이 생기는데 여기선 웃으며 부탁하면 되네요. 마리아, 마시고 나서 전부 설명해 줘요.
+LUCA: Questo mi piace, e lo dico da romano ritardatario:
+> 이건 마음에 들어요, 지각쟁이 로마 사람으로서 하는 말이죠.
+LUCA: a Roma di solito si lascia un caffè sospeso soltanto a chi lo merita dopo una lunga discussione,
+> 로마에서는 긴 토론 뒤에야 맡겨 둔 커피를 받을 자격이 생기는데 여기선 웃으며 부탁하면 되네요.
+LUCA: qui basta chiedere con un sorriso. Maria, bevo e poi mi spieghi tutto.
+> 마리아, 마시고 나서 전부 설명해 줘요.
 
-MARIA: Va bene, ma intanto ti dico dove siamo: da undici anni, il primo giovedì del mese, dalla rete di Milano parte un plico per Napoli. Dieci giorni fa il dottor Valli ci ha dato le ricevute e la sua avvocata, Anna Perrone, ha fatto il resto con una lettera che chiarisce che cosa possiamo guardare.
-> 좋아요, 일단 우리 위치부터 말할게요. 11년 전부터 매달 첫째 목요일에 밀라노에서 나폴리로 소포가 한 개 출발해요. 열흘 전에 발리 박사가 영수증을 줬고, 변호사 안나 페로네가 우리가 무엇을 봐도 되는지 밝히는 서한으로 나머지를 마무리했어요.
+MARIA: Va bene, ma intanto ti dico dove siamo: da undici anni, il primo giovedì del mese,
+> 좋아요, 일단 우리 위치부터 말할게요. 11년 전부터 매달 첫째 목요일에
+MARIA: dalla rete di Milano parte un plico per Napoli.
+> 밀라노에서 나폴리로 소포가 한 개 출발해요.
+MARIA: Dieci giorni fa il dottor Valli ci ha dato le ricevute e la sua avvocata, Anna Perrone,
+> 열흘 전에 발리 박사가 영수증을 줬고, 변호사 안나 페로네가 우리가
+MARIA: ha fatto il resto con una lettera che chiarisce che cosa possiamo guardare.
+> 무엇을 봐도 되는지 밝히는 서한으로 나머지를 마무리했어요.
 
-ASSUNTA: Il primo giovedì, e oggi è il quattro di febbraio, il primo giovedì di febbraio. Ma allora oggi arriva proprio il pacco che cercate, e io, signori miei, ho il tavolo accanto alla finestra libero fino alle quattro.
-> 첫째 목요일이고 오늘이 2월 4일, 2월의 첫째 목요일이잖아요. 그럼 오늘이 바로 찾는 소포가 도착하는 날이네요. 그리고 나는, 여러분, 4시까지 창가 옆 테이블이 비어 있어요.
+ASSUNTA: Il primo giovedì, e oggi è il quattro di febbraio, il primo giovedì di febbraio.
+> 첫째 목요일이고 오늘이 2월 4일, 2월의 첫째 목요일이잖아요.
+ASSUNTA: Ma allora oggi arriva proprio il pacco che cercate, e io, signori miei, ho il tavolo accanto alla finestra libero fino alle quattro.
+> 그럼 오늘이 바로 찾는 소포가 도착하는 날이네요. 그리고 나는, 여러분, 4시까지 창가 옆 테이블이 비어 있어요.
 
-DARIO: Mi permetto di intervenire dalla linea sicura, signora Assunta, con la mia solita metafora: un pacco è come una teglia di lasagne, ogni strato racconta una mano diversa che l'ha toccata, e noi dobbiamo contarli senza togliere la sfoglia. Buongiorno a tutti, e non rovesciate il caffè sulla cartina.
-> 안전선으로 끼어들어도 될까요, 아순타 씨, 제 단골 비유로요. 소포는 라자냐 한 판과 같아서 켜켜이 다른 손이 만진 흔적이 있고, 우리는 반죽을 걷어내지 않고 층을 세어야 해요. 모두 좋은 아침이에요, 지도 위에 커피 쏟지 마세요.
+DARIO: Mi permetto di intervenire dalla linea sicura, signora Assunta, con la mia solita metafora:
+> 안전선으로 끼어들어도 될까요, 아순타 씨, 제 단골 비유로요.
+DARIO: un pacco è come una teglia di lasagne, ogni strato racconta una mano diversa che l'ha toccata,
+> 소포는 라자냐 한 판과 같아서 켜켜이 다른 손이 만진 흔적이 있고,
+DARIO: e noi dobbiamo contarli senza togliere la sfoglia. Buongiorno a tutti, e non rovesciate il caffè sulla cartina.
+> 우리는 반죽을 걷어내지 않고 층을 세어야 해요. 모두 좋은 아침이에요, 지도 위에 커피 쏟지 마세요.
 
-NANDO: Dario, hai l'unico telefono che mi fa venire fame da duecento chilometri. Comunque la cartina è al sicuro: io ho spostato la zuccheriera in modo che stia a destra, e la zuccheriera a sinistra porta sfortuna.
-> 다리오, 200킬로미터 떨어진 전화로 나를 배고프게 만드는 건 너뿐이야. 어쨌든 지도는 안전해요. 설탕 그릇을 오른쪽으로 옮겨 놨거든요, 왼쪽에 있으면 불운을 부르니까요.
+NANDO: Dario, hai l'unico telefono che mi fa venire fame da duecento chilometri.
+> 다리오, 200킬로미터 떨어진 전화로 나를 배고프게 만드는 건 너뿐이야.
+NANDO: Comunque la cartina è al sicuro: io ho spostato la zuccheriera in modo che stia a destra, e la zuccheriera a sinistra porta sfortuna.
+> 어쨌든 지도는 안전해요. 설탕 그릇을 오른쪽으로 옮겨 놨거든요, 왼쪽에 있으면 불운을 부르니까요.
 
 # SCENE 2 — LA CATENA DEL PACCO
-MARIA: Allora, la tecnica di oggi si chiama «catena del corriere», ed è meno misteriosa di quanto sembri. Un pacco che attraversa l'Italia ha sempre tre punti: dove viene ritirato, dove cambia mano e dove arriva. Se uno è chiaro, gli altri due si ricostruiscono, ma bisogna disegnarli su carta, uno alla volta.
-> 그럼 오늘의 기술은 «배달원 사슬»이라고 하는데 보기보다 덜 신비로워요. 이탈리아를 가로지르는 소포에는 항상 세 점이 있어요. 수거되는 곳, 손이 바뀌는 곳, 도착하는 곳. 하나가 분명하면 나머지 둘을 재구성할 수 있지만 종이에 하나씩 그려야 해요.
+MARIA: Allora, la tecnica di oggi si chiama «catena del corriere», ed è meno misteriosa di quanto sembri.
+> 그럼 오늘의 기술은 «배달원 사슬»이라고 하는데 보기보다 덜 신비로워요.
+MARIA: Un pacco che attraversa l'Italia ha sempre tre punti: dove viene ritirato, dove cambia mano e dove arriva.
+> 이탈리아를 가로지르는 소포에는 항상 세 점이 있어요. 수거되는 곳, 손이 바뀌는 곳, 도착하는 곳.
+MARIA: Se uno è chiaro, gli altri due si ricostruiscono, ma bisogna disegnarli su carta, uno alla volta.
+> 하나가 분명하면 나머지 둘을 재구성할 수 있지만 종이에 하나씩 그려야 해요.
 
-LUCA: E nel nostro caso il primo punto lo abbiamo già: la ricevuta del dottor Valli dice che per undici anni il plico viene lasciato in un negozio di cancelleria di via Madonnina, a Brera, dove una commessa lo mette in una busta del corriere. Il dottore ci andava a piedi con il cappotto grigio, e adesso sappiamo perché ci passava sempre alle undici.
-> 우리 경우엔 첫 점이 이미 있어요. 발리 박사의 영수증에 따르면 11년 동안 소포는 브레라 마돈니나 거리의 문구점에 맡겨졌고, 점원이 그걸 택배 봉투에 넣었어요. 박사는 회색 코트를 입고 걸어서 갔고, 이제 왜 늘 열한 시에 지나갔는지 알겠네요.
+LUCA: E nel nostro caso il primo punto lo abbiamo già:
+> 우리 경우엔 첫 점이 이미 있어요.
+LUCA: la ricevuta del dottor Valli dice che per undici anni il plico viene lasciato in un negozio di cancelleria di via Madonnina,
+> 발리 박사의 영수증에 따르면 11년 동안 소포는 브레라 마돈니나 거리의 문구점에 맡겨졌고,
+LUCA: a Brera, dove una commessa lo mette in una busta del corriere.
+> 점원이 그걸 택배 봉투에 넣었어요.
+LUCA: Il dottore ci andava a piedi con il cappotto grigio, e adesso sappiamo perché ci passava sempre alle undici.
+> 박사는 회색 코트를 입고 걸어서 갔고, 이제 왜 늘 열한 시에 지나갔는지 알겠네요.
 
-MARIA: Esatto, e quel punto è già un fatto per noi, grado A, perché nasce dai documenti che il dottore ci ha consegnato di sua volontà. Il secondo punto è il deposito di Milano e poi quello di Napoli, e il terzo è l'indirizzo finale, scritto sulla ricevuta come «via dei Lanzieri 9, presso Studio Partenope».
-> 맞아요, 그리고 그 점은 박사가 자발적으로 낸 서류에서 나온 거라 우리에게 이미 A 등급 사실이에요. 두 번째 점은 밀라노 창고와 나폴리 창고이고, 세 번째는 최종 주소인데 영수증에는 «via dei Lanzieri 9, presso Studio Partenope»로 적혀 있어요.
+MARIA: Esatto, e quel punto è già un fatto per noi, grado A,
+> 맞아요, 그리고 그 점은 박사가 자발적으로 낸 서류에서 나온
+MARIA: perché nasce dai documenti che il dottore ci ha consegnato di sua volontà.
+> 거라 우리에게 이미 A 등급 사실이에요.
+MARIA: Il secondo punto è il deposito di Milano e poi quello di Napoli,
+> 두 번째 점은 밀라노 창고와 나폴리 창고이고, 세 번째는 최종 주소인데 영수증에는 «via
+MARIA: e il terzo è l'indirizzo finale, scritto sulla ricevuta come «via dei Lanzieri 9, presso Studio Partenope».
+> dei Lanzieri 9, presso Studio Partenope»로 적혀 있어요.
 
-DARIO: Posso dire due cose sui pacchi veri, quelli che pesano? Il formato è quasi sempre lo stesso: una busta imbottita ventiquattro per trentadue, spessore due dita, peso dai trecento ai quattrocento grammi. Una cifra costante in un pacco costante, e la costanza è il primo indizio che qualcuno abbia fatto un calcolo.
-> 진짜 소포, 무게가 나가는 것에 대해 두 가지만 말해도 될까요? 형태는 거의 같아요. 24 곱하기 32의 완충 봉투, 두께는 손가락 두 개, 무게는 300에서 400그램이에요. 일정한 소포에 일정한 수치, 그리고 일정함은 누군가 계산했다는 첫 번째 단서죠.
+DARIO: Posso dire due cose sui pacchi veri, quelli che pesano?
+> 진짜 소포, 무게가 나가는 것에 대해 두 가지만 말해도 될까요?
+DARIO: Il formato è quasi sempre lo stesso: una busta imbottita ventiquattro per trentadue, spessore due dita, peso dai trecento ai quattrocento grammi.
+> 형태는 거의 같아요. 24 곱하기 32의 완충 봉투, 두께는 손가락 두 개, 무게는 300에서 400그램이에요.
+DARIO: Una cifra costante in un pacco costante, e la costanza è il primo indizio che qualcuno abbia fatto un calcolo.
+> 일정한 소포에 일정한 수치, 그리고 일정함은 누군가 계산했다는 첫 번째 단서죠.
 
-MARIA: E poi c'è il secondo indizio, che mi piace di più: la ricevuta. Il numero di spedizione, per undici anni, segue una regola: le prime due lettere sono sempre CG, poi la data, poi tre cifre che non crescono, ma ruotano fra quattro valori. Un sistema vero cambia i numeri a caso; questo li fa girare.
-> 그리고 두 번째 단서가 있는데 제가 더 좋아하는 거예요. 영수증이에요. 11년 동안 발송 번호는 규칙을 따라요. 앞 두 글자는 늘 CG, 그다음 날짜, 그다음 세 자리는 커지지 않고 네 개 값 사이를 돌아요. 진짜 시스템은 번호를 무작위로 바꾸는데 이건 돌려 쓰는 거예요.
+MARIA: E poi c'è il secondo indizio, che mi piace di più: la ricevuta.
+> 그리고 두 번째 단서가 있는데 제가 더 좋아하는 거예요.
+MARIA: Il numero di spedizione, per undici anni, segue una regola: le prime due lettere sono sempre CG,
+> 영수증이에요. 11년 동안 발송 번호는 규칙을 따라요. 앞 두 글자는 늘 CG, 그다음 날짜,
+MARIA: poi la data, poi tre cifre che non crescono, ma ruotano fra quattro valori.
+> 그다음 세 자리는 커지지 않고 네 개 값 사이를 돌아요.
+MARIA: Un sistema vero cambia i numeri a caso; questo li fa girare.
+> 진짜 시스템은 번호를 무작위로 바꾸는데 이건 돌려 쓰는 거예요.
 
-LUCA: Un numero che gira come un cameriere fra quattro tavoli. Questo vuol dire che chi manda il pacco non sceglie il numero a caso, e che il corriere di Napoli lo riconosce a colpo d'occhio, senza guardare la lista. Domanda, Maria: quanti corrieri diversi hanno toccato il pacco nei tre mesi scorsi?
-> 네 개의 테이블 사이를 도는 웨이터처럼 도는 번호네요. 보내는 사람이 번호를 아무렇게나 고르지 않고 나폴리의 배달원이 목록을 보지 않고도 한눈에 알아본다는 뜻이에요. 질문이에요 마리아, 지난 석 달 동안 소포를 만진 배달원은 몇 명인가요?
+LUCA: Un numero che gira come un cameriere fra quattro tavoli.
+> 네 개의 테이블 사이를 도는 웨이터처럼 도는 번호네요.
+LUCA: Questo vuol dire che chi manda il pacco non sceglie il numero a caso,
+> 보내는 사람이 번호를 아무렇게나 고르지 않고 나폴리의
+LUCA: e che il corriere di Napoli lo riconosce a colpo d'occhio, senza guardare la lista.
+> 배달원이 목록을 보지 않고도 한눈에 알아본다는 뜻이에요.
+LUCA: Domanda, Maria: quanti corrieri diversi hanno toccato il pacco nei tre mesi scorsi?
+> 질문이에요 마리아, 지난 석 달 동안 소포를 만진 배달원은 몇 명인가요?
 
-MARIA: Tre firme diverse sulle ultime tre ricevute, e non è un caso: le consegne ruotano. Un mese un ragazzo con lo scooter, il mese dopo una donna con il furgone bianco, poi un anziano a piedi. Chi gestisce la catena sa che un volto che torna troppo spesso è un volto che si ricorda.
-> 마지막 세 영수증에 서명이 세 명이고 우연이 아니에요. 배달이 돌아가요. 한 달은 스쿠터를 탄 청년, 다음 달은 흰 밴을 모는 여성, 그다음엔 걸어 다니는 노인. 사슬을 운영하는 사람은 너무 자주 돌아오는 얼굴은 기억에 남는다는 걸 알아요.
+MARIA: Tre firme diverse sulle ultime tre ricevute, e non è un caso: le consegne ruotano.
+> 마지막 세 영수증에 서명이 세 명이고 우연이 아니에요. 배달이 돌아가요.
+MARIA: Un mese un ragazzo con lo scooter, il mese dopo una donna con il furgone bianco, poi un anziano a piedi.
+> 한 달은 스쿠터를 탄 청년, 다음 달은 흰 밴을 모는 여성, 그다음엔 걸어 다니는 노인.
+MARIA: Chi gestisce la catena sa che un volto che torna troppo spesso è un volto che si ricorda.
+> 사슬을 운영하는 사람은 너무 자주 돌아오는 얼굴은 기억에 남는다는 걸 알아요.
 
-NANDO: Aspettate, io due cose le so da napoletano: un furgone bianco a Napoli non esiste, ne esistono mille, e un anziano a piedi con un pacco sotto il braccio è una figura che nessuno guarda perché ce ne sono altri duecento. Il più bravo a non farsi vedere è quello che non si nasconde.
-> 잠깐요, 나폴리 사람으로서 두 가지는 알아요. 나폴리에서 흰 밴은 존재하지 않아요, 천 대가 있거든요. 그리고 소포를 옆구리에 낀 걸어 다니는 노인은 아무도 안 쳐다봐요, 다른 이백 명이 있으니까요. 가장 잘 안 보이는 사람은 숨지 않는 사람이에요.
+NANDO: Aspettate, io due cose le so da napoletano: un furgone bianco a Napoli non esiste, ne esistono mille,
+> 잠깐요, 나폴리 사람으로서 두 가지는 알아요. 나폴리에서 흰 밴은 존재하지 않아요,
+NANDO: e un anziano a piedi con un pacco sotto il braccio è una figura che nessuno guarda perché ce ne sono altri duecento.
+> 천 대가 있거든요. 그리고 소포를 옆구리에 낀 걸어 다니는 노인은 아무도 안 쳐다봐요, 다른 이백 명이 있으니까요.
+NANDO: Il più bravo a non farsi vedere è quello che non si nasconde.
+> 가장 잘 안 보이는 사람은 숨지 않는 사람이에요.
 
-MARIA: Ottima osservazione, Nando, e la scrivo sul foglio come grado B: osservazione ricorrente, non ancora conferma. Aggiungo una regola mia: in una catena, il corriere non sa mai che cosa trasporta; sa solo dove lasciarlo e a chi, e per questo è la parte più debole e più innocente del meccanismo.
-> 훌륭한 관찰이에요, 난도. 종이에 B 등급으로 적을게요. 반복 관찰이지 아직 확인은 아니에요. 제 규칙을 하나 더하면, 사슬에서 배달원은 자기가 무엇을 나르는지 절대 몰라요. 어디에 누구에게 둘지만 알고, 그래서 메커니즘에서 가장 약하고 가장 무고한 부분이에요.
+MARIA: Ottima osservazione, Nando, e la scrivo sul foglio come grado B: osservazione ricorrente, non ancora conferma.
+> 훌륭한 관찰이에요, 난도. 종이에 B 등급으로 적을게요. 반복 관찰이지 아직 확인은 아니에요.
+MARIA: Aggiungo una regola mia: in una catena, il corriere non sa mai che cosa trasporta;
+> 제 규칙을 하나 더하면, 사슬에서 배달원은 자기가 무엇을 나르는지 절대 몰라요.
+MARIA: sa solo dove lasciarlo e a chi, e per questo è la parte più debole e più innocente del meccanismo.
+> 어디에 누구에게 둘지만 알고, 그래서 메커니즘에서 가장 약하고 가장 무고한 부분이에요.
 
-LUCA: Questo lo scriviamo con l'inchiostro grosso: nessuno dei corrieri è un bersaglio, e nessuno viene fermato, interrogato o seguito oltre il marciapiede. Se un ragazzo con lo scooter si sente osservato, la prossima settimana il pacco prende un'altra strada e noi perdiamo undici anni di abitudine.
-> 이건 굵은 잉크로 적읍시다. 배달원 중 누구도 표적이 아니고 아무도 인도 너머까지 막히거나 심문당하거나 미행당하지 않아요. 스쿠터를 탄 청년이 감시당한다고 느끼면 다음 주에 소포는 다른 길로 가고 우리는 11년의 습관을 잃어요.
+LUCA: Questo lo scriviamo con l'inchiostro grosso: nessuno dei corrieri è un bersaglio, e nessuno viene fermato, interrogato o seguito oltre il marciapiede.
+> 이건 굵은 잉크로 적읍시다. 배달원 중 누구도 표적이 아니고 아무도 인도 너머까지 막히거나 심문당하거나 미행당하지 않아요.
+LUCA: Se un ragazzo con lo scooter si sente osservato, la prossima settimana il pacco prende un'altra strada e noi perdiamo undici anni di abitudine.
+> 스쿠터를 탄 청년이 감시당한다고 느끼면 다음 주에 소포는 다른 길로 가고 우리는 11년의 습관을 잃어요.
 
-DARIO: E ti segnalo una regola di cucina: il pacco è un soufflé, se lo guardi troppo da vicino si affloscia. Io posso fare il lavoro di tavolino fino a stasera, ma se mi dite quanto è alta la porta in via dei Lanzieri, vi dico quanto è largo il corridoio.
-> 부엌 규칙도 하나 알려 줄게요. 소포는 수플레예요, 너무 가까이서 보면 가라앉아요. 저는 오늘 저녁까지 책상 일을 할 수 있는데 란치에리 거리의 문이 얼마나 높은지 알려 주면 복도 폭을 말해 줄게요.
+DARIO: E ti segnalo una regola di cucina: il pacco è un soufflé, se lo guardi troppo da vicino si affloscia.
+> 부엌 규칙도 하나 알려 줄게요. 소포는 수플레예요, 너무 가까이서 보면 가라앉아요.
+DARIO: Io posso fare il lavoro di tavolino fino a stasera,
+> 저는 오늘 저녁까지 책상 일을 할
+DARIO: ma se mi dite quanto è alta la porta in via dei Lanzieri, vi dico quanto è largo il corridoio.
+> 수 있는데 란치에리 거리의 문이 얼마나 높은지 알려 주면 복도 폭을 말해 줄게요.
 
 # SCENE 3 — IL PERMESSO DEL MAGISTRATO
-GRAZIANI: Buongiorno a tutti, e prima di qualsiasi movimento ripeto le regole come un notaio con la voce un po' stanca. Le telecamere di una via pubblica non si guardano di nascosto: si chiedono per iscritto al magistrato, che le chiede alla polizia locale, e l'accesso lascia una traccia con data e ora.
-> 모두 좋은 아침이에요, 어떤 움직임보다 먼저 목소리가 좀 지친 공증인처럼 규칙을 반복할게요. 공공도로의 카메라는 몰래 보지 않아요. 서면으로 검사에게 요청하고, 검사가 지역 경찰에 요청하고, 접근은 날짜와 시간이 담긴 흔적을 남겨요.
+GRAZIANI: Buongiorno a tutti, e prima di qualsiasi movimento ripeto le regole come un notaio con la voce un po' stanca.
+> 모두 좋은 아침이에요, 어떤 움직임보다 먼저 목소리가 좀 지친 공증인처럼 규칙을 반복할게요.
+GRAZIANI: Le telecamere di una via pubblica non si guardano di nascosto: si chiedono per iscritto al magistrato,
+> 공공도로의 카메라는 몰래 보지 않아요. 서면으로 검사에게 요청하고,
+GRAZIANI: che le chiede alla polizia locale, e l'accesso lascia una traccia con data e ora.
+> 검사가 지역 경찰에 요청하고, 접근은 날짜와 시간이 담긴 흔적을 남겨요.
 
-LUCA: Capito, Avvocato, e per il pomeriggio abbiamo bisogno di un'ora precisa: dalle quindici alle diciotto, sul tratto di via dei Lanzieri davanti al civico nove e sugli incroci vicini. Non ci serve nessun interno di palazzo, né una porta privata, né un volto che non passi sulla strada.
-> 알겠습니다, 변호사님. 오후엔 정확한 시간이 필요해요. 15시부터 18시까지 란치에리 거리 9번지 앞 구간과 가까운 교차로요. 건물 내부도, 사적인 문도, 길을 지나지 않는 얼굴도 필요 없어요.
+LUCA: Capito, Avvocato, e per il pomeriggio abbiamo bisogno di un'ora precisa: dalle quindici alle diciotto,
+> 알겠습니다, 변호사님. 오후엔 정확한 시간이 필요해요.
+LUCA: sul tratto di via dei Lanzieri davanti al civico nove e sugli incroci vicini.
+> 15시부터 18시까지 란치에리 거리 9번지 앞 구간과 가까운 교차로요.
+LUCA: Non ci serve nessun interno di palazzo, né una porta privata, né un volto che non passi sulla strada.
+> 건물 내부도, 사적인 문도, 길을 지나지 않는 얼굴도 필요 없어요.
 
-CARRERA: Qui Carrera, vi sento tutti. Ho firmato il decreto alle otto e quaranta: le immagini della via pubblica vi arrivano tramite il comando di polizia locale, con un funzionario che le scarica e le sigilla, e un verbale di consegna. Voi non vi avvicinate né a un portone né a una persona, e non parlate con nessun corriere.
-> 카레라입니다, 모두 들립니다. 8시 40분에 결정문에 서명했습니다. 공공도로의 영상은 지역 경찰 지휘부를 통해 도착하고, 담당 직원이 내려받아 봉인하며 인계 조서를 씁니다. 여러분은 현관이든 사람이든 접근하지 말고 어떤 배달원과도 말하지 마세요.
+CARRERA: Qui Carrera, vi sento tutti. Ho firmato il decreto alle otto e quaranta:
+> 카레라입니다, 모두 들립니다. 8시 40분에 결정문에 서명했습니다.
+CARRERA: le immagini della via pubblica vi arrivano tramite il comando di polizia locale,
+> 공공도로의 영상은 지역 경찰 지휘부를 통해 도착하고,
+CARRERA: con un funzionario che le scarica e le sigilla, e un verbale di consegna.
+> 담당 직원이 내려받아 봉인하며 인계 조서를 씁니다.
+CARRERA: Voi non vi avvicinate né a un portone né a una persona, e non parlate con nessun corriere.
+> 여러분은 현관이든 사람이든 접근하지 말고 어떤 배달원과도 말하지 마세요.
 
-MARIA: Dottor Carrera, un dubbio operativo: la ricevuta del dottor Valli dice che il pacco ha la dicitura «contiene documenti», ma non possiamo né aprirlo né chiedere al corriere che cosa porta. Segnalo che per noi è un oggetto sigillato, e il suo contenuto lo dedurremo soltanto dalle abitudini.
-> 카레라 검사님, 실무상 의문이 있습니다. 발리 박사의 영수증에 소포에는 «서류 포함»이라고 적혀 있는데, 우리는 열 수도 없고 배달원에게 무엇을 나르는지 물을 수도 없습니다. 우리에게는 봉인된 물건이고 내용은 습관으로만 추론한다는 점을 알립니다.
+MARIA: Dottor Carrera, un dubbio operativo: la ricevuta del dottor Valli dice che il pacco ha la dicitura «contiene documenti»,
+> 카레라 검사님, 실무상 의문이 있습니다. 발리 박사의 영수증에 소포에는 «서류 포함»이라고 적혀 있는데,
+MARIA: ma non possiamo né aprirlo né chiedere al corriere che cosa porta.
+> 우리는 열 수도 없고 배달원에게 무엇을 나르는지 물을 수도 없습니다.
+MARIA: Segnalo che per noi è un oggetto sigillato, e il suo contenuto lo dedurremo soltanto dalle abitudini.
+> 우리에게는 봉인된 물건이고 내용은 습관으로만 추론한다는 점을 알립니다.
 
-CARRERA: Esattamente, signora Borg, ed è così che dovete scriverlo: «oggetto sigillato, contenuto ignoto». Se per undici anni dentro una busta viaggia del denaro, lo vedrà il magistrato con la stessa carta con cui ha aperto la prima inchiesta, non uno di voi con un tagliacarte.
-> 정확합니다, 보르그 씨, 그렇게 적으셔야 합니다. «봉인된 물건, 내용 미상». 11년 동안 봉투 안에 돈이 오갔다면 그건 여러분 중 누가 종이칼로 여는 게 아니라 첫 수사를 연 바로 그 문서로 검사가 볼 겁니다.
+CARRERA: Esattamente, signora Borg, ed è così che dovete scriverlo: «oggetto sigillato, contenuto ignoto».
+> 정확합니다, 보르그 씨, 그렇게 적으셔야 합니다.
+CARRERA: Se per undici anni dentro una busta viaggia del denaro,
+> «봉인된 물건, 내용 미상». 11년 동안 봉투 안에 돈이
+CARRERA: lo vedrà il magistrato con la stessa carta con cui ha aperto la prima inchiesta,
+> 오갔다면 그건 여러분 중 누가 종이칼로 여는 게 아니라 첫 수사를 연
+CARRERA: non uno di voi con un tagliacarte.
+> 바로 그 문서로 검사가 볼 겁니다.
 
-GRAZIANI: Aggiungo la parte che non piace a nessuno: oggi non fotografate nessuno a distanza ravvicinata, non usate nastri o microfoni, e ogni annotazione va nel diario con l'ora. Se una persona vi guarda negli occhi, abbassate lo sguardo e passate oltre, come si fa quando si sbaglia fermata.
-> 아무도 좋아하지 않는 부분도 덧붙일게요. 오늘은 가까이서 누구도 사진 찍지 말고 녹음기나 마이크도 쓰지 말고 모든 기록은 시간과 함께 일지에 넣어요. 누가 눈을 마주 보면 정류장을 잘못 내렸을 때처럼 시선을 내리고 지나가세요.
+GRAZIANI: Aggiungo la parte che non piace a nessuno: oggi non fotografate nessuno a distanza ravvicinata,
+> 아무도 좋아하지 않는 부분도 덧붙일게요. 오늘은 가까이서 누구도 사진
+GRAZIANI: non usate nastri o microfoni, e ogni annotazione va nel diario con l'ora.
+> 찍지 말고 녹음기나 마이크도 쓰지 말고 모든 기록은 시간과 함께 일지에 넣어요.
+GRAZIANI: Se una persona vi guarda negli occhi, abbassate lo sguardo e passate oltre, come si fa quando si sbaglia fermata.
+> 누가 눈을 마주 보면 정류장을 잘못 내렸을 때처럼 시선을 내리고 지나가세요.
 
-VITTORIA: Dalla scrivania di Roma aggiungo una riga, perché so come finiscono queste giornate: nessuno entra in un portone, nessuno tocca un pacco, nessuno cerca di capire che cosa c'è dentro. Siamo qui per sapere dove arriva, non per toglierlo a chi lo aspetta.
-> 로마 책상에서 한 줄 더하겠어요. 이런 하루가 어떻게 끝나는지 알거든요. 아무도 현관에 들어가지 않고 아무도 소포에 손대지 않고 아무도 안에 뭐가 있는지 알아내려 하지 않아요. 우리는 어디에 도착하는지 알려고 여기 있는 거지 기다리는 사람에게서 빼앗으려는 게 아니에요.
+VITTORIA: Dalla scrivania di Roma aggiungo una riga, perché so come finiscono queste giornate: nessuno entra in un portone,
+> 로마 책상에서 한 줄 더하겠어요. 이런 하루가 어떻게 끝나는지 알거든요. 아무도 현관에 들어가지 않고 아무도
+VITTORIA: nessuno tocca un pacco, nessuno cerca di capire che cosa c'è dentro.
+> 소포에 손대지 않고 아무도 안에 뭐가 있는지 알아내려 하지 않아요.
+VITTORIA: Siamo qui per sapere dove arriva, non per toglierlo a chi lo aspetta.
+> 우리는 어디에 도착하는지 알려고 여기 있는 거지 기다리는 사람에게서 빼앗으려는 게 아니에요.
 
-LUCA: Ricevuto, Vittoria, e lo dico anche per Nando: stasera non voglio sentire «ho solo dato un'occhiata dentro». Alla fine della giornata nessuno ha fatto un passo oltre la porta di un bar, salvo andare a messa, se capita.
-> 알겠어요, 비토리아, 난도에게도 말해 두는데 오늘 저녁에 «안을 슬쩍 봤을 뿐인데요» 같은 말은 듣고 싶지 않아요. 하루가 끝날 때 누구도 바의 문 너머로 한 걸음도 나가지 않았어야 해요, 미사에 가는 경우는 빼고요.
+LUCA: Ricevuto, Vittoria, e lo dico anche per Nando: stasera non voglio sentire «ho solo dato un'occhiata dentro».
+> 알겠어요, 비토리아, 난도에게도 말해 두는데 오늘 저녁에 «안을 슬쩍 봤을 뿐인데요» 같은 말은 듣고 싶지 않아요.
+LUCA: Alla fine della giornata nessuno ha fatto un passo oltre la porta di un bar, salvo andare a messa, se capita.
+> 하루가 끝날 때 누구도 바의 문 너머로 한 걸음도 나가지 않았어야 해요, 미사에 가는 경우는 빼고요.
 
-NANDO: Io, signor Luca, ho una sola religione in giornata di lavoro, e non è la messa: è il caffè. Prometto di restare a distanza di sicurezza dal portone, e se mi viene la tentazione, chiamo mia madre, che mi toglie ogni voglia di fare l'eroe in tre secondi.
-> 루카 씨, 저는 일하는 날 종교가 하나뿐인데 미사가 아니라 커피예요. 현관에서 안전거리를 지키겠다고 약속해요, 유혹이 오면 어머니께 전화할게요, 영웅이 되고 싶은 마음이 3초 만에 사라지거든요.
+NANDO: Io, signor Luca, ho una sola religione in giornata di lavoro, e non è la messa: è il caffè.
+> 루카 씨, 저는 일하는 날 종교가 하나뿐인데 미사가 아니라 커피예요.
+NANDO: Prometto di restare a distanza di sicurezza dal portone, e se mi viene la tentazione, chiamo mia madre,
+> 현관에서 안전거리를 지키겠다고 약속해요, 유혹이 오면 어머니께 전화할게요,
+NANDO: che mi toglie ogni voglia di fare l'eroe in tre secondi.
+> 영웅이 되고 싶은 마음이 3초 만에 사라지거든요.
 
 # SCENE 4 — LA CARTINA DI ASSUNTA
-ASSUNTA: Allora, ragazzi, dato che io non devo giurare niente a nessun magistrato, vi dico quello che sa chiunque abiti qui: via dei Lanzieri è una stradina stretta, con la lavanderia all'angolo, la cartoleria di Saveria al numero otto e il portone verde al nove. Sul portone c'è una targa di ottone con tre nomi, e il terzo è sempre lucido, perché lo strofinano ogni mattina.
-> 그럼 얘들아, 나는 어떤 검사에게도 맹세할 게 없으니 여기 사는 사람이면 누구나 아는 걸 말해 줄게. 란치에리 거리는 좁은 골목이고 모퉁이에 세탁소, 8번지에 사베리아의 문방구, 9번지에 초록 대문이 있어. 대문에는 이름 셋이 적힌 놋쇠 명판이 있고 셋째가 늘 반짝여, 매일 아침 닦으니까.
+ASSUNTA: Allora, ragazzi, dato che io non devo giurare niente a nessun magistrato,
+> 그럼 얘들아, 나는 어떤 검사에게도 맹세할 게 없으니
+ASSUNTA: vi dico quello che sa chiunque abiti qui: via dei Lanzieri è una stradina stretta,
+> 여기 사는 사람이면 누구나 아는 걸 말해 줄게.
+ASSUNTA: con la lavanderia all'angolo, la cartoleria di Saveria al numero otto e il portone verde al nove.
+> 란치에리 거리는 좁은 골목이고 모퉁이에 세탁소, 8번지에 사베리아의 문방구, 9번지에 초록 대문이 있어.
+ASSUNTA: Sul portone c'è una targa di ottone con tre nomi, e il terzo è sempre lucido, perché lo strofinano ogni mattina.
+> 대문에는 이름 셋이 적힌 놋쇠 명판이 있고 셋째가 늘 반짝여, 매일 아침 닦으니까.
 
-MARIA: Un particolare del genere vale più di una planimetria. Un nome lucido significa che qualcuno lo usa tutti i giorni, o che qualcuno lo cura perché sia letto. Posso segnarlo come osservazione di grado B, con la sua data e il suo orario, signora?
-> 그런 세부는 평면도보다 값져요. 닦인 이름은 누군가 매일 쓰거나 읽히도록 가꾸고 있다는 뜻이에요. 날짜와 시간을 달아 B 등급 관찰로 적어도 될까요, 아순타 씨?
+MARIA: Un particolare del genere vale più di una planimetria.
+> 그런 세부는 평면도보다 값져요.
+MARIA: Un nome lucido significa che qualcuno lo usa tutti i giorni, o che qualcuno lo cura perché sia letto.
+> 닦인 이름은 누군가 매일 쓰거나 읽히도록 가꾸고 있다는 뜻이에요.
+MARIA: Posso segnarlo come osservazione di grado B, con la sua data e il suo orario, signora?
+> 날짜와 시간을 달아 B 등급 관찰로 적어도 될까요, 아순타 씨?
 
-ASSUNTA: Segna pure, tesoro, e aggiungi che io quella targa l'ho vista dal marciapiede, non da dentro. Sul numero nove abita la signora Concetta, ottantadue anni, ex portinaia, che dalle dieci alle undici sta sempre sulla soglia con la sedia di paglia e saluta chiunque passi.
-> 적어요, 아가씨, 그리고 나는 그 명판을 안이 아니라 인도에서 봤다고 덧붙여. 9번지에는 콘체타 부인이 사는데 여든두 살이고 전직 관리인이야. 열 시에서 열한 시까지 늘 짚 의자에 앉아 문턱에서 지나가는 모두에게 인사해.
+ASSUNTA: Segna pure, tesoro, e aggiungi che io quella targa l'ho vista dal marciapiede, non da dentro.
+> 적어요, 아가씨, 그리고 나는 그 명판을 안이 아니라 인도에서 봤다고 덧붙여.
+ASSUNTA: Sul numero nove abita la signora Concetta, ottantadue anni, ex portinaia,
+> 9번지에는 콘체타 부인이 사는데 여든두 살이고 전직 관리인이야.
+ASSUNTA: che dalle dieci alle undici sta sempre sulla soglia con la sedia di paglia e saluta chiunque passi.
+> 열 시에서 열한 시까지 늘 짚 의자에 앉아 문턱에서 지나가는 모두에게 인사해.
 
-NANDO: Ah, la signora Concetta con la sedia! Io da bambino le portavo la spesa e lei mi dava una caramella al limone che sapeva di sapone. Se c'è una persona che vede tutto e non lo dice a nessuno, è lei: è un archivio con il grembiule.
-> 아, 의자 있는 콘체타 부인이요! 어릴 때 장을 들어 드렸고 부인은 비누 맛이 나는 레몬 사탕을 주셨어요. 모든 걸 보고 아무에게도 말 안 하는 사람이 있다면 그분이에요. 앞치마를 두른 기록 보관소죠.
+NANDO: Ah, la signora Concetta con la sedia!
+> 아, 의자 있는 콘체타 부인이요!
+NANDO: Io da bambino le portavo la spesa e lei mi dava una caramella al limone che sapeva di sapone.
+> 어릴 때 장을 들어 드렸고 부인은 비누 맛이 나는 레몬 사탕을 주셨어요.
+NANDO: Se c'è una persona che vede tutto e non lo dice a nessuno, è lei: è un archivio con il grembiule.
+> 모든 걸 보고 아무에게도 말 안 하는 사람이 있다면 그분이에요. 앞치마를 두른 기록 보관소죠.
 
-LUCA: Nando, un archivio con il grembiule è proprio quello che non dobbiamo interrogare, perché la prima domanda sbagliata chiude l'archivio per sempre. Noi non andiamo a chiedere niente alla signora Concetta, ci limitiamo a notare dove si siede e che cosa vede lei che noi non potremmo vedere.
-> 난도, 앞치마를 두른 기록 보관소는 우리가 질문하면 안 되는 바로 그 곳이에요. 첫 질문이 틀리면 보관소가 영영 닫히거든요. 우리는 콘체타 부인에게 아무것도 묻지 않고, 어디에 앉는지, 부인은 보이지만 우리는 못 보는 게 무엇인지만 알아봐요.
+LUCA: Nando, un archivio con il grembiule è proprio quello che non dobbiamo interrogare, perché la prima domanda sbagliata chiude l'archivio per sempre.
+> 난도, 앞치마를 두른 기록 보관소는 우리가 질문하면 안 되는 바로 그 곳이에요. 첫 질문이 틀리면 보관소가 영영 닫히거든요.
+LUCA: Noi non andiamo a chiedere niente alla signora Concetta,
+> 우리는 콘체타 부인에게 아무것도 묻지 않고,
+LUCA: ci limitiamo a notare dove si siede e che cosa vede lei che noi non potremmo vedere.
+> 어디에 앉는지, 부인은 보이지만 우리는 못 보는 게 무엇인지만 알아봐요.
 
-ASSUNTA: Giusto, e allora vi dico una cosa che non sta in nessuna ricevuta: dal fondo della via, due isolati più su, c'è una piccola chiesa, San Biagio ai Sette Venti. Il sagrestano si chiama Pasquale, è lì dai tempi di Maradona, e apre la chiesa ogni giorno alle cinque del pomeriggio.
-> 맞아, 그럼 어떤 영수증에도 없는 걸 말해 줄게. 골목 끝에서 두 블록 위에 작은 성당이 하나 있어, 산 비아조 아이 세테 벤티야. 관리인 이름은 파스콸레고, 마라도나 시절부터 거기 있었고 매일 오후 다섯 시에 성당을 열어.
+ASSUNTA: Giusto, e allora vi dico una cosa che non sta in nessuna ricevuta: dal fondo della via,
+> 맞아, 그럼 어떤 영수증에도 없는 걸 말해 줄게.
+ASSUNTA: due isolati più su, c'è una piccola chiesa, San Biagio ai Sette Venti.
+> 골목 끝에서 두 블록 위에 작은 성당이 하나 있어, 산 비아조 아이 세테 벤티야.
+ASSUNTA: Il sagrestano si chiama Pasquale, è lì dai tempi di Maradona, e apre la chiesa ogni giorno alle cinque del pomeriggio.
+> 관리인 이름은 파스콸레고, 마라도나 시절부터 거기 있었고 매일 오후 다섯 시에 성당을 열어.
 
-MARIA: Ecco un secondo punto sulla mappa, signora Assunta, e lo metto accanto a via dei Lanzieri con un filo tratteggiato: non perché ci sia un legame, ma perché è vicino. In un lavoro così, la vicinanza va annotata, ma non ancora creduta.
-> 지도에 두 번째 점이 생겼네요, 아순타 씨. 란치에리 거리 옆에 점선으로 이어 둘게요. 연결이 있어서가 아니라 가깝기 때문이에요. 이런 일에서 근접성은 적어 두되 아직 믿지는 않는 거예요.
+MARIA: Ecco un secondo punto sulla mappa, signora Assunta,
+> 지도에 두 번째 점이 생겼네요, 아순타 씨.
+MARIA: e lo metto accanto a via dei Lanzieri con un filo tratteggiato: non perché ci sia un legame,
+> 란치에리 거리 옆에 점선으로 이어 둘게요. 연결이 있어서가 아니라 가깝기 때문이에요.
+MARIA: ma perché è vicino. In un lavoro così, la vicinanza va annotata, ma non ancora creduta.
+> 이런 일에서 근접성은 적어 두되 아직 믿지는 않는 거예요.
 
-ASSUNTA: Brava, che vuoi che ti dica, tu sei la prima persona da Roma che parla di «filo tratteggiato» senza che io le debba spiegare. In terza media avrei voluto averti in classe, perché i ragazzi come te non chiedono: collegano.
-> 훌륭해, 뭐라 말할까. 로마에서 온 사람 중 설명 없이 «점선»을 말하는 건 네가 처음이야. 중학교 3학년 때 네가 우리 반에 있었으면 좋았을 텐데, 너 같은 아이들은 묻지 않고 연결하거든.
+ASSUNTA: Brava, che vuoi che ti dica, tu sei la prima persona da Roma che parla di «filo tratteggiato» senza che io le debba spiegare.
+> 훌륭해, 뭐라 말할까. 로마에서 온 사람 중 설명 없이 «점선»을 말하는 건 네가 처음이야.
+ASSUNTA: In terza media avrei voluto averti in classe, perché i ragazzi come te non chiedono: collegano.
+> 중학교 3학년 때 네가 우리 반에 있었으면 좋았을 텐데, 너 같은 아이들은 묻지 않고 연결하거든.
 
-LUCA: Assunta, un'ultima cosa da te: la cartoleria di Saveria ha una vetrina che guarda il portone? Perché un bar vero per aspettare c'è sempre, ma il tavolino con vista, in un vicolo di questa larghezza, vale oro.
-> 아순타, 마지막으로 하나만 물을게요. 사베리아의 문방구 진열창이 대문 쪽을 보나요? 기다릴 바야 늘 있지만 이 정도 폭의 골목에서 전망 좋은 테이블은 금값이니까요.
+LUCA: Assunta, un'ultima cosa da te: la cartoleria di Saveria ha una vetrina che guarda il portone?
+> 아순타, 마지막으로 하나만 물을게요. 사베리아의 문방구 진열창이 대문 쪽을 보나요?
+LUCA: Perché un bar vero per aspettare c'è sempre, ma il tavolino con vista, in un vicolo di questa larghezza, vale oro.
+> 기다릴 바야 늘 있지만 이 정도 폭의 골목에서 전망 좋은 테이블은 금값이니까요.
 
-ASSUNTA: La vetrina guarda il portone, ma la cartoleria non è un bar. A due porte di distanza, però, c'è il bar di Totò «'o Solitario»: ha un tavolino con tre sedie vicino alla finestra e un cameriere che, se gli lasci due euro, non ti chiede nulla finché non ordini il terzo caffè.
-> 진열창은 대문을 보는데 문방구는 바가 아니야. 하지만 두 집 건너에 토토의 바 «'o Solitario»가 있고 창가 옆에 의자 셋이 있는 테이블이 하나 있어. 종업원은 2유로만 쥐여 주면 세 번째 커피를 시킬 때까지 아무것도 안 물어.
+ASSUNTA: La vetrina guarda il portone, ma la cartoleria non è un bar.
+> 진열창은 대문을 보는데 문방구는 바가 아니야.
+ASSUNTA: A due porte di distanza, però, c'è il bar di Totò «'o Solitario»:
+> 하지만 두 집 건너에 토토의 바 «'o Solitario»가 있고
+ASSUNTA: ha un tavolino con tre sedie vicino alla finestra e un cameriere che, se gli lasci due euro,
+> 창가 옆에 의자 셋이 있는 테이블이 하나 있어. 종업원은 2유로만 쥐여 주면 세
+ASSUNTA: non ti chiede nulla finché non ordini il terzo caffè.
+> 번째 커피를 시킬 때까지 아무것도 안 물어.
 
-NANDO: Due euro e il terzo caffè, con me ci mettete tre giorni a pagarmi! Però attenzione, Assunta: per un bar così io ho una regola da superstizioso, mai sedersi con la schiena verso la porta, e oggi mi tocca la sedia sinistra, quella che dà sulla strada.
-> 2유로에 세 번째 커피라니, 저를 갚으려면 사흘은 걸려요! 하지만 조심하세요, 아순타. 이런 바에선 미신 규칙이 하나 있어요. 절대 문을 등지고 앉지 않는다. 그래서 오늘은 길 쪽을 보는 왼쪽 의자가 제 몫이에요.
+NANDO: Due euro e il terzo caffè, con me ci mettete tre giorni a pagarmi!
+> 2유로에 세 번째 커피라니, 저를 갚으려면 사흘은 걸려요!
+NANDO: Però attenzione, Assunta: per un bar così io ho una regola da superstizioso,
+> 하지만 조심하세요, 아순타. 이런 바에선 미신 규칙이 하나 있어요.
+NANDO: mai sedersi con la schiena verso la porta, e oggi mi tocca la sedia sinistra, quella che dà sulla strada.
+> 절대 문을 등지고 앉지 않는다. 그래서 오늘은 길 쪽을 보는 왼쪽 의자가 제 몫이에요.
 
-ASSUNTA: E la sera, se vi serve, ho la camera di mia sorella con il letto rifatto e un tavolino con vista sul cortile: non è un albergo, ma ha il vantaggio che nessuno chiede i documenti, e che al mattino trovate il caffè alla porta con un biscotto.
-> 그리고 저녁에 필요하면 언니 방이 있어, 침대는 정리돼 있고 마당이 보이는 작은 탁자가 있지. 호텔은 아니지만 아무도 신분증을 안 묻는 장점이 있고 아침이면 문 앞에 비스킷 곁들인 커피가 와.
+ASSUNTA: E la sera, se vi serve,
+> 그리고 저녁에 필요하면
+ASSUNTA: ho la camera di mia sorella con il letto rifatto e un tavolino con vista sul cortile:
+> 언니 방이 있어, 침대는 정리돼 있고 마당이 보이는 작은 탁자가 있지.
+ASSUNTA: non è un albergo, ma ha il vantaggio che nessuno chiede i documenti,
+> 호텔은 아니지만 아무도 신분증을 안 묻는 장점이
+ASSUNTA: e che al mattino trovate il caffè alla porta con un biscotto.
+> 있고 아침이면 문 앞에 비스킷 곁들인 커피가 와.
 
-LUCA: Grazie, Assunta, è un'offerta generosa e per ora la teniamo come riserva, perché abbiamo già la camera a Chiaia. Maria, appunta: «signora Assunta, risorsa locale disponibile, nessun uso senza accordo di Graziani».
-> 고마워요 아순타, 후한 제안이고 지금은 예비로 둘게요, 키아이아에 이미 방이 있으니까요. 마리아, 적어요. «아순타 부인, 현지 자원 가용, 그라치아니와 합의 없이 사용 금지.»
+LUCA: Grazie, Assunta, è un'offerta generosa e per ora la teniamo come riserva, perché abbiamo già la camera a Chiaia.
+> 고마워요 아순타, 후한 제안이고 지금은 예비로 둘게요, 키아이아에 이미 방이 있으니까요. 마리아, 적어요.
+LUCA: Maria, appunta: «signora Assunta, risorsa locale disponibile, nessun uso senza accordo di Graziani».
+> «아순타 부인, 현지 자원 가용, 그라치아니와 합의 없이 사용 금지.»
 
 # SCENE 5 — LE RICEVUTE DI CIRO
-CIRO: Buongiorno, benvenuti a Corrieri del Golfo, sono Ciro, sportello accettazione. Se cercate un ritiro, un pacco da spedire o un reclamo, la fila è questa; se cercate la direzione, sto per dirvi che la direzione è fuori a pranzo da tre anni.
-> 안녕하세요, 코리에리 델 골포에 오신 걸 환영합니다, 접수 창구의 치로입니다. 수거, 발송할 소포, 항의를 찾으신다면 줄은 여기고, 경영진을 찾으신다면 3년째 점심 먹으러 나가 있다고 말씀드릴 참이에요.
+CIRO: Buongiorno, benvenuti a Corrieri del Golfo, sono Ciro, sportello accettazione.
+> 안녕하세요, 코리에리 델 골포에 오신 걸 환영합니다,
+CIRO: Se cercate un ritiro, un pacco da spedire o un reclamo, la fila è questa;
+> 접수 창구의 치로입니다. 수거, 발송할 소포, 항의를 찾으신다면 줄은 여기고,
+CIRO: se cercate la direzione, sto per dirvi che la direzione è fuori a pranzo da tre anni.
+> 경영진을 찾으신다면 3년째 점심 먹으러 나가 있다고 말씀드릴 참이에요.
 
-LUCA: Buongiorno, Ciro, mi chiamo Luca Ferrante, restauro libri antichi e carta. Ho un lavoro delicato in arrivo e vorrei capire come trattate i plichi che pesano poco e valgono molto: tracciabilità, firma alla consegna, assicurazione, e chi ha il diritto di sapere dove vanno.
-> 안녕하세요 치로, 저는 루카 페란테이고 고서와 종이를 복원해요. 곧 섬세한 일이 들어올 예정이라 가볍지만 값나가는 서류 봉투를 어떻게 다루는지 알고 싶어요. 추적, 배달 시 서명, 보험, 어디로 가는지 알 권리가 있는 사람 말이에요.
+LUCA: Buongiorno, Ciro, mi chiamo Luca Ferrante, restauro libri antichi e carta.
+> 안녕하세요 치로, 저는 루카 페란테이고 고서와 종이를 복원해요.
+LUCA: Ho un lavoro delicato in arrivo e vorrei capire come trattate i plichi che pesano poco e valgono molto:
+> 곧 섬세한 일이 들어올 예정이라 가볍지만 값나가는 서류 봉투를 어떻게 다루는지 알고 싶어요.
+LUCA: tracciabilità, firma alla consegna, assicurazione, e chi ha il diritto di sapere dove vanno.
+> 추적, 배달 시 서명, 보험, 어디로 가는지 알 권리가 있는 사람 말이에요.
 
-CIRO: Ah, bravo, un cliente con le domande giuste! Allora, regola uno: noi vi diamo il numero di spedizione e il tracciamento, ma l'indirizzo del destinatario lo vede solo chi ha il codice del mittente. Regola due: nessuno vi dice chi ha ritirato, a meno che non lo chieda un'autorità con un foglio firmato.
-> 아, 좋아요, 질문이 제대로 된 고객이시군요! 규칙 하나, 발송 번호와 추적은 드리지만 수신자 주소는 발송인 코드를 가진 사람만 봅니다. 규칙 둘, 누가 수거했는지는 서명한 서류를 가진 기관이 요청하지 않는 한 아무도 말해 주지 않아요.
+CIRO: Ah, bravo, un cliente con le domande giuste!
+> 아, 좋아요, 질문이 제대로 된 고객이시군요!
+CIRO: Allora, regola uno: noi vi diamo il numero di spedizione e il tracciamento,
+> 규칙 하나, 발송 번호와 추적은 드리지만 수신자
+CIRO: ma l'indirizzo del destinatario lo vede solo chi ha il codice del mittente.
+> 주소는 발송인 코드를 가진 사람만 봅니다.
+CIRO: Regola due: nessuno vi dice chi ha ritirato, a meno che non lo chieda un'autorità con un foglio firmato.
+> 규칙 둘, 누가 수거했는지는 서명한 서류를 가진 기관이 요청하지 않는 한 아무도 말해 주지 않아요.
 
-MARIA: Va benissimo, ed è una buona notizia: significa che un'azienda seria protegge i propri clienti. Io faccio un esercizio di scuola: se un cliente spedisce un plico ogni mese, il vostro sistema vede la regolarità, ma non sa che cosa c'è dentro, giusto?
-> 아주 좋아요, 좋은 소식이에요. 진지한 회사가 고객을 보호한다는 뜻이니까요. 학교 연습을 하나 할게요. 어떤 고객이 매달 소포를 보내면 시스템은 규칙성을 보지만 안에 뭐가 있는지는 모르는 거죠, 맞나요?
+MARIA: Va benissimo, ed è una buona notizia: significa che un'azienda seria protegge i propri clienti.
+> 아주 좋아요, 좋은 소식이에요. 진지한 회사가 고객을 보호한다는 뜻이니까요.
+MARIA: Io faccio un esercizio di scuola: se un cliente spedisce un plico ogni mese,
+> 학교 연습을 하나 할게요. 어떤 고객이 매달 소포를 보내면
+MARIA: il vostro sistema vede la regolarità, ma non sa che cosa c'è dentro, giusto?
+> 시스템은 규칙성을 보지만 안에 뭐가 있는지는 모르는 거죠, 맞나요?
 
-CIRO: Signorina, io vedo soltanto il peso e il codice. Un plico che pesa trecentocinquanta grammi, dice «documenti», sale a Milano e scende a Napoli: per me è un plico, e il mio lavoro è non farlo bagnare. Tutto il resto lo saprà solo il Padreterno, o il magistrato, che ogni tanto passa.
-> 아가씨, 저는 무게와 코드만 봐요. 350그램짜리, «서류»라고 쓰인, 밀라노에서 올라와 나폴리로 내려오는 봉투는 제겐 그냥 봉투이고 제 일은 젖지 않게 하는 거예요. 나머지는 하느님이나 가끔 지나가는 검사만 알 거예요.
+CIRO: Signorina, io vedo soltanto il peso e il codice.
+> 아가씨, 저는 무게와 코드만 봐요.
+CIRO: Un plico che pesa trecentocinquanta grammi, dice «documenti», sale a Milano e scende a Napoli:
+> 350그램짜리, «서류»라고 쓰인, 밀라노에서 올라와 나폴리로
+CIRO: per me è un plico, e il mio lavoro è non farlo bagnare.
+> 내려오는 봉투는 제겐 그냥 봉투이고 제 일은 젖지 않게 하는 거예요.
+CIRO: Tutto il resto lo saprà solo il Padreterno, o il magistrato, che ogni tanto passa.
+> 나머지는 하느님이나 가끔 지나가는 검사만 알 거예요.
 
-LUCA: Un'altra cosa che a me sta a cuore da restauratore: quando un pacco va in un indirizzo fisso ogni mese, chi lo porta ha un orario preferito? Non intendo l'identità del corriere, che non mi interessa, ma l'abitudine dell'azienda, per capire se organizzarci anche noi con la stessa precisione.
-> 복원가로서 제게 중요한 게 하나 더 있어요. 한 소포가 매달 고정 주소로 가면 가져가는 사람이 선호하는 시간이 있나요? 배달원의 신원이 아니라 회사의 습관이 궁금해요, 우리도 같은 정확도로 조직할 수 있는지 알려고요.
+LUCA: Un'altra cosa che a me sta a cuore da restauratore:
+> 복원가로서 제게 중요한 게 하나 더 있어요.
+LUCA: quando un pacco va in un indirizzo fisso ogni mese, chi lo porta ha un orario preferito?
+> 한 소포가 매달 고정 주소로 가면 가져가는 사람이 선호하는 시간이 있나요?
+LUCA: Non intendo l'identità del corriere, che non mi interessa, ma l'abitudine dell'azienda, per capire se organizzarci anche noi con la stessa precisione.
+> 배달원의 신원이 아니라 회사의 습관이 궁금해요, 우리도 같은 정확도로 조직할 수 있는지 알려고요.
 
-CIRO: Questo posso dirvelo, perché è una politica, non un segreto: i plichi premium partono alle quattordici e un quarto dal deposito, per essere sul posto prima delle sedici. Alle sedici e trenta chiudiamo il giro, e se c'è un ritardo, il capo giro manda un messaggio.
-> 이건 말씀드릴 수 있어요, 비밀이 아니라 방침이니까요. 프리미엄 소포는 창고에서 14시 15분에 출발해 16시 전에 현장에 있어야 해요. 16시 30분에 순회를 마감하고 지연이 생기면 순회 책임자가 메시지를 보내요.
+CIRO: Questo posso dirvelo, perché è una politica, non un segreto:
+> 이건 말씀드릴 수 있어요, 비밀이 아니라 방침이니까요.
+CIRO: i plichi premium partono alle quattordici e un quarto dal deposito, per essere sul posto prima delle sedici.
+> 프리미엄 소포는 창고에서 14시 15분에 출발해 16시 전에 현장에 있어야 해요.
+CIRO: Alle sedici e trenta chiudiamo il giro, e se c'è un ritardo, il capo giro manda un messaggio.
+> 16시 30분에 순회를 마감하고 지연이 생기면 순회 책임자가 메시지를 보내요.
 
-MARIA: Grazie, Ciro, è esattamente la finestra che ci serviva per organizzare i tempi di un lavoro simile. Un'ultima domanda non su un cliente: se un destinatario non c'è, il pacco ritorna al deposito o può essere lasciato a un vicino fidato?
-> 고마워요, 치로, 이런 일의 시간표를 짜는 데 딱 필요한 창이에요. 고객에 관한 게 아닌 마지막 질문이에요. 수신자가 없으면 소포는 창고로 돌아오나요, 아니면 믿을 만한 이웃에게 맡길 수 있나요?
+MARIA: Grazie, Ciro, è esattamente la finestra che ci serviva per organizzare i tempi di un lavoro simile.
+> 고마워요, 치로, 이런 일의 시간표를 짜는 데 딱 필요한 창이에요.
+MARIA: Un'ultima domanda non su un cliente: se un destinatario non c'è, il pacco ritorna al deposito o può essere lasciato a un vicino fidato?
+> 고객에 관한 게 아닌 마지막 질문이에요. 수신자가 없으면 소포는 창고로 돌아오나요, 아니면 믿을 만한 이웃에게 맡길 수 있나요?
 
-CIRO: Dipende dal mittente: ci sono clienti che autorizzano il ritiro a un secondo nome, e ce ne sono altri che no. Se il pacco è marcato «consegna a mani proprie», torna indietro, e qui l'azienda non fa eccezioni nemmeno per il Papa.
-> 발송인에 따라 달라요. 두 번째 이름에게 수령을 허락하는 고객도 있고 아닌 고객도 있죠. 소포에 «본인에게 직접 배달»이라고 표시되면 돌아오고, 여기선 교황님이라도 예외가 없어요.
+CIRO: Dipende dal mittente: ci sono clienti che autorizzano il ritiro a un secondo nome, e ce ne sono altri che no.
+> 발송인에 따라 달라요. 두 번째 이름에게 수령을 허락하는 고객도 있고 아닌 고객도 있죠.
+CIRO: Se il pacco è marcato «consegna a mani proprie», torna indietro, e qui l'azienda non fa eccezioni nemmeno per il Papa.
+> 소포에 «본인에게 직접 배달»이라고 표시되면 돌아오고, 여기선 교황님이라도 예외가 없어요.
 
-LUCA: Perfetto, Ciro, vi ringrazio per la pazienza e per la chiarezza. Se mi servirà un preventivo, torno con il codice cliente giusto, e porterò una bottiglia di un olio che a Roma si trova a stento.
-> 완벽해요, 치로, 인내와 명쾌함에 감사해요. 견적이 필요하면 맞는 고객 코드를 들고 다시 올게요, 로마에서는 구하기 힘든 기름 한 병을 들고요.
+LUCA: Perfetto, Ciro, vi ringrazio per la pazienza e per la chiarezza.
+> 완벽해요, 치로, 인내와 명쾌함에 감사해요.
+LUCA: Se mi servirà un preventivo, torno con il codice cliente giusto,
+> 견적이 필요하면 맞는 고객 코드를 들고 다시 올게요,
+LUCA: e porterò una bottiglia di un olio che a Roma si trova a stento.
+> 로마에서는 구하기 힘든 기름 한 병을 들고요.
 
-CIRO: Con l'olio siete già un cliente di fiducia, signor Ferrante! Qui ci trovate dal lunedì al sabato fino alle sei, e il giovedì anche un po' più tardi, perché il giovedì il deposito sembra una stazione del metrò.
-> 기름이면 이미 믿을 만한 고객이십니다, 페란테 씨! 월요일부터 토요일 여섯 시까지 여기 있고 목요일엔 좀 더 늦게까지 있어요, 목요일에 창고는 지하철역 같거든요.
+CIRO: Con l'olio siete già un cliente di fiducia, signor Ferrante!
+> 기름이면 이미 믿을 만한 고객이십니다, 페란테 씨!
+CIRO: Qui ci trovate dal lunedì al sabato fino alle sei, e il giovedì anche un po' più tardi,
+> 월요일부터 토요일 여섯 시까지 여기 있고 목요일엔 좀 더 늦게까지 있어요,
+CIRO: perché il giovedì il deposito sembra una stazione del metrò.
+> 목요일에 창고는 지하철역 같거든요.
 
-NANDO: Luca, quando usciamo mi spieghi che cosa è successo, perché io ho capito solo che l'olio funziona meglio di un decreto. Però Ciro mi è simpatico: uno che dice «la direzione è fuori a pranzo da tre anni» a Napoli lo fanno sindaco.
-> 루카, 나가면 무슨 일이었는지 설명해 줘요, 저는 기름이 결정문보다 낫다는 것만 이해했거든요. 그래도 치로는 마음에 들어요, «경영진은 3년째 점심 중»이라고 하는 사람은 나폴리에선 시장을 시켜요.
+NANDO: Luca, quando usciamo mi spieghi che cosa è successo, perché io ho capito solo che l'olio funziona meglio di un decreto.
+> 루카, 나가면 무슨 일이었는지 설명해 줘요, 저는 기름이 결정문보다 낫다는 것만 이해했거든요.
+NANDO: Però Ciro mi è simpatico: uno che dice «la direzione è fuori a pranzo da tre anni» a Napoli lo fanno sindaco.
+> 그래도 치로는 마음에 들어요, «경영진은 3년째 점심 중»이라고 하는 사람은 나폴리에선 시장을 시켜요.
 
-LUCA: Te lo spiego in macchina, e ti anticipo che oggi hai fatto la cosa più difficile: sei stato zitto per sette minuti interi. Maria, hai tutto quello che ti serviva dalla finestra delle quattordici e quindici?
-> 차에서 설명할게요, 그리고 오늘 가장 어려운 걸 했다고 미리 말해 둘게요. 7분 내내 입을 다물었어요. 마리아, 14시 15분 창에 대해 필요한 건 다 얻었어요?
+LUCA: Te lo spiego in macchina, e ti anticipo che oggi hai fatto la cosa più difficile: sei stato zitto per sette minuti interi.
+> 차에서 설명할게요, 그리고 오늘 가장 어려운 걸 했다고 미리 말해 둘게요. 7분 내내 입을 다물었어요.
+LUCA: Maria, hai tutto quello che ti serviva dalla finestra delle quattordici e quindici?
+> 마리아, 14시 15분 창에 대해 필요한 건 다 얻었어요?
 
-MARIA: Sì, e la finestra delle quattordici e quindici mi dà un orario d'arrivo che coincide con quello della ricevuta: arrivo previsto prima delle sedici. Se oggi alle quindici e un quarto vediamo un ragazzo con lo scooter, la regola funziona; se vediamo un furgone, l'azienda ha cambiato turno.
-> 네, 14시 15분 창은 영수증과 맞는 도착 시각을 줘요, 16시 전에 도착 예정이요. 오늘 15시 15분에 스쿠터 청년을 보면 규칙이 맞는 거고 밴을 보면 회사가 근무조를 바꾼 거예요.
+MARIA: Sì, e la finestra delle quattordici e quindici mi dà un orario d'arrivo che coincide con quello della ricevuta: arrivo previsto prima delle sedici.
+> 네, 14시 15분 창은 영수증과 맞는 도착 시각을 줘요, 16시 전에 도착 예정이요.
+MARIA: Se oggi alle quindici e un quarto vediamo un ragazzo con lo scooter, la regola funziona; se vediamo un furgone, l'azienda ha cambiato turno.
+> 오늘 15시 15분에 스쿠터 청년을 보면 규칙이 맞는 거고 밴을 보면 회사가 근무조를 바꾼 거예요.
 
 # SCENE 6 — PRANZO DA ASSUNTA [일상]
-ASSUNTA: Sedetevi, ragazzi, che sul fuoco ho la pasta e patate con la provola, e se la pasta aspetta, si appiccica come la gente che parla troppo. Maria, tu siediti in fondo, che da lì si vede il portone del bar senza sembrare che lo guardi.
-> 앉아요, 얘들아, 불 위에 프로볼라를 넣은 파스타 에 파타테가 있는데 파스타가 기다리면 말 많은 사람들처럼 들러붙어. 마리아, 너는 안쪽에 앉아, 거기서는 바 입구가 쳐다보는 티 없이 보이니까.
+ASSUNTA: Sedetevi, ragazzi, che sul fuoco ho la pasta e patate con la provola, e se la pasta aspetta,
+> 앉아요, 얘들아, 불 위에 프로볼라를 넣은 파스타 에 파타테가 있는데 파스타가
+ASSUNTA: si appiccica come la gente che parla troppo.
+> 기다리면 말 많은 사람들처럼 들러붙어.
+ASSUNTA: Maria, tu siediti in fondo, che da lì si vede il portone del bar senza sembrare che lo guardi.
+> 마리아, 너는 안쪽에 앉아, 거기서는 바 입구가 쳐다보는 티 없이 보이니까.
 
-NANDO: Pasta e patate con la provola, e io devo dire che a Roma non la sanno fare neanche con la ricetta in mano! La provola deve fare il filo, e il filo deve arrivare fino al cucchiaio, altrimenti è una zuppa con le pretese.
-> 프로볼라를 넣은 파스타 에 파타테라니, 로마에선 레시피를 쥐여 줘도 못 만들어요! 프로볼라가 실처럼 늘어나야 하고 그 실이 숟가락까지 와야 해요, 안 그러면 허세 부리는 수프예요.
+NANDO: Pasta e patate con la provola, e io devo dire che a Roma non la sanno fare neanche con la ricetta in mano!
+> 프로볼라를 넣은 파스타 에 파타테라니, 로마에선 레시피를 쥐여 줘도 못 만들어요!
+NANDO: La provola deve fare il filo, e il filo deve arrivare fino al cucchiaio, altrimenti è una zuppa con le pretese.
+> 프로볼라가 실처럼 늘어나야 하고 그 실이 숟가락까지 와야 해요, 안 그러면 허세 부리는 수프예요.
 
-ASSUNTA: Il filo arriva, Ferdinando, perché io la provola la compro da Salvatore e lui non mi vende niente di morto. Luca, tu mi sembri più magro dell'ultima volta, e a me i magri mettono tristezza: mangia, e dimmi come sta tua madre.
-> 실은 올 거야, 페르디난도. 나는 살바토레에게 프로볼라를 사는데 그 사람은 죽은 걸 안 팔거든. 루카, 지난번보다 말랐네, 마른 사람을 보면 슬퍼져. 먹고 어머니는 어떠신지 말해 줘.
+ASSUNTA: Il filo arriva, Ferdinando, perché io la provola la compro da Salvatore e lui non mi vende niente di morto.
+> 실은 올 거야, 페르디난도. 나는 살바토레에게 프로볼라를 사는데 그 사람은 죽은 걸 안 팔거든.
+ASSUNTA: Luca, tu mi sembri più magro dell'ultima volta, e a me i magri mettono tristezza: mangia, e dimmi come sta tua madre.
+> 루카, 지난번보다 말랐네, 마른 사람을 보면 슬퍼져. 먹고 어머니는 어떠신지 말해 줘.
 
-LUCA: Mia madre sta bene, Assunta, e la sera mi chiama per sapere se ho mangiato qualcosa di caldo. Sa che sono a Napoli e mi ha già mandato tre messaggi: «non bere acqua dal rubinetto», «non mangiare il polpo per strada», «prendi il cappotto», in ordine di importanza decrescente.
-> 어머니는 잘 지내세요, 아순타, 저녁마다 전화해 따뜻한 걸 먹었는지 물으세요. 제가 나폴리에 있는 걸 아시고 벌써 메시지를 셋 보내셨어요. «수돗물 마시지 마라», «길에서 문어 먹지 마라», «외투 챙겨라», 중요도가 줄어드는 순서로요.
+LUCA: Mia madre sta bene, Assunta, e la sera mi chiama per sapere se ho mangiato qualcosa di caldo.
+> 어머니는 잘 지내세요, 아순타, 저녁마다 전화해 따뜻한 걸 먹었는지 물으세요.
+LUCA: Sa che sono a Napoli e mi ha già mandato tre messaggi: «non bere acqua dal rubinetto»,
+> 제가 나폴리에 있는 걸 아시고 벌써 메시지를 셋 보내셨어요. «수돗물 마시지 마라»,
+LUCA: «non mangiare il polpo per strada», «prendi il cappotto», in ordine di importanza decrescente.
+> «길에서 문어 먹지 마라», «외투 챙겨라», 중요도가 줄어드는 순서로요.
 
-ASSUNTA: Una donna di buon senso, e come tutte le madri sbaglia sul primo, perché l'acqua di Napoli è la migliore d'Italia e te lo dice una che ha insegnato geografia per quarant'anni. Diglielo, ma con delicatezza, che le madri non devono essere corrette, solo informate.
-> 상식 있는 분이네, 그리고 모든 어머니처럼 첫째는 틀렸어, 나폴리 물이 이탈리아에서 제일 좋거든. 지리를 사십 년 가르친 사람이 하는 말이야. 어머니께 전해 드려, 하지만 부드럽게. 어머니는 바로잡는 게 아니라 알려 드리는 거야.
+ASSUNTA: Una donna di buon senso, e come tutte le madri sbaglia sul primo,
+> 상식 있는 분이네, 그리고 모든 어머니처럼 첫째는 틀렸어,
+ASSUNTA: perché l'acqua di Napoli è la migliore d'Italia e te lo dice una che ha insegnato geografia per quarant'anni.
+> 나폴리 물이 이탈리아에서 제일 좋거든. 지리를 사십 년 가르친 사람이 하는 말이야. 어머니께 전해 드려,
+ASSUNTA: Diglielo, ma con delicatezza, che le madri non devono essere corrette, solo informate.
+> 하지만 부드럽게. 어머니는 바로잡는 게 아니라 알려 드리는 거야.
 
-MARIA: Io volevo chiedere una cosa alla signora Assunta, più sul quartiere che sul caso: perché la gente di qui dà del tu al panettiere, ma del Lei al commendatore del portone? Sono scelte che a Roma non vedo più, e mi piacerebbe capirle.
-> 아순타 씨께 사건이 아니라 동네에 관해 하나 묻고 싶어요. 여기 사람들은 빵집 주인에겐 tu를 쓰면서 왜 현관의 기사님에게는 Lei를 쓰나요? 로마에선 더는 못 보는 선택이라 이해하고 싶어요.
+MARIA: Io volevo chiedere una cosa alla signora Assunta, più sul quartiere che sul caso:
+> 아순타 씨께 사건이 아니라 동네에 관해 하나 묻고 싶어요.
+MARIA: perché la gente di qui dà del tu al panettiere, ma del Lei al commendatore del portone?
+> 여기 사람들은 빵집 주인에겐 tu를 쓰면서 왜 현관의 기사님에게는 Lei를 쓰나요?
+MARIA: Sono scelte che a Roma non vedo più, e mi piacerebbe capirle.
+> 로마에선 더는 못 보는 선택이라 이해하고 싶어요.
 
-ASSUNTA: Perché il panettiere ti dà il pane e il commendatore ti dà una soggezione, e sono due cose diverse. A Napoli il tu è per chi ti nutre, il Lei per chi ti guarda dall'alto, e se un giorno senti un «voi», è per qualcuno a cui devi molto rispetto e un po' di paura.
-> 빵집 주인은 빵을 주고 기사님은 위압감을 주기 때문이야, 둘은 달라. 나폴리에서 tu는 너를 먹이는 사람, Lei는 위에서 보는 사람에게 쓰고, 어느 날 «voi»를 듣게 되면 그건 큰 존경과 약간의 두려움을 줘야 하는 사람에게 쓰는 거지.
+ASSUNTA: Perché il panettiere ti dà il pane e il commendatore ti dà una soggezione, e sono due cose diverse.
+> 빵집 주인은 빵을 주고 기사님은 위압감을 주기 때문이야, 둘은 달라.
+ASSUNTA: A Napoli il tu è per chi ti nutre, il Lei per chi ti guarda dall'alto,
+> 나폴리에서 tu는 너를 먹이는 사람, Lei는 위에서 보는 사람에게 쓰고,
+ASSUNTA: e se un giorno senti un «voi», è per qualcuno a cui devi molto rispetto e un po' di paura.
+> 어느 날 «voi»를 듣게 되면 그건 큰 존경과 약간의 두려움을 줘야 하는 사람에게 쓰는 거지.
 
-NANDO: Il «voi» lo usava mia nonna per il prete e per il medico, e anche per il pizzaiolo, ma quello perché le ha salvato un matrimonio. Se vi capita di sentirlo oggi, in via dei Lanzieri, segnatelo sul quaderno, perché vuol dire che quella persona ha una storia.
-> «voi»는 할머니가 신부님과 의사에게 쓰셨어요, 피자 장인에게도요, 결혼 하나를 구해 줘서요. 오늘 란치에리 거리에서 그 말을 듣게 되면 수첩에 적어요, 그 사람에게 사연이 있다는 뜻이니까요.
+NANDO: Il «voi» lo usava mia nonna per il prete e per il medico, e anche per il pizzaiolo,
+> «voi»는 할머니가 신부님과 의사에게 쓰셨어요, 피자 장인에게도요,
+NANDO: ma quello perché le ha salvato un matrimonio.
+> 결혼 하나를 구해 줘서요.
+NANDO: Se vi capita di sentirlo oggi, in via dei Lanzieri, segnatelo sul quaderno, perché vuol dire che quella persona ha una storia.
+> 오늘 란치에리 거리에서 그 말을 듣게 되면 수첩에 적어요, 그 사람에게 사연이 있다는 뜻이니까요.
 
-LUCA: Questo lo scriviamo, e lo scrivo io, con l'ora e il posto, e senza giudizio. E per il caffè dopo mangiato, Assunta, fai tu, perché in questa città il caffè fa parte della digestione, e un restauratore che si rispetti non digerisce a metà.
-> 이건 제가 시간과 장소를 달아 판단 없이 적을게요. 식후 커피는 아순타가 내 주세요, 이 도시에서 커피는 소화의 일부이고 자존심 있는 복원가는 반쯤 소화하지 않으니까요.
+LUCA: Questo lo scriviamo, e lo scrivo io, con l'ora e il posto, e senza giudizio.
+> 이건 제가 시간과 장소를 달아 판단 없이 적을게요.
+LUCA: E per il caffè dopo mangiato, Assunta, fai tu, perché in questa città il caffè fa parte della digestione,
+> 식후 커피는 아순타가 내 주세요, 이 도시에서 커피는 소화의 일부이고 자존심
+LUCA: e un restauratore che si rispetti non digerisce a metà.
+> 있는 복원가는 반쯤 소화하지 않으니까요.
 
-ASSUNTA: Il caffè lo faccio con la moka, non con la macchina, perché quello della macchina è il caffè dei turisti. E mentre lo faccio ti dico una cosa: se oggi vedete il portone verde aprirsi, non pensate che qualcuno vi stia aspettando. Il quartiere vi guarda come guarda tutti, con attenzione e senza cattiveria.
-> 커피는 기계가 아니라 모카포트로 내릴게, 기계 커피는 관광객 커피니까. 그리고 내리는 동안 하나만 말해 줄게, 오늘 초록 대문이 열리는 걸 보더라도 누가 너희를 기다린다고 생각하진 마. 동네는 모두를 보는 것처럼 너희를 보고, 주의 깊게, 악의 없이 봐.
+ASSUNTA: Il caffè lo faccio con la moka, non con la macchina, perché quello della macchina è il caffè dei turisti.
+> 커피는 기계가 아니라 모카포트로 내릴게, 기계 커피는 관광객 커피니까.
+ASSUNTA: E mentre lo faccio ti dico una cosa: se oggi vedete il portone verde aprirsi, non pensate che qualcuno vi stia aspettando.
+> 그리고 내리는 동안 하나만 말해 줄게, 오늘 초록 대문이 열리는 걸 보더라도 누가 너희를 기다린다고 생각하진 마.
+ASSUNTA: Il quartiere vi guarda come guarda tutti, con attenzione e senza cattiveria.
+> 동네는 모두를 보는 것처럼 너희를 보고, 주의 깊게, 악의 없이 봐.
 
-MARIA: Capito, signora, e la ringrazio di una cosa che non c'è nel decreto: ci ha dato il permesso di essere persone in un posto dove stiamo lavorando. Anche questa pasta e patate è una regola di osservazione, nel senso che mangiamo nel quartiere come chi ci abita.
-> 알겠어요, 아순타 씨, 결정문에 없는 걸 주셔서 감사해요. 일하는 곳에서 사람으로 있어도 된다는 허락이요. 이 파스타 에 파타테도 관찰 규칙이에요, 동네 사람처럼 이 동네에서 먹는다는 뜻이니까요.
+MARIA: Capito, signora, e la ringrazio di una cosa che non c'è nel decreto:
+> 알겠어요, 아순타 씨, 결정문에 없는 걸 주셔서 감사해요.
+MARIA: ci ha dato il permesso di essere persone in un posto dove stiamo lavorando.
+> 일하는 곳에서 사람으로 있어도 된다는 허락이요.
+MARIA: Anche questa pasta e patate è una regola di osservazione, nel senso che mangiamo nel quartiere come chi ci abita.
+> 이 파스타 에 파타테도 관찰 규칙이에요, 동네 사람처럼 이 동네에서 먹는다는 뜻이니까요.
 
-NANDO: E io, per finire, un'ultima cosa: se la scarpetta non la fate, la pasta si offende. Maria, guarda come si fa, con il pane che si piega e prende il fondo del piatto, e poi l'ultimo boccone lo mangi in silenzio, come una preghiera.
-> 마지막으로 하나만요. 스카르페타를 안 하면 파스타가 서운해해요. 마리아, 보세요, 빵을 접어서 접시 바닥을 훔치고 마지막 한 입은 기도처럼 조용히 먹는 거예요.
+NANDO: E io, per finire, un'ultima cosa: se la scarpetta non la fate, la pasta si offende.
+> 마지막으로 하나만요. 스카르페타를 안 하면 파스타가 서운해해요.
+NANDO: Maria, guarda come si fa, con il pane che si piega e prende il fondo del piatto,
+> 마리아, 보세요, 빵을 접어서 접시 바닥을 훔치고 마지막
+NANDO: e poi l'ultimo boccone lo mangi in silenzio, come una preghiera.
+> 한 입은 기도처럼 조용히 먹는 거예요.
 
-NANDO: Comunque il pranzo è stato un capolavoro, e io, davanti al secondo caffè, dico che quando una persona ti dà da mangiare e non ti chiede niente, hai un debito che dura per sempre. Per questo sono qui a farle da autista e da nipote, nell'ordine che preferisce.
-> 어쨌든 점심은 걸작이었고, 두 번째 커피 앞에서 말하는데, 먹을 걸 주고 아무것도 묻지 않는 사람에게는 영원히 가는 빚이 생겨요. 그래서 저는 선생님의 운전사이자 조카로 순서는 원하시는 대로 여기 있는 거예요.
+NANDO: Comunque il pranzo è stato un capolavoro, e io, davanti al secondo caffè,
+> 어쨌든 점심은 걸작이었고, 두 번째 커피 앞에서 말하는데,
+NANDO: dico che quando una persona ti dà da mangiare e non ti chiede niente,
+> 먹을 걸 주고 아무것도 묻지 않는 사람에게는 영원히 가는 빚이 생겨요.
+NANDO: hai un debito che dura per sempre.
+> 그래서 저는 선생님의
+NANDO: Per questo sono qui a farle da autista e da nipote, nell'ordine che preferisce.
+> 운전사이자 조카로 순서는 원하시는 대로 여기 있는 거예요.
 
-ASSUNTA: Ferdinando, il debito lo hai già pagato quando mi hai portato il tavolino da Frosinone, e la sedia che ci va sopra l'ho comprata io. Ora basta con le sentimentalità, che si vede il portone e le sentimentalità fanno ombra sulla finestra.
-> 페르디난도, 프로시노네에서 탁자를 가져다줬을 때 빚은 이미 갚았고 그 위에 올라가는 의자는 내가 샀어. 이제 감상은 그만, 대문이 보이는데 감상은 창에 그림자를 드리워.
+ASSUNTA: Ferdinando, il debito lo hai già pagato quando mi hai portato il tavolino da Frosinone,
+> 페르디난도, 프로시노네에서 탁자를 가져다줬을 때 빚은 이미
+ASSUNTA: e la sedia che ci va sopra l'ho comprata io.
+> 갚았고 그 위에 올라가는 의자는 내가 샀어.
+ASSUNTA: Ora basta con le sentimentalità, che si vede il portone e le sentimentalità fanno ombra sulla finestra.
+> 이제 감상은 그만, 대문이 보이는데 감상은 창에 그림자를 드리워.
 
 # SCENE 7 — IL TAVOLINO DI TOTÒ
-LUCA: Allora, riepilogo la posizione: io sono a sinistra con il giornale, Maria al centro con il quaderno, Nando alla sedia che dà sul vicolo. Il portone verde è a venti metri sul lato destro, la cartoleria di Saveria è a metà, e la finestra del bar è la nostra cornice.
-> 그럼 위치를 정리할게요. 저는 왼쪽에 신문, 마리아는 가운데에 수첩, 난도는 골목 쪽 의자예요. 초록 대문은 오른쪽으로 20미터이고 사베리아의 문방구가 중간에 있고, 바 창문이 우리의 액자예요.
+LUCA: Allora, riepilogo la posizione: io sono a sinistra con il giornale, Maria al centro con il quaderno, Nando alla sedia che dà sul vicolo.
+> 그럼 위치를 정리할게요. 저는 왼쪽에 신문, 마리아는 가운데에 수첩, 난도는 골목 쪽 의자예요.
+LUCA: Il portone verde è a venti metri sul lato destro, la cartoleria di Saveria è a metà,
+> 초록 대문은 오른쪽으로 20미터이고 사베리아의 문방구가 중간에 있고,
+LUCA: e la finestra del bar è la nostra cornice.
+> 바 창문이 우리의 액자예요.
 
-MARIA: Sono le quindici e dieci. Segno: «portone chiuso, targa di ottone con tre nomi, terzo lucido; signora Concetta seduta sulla soglia con una sedia di paglia; una lavanderia con cartello “torno subito” da quaranta minuti». Chi ha scritto quel cartello è un uomo ottimista.
-> 15시 10분이에요. 적습니다. «대문 닫힘, 이름 셋이 적힌 놋쇠 명판, 셋째는 반짝임, 콘체타 부인 짚 의자에 앉아 문턱에, 세탁소에는 ‘곧 돌아옵니다’ 팻말이 40분째.» 그 팻말을 쓴 사람은 낙천적인 사람이에요.
+MARIA: Sono le quindici e dieci. Segno: «portone chiuso, targa di ottone con tre nomi, terzo lucido;
+> 15시 10분이에요. 적습니다. «대문 닫힘, 이름 셋이 적힌 놋쇠 명판,
+MARIA: signora Concetta seduta sulla soglia con una sedia di paglia; una lavanderia con cartello “torno subito” da quaranta minuti».
+> 셋째는 반짝임, 콘체타 부인 짚 의자에 앉아 문턱에, 세탁소에는 ‘곧 돌아옵니다’ 팻말이 40분째.»
+MARIA: Chi ha scritto quel cartello è un uomo ottimista.
+> 그 팻말을 쓴 사람은 낙천적인 사람이에요.
 
-NANDO: Quel cartello l'ho visto quando avevo dieci anni, e dice «torno subito» anche adesso. Comunque guardate laggiù: un ragazzo con lo scooter e una scatola gialla sul portapacchi sta rallentando davanti al nove. Io dico che è lui.
-> 그 팻말은 제가 열 살 때 봤는데 지금도 «곧 돌아옵니다»예요. 어쨌든 저기 보세요, 짐받이에 노란 상자를 얹은 스쿠터 청년이 9번지 앞에서 속도를 줄여요. 저는 그 사람이라고 생각해요.
+NANDO: Quel cartello l'ho visto quando avevo dieci anni, e dice «torno subito» anche adesso.
+> 그 팻말은 제가 열 살 때 봤는데 지금도 «곧 돌아옵니다»예요.
+NANDO: Comunque guardate laggiù: un ragazzo con lo scooter e una scatola gialla sul portapacchi sta rallentando davanti al nove.
+> 어쨌든 저기 보세요, 짐받이에 노란 상자를 얹은 스쿠터 청년이 9번지 앞에서 속도를 줄여요.
+NANDO: Io dico che è lui.
+> 저는 그 사람이라고 생각해요.
 
-LUCA: Non puntare il dito e non alzarti. Quindici e quindici: il ragazzo scende, porta una busta imbottita sotto il braccio, suona un citofono. Nessuno risponde da dentro, ma la signora Concetta alza una mano, e il ragazzo le dà la busta. Maria, segna con precisione: firma, ora, gesto.
-> 손가락으로 가리키지 말고 일어나지도 마요. 15시 15분, 청년이 내려서 완충 봉투를 옆구리에 끼고 인터폰을 눌러요. 안에서는 아무도 답하지 않는데 콘체타 부인이 손을 들자 청년이 봉투를 건네요. 마리아, 서명, 시간, 동작을 정확히 적어요.
+LUCA: Non puntare il dito e non alzarti.
+> 손가락으로 가리키지 말고 일어나지도 마요.
+LUCA: Quindici e quindici: il ragazzo scende, porta una busta imbottita sotto il braccio, suona un citofono.
+> 15시 15분, 청년이 내려서 완충 봉투를 옆구리에 끼고 인터폰을 눌러요.
+LUCA: Nessuno risponde da dentro, ma la signora Concetta alza una mano, e il ragazzo le dà la busta.
+> 안에서는 아무도 답하지 않는데 콘체타 부인이 손을 들자 청년이 봉투를 건네요.
+LUCA: Maria, segna con precisione: firma, ora, gesto.
+> 마리아, 서명, 시간, 동작을 정확히 적어요.
 
-MARIA: Segnato: quindici e quindici, busta imbottita circa ventiquattro per trentadue, consegna alla signora Concetta, nessuna firma visibile da qui. Dopo trenta secondi il ragazzo risale sullo scooter e se ne va. Nel mio schema oggi toccava all'anziano a piedi: la ruota è cambiata, o io ho sbagliato schema.
-> 적었어요. 15시 15분, 완충 봉투 약 24 곱하기 32, 콘체타 부인에게 인계, 여기서는 서명 안 보임. 30초 뒤 청년은 스쿠터에 다시 올라 떠나요. 제 도표에서는 오늘 걸어 다니는 노인 차례였어요. 바퀴가 바뀌었거나 제 도표가 틀렸어요.
+MARIA: Segnato: quindici e quindici, busta imbottita circa ventiquattro per trentadue, consegna alla signora Concetta, nessuna firma visibile da qui.
+> 적었어요. 15시 15분, 완충 봉투 약 24 곱하기 32, 콘체타 부인에게 인계, 여기서는 서명 안 보임.
+MARIA: Dopo trenta secondi il ragazzo risale sullo scooter e se ne va.
+> 30초 뒤 청년은 스쿠터에 다시 올라 떠나요.
+MARIA: Nel mio schema oggi toccava all'anziano a piedi: la ruota è cambiata, o io ho sbagliato schema.
+> 제 도표에서는 오늘 걸어 다니는 노인 차례였어요. 바퀴가 바뀌었거나 제 도표가 틀렸어요.
 
-LUCA: La seconda ipotesi è la più sana, e la prima la più utile. Segniamo entrambe come ipotesi, B, e vediamo che cosa succede dopo: se un secondo corriere compare, vuol dire che la catena non finisce con la signora Concetta, ma passa da lei.
-> 두 번째 가설이 더 건전하고 첫째가 더 쓸모 있어요. 둘 다 B 등급 가설로 적고 다음에 무슨 일이 생기는지 봐요. 두 번째 배달원이 나타나면 사슬이 콘체타 부인에게서 끝나지 않고 그분을 거쳐 간다는 뜻이에요.
+LUCA: La seconda ipotesi è la più sana, e la prima la più utile.
+> 두 번째 가설이 더 건전하고 첫째가 더 쓸모 있어요.
+LUCA: Segniamo entrambe come ipotesi, B, e vediamo che cosa succede dopo: se un secondo corriere compare,
+> 둘 다 B 등급 가설로 적고 다음에 무슨 일이 생기는지 봐요.
+LUCA: vuol dire che la catena non finisce con la signora Concetta, ma passa da lei.
+> 두 번째 배달원이 나타나면 사슬이 콘체타 부인에게서 끝나지 않고 그분을 거쳐 간다는 뜻이에요.
 
-NANDO: Io intanto ordino il secondo caffè, che il cameriere mi guarda come se non lo avessi già fatto. E vi giuro, la signora Concetta ha preso la busta come una persona che prende il giornale, senza guardarla, senza nemmeno pesarla.
-> 저는 그동안 두 번째 커피를 시킬게요, 종업원이 안 시킨 사람 보듯 하네요. 그리고 맹세하는데 콘체타 부인은 신문을 받듯 봉투를 받았어요, 보지도 않고 무게도 안 재고요.
+NANDO: Io intanto ordino il secondo caffè, che il cameriere mi guarda come se non lo avessi già fatto.
+> 저는 그동안 두 번째 커피를 시킬게요, 종업원이 안 시킨 사람 보듯 하네요.
+NANDO: E vi giuro, la signora Concetta ha preso la busta come una persona che prende il giornale, senza guardarla, senza nemmeno pesarla.
+> 그리고 맹세하는데 콘체타 부인은 신문을 받듯 봉투를 받았어요, 보지도 않고 무게도 안 재고요.
 
-MARIA: Quindici e quaranta: la signora Concetta si alza, entra nel portone con la busta, e il portone si richiude. Siamo in un'attesa lunga, e il rischio è dare un significato a ogni gesto: ricordiamoci che un portone che si chiude è un portone che si chiude.
-> 15시 40분, 콘체타 부인이 일어나 봉투를 들고 대문 안으로 들어가고 대문이 다시 닫혀요. 긴 기다림이고 위험은 모든 동작에 의미를 붙이는 거예요. 닫히는 대문은 그냥 닫히는 대문이라는 걸 기억해요.
+MARIA: Quindici e quaranta: la signora Concetta si alza, entra nel portone con la busta, e il portone si richiude.
+> 15시 40분, 콘체타 부인이 일어나 봉투를 들고 대문 안으로 들어가고 대문이 다시 닫혀요.
+MARIA: Siamo in un'attesa lunga, e il rischio è dare un significato a ogni gesto:
+> 긴 기다림이고 위험은 모든 동작에 의미를 붙이는 거예요.
+MARIA: ricordiamoci che un portone che si chiude è un portone che si chiude.
+> 닫히는 대문은 그냥 닫히는 대문이라는 걸 기억해요.
 
-LUCA: Giusto, e per tenere la mente fresca facciamo un gioco della pazienza: ognuno dice che cosa si aspetta di vedere e poi controlliamo. Io mi aspetto una persona che esce con una busta diversa, Maria si aspetta un secondo corriere, Nando si aspetta una torta.
-> 맞아요, 머리를 신선하게 유지하려고 인내 게임을 해요. 각자 무엇을 보게 될지 말하고 나중에 확인해요. 저는 다른 봉투를 들고 나오는 사람을 예상하고, 마리아는 두 번째 배달원, 난도는 케이크를 예상해요.
+LUCA: Giusto, e per tenere la mente fresca facciamo un gioco della pazienza: ognuno dice che cosa si aspetta di vedere e poi controlliamo.
+> 맞아요, 머리를 신선하게 유지하려고 인내 게임을 해요. 각자 무엇을 보게 될지 말하고 나중에 확인해요.
+LUCA: Io mi aspetto una persona che esce con una busta diversa, Maria si aspetta un secondo corriere, Nando si aspetta una torta.
+> 저는 다른 봉투를 들고 나오는 사람을 예상하고, 마리아는 두 번째 배달원, 난도는 케이크를 예상해요.
 
-NANDO: Ho detto «una torta» perché a Napoli, quando c'è un portone che si chiude e un pacco che entra, la sera esce una sfogliatella, ma questo lo dico io, non è una prova. Aspettate, vedo una cosa a destra, il furgone bianco.
-> «케이크»라고 한 건 나폴리에서 대문이 닫히고 소포가 들어가면 저녁에 스폴리아텔라가 나오기 때문인데, 제 말일 뿐 증거는 아니에요. 잠깐요, 오른쪽에서 뭔가 보여요, 흰 밴이요.
+NANDO: Ho detto «una torta» perché a Napoli,
+> «케이크»라고 한 건 나폴리에서
+NANDO: quando c'è un portone che si chiude e un pacco che entra, la sera esce una sfogliatella,
+> 대문이 닫히고 소포가 들어가면 저녁에 스폴리아텔라가 나오기 때문인데,
+NANDO: ma questo lo dico io, non è una prova. Aspettate, vedo una cosa a destra, il furgone bianco.
+> 제 말일 뿐 증거는 아니에요. 잠깐요, 오른쪽에서 뭔가 보여요, 흰 밴이요.
 
-MARIA: Sedici e cinque, un furgone bianco con la scritta «Corrieri del Golfo» sul fianco si ferma davanti al nove, e scende una donna con un cappellino scuro. Prende un contenitore piatto e lo porta al portone, e la signora Concetta compare dall'interno e lo prende. Seconda consegna, nello stesso luogo, a cinquanta minuti dalla prima.
-> 16시 5분, 옆면에 «코리에리 델 골포»라고 적힌 흰 밴이 9번지 앞에 서고 어두운 모자를 쓴 여성이 내려요. 납작한 용기를 대문으로 가져가자 콘체타 부인이 안쪽에서 나타나 받아요. 같은 곳에 50분 간격의 두 번째 배달이에요.
+MARIA: Sedici e cinque, un furgone bianco con la scritta «Corrieri del Golfo» sul fianco si ferma davanti al nove,
+> 16시 5분, 옆면에 «코리에리 델 골포»라고 적힌 흰 밴이 9번지 앞에 서고
+MARIA: e scende una donna con un cappellino scuro.
+> 어두운 모자를 쓴 여성이 내려요.
+MARIA: Prende un contenitore piatto e lo porta al portone, e la signora Concetta compare dall'interno e lo prende.
+> 납작한 용기를 대문으로 가져가자 콘체타 부인이 안쪽에서 나타나 받아요.
+MARIA: Seconda consegna, nello stesso luogo, a cinquanta minuti dalla prima.
+> 같은 곳에 50분 간격의 두 번째 배달이에요.
 
-LUCA: È il furgone bianco del tuo schema, che oggi non toccava: due corrieri diversi, due formati diversi, lo stesso punto. Maria, segna che questa è una raccolta, non una consegna: la signora Concetta riceve e poi altre persone ritirano da lei.
-> 도표의 흰 밴이고 오늘 차례가 아니에요. 배달원 둘, 형태 둘, 같은 지점이에요. 마리아, 이건 배달이 아니라 집하라고 적어요. 콘체타 부인이 받고 나서 다른 사람들이 그분에게서 가져가는 거죠.
+LUCA: È il furgone bianco del tuo schema, che oggi non toccava: due corrieri diversi, due formati diversi, lo stesso punto.
+> 도표의 흰 밴이고 오늘 차례가 아니에요. 배달원 둘, 형태 둘, 같은 지점이에요.
+LUCA: Maria, segna che questa è una raccolta, non una consegna: la signora Concetta riceve e poi altre persone ritirano da lei.
+> 마리아, 이건 배달이 아니라 집하라고 적어요. 콘체타 부인이 받고 나서 다른 사람들이 그분에게서 가져가는 거죠.
 
-MARIA: Lo scrivo come ipotesi B, con la parola «raccolta» tra virgolette. Sono le sedici e venti: il portone si apre, esce un uomo anziano, con un cappotto blu e una sciarpa grigia, porta due buste e un sacchetto di plastica. Resta fermo un istante sul marciapiede, guarda a destra e a sinistra, e poi comincia a camminare verso nord.
-> B 등급 가설로 «집하»를 따옴표에 넣어 적을게요. 16시 20분, 대문이 열리고 푸른 코트와 회색 목도리의 노인이 나와요. 봉투 둘과 비닐 봉지 하나를 들었어요. 인도에서 잠시 멈춰 좌우를 보더니 북쪽으로 걷기 시작해요.
+MARIA: Lo scrivo come ipotesi B, con la parola «raccolta» tra virgolette.
+> B 등급 가설로 «집하»를 따옴표에 넣어 적을게요.
+MARIA: Sono le sedici e venti: il portone si apre, esce un uomo anziano,
+> 16시 20분, 대문이 열리고 푸른
+MARIA: con un cappotto blu e una sciarpa grigia, porta due buste e un sacchetto di plastica.
+> 코트와 회색 목도리의 노인이 나와요. 봉투 둘과 비닐 봉지 하나를 들었어요.
+MARIA: Resta fermo un istante sul marciapiede, guarda a destra e a sinistra, e poi comincia a camminare verso nord.
+> 인도에서 잠시 멈춰 좌우를 보더니 북쪽으로 걷기 시작해요.
 
-LUCA: Cappotto blu e sciarpa grigia: Maria, controlla il registro di Palermo, quella descrizione l'abbiamo già vista una volta. Non facciamo il passo falso di dire «è lui», perché l'abbigliamento di un anziano a febbraio a Napoli è una statistica, non una prova.
-> 푸른 코트와 회색 목도리, 마리아, 팔레르모 기록을 확인해요, 그 인상착의는 한 번 본 적이 있어요. «그 사람이다»라고 하는 실수는 하지 맙시다, 2월 나폴리 노인의 옷차림은 통계지 증거가 아니에요.
+LUCA: Cappotto blu e sciarpa grigia: Maria, controlla il registro di Palermo, quella descrizione l'abbiamo già vista una volta.
+> 푸른 코트와 회색 목도리, 마리아, 팔레르모 기록을 확인해요, 그 인상착의는 한 번 본 적이 있어요.
+LUCA: Non facciamo il passo falso di dire «è lui», perché l'abbigliamento di un anziano a febbraio a Napoli è una statistica, non una prova.
+> «그 사람이다»라고 하는 실수는 하지 맙시다, 2월 나폴리 노인의 옷차림은 통계지 증거가 아니에요.
 
-MARIA: Ho già il registro aperto: il 1° novembre, a Palermo, c'era «un anziano con un cappotto blu e una sciarpa grigia» che riceveva circa centosettanta euro. Adesso la stessa descrizione. Segno la corrispondenza come grado C, e aggiungo «alta frequenza di abbigliamento simile in questa stagione».
-> 기록을 이미 열었어요. 11월 1일 팔레르모에 «푸른 코트와 회색 목도리의 노인»이 있었고 약 170유로를 받았어요. 지금은 같은 인상착의예요. 일치를 C 등급으로 적고 «이 계절엔 비슷한 옷차림의 빈도가 높음»을 덧붙일게요.
+MARIA: Ho già il registro aperto: il 1° novembre, a Palermo,
+> 기록을 이미 열었어요.
+MARIA: c'era «un anziano con un cappotto blu e una sciarpa grigia» che riceveva circa centosettanta euro. Adesso la stessa descrizione.
+> 11월 1일 팔레르모에 «푸른 코트와 회색 목도리의 노인»이 있었고 약 170유로를 받았어요. 지금은 같은 인상착의예요.
+MARIA: Segno la corrispondenza come grado C, e aggiungo «alta frequenza di abbigliamento simile in questa stagione».
+> 일치를 C 등급으로 적고 «이 계절엔 비슷한 옷차림의 빈도가 높음»을 덧붙일게요.
 
-NANDO: E io che cosa devo fare, lo seguo? Dimmelo con una parola sola, perché io mi sento già le gambe che vogliono partire.
-> 저는 뭘 해야 하나요, 따라가요? 한 단어로 말해 줘요, 벌써 다리가 출발하고 싶어 하거든요.
+NANDO: E io che cosa devo fare, lo seguo?
+> 저는 뭘 해야 하나요, 따라가요?
+NANDO: Dimmelo con una parola sola, perché io mi sento già le gambe che vogliono partire.
+> 한 단어로 말해 줘요, 벌써 다리가 출발하고 싶어 하거든요.
 
-LUCA: Ti dico due parole, Nando: «resta seduto». Non seguiamo nessun uomo a piedi, né con la macchina, né con lo sguardo oltre l'angolo. Il magistrato ha le telecamere, il decreto è firmato, e quello che il marciapiede ci mostra è già abbastanza.
-> 두 단어로 말할게요, 난도. «그대로 앉아.» 걸어가는 남자는 걸어서도 차로도 모퉁이 너머로 눈으로도 따라가지 않아요. 검사에게 카메라가 있고 결정문이 서명되었고 인도가 보여 주는 것만으로도 충분해요.
+LUCA: Ti dico due parole, Nando: «resta seduto».
+> 두 단어로 말할게요, 난도.
+LUCA: Non seguiamo nessun uomo a piedi, né con la macchina, né con lo sguardo oltre l'angolo.
+> «그대로 앉아.» 걸어가는 남자는 걸어서도 차로도 모퉁이 너머로 눈으로도 따라가지 않아요.
+LUCA: Il magistrato ha le telecamere, il decreto è firmato, e quello che il marciapiede ci mostra è già abbastanza.
+> 검사에게 카메라가 있고 결정문이 서명되었고 인도가 보여 주는 것만으로도 충분해요.
 
-NANDO: Va bene, rimango seduto, ma con la schiena dritta e il caffè in mano, che così sembro un uomo che pensa ai fatti suoi. Però dico una cosa: se è il vecchio di Palermo, io mi ricordo anche la sua andatura, un po' di lato, come uno che ha un sassolino nella scarpa.
-> 알겠어요, 앉아 있을게요, 허리는 곧게 펴고 커피는 손에 들고요, 그러면 제 일만 생각하는 사람처럼 보이니까요. 그런데 하나 말하면, 팔레르모의 그 노인이라면 걸음걸이도 기억해요, 신발에 돌멩이가 든 사람처럼 좀 옆으로 걸어요.
+NANDO: Va bene, rimango seduto, ma con la schiena dritta e il caffè in mano, che così sembro un uomo che pensa ai fatti suoi.
+> 알겠어요, 앉아 있을게요, 허리는 곧게 펴고 커피는 손에 들고요, 그러면 제 일만 생각하는 사람처럼 보이니까요.
+NANDO: Però dico una cosa: se è il vecchio di Palermo, io mi ricordo anche la sua andatura,
+> 그런데 하나 말하면, 팔레르모의 그 노인이라면 걸음걸이도 기억해요,
+NANDO: un po' di lato, come uno che ha un sassolino nella scarpa.
+> 신발에 돌멩이가 든 사람처럼 좀 옆으로 걸어요.
 
-MARIA: Questo lo scrivo come ricordo di un testimone, grado B, e lo allego al registro con la tua firma. Sono le sedici e ventinove: l'uomo è ormai alla fine della strada, e dal mio posto lo vedo girare a sinistra, verso l'alto, dove, secondo la signora Assunta, c'è la chiesa.
-> 목격자의 기억으로 B 등급에 적고 당신 서명과 함께 기록에 첨부할게요. 16시 29분, 남자는 이제 골목 끝에 있고 제 자리에서 왼쪽 위로, 아순타 씨 말대로 성당이 있는 쪽으로 도는 게 보여요.
+MARIA: Questo lo scrivo come ricordo di un testimone, grado B, e lo allego al registro con la tua firma.
+> 목격자의 기억으로 B 등급에 적고 당신 서명과 함께 기록에 첨부할게요.
+MARIA: Sono le sedici e ventinove: l'uomo è ormai alla fine della strada,
+> 16시 29분, 남자는 이제 골목 끝에 있고 제
+MARIA: e dal mio posto lo vedo girare a sinistra, verso l'alto, dove, secondo la signora Assunta, c'è la chiesa.
+> 자리에서 왼쪽 위로, 아순타 씨 말대로 성당이 있는 쪽으로 도는 게 보여요.
 
-LUCA: Prima di chiudere questa scena, un'osservazione per il diario: nessuno di noi si è mosso dal tavolino per quattro ore, e nessuno ha avvicinato il portone. Se qualcuno ci chiede come abbiamo seguito il pacco, la risposta onesta è «dall'altra parte della strada, con la pazienza e tre caffè».
-> 이 장면을 닫기 전에 일지용 관찰 하나. 우리 중 누구도 네 시간 동안 테이블을 떠나지 않았고 아무도 대문에 다가가지 않았어요. 누가 소포를 어떻게 따라갔냐고 물으면 정직한 답은 «길 건너에서 인내와 커피 세 잔으로»예요.
+LUCA: Prima di chiudere questa scena, un'osservazione per il diario:
+> 이 장면을 닫기 전에 일지용 관찰 하나.
+LUCA: nessuno di noi si è mosso dal tavolino per quattro ore, e nessuno ha avvicinato il portone.
+> 우리 중 누구도 네 시간 동안 테이블을 떠나지 않았고 아무도 대문에 다가가지 않았어요.
+LUCA: Se qualcuno ci chiede come abbiamo seguito il pacco, la risposta onesta è «dall'altra parte della strada, con la pazienza e tre caffè».
+> 누가 소포를 어떻게 따라갔냐고 물으면 정직한 답은 «길 건너에서 인내와 커피 세 잔으로»예요.
 
-MARIA: Lo scrivo così, e lo firmo con l'ora: diciassette e dieci, fine osservazione dal punto fisso. Per domani preparo la scheda con due colonne, quello che abbiamo visto con i nostri occhi e quello che hanno visto le telecamere, e tengo i due elenchi separati.
-> 그렇게 적고 시간과 함께 서명할게요. 17시 10분, 고정 지점 관찰 종료. 내일을 위해 두 칸짜리 카드를 준비할게요. 우리 눈으로 본 것과 카메라가 본 것, 두 목록은 따로 둬요.
+MARIA: Lo scrivo così, e lo firmo con l'ora: diciassette e dieci, fine osservazione dal punto fisso.
+> 그렇게 적고 시간과 함께 서명할게요. 17시 10분, 고정 지점 관찰 종료.
+MARIA: Per domani preparo la scheda con due colonne,
+> 내일을 위해 두 칸짜리 카드를 준비할게요.
+MARIA: quello che abbiamo visto con i nostri occhi e quello che hanno visto le telecamere,
+> 우리 눈으로 본 것과 카메라가 본 것,
+MARIA: e tengo i due elenchi separati.
+> 두 목록은 따로 둬요.
 
 # SCENE 8 — LE IMMAGINI DELLA STRADA
-DARIO: Rieccomi dalla stanza delle lasagne: le immagini della polizia locale sono arrivate alle diciassette e dieci, sigillate, con il verbale di scarico e un messaggio che dice «tre telecamere pubbliche, quindici-diciotto, nessuna copia da inoltrare». Ve le leggo come un ricettario, passo per passo.
-> 라자냐 방에서 다시 연결합니다. 지역 경찰의 영상이 17시 10분에 봉인된 채 인계 조서와 함께 도착했고 메시지는 «공공 카메라 셋, 15~18시, 전달할 사본 없음»이에요. 요리책처럼 단계별로 읽어 드릴게요.
+DARIO: Rieccomi dalla stanza delle lasagne: le immagini della polizia locale sono arrivate alle diciassette e dieci, sigillate,
+> 라자냐 방에서 다시 연결합니다. 지역 경찰의 영상이 17시 10분에 봉인된 채
+DARIO: con il verbale di scarico e un messaggio che dice «tre telecamere pubbliche, quindici-diciotto, nessuna copia da inoltrare».
+> 인계 조서와 함께 도착했고 메시지는 «공공 카메라 셋, 15~18시, 전달할 사본 없음»이에요.
+DARIO: Ve le leggo come un ricettario, passo per passo.
+> 요리책처럼 단계별로 읽어 드릴게요.
 
-MARIA: Ottimo, e prima di vedere qualsiasi immagine voglio fissare tre domande: chi arriva al nove, quanto resta, e dove va dopo. Non ci chiediamo che faccia abbia, né che cosa porti: sono domande per il magistrato, non per la nostra lavagna.
-> 좋아요, 영상을 보기 전에 질문 셋을 고정하고 싶어요. 누가 9번지에 오는가, 얼마나 머무는가, 그다음에 어디로 가는가. 얼굴이 어떤지, 무엇을 가졌는지는 묻지 않아요, 그건 검사에게 할 질문이지 우리 칠판에 쓸 게 아니에요.
+MARIA: Ottimo, e prima di vedere qualsiasi immagine voglio fissare tre domande: chi arriva al nove, quanto resta, e dove va dopo.
+> 좋아요, 영상을 보기 전에 질문 셋을 고정하고 싶어요. 누가 9번지에 오는가, 얼마나 머무는가, 그다음에 어디로 가는가.
+MARIA: Non ci chiediamo che faccia abbia, né che cosa porti: sono domande per il magistrato, non per la nostra lavagna.
+> 얼굴이 어떤지, 무엇을 가졌는지는 묻지 않아요, 그건 검사에게 할 질문이지 우리 칠판에 쓸 게 아니에요.
 
-DARIO: Prima telecamera, incrocio in basso: quindici e quattordici, scooter con scatola gialla, un ragazzo con casco nero e giacca arancione. Seconda, davanti al nove, qualità buona: la busta passa alla signora Concetta, e si vede una linea di inchiostro sul bordo che somiglia a un codice a barre, ma non lo leggo da qui.
-> 첫 번째 카메라, 아래 교차로. 15시 14분, 노란 상자를 얹은 스쿠터, 검은 헬멧과 주황 재킷의 청년. 두 번째, 9번지 앞, 화질이 좋아요. 봉투가 콘체타 부인에게 넘어가고 가장자리에 바코드 같은 잉크 선이 보이는데 여기서는 못 읽어요.
+DARIO: Prima telecamera, incrocio in basso: quindici e quattordici, scooter con scatola gialla, un ragazzo con casco nero e giacca arancione.
+> 첫 번째 카메라, 아래 교차로. 15시 14분, 노란 상자를 얹은 스쿠터, 검은 헬멧과 주황 재킷의 청년.
+DARIO: Seconda, davanti al nove, qualità buona: la busta passa alla signora Concetta,
+> 두 번째, 9번지 앞, 화질이 좋아요.
+DARIO: e si vede una linea di inchiostro sul bordo che somiglia a un codice a barre,
+> 봉투가 콘체타 부인에게 넘어가고 가장자리에 바코드 같은 잉크 선이
+DARIO: ma non lo leggo da qui.
+> 보이는데 여기서는 못 읽어요.
 
-LUCA: Dario, fermati sul codice: non lo leggiamo, nemmeno se riusciamo a ingrandirlo. Il decreto parla di sequenza e flusso, non di dettagli di un oggetto sigillato. Passa alla terza telecamera, quella in alto.
-> 다리오, 코드에서 멈춰요. 확대할 수 있어도 읽지 않아요. 결정문은 순서와 흐름을 말하지 봉인된 물건의 세부는 말하지 않아요. 위쪽에 있는 세 번째 카메라로 넘어가요.
+LUCA: Dario, fermati sul codice: non lo leggiamo, nemmeno se riusciamo a ingrandirlo.
+> 다리오, 코드에서 멈춰요. 확대할 수 있어도 읽지 않아요.
+LUCA: Il decreto parla di sequenza e flusso, non di dettagli di un oggetto sigillato.
+> 결정문은 순서와 흐름을 말하지 봉인된 물건의 세부는 말하지 않아요.
+LUCA: Passa alla terza telecamera, quella in alto.
+> 위쪽에 있는 세 번째 카메라로 넘어가요.
 
-DARIO: Terza telecamera, via San Biagio, sedici e ventinove: l'uomo con il cappotto blu cammina verso nord, entra in una piccola piazza e si ferma davanti a una porta laterale in pietra grigia. Un secondo uomo, con un grembiule nero, apre dall'interno, e il vecchio gli passa una busta e un sacchetto.
-> 세 번째 카메라, 산 비아조 거리 16시 29분. 푸른 코트의 남자가 북쪽으로 걸어 작은 광장에 들어가 회색 돌로 된 옆문 앞에 멈춰요. 검은 앞치마를 두른 두 번째 남자가 안에서 문을 열고 노인이 봉투와 비닐 봉지를 건네요.
+DARIO: Terza telecamera, via San Biagio, sedici e ventinove: l'uomo con il cappotto blu cammina verso nord,
+> 세 번째 카메라, 산 비아조 거리 16시 29분.
+DARIO: entra in una piccola piazza e si ferma davanti a una porta laterale in pietra grigia.
+> 푸른 코트의 남자가 북쪽으로 걸어 작은 광장에 들어가 회색 돌로 된 옆문 앞에 멈춰요.
+DARIO: Un secondo uomo, con un grembiule nero, apre dall'interno, e il vecchio gli passa una busta e un sacchetto.
+> 검은 앞치마를 두른 두 번째 남자가 안에서 문을 열고 노인이 봉투와 비닐 봉지를 건네요.
 
-MARIA: Fermo il fotogramma e annoto con l'ora del timbro: sedici e ventinove e quaranta secondi, passaggio alla porta laterale, ricevente in grembiule nero, luogo: sagrestia o locale annesso. Dario, il luogo è identificato dal quadro della telecamera o da noi?
-> 프레임을 멈추고 도장 시간으로 적을게요. 16시 29분 40초, 옆문에서의 인계, 수령인은 검은 앞치마, 장소는 성구실 또는 부속 공간. 다리오, 장소는 카메라 화면에서 식별된 건가요, 우리가 추정한 건가요?
+MARIA: Fermo il fotogramma e annoto con l'ora del timbro: sedici e ventinove e quaranta secondi,
+> 프레임을 멈추고 도장 시간으로 적을게요. 16시 29분 40초, 옆문에서의 인계,
+MARIA: passaggio alla porta laterale, ricevente in grembiule nero, luogo: sagrestia o locale annesso.
+> 수령인은 검은 앞치마, 장소는 성구실 또는 부속 공간.
+MARIA: Dario, il luogo è identificato dal quadro della telecamera o da noi?
+> 다리오, 장소는 카메라 화면에서 식별된 건가요, 우리가 추정한 건가요?
 
-DARIO: Dal quadro della telecamera: c'è un'insegna di metallo con la scritta «San Biagio ai Sette Venti — Sagrestia» sopra la porta. L'ho letta senza ingrandire troppo, e la porta si richiude alle sedici e trenta. Non ci sono altre persone nel quadro, né prima né dopo.
-> 카메라 화면에서요. 문 위에 «산 비아조 아이 세테 벤티 — 성구실»이라고 적힌 금속 간판이 있어요. 크게 확대하지 않고 읽었고 문은 16시 30분에 닫혀요. 전후로 화면에 다른 사람은 없어요.
+DARIO: Dal quadro della telecamera: c'è un'insegna di metallo con la scritta «San Biagio ai Sette Venti — Sagrestia» sopra la porta.
+> 카메라 화면에서요. 문 위에 «산 비아조 아이 세테 벤티 — 성구실»이라고 적힌 금속 간판이 있어요.
+DARIO: L'ho letta senza ingrandire troppo, e la porta si richiude alle sedici e trenta.
+> 크게 확대하지 않고 읽었고 문은 16시 30분에 닫혀요.
+DARIO: Non ci sono altre persone nel quadro, né prima né dopo.
+> 전후로 화면에 다른 사람은 없어요.
 
-LUCA: Quindi la catena è questa: Milano, cartoleria di Brera, deposito di Milano, deposito di Napoli, la signora Concetta come punto di raccolta, un anziano che porta tutto alla sagrestia. È una scatola cinese, con la differenza che nessuno ci dice che cosa c'è nell'ultima scatola.
-> 그러니 사슬은 이렇네요. 밀라노, 브레라의 문방구, 밀라노 창고, 나폴리 창고, 집하 지점인 콘체타 부인, 모든 걸 성구실로 나르는 노인. 중국식 상자인데, 마지막 상자에 뭐가 있는지 아무도 말해 주지 않는다는 차이가 있어요.
+LUCA: Quindi la catena è questa: Milano, cartoleria di Brera, deposito di Milano, deposito di Napoli,
+> 그러니 사슬은 이렇네요. 밀라노, 브레라의 문방구, 밀라노 창고, 나폴리 창고,
+LUCA: la signora Concetta come punto di raccolta, un anziano che porta tutto alla sagrestia.
+> 집하 지점인 콘체타 부인, 모든 걸 성구실로 나르는 노인.
+LUCA: È una scatola cinese, con la differenza che nessuno ci dice che cosa c'è nell'ultima scatola.
+> 중국식 상자인데, 마지막 상자에 뭐가 있는지 아무도 말해 주지 않는다는 차이가 있어요.
 
-MARIA: E la domanda cambia: non «chi riceve il pacco», ma «a chi serve la sagrestia». Segno cinque livelli: A, Milano e il plico; A, il deposito e la ricevuta; B, la signora Concetta come raccolta; B, l'uomo con il cappotto blu; C, la sagrestia come destinazione finale.
-> 질문도 바뀌어요. «누가 소포를 받는가»가 아니라 «성구실은 누구에게 쓸모 있는가». 5단계로 적을게요. A, 밀라노와 봉투. A, 창고와 영수증. B, 집하 지점인 콘체타 부인. B, 푸른 코트의 남자. C, 최종 목적지로서의 성구실.
+MARIA: E la domanda cambia: non «chi riceve il pacco», ma «a chi serve la sagrestia».
+> 질문도 바뀌어요. «누가 소포를 받는가»가 아니라 «성구실은 누구에게 쓸모 있는가».
+MARIA: Segno cinque livelli: A, Milano e il plico; A, il deposito e la ricevuta; B,
+> 5단계로 적을게요. A, 밀라노와 봉투. A, 창고와 영수증.
+MARIA: la signora Concetta come raccolta; B, l'uomo con il cappotto blu; C, la sagrestia come destinazione finale.
+> B, 집하 지점인 콘체타 부인. B, 푸른 코트의 남자. C, 최종 목적지로서의 성구실.
 
-VITTORIA: Maria, ottimo lavoro, e due cose per tutti prima che qualcuno si faccia venire un'idea. Primo, la sagrestia è un luogo di culto: nessuno ci entra, nessuno parla con il sacerdote, nessuno chiede chi sia l'uomo con il grembiule. Secondo, si arriva fin dove arriva la strada pubblica, e lì ci si ferma.
-> 마리아, 훌륭해요. 누가 엉뚱한 생각을 하기 전에 모두에게 두 가지 말할게요. 첫째, 성구실은 예배 장소예요. 아무도 들어가지 않고 사제와 얘기하지 않고 앞치마 입은 남자가 누구인지 묻지 않아요. 둘째, 공공도로가 닿는 곳까지만 가고 거기서 멈춰요.
+VITTORIA: Maria, ottimo lavoro, e due cose per tutti prima che qualcuno si faccia venire un'idea.
+> 마리아, 훌륭해요. 누가 엉뚱한 생각을 하기 전에 모두에게 두 가지 말할게요.
+VITTORIA: Primo, la sagrestia è un luogo di culto: nessuno ci entra, nessuno parla con il sacerdote, nessuno chiede chi sia l'uomo con il grembiule.
+> 첫째, 성구실은 예배 장소예요. 아무도 들어가지 않고 사제와 얘기하지 않고 앞치마 입은 남자가 누구인지 묻지 않아요.
+VITTORIA: Secondo, si arriva fin dove arriva la strada pubblica, e lì ci si ferma.
+> 둘째, 공공도로가 닿는 곳까지만 가고 거기서 멈춰요.
 
-LUCA: Ricevuto, Vittoria, e per la parte pubblica c'è una cosa che potremmo fare con la massima trasparenza: la chiesa apre alle diciassette e trenta per la messa serale, e chiunque può sedersi in fondo come un fedele o un turista. Entrare in una chiesa aperta non è un atto di indagine, è un'abitudine.
-> 알겠어요, 비토리아, 공공 부분에서 가장 투명하게 할 수 있는 게 하나 있어요. 성당은 17시 30분 저녁 미사에 열리고 누구든 신자나 관광객으로 맨 뒤에 앉을 수 있어요. 열린 성당에 들어가는 건 수사 행위가 아니라 습관이에요.
+LUCA: Ricevuto, Vittoria, e per la parte pubblica c'è una cosa che potremmo fare con la massima trasparenza:
+> 알겠어요, 비토리아, 공공 부분에서 가장 투명하게 할 수 있는 게 하나 있어요.
+LUCA: la chiesa apre alle diciassette e trenta per la messa serale,
+> 성당은 17시 30분 저녁 미사에 열리고
+LUCA: e chiunque può sedersi in fondo come un fedele o un turista.
+> 누구든 신자나 관광객으로 맨 뒤에 앉을 수 있어요.
+LUCA: Entrare in una chiesa aperta non è un atto di indagine, è un'abitudine.
+> 열린 성당에 들어가는 건 수사 행위가 아니라 습관이에요.
 
-VITTORIA: Va bene, ma solo se la tua intenzione è guardare la chiesa come la guarda chiunque, e se Assunta, che la conosce, ti accompagna. Nessuna fotografia della sagrestia, nessuna domanda al sagrestano, nessun biglietto lasciato su un banco. E la prima cosa che vedi me la scrivi con l'ora.
-> 좋아요, 하지만 누구든 보는 것처럼 성당을 볼 의도일 때만이고, 아는 아순타가 동행할 때만이에요. 성구실 사진 금지, 관리인에게 질문 금지, 의자에 쪽지 남기기 금지. 그리고 처음 보는 것은 시간과 함께 적어 보내요.
+VITTORIA: Va bene, ma solo se la tua intenzione è guardare la chiesa come la guarda chiunque, e se Assunta, che la conosce, ti accompagna.
+> 좋아요, 하지만 누구든 보는 것처럼 성당을 볼 의도일 때만이고, 아는 아순타가 동행할 때만이에요.
+VITTORIA: Nessuna fotografia della sagrestia, nessuna domanda al sagrestano, nessun biglietto lasciato su un banco.
+> 성구실 사진 금지, 관리인에게 질문 금지, 의자에 쪽지 남기기 금지.
+VITTORIA: E la prima cosa che vedi me la scrivi con l'ora.
+> 그리고 처음 보는 것은 시간과 함께 적어 보내요.
 
-DARIO: Ultima nota dalla cucina di Roma: i dati della chiesa non sono nel catasto delle opere d'arte come lanterna antica. Il che significa che la lanterna è recente, oppure che nessuno ha mai scritto che c'è: in un archivio, a volte, il silenzio e la novità si assomigliano come due fratelli.
-> 로마 주방에서 마지막 메모예요. 성당 자료에는 등불이 오래된 미술 작품으로 지적도에 없어요. 등불이 최근 것이거나 아무도 있다고 쓴 적이 없다는 뜻인데, 기록에서 침묵과 새로움은 가끔 형제처럼 닮아요.
+DARIO: Ultima nota dalla cucina di Roma: i dati della chiesa non sono nel catasto delle opere d'arte come lanterna antica.
+> 로마 주방에서 마지막 메모예요. 성당 자료에는 등불이 오래된 미술 작품으로 지적도에 없어요.
+DARIO: Il che significa che la lanterna è recente, oppure che nessuno ha mai scritto che c'è:
+> 등불이 최근 것이거나 아무도 있다고 쓴 적이 없다는 뜻인데,
+DARIO: in un archivio, a volte, il silenzio e la novità si assomigliano come due fratelli.
+> 기록에서 침묵과 새로움은 가끔 형제처럼 닮아요.
 
-LUCA: Dario, tienila come domanda, non come risposta. Domattina Maria porta la scheda a Carrera con le due colonne, e il magistrato decide se chiedere alla diocesi un permesso per fotografare la lanterna con la luce giusta. Noi, intanto, andiamo a messa.
-> 다리오, 답이 아니라 질문으로 두세요. 내일 아침 마리아가 두 칸 카드를 카레라에게 가져가고 검사가 등불을 적절한 조명으로 촬영할 허가를 교구에 요청할지 결정해요. 그동안 우리는 미사에 가요.
+LUCA: Dario, tienila come domanda, non come risposta. Domattina Maria porta la scheda a Carrera con le due colonne,
+> 다리오, 답이 아니라 질문으로 두세요. 내일 아침 마리아가 두 칸 카드를 카레라에게
+LUCA: e il magistrato decide se chiedere alla diocesi un permesso per fotografare la lanterna con la luce giusta.
+> 가져가고 검사가 등불을 적절한 조명으로 촬영할 허가를 교구에 요청할지 결정해요.
+LUCA: Noi, intanto, andiamo a messa.
+> 그동안 우리는 미사에 가요.
 
 # SCENE 9 — LA LANTERNA SULLA PORTA
-ASSUNTA: Piano, Luca, la porta laterale si apre dal cortile, ma noi entriamo dall'ingresso principale, come i cristiani. Ti presento la chiesa: San Biagio ai Sette Venti, costruita dopo un terremoto, rifatta dopo un altro, con una Madonna di legno che ha perso un dito nel Seicento e non l'ha mai ritrovato.
-> 조용히, 루카, 옆문은 마당에서 열리지만 우리는 신자들처럼 정문으로 들어가. 성당을 소개할게, 산 비아조 아이 세테 벤티, 지진 뒤에 지어지고 다른 지진 뒤에 다시 지어졌고 17세기에 손가락 하나를 잃은 나무 성모상이 있어, 그 손가락은 아직 못 찾았지.
+ASSUNTA: Piano, Luca, la porta laterale si apre dal cortile, ma noi entriamo dall'ingresso principale, come i cristiani.
+> 조용히, 루카, 옆문은 마당에서 열리지만 우리는 신자들처럼 정문으로 들어가.
+ASSUNTA: Ti presento la chiesa: San Biagio ai Sette Venti, costruita dopo un terremoto, rifatta dopo un altro,
+> 성당을 소개할게, 산 비아조 아이 세테 벤티, 지진 뒤에 지어지고 다른 지진 뒤에 다시 지어졌고
+ASSUNTA: con una Madonna di legno che ha perso un dito nel Seicento e non l'ha mai ritrovato.
+> 17세기에 손가락 하나를 잃은 나무 성모상이 있어, 그 손가락은 아직 못 찾았지.
 
-LUCA: Una Madonna senza un dito mi ricorda i libri che restauro, quelli con un angolo mancante e un'aria dignitosa. Assunta, che messa c'è alle diciassette e trenta, e dove ci mettiamo? Preferisco un banco in fondo a sinistra, da cui si vede la parete della sagrestia.
-> 손가락 하나 없는 성모상이 제가 복원하는 책, 귀퉁이가 사라졌는데 품위 있는 그 책들을 떠올리게 해요. 아순타, 17시 30분 미사는 무슨 미사고 어디에 앉을까요? 성구실 벽이 보이는 왼쪽 맨 뒤 의자가 좋아요.
+LUCA: Una Madonna senza un dito mi ricorda i libri che restauro, quelli con un angolo mancante e un'aria dignitosa.
+> 손가락 하나 없는 성모상이 제가 복원하는 책, 귀퉁이가 사라졌는데 품위 있는 그 책들을 떠올리게 해요.
+LUCA: Assunta, che messa c'è alle diciassette e trenta, e dove ci mettiamo?
+> 아순타, 17시 30분 미사는 무슨 미사고 어디에 앉을까요?
+LUCA: Preferisco un banco in fondo a sinistra, da cui si vede la parete della sagrestia.
+> 성구실 벽이 보이는 왼쪽 맨 뒤 의자가 좋아요.
 
-ASSUNTA: La messa è quella del giovedì, breve, senza organo, con il parroco che ha una voce sottile e un'ora di carattere. Ci mettiamo in fondo a sinistra, e se qualcuno ti chiede chi sei, sei un amico di Assunta venuto a vedere la Madonna. Il che è vero, almeno in parte.
-> 목요일 미사라 짧고 오르간이 없고, 가는 목소리에 한 시간치의 성격을 가진 주임신부님이야. 왼쪽 맨 뒤에 앉고, 누가 누구냐고 물으면 아순타의 친구로 성모상을 보러 왔다고 해. 그건 적어도 부분적으론 사실이니까.
+ASSUNTA: La messa è quella del giovedì, breve, senza organo, con il parroco che ha una voce sottile e un'ora di carattere.
+> 목요일 미사라 짧고 오르간이 없고, 가는 목소리에 한 시간치의 성격을 가진 주임신부님이야.
+ASSUNTA: Ci mettiamo in fondo a sinistra, e se qualcuno ti chiede chi sei, sei un amico di Assunta venuto a vedere la Madonna.
+> 왼쪽 맨 뒤에 앉고, 누가 누구냐고 물으면 아순타의 친구로 성모상을 보러 왔다고 해.
+ASSUNTA: Il che è vero, almeno in parte.
+> 그건 적어도 부분적으론 사실이니까.
 
-PASQUALE: Buonasera, signora Assunta, che bella sorpresa, non vi vedevo in chiesa da Pasqua. Questo signore è un vostro parente? Lo dico perché ha la faccia di uno che guarda i muri come i restauratori, e io, di restauratori, ne conosco molti.
-> 안녕하세요, 아순타 부인, 반가운 일이네요, 부활절 이후 성당에서 못 뵌 것 같은데요. 이 신사분은 친척인가요? 벽을 복원가처럼 바라보는 얼굴이라서요, 저는 복원가를 많이 알거든요.
+PASQUALE: Buonasera, signora Assunta, che bella sorpresa, non vi vedevo in chiesa da Pasqua. Questo signore è un vostro parente?
+> 안녕하세요, 아순타 부인, 반가운 일이네요, 부활절 이후 성당에서 못 뵌 것 같은데요.
+PASQUALE: Lo dico perché ha la faccia di uno che guarda i muri come i restauratori, e io, di restauratori, ne conosco molti.
+> 이 신사분은 친척인가요? 벽을 복원가처럼 바라보는 얼굴이라서요, 저는 복원가를 많이 알거든요.
 
-LUCA: Buonasera, mi chiamo Luca, e il mestiere ce l'avete letto in faccia: restauro carta e libri, e una chiesa antica mi piace guardarla da lontano, senza toccare niente. Assunta mi ha detto che la vostra Madonna ha perso un dito nel Seicento.
-> 안녕하세요, 루카입니다, 직업을 얼굴에서 읽으셨네요. 저는 종이와 책을 복원하고, 오래된 성당은 아무것도 만지지 않고 멀리서 보는 걸 좋아해요. 아순타가 그러는데 성모상이 17세기에 손가락 하나를 잃었다고요.
+LUCA: Buonasera, mi chiamo Luca, e il mestiere ce l'avete letto in faccia: restauro carta e libri,
+> 안녕하세요, 루카입니다, 직업을 얼굴에서 읽으셨네요. 저는 종이와 책을 복원하고,
+LUCA: e una chiesa antica mi piace guardarla da lontano, senza toccare niente.
+> 오래된 성당은 아무것도 만지지 않고 멀리서 보는 걸 좋아해요.
+LUCA: Assunta mi ha detto che la vostra Madonna ha perso un dito nel Seicento.
+> 아순타가 그러는데 성모상이 17세기에 손가락 하나를 잃었다고요.
 
-PASQUALE: Esatto, e ogni tanto qualcuno mi dice «bisogna rimetterlo», e io rispondo che non si rimette quello che il tempo ha preso. Guardate pure, ma niente flash e niente tocchi. La parte in fondo, vicino alla porta laterale, è la sagrestia, e lì il permesso lo dà il parroco.
-> 맞아요, 가끔 누가 «다시 붙여야 한다»고 하면 저는 시간이 가져간 건 다시 붙이지 않는다고 답해요. 마음껏 보세요, 플래시와 손대기는 금지입니다. 안쪽 옆문 근처가 성구실이고 거기는 신부님이 허락해야 해요.
+PASQUALE: Esatto, e ogni tanto qualcuno mi dice «bisogna rimetterlo», e io rispondo che non si rimette quello che il tempo ha preso.
+> 맞아요, 가끔 누가 «다시 붙여야 한다»고 하면 저는 시간이 가져간 건 다시 붙이지 않는다고 답해요.
+PASQUALE: Guardate pure, ma niente flash e niente tocchi.
+> 마음껏 보세요,
+PASQUALE: La parte in fondo, vicino alla porta laterale, è la sagrestia, e lì il permesso lo dà il parroco.
+> 플래시와 손대기는 금지입니다. 안쪽 옆문 근처가 성구실이고 거기는 신부님이 허락해야 해요.
 
-LUCA: Naturalmente, non ho nessuna intenzione di avvicinarmi. Ma dal banco dove sono vedo l'architrave della porta, e mi sembra di vedere un intaglio piccolo, fatto con una mano rapida. Posso chiederLe che cosa rappresenta, da lontano, senza alzarmi?
-> 물론 가까이 갈 생각은 전혀 없어요. 하지만 제 의자에서 문의 상인방이 보이고 빠른 손으로 판 작은 조각이 있는 것 같아요. 일어나지 않고 멀리서 그게 무엇을 나타내는지 여쭤봐도 될까요?
+LUCA: Naturalmente, non ho nessuna intenzione di avvicinarmi.
+> 물론 가까이 갈 생각은 전혀 없어요.
+LUCA: Ma dal banco dove sono vedo l'architrave della porta, e mi sembra di vedere un intaglio piccolo, fatto con una mano rapida.
+> 하지만 제 의자에서 문의 상인방이 보이고 빠른 손으로 판 작은 조각이 있는 것 같아요.
+LUCA: Posso chiederLe che cosa rappresenta, da lontano, senza alzarmi?
+> 일어나지 않고 멀리서 그게 무엇을 나타내는지 여쭤봐도 될까요?
 
-PASQUALE: È una lanterna, signore, una lanterna di legno con una fiamma, scolpita sopra la porta della sagrestia da un falegname di cui non ricordo il nome. Dice il parroco che è una lanterna per chi arriva di notte, per i viandanti e per i pescatori, che qui una volta venivano a ringraziare per il mare.
-> 등불이에요, 신사분, 이름이 기억나지 않는 목수가 성구실 문 위에 깎은 불꽃 달린 나무 등불이죠. 신부님 말로는 밤에 오는 사람, 나그네와 어부를 위한 등불이고 예전에는 여기로 바다에 감사하러 왔대요.
+PASQUALE: È una lanterna, signore, una lanterna di legno con una fiamma,
+> 등불이에요, 신사분, 이름이 기억나지
+PASQUALE: scolpita sopra la porta della sagrestia da un falegname di cui non ricordo il nome.
+> 않는 목수가 성구실 문 위에 깎은 불꽃 달린 나무 등불이죠.
+PASQUALE: Dice il parroco che è una lanterna per chi arriva di notte,
+> 신부님 말로는 밤에 오는 사람,
+PASQUALE: per i viandanti e per i pescatori, che qui una volta venivano a ringraziare per il mare.
+> 나그네와 어부를 위한 등불이고 예전에는 여기로 바다에 감사하러 왔대요.
 
-LUCA: Una lanterna bellissima, e il legno ha un colore caldo che si vede anche da qui. Ma, scusate la curiosità da restauratore, ai piedi della lanterna vedo un segno, quattro tratti che formano come una L con un uncino, scolpiti con la punta di un coltellino.
-> 아주 아름다운 등불이고 나무 색이 따뜻해서 여기서도 보여요. 복원가의 호기심을 용서하세요, 등불 아래 표시가 보여요, 갈고리 달린 L 모양을 이룬 네 획을 작은 칼끝으로 새긴 것 같아요.
+LUCA: Una lanterna bellissima, e il legno ha un colore caldo che si vede anche da qui.
+> 아주 아름다운 등불이고 나무 색이 따뜻해서 여기서도 보여요.
+LUCA: Ma, scusate la curiosità da restauratore, ai piedi della lanterna vedo un segno,
+> 복원가의 호기심을 용서하세요, 등불 아래 표시가 보여요,
+LUCA: quattro tratti che formano come una L con un uncino, scolpiti con la punta di un coltellino.
+> 갈고리 달린 L 모양을 이룬 네 획을 작은 칼끝으로 새긴 것 같아요.
 
-PASQUALE: Ah, quello? Lo hanno sempre chiamato «la firma del falegname», anche se il falegname è morto da cent'anni. Io lo vedo da quarant'anni e non ho mai chiesto che cosa volesse dire: certe cose, in chiesa, si lasciano come sono.
-> 아, 그거요? 목수는 백 년 전에 죽었는데도 늘 «목수의 서명»이라고 불러요. 저는 사십 년을 봤지만 무슨 뜻인지 물은 적이 없어요. 성당에서는 어떤 것은 그대로 두는 법이에요.
+PASQUALE: Ah, quello? Lo hanno sempre chiamato «la firma del falegname», anche se il falegname è morto da cent'anni.
+> 아, 그거요? 목수는 백 년 전에 죽었는데도 늘 «목수의 서명»이라고 불러요.
+PASQUALE: Io lo vedo da quarant'anni e non ho mai chiesto che cosa volesse dire: certe cose, in chiesa, si lasciano come sono.
+> 저는 사십 년을 봤지만 무슨 뜻인지 물은 적이 없어요. 성당에서는 어떤 것은 그대로 두는 법이에요.
 
-ASSUNTA: Io lo dico senza offesa, Pasquale, ma il segno mi sembra fresco, ha un colore più chiaro del legno attorno, come se qualcuno l'avesse ripassato con la punta di un temperino di recente. Non voglio essere maligna: sono solo una vecchia maestra, e guardo i quaderni con attenzione.
-> 기분 상하지 않게 말하지만, 파스콸레, 그 표시는 주변 나무보다 색이 밝아서 최근에 누가 연필깎이 칼끝으로 다시 덧그은 것 같아. 악의는 없어, 나는 늙은 선생일 뿐이고 공책을 주의 깊게 보거든.
+ASSUNTA: Io lo dico senza offesa, Pasquale, ma il segno mi sembra fresco, ha un colore più chiaro del legno attorno,
+> 기분 상하지 않게 말하지만, 파스콸레, 그 표시는 주변 나무보다 색이 밝아서 최근에
+ASSUNTA: come se qualcuno l'avesse ripassato con la punta di un temperino di recente.
+> 누가 연필깎이 칼끝으로 다시 덧그은 것 같아.
+ASSUNTA: Non voglio essere maligna: sono solo una vecchia maestra, e guardo i quaderni con attenzione.
+> 악의는 없어, 나는 늙은 선생일 뿐이고 공책을 주의 깊게 보거든.
 
-PASQUALE: Signora, a volte un segno brilla perché qualcuno ci passa il dito, e in chiesa passano tante dita. Se volete vedere la lanterna da vicino, tornate domenica, quando c'è il parroco e c'è luce: io, per conto mio, ho una scala da tenere in ordine e due candele da accendere.
-> 부인, 가끔 표시가 빛나는 건 누가 손가락으로 쓸어서고 성당에는 손가락이 많이 지나가요. 등불을 가까이서 보고 싶으시면 신부님이 계시고 햇빛이 있는 일요일에 오세요. 저는 제 몫으로 정리할 사다리와 켤 초 두 개가 있어요.
+PASQUALE: Signora, a volte un segno brilla perché qualcuno ci passa il dito, e in chiesa passano tante dita.
+> 부인, 가끔 표시가 빛나는 건 누가 손가락으로 쓸어서고 성당에는 손가락이 많이 지나가요.
+PASQUALE: Se volete vedere la lanterna da vicino, tornate domenica, quando c'è il parroco e c'è luce: io,
+> 등불을 가까이서 보고 싶으시면 신부님이 계시고 햇빛이 있는 일요일에 오세요.
+PASQUALE: per conto mio, ho una scala da tenere in ordine e due candele da accendere.
+> 저는 제 몫으로 정리할 사다리와 켤 초 두 개가 있어요.
 
-LUCA: Grazie, Pasquale, siete stato molto gentile, e mi fa piacere avervi conosciuto. Resteremo al banco in fondo per la messa, e poi usciremo senza disturbare nessuno. La Madonna senza dito mi ha già conquistato.
-> 고마워요 파스콸레, 아주 친절하셨고 만나서 반가웠어요. 미사 동안 맨 뒤 의자에 있다가 아무도 방해하지 않고 나갈게요. 손가락 없는 성모님은 벌써 제 마음을 얻었어요.
+LUCA: Grazie, Pasquale, siete stato molto gentile, e mi fa piacere avervi conosciuto.
+> 고마워요 파스콸레, 아주 친절하셨고 만나서 반가웠어요.
+LUCA: Resteremo al banco in fondo per la messa, e poi usciremo senza disturbare nessuno.
+> 미사 동안 맨 뒤 의자에 있다가 아무도 방해하지 않고 나갈게요.
+LUCA: La Madonna senza dito mi ha già conquistato.
+> 손가락 없는 성모님은 벌써 제 마음을 얻었어요.
 
-NANDO: Luca, scusa se disturbo, ma io sono nato a duecento metri da qui e questa chiesa la ricordo diversa: da bambino facevo il chierichetto qui con don Mimmo, e sopra la porta della sagrestia non c'era alcuna lanterna, c'era solo un crocifisso di ferro.
-> 루카, 방해해서 미안하지만 저는 여기서 200미터 떨어진 곳에서 태어났고 이 성당은 다르게 기억해요. 어릴 때 여기서 동 미미와 복사를 했는데 성구실 문 위에 등불은 없었고 철 십자가만 있었어요.
+NANDO: Luca, scusa se disturbo, ma io sono nato a duecento metri da qui e questa chiesa la ricordo diversa:
+> 루카, 방해해서 미안하지만 저는 여기서 200미터 떨어진 곳에서 태어났고 이 성당은 다르게 기억해요.
+NANDO: da bambino facevo il chierichetto qui con don Mimmo,
+> 어릴 때 여기서 동
+NANDO: e sopra la porta della sagrestia non c'era alcuna lanterna, c'era solo un crocifisso di ferro.
+> 미미와 복사를 했는데 성구실 문 위에 등불은 없었고 철 십자가만 있었어요.
 
-LUCA: Nando, abbassa la voce: sei un uomo che sa ricordare, e questo vale più di una lanterna. Segna con me, Maria da lontano: «ore diciassette e quarantacinque, lanterna scolpita sopra la porta della sagrestia, segno a quattro tratti, nel ricordo di un testimone, che trent'anni fa non la ricorda». Grado B, e nessuna conclusione.
-> 난도, 목소리 낮춰요. 기억할 줄 아는 사람이고 그건 등불보다 값져요. 멀리 있는 마리아와 같이 적어요. «17시 45분, 성구실 문 위에 조각된 등불, 네 획의 표시, 30년 전에는 없었다는 증인의 기억.» B 등급이고 결론은 없어요.
+LUCA: Nando, abbassa la voce: sei un uomo che sa ricordare, e questo vale più di una lanterna.
+> 난도, 목소리 낮춰요. 기억할 줄 아는 사람이고 그건 등불보다 값져요.
+LUCA: Segna con me, Maria da lontano: «ore diciassette e quarantacinque, lanterna scolpita sopra la porta della sagrestia,
+> 멀리 있는 마리아와 같이 적어요. «17시 45분, 성구실 문 위에 조각된 등불,
+LUCA: segno a quattro tratti, nel ricordo di un testimone, che trent'anni fa non la ricorda». Grado B, e nessuna conclusione.
+> 네 획의 표시, 30년 전에는 없었다는 증인의 기억.» B 등급이고 결론은 없어요.
 
-ASSUNTA: Io l'ho vista, ragazzi, e io non ricordo un segno così quando insegnavo qui accanto. Ma stasera non ho niente da dire a nessuno: ho solo un nipote, mia sorella dice che la messa è sempre la stessa, e a Napoli, quando una cosa cambia, di solito qualcuno l'ha pagata.
-> 나는 봤어, 얘들아, 그리고 옆에서 가르칠 때는 그런 표시가 기억나지 않아. 하지만 오늘 저녁에 누구에게도 할 말이 없어. 조카가 하나 있고 언니는 미사는 늘 같다고 하는데, 나폴리에서 뭔가 바뀌었으면 보통 누가 값을 치른 거야.
+ASSUNTA: Io l'ho vista, ragazzi, e io non ricordo un segno così quando insegnavo qui accanto.
+> 나는 봤어, 얘들아, 그리고 옆에서 가르칠 때는 그런 표시가 기억나지 않아.
+ASSUNTA: Ma stasera non ho niente da dire a nessuno: ho solo un nipote,
+> 하지만 오늘 저녁에 누구에게도 할 말이 없어.
+ASSUNTA: mia sorella dice che la messa è sempre la stessa, e a Napoli, quando una cosa cambia,
+> 조카가 하나 있고 언니는 미사는 늘 같다고 하는데, 나폴리에서 뭔가 바뀌었으면 보통
+ASSUNTA: di solito qualcuno l'ha pagata.
+> 누가 값을 치른 거야.
 
 # SCENE 10 — LA SERA, LA TELEFONATA [일상]
-TERESA: Luca, finalmente! Sono le nove e un quarto e io ho già riscaldato la minestra due volte per sentirti. Dimmi la verità: hai mangiato qualcosa di caldo, o ti sei accontentato di un panino, come fai sempre quando sei in giro per lavoro?
-> 루카, 드디어! 아홉 시 십오 분인데 네 목소리를 들으려고 수프를 벌써 두 번 데웠어. 솔직히 말해, 따뜻한 걸 먹었니, 아니면 일하러 다닐 때 늘 그러듯 샌드위치로 때웠니?
+TERESA: Luca, finalmente! Sono le nove e un quarto e io ho già riscaldato la minestra due volte per sentirti.
+> 루카, 드디어! 아홉 시 십오 분인데 네 목소리를 들으려고 수프를 벌써 두 번 데웠어.
+TERESA: Dimmi la verità: hai mangiato qualcosa di caldo, o ti sei accontentato di un panino, come fai sempre quando sei in giro per lavoro?
+> 솔직히 말해, 따뜻한 걸 먹었니, 아니면 일하러 다닐 때 늘 그러듯 샌드위치로 때웠니?
 
-LUCA: Ho mangiato bene, mamma, pasta e patate con la provola in casa di una signora che ha fatto la maestra di Nando, e dopo ho preso anche la sfogliatella di domani mattina, quella da portare a Camilla. E ho bevuto acqua del rubinetto, che a Napoli è ottima, te lo giuro.
-> 잘 먹었어요, 엄마, 난도의 담임이었던 부인 집에서 프로볼라를 넣은 파스타 에 파타테를 먹었고, 그다음에 카밀라에게 가져갈 내일 아침 스폴리아텔라도 샀어요. 그리고 수돗물도 마셨어요, 나폴리 물은 훌륭하다고 맹세해요.
+LUCA: Ho mangiato bene, mamma, pasta e patate con la provola in casa di una signora che ha fatto la maestra di Nando,
+> 잘 먹었어요, 엄마, 난도의 담임이었던 부인 집에서 프로볼라를 넣은 파스타 에 파타테를 먹었고,
+LUCA: e dopo ho preso anche la sfogliatella di domani mattina, quella da portare a Camilla.
+> 그다음에 카밀라에게 가져갈 내일 아침 스폴리아텔라도 샀어요.
+LUCA: E ho bevuto acqua del rubinetto, che a Napoli è ottima, te lo giuro.
+> 그리고 수돗물도 마셨어요, 나폴리 물은 훌륭하다고 맹세해요.
 
-TERESA: Acqua del rubinetto! Aldo, hai sentito? Tuo figlio beve l'acqua di Napoli, e se domani sta male, la colpa è di una scuola media del Sud. Va bene, va bene, mi fido, ma tu fammi una promessa: domani porta il cappotto, e non quello leggero.
-> 수돗물이라니! 알도, 들었어요? 아들이 나폴리 물을 마시는데 내일 아프면 남쪽 중학교 탓이에요. 좋아, 좋아, 믿을게, 하지만 약속 하나만 해. 내일은 외투를 입어, 가벼운 거 말고.
+TERESA: Acqua del rubinetto! Aldo, hai sentito?
+> 수돗물이라니! 알도, 들었어요?
+TERESA: Tuo figlio beve l'acqua di Napoli, e se domani sta male, la colpa è di una scuola media del Sud.
+> 아들이 나폴리 물을 마시는데 내일 아프면 남쪽 중학교 탓이에요.
+TERESA: Va bene, va bene, mi fido, ma tu fammi una promessa: domani porta il cappotto, e non quello leggero.
+> 좋아, 좋아, 믿을게, 하지만 약속 하나만 해. 내일은 외투를 입어, 가벼운 거 말고.
 
-ALDO: Dammi il telefono, Teresa, che è arrivato il momento della battuta: «Napoli, città del mare e del caffè, dove perfino il dramma ha il suo buon sapore». Luca, ricordati che il teatro comincia con un'entrata silenziosa, e la tua, oggi, è stata abbastanza silenziosa da non far svegliare la città.
-> 전화기 줘요, 테레사, 명대사를 할 시간이 왔어요. «나폴리, 바다와 커피의 도시, 비극조차 좋은 맛이 나는 곳.» 루카, 연극은 조용한 등장으로 시작한다는 걸 기억해라, 오늘 네 등장은 도시가 깨지 않을 만큼 조용했을 거다.
+ALDO: Dammi il telefono, Teresa, che è arrivato il momento della battuta: «Napoli, città del mare e del caffè,
+> 전화기 줘요, 테레사, 명대사를 할 시간이 왔어요. «나폴리, 바다와 커피의 도시,
+ALDO: dove perfino il dramma ha il suo buon sapore».
+> 비극조차 좋은 맛이 나는 곳.» 루카,
+ALDO: Luca, ricordati che il teatro comincia con un'entrata silenziosa, e la tua, oggi, è stata abbastanza silenziosa da non far svegliare la città.
+> 연극은 조용한 등장으로 시작한다는 걸 기억해라, 오늘 네 등장은 도시가 깨지 않을 만큼 조용했을 거다.
 
-LUCA: Papà, non mi dici niente di quello che faccio, ma capisci tutto. Ti prometto che domani ci sarà un'altra scena e un altro silenzio, e che farò attenzione ai gradini, che in questa città ce ne sono più che a teatro.
-> 아빠는 제가 하는 일에 대해 아무 말도 안 하시지만 다 알아채세요. 내일 또 다른 장면과 다른 침묵이 있을 거고, 계단을 조심할게요, 이 도시에는 극장보다 계단이 많으니까요.
+LUCA: Papà, non mi dici niente di quello che faccio, ma capisci tutto.
+> 아빠는 제가 하는 일에 대해 아무 말도 안 하시지만 다 알아채세요.
+LUCA: Ti prometto che domani ci sarà un'altra scena e un altro silenzio, e che farò attenzione ai gradini,
+> 내일 또 다른 장면과 다른 침묵이 있을 거고, 계단을 조심할게요,
+LUCA: che in questa città ce ne sono più che a teatro.
+> 이 도시에는 극장보다 계단이 많으니까요.
 
-TERESA: Questa telefonata la finisco io, che altrimenti vi mettete a parlare di scene e di gradini e mi dimentico di dirti l'essenziale: sabato prossimo viene Camilla a mangiare il brasato, e se non mi porti dei dolci napoletani, ti faccio ripassare la tabellina del sette.
-> 이 통화는 내가 끝낼게, 안 그러면 장면과 계단 얘기를 하다가 정작 중요한 걸 까먹겠어. 다음 토요일에 카밀라가 브라자토를 먹으러 오니까 나폴리 과자를 안 가져오면 7단 구구단을 다시 외우게 할 거야.
+TERESA: Questa telefonata la finisco io,
+> 이 통화는 내가 끝낼게,
+TERESA: che altrimenti vi mettete a parlare di scene e di gradini e mi dimentico di dirti l'essenziale:
+> 안 그러면 장면과 계단 얘기를 하다가 정작 중요한 걸 까먹겠어.
+TERESA: sabato prossimo viene Camilla a mangiare il brasato, e se non mi porti dei dolci napoletani,
+> 다음 토요일에 카밀라가 브라자토를 먹으러 오니까 나폴리 과자를 안 가져오면 7단
+TERESA: ti faccio ripassare la tabellina del sette.
+> 구구단을 다시 외우게 할 거야.
 
-LUCA: Va bene, un vassoio di sfogliatelle e un sacchetto di pastiere, che non ho ancora capito se sono un dolce o una scultura. Buonanotte, mamma, buonanotte, papà. Prima di dormire controllo il telefono, perché Vittoria ha detto che il messaggio di oggi arriva stanotte.
-> 알겠어요, 스폴리아텔라 한 쟁반과 파스티에라 한 봉지요, 그건 과자인지 조각품인지 아직도 모르겠지만요. 안녕히 주무세요, 엄마, 아빠. 자기 전에 전화를 확인할게요, 비토리아가 오늘 메시지는 오늘 밤에 온다고 했거든요.
+LUCA: Va bene, un vassoio di sfogliatelle e un sacchetto di pastiere, che non ho ancora capito se sono un dolce o una scultura. Buonanotte, mamma, buonanotte, papà.
+> 알겠어요, 스폴리아텔라 한 쟁반과 파스티에라 한 봉지요, 그건 과자인지 조각품인지 아직도 모르겠지만요. 안녕히 주무세요, 엄마, 아빠.
+LUCA: Prima di dormire controllo il telefono, perché Vittoria ha detto che il messaggio di oggi arriva stanotte.
+> 자기 전에 전화를 확인할게요, 비토리아가 오늘 메시지는 오늘 밤에 온다고 했거든요.
 
-MARIA: Luca, scusa se ti interrompo, sono le ventidue e quattro: ho finito di consolidare il quaderno, e ci sono due cose che non mi tornano. Primo, la lanterna non compare in nessuna fonte aperta come elemento antico della chiesa. Secondo, il segno a quattro tratti è identico a quello sulla pagina del libro di dicembre, nella proporzione dell'uncino.
-> 루카, 끊어서 미안해요, 22시 4분이에요. 수첩 정리를 마쳤는데 맞지 않는 게 둘이에요. 첫째, 등불은 어떤 공개 출처에도 성당의 오래된 요소로 나오지 않아요. 둘째, 네 획의 표시는 12월 장부 페이지의 것과 갈고리 비율이 같아요.
+MARIA: Luca, scusa se ti interrompo, sono le ventidue e quattro: ho finito di consolidare il quaderno,
+> 루카, 끊어서 미안해요, 22시 4분이에요.
+MARIA: e ci sono due cose che non mi tornano.
+> 수첩 정리를 마쳤는데 맞지 않는 게 둘이에요.
+MARIA: Primo, la lanterna non compare in nessuna fonte aperta come elemento antico della chiesa.
+> 첫째, 등불은 어떤 공개 출처에도 성당의 오래된 요소로 나오지 않아요.
+MARIA: Secondo, il segno a quattro tratti è identico a quello sulla pagina del libro di dicembre, nella proporzione dell'uncino.
+> 둘째, 네 획의 표시는 12월 장부 페이지의 것과 갈고리 비율이 같아요.
 
-LUCA: Identico nella proporzione, ma dal banco io l'ho visto per due secondi e a otto metri, Maria. Per me è grado C: somiglia, non firma. Lo registriamo come «osservazione da verificare con una fotografia autorizzata», e non lo dobbiamo dire a nessuno prima di Carrera.
-> 비율이 같다지만 저는 8미터 거리에서 2초 봤어요, 마리아. 제게는 C 등급이에요. 닮았을 뿐 서명이 아니에요. «허가받은 사진으로 확인할 관찰»로 기록하고 카레라보다 먼저 아무에게도 말하지 말아요.
+LUCA: Identico nella proporzione, ma dal banco io l'ho visto per due secondi e a otto metri, Maria.
+> 비율이 같다지만 저는 8미터 거리에서 2초 봤어요, 마리아. 제게는 C 등급이에요.
+LUCA: Per me è grado C: somiglia, non firma.
+> 닮았을 뿐 서명이 아니에요.
+LUCA: Lo registriamo come «osservazione da verificare con una fotografia autorizzata», e non lo dobbiamo dire a nessuno prima di Carrera.
+> «허가받은 사진으로 확인할 관찰»로 기록하고 카레라보다 먼저 아무에게도 말하지 말아요.
 
-MARIA: Un'ultima nota per il diario, Luca: oggi il pacco è arrivato alle quindici e quindici, e il mese scorso, secondo la ricevuta, era arrivato alle quindici e venti. Questa regolarità di cinque minuti è l'unica cosa che ho visto con certezza, e la scrivo in rosso.
-> 일지에 마지막 메모예요, 루카. 오늘 소포는 15시 15분에 도착했고 지난달 영수증에는 15시 20분이었어요. 이 5분의 규칙성이 제가 확실히 본 유일한 것이고 빨간색으로 적을게요.
+MARIA: Un'ultima nota per il diario, Luca: oggi il pacco è arrivato alle quindici e quindici,
+> 일지에 마지막 메모예요, 루카.
+MARIA: e il mese scorso, secondo la ricevuta, era arrivato alle quindici e venti.
+> 오늘 소포는 15시 15분에 도착했고 지난달 영수증에는 15시 20분이었어요.
+MARIA: Questa regolarità di cinque minuti è l'unica cosa che ho visto con certezza, e la scrivo in rosso.
+> 이 5분의 규칙성이 제가 확실히 본 유일한 것이고 빨간색으로 적을게요.
 
-LUCA: Rosso significa «incoerenza», Maria, e questa è una regolarità. Scrivila in azzurro, il colore dei documenti, e lasciamo il rosso per quando qualcosa non torna davvero. Buonanotte, e grazie per una giornata fatta con pazienza e con il caffè giusto.
-> 빨강은 «불일치»라는 뜻이에요, 마리아, 이건 규칙성이에요. 문서의 색인 하늘색으로 적고 빨강은 정말 안 맞는 게 생길 때 남겨 둬요. 안녕히 주무세요, 인내와 알맞은 커피로 해낸 하루에 고마워요.
+LUCA: Rosso significa «incoerenza», Maria, e questa è una regolarità.
+> 빨강은 «불일치»라는 뜻이에요, 마리아,
+LUCA: Scrivila in azzurro, il colore dei documenti, e lasciamo il rosso per quando qualcosa non torna davvero.
+> 이건 규칙성이에요. 문서의 색인 하늘색으로 적고 빨강은 정말 안 맞는 게 생길 때 남겨 둬요.
+LUCA: Buonanotte, e grazie per una giornata fatta con pazienza e con il caffè giusto.
+> 안녕히 주무세요, 인내와 알맞은 커피로 해낸 하루에 고마워요.
 
-NANDO: Io ho solo una domanda prima di dormire: domani posso portare Assunta a colazione, con le sfogliatelle di Gaetano, in un posto dove non ci sia nessun portone verde? Dopo una giornata così, anche un uomo superstizioso ha bisogno di una colazione senza indizi.
-> 자기 전에 질문 하나만요. 내일 가에타노의 스폴리아텔라로 아순타를 아침 식사에 모시고, 초록 대문이 하나도 없는 곳에 가도 될까요? 이런 하루 뒤에는 미신 많은 남자도 단서 없는 아침이 필요해요.
+NANDO: Io ho solo una domanda prima di dormire: domani posso portare Assunta a colazione,
+> 자기 전에 질문 하나만요. 내일 가에타노의 스폴리아텔라로 아순타를
+NANDO: con le sfogliatelle di Gaetano, in un posto dove non ci sia nessun portone verde?
+> 아침 식사에 모시고, 초록 대문이 하나도 없는 곳에 가도 될까요?
+NANDO: Dopo una giornata così, anche un uomo superstizioso ha bisogno di una colazione senza indizi.
+> 이런 하루 뒤에는 미신 많은 남자도 단서 없는 아침이 필요해요.
 
 VITTORIA: P.
 > P. (오늘의 문자: 이상 없음)
 
-VITTORIA: Luca, ho letto il quaderno di Maria e ti dico una cosa sola: non c'è nessuna ragione per tornare domani in quella chiesa. Domani torniamo in ufficio, con la fotografia della lanterna che il magistrato potrà autorizzare, e con una domanda semplice: chi, in questa catena, aveva interesse a far finire un pacco proprio sotto quella lampada?
-> 루카, 마리아의 수첩을 읽었고 한 가지만 말할게. 내일 그 성당에 다시 갈 이유는 없어. 내일은 사무실로 돌아가 검사가 허가할 수 있는 등불 사진과 간단한 질문 하나를 가져가자. 이 사슬에서 누가 하필 그 등불 아래로 소포가 끝나게 하는 데 이해관계가 있었는가?
+VITTORIA: Luca, ho letto il quaderno di Maria e ti dico una cosa sola: non c'è nessuna ragione per tornare domani in quella chiesa.
+> 루카, 마리아의 수첩을 읽었고 한 가지만 말할게. 내일 그 성당에 다시 갈 이유는 없어.
+VITTORIA: Domani torniamo in ufficio, con la fotografia della lanterna che il magistrato potrà autorizzare,
+> 내일은 사무실로 돌아가 검사가 허가할 수 있는 등불 사진과 간단한 질문 하나를 가져가자.
+VITTORIA: e con una domanda semplice: chi, in questa catena, aveva interesse a far finire un pacco proprio sotto quella lampada?
+> 이 사슬에서 누가 하필 그 등불 아래로 소포가 끝나게 하는 데 이해관계가 있었는가?
 
-LUCA: Una domanda senza nome, come sempre, e per ora va bene così. Buonanotte a tutti. Ho il caffè freddo sul comodino e una lanterna di legno che non vuole spegnersi nella mia testa.
-> 이름 없는 질문이네요, 늘 그렇듯, 지금은 그걸로 충분해요. 모두 안녕히 주무세요. 협탁 위에 식은 커피가 있고 머릿속에서 꺼지지 않으려는 나무 등불이 하나 있어요.
+LUCA: Una domanda senza nome, come sempre, e per ora va bene così. Buonanotte a tutti.
+> 이름 없는 질문이네요, 늘 그렇듯, 지금은 그걸로 충분해요. 모두 안녕히 주무세요.
+LUCA: Ho il caffè freddo sul comodino e una lanterna di legno che non vuole spegnersi nella mia testa.
+> 협탁 위에 식은 커피가 있고 머릿속에서 꺼지지 않으려는 나무 등불이 하나 있어요.
 
 # EXPRESSIONS
 la catena del corriere | 배달원 사슬 | 수거·중계·최종의 세 점
