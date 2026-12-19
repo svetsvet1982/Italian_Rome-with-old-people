@@ -1,0 +1,5 @@
+Repo /home/user/Italian_Rome-with-old-people/italiano. Episode file: src/{E}.txt (Italian dialogue + Korean), mechanically split into short turns, lacking listener reactions. Task: add short LISTENER REACTION turns for speaking practice.
+1) Run `python3 tools/numbered.py src/{E}.txt` (numbered Italian turns; use ONLY these numbers, max = last number shown).
+2) Choose ~1 insertion per 6 turns (60-80 total) where the other party would naturally react/ask/confirm. Speaker: existing CAST member, different from the previous turn's speaker, present in that scene. Each inserted turn: ONE sentence, 4-15 words, standard Italian (no dialect), varied (no phrase reused >2 times), natural Korean translation containing Hangul. Do NOT change existing turns; no invented plot facts.
+3) Write JSON list to /tmp/claude-0/s/645349994857/scratchpad/react_{E}.json: [{"after":N,"speaker":"LUCA","it":"...","ko":"..."}].
+4) Run `python3 tools/add_reactions.py src/{E}.txt <json>` then `python3 -I tools/validate.py src/{E}.txt`. Not idempotent: to rerun first `git checkout src/{E}.txt`. Report one line: inserted count + validator result. No other edits.
