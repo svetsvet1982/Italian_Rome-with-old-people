@@ -7,7 +7,7 @@ subtitle: 은닉 통신의 고전적 저기술 방식 — 데드드롭(장소만
 level: A2 일상 + B1 서사 + B2 전문(은닉 통신 개념·복원 문서·계약 조항)
 setting: 팔레르모 칸놀리 가게 아침(로 부에의 계산) → 산 가에타노 성당 게시판의 낯선 «ordine del giorno» → 성구실에서 다리오·마리아와 고전적 은닉 통신 개론 → 교구 회관의 저녁 식사(돈 피노·리나·로살리아) → 토디의 테레사·알도와 전화 → 카밀라의 장부 여백 판독(바로크 «libro dei conti») → 일과와 리듬 분석 → 나노의 커피 감시와 목요일 열람자 → 암호 해독 결과 → 비토리아의 화상 통화와 «giorno dei Santi»
 technique: 은닉 통신 — 개념 수준의 고전적 저기술 방식을 방어·분석 관점에서 다룬다. 장소만 쓰는 접선(데드드롭), 화분이나 덧문 같은 신호, 약속된 평범한 문장, 성당 게시판과 «ordine del giorno», 봉헌 쪽지, 복원 보고서와 장부 여백의 연필 표시, 책 암호가 무엇인지 이해하고, 각 요소가 따로는 무해하다는 점(부인 가능성)과 «단순한 것이 복잡한 것보다 오래간다»는 점을 살핀다. 해독의 핵심은 암호 자체보다 일과의 변칙(시간, 종이, 어휘, 화분 위치)을 알아차리는 것이며, 수사는 관찰하고 건드리지 않는다.
-note: 팔레르모 산 가에타노 성당의 게시판에 낯선 «adunanza 안건»이 붙고, 가스 중개인의 현지 연락책이 성당 «avvisi»와 복원 문서 보관함을 통해 택배 전달자 «펠레리토»에게 메시지를 남긴다는 사실을 팀이 읽어낸다. 은닉 통신의 고전적 방식은 장소·신호·평범한 문장·책 암호이고, 가장 좋은 방식은 누구나 쓰는 것처럼 보이는 단순한 방식이며, 이 이야기는 전부 허구라 등장하는 성당·회사·인물은 실제와 무관하다. 표현 초점: 이상한 점 짚기(Non è mia, Non l'ho messo io), 시간·요일 묻고 말하기(alle quattro, il giorno dei Santi), 교구 식탁과 가족 통화 표현(Siediti, Assaggia, Come stai?).
+note: 팔레르모 산 가에타노 성당의 게시판에 낯선 «adunanza 안건»이 붙고, 가스 중개인의 현지 연락책이 성당 «avvisi»와 복원 문서 보관함을 통해 택배 전달자 «펠레리토»에게 메시지를 남긴다는 사실을 팀이 읽어낸다. 은닉 통신의 고전적 방식은 장소·신호·평범한 문장·책 암호이고, 가장 좋은 방식은 누구나 쓰는 것처럼 보이는 단순한 방식이며, 이 이야기는 전부 허구라 등장하는 성당·회사·인물은 실제와 무관하다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 표현 초점: 이상한 점 짚기(Non è mia, Non l'ho messo io), 시간·요일 묻고 말하기(alle quattro, il giorno dei Santi), 교구 식탁과 가족 통화 표현(Siediti, Assaggia, Come stai?).
 next: 3부 13화 «Il disertore»: 암호가 가리킨 «성인의 날 오후 네 시»가 다가오는 가운데 루카와 카밀라는 바쿠로 날아간다. 알탄의 부관이 이탈리아 사람과만 이야기하고 싶다고 전해 오는데, 그의 말은 진심일까, 시험일까. 변절하려는 사람을 평가하는 법을 배운다.
 
 # CAST
@@ -25,326 +25,776 @@ ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 극장 프롬프�
 TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 통화
 
 # SCENE 1 — [일상] IL CANNOLO DI TOTÒ
-LO BUE: Luca, siediti e non guardare la vetrina con quella faccia da perito. Il cannolo vuoto è un cannolo vivo, quello già pieno è un cannolo morto: qui la ricotta di pecora la mettono davanti a te, e la scorza la friggono all'alba con una goccia di Marsala. Lo dico da vent'anni a tutti i colleghi della Finanza, e nessuno mi ascolta.
-> 루카, 앉아. 그리고 감정사 같은 얼굴로 진열장을 쳐다보지 마. 빈 카놀로는 살아 있는 카놀로고 이미 채운 건 죽은 카놀로야. 여기선 양젖 리코타를 네 앞에서 채우고 껍질은 새벽에 마르살라 한 방울 넣어서 튀겨. 20년째 재무경찰 동료들한테 말하는데 아무도 안 들어.
-LUCA: Me lo ripeti da quando ci conosciamo, Totò, e io ricordo anche un'altra cosa che ripeti: mi hai promesso un cannolo in tre città diverse, e ogni volta il portafoglio era rimasto in macchina. Ad Ostia il motivo era la sabbia, a Milano la nebbia, qui sarà il tempo, o il traffico di via Maqueda.
-> 우리가 알게 된 뒤로 계속 하는 말이잖아, 토토. 그런데 내가 기억하는 다른 말도 있어. 세 도시에서 카놀로를 약속했는데 번번이 지갑은 차에 있었지. 오스티아에선 모래, 밀라노에선 안개, 여기선 날씨나 마퀘다 거리 교통이겠네.
-LO BUE: Ostia non l'abbiamo mai fatta, ma l'ironia la lascio passare perché oggi il portafoglio ce l'ho in tasca: guarda, è qui, pesa come un cannolo ripieno. Signora Mena, due cannoli per il mio amico e per me, e per la prima volta in tre mesi pago io con le mie mani e con i miei soldi, a testimonianza di tutta la clientela.
-> 오스티아는 간 적도 없지만 비꼬는 건 넘어가 줄게. 오늘은 지갑이 호주머니에 있거든. 봐, 여기, 속 찬 카놀로만큼 무거워. 메나 아주머니, 내 친구랑 내 거 카놀로 두 개요. 석 달 만에 처음으로 내 손으로 내 돈으로 내가 계산합니다. 손님들 모두가 증인이에요.
-CAMILLA: Fermi tutti, voglio assistere alla cerimonia: un maresciallo che paga un cannolo è una notizia da prima pagina, e io sono qui con un cornetto alla crema che non ho ancora toccato. Buongiorno a tutti, e complimenti signora Mena, la scorza fa quel rumore che dovrebbe fare una buona vernice tirata bene, quando si rompe.
-> 모두 멈춰요, 이 의식을 지켜봐야겠어요. 카놀로 값을 내는 마레샬로는 1면 기사감이고 저는 아직 손도 안 댄 크림 크루아상을 들고 있어요. 모두 좋은 아침이에요, 메나 아주머니 축하해요. 껍질이 부서지는 소리가 잘 입힌 바니시가 갈라질 때 나야 하는 소리 같아요.
-NANDO: Scusate il ritardo, ma sulla strada ho contato diciassette gradini davanti al portone della chiesa e ho dovuto fare il giro dall'altra parte, perché diciassette è il numero della sfortuna a Napoli come a Palermo. Per me un caffè, signora, e il cannolo dopo il caffè, mai prima, altrimenti la giornata si mette male fin dalla colazione.
-> 늦어서 미안해요. 오는 길에 성당 문 앞 계단이 열일곱 개라서 반대편으로 돌아와야 했어요. 17은 나폴리에서도 팔레르모에서도 불운의 숫자잖아요. 저는 커피 주세요, 아주머니. 카놀로는 커피 다음에요, 절대 먼저는 안 돼요. 아니면 아침부터 하루가 꼬여요.
-LO BUE: Nando, in diciassette gradini c'è un fatto interessante: gli scalini sono quindici, li ho contati io una volta con un metro da muratore. Detto questo, ti ordino il caffè, perché il giorno che pago io non voglio sentire nessun numero maledetto, né il diciassette, né il tredici, né il conto che mi presenta Vittoria a fine mese.
-> 나노, 그 열일곱 계단엔 흥미로운 사실이 하나 있어. 계단은 열다섯 개야, 내가 한번 미장이 줄자로 세어 봤거든. 그건 그렇고 커피는 내가 시켜 줄게. 내가 계산하는 날엔 17도 13도, 월말에 비토리아가 내미는 청구서도 저주받은 숫자는 듣고 싶지 않아.
-LUCA: Prima di cadere nella ricotta, parliamo del lavoro. Cusimano ha richiamato stanotte, mi dicevi, e se lo dici mentre mangi un cannolo vuol dire che la notizia non è una tragedia ma nemmeno una banalità.
-> 리코타에 빠지기 전에 일 얘기를 하죠. 간밤에 쿠시마노가 다시 전화했다고 했잖아. 카놀로를 먹으면서 말한다는 건 비극은 아니지만 사소한 소식도 아니라는 뜻이야.
-LO BUE: Esatto. Pellerito, il tuo uomo delle buste, è puntuale da mesi: il giovedì alle tredici entra in vicolo dei Cartari, saluta Rossana, firma la ricevuta e prende la busta di Baku. Ma da tre giovedì, mi dice Cusimano, arriva alle tredici e venti, e Rossana ha notato che prima di salire ha sempre i capelli un po' scompigliati, come uno che è stato in giro al vento e non in macchina.
-> 맞아. 네 봉투 담당 펠레리토는 몇 달째 시간을 지켰어. 목요일 13시에 카르토리 골목으로 들어와 로사나에게 인사하고 영수증에 서명하고 바쿠발 봉투를 가져가. 그런데 쿠시마노 말로는 세 번의 목요일 동안 13시 20분에 도착하고, 로사나가 보니 올라가기 전엔 늘 머리가 약간 헝클어져 있대. 차가 아니라 바람 속을 돌아다닌 사람처럼.
-LUCA: Un uomo preciso che aggiunge venti minuti alla sua abitudine non ha cambiato strada per caso: da qualche parte ha una fermata nuova. Le abitudini che restano uguali non dicono niente, ma una che si sposta di un quarto d'ora parla più forte di qualsiasi busta.
-> 정확한 사람이 습관에 20분을 얹었다면 우연히 길을 바꾼 게 아니야. 어딘가에 새 정거장이 생긴 거지. 그대로인 습관은 아무 말도 안 하지만, 15분 옮겨진 습관은 어떤 봉투보다 크게 말해.
-CAMILLA: Una fermata nuova di venti minuti, cinque minuti di strada più cinque di ritorno e dieci minuti davanti a qualcosa che deve leggere. Se avessi un libro, direi che ha una libreria, ma in questo quartiere le librerie aprono alle dieci e i giovedì sono quasi tutte chiuse a quell'ora.
-> 20분짜리 새 정거장이라면 가는 데 5분, 돌아오는 데 5분, 그리고 읽어야 할 무언가 앞에서 10분이겠죠. 제가 책을 쥐고 있다면 서점이 있다고 하겠지만 이 동네 서점은 10시에 열고 목요일엔 그 시간에 대개 닫아요.
-NANDO: Venti minuti li conosco: sono il tempo di un caffè in piedi con un amico che ti racconta i guai della figlia. Ma se fosse quello avrebbe una faccia contenta, e Rossana dice che ha i capelli scompigliati e la faccia di uno che ha fatto i compiti.
-> 20분이면 나도 알지. 딸 걱정을 늘어놓는 친구와 서서 마시는 커피 한 잔 시간이야. 그런데 그거라면 얼굴이 흐뭇할 텐데 로사나 말로는 머리는 헝클어져 있고 숙제를 한 사람 얼굴이래요.
-LO BUE: Appunto. Io non sono un analista, sono un maresciallo che paga un cannolo, ma mi pare che i tre giovedì vadano guardati insieme, come i tre rintocchi di una campana. Mena, il resto lo tenga, e se qualcuno mi chiede il prezzo del cannolo gli dica che per una volta è stato un prezzo onesto.
-> 바로 그거야. 난 분석관이 아니라 카놀로 값을 내는 마레샬로지만 세 번의 목요일은 종 세 번 울리듯 함께 봐야 할 것 같아. 메나 아주머니, 거스름돈은 가지세요. 누가 카놀로 값을 물으면 이번만큼은 정직한 가격이었다고 하세요.
-LUCA: Dopo tre mesi di rinvii, Totò, devo ammettere che il cannolo è buono e anche il conto è stato onesto, e questa è la prima volta che ti vedo estrarre il portafoglio dalla tasca interna senza che sembri una rapina. Ora il telefono vibra, e riconosco il numero della canonica: Don Pino non chiama mai senza avere almeno una frase preparata.
-> 석 달 미룬 끝에 인정해야겠어, 토토. 카놀로도 맛있고 계산도 정직했어. 지갑을 안주머니에서 꺼내는 걸 강도질처럼 안 보이게 하는 건 처음 봤고. 이제 전화가 울리는데 사제관 번호야. 돈 피노는 문장 하나 준비하지 않고는 절대 전화를 안 하는 분이지.
-LO BUE: Rispondi, e se parla di sedie o di candele non farti contagiare. Io vi seguo in macchina, e se vedo Nando contare le persone sul sagrato, giuro che pago anche il suo caffè.
-> 받아. 의자나 초 얘기를 하면 옮지 말고. 난 차로 따라갈게. 나노가 성당 앞마당에서 사람을 세고 있는 걸 보면 맹세코 그 사람 커피 값도 내 줄게.
+LO BUE: Luca, siediti. Non guardare la vetrina con quella faccia da perito.
+> 루카, 앉아. 감정사 같은 얼굴로 진열장을 쳐다보지 마.
+LUCA: Quale faccia? Guardo solo i cannoli.
+> 무슨 얼굴? 난 카놀로만 보는데.
+LO BUE: Appunto. Il cannolo vuoto è un cannolo vivo, quello già pieno è un cannolo morto.
+> 바로 그거야. 빈 카놀로는 살아 있는 카놀로고, 이미 채운 건 죽은 카놀로야.
+LO BUE: Qui la ricotta di pecora la mettono davanti a te. La scorza la friggono all'alba, con una goccia di Marsala.
+> 여기선 양젖 리코타를 네 앞에서 채워. 껍질은 새벽에 마르살라 한 방울 넣어 튀기고.
+LUCA: Me lo ripeti da quando ci conosciamo. Ma ricordo anche un'altra tua promessa.
+> 알게 된 뒤로 계속 하는 말이잖아. 하지만 네 다른 약속도 기억나.
+LO BUE: Quale promessa?
+> 무슨 약속?
+LUCA: Un cannolo in tre città diverse. E ogni volta il portafoglio era rimasto in macchina.
+> 세 도시에서 카놀로를 사 준다고 했지. 그런데 번번이 지갑이 차에 있었어.
+LO BUE: Ostia non l'abbiamo mai fatta, comunque.
+> 어쨌든 오스티아는 간 적도 없어.
+LUCA: Ad Ostia era la sabbia, a Milano la nebbia. Qui sarà il traffico di via Maqueda?
+> 오스티아에선 모래, 밀라노에선 안개였지. 여기선 마퀘다 거리 교통이겠네?
+LO BUE: Oggi no. Il portafoglio ce l'ho in tasca: guarda, pesa come un cannolo ripieno.
+> 오늘은 아니야. 지갑이 호주머니에 있어. 봐, 속 찬 카놀로만큼 무거워.
+LO BUE: Signora Mena, due cannoli per me e per il mio amico! Stavolta pago io, davanti a tutti.
+> 메나 아주머니, 저랑 제 친구 카놀로 두 개요! 이번엔 제가 냅니다, 모두가 보는 앞에서요.
+CAMILLA: Fermi tutti, voglio assistere alla cerimonia. Un maresciallo che paga è una notizia da prima pagina.
+> 모두 멈춰요, 이 의식을 지켜봐야겠어요. 계산하는 마레샬로는 1면 기사감이에요.
+LO BUE: Camilla! Buongiorno. Hai già mangiato il cornetto?
+> 카밀라! 좋은 아침. 크루아상은 벌써 먹었어?
+CAMILLA: Non l'ho ancora toccato. Complimenti, signora Mena: la scorza si rompe come una vernice tirata bene.
+> 아직 손도 안 댔어요. 축하해요, 메나 아주머니. 껍질이 잘 입힌 바니시처럼 부서져요.
+NANDO: Scusate il ritardo. Davanti al portone ho contato diciassette gradini, e ho dovuto fare il giro.
+> 늦어서 미안해요. 성당 문 앞에서 계단이 열일곱 개라 돌아서 와야 했어요.
+LO BUE: Diciassette? Io ne ho contati quindici, con un metro da muratore.
+> 열일곱? 난 미장이 줄자로 열다섯 개를 셌는데.
+NANDO: Quindici o diciassette, io faccio il giro lo stesso. Per me un caffè, signora.
+> 열다섯이든 열일곱이든 저는 돌아가요. 저는 커피 주세요, 아주머니.
+NANDO: Dopo il caffè, mai prima. Altrimenti la giornata si mette male fin dalla colazione.
+> 커피 다음에요, 절대 먼저는 안 돼요. 안 그러면 아침부터 하루가 꼬여요.
+LO BUE: Il caffè te lo offro io. Oggi non voglio sentire numeri maledetti.
+> 커피는 내가 살게. 오늘은 저주받은 숫자는 듣고 싶지 않아.
+LUCA: Stanotte ha richiamato Cusimano, mi dicevi. Se me lo racconti davanti a un cannolo, non è una tragedia.
+> 간밤에 쿠시마노가 다시 전화했다고 했지. 카놀로 앞에서 말한다면 비극은 아니겠네.
+LO BUE: Ma nemmeno una banalità. Pellerito, il tuo uomo delle buste, è puntuale da mesi.
+> 하지만 사소한 일도 아니야. 네 봉투 담당 펠레리토는 몇 달째 시간을 지켰어.
+LO BUE: Il giovedì alle tredici entra in vicolo dei Cartari e saluta Rossana. Poi firma la ricevuta e prende la busta di Baku.
+> 목요일 13시에 카르토리 골목에 들어와 로사나에게 인사해. 그리고 영수증에 서명하고 바쿠발 봉투를 가져가.
+LO BUE: Da tre giovedì arriva alle tredici e venti.
+> 세 번의 목요일 동안 13시 20분에 와.
+LO BUE: Rossana dice che prima di salire ha i capelli scompigliati. Come uno che è stato in giro al vento, non in macchina.
+> 로사나 말로는 올라가기 전에 머리가 헝클어져 있대. 차가 아니라 바람 속을 돌아다닌 사람처럼.
+LUCA: Un uomo preciso che aggiunge venti minuti non cambia strada per caso. Ha una fermata nuova.
+> 정확한 사람이 20분을 얹었다면 우연히 길을 바꾼 게 아니야. 새 정거장이 생긴 거지.
+LUCA: Le abitudini che restano uguali non dicono niente. Ma una che si sposta di un quarto d'ora parla più forte di qualsiasi busta.
+> 그대로인 습관은 아무 말도 안 해. 하지만 15분 옮겨진 습관은 어떤 봉투보다 크게 말해.
+CAMILLA: Cinque minuti all'andata, cinque al ritorno. E dieci davanti a qualcosa da leggere.
+> 가는 데 5분, 오는 데 5분. 그리고 읽을 무언가 앞에서 10분이죠.
+LO BUE: Io non sono un analista, sono un maresciallo che paga un cannolo.
+> 난 분석관이 아니라 카놀로 값을 내는 마레샬로야.
+LO BUE: Ma i tre giovedì vanno guardati insieme, come tre rintocchi di una campana.
+> 하지만 세 번의 목요일은 종 세 번 울리듯 함께 봐야 해.
+LUCA: Intanto il telefono vibra. È la canonica: Don Pino non chiama mai senza una frase preparata.
+> 그사이 전화가 울려. 사제관이야. 돈 피노는 문장 하나 준비하지 않고는 전화를 안 하시지.
+LO BUE: Vi seguo in macchina. Se vedo Nando contare le persone sul sagrato, pago anche il suo caffè.
+> 차로 따라갈게. 나노가 성당 앞마당에서 사람을 세는 걸 보면 그 커피 값도 내 줄게.
 
 # SCENE 2 — DON PINO E IL FOGLIO NUOVO
-DON PINO: Dottor Messina, grazie di essere venuto prima delle dieci, e grazie anche a Lei, dottoressa. In quarant'anni di parrocchia conosco la mia bacheca come la mia tasca: gli avvisi li metto io ogni sabato, con le puntine gialle. Stamattina ho trovato un foglio che non è mio, con una puntina rossa, e mi sento come uno che trova un estraneo seduto al suo posto in chiesa.
-> 메시나 박사님, 열 시 전에 와 주셔서 고맙습니다. 박사님도요. 본당 사목 40년에 제 게시판은 제 호주머니만큼 압니다. 공지는 토요일마다 제가 노란 압정으로 붙여요. 오늘 아침엔 제 것이 아닌 종이가 빨간 압정으로 붙어 있었어요. 내 자리에 낯선 사람이 앉아 있는 걸 본 기분입니다.
-LUCA: Non lo tocchiamo, Don Pino, ci guardiamo e basta. Leggo ad alta voce: «Ordine del giorno dell'adunanza ordinaria della Confraternita dei Naviganti. Primo: lettura del verbale. Secondo: ceri per la festa dei Santi, vedi libro dei conti, carta trentuno. Terzo: dolci per i defunti, a cura della Pasticceria Mastro Vito. Quarto: varie ed eventuali.»
-> 손대지 않을게요, 돈 피노. 눈으로만 보겠습니다. 소리 내어 읽을게요. «항해자 형제회 정기 집회 안건. 첫째, 지난 회의록 낭독. 둘째, 성인의 날 초 구입, 회계장부 31장 참조. 셋째, 고인을 위한 과자, 마스트로 비토 제과점 담당. 넷째, 기타 사항.»
-DON PINO: La confraternita esisteva davvero, ma l'ultima adunanza è del millenovecentosessantotto, quando morì l'ultimo priore. Da allora la sala sopra la sacrestia è un magazzino di sedie, e il libro dei conti è nell'armadio che avete preso voi per il restauro, perché racconta le pulizie del dipinto nel Settecento.
-> 형제회는 실제로 있었지만 마지막 집회는 1968년, 마지막 회장이 죽었을 때입니다. 그 뒤로 성구실 위 방은 의자 창고가 됐고, 회계장부는 복원 때문에 두 분이 가져가신 그 장롱에 있어요. 18세기에 그림을 닦은 이야기가 적혀 있으니까요.
-CAMILLA: La carta è bianca, ottanta grammi, stampata a getto d'inchiostro: nessuna somiglianza con il vostro foglio color crema, Don Pino. Le due pieghe sono fresche, le puntine hanno lasciato quattro fori puliti, e il carattere imita la macchina da scrivere come fanno i falsari della domenica, quelli che vogliono sembrare antichi senza il coraggio di esserlo.
-> 종이는 흰색 80그램 잉크젯 출력이에요. 돈 피노 본당의 크림색 종이와는 닮은 데가 없죠. 접힌 두 줄은 새것이고 압정은 깨끗한 구멍 네 개를 남겼고, 글꼴은 일요일의 위조범들이 하듯 타자기를 흉내 내요. 옛것처럼 보이고 싶은데 옛것이 될 용기는 없는 사람들요.
-LUCA: Quello che mi colpisce è che è noioso nel modo giusto. Nessuno si ferma a leggere un ordine del giorno da condominio, tranne la persona che deve leggerlo. Un messaggio ben fatto non attira gli occhi: li allontana.
-> 눈에 띄는 건 올바른 방식으로 지루하다는 점이에요. 아무도 아파트 관리회의 안건 같은 건 읽으려고 멈춰 서지 않죠, 읽어야 하는 사람만 빼고요. 잘 만든 메시지는 눈길을 끌지 않고 오히려 눈을 멀어지게 해요.
-DON PINO: Sulla bacheca nessuno guarda e tutti guardano, e questo vale per tutta la chiesa. Ho trovato qui annunci di cuccioli, richieste di lezioni di francese, biglietti per un nipote che torna dal Belgio. E dietro il quadro dei marinai, l'ex voto del veliero, la gente lascia bigliettini con tre lettere, P.G.R., per grazia ricevuta, che io non leggo mai perché sono lettere private a Dio.
-> 게시판은 아무도 안 보는 것 같으면서 모두가 봅니다. 성당 전체가 그래요. 여기서 강아지 분양, 프랑스어 과외 요청, 벨기에에서 돌아오는 손자 표까지 다 봤어요. 그리고 뱃사람 그림, 범선 봉헌화 뒤에는 P.G.R., 즉 은총을 받아서라는 세 글자 쪽지를 사람들이 두고 가는데, 저는 절대 안 읽어요. 하느님께 쓴 사적인 편지니까요.
-ROSALIA: Io invece li leggo, Don Pino, ma solo per metterli in ordine. Sotto la cornice del veliero ce ne sono sempre una quarantina, e in cinquant'anni nessuno ne ha spostato uno. Chi lascia un biglietto in chiesa sa che nessuno lo toccherà, perché sa che mi basta uno sguardo per far tornare a posto anche le sedie.
-> 저는 읽어요, 돈 피노. 정리하려고만요. 범선 액자 밑에는 늘 마흔 장쯤 있고 50년 동안 한 장도 옮긴 사람이 없어요. 성당에 쪽지를 두는 사람은 아무도 안 건드릴 거라는 걸 알아요. 제 눈길 한 번이면 의자들도 제자리로 돌아온다는 걸 아니까요.
-LUCA: «I posti migliori per nascondere sono quelli dove tutti guardano.» Me lo disse una persona molto tempo fa, e adesso mi torna in mente davanti a un sughero e a quaranta biglietti di ringraziamento.
-> «숨기기 가장 좋은 곳은 모두가 바라보는 곳이다.» 아주 오래전에 어떤 사람이 해 준 말인데, 코르크 게시판과 감사 쪽지 마흔 장 앞에 서니 다시 떠오르네요.
+DON PINO: Dottor Messina, grazie di essere venuto prima delle dieci. Grazie anche a Lei, dottoressa.
+> 메시나 박사님, 열 시 전에 와 주셔서 고맙습니다. 박사님도요.
+DON PINO: In quarant'anni conosco la mia bacheca come la mia tasca. Gli avvisi li metto io, ogni sabato, con le puntine gialle.
+> 40년 동안 제 게시판은 호주머니만큼 압니다. 공지는 제가 토요일마다 노란 압정으로 붙여요.
+DON PINO: Ho trovato un foglio che non è mio, con una puntina rossa. Mi sento come uno che trova un estraneo seduto al suo posto in chiesa.
+> 제 것이 아닌 종이가 빨간 압정으로 붙어 있었어요. 내 자리에 낯선 사람이 앉아 있는 걸 본 기분이에요.
+LUCA: Non lo tocchiamo, Don Pino. Ci guardiamo e basta.
+> 손대지 않을게요, 돈 피노. 눈으로만 볼게요.
+LUCA: Leggo ad alta voce: «Ordine del giorno dell'adunanza ordinaria della Confraternita dei Naviganti.»
+> 소리 내어 읽을게요. «항해자 형제회 정기 집회 안건.»
+LUCA: «Primo: lettura del verbale. Secondo: ceri per la festa dei Santi, vedi libro dei conti, carta trentuno.»
+> «첫째, 지난 회의록 낭독. 둘째, 성인의 날 초 구입, 회계장부 31장 참조.»
+LUCA: «Terzo: dolci per i defunti, a cura della Pasticceria Mastro Vito. Quarto: varie ed eventuali.»
+> «셋째, 고인을 위한 과자, 마스트로 비토 제과점 담당. 넷째, 기타 사항.»
+DON PINO: La confraternita esisteva davvero. Ma l'ultima adunanza è del millenovecentosessantotto.
+> 형제회는 실제로 있었습니다. 하지만 마지막 집회는 1968년이에요.
+DON PINO: Morì l'ultimo priore. Da allora la sala sopra la sacrestia è un magazzino di sedie.
+> 마지막 회장이 죽었거든요. 그 뒤로 성구실 위 방은 의자 창고입니다.
+LUCA: E il libro dei conti?
+> 회계장부는요?
+DON PINO: È nell'armadio che avete preso voi per il restauro. Racconta le pulizie del dipinto nel Settecento.
+> 복원 때문에 두 분이 가져가신 장롱에 있어요. 18세기에 그림을 닦은 이야기가 적혀 있죠.
+CAMILLA: La carta è bianca, ottanta grammi, stampata a getto d'inchiostro. Niente a che fare con il vostro foglio color crema.
+> 종이는 흰색 80그램 잉크젯 출력이에요. 본당의 크림색 종이와는 전혀 달라요.
+LUCA: E le pieghe?
+> 접힌 자국은요?
+CAMILLA: Due pieghe fresche, e le puntine hanno lasciato quattro fori puliti. Il carattere imita la macchina da scrivere, come i falsari della domenica.
+> 접힌 줄 두 개는 새것이고 압정은 깨끗한 구멍 네 개를 남겼어요. 글꼴은 일요일의 위조범들처럼 타자기를 흉내 내요.
+LUCA: Mi colpisce che sia noioso nel modo giusto. Nessuno si ferma a leggere un ordine del giorno da condominio.
+> 눈에 띄는 건 올바른 방식으로 지루하다는 거예요. 아무도 아파트 회의 안건 같은 건 읽으려고 멈추지 않죠.
+CAMILLA: Tranne la persona che deve leggerlo.
+> 읽어야 하는 사람만 빼고요.
+LUCA: Esatto. Un messaggio ben fatto non attira gli occhi: li allontana.
+> 맞아요. 잘 만든 메시지는 눈길을 끌지 않고 오히려 눈을 멀어지게 해요.
+DON PINO: Sulla bacheca nessuno guarda e tutti guardano. Vale per tutta la chiesa.
+> 게시판은 아무도 안 보는 것 같으면서 모두가 봅니다. 성당 전체가 그래요.
+DON PINO: E dietro il quadro dei marinai, l'ex voto del veliero, la gente lascia bigliettini con tre lettere: P.G.R., per grazia ricevuta.
+> 그리고 뱃사람 그림, 범선 봉헌화 뒤에는 사람들이 P.G.R., 곧 은총을 받아서라는 세 글자 쪽지를 두고 가요.
+CAMILLA: Lei li legge?
+> 읽으세요?
+DON PINO: Mai. Sono lettere private a Dio.
+> 절대 안 읽습니다. 하느님께 쓴 사적인 편지니까요.
+ROSALIA: Io invece li leggo, Don Pino, ma solo per metterli in ordine.
+> 저는 읽어요, 돈 피노. 정리하려고만요.
+ROSALIA: Sotto la cornice del veliero ce ne sono sempre una quarantina. In cinquant'anni nessuno ne ha spostato uno.
+> 범선 액자 밑에는 늘 마흔 장쯤 있어요. 50년 동안 한 장도 옮긴 사람이 없죠.
+LUCA: «I posti migliori per nascondere sono quelli dove tutti guardano.»
+> «숨기기 가장 좋은 곳은 모두가 바라보는 곳이다.»
 CAMILLA: Chi te lo disse, Luca? Hai detto «una persona» con il tono con cui io dico «un restauro che preferisco dimenticare».
-> 누가 해 준 말이야, 루카? «어떤 사람»이라고 할 때 말투가, 내가 «잊고 싶은 복원»이라고 할 때 말투 같아.
-LUCA: Una voce al telefono, a Malta, in un'altra stagione. Non importa chi, importa che aveva ragione: se vogliamo trovare un messaggio qui dentro, dobbiamo guardare quello che tutti hanno smesso di vedere. Rosalia, parliamo del vaso: ho visto sul davanzale della sacrestia, lato strada, un vaso di gerani.
-> 몰타에서, 다른 계절에, 전화기 속 목소리였어. 누구인지는 중요하지 않아, 그 말이 옳았다는 게 중요하지. 여기 안에서 메시지를 찾으려면 모두가 보기를 멈춘 것을 봐야 해. 로살리아, 화분 얘기를 하죠. 성구실 창턱 길 쪽에 제라늄 화분이 있던데요.
-ROSALIA: Sì, quello lo tengo a destra, vicino alla grata, perché a sinistra prende il sole del pomeriggio e muore. Da tre martedì lo ritrovo a sinistra. Pensavo al gatto, ma il gatto di via del Pozzo ha le zampe corte e il vaso pesa cinque chili.
-> 네, 그건 오른쪽 격자 가까이에 두죠. 왼쪽은 오후 햇볕이 들어서 죽거든요. 세 번의 화요일째 왼쪽에 있어요. 고양이 짓인 줄 알았는데, 우물길 고양이는 다리가 짧고 화분은 5킬로나 나가요.
-DON PINO: E io che pensavo a un ragazzino dispettoso, mentre Rosalia aveva già misurato il vaso, il gatto e la distanza. Dottor Messina, mi dica con franchezza: devo togliere quel foglio?
-> 저는 장난꾸러기 아이 짓인가 했는데 로살리아는 이미 화분과 고양이와 거리를 다 재 봤군요. 메시나 박사님, 솔직히 말씀해 주세요. 그 종이를 떼어야 합니까?
-LUCA: No, Don Pino, lo lasci dov'è, e il vaso lo lasci a sinistra. Fotografiamo con la luce radente, non cambiamo niente, e osserviamo chi viene a leggere. Se togliamo il foglio, chi lo ha messo capisce di essere stato notato; se lo lasciamo, per lui sarà solo un martedì come gli altri.
-> 아니요, 돈 피노. 있는 그대로 두세요. 화분도 왼쪽에 두시고요. 사광으로 사진을 찍고 아무것도 바꾸지 않은 채 누가 읽으러 오는지 지켜봅시다. 종이를 떼면 붙인 사람은 들켰다는 걸 알고, 두면 그에게는 다른 날과 똑같은 화요일일 뿐이에요.
-DON PINO: Mi costa lasciare un foglio non mio sulla mia bacheca, ma capisco che non siamo qui per fare ordine. Lo lascio a una sola condizione, che nessuno si faccia male, né il mio dipinto né le mie sedie né le persone che entrano in questa chiesa.
-> 제 게시판에 제 것 아닌 종이를 두는 건 마음이 불편하지만 우리가 정리하려고 여기 있는 게 아니라는 건 알아요. 한 가지 조건으로 두겠습니다. 아무도 다치지 않을 것, 제 그림도 의자도 이 성당에 들어오는 사람들도요.
-LUCA: Nessuno si farà male, Don Pino, glielo prometto con la voce con cui un restauratore promette a un quadro che non lo toccherà con un solvente. Voglio solo sapere chi legge.
-> 아무도 다치지 않을 겁니다, 돈 피노. 복원가가 그림에 용제를 안 대겠다고 약속하는 목소리로 약속드려요. 저는 누가 읽는지만 알고 싶어요.
-ROSALIA: Dottore, una cosa non mi torna: «ceri per la festa dei Santi». Noi i ceri li compriamo ogni anno dalla ditta di via Maqueda, e nessun libro dei conti li ha mai nominati. Chi ha scritto questo foglio non conosce la nostra chiesa, oppure la conosce tanto bene da usarla come un armadio.
-> 선생님, 하나가 이상해요. «성인의 날 초» 말이에요. 우리는 해마다 마퀘다 거리 업체에서 초를 사고 어떤 장부에도 그건 안 나와요. 이 종이를 쓴 사람은 우리 성당을 모르거나, 아니면 너무 잘 알아서 옷장처럼 쓰는 거예요.
+> 누가 해 준 말이야, 루카? «어떤 사람»이라고 할 때 내가 «잊고 싶은 복원»이라고 할 때 같은 말투야.
+LUCA: Una voce al telefono, a Malta, in un'altra stagione. Non importa chi: aveva ragione.
+> 몰타에서, 다른 계절에, 전화기 속 목소리였어. 누구인지는 중요하지 않아. 그 말이 옳았다는 게 중요하지.
+LUCA: Rosalia, parliamo del vaso. Sul davanzale della sacrestia, lato strada, c'è un vaso di gerani.
+> 로살리아, 화분 얘기를 해요. 성구실 창턱 길 쪽에 제라늄 화분이 있던데요.
+ROSALIA: Sì. Lo tengo a destra, vicino alla grata. A sinistra prende il sole del pomeriggio e muore.
+> 네. 오른쪽 격자 가까이에 둬요. 왼쪽은 오후 햇볕이 들어서 죽거든요.
+ROSALIA: Da tre martedì lo ritrovo a sinistra. Pensavo al gatto, ma il gatto di via del Pozzo ha le zampe corte.
+> 세 번의 화요일째 왼쪽에 있어요. 고양이인 줄 알았는데 우물길 고양이는 다리가 짧아요.
+DON PINO: Io pensavo a un ragazzino dispettoso. Rosalia aveva già misurato vaso, gatto e distanza.
+> 저는 장난꾸러기 아이 짓인 줄 알았는데, 로살리아는 이미 화분과 고양이와 거리를 다 재 봤군요.
+DON PINO: Dottor Messina, con franchezza: devo togliere quel foglio?
+> 메시나 박사님, 솔직히 말씀해 주세요. 그 종이를 떼어야 합니까?
+LUCA: No, Don Pino. Lo lasci dov'è, e il vaso lo lasci a sinistra.
+> 아니요, 돈 피노. 있는 그대로 두세요. 화분도 왼쪽에 두시고요.
+LUCA: Fotografiamo con la luce radente e non cambiamo niente. Osserviamo solo chi viene a leggere.
+> 사광으로 사진을 찍고 아무것도 바꾸지 않아요. 누가 읽으러 오는지만 지켜봅니다.
+CAMILLA: Se togliamo il foglio, chi l'ha messo capisce di essere stato notato.
+> 종이를 떼면 붙인 사람은 들켰다는 걸 알게 돼요.
+LUCA: Se lo lasciamo, per lui sarà solo un martedì come gli altri.
+> 두면 그에게는 다른 날과 똑같은 화요일일 뿐이죠.
+DON PINO: Mi costa lasciare un foglio non mio sulla mia bacheca. Però lo lascio a una condizione.
+> 제 게시판에 제 것 아닌 종이를 두는 건 마음이 불편해요. 그래도 조건 하나로 두겠습니다.
+DON PINO: Che nessuno si faccia male: né il mio dipinto, né le mie sedie, né le persone.
+> 아무도 다치지 않을 것. 제 그림도, 의자도, 사람들도요.
+LUCA: Glielo prometto, con la voce di un restauratore che promette a un quadro di non usare il solvente.
+> 약속드립니다. 복원가가 그림에 용제를 안 쓰겠다고 약속하는 목소리로요.
+ROSALIA: Dottore, una cosa non mi torna: «ceri per la festa dei Santi».
+> 선생님, 하나가 이상해요. «성인의 날 초» 말이에요.
+LUCA: Perché?
+> 왜요?
+ROSALIA: I ceri li compriamo ogni anno dalla ditta di via Maqueda. Nessun libro dei conti li ha mai nominati.
+> 초는 해마다 마퀘다 거리 업체에서 사요. 어떤 장부에도 그건 안 나와요.
+ROSALIA: Chi ha scritto questo foglio non conosce la nostra chiesa. Oppure la conosce così bene da usarla come un armadio.
+> 이 종이를 쓴 사람은 우리 성당을 모르거나, 아니면 너무 잘 알아서 옷장처럼 쓰는 거예요.
 
 # SCENE 3 — IL CATALOGO DELLE COSE SEMPLICI
-DARIO: Prima di tutto un saluto da Roma e una notizia sul clima: la clausola, quella di venerdì, ha fatto un'ultima cosa. Ricordate la mia frase? «La clausola è un orologio che va avanti quando piove.» Maria sta ancora contando le gocce, ma oggi non parliamo di prezzi, parliamo di carta, matita e vasi di gerani, che sono materie più calde.
-> 먼저 로마에서 인사와 날씨 소식이에요. 금요일의 그 조항이 마지막으로 한 가지를 더 했어요. 제 문장 기억하죠? «조항은 비가 오면 앞으로 가는 시계다.» 마리아가 아직 빗방울을 세는 중이지만 오늘은 가격 얘기가 아니라 종이와 연필과 제라늄 화분 이야기를 해요. 더 따뜻한 재료니까요.
-MARIA: Ho aperto il file della sacrestia con le foto della carta, e prima ancora di vederle ho preparato una lista. Una lista di cose semplici, perché tutti i sistemi di messaggi nascosti nascono semplici e muoiono quando qualcuno li vuole rendere eleganti. Posso cominciare dal più vecchio di tutti, quello che a Malta abbiamo chiamato punto morto?
-> 성구실 사진 파일을 열어 봤어요. 사진을 보기도 전에 목록을 하나 만들어 뒀어요. 단순한 것들의 목록이에요. 숨은 메시지 체계는 전부 단순하게 태어나서 누가 우아하게 만들려고 할 때 죽거든요. 가장 오래된 방식부터 시작해도 될까요? 몰타에서 우리가 «데드드롭»이라고 부른 것요.
-CAMILLA: Fai pure, Maria. Io da restauratrice ascolto con le mani in tasca, perché domani queste mani dovranno leggere un libro del Settecento e non devono arrivare stanche.
-> 하세요, 마리아. 저는 복원가로서 주머니에 손을 넣고 듣겠어요. 내일은 이 손이 18세기 책을 읽어야 해서 피곤하면 안 되거든요.
-MARIA: Il punto morto è la cosa più semplice che esista: due persone che non si incontrano mai. Una lascia qualcosa in un luogo, l'altra lo ritira più tardi, e il luogo è l'unico testimone. Il rischio non è nel contenuto, ma nella ripetizione: più usi lo stesso posto, più il tuo ritmo diventa visibile a chiunque abbia pazienza.
-> 데드드롭은 세상에서 가장 단순한 방식이에요. 두 사람이 절대 만나지 않는 거죠. 한 사람이 어떤 장소에 무언가를 두고 다른 사람이 나중에 가져가요. 장소가 유일한 증인이에요. 위험은 내용이 아니라 반복에 있어요. 같은 곳을 자주 쓸수록 인내심 있는 누구에게나 리듬이 보여요.
-DARIO: Poi ci sono i segnali, e qui entrano in scena il vaso di Rosalia e la persiana di una cucina. Un vaso a destra o a sinistra, una tenda a metà, una luce accesa alle nove: non dicono niente, e proprio per questo possono dire una cosa sola a chi conosce il patto. Maria, ti ricordi la tenda a metà di Mdina?
-> 그다음은 신호예요. 로살리아의 화분과 부엌 덧문이 무대에 오르죠. 오른쪽이나 왼쪽 화분, 반쯤 걷힌 커튼, 아홉 시에 켜진 불은 아무 말도 안 하고, 그래서 약속을 아는 사람에게는 한 가지만 말할 수 있어요. 마리아, 발레타 옛집 반쯤 걷힌 커튼 기억나요?
-MARIA: Me la ricordo anche troppo, la tenda era un messaggio e anche una trappola. Il punto è che il segnale dice soltanto «sì» o «no», «c'è» o «non c'è»: serve per avvisare, non per raccontare. Il racconto va da un'altra parte, per esempio in una frase che qualunque persona potrebbe dire a colazione.
-> 너무 잘 기억해요. 그 커튼은 메시지이자 덫이었죠. 요점은 신호가 «예» 또는 «아니요», «있다» 또는 «없다»만 말한다는 거예요. 알리는 용도지 이야기하는 용도가 아니에요. 이야기는 다른 곳으로 가죠. 예를 들어 누구나 아침 식사에서 할 수 있는 문장 속으로요.
-LUCA: Come le nostre due frasi, no? «Il pane è fresco» significa «vedo il soggetto, procedete normalmente», e «caffè» è la parola di Totò quando qualcuno ti sta per raggiungere e hai dieci minuti per uscire. Nessun estraneo che le sente al bar pensa a qualcosa di diverso da un panettiere o da un barista.
-> 우리 두 문장처럼 말이지? «Il pane è fresco»는 «대상이 보인다, 평소대로 진행해»라는 뜻이고 «caffè»는 누가 곧 따라잡을 때 토토가 하는 말, 나갈 시간이 10분이라는 뜻이야. 술집에서 듣는 낯선 사람은 빵집 주인이나 바리스타 이야기로밖에 생각하지 않아.
-LO BUE: E quella del caffè la dico io con la faccia più innocente della provincia di Palermo. Aggiungo una cosa da vecchio finanziere: i biglietti piegati piccoli, che passano di mano durante una stretta di mano, li ho visti nei vicoli per trent'anni. Funzionano finché il biglietto resta piccolo e la frase resta banale.
-> 그리고 «커피»는 제가 팔레르모 주를 통틀어 가장 순진한 얼굴로 말하죠. 늙은 재무경찰로서 하나 덧붙이면, 악수하다가 손에서 손으로 넘어가는 작게 접은 쪽지는 골목에서 30년 동안 봤어요. 쪽지가 작고 문장이 평범한 한 효과가 있어요.
-DARIO: Poi c'è la categoria che a me piace di più, perché somiglia a una cucina: i testi che sembrano già esistere. Il bollettino della parrocchia, l'ordine del giorno di un circolo, l'annuncio sul giornale locale, il necrologio. Sono le buste già affrancate della vita quotidiana: nessuno si chiede perché esistano.
-> 그다음엔 제가 제일 좋아하는 부류가 있어요. 부엌 같아서요. 이미 존재하는 것처럼 보이는 글들요. 교구 회보, 모임 안건, 지역 신문 광고, 부고요. 일상에서 이미 우표가 붙은 봉투들이죠. 왜 있는지 아무도 묻지 않아요.
-MARIA: E arriviamo ai libri. Il codice a libro è l'idea più antica dopo il punto morto: due persone hanno lo stesso libro, la stessa edizione, e il messaggio dice soltanto pagina e riga, o sottolinea parole già stampate. Nessuna tabella e nessuna macchina: il «codice» sta sullo scaffale e l'unica chiave è sapere quale libro.
-> 그리고 책으로 갑니다. 책 암호는 데드드롭 다음으로 오래된 발상이에요. 두 사람이 같은 책, 같은 판본을 갖고 메시지는 쪽수와 줄만 말하거나 이미 인쇄된 단어에 밑줄을 쳐요. 표도 기계도 없고, «암호»는 책장에 있고 유일한 열쇠는 어느 책인지 아는 거예요.
-CAMILLA: E una restauratrice sa quanto sono belli i margini. I margini dei libri antichi sono pieni di mani: crocette, segni di lettura, nomi di bambini che si annoiavano a Messa. Un piccolo segno a matita su una pagina di conti è così normale che nessuno lo guarderebbe, tranne chi aspetta di leggerlo.
-> 그리고 복원가는 여백이 얼마나 아름다운지 알아요. 옛 책의 여백은 손길로 가득해요. 작은 십자, 읽은 표시, 미사에서 지루했던 아이들의 이름요. 회계장부 쪽에 연필로 작게 찍은 표시는 너무 자연스러워서 읽으려고 기다리는 사람 말고는 아무도 안 봐요.
-LUCA: Quindi, riassumo come uno che deve spiegarlo a un giudice: luogo, segnale, frase, testo già esistente, libro, margine. Ciascuno separatamente è innocente, e un avvocato può spiegare ciascuno in tre secondi. Il messaggio non sta in nessuna delle parti, sta nell'accordo che le tiene insieme.
-> 판사에게 설명해야 하는 사람처럼 정리할게. 장소, 신호, 문장, 이미 있는 글, 책, 여백. 각각은 무해하고 변호사는 어느 것이든 3초 만에 설명할 수 있어. 메시지는 어느 한 부분에도 없고 그것들을 묶는 약속에 있어.
-DARIO: Esatto, e qui sta la lezione che Vittoria ripete a ogni pranzo: più il sistema è semplice, più dura. Un codice complicato ha tre punti di rottura, la persona che non lo ricorda, quella che lo ricorda male e quella che lo ricorda troppo bene davanti a un interrogatore. Una frase sul pane non ha punti di rottura, perché qualunque mente che parla di pane la sa già.
-> 맞아요. 그리고 비토리아가 점심마다 되풀이하는 교훈이 여기 있어요. 체계가 단순할수록 오래간다는 거요. 복잡한 암호는 파손 지점이 셋이에요. 기억 못 하는 사람, 잘못 기억하는 사람, 그리고 심문 앞에서 너무 잘 기억하는 사람요. 빵에 대한 문장은 파손 지점이 없어요. 빵 이야기를 하는 머리라면 누구나 이미 아니까요.
-MARIA: Un'avvertenza etica prima che qualcuno si entusiasmi. Noi non scriviamo messaggi nascosti per ingannare le persone che amiamo e non apriamo posta altrui: leggiamo ciò che è esposto a tutti. Se un messaggio sta su una bacheca pubblica, lo possiamo leggere come lo legge chiunque passa, e questo è il limite che ci tiene dalla parte giusta.
-> 누가 신이 나기 전에 윤리적 주의 하나요. 우리는 사랑하는 사람들을 속이려고 숨은 메시지를 쓰지 않고, 남의 우편을 열지 않아요. 모두에게 드러난 것을 읽어요. 메시지가 공개 게시판에 있으면 지나가는 누구나 읽는 것처럼 읽을 수 있고, 그것이 우리를 올바른 편에 세워 주는 한계예요.
-LO BUE: E aggiungo la regola da maresciallo: chi guarda non tocca, chi tocca firma, e chi firma risponde. Prima di aprire qualunque cosa chiamo il capitano Venturi, e se lei mi dice «sì» io ho un foglio, se mi dice «forse» io ho un caffè.
-> 그리고 마레샬로의 규칙도 덧붙일게요. 보는 사람은 안 건드리고, 건드리는 사람은 서명하고, 서명하는 사람은 책임져요. 뭘 열기 전엔 벤투리 대위님께 전화하고, «좋다»고 하시면 종이 한 장이 생기고 «글쎄»라고 하시면 커피 한 잔이 생겨요.
-CAMILLA: Allora il mio compito è chiaro: non toccare nulla fuori dal restauro, ma guardare ogni margine del libro dei conti come se dovessi restaurarlo. Se c'è un segno a matita, la matita ha un'età, una pressione, una mano. Stasera la legge la luce, domani il libro.
-> 그럼 제 임무는 분명해요. 복원 업무 밖에서는 아무것도 건드리지 않고 회계장부의 모든 여백을 복원하듯 들여다보는 거요. 연필 표시가 있다면 연필에도 나이와 필압과 손이 있어요. 오늘 밤엔 빛이 읽고 내일은 책이 읽을 거예요.
-DARIO: Tutto chiaro, e vi lascio con una frase da pane: un messaggio è come il lievito, non si vede quando lo metti ma si vede quando la pasta è gonfiata. Cercate il rigonfiamento nel quartiere: un orario che slitta, un vaso che si sposta, una parola che non appartiene a chi l'ha scritta.
-> 다 알겠어요. 빵 같은 문장으로 마무리할게요. 메시지는 효모 같아서 넣을 때는 안 보이지만 반죽이 부풀면 보여요. 동네에서 부푼 곳을 찾으세요. 밀리는 시간, 옮겨진 화분, 쓴 사람에게 어울리지 않는 단어요.
+DARIO: Saluti da Roma, e una notizia sul clima. La clausola di venerdì ha fatto un'ultima cosa.
+> 로마에서 인사해요. 날씨 소식도 있어요. 금요일의 그 조항이 마지막으로 한 가지를 더 했어요.
+LUCA: Cioè?
+> 뭔데?
+DARIO: Ricordate la mia frase? «La clausola è un orologio che va avanti quando piove.»
+> 제 문장 기억하죠? «조항은 비가 오면 앞으로 가는 시계다.»
+MARIA: Ho aperto il file della sacrestia. Prima ancora delle foto, ho preparato una lista di cose semplici.
+> 성구실 파일을 열었어요. 사진을 보기도 전에 단순한 것들의 목록을 만들어 뒀어요.
+CAMILLA: Perché semplici?
+> 왜 단순한 것들이죠?
+MARIA: Perché i messaggi nascosti nascono semplici, e muoiono quando qualcuno li vuole rendere eleganti.
+> 숨은 메시지는 단순하게 태어나서, 누가 우아하게 만들려고 하면 죽거든요.
+MARIA: Comincio dal più vecchio, quello che a Malta abbiamo chiamato punto morto?
+> 가장 오래된 것부터 할까요? 몰타에서 «데드드롭»이라고 부른 거요.
+CAMILLA: Fai pure, Maria. Io ascolto con le mani in tasca: domani devono leggere un libro del Settecento.
+> 하세요, 마리아. 저는 주머니에 손을 넣고 들을게요. 내일 이 손이 18세기 책을 읽어야 하거든요.
+MARIA: Il punto morto è semplicissimo: due persone che non si incontrano mai.
+> 데드드롭은 아주 단순해요. 두 사람이 절대 만나지 않는 거예요.
+LUCA: E come funziona?
+> 어떻게 작동하죠?
+MARIA: Uno lascia qualcosa in un luogo, l'altro lo ritira più tardi. Il luogo è l'unico testimone.
+> 한 사람이 어떤 장소에 무언가를 두고, 다른 사람이 나중에 가져가요. 장소가 유일한 증인이에요.
+MARIA: Non è nel contenuto, ma nella ripetizione. Più usi lo stesso posto, più il tuo ritmo diventa visibile.
+> 내용이 아니라 반복에 있어요. 같은 곳을 자주 쓸수록 리듬이 눈에 보이죠.
+DARIO: Poi ci sono i segnali. Qui entrano in scena il vaso di Rosalia e la persiana di una cucina.
+> 그다음은 신호예요. 여기서 로살리아의 화분과 부엌 덧문이 등장하죠.
+DARIO: Un vaso a destra o a sinistra, una tenda a metà, una luce accesa alle nove.
+> 오른쪽이나 왼쪽 화분, 반쯤 걷힌 커튼, 아홉 시에 켜진 불 같은 거요.
+MARIA: Il segnale dice solo «sì» o «no», «c'è» o «non c'è». Serve per avvisare, non per raccontare.
+> 신호는 «예», «아니요», «있다», «없다»만 말해요. 알리는 용도지 이야기하는 용도가 아니에요.
+CAMILLA: E il racconto dove sta?
+> 그럼 이야기는 어디에 있죠?
+MARIA: In una frase che chiunque potrebbe dire a colazione.
+> 누구나 아침 식사에서 할 법한 문장 속에요.
+LUCA: Come le nostre due frasi. «Il pane è fresco» significa «vedo il soggetto, procedete normalmente».
+> 우리 두 문장처럼. «Il pane è fresco»는 «대상이 보인다, 평소대로 진행해»라는 뜻이지.
+LUCA: E «caffè» è la parola di Totò quando qualcuno sta per raggiungerti. Hai dieci minuti per uscire.
+> «caffè»는 누가 곧 따라잡을 때 토토가 하는 말이야. 나갈 시간이 10분 있다는 뜻이지.
+DARIO: Poi c'è la categoria che preferisco, perché somiglia a una cucina: i testi che sembrano già esistere.
+> 그다음은 제가 제일 좋아하는 부류예요. 부엌 같거든요. 이미 존재하는 것처럼 보이는 글들요.
+DARIO: Il bollettino della parrocchia, l'ordine del giorno di un circolo, l'annuncio sul giornale locale, il necrologio.
+> 교구 회보, 모임 안건, 지역 신문 광고, 부고요.
+MARIA: E arriviamo ai libri. Il codice a libro è la seconda idea più antica, dopo il punto morto.
+> 이제 책이에요. 책 암호는 데드드롭 다음으로 오래된 발상이에요.
+MARIA: Due persone hanno lo stesso libro, la stessa edizione. Il messaggio dice solo pagina e riga, oppure sottolinea parole già stampate.
+> 두 사람이 같은 책, 같은 판본을 가져요. 메시지는 쪽수와 줄만 말하거나 이미 인쇄된 단어에 밑줄을 쳐요.
+LUCA: Quindi niente tabelle, niente macchine.
+> 그러니까 표도 기계도 없네.
+MARIA: Esatto. Il «codice» sta sullo scaffale, e l'unica chiave è sapere quale libro.
+> 맞아요. «암호»는 책장에 있고, 유일한 열쇠는 어느 책인지 아는 거예요.
+CAMILLA: E una restauratrice sa quanto sono belli i margini. I margini dei libri antichi sono pieni di mani.
+> 복원가는 여백이 얼마나 아름다운지 알아요. 옛 책의 여백은 손길로 가득해요.
+CAMILLA: Un piccolo segno a matita su una pagina di conti è così normale che nessuno lo guarda. Tranne chi aspetta di leggerlo.
+> 회계장부에 연필로 찍은 작은 표시는 너무 자연스러워서 아무도 안 봐요. 읽으려고 기다리는 사람만 빼고요.
+LUCA: Riassumo come se dovessi spiegarlo a un giudice: luogo, segnale, frase, testo già esistente, libro, margine.
+> 판사에게 설명하듯 정리할게. 장소, 신호, 문장, 이미 있는 글, 책, 여백.
+LUCA: Nessun pezzo, da solo, contiene la frase. Il messaggio sta nell'accordo che li tiene insieme.
+> 어떤 조각도 혼자서는 문장을 담고 있지 않아. 메시지는 그것들을 묶는 약속에 있어.
+DARIO: Esatto. E qui sta la lezione che Vittoria ripete a ogni pranzo: più il sistema è semplice, più dura.
+> 맞아요. 비토리아가 점심마다 되풀이하는 교훈이 여기 있어요. 체계가 단순할수록 오래간다는 거요.
+DARIO: Un codice complicato ha tre punti di rottura: chi non lo ricorda, chi lo ricorda male, e chi lo ricorda troppo bene davanti a un interrogatore.
+> 복잡한 암호는 파손 지점이 셋이에요. 기억 못 하는 사람, 잘못 기억하는 사람, 심문 앞에서 너무 잘 기억하는 사람요.
+DARIO: Una frase sul pane non ha punti di rottura. Chiunque parli di pane la sa già.
+> 빵에 대한 문장은 파손 지점이 없어요. 빵 이야기를 하는 사람이면 누구나 이미 아니까요.
+MARIA: Noi non scriviamo messaggi nascosti per ingannare chi amiamo, e non apriamo la posta altrui.
+> 우리는 사랑하는 사람을 속이려고 숨은 메시지를 쓰지 않고, 남의 우편을 열지도 않아요.
+MARIA: Leggiamo ciò che è esposto a tutti. Questo è il limite che ci tiene dalla parte giusta.
+> 모두에게 드러난 것만 읽어요. 그게 우리를 올바른 편에 세워 주는 한계예요.
+LO BUE: Aggiungo la regola da maresciallo: chi guarda non tocca, chi tocca firma, e chi firma risponde.
+> 마레샬로의 규칙도 덧붙일게. 보는 사람은 안 건드리고, 건드리는 사람은 서명하고, 서명하는 사람은 책임져.
+CAMILLA: Guarderò ogni margine del libro dei conti come se dovessi restaurarlo. Anche la matita ha un'età, una pressione, una mano.
+> 회계장부의 모든 여백을 복원하듯 들여다볼 거예요. 연필에도 나이와 필압과 손이 있어요.
+DARIO: Vi lascio con una frase da pane: un messaggio è come il lievito.
+> 빵 같은 문장으로 마무리할게요. 메시지는 효모 같아요.
+DARIO: Cercate il rigonfiamento nel quartiere: un orario che slitta, un vaso che si sposta, una parola che non appartiene a chi l'ha scritta.
+> 동네에서 부푼 곳을 찾으세요. 밀리는 시간, 옮겨진 화분, 쓴 사람에게 어울리지 않는 단어요.
 
 # SCENE 4 — [일상] LA CENA NEL SALONE PARROCCHIALE
-DON PINO: Accomodatevi, accomodatevi, il martedì il salone è di tutti: le vedove dei marinai, i ragazzi del doposcuola e chiunque non abbia voglia di mangiare da solo. Stasera abbiamo la pasta con la mollica e le acciughe, gli involtini di pesce spada e la caponata della signora Lina, che non è una caponata, è una confessione.
-> 앉으세요, 앉으세요. 화요일엔 이 회관이 모두의 것입니다. 뱃사람 과부들, 방과후 아이들, 혼자 먹기 싫은 누구나요. 오늘 저녁은 빵가루와 멸치 파스타, 황새치 룰라드, 그리고 리나 부인의 카포나타입니다. 카포나타가 아니라 고백이에요.
-LINA: Don Pino esagera, è solo melanzane, sedano, olive e un po' d'aceto buono. Dottoressa, prenda il pane: lo ha portato Rosalia dal forno di via dei Biscottai, ancora caldo, e io dico sempre che il pane caldo è l'unica forma di ricchezza che non si può rubare.
-> 돈 피노가 과장하세요. 그냥 가지, 셀러리, 올리브, 좋은 식초를 조금 넣은 거예요. 박사님, 빵 드세요. 로살리아가 비스코타이 거리 빵집에서 아직 따뜻할 때 가져왔어요. 따뜻한 빵은 훔칠 수 없는 유일한 부라고 저는 늘 말해요.
-CAMILLA: Il pane ha davvero un profumo che pulisce la testa, signora Lina. Assaggio la caponata con la fiducia di un'appassionata e la prudenza di una che ha restaurato troppi quadri di nature morte: se è un po' dolce, è perfetta.
-> 빵 냄새는 정말 머리를 맑게 해 줘요, 리나 부인. 애호가의 믿음과 정물화를 너무 많이 복원해 본 사람의 조심성으로 카포나타를 맛볼게요. 조금 달면 완벽해요.
-LINA: Dolce e agra, come la vita di una parrocchia. Assaggi, assaggi senza paura, e mi dica se le piace.
-> 달고 시죠, 본당의 삶처럼요. 맛보세요, 겁내지 말고 맛보시고 마음에 드는지 말해 줘요.
-NANDO: Io sono napoletano, e a Napoli la caponata la chiamano in un altro modo e la fanno in un altro modo, ma stasera mi arrendo: è la migliore che abbia mai mangiato fuori da casa di mia nonna. E posso fare una domanda sulle sedie? Siamo diciassette a tavola, e io a diciassette non mi siedo nemmeno per un cannolo.
-> 저는 나폴리 사람이라 나폴리에서는 카포나타를 다르게 부르고 다르게 만들지만, 오늘 저녁은 항복이에요. 우리 할머니 집 밖에서 먹은 것 중 최고예요. 그런데 의자 질문 하나 해도 돼요? 식탁에 열일곱 명인데 저는 카놀로가 걸려 있어도 17에는 안 앉아요.
-DON PINO: Rosalia, per favore, una sedia dal magazzino: il signor Nando ha bisogno di un diciottesimo posto, e la nostra tavola ha sempre un posto in più per chi ha paura dei numeri.
-> 로살리아, 창고에서 의자 하나만 가져와요. 나노 씨가 열여덟 번째 자리가 필요하대요. 우리 식탁엔 숫자를 무서워하는 사람을 위한 자리가 늘 하나 더 있어요.
-ROSALIA: Eccola, e la prossima volta mi dica prima, che a ottantadue anni le sedie le porto solo per chi mi chiede con il sorriso. Dottore, mi aiuta a servire? Lei ha le braccia lunghe, e in quelle mani lo scolapasta sembra un piatto.
-> 여기 있어요. 다음엔 미리 말해 주세요. 여든두 살인 저는 웃으며 부탁하는 사람에게만 의자를 가져다줘요. 선생님, 서빙 좀 도와주시겠어요? 팔이 길어서 그 손에 들리면 체가 접시처럼 보이네요.
-LUCA: Con piacere, Rosalia, e già che servo vorrei fare una domanda a lei, signora Lina, che ho sentito essere la voce ufficiale della bacheca. Il foglio parrocchiale lo scrive lei?
-> 기꺼이요, 로살리아. 서빙하는 김에 리나 부인께 질문 하나 드리고 싶어요. 게시판의 공식 목소리라고 들었는데요. 교구 회보는 부인께서 쓰시나요?
-LINA: Lo scrivo io, con la macchina elettrica che mi ha regalato mio figlio, tutti i venerdì sera. Sabato mattina Don Pino mette le puntine gialle e lo appende. Uso la carta color crema che mi vende la cartoleria di via Roma e non scrivo mai «adunanza»: scrivo «incontro», perché adunanza fa pensare a un funerale o a un esame.
-> 제가 쓰죠, 아들이 선물한 전동 타자기로 매주 금요일 밤에요. 토요일 아침에 돈 피노가 노란 압정으로 붙이고요. 로마 거리 문구점에서 파는 크림색 종이를 쓰고 «adunanza»는 절대 안 써요. «incontro»라고 써요. 집회라고 하면 장례식이나 시험이 떠오르거든요.
-LUCA: Quindi se trovasse in bacheca un foglio bianco, con una puntina rossa, che dice «adunanza ordinaria» e «varie ed eventuali», le sembrerebbe un foglio suo?
-> 그럼 게시판에서 흰 종이에 빨간 압정으로 붙은 «정기 집회»와 «기타 사항»이라는 글을 보시면 부인 종이처럼 보이실까요?
-LINA: Mai e poi mai. «Varie ed eventuali» lo dicono i notai e i condomini, e io ho scritto in vita mia un solo «eventuale»: il giorno in cui mi sono sposata. Perché lo chiede, dottore? Qualcuno si diverte a scrivere sulla mia bacheca?
-> 절대 아니죠. «기타 사항»은 공증인과 아파트 주민들이 하는 말이에요. 저는 평생 «혹시나»라는 말을 딱 한 번 썼는데 결혼하던 날이에요. 왜 물으세요, 선생님? 누가 제 게시판에 장난치나요?
-LUCA: Nessuno scherza, signora, è una semplice curiosità da restauratore: sono le parole che sbagliano la porta a farmi sospettare. Una parola fuori posto è come un colore fuori posto in una veste del Seicento.
-> 장난치는 사람은 없어요, 부인. 복원가의 단순한 호기심이에요. 문을 잘못 찾은 단어들이 의심을 일으키죠. 제자리가 아닌 단어는 17세기 옷자락에서 제자리가 아닌 색과 같아요.
-CAMILLA: Ed è un'ottima osservazione, perché le abitudini linguistiche sono un'impronta digitale come le altre. Chi scrive «adunanza» e «confratelli» ha letto libri, o vecchi verbali, o ha davanti un modello da copiare. Nessun parrocchiano parla così in questo secolo.
-> 아주 좋은 관찰이에요. 언어 습관도 다른 것과 마찬가지로 지문이니까요. «adunanza»와 «confratelli»라고 쓰는 사람은 책이나 옛 회의록을 읽었거나 본뜰 모델이 앞에 있는 거예요. 이 세기에 그렇게 말하는 신자는 없어요.
-DON PINO: Basta con i verbali e passiamo al dolce: la signora Lina ha preparato i biscotti regina, e Rosalia ha portato il vino del suo nipote. Un brindisi, amici: alla chiesa che non chiude mai, anche quando gli invitati vengono a leggere cose che non sono per loro.
-> 회의록 얘기는 그만하고 디저트로 갑시다. 리나 부인이 비스코티 레지나를 만들었고 로살리아는 손자가 만든 포도주를 가져왔어요. 건배합시다, 여러분. 자기 몫이 아닌 글을 읽으러 손님이 와도 절대 문을 닫지 않는 성당을 위하여.
+DON PINO: Accomodatevi, accomodatevi! Il martedì il salone è di tutti.
+> 앉으세요, 앉으세요! 화요일엔 이 회관이 모두의 것입니다.
+DON PINO: Le vedove dei marinai, i ragazzi del doposcuola e chiunque non voglia mangiare da solo.
+> 뱃사람 과부들, 방과후 아이들, 혼자 먹기 싫은 누구나요.
+DON PINO: Pasta con la mollica e le acciughe, involtini di pesce spada e la caponata della signora Lina.
+> 빵가루와 멸치 파스타, 황새치 룰라드, 그리고 리나 부인의 카포나타요.
+DON PINO: Ma quella non è una caponata, è una confessione.
+> 하지만 그건 카포나타가 아니라 고백이에요.
+LINA: Don Pino esagera. È solo melanzane, sedano, olive e un po' d'aceto buono.
+> 돈 피노가 과장하세요. 그냥 가지, 셀러리, 올리브, 좋은 식초를 조금 넣은 거예요.
+LINA: Dottoressa, prenda il pane. Lo ha portato Rosalia dal forno di via dei Biscottai, ancora caldo.
+> 박사님, 빵 드세요. 로살리아가 비스코타이 거리 빵집에서 아직 따뜻할 때 가져왔어요.
+LINA: Io dico sempre che il pane caldo è l'unica forma di ricchezza che non si può rubare.
+> 저는 늘 말해요. 따뜻한 빵은 훔칠 수 없는 유일한 부라고요.
+CAMILLA: Ha un profumo che pulisce la testa, signora Lina. Assaggio la caponata con prudenza.
+> 머리를 맑게 해 주는 냄새예요, 리나 부인. 조심스럽게 카포나타를 맛볼게요.
+LINA: Dolce e agra, come la vita di una parrocchia. Assaggi, assaggi senza paura.
+> 달고 시죠, 본당의 삶처럼요. 맛보세요, 겁내지 말고 맛보세요.
+NANDO: Io sono napoletano, e a Napoli la caponata si fa in un altro modo. Ma stasera mi arrendo.
+> 저는 나폴리 사람이라 거기선 카포나타를 다르게 만들죠. 하지만 오늘은 항복이에요.
+NANDO: La migliore che abbia mai mangiato fuori da casa di mia nonna. Posso fare una domanda sulle sedie?
+> 우리 할머니 집 밖에서 먹은 것 중 최고예요. 의자 질문 하나 해도 될까요?
+NANDO: Siamo diciassette a tavola. Io a diciassette non mi siedo nemmeno per un cannolo.
+> 식탁에 열일곱 명이에요. 저는 카놀로가 걸려 있어도 17에는 안 앉아요.
+DON PINO: Rosalia, per favore, una sedia dal magazzino. Il signor Nando ha bisogno di un diciottesimo posto.
+> 로살리아, 창고에서 의자 하나만 가져와요. 나노 씨가 열여덟 번째 자리가 필요하대요.
+ROSALIA: Eccola. La prossima volta mi dica prima: a ottantadue anni le sedie le porto solo a chi le chiede con il sorriso.
+> 여기 있어요. 다음엔 미리 말해 주세요. 여든두 살인 저는 웃으며 부탁하는 사람에게만 의자를 가져다줘요.
+ROSALIA: Dottore, mi aiuta a servire? Ha le braccia lunghe.
+> 선생님, 서빙 좀 도와주시겠어요? 팔이 길잖아요.
+LUCA: Già che servo, una domanda alla signora Lina. Ho sentito che è la voce ufficiale della bacheca.
+> 서빙하는 김에 리나 부인께 질문 하나 드릴게요. 게시판의 공식 목소리라고 들었어요.
+LINA: Lo scrivo io, ogni venerdì sera, con la macchina elettrica che mi ha regalato mio figlio.
+> 제가 쓰죠, 매주 금요일 밤에 아들이 선물한 전동 타자기로요.
+LUCA: Che carta usa?
+> 어떤 종이를 쓰세요?
+LINA: Quella color crema della cartoleria di via Roma. E non scrivo mai «adunanza»: scrivo «incontro».
+> 로마 거리 문구점의 크림색 종이요. 그리고 «adunanza»는 절대 안 써요. «incontro»라고 쓰죠.
+LINA: Adunanza fa pensare a un funerale o a un esame.
+> 집회라고 하면 장례식이나 시험이 떠오르거든요.
+LUCA: Se trovasse in bacheca un foglio bianco, con una puntina rossa, le sembrerebbe suo?
+> 게시판에서 흰 종이에 빨간 압정이 붙은 걸 보면 부인 종이처럼 보일까요?
+LUCA: Diciamo con scritto «adunanza ordinaria» e «varie ed eventuali».
+> «정기 집회»와 «기타 사항»이라고 적혀 있고요.
+LINA: Mai e poi mai! «Varie ed eventuali» lo dicono i notai e i condomini.
+> 절대 아니죠! «기타 사항»은 공증인과 아파트 주민들이 하는 말이에요.
+LINA: Perché lo chiede? Qualcuno si diverte a scrivere sulla mia bacheca?
+> 왜 물으세요? 누가 제 게시판에 장난치나요?
+LUCA: Nessuno scherza, signora. È una curiosità da restauratore.
+> 장난치는 사람은 없어요, 부인. 복원가의 호기심일 뿐이에요.
+LUCA: Sono le parole che sbagliano porta a farmi sospettare. Una parola fuori posto è come un colore fuori posto in una veste del Seicento.
+> 문을 잘못 찾은 단어가 의심을 일으켜요. 제자리가 아닌 단어는 17세기 옷자락에서 제자리가 아닌 색과 같아요.
+CAMILLA: Ottima osservazione. Le abitudini linguistiche sono un'impronta digitale come le altre.
+> 아주 좋은 관찰이에요. 언어 습관도 다른 것처럼 지문이거든요.
+CAMILLA: Chi scrive «adunanza» e «confratelli» ha letto vecchi verbali, oppure ha un modello davanti.
+> «adunanza»와 «confratelli»라고 쓰는 사람은 옛 회의록을 읽었거나 앞에 본뜰 모델이 있는 거예요.
+DON PINO: Basta con i verbali, passiamo al dolce! La signora Lina ha fatto i biscotti regina.
+> 회의록 얘기는 그만하고 디저트로 갑시다! 리나 부인이 비스코티 레지나를 만들었어요.
+DON PINO: Un brindisi, amici: alla chiesa che non chiude mai.
+> 건배합시다, 여러분. 절대 문을 닫지 않는 성당을 위하여.
 
 # SCENE 5 — [일상] TELEFONATA CON TERESA E ALDO
-TERESA: Luca, finalmente! Sono le dieci e un quarto, ho già lavato i piatti, ho annaffiato il basilico e ho aspettato il tuo «P» tutto il giorno. Come stai? Hai mangiato? E non dirmi «sì, mamma» con quella voce da ragazzo che è uscito dal tavolo senza finire la minestra.
-> 루카, 드디어! 10시 15분이야. 설거지도 했고 바질에 물도 줬고 하루 종일 네 «P»를 기다렸어. 어떻게 지내니? 밥은 먹었니? 수프를 다 안 먹고 식탁에서 일어난 아이 같은 목소리로 «응, 엄마»라고 하지 마라.
-LUCA: Ho mangiato, mamma, e bene: pasta con la mollica, involtini di pesce spada e una caponata che una signora chiama «una confessione». Stasera ero a cena in una chiesa, tra vedove di marinai e ragazzi del doposcuola, e mi hanno trattato come uno di famiglia.
-> 먹었어요, 엄마. 아주 잘요. 빵가루 파스타, 황새치 룰라드, 그리고 어떤 아주머니가 «고백»이라고 부르는 카포나타요. 오늘 저녁엔 성당에서 뱃사람 과부들과 방과후 아이들 사이에 앉아 먹었는데 가족처럼 대해 줬어요.
-TERESA: In una chiesa, brava gente. Allora ti perdono anche il «P» in ritardo. Qui a Todi il gallo del vicino ha deciso di cantare alle quattro del mattino, e tuo padre da due giorni risponde a tono: sembrano un duetto d'opera.
-> 성당이라니, 좋은 분들이구나. 그럼 늦은 «P»도 용서해 줄게. 여기 토디에서는 옆집 수탉이 새벽 네 시에 울기로 했는데 네 아버지는 이틀째 거기에 맞서 대꾸하신다. 오페라 이중창 같아.
-ALDO: Luca, figlio mio, buonasera! Teresa esagera: non rispondo al gallo, lo correggo. Alle quattro del mattino il canto del gallo è un attacco in anticipo, e io, come suggeritore di una vita, non posso permettere a un attore di entrare prima della battuta.
-> 루카, 우리 아들, 안녕! 테레사가 과장하는 거야. 수탉에게 대꾸하는 게 아니라 고쳐 주는 거지. 새벽 네 시의 닭 울음은 앞당긴 입장이야. 평생 프롬프터인 내가 배우가 대사 전에 들어오는 걸 놔둘 수는 없잖아.
-LUCA: Papà, ho una domanda da teatro, non da casa. Mi hai sempre detto che il suggeritore tiene il copione con i suoi segni a matita, e che nessun altro riesce a leggerli. Ti ricordi come funzionavano?
-> 아빠, 집 얘기가 아니라 극장 질문 하나 있어요. 프롬프터는 연필 표시가 가득한 자기 대본을 갖고 있고 다른 사람은 아무도 못 읽는다고 늘 말씀하셨죠. 그게 어떻게 돌아갔는지 기억하세요?
-ALDO: Come non ricordare! Il copione del suggeritore è un libro nel libro. Una crocetta voleva dire «entrata», un puntino sotto la riga «luce», due tratti verticali «pausa lunga, e se l'attore si perde, tossisci». Chi leggeva il mio copione senza di me vedeva un testo pieno di righe; chi stava con me sul palcoscenico vedeva una partitura.
-> 어떻게 잊겠니! 프롬프터의 대본은 책 속의 책이야. 십자는 «입장», 줄 아래 점 하나는 «조명», 세로 두 줄은 «긴 휴지, 배우가 길을 잃으면 기침하라»는 뜻이었지. 내 대본을 나 없이 읽는 사람은 줄 가득한 글을 봤고, 나와 무대에 선 사람은 악보를 본 거야.
-LUCA: E come si capiva se un segno era del suggeritore o di qualcun altro che aveva sfogliato il copione per curiosità? Una persona che tocca un libro lascia sempre un'altra impronta.
-> 그럼 어떤 표시가 프롬프터 것인지, 호기심에 대본을 넘긴 다른 사람 것인지는 어떻게 알았어요? 책을 만진 사람은 항상 다른 흔적을 남기잖아요.
-ALDO: Dalla matita! Io usavo una matita numero due, morbida, con la punta appena smussata, e ogni segno nasceva piccolo e ripassato, mai spinto. Se trovavo un tratto netto, appuntito, con la pressione di un maresciallo, dicevo: «Qui è passato un ladro di battute.» E avevo sempre ragione, perché un attore non cancella mai un segno che gli conviene.
-> 연필에서 알지! 난 2호 연필을 썼어. 무르고 끝이 살짝 뭉툭해서 표시가 작게 시작해 덧그려졌고 절대 힘줘 누르지 않았어. 선이 뾰족하고 마레샬로 같은 필압이면 «여기 대사 도둑이 지나갔군» 했지. 늘 맞았어. 배우는 자기에게 이로운 표시는 절대 안 지우거든.
-TERESA: Aldo, non dargli lezioni a quest'ora, il ragazzo ha la voce stanca. Luca, hai bisogno di qualcosa? Se ti manca un maglione, Marta può spedirtelo con Carla, e se hai freddo alle mani in chiesa mettiti i guanti di lana che ti ho comprato a Natale.
-> 알도, 한밤중에 강의하지 마요. 얘 목소리가 피곤하잖아요. 루카, 필요한 거 있니? 스웨터가 모자라면 마르타가 카를라 편에 부칠 수 있고, 성당에서 손이 시리면 크리스마스에 사 준 털장갑을 껴라.
-LUCA: Ho tutto, mamma, e i guanti li metto, ma per lavorare con i colori devo averle nude, le mani. Domani leggo un libro del Settecento con una collega bravissima, e la parola «matita» di papà mi ha dato un'idea più utile di dieci fotografie.
-> 다 있어요, 엄마. 장갑은 낄게요. 하지만 물감 작업엔 맨손이어야 해요. 내일은 아주 훌륭한 동료와 18세기 책을 읽는데 아빠가 말한 «연필»이 사진 열 장보다 쓸모 있는 생각을 줬어요.
-ALDO: Allora ti lascio una battuta di scena, che è anche un consiglio: «La traccia più nuova è quella più leggera.» Chi ha fretta preme, chi ha pazienza accarezza, e il pubblico si accorge sempre di chi preme.
-> 그럼 무대 대사 하나 남겨 줄게, 충고이기도 해. «가장 새로운 자국이 가장 가볍다.» 서두르는 사람은 누르고 인내심 있는 사람은 쓰다듬고 관객은 늘 누르는 사람을 알아채.
-TERESA: Basta teatro, adesso: P come pane, e quando sono in pensiero, anche P come preoccupata. Mandami il tuo «P» domattina presto, che io lo aspetto con la colazione. Un bacio, Luca, e stai attento alle porte delle chiese: sono pesanti, ma dentro ci sono sempre persone buone.
-> 이제 연극은 그만. P는 빵(pane)이고 걱정될 땐 P는 걱정(preoccupata)이기도 해. 내일 아침 일찍 «P» 보내라, 아침 먹으며 기다릴게. 뽀뽀 보낸다, 루카. 성당 문 조심해라. 무겁지만 안엔 늘 좋은 사람들이 있단다.
+TERESA: Luca, finalmente! Sono le dieci e un quarto, e ho aspettato il tuo «P» tutto il giorno.
+> 루카, 드디어! 10시 15분이야. 하루 종일 네 «P»를 기다렸어.
+TERESA: Come stai? Hai mangiato?
+> 어떻게 지내니? 밥은 먹었니?
+LUCA: Ho mangiato, mamma, e bene. Pasta con la mollica, involtini di pesce spada e una caponata.
+> 먹었어요, 엄마. 아주 잘요. 빵가루 파스타, 황새치 룰라드, 카포나타요.
+LUCA: In una chiesa, tra vedove di marinai e ragazzi del doposcuola. Mi hanno trattato come uno di famiglia.
+> 성당에서요, 뱃사람 과부들과 방과후 아이들 사이에서요. 가족처럼 대해 줬어요.
+TERESA: In una chiesa, brava gente. Allora ti perdono anche il «P» in ritardo.
+> 성당이라니, 좋은 분들이구나. 그럼 늦은 «P»도 용서해 줄게.
+TERESA: Qui a Todi il gallo del vicino canta alle quattro del mattino. E tuo padre risponde a tono!
+> 여기 토디에서는 옆집 수탉이 새벽 네 시에 울어. 네 아버지는 거기에 대꾸하신단다!
+ALDO: Luca, figlio mio, buonasera! Teresa esagera: non rispondo al gallo, lo correggo.
+> 루카, 우리 아들, 안녕! 테레사가 과장하는 거야. 수탉에게 대꾸하는 게 아니라 고쳐 주는 거지.
+ALDO: Alle quattro il canto del gallo è un attacco in anticipo. Io, da suggeritore, non permetto a un attore di entrare prima della battuta.
+> 새벽 네 시의 닭 울음은 앞당긴 입장이야. 프롬프터로서 배우가 대사 전에 들어오는 건 못 봐주지.
+LUCA: Lo correggi, papà?
+> 고쳐 주신다고요, 아빠?
+LUCA: Papà, ho una domanda da teatro, non da casa.
+> 아빠, 집 얘기가 아니라 극장 질문이 하나 있어요.
+LUCA: Mi hai sempre detto che il suggeritore ha un copione pieno di segni a matita. Ti ricordi come funzionavano?
+> 프롬프터는 연필 표시가 가득한 자기 대본이 있다고 늘 말씀하셨죠. 어떻게 돌아갔는지 기억하세요?
+ALDO: Come non ricordare! Il copione del suggeritore è un libro nel libro.
+> 어떻게 잊겠니! 프롬프터의 대본은 책 속의 책이야.
+LUCA: Cioè?
+> 그러니까요?
+ALDO: Una crocetta voleva dire «entrata». Un puntino sotto la riga, «luce».
+> 십자는 «입장», 줄 아래 점 하나는 «조명»이었지.
+ALDO: Due tratti verticali: «pausa lunga, e se l'attore si perde, tossisci».
+> 세로 두 줄은 «긴 휴지, 배우가 길을 잃으면 기침하라»는 뜻이었고.
+LUCA: E chi leggeva il copione senza di te?
+> 그럼 아빠 없이 대본을 읽는 사람은요?
+ALDO: Vedeva un testo pieno di righe. Chi stava con me sul palcoscenico vedeva una partitura.
+> 줄 가득한 글만 봤지. 나와 무대에 선 사람은 악보를 본 거야.
+LUCA: E come capivi se un segno era tuo o di qualcuno che aveva sfogliato il copione per curiosità?
+> 그럼 어떤 표시가 아빠 것인지, 호기심에 넘겨 본 사람 것인지 어떻게 아셨어요?
+ALDO: Dalla matita! Io usavo una numero due, morbida, con la punta appena smussata.
+> 연필에서 알지! 난 2호 연필을 썼어. 무르고 끝이 살짝 뭉툭했지.
+ALDO: Ogni segno nasceva piccolo e ripassato, mai spinto.
+> 표시는 작게 시작해서 덧그렸고 절대 힘줘 누르지 않았어.
+LUCA: E se trovavi un segno diverso?
+> 다른 표시를 발견하면요?
+ALDO: Se era netto, appuntito, con la pressione di un maresciallo, dicevo: «Qui è passato un ladro di battute.»
+> 선이 뾰족하고 마레샬로 같은 필압이면 «여기 대사 도둑이 지나갔군» 했지.
+ALDO: E avevo sempre ragione. Un attore non cancella mai un segno che gli conviene.
+> 늘 맞았어. 배우는 자기에게 이로운 표시는 절대 안 지우거든.
+TERESA: E se hai freddo alle mani in chiesa, metti i guanti di lana che ti ho comprato a Natale.
+> 성당에서 손이 시리면 크리스마스에 사 준 털장갑을 껴라.
+LUCA: Ho tutto, mamma. I guanti li metto, ma per lavorare con i colori servono le mani nude.
+> 다 있어요, 엄마. 장갑은 낄게요. 하지만 물감 작업엔 맨손이 필요해요.
+ALDO: Allora ti lascio una battuta di scena, che è anche un consiglio. «La traccia più nuova è quella più leggera.»
+> 그럼 무대 대사 하나 남겨 줄게. 충고이기도 해. «가장 새로운 자국이 가장 가볍다.»
+ALDO: Chi ha fretta preme, chi ha pazienza accarezza. E il pubblico si accorge sempre di chi preme.
+> 서두르는 사람은 누르고 인내심 있는 사람은 쓰다듬어. 관객은 늘 누르는 사람을 알아채.
+TERESA: Basta teatro, adesso. P come pane, e quando sono in pensiero, P come preoccupata.
+> 이제 연극은 그만. P는 빵이고, 걱정될 땐 P는 걱정이야.
+TERESA: Stai attento alle porte delle chiese: sono pesanti, ma dentro ci sono sempre persone buone.
+> 성당 문 조심해라. 무겁지만 안엔 늘 좋은 사람들이 있단다.
 
 # SCENE 6 — LA MATITA SUL LIBRO DEI CONTI
-CAMILLA: Eccolo, il libro dei conti della Confraternita dei Naviganti, millesettecentoquarantuno-millesettecentocinquantadue: rilegatura in pergamena, carta di stracci, inchiostro ferrogallico che col tempo è diventato color tabacco. Lo apro alla carta trentuno, sul leggio, con la luce radente da sinistra e la lente a dieci ingrandimenti. Non toccherò la pagina, la farò parlare con la luce.
-> 여기 항해자 형제회의 회계장부예요, 1741년부터 1752년까지. 양피지 제본에 헝겊 종이, 세월이 지나 담배색이 된 철-담즙 잉크죠. 31장을 독서대에서 왼쪽 사광과 10배 확대경으로 열게요. 종이는 만지지 않고 빛으로 말하게 할 거예요.
-LUCA: Dimmi che cosa vedi, e dimmelo come se dovessi dettarlo a un notaio che odia le sfumature.
+CAMILLA: Eccolo, il libro dei conti della Confraternita dei Naviganti, millesettecentoquarantuno-millesettecentocinquantadue.
+> 여기 항해자 형제회의 회계장부예요, 1741년부터 1752년까지.
+CAMILLA: Rilegatura in pergamena, carta di stracci, inchiostro ferrogallico diventato color tabacco.
+> 양피지 제본에 헝겊 종이, 담배색이 된 철-담즙 잉크예요.
+CAMILLA: Lo apro alla carta trentuno, sul leggio, con la luce radente da sinistra e la lente a dieci ingrandimenti.
+> 31장을 독서대에서 왼쪽 사광과 10배 확대경으로 열게요.
+LUCA: Dimmi che cosa vedi, come se dovessi dettarlo a un notaio che odia le sfumature.
 > 뭐가 보이는지 말해 줘. 뉘앙스를 싫어하는 공증인에게 받아쓰게 하듯이.
-CAMILLA: Nel margine sinistro, tre trattini a matita, tutti alla stessa altezza dei righi. Più due segni nel testo: una sottolineatura sotto la parola «Santi» e una sotto il numero quattro. La grafite è moderna, una matita HB, polverosa, e sta sopra l'inchiostro, non dentro la fibra: con la luce radente brilla, mentre l'inchiostro del Settecento è opaco.
-> 왼쪽 여백에 같은 높이의 연필 줄 세 개가 있어요. 본문에는 표시 두 개, «Santi»라는 단어 밑줄과 숫자 4 밑줄요. 흑연은 현대 HB 연필이고 가루가 날리며 섬유 속이 아니라 잉크 위에 앉아 있어요. 사광에서는 반짝이는데 18세기 잉크는 무광이에요.
+CAMILLA: Nel margine sinistro, tre trattini a matita, tutti all'altezza dei righi.
+> 왼쪽 여백에 같은 높이의 연필 줄 세 개가 있어요.
+CAMILLA: E due segni nel testo: una sottolineatura sotto «Santi» e una sotto il numero quattro.
+> 본문에는 표시 두 개가 있어요. «Santi» 밑줄과 숫자 4 밑줄요.
+LUCA: Che tipo di matita?
+> 어떤 연필이야?
+CAMILLA: Moderna, una HB, polverosa. Sta sopra l'inchiostro, non dentro la fibra.
+> 현대의 HB 연필이에요, 가루가 날려요. 섬유 속이 아니라 잉크 위에 앉아 있어요.
+CAMILLA: Con la luce radente brilla, mentre l'inchiostro del Settecento è opaco.
+> 사광에서는 반짝이고 18세기 잉크는 무광이에요.
 LUCA: Leggi le tre righe segnate, in ordine, con le parole di allora.
 > 표시된 세 줄을 순서대로, 당시 말투 그대로 읽어 줘.
-CAMILLA: Prima riga: «Per li ceri della festa de' Santi, onze 4», e sono sottolineati «Santi» e il «4». Seconda riga, con un trattino: «A mastro Vito pasticciere per li dolci de' morti, tarì 12». Terza riga, con un trattino: «Al procuratore Pellerito per sua provvisione, onze 2».
-> 첫 줄은 «성인들의 축일 초 값, 4온스(옹차)»이고 «Santi»와 «4»에 밑줄이 있어요. 둘째 줄에 줄 하나 «제과장 마스트로 비토에게 죽은 이들의 과자 값, 12타리». 셋째 줄에도 줄 하나 «대리인 펠레리토에게 급료 2옹차».
-LUCA: Pellerito. Il nome sulle buste di Baku è il nome di un procuratore del Settecento che riceveva un compenso dalla confraternita. Non lo trovo un caso, Camilla, lo trovo un biglietto da visita.
-> 펠레리토. 바쿠발 봉투에 적힌 이름이 18세기 형제회에서 급료를 받던 대리인의 이름이야. 우연으로 안 보여, 카밀라. 명함으로 보여.
-CAMILLA: Il cognome compare undici volte nel libro: «don Gaspare Pellerito, procuratore». A Palermo è anche un cognome vero, sull'elenco ce ne sono almeno tre, ma chi ha scelto questo nome per l'uomo delle buste ha usato un trucco da vecchi contabili. Non inventi un nome, lo prendi da un posto dove nessuno cercherebbe: da un libro.
-> 이 성은 장부에 열한 번 나와요. «돈 가스파레 펠레리토, 대리인». 팔레르모에선 실제 성이기도 해서 전화번호부에도 최소 셋은 있지만, 봉투 담당자에게 이 이름을 고른 사람은 늙은 회계사의 수법을 쓴 거예요. 이름을 지어내지 않고 아무도 찾지 않을 곳, 책에서 가져오는 거죠.
-LUCA: Allora leggo il messaggio come lo leggerebbe chi ha il libro in testa: la riga di Pellerito dice «per Pellerito», la riga dei Santi dice «giorno dei Santi», il quattro sottolineato dice «alle quattro», la riga di mastro Vito dice «da Mastro Vito». Il foglio sulla bacheca fa da campanello: «guarda il libro, carta trentuno, e prenota i dolci presso la pasticceria». Nessun pezzo, da solo, contiene la frase.
-> 그럼 책을 머릿속에 둔 사람처럼 메시지를 읽어 볼게. 펠레리토 줄은 «펠레리토에게», 성인들 줄은 «성인의 날», 밑줄 친 4는 «네 시에», 마스트로 비토 줄은 «마스트로 비토에서». 게시판의 종이는 초인종이야. «책 31장을 보고 제과점에 과자를 주문하라». 어떤 조각도 혼자서는 문장을 담고 있지 않아.
-ROSALIA: Scusate se interrompo, ma il signore dei giovedì il libro lo chiede sempre. Firma il registro con due lettere, «C.F.», e io lo chiamo «il signor Sigla». Viene da tre mesi alle dodici e venti, dice che studia gli antenati marinai e che il suo bisnonno era tra i confratelli. Io il bisnonno non l'ho mai trovato, ma il caffè lo prende amaro e lascia sempre la sedia a posto.
-> 끼어들어서 미안하지만 목요일의 그 신사는 늘 이 책을 달라고 해요. 두 글자 «C.F.»로 열람 대장에 서명하고 저는 «시그라 씨»라고 불러요. 석 달 전부터 12시 20분에 와서 뱃사람 조상을 연구한다고, 증조부가 형제회원이었다고 해요. 증조부는 한 번도 못 찾았지만 커피를 쓰게 마시고 의자는 늘 제자리에 둬요.
-LUCA: «C.F.» e «il signor Sigla»: sono le stesse due lettere che Rossana ha scritto nel registro di vicolo dei Cartari. Un uomo con tre nomi, «C.F.» sui registri, «Pellerito» sulle buste e un nome vero che non conosciamo ancora. Per ora lo scrivo come ipotesi, non come fatto.
-> «C.F.»와 «시그라 씨». 로사나가 카르토리 골목 대장에 적은 것과 같은 두 글자야. 이름이 셋인 남자. 대장엔 «C.F.», 봉투엔 «펠레리토», 그리고 우리가 아직 모르는 진짜 이름. 지금은 사실이 아니라 가설로 적어 둘게.
-MARIA: Ho cercato «C.F.» e ti devo dire che in italiano è una sigla fastidiosa, perché significa anche «codice fiscale». Non è una battuta: chi sceglie una sigla così sceglie una cosa che nessuno guarda due volte. Sul registro di un'archivista si firma con due lettere; sul registro di un ufficio si firma con il nome vero, e lui, se ha tre nomi, li ha distribuiti a regola d'arte.
-> «C.F.»를 검색했는데 이탈리아어로는 성가신 약어예요. «세금 번호»(codice fiscale)라는 뜻이기도 하거든요. 농담이 아니에요. 그런 약어를 고르는 사람은 아무도 두 번 안 보는 것을 고른 거예요. 기록관 대장에는 두 글자로, 사무실 대장에는 본명으로 서명하는 식이라면 이름이 셋인 그는 그것을 교과서처럼 나눠 쓴 거예요.
-CAMILLA: Ho controllato anche la relazione di restauro del millenovecentottantasette, che sta nello stesso armadio. I margini hanno annotazioni a penna blu con la sigla del restauratore e la data: ecco come si presenta la marginalia onesta, firmata e datata. I nostri tre trattini non hanno firma né data, e questo li rende meno onesti, ma anche più utili a chi li legge.
-> 같은 장롱에 있는 1987년 복원 보고서도 확인했어요. 여백에는 복원가의 약자와 날짜가 적힌 파란 펜 메모가 있어요. 정직한 여백 메모는 이렇게 서명과 날짜가 있죠. 우리 연필 줄 세 개에는 서명도 날짜도 없고, 그래서 덜 정직하지만 읽는 사람에게는 더 쓸모 있어요.
-LUCA: Hai trovato qualcos'altro sulla pagina, oltre ai tre trattini?
-> 이 쪽에서 세 줄 말고 다른 건 찾았어?
-CAMILLA: In basso a destra, un segno molto più piccolo: quattro tratti con un uncino in alto. Non lo posso dire con certezza, ma mi ricorda la firma illeggibile della «Casa» sul contratto: quattro tratti e un gancio. Se fossi al tuo posto lo scriverei con una sola parola.
-> 오른쪽 아래에 훨씬 작은 표시가 있어요. 위쪽에 갈고리가 달린 네 획이에요. 확신은 못 하지만 계약서 서명란에서 본 «카사»의 판독 불가 서명이 떠올라요. 네 획과 갈고리. 내가 네 자리라면 한 단어로 적겠어.
-LUCA: «Somiglia.» Una luce, non una prova. Camilla, hai altre pagine con segni?
-> «닮았다.» 증거가 아니라 등불이지. 카밀라, 다른 쪽에도 표시가 있어?
-CAMILLA: Sì, alla carta diciotto: tre trattini e un numero due, ma la grafite è opaca e impolverata, vecchia di almeno due mesi. Sono i messaggi di prima, già letti e mai cancellati. E ti dico anche la cosa che mi piace di più: non cancellano mai, perché cancellare lascerebbe un graffio, e un graffio è una traccia più nuova di una traccia vecchia.
-> 네, 18장에 줄 세 개와 숫자 2가 있는데 흑연이 무광이고 먼지가 앉았어요. 적어도 두 달은 됐죠. 이전 메시지들이에요. 이미 읽혔고 지워지지 않았어요. 제일 마음에 드는 건 절대 지우지 않는다는 점이에요. 지우면 긁힌 자국이 남고 그 자국은 옛 자국보다 새로운 자국이니까요.
-LUCA: Fotografa tutto con scala, data e ora, e rimetti il libro nell'armadio con la stessa angolazione, perché la prima regola è lasciare la scena com'è. Se spostiamo anche solo un trattino, chi legge domani saprà che qualcun altro ha letto prima di lui.
-> 척도와 날짜, 시각을 넣어 전부 촬영하고 책은 같은 각도로 장롱에 되돌려 놔. 첫 규칙은 현장을 있는 그대로 두는 거야. 줄 하나만 옮겨도 내일 읽는 사람은 자기보다 먼저 다른 누가 읽었다는 걸 알게 돼.
-CAMILLA: Condizione iniziale documentata, in restauro si chiama così, e qui si chiama «scena del libro». Foto numero uno, la carta trentuno intera, poi tre dettagli e il margine del segno a quattro tratti.
-> 초기 상태 기록, 복원에서는 그렇게 부르고 여기서는 «책의 현장»이라고 부르죠. 1번 사진, 31장 전체. 그다음 세부 셋과 네 획 표시의 여백요.
+CAMILLA: Prima riga: «Per li ceri della festa de' Santi, onze 4». Sono sottolineati «Santi» e il «4».
+> 첫 줄은 «성인들의 축일 초 값, 4온스»예요. «Santi»와 «4»에 밑줄이 있어요.
+CAMILLA: Seconda riga, con un trattino: «A mastro Vito pasticciere per li dolci de' morti, tarì 12».
+> 둘째 줄에 줄 하나. «제과장 마스트로 비토에게 죽은 이들의 과자 값, 12타리».
+CAMILLA: Terza riga, con un trattino: «Al procuratore Pellerito per sua provvisione, onze 2».
+> 셋째 줄도 줄 하나. «대리인 펠레리토에게 급료 2온스».
+LUCA: Pellerito. Il nome sulle buste di Baku è quello di un procuratore del Settecento.
+> 펠레리토. 바쿠발 봉투의 이름이 18세기 대리인의 이름이야.
+CAMILLA: Il cognome compare undici volte nel libro: «don Gaspare Pellerito, procuratore».
+> 이 성은 장부에 열한 번 나와요. «돈 가스파레 펠레리토, 대리인».
+LUCA: Ma a Palermo è un cognome vero, no?
+> 하지만 팔레르모에선 실제 성이잖아?
+CAMILLA: Sì, nell'elenco ce ne sono almeno tre. Ma chi lo ha scelto ha usato un trucco da vecchio contabile.
+> 네, 전화번호부에 최소 셋은 있죠. 하지만 고른 사람은 늙은 회계사의 수법을 썼어요.
+CAMILLA: Non inventi un nome: lo prendi da un posto dove nessuno cercherebbe. Da un libro.
+> 이름을 지어내지 않고, 아무도 찾지 않을 곳에서 가져오는 거예요. 책에서요.
+LUCA: Allora leggo il messaggio come lo leggerebbe chi ha il libro in testa.
+> 그럼 책을 머릿속에 둔 사람처럼 메시지를 읽어 볼게.
+LUCA: La riga di Pellerito dice «per Pellerito». La riga dei Santi dice «giorno dei Santi».
+> 펠레리토 줄은 «펠레리토에게», 성인들 줄은 «성인의 날».
+LUCA: Il quattro sottolineato dice «alle quattro». La riga di mastro Vito dice «da Mastro Vito».
+> 밑줄 친 4는 «네 시에», 마스트로 비토 줄은 «마스트로 비토에서».
+CAMILLA: E il foglio sulla bacheca?
+> 그럼 게시판의 종이는요?
+LUCA: Fa da campanello: «guarda il libro, carta trentuno». Nessun pezzo, da solo, contiene la frase.
+> 초인종이야. «책 31장을 봐라». 어떤 조각도 혼자서는 문장을 담고 있지 않아.
+ROSALIA: Scusate se interrompo, ma il signore dei giovedì il libro lo chiede sempre.
+> 끼어들어서 미안하지만, 목요일의 그 신사는 늘 이 책을 달라고 해요.
+LUCA: Chi è?
+> 누구죠?
+ROSALIA: Firma il registro con due lettere, «C.F.». Io lo chiamo «il signor Sigla».
+> 열람 대장에 두 글자 «C.F.»로 서명해요. 저는 «시그라 씨»라고 불러요.
+ROSALIA: Da tre mesi, alle dodici e venti. Dice che studia gli antenati marinai.
+> 석 달 전부터 12시 20분에요. 뱃사람 조상을 연구한다고 해요.
+ROSALIA: Però il caffè lo prende amaro e lascia sempre la sedia a posto.
+> 그래도 커피는 쓰게 마시고 의자는 늘 제자리에 둬요.
+LUCA: «C.F.» e «il signor Sigla». Sono le stesse due lettere che Rossana ha scritto nel registro di vicolo dei Cartari.
+> «C.F.»와 «시그라 씨». 로사나가 카르토리 골목 대장에 적은 것과 같은 두 글자야.
+LUCA: Un uomo con tre nomi: «C.F.» sui registri, «Pellerito» sulle buste, e un nome vero che non conosciamo.
+> 이름이 셋인 남자. 대장엔 «C.F.», 봉투엔 «펠레리토», 그리고 우리가 모르는 진짜 이름.
+MARIA: Ho cercato «C.F.». In italiano è una sigla fastidiosa: significa anche «codice fiscale».
+> «C.F.»를 검색했는데 이탈리아어로는 성가신 약어예요. «세금 번호»라는 뜻이기도 해요.
+LUCA: Una battuta?
+> 농담이야?
+MARIA: No. Chi sceglie una sigla così sceglie una cosa che nessuno guarda due volte.
+> 아니요. 그런 약어를 고르는 사람은 아무도 두 번 안 보는 걸 고른 거예요.
+CAMILLA: Ho controllato anche la relazione di restauro del millenovecentottantasette, nello stesso armadio. Le note a margine sono a penna blu, con sigla e data.
+> 같은 장롱에 있는 1987년 복원 보고서도 확인했어요. 여백 메모는 파란 펜으로 쓰였고 약자와 날짜가 있어요.
+CAMILLA: In basso a destra, un segno molto più piccolo: quattro tratti con un uncino in alto.
+> 오른쪽 아래에 훨씬 작은 표시가 있어요. 위쪽에 갈고리가 달린 네 획이에요.
+CAMILLA: Non ne sono certa, ma mi ricorda la firma illeggibile della «Casa» sul contratto. Con una parola sola: «somiglia».
+> 확신은 못 하지만 계약서의 «카사»의 판독 불가 서명이 떠올라요. 한 단어로요. «닮았다».
+LUCA: «Somiglia.» Una luce, non una prova.
+> «닮았다.» 증거가 아니라 등불이지.
+CAMILLA: Alla carta diciotto: tre trattini e un numero due. Ma la grafite è opaca e impolverata, vecchia di almeno due mesi.
+> 18장에 줄 세 개와 숫자 2가 있어요. 그런데 흑연이 무광이고 먼지가 앉아서 적어도 두 달은 됐어요.
+LUCA: Messaggi già letti.
+> 이미 읽힌 메시지들이네.
+CAMILLA: E mai cancellati. Cancellare lascerebbe un graffio, e un graffio è una traccia più nuova di una vecchia.
+> 지워지지도 않았죠. 지우면 긁힌 자국이 남고, 그 자국은 옛 자국보다 새로워요.
+LUCA: Fotografa tutto con scala, data e ora. Poi rimetti il libro nell'armadio con la stessa angolazione.
+> 척도와 날짜, 시각을 넣어 전부 촬영해. 그리고 책은 같은 각도로 장롱에 되돌려 놔.
+LUCA: La prima regola è lasciare la scena com'è.
+> 첫 규칙은 현장을 있는 그대로 두는 거야.
+CAMILLA: Condizione iniziale documentata: in restauro si chiama così. Qui la chiamo «scena del libro».
+> 초기 상태 기록. 복원에서는 그렇게 부르는데, 여기선 «책의 현장»이라고 부를게요.
 
 # SCENE 7 — IL RITMO, NON IL MESSAGGIO
-LO BUE: Ho parlato con Cusimano e con il capitano Venturi. Venturi dice che osservare chi legge una bacheca pubblica e chi consulta un registro con il consenso del responsabile non richiede niente di speciale, a patto che nessuno apra buste altrui e nessuno registri voci. Don Pino ha firmato il consenso stamattina alle otto, con la mano più ferma della sua vita.
-> 쿠시마노와 벤투리 대위님과 얘기했어. 벤투리 대위님 말씀으로는 공개 게시판을 읽는 사람이나 책임자의 동의 아래 대장을 열람하는 사람을 관찰하는 데는 특별한 게 필요 없어. 다만 남의 봉투를 열지 않고 목소리를 녹음하지 않는다면 말이야. 돈 피노가 오늘 아침 8시에 평생 가장 단단한 손으로 동의서에 서명하셨어.
-LUCA: Bene, allora non cerchiamo più il messaggio, cerchiamo il ritmo. Il messaggio l'abbiamo già: martedì mattina il foglio, martedì il vaso a sinistra, giovedì alle dodici e venti il lettore. Se tutto questo si ripete ogni settimana, la sua forma è più facile da vedere del suo contenuto.
-> 좋아, 그럼 이제 메시지를 찾지 말고 리듬을 찾자. 메시지는 이미 있어. 화요일 아침의 종이, 화요일의 왼쪽 화분, 목요일 12시 20분의 독자. 이게 매주 되풀이된다면 내용보다 형태가 보기 쉬워.
-MARIA: Vi preparo la tabella in diretta. Le colonne sono quattro: martedì, mercoledì, giovedì, venerdì; le righe tre: segnale, testo, lettore. Dalle testimonianze di Rosalia viene fuori una cosa buffa: per tre martedì il vaso è stato rimesso a destra da lei alle otto, prima che qualcuno potesse vederlo, cioè lei ha confermato «ricevuto» a messaggi che nessuno aveva ancora letto.
-> 실시간으로 표를 만들어 드릴게요. 열은 네 개, 화·수·목·금. 행은 셋, 신호·글·독자요. 로살리아의 증언에서 웃기는 사실이 나와요. 세 번의 화요일 동안 화분은 8시에 로살리아가 오른쪽으로 돌려놨고, 누가 보기도 전에요. 그러니까 아직 아무도 안 읽은 메시지에 «수신 완료»를 확인해 준 셈이에요.
-NANDO: Quindi il sistema semplice ha trovato il suo vero nemico, una signora di ottantadue anni con un forte senso dell'ordine. E Pellerito, vedendo il vaso a destra e nessuna risposta, che cosa fa? Si preoccupa, e comincia ad andare a controllare di persona prima di salire a ritirare la busta.
-> 그러니까 단순한 체계가 진짜 천적을 만난 거네요. 정리 감각이 강한 여든두 살 아주머니요. 그리고 펠레리토는 화분이 오른쪽에 있는데 답이 없는 걸 보고 어떻게 했을까요? 걱정이 돼서 봉투 받으러 올라가기 전에 직접 확인하러 오기 시작한 거죠.
-LUCA: E quei venti minuti in più dei tre giovedì sono lui che controlla bacheca e libro. Un segnale rotto ha cambiato un'abitudine, e un'abitudine cambiata ci ha fatto vedere il canale. È una buona regola: quando un sistema semplice si rompe, la gente reagisce in modo visibile.
-> 그리고 세 번의 목요일 동안 늘어난 20분은 그가 게시판과 책을 확인하는 시간이야. 깨진 신호가 습관을 바꾸고 바뀐 습관이 우리에게 통로를 보여 준 거지. 좋은 규칙이야. 단순한 체계가 깨지면 사람들은 눈에 띄게 반응해.
-CAMILLA: Una cosa mi tormenta, però: perché usare così tanti livelli per un messaggio così breve, un foglio, un vaso e un libro? Se basta un biglietto sotto la cornice del veliero, perché il resto?
-> 그런데 마음에 걸리는 게 있어요. 이렇게 짧은 메시지에 왜 그렇게 층이 많죠? 종이, 화분, 책까지요. 범선 액자 밑에 쪽지 하나면 되는데 왜 나머지가 필요해요?
-MARIA: Perché ciascuno serve a una cosa diversa. Il vaso avvisa che c'è qualcosa, il foglio dice dove guardare, il libro dice che cosa. E se un livello si perde, gli altri due non rivelano niente: il vaso spostato non è un messaggio, il foglio senza libro è una burocrazia, il libro senza foglio è un conto del Settecento.
-> 각각 다른 일을 하기 때문이에요. 화분은 무언가 있다고 알리고, 종이는 어디를 볼지 말하고, 책은 무엇인지 말해요. 한 층이 없어져도 나머지 둘은 아무것도 드러내지 않아요. 옮겨진 화분은 메시지가 아니고, 책 없는 종이는 관료제이고, 종이 없는 책은 18세기 회계일 뿐이죠.
-LO BUE: È una cosa da vecchia scuola, e funziona finché nessuno la guarda con tre pazienti insieme. Noi siamo quattro: io, Luca, Camilla e Nando con il suo caffè. Domani chi sta dove?
-> 구식이지만 인내심 있는 사람 셋이 함께 바라보지 않는 한 통해. 우리는 넷이야. 나, 루카, 카밀라, 그리고 커피를 든 나노. 내일은 누가 어디에 있지?
-LUCA: Io sul ponteggio della cappella, dove vedo la sacrestia attraverso l'arco; Camilla sulla panca in navata con un messale in mano; Totò fuori, vicino a vicolo dei Cartari, con Cusimano e Rossana; Nando nel bar davanti alla chiesa, a una finestra che gli permette di vedere il portone, la bacheca e il davanzale con il vaso.
-> 나는 예배당 비계 위에서 아치 너머로 성구실을 보고, 카밀라는 회중석 의자에서 미사 경본을 들고, 토토는 밖에서 카르토리 골목 근처에서 쿠시마노, 로사나와 함께, 나노는 성당 맞은편 바에서 정문과 게시판과 화분이 있는 창턱이 보이는 창가에서.
-NANDO: A me tocca il bar, che è un compito da re, ma ho due condizioni scaramantiche. Primo, il tavolo non può essere il diciassette. Secondo, devo ordinare il caffè quando non c'è nessun ombrello viola per strada: se vedo un ombrello viola, ordino un'aranciata.
-> 제 몫은 바인데 왕의 임무죠. 단, 미신 조건이 둘 있어요. 첫째, 테이블이 17번이면 안 돼요. 둘째, 길에 보라색 우산이 없을 때만 커피를 시킬 거예요. 보라색 우산이 보이면 오렌지에이드를 시킬 겁니다.
-LUCA: Va bene, ma con una regola mia: non guardare mai la porta per più di due secondi di fila, guarda il bicchiere, guarda i passanti, guarda il gatto. Chi osserva fisso una porta sembra uno che aspetta qualcuno, e noi non aspettiamo nessuno: noi beviamo.
-> 좋아요. 그런데 내 규칙이 하나 있어요. 문을 연속으로 2초 넘게 보지 마세요. 잔을 보고 행인을 보고 고양이를 보세요. 문을 계속 쳐다보면 누굴 기다리는 사람처럼 보이고 우리는 아무도 기다리지 않아요. 마시는 사람이에요.
-LO BUE: E le frasi: se il soggetto arriva, Nando dice «Il pane è fresco» nell'auricolare e tutti proseguono come prima; se vedo qualcosa che non va, dico «caffè» e voi avete dieci minuti per sparire dalla sacrestia. Nessuna sorpresa, nessuna parola nuova, perché le parole nuove sono quelle che si dimenticano nel momento sbagliato.
-> 그리고 문장들. 대상이 도착하면 나노가 이어폰으로 «Il pane è fresco»라고 하고 모두 하던 대로 해. 이상한 걸 보면 내가 «caffè»라고 하고, 그러면 여러분은 성구실에서 사라질 시간이 10분 있어. 놀람도 새 단어도 없어. 새 단어는 엉뚱한 순간에 잊히니까.
-MARIA: Un'ultima nota di metodo: non cambiate niente di visibile. Se Pellerito è un uomo di abitudini, ha anche la memoria dell'ambiente. Una sedia spostata, un vaso diverso, una persona in più alla finestra del bar basta a fargli saltare il giovedì.
-> 방법에 대한 마지막 메모요. 눈에 띄는 건 아무것도 바꾸지 마세요. 펠레리토가 습관의 사람이라면 환경에 대한 기억도 있어요. 옮겨진 의자 하나, 다른 화분, 바 창가에 늘어난 사람 한 명이면 그가 목요일을 건너뛰게 만들기 충분해요.
-CAMILLA: Capito, il restauro dell'ambiente: pulire senza lasciare che si veda il pennello. Ceniamo presto e dormiamo, che domani mattina la chiesa si sveglia prima di noi.
-> 알겠어요, 환경 복원이죠. 붓이 보이지 않게 닦는 거요. 일찍 저녁 먹고 자요. 내일 아침엔 성당이 우리보다 먼저 깨어날 테니까요.
+LO BUE: Ho parlato con Cusimano e con il capitano Venturi.
+> 쿠시마노와 벤투리 대위님과 얘기했어.
+LO BUE: Venturi dice che osservare chi legge una bacheca pubblica non richiede niente di speciale.
+> 벤투리 대위님 말씀으로는 공개 게시판을 읽는 사람을 관찰하는 데는 특별한 게 필요 없대.
+LO BUE: Vale anche per chi consulta un registro con il consenso del responsabile.
+> 책임자의 동의를 받아 대장을 열람하는 사람도 마찬가지고.
+CAMILLA: A quali condizioni?
+> 어떤 조건에서요?
+LO BUE: Nessuno apre buste altrui e nessuno registra voci.
+> 아무도 남의 봉투를 열지 않고 아무도 목소리를 녹음하지 않는 거야.
+LO BUE: Don Pino ha firmato il consenso stamattina alle otto, con la mano più ferma della sua vita.
+> 돈 피노가 오늘 아침 8시에 평생 가장 단단한 손으로 동의서에 서명하셨어.
+LUCA: Bene. Allora non cerchiamo più il messaggio, cerchiamo il ritmo.
+> 좋아. 그럼 이제 메시지를 찾지 말고 리듬을 찾자.
+NANDO: Il messaggio non l'abbiamo già?
+> 메시지는 이미 있는 것 아닌가요?
+LUCA: Sì: martedì mattina il foglio, martedì il vaso a sinistra, giovedì alle dodici e venti il lettore.
+> 응. 화요일 아침의 종이, 화요일의 왼쪽 화분, 목요일 12시 20분의 독자.
+MARIA: Vi preparo la tabella in diretta. Quattro colonne: martedì, mercoledì, giovedì, venerdì.
+> 실시간으로 표를 만들어 드릴게요. 열은 네 개, 화·수·목·금.
+MARIA: Dalle testimonianze di Rosalia viene fuori una cosa buffa.
+> 로살리아의 증언에서 웃기는 사실이 나와요.
+DARIO: Che cosa?
+> 뭔데요?
+MARIA: Per tre martedì Rosalia ha rimesso il vaso a destra alle otto, prima che qualcuno lo vedesse.
+> 세 번의 화요일 동안 로살리아가 8시에 화분을 오른쪽으로 돌려놨어요, 누가 보기도 전에요.
+MARIA: Ha confermato «ricevuto» a messaggi che nessuno aveva ancora letto.
+> 아직 아무도 안 읽은 메시지에 «수신 완료»를 확인해 준 셈이죠.
+NANDO: Il sistema semplice ha trovato il suo vero nemico: una signora di ottantadue anni con un forte senso dell'ordine.
+> 단순한 체계가 진짜 천적을 만났네요. 정리 감각이 강한 여든두 살 아주머니요.
+NANDO: E Pellerito, vedendo il vaso a destra e nessuna risposta, che cosa fa?
+> 그럼 펠레리토는 화분이 오른쪽인데 답이 없는 걸 보고 어떻게 했을까요?
+LUCA: Si preoccupa. Comincia a controllare di persona prima di salire a ritirare la busta.
+> 걱정하지. 봉투를 받으러 올라가기 전에 직접 확인하기 시작한 거야.
+LUCA: Quei venti minuti in più sono lui che controlla bacheca e libro.
+> 늘어난 20분은 그가 게시판과 책을 확인하는 시간이야.
+CAMILLA: Una cosa mi tormenta, però. Perché tanti livelli per un messaggio così breve?
+> 그런데 마음에 걸리는 게 있어요. 왜 이렇게 짧은 메시지에 층이 많죠?
+MARIA: Ciascuno serve a una cosa diversa. Il vaso avvisa che c'è qualcosa.
+> 각각 다른 일을 해요. 화분은 무언가 있다고 알려요.
+MARIA: Il foglio dice dove guardare, il libro dice che cosa.
+> 종이는 어디를 볼지, 책은 무엇인지 말해요.
+LUCA: E se un livello si perde?
+> 한 층이 없어지면?
+MARIA: Gli altri due non rivelano niente. Un vaso spostato non è un messaggio.
+> 나머지 둘은 아무것도 드러내지 않아요. 옮겨진 화분은 메시지가 아니죠.
+MARIA: Il foglio senza libro è burocrazia. Il libro senza foglio è un conto del Settecento.
+> 책 없는 종이는 관료제이고, 종이 없는 책은 18세기 회계일 뿐이에요.
+LO BUE: Noi siamo quattro: io, Luca, Camilla e Nando con il suo caffè. Domani chi sta dove?
+> 우린 넷이야. 나, 루카, 카밀라, 커피를 든 나노. 내일은 누가 어디에 있지?
+LUCA: Io sul ponteggio della cappella. Vedo la sacrestia attraverso l'arco.
+> 나는 예배당 비계 위야. 아치 너머로 성구실이 보여.
+CAMILLA: Io in navata, sulla panca, con un messale in mano.
+> 저는 회중석 의자에서 미사 경본을 들고 있을게요.
+LUCA: Totò fuori, vicino a vicolo dei Cartari, con Cusimano e Rossana.
+> 토토는 밖에서 카르토리 골목 근처에, 쿠시마노와 로사나와 함께.
+LUCA: Nando nel bar davanti alla chiesa, a una finestra da cui vede portone, bacheca e davanzale.
+> 나노는 성당 맞은편 바, 정문과 게시판과 창턱이 보이는 창가야.
+NANDO: Il bar! Un compito da re. Ma ho due condizioni scaramantiche.
+> 바라니! 왕의 임무네요. 하지만 미신 조건이 둘 있어요.
+NANDO: Primo, il tavolo non può essere il diciassette.
+> 첫째, 테이블이 17번이면 안 돼요.
+NANDO: Secondo, il caffè lo ordino solo quando non c'è un ombrello viola per strada. Se lo vedo, ordino un'aranciata.
+> 둘째, 길에 보라색 우산이 없을 때만 커피를 시켜요. 보이면 오렌지에이드를 시킬 거예요.
+LUCA: Va bene. Ma c'è una regola mia: non guardare mai la porta per più di due secondi di fila.
+> 좋아. 하지만 내 규칙이 하나 있어. 문을 연속으로 2초 넘게 보지 마.
+NANDO: E che cosa guardo?
+> 그럼 뭘 봐요?
+LUCA: Il bicchiere, i passanti, il gatto.
+> 잔, 행인, 고양이.
+LUCA: Chi fissa una porta sembra uno che aspetta qualcuno. E noi non aspettiamo nessuno: noi beviamo.
+> 문을 계속 쳐다보면 누굴 기다리는 사람 같아. 우리는 아무도 안 기다려. 마시는 사람이야.
+LO BUE: Poi le frasi. Se il soggetto arriva, Nando dice «Il pane è fresco» nell'auricolare.
+> 그리고 문장들. 대상이 도착하면 나노가 이어폰으로 «Il pane è fresco»라고 해.
+LO BUE: Tutti proseguono come prima. Se vedo qualcosa che non va, dico «caffè».
+> 모두 하던 대로 하고. 내가 이상한 걸 보면 «caffè»라고 할게.
+LO BUE: E voi avete dieci minuti per sparire dalla sacrestia.
+> 그러면 여러분은 성구실에서 사라질 시간이 10분 있어.
+MARIA: Un'ultima nota di metodo: non cambiate niente di visibile.
+> 방법에 대한 마지막 메모예요. 눈에 띄는 건 아무것도 바꾸지 마세요.
+MARIA: Una sedia spostata, un vaso diverso, una persona in più alla finestra del bar: gli basta per saltare il giovedì.
+> 옮겨진 의자, 다른 화분, 바 창가에 늘어난 사람 하나면 그가 목요일을 건너뛰기에 충분해요.
 
 # SCENE 8 — UN CAFFÈ DI TROPPO
-NANDO: Prima postazione, undici e quaranta, bar «Sole e Mare», tavolo numero sedici. Il diciassette era libero ma ho fatto finta di non vederlo, e il barista mi guarda da dieci minuti con l'espressione di chi pensa: «Questo cliente è strano». Primo caffè in tavola, e il portone della chiesa è dritto davanti a me.
-> 첫 번째 위치, 11시 40분, 바 «솔레 에 마레», 16번 테이블. 17번이 비어 있었지만 못 본 척했고 바리스타는 10분째 «이 손님 이상하네»라는 표정으로 쳐다봐요. 첫 커피가 테이블에 있고 성당 정문이 정면에 있어요.
-LO BUE: Nando, ricordati che nell'auricolare sento tutto, e ogni volta che dici «caffè» la mano mi va alla cintura, per riflesso. Chiamalo «il nero», «la tazzina», qualunque cosa che non sia la nostra parola d'allarme, altrimenti passiamo il resto della mattina a non fidarci l'uno dell'altro.
-> 나노, 이어폰으로 다 들려. 네가 «caffè»라고 할 때마다 반사적으로 손이 허리띠로 가. «검은 거», «작은 잔», 우리 경보 단어만 아니면 뭐든 불러. 안 그러면 아침 내내 서로를 못 믿게 돼.
-NANDO: Scusa, Totò, hai ragione. Allora: la tazzina numero uno è finita, ordino la tazzina numero due, e sto pensando a una tazzina numero tre, ma dipende dai passanti. Un uomo con un ombrello viola è passato adesso, quindi la tazzina numero tre diventa un'aranciata.
-> 미안, 토토, 맞는 말이야. 그럼 작은 잔 1번은 끝났고 2번을 시켰고 3번을 생각 중인데 행인에 달렸어. 보라색 우산을 든 남자가 방금 지나갔으니 3번은 오렌지에이드가 될 거야.
-LUCA: Sono sul ponteggio, vedo la sacrestia attraverso l'arco e la porta laterale. Rosalia ha apparecchiato il tavolo di lettura con la tovaglietta di lino come ogni giovedì, e il libro è nell'armadio. Non c'è nessuno ancora. Fate respiri normali, e se qualcuno ha un attacco di fame, lo tenga per le due.
-> 비계 위예요. 아치와 옆문을 통해 성구실이 보여요. 로살리아가 목요일마다 그러듯 독서 탁자에 아마포 깔개를 깔았고 책은 장롱에 있어요. 아직 아무도 없어요. 숨은 평소처럼 쉬고, 배고픈 사람은 두 시까지 참으세요.
-CAMILLA: Sono in navata sulla terza panca, con il messale aperto a una pagina che non leggerò. Una signora con la borsa della spesa ha acceso un cero davanti alla Madonna del Rosario e si è fermata a parlare con lei per quattro minuti. Le persone parlano ai quadri più di quanto parlino ai vivi, e io, da restauratrice, la trovo una forma di rispetto.
-> 회중석 세 번째 의자에서 읽지도 않을 쪽을 펼쳐 둔 미사 경본을 들고 있어요. 장바구니를 든 부인이 로사리오 성모상 앞에서 초를 켜고 4분 동안 말을 걸었어요. 사람들은 산 사람보다 그림에게 더 말을 많이 걸죠. 복원가로서 그게 일종의 존경이라고 생각해요.
-NANDO: Dodici e diciotto: il pane è fresco. Soggetto in vista, uomo sui sessanta, coppola grigia, giacca beige, scarpe di cuoio consumate e, giuro, un sacchetto del pane in mano. Cammina piano, non guarda il bar. Si ferma davanti alla bacheca e rimane quaranta secondi senza muovere le labbra, poi guarda il davanzale: guarda il vaso dei gerani, per cinque secondi.
-> 12시 18분, 빵이 신선합니다. 대상 시야 확보. 60대 남자, 회색 베레모, 베이지 재킷, 닳은 가죽 구두, 맹세코 손에 빵 봉지. 천천히 걷고 바는 안 봐요. 게시판 앞에서 입술도 안 움직이고 40초 서 있다가 창턱을 봐요. 제라늄 화분을 5초 동안요.
-LUCA: Ricevuto, proseguiamo come prima. Lo vedo entrare dalla porta laterale, Rosalia lo accoglie con la solita faccia da vecchia bibliotecaria e lo porta al tavolo di lettura. Apre il registro e firma: due lettere, e la penna è la sua, non quella di Rosalia.
-> 수신 완료, 평소대로 진행해요. 옆문으로 들어오는 게 보이고 로살리아가 늘 짓는 늙은 사서의 얼굴로 맞이해 독서 탁자로 안내해요. 대장을 펴고 서명하는데 두 글자고, 펜은 로살리아 것이 아니라 자기 것이에요.
-CAMILLA: Lui non ha cercato la pagina, Luca. L'ha aperta con il pollice nel punto giusto, come si apre un libro che si conosce a memoria. Dalla mia panca vedo le sue spalle: ha letto novanta secondi circa, senza appunti, senza fotografie, senza muovere la testa. Poi ha richiuso con le due mani, piano, come fa chi ha paura di svegliare qualcuno.
-> 그는 쪽을 찾지 않았어, 루카. 엄지로 정확한 지점을 열었어요. 외우는 책을 열듯이요. 제 의자에서는 어깨가 보이는데 약 90초 읽었고 메모도 사진도 없이 고개도 안 움직였어요. 그러고는 두 손으로 천천히 덮었어요. 누구를 깨울까 겁내는 사람처럼요.
-LO BUE: Qui da vicolo dei Cartari tutto fermo. Rossana sta sistemando i timbri, Cusimano ha fatto la faccia del condomino indifferente. Ore dodici e cinquantasei: tutti pronti, nessuno si muova di un passo.
-> 여기 카르토리 골목은 다 조용해. 로사나는 도장을 정리하고 쿠시마노는 무관심한 입주민 얼굴을 했어. 12시 56분. 모두 준비, 한 걸음도 움직이지 마.
-NANDO: Dodici e cinquantotto, e ora succede la cosa che non vi aspettate: esce dalla porta laterale, passa davanti alla finestra della sacrestia e con la mano sinistra, senza nemmeno guardare, sposta il vaso dei gerani da sinistra a destra. Lo ha fatto come chi chiude un cancello di casa sua.
-> 12시 58분, 예상 못 하실 일이 벌어져요. 옆문에서 나와 성구실 창 앞을 지나며 왼손으로, 쳐다보지도 않고 제라늄 화분을 왼쪽에서 오른쪽으로 옮겼어요. 자기 집 대문을 닫는 사람처럼요.
-LUCA: Quindi il vaso a sinistra vuol dire «c'è un messaggio» e a destra «letto». E Rosalia, per tre martedì, ha risposto «ricevuto» al posto suo, e lui per tre giovedì è venuto a controllare comunque. Questo è il primo teorema della giornata: i sistemi semplici si rompono per colpa di una persona gentile.
-> 그러니까 왼쪽 화분은 «메시지 있음», 오른쪽은 «읽음». 그리고 로살리아는 세 번의 화요일 동안 그를 대신해 «수신 완료»를 보냈고, 그는 세 번의 목요일 내내 그래도 확인하러 온 거야. 오늘의 첫 정리야. 단순한 체계는 친절한 사람 때문에 깨진다.
-LO BUE: Tredici e ventuno, vicolo dei Cartari: Pellerito entra, saluta Rossana, firma la ricevuta e prende la busta. Il timbro è di Baku, e il pacco è lo stesso dei giovedì scorsi. Esce alle tredici e trentaquattro con la busta sotto il giornale e il sacchetto del pane nell'altra mano, e prende la strada del mercato, non quella di casa.
-> 13시 21분, 카르토리 골목. 펠레리토가 들어와 로사나에게 인사하고 영수증에 서명하고 봉투를 받아. 소인은 바쿠고 지난 목요일들과 같은 포장이야. 13시 34분에 봉투를 신문 밑에, 빵 봉지는 다른 손에 들고 나가서 집 쪽이 아니라 시장 쪽 길로 가.
-NANDO: Lo seguiamo? Ho la macchina grigia con il madonnino di plastica e il ginocchio che mi dice di sì.
-> 따라갈까요? 회색 차에 플라스틱 마돈니나도 있고 무릎도 가라고 하는데요.
-LUCA: No, Nando, nessun inseguimento. Oggi guardiamo, non prendiamo: se vogliamo capire dove porta quella busta, dobbiamo prima capire che cosa è una consuetudine. Totò, appunta l'orario, la direzione, il sacchetto del pane. La parte più preziosa del giorno è che lui sia stato puntuale come un orologio.
-> 아니, 나노, 추적은 안 해. 오늘은 보고 잡지 않아. 그 봉투가 어디로 가는지 알고 싶다면 먼저 무엇이 관례인지를 이해해야 해. 토토, 시각, 방향, 빵 봉지를 적어 둬. 오늘의 가장 값진 부분은 그가 시계처럼 정확했다는 거야.
-NANDO: Va bene, però devo segnalare un'anomalia mia. Alle quattordici e dieci sono andato un attimo in bagno, centoventi secondi, lo giuro sul mio ombrello più bello, e quando sono tornato il foglio non era più sulla bacheca. Nessuno lo ha toccato mentre guardavo, ma nei miei centoventi secondi qualcuno lo ha tolto.
-> 좋아요. 하지만 제 이상 상황을 하나 보고해야 해요. 14시 10분에 잠깐 화장실에 갔는데 120초요, 제 제일 예쁜 우산을 걸고 맹세해요. 돌아오니 종이가 게시판에 없었어요. 제가 보는 동안엔 아무도 안 건드렸는데 제 120초 사이에 누가 떼어 갔어요.
-LUCA: Chi lo ha tolto sapeva l'ora in cui Pellerito sarebbe andato via e l'ora in cui tu avresti distolto lo sguardo, o è stato fortunato. Se non è fortuna, anche lui osserva, e allora questo sistema semplice ha un secondo occhio.
-> 떼어 낸 사람은 펠레리토가 떠날 시간과 네가 시선을 돌릴 시간을 알았거나 운이 좋았던 거야. 운이 아니라면 그도 관찰하고 있는 거고, 그러면 이 단순한 체계에는 두 번째 눈이 있어.
+NANDO: Prima postazione, undici e quaranta, bar «Sole e Mare», tavolo numero sedici.
+> 첫 번째 위치, 11시 40분, 바 «솔레 에 마레», 16번 테이블.
+LO BUE: Nando, nell'auricolare sento tutto. Ogni volta che dici «caffè» la mano mi va alla cintura.
+> 나노, 이어폰으로 다 들려. 네가 «caffè»라고 할 때마다 손이 허리띠로 가.
+LO BUE: Chiamalo «il nero», «la tazzina», qualunque cosa che non sia la nostra parola d'allarme.
+> «검은 거», «작은 잔», 우리 경보 단어만 아니면 뭐든 불러.
+NANDO: Allora: la tazzina numero uno è finita, ordino la numero due. Penso anche alla numero tre.
+> 그럼 작은 잔 1번은 끝났고 2번을 시켰어. 3번도 생각 중이야.
+LO BUE: Dipende da cosa?
+> 뭐에 달렸는데?
+NANDO: Dai passanti. Un uomo con un ombrello viola è passato adesso: la numero tre diventa un'aranciata.
+> 행인에요. 보라색 우산을 든 남자가 방금 지나갔으니 3번은 오렌지에이드가 될 거야.
+LUCA: Sono sul ponteggio. Vedo la sacrestia attraverso l'arco e la porta laterale.
+> 비계 위예요. 아치와 옆문을 통해 성구실이 보여요.
+LUCA: Il libro è nell'armadio. Non c'è ancora nessuno.
+> 책은 장롱에 있고 아직 아무도 없어요.
+CAMILLA: Sono in navata, terza panca, con il messale aperto a una pagina che non leggerò.
+> 회중석 세 번째 의자예요. 읽지도 않을 쪽을 펼친 미사 경본을 들고 있어요.
+CAMILLA: Una signora con la borsa della spesa ha acceso un cero davanti alla Madonna del Rosario.
+> 장바구니를 든 부인이 로사리오 성모상 앞에서 초를 켰어요.
+CAMILLA: Ha parlato con lei per quattro minuti. Le persone parlano ai quadri più che ai vivi.
+> 4분 동안 성모상에게 말을 걸었어요. 사람들은 산 사람보다 그림에게 더 말을 많이 하죠.
+NANDO: Dodici e diciotto: il pane è fresco.
+> 12시 18분. 빵이 신선합니다.
+NANDO: Uomo sui sessanta, coppola grigia, giacca beige, scarpe di cuoio consumate. E, giuro, un sacchetto del pane in mano.
+> 60대 남자, 회색 베레모, 베이지 재킷, 닳은 가죽 구두. 그리고 맹세코 손에 빵 봉지.
+NANDO: Cammina piano, non guarda il bar. Si ferma davanti alla bacheca per quaranta secondi, senza muovere le labbra.
+> 천천히 걷고 바는 안 봐요. 게시판 앞에서 입술도 안 움직이고 40초 서 있어요.
+NANDO: Poi guarda il davanzale: il vaso dei gerani, per cinque secondi.
+> 그다음 창턱을 봐요. 제라늄 화분을 5초 동안요.
+LUCA: Ricevuto. Proseguiamo come prima.
+> 수신 완료. 평소대로 진행해요.
+LUCA: Lo vedo entrare dalla porta laterale. Rosalia lo accoglie con la solita faccia da vecchia bibliotecaria.
+> 옆문으로 들어오는 게 보여요. 로살리아가 늘 짓는 늙은 사서의 얼굴로 맞이해요.
+LUCA: Lo porta al tavolo di lettura. Apre il registro e firma: due lettere. La penna è la sua.
+> 독서 탁자로 안내해요. 대장을 펴고 두 글자로 서명해요. 펜은 자기 거예요.
+CAMILLA: Non ha cercato la pagina, Luca. L'ha aperta con il pollice nel punto giusto.
+> 쪽을 찾지 않았어, 루카. 엄지로 정확한 지점을 열었어요.
+LUCA: Quanto ha letto?
+> 얼마나 읽었어?
+CAMILLA: Novanta secondi circa. Senza appunti, senza fotografie, senza muovere la testa.
+> 약 90초요. 메모도 사진도 없이, 고개도 안 움직이고요.
+CAMILLA: Poi ha richiuso con due mani, piano, come chi ha paura di svegliare qualcuno.
+> 그러고는 두 손으로 천천히 덮었어요. 누구를 깨울까 겁내는 사람처럼요.
+LO BUE: Qui in vicolo dei Cartari tutto fermo. Rossana sistema i timbri.
+> 여기 카르토리 골목은 조용해. 로사나는 도장을 정리하고 있어.
+NANDO: Dodici e cinquantotto. Ora succede una cosa che non vi aspettate.
+> 12시 58분. 이제 예상 못 하실 일이 벌어져요.
+LUCA: Dimmi.
+> 말해 봐.
+NANDO: Esce dalla porta laterale e passa davanti alla finestra della sacrestia.
+> 옆문으로 나와서 성구실 창 앞을 지나요.
+NANDO: Con la mano sinistra, senza guardare, sposta il vaso dei gerani da sinistra a destra.
+> 왼손으로 쳐다보지도 않고 제라늄 화분을 왼쪽에서 오른쪽으로 옮겨요.
+LUCA: Quindi il vaso a sinistra vuol dire «c'è un messaggio», e a destra «letto».
+> 그러니까 왼쪽 화분은 «메시지 있음», 오른쪽은 «읽음»이야.
+LUCA: E Rosalia, per tre martedì, ha risposto «ricevuto» al posto suo.
+> 그리고 로살리아는 세 번의 화요일 동안 그 대신 «수신 완료»를 보낸 거고.
+LUCA: Primo teorema della giornata: i sistemi semplici si rompono per colpa di una persona gentile.
+> 오늘의 첫 정리야. 단순한 체계는 친절한 사람 때문에 깨진다.
+LO BUE: Tredici e ventuno, vicolo dei Cartari: Pellerito entra e saluta Rossana.
+> 13시 21분, 카르토리 골목. 펠레리토가 들어와 로사나에게 인사해.
+LO BUE: Firma la ricevuta e prende la busta. Il timbro è di Baku, il pacco come i giovedì scorsi.
+> 영수증에 서명하고 봉투를 받아. 소인은 바쿠고 포장은 지난 목요일들과 같아.
+LO BUE: Esce alle tredici e trentaquattro con la busta sotto il giornale e il sacchetto del pane nell'altra mano.
+> 13시 34분에 봉투를 신문 밑에, 빵 봉지는 다른 손에 들고 나가.
+LO BUE: Prende la strada del mercato, non quella di casa.
+> 집 쪽이 아니라 시장 쪽 길로 가.
+NANDO: Lo seguiamo? Ho la macchina grigia con il madonnino di plastica, e il ginocchio dice di sì.
+> 따라갈까요? 회색 차에 플라스틱 마돈니나도 있고, 무릎도 가라고 해요.
+LUCA: No, Nando, nessun inseguimento. Oggi guardiamo, non prendiamo.
+> 아니, 나노, 추적은 안 해. 오늘은 보고 잡지 않아.
+LUCA: Per capire dove porta quella busta, prima dobbiamo capire che cos'è una consuetudine.
+> 그 봉투가 어디로 가는지 알려면 먼저 무엇이 관례인지 이해해야 해.
+NANDO: Va bene. Però devo segnalare una mia anomalia.
+> 알겠어요. 하지만 제 이상 상황을 하나 보고해야 해요.
+LUCA: Quale?
+> 뭔데?
+NANDO: Alle quattordici e dieci sono andato un attimo in bagno. Centoventi secondi, lo giuro sul mio ombrello più bello.
+> 14시 10분에 잠깐 화장실에 갔어요. 120초예요, 제 제일 예쁜 우산을 걸고 맹세해요.
+NANDO: Quando sono tornato, il foglio non era più sulla bacheca.
+> 돌아오니 종이가 게시판에 없었어요.
+NANDO: Mentre guardavo, nessuno lo ha toccato. Ma nei miei centoventi secondi, qualcuno lo ha tolto.
+> 제가 보는 동안엔 아무도 안 건드렸는데, 제 120초 사이에 누가 떼어 갔어요.
+LUCA: Chi lo ha tolto sapeva l'ora in cui Pellerito se ne sarebbe andato. E l'ora in cui tu avresti distolto lo sguardo.
+> 떼어 낸 사람은 펠레리토가 떠날 시간과 네가 시선을 돌릴 시간을 알았던 거야.
+LUCA: Oppure è stato fortunato. Se non è fortuna, anche lui osserva.
+> 아니면 운이 좋았거나. 운이 아니라면 그도 관찰하고 있어.
+LUCA: E allora questo sistema semplice ha un secondo occhio.
+> 그러면 이 단순한 체계에는 두 번째 눈이 있는 거야.
 
 # SCENE 9 — MASTRO VITO
-LUCA: Rimettiamo in ordine il giorno, come una tavola apparecchiata. Il vaso a sinistra avvisa, il foglio indica la carta trentuno, il libro dice «Pellerito, i Santi, alle quattro, Mastro Vito», e il vaso a destra dice «ricevuto». Quattro livelli, ciascuno innocuo, tutti collegati da un accordo che nessuno ha mai scritto.
-> 하루를 차려진 식탁처럼 다시 정리하자. 왼쪽 화분은 알리고, 종이는 31장을 가리키고, 책은 «펠레리토, 성인들, 네 시, 마스트로 비토»라고 말하고, 오른쪽 화분은 «받았다»고 말해. 네 층 모두 무해하고 아무도 적은 적 없는 약속으로 이어져 있어.
-DARIO: Ed ecco la forma del messaggio, che a me piace perché somiglia a una torta: il fondo è il rituale, il vaso; la crema è il testo, il foglio; la decorazione è il libro, che porta il dettaglio. Il messaggio completo è: «Per Pellerito, il giorno dei Santi, alle sedici, alla pasticceria Mastro Vito.» Non c'è né un nome né un indirizzo né un numero di telefono: soltanto un bollettino e un libro.
-> 그리고 메시지의 형태는 케이크 같아서 제 마음에 들어요. 바닥은 의식, 즉 화분이고, 크림은 글, 즉 종이이고, 장식은 세부를 나르는 책이에요. 완전한 메시지는 이래요. «펠레리토에게, 성인의 날, 16시, 마스트로 비토 제과점.» 이름도 주소도 전화번호도 없고 회보 하나와 책 하나뿐이에요.
-LO BUE: Mastro Vito lo conosco bene, perché mia cugina ci compra i cannoli la domenica. È nella Kalsa, una bottega di tre vetrine con l'insegna verde smaltata, e dentro ci sono sei tavolini e una sala sul retro con un banco per il tè. Ha una porta sul cortile che dà su un vicolo, e il primo novembre, giorno dei Santi, la fila arriva fuori fino al marciapiede.
-> 마스트로 비토는 잘 알아. 사촌 누나가 일요일마다 카놀로를 사거든. 칼사 지구에 있고 진열창이 세 개인 가게에 초록 에나멜 간판이 있어. 안에는 테이블 여섯 개와 뒤쪽에 차 카운터가 있는 홀이 있고, 안뜰로 나가는 문이 골목으로 이어져. 그리고 11월 1일 성인의 날엔 줄이 보도까지 나와.
-CAMILLA: La fila fuori è un ottimo posto per sparire, vero? Nessuno ricorda un viso in mezzo a duecento persone che portano a casa un vassoio di dolci per i defunti. Alle quattro del pomeriggio, poi, sono tutti con le braccia occupate e la testa nei pensieri di famiglia.
-> 밖의 줄은 사라지기에 아주 좋은 곳이죠? 죽은 이들을 위한 과자 쟁반을 집으로 가져가는 이백 명 속에서 아무도 얼굴을 기억하지 않아요. 더구나 오후 네 시엔 모두가 팔에 짐을 들고 머릿속은 집안 생각이에요.
-MARIA: Ho cercato nei registri camerali e nelle visure: Mastro Vito S.n.c. esiste dal millenovecentoventitré, nessun legame con Fiduciaria Tre Ancore, con Galvani o con Sanfilippo, quattro titolari in cent'anni e un solo debito, una multa per le insegne. Il posto è pulito. Per questo lo hanno scelto: un luogo senza storia non fa domande.
-> 상업등기와 열람 자료를 찾아봤어요. 마스트로 비토 S.n.c.는 1923년부터 있고, 트레 안코레 신탁이나 갈바니, 산필리포와는 연결이 없고, 100년 동안 대표가 네 번 바뀌었고 빚은 간판 과태료 하나뿐이에요. 깨끗한 곳이에요. 그래서 골랐겠죠. 역사가 없는 장소는 질문을 안 하니까요.
-LUCA: C'è però un dettaglio che non torna, ed è il più importante: i messaggi vanno sempre dal contatto locale a Pellerito, in una sola direzione. Il contatto non incontra mai nessuno. Per questo il giorno dei Santi non sembra un incontro tra Pellerito e il contatto, sembra un incontro che Pellerito deve organizzare, o semplicemente accompagnare, per qualcun altro.
-> 그런데 맞지 않는 세부가 하나 있고 그게 제일 중요해. 메시지는 늘 현지 연락책에서 펠레리토에게 한 방향으로 가. 연락책은 아무도 안 만나. 그래서 성인의 날은 펠레리토와 연락책의 만남처럼 보이지 않고, 펠레리토가 누군가를 위해 마련하거나 동행해야 하는 만남처럼 보여.
-DARIO: Ottima distinzione, la annoto: «messaggio verso il corriere, destinatario del contenuto ignoto». Quando un contatto che non si espone mai decide di dare un orario e un luogo, di solito è perché qualcuno è in viaggio e il tempo ha smesso di essere flessibile.
-> 훌륭한 구분이에요, 적어 둘게요. «전달자 쪽으로 가는 메시지, 내용의 수신자는 미상.» 절대 나서지 않는 연락책이 시각과 장소를 정할 때는 대개 누군가 이동 중이고 시간이 유연하지 않게 된 때예요.
-CAMILLA: Anche il segno a quattro tratti con l'uncino sulla carta trentuno ha qualcosa da dirci. Non è la mano di Pellerito, perché lui firma con due lettere in modo largo; è la mano di chi mette i trattini a matita, e quel qualcuno ha scritto il libro prima di tutti. Chi guida il messaggio è chi segna il margine.
-> 31장의 갈고리 달린 네 획 표시도 우리에게 할 말이 있어요. 펠레리토의 손이 아니에요. 그는 두 글자를 크게 서명하니까요. 연필 줄을 긋는 사람의 손이고 그 사람이 누구보다 먼저 책에 썼어요. 메시지를 이끄는 사람은 여백에 표시하는 사람이에요.
-LO BUE: Una luce, non una prova, diciamo prima che lo dica Luca. Ma io ci metto sopra un'altra luce: oggi nessuno ha tolto il foglio in mia presenza, e lo ha tolto uno che sapeva l'ora della pipì di Nando. Un uomo che sa certe cose così precise ha un posto da dove guarda.
-> 루카가 말하기 전에 내가 먼저 말할게. 증거가 아니라 등불이라고. 하지만 거기에 다른 등불을 하나 더 얹을게. 오늘 내 앞에서 종이를 뗀 사람은 없었고, 나노가 화장실 가는 시간을 아는 누가 뗐어. 그렇게 정확한 걸 아는 사람에겐 바라보는 자리가 있어.
-NANDO: E io dico che quella persona ha avuto anche fortuna, perché l'ombrello viola era già passato e io avevo ordinato un'aranciata. Ma lo concedo: se uno ha un posto da dove guarda, ha una finestra, una terrazza, un balcone con vista sulla chiesa.
-> 그리고 저는 그 사람이 운도 좋았다고 해요. 보라색 우산이 이미 지나갔고 제가 오렌지에이드를 시켰으니까요. 하지만 인정해요. 바라보는 자리가 있다는 건 창이나 테라스나 성당이 보이는 발코니가 있다는 거죠.
-LUCA: Nessun inseguimento, nessuna caccia al balcone. Rosalia mi ha già detto che dal tetto del vecchio oratorio si vede tutta la bacheca, ma l'oratorio è chiuso a chiave e la chiave la conserva Don Pino. Chiediamo a lui di controllare, con grande delicatezza, quando è stato aperto l'ultima volta.
-> 추적도 발코니 사냥도 안 해. 로살리아가 이미 옛 기도소 지붕에서 게시판 전체가 보인다고 했는데, 기도소는 잠겨 있고 열쇠는 돈 피노가 갖고 있어. 마지막으로 언제 열렸는지 아주 조심스럽게 그분에게 확인해 달라고 하자.
-MARIA: E io aggiungo la nota di prudenza: la nostra tabella dice che il contatto sa osservare, quindi ogni gesto nostro in chiesa può essere letto dalla stessa persona. Se continuiamo ad andare in sacrestia agli stessi orari, Luca e Camilla diventano il vaso e il foglio di questo racconto.
-> 그리고 신중 메모를 덧붙일게요. 우리 표는 연락책이 관찰할 줄 안다고 말하니까 성당에서 우리의 모든 행동도 같은 사람이 읽을 수 있어요. 같은 시각에 계속 성구실에 가면 루카와 카밀라가 이 이야기의 화분과 종이가 돼요.
-CAMILLA: Allora rompiamo il ritmo, quello nostro. Domani lavoro alla mattina presto, il giorno dopo di pomeriggio, e ci scambiamo la porta di ingresso. Il restauro è l'unico mestiere che mi permette di cambiare orario senza che nessuno chieda perché: «la luce è cambiata».
-> 그럼 우리 리듬을 깨죠. 내일은 이른 아침에 작업하고 다음 날은 오후에, 출입문도 서로 바꿔요. 복원은 아무도 이유를 묻지 않고 시간을 바꿀 수 있는 유일한 직업이에요. «빛이 바뀌었어요.»
-DARIO: Segnato. E poi mi viene un pensiero scomodo: tutto questo lavoro serve a dirci l'ora e il luogo di un incontro, ma non il motivo. Chi arriva a Palermo, il giorno dei Santi, con qualcosa di più di una busta?
-> 적어 뒀어요. 그리고 불편한 생각이 하나 들어요. 이 모든 일은 만남의 시각과 장소는 알려 주지만 이유는 안 알려 줘요. 성인의 날 팔레르모에 봉투보다 더 큰 무언가를 갖고 오는 사람이 누굴까요?
+LUCA: Il vaso a sinistra avvisa, il foglio indica la carta trentuno.
+> 왼쪽 화분은 알리고, 종이는 31장을 가리켜.
+LUCA: Il libro dice «Pellerito, i Santi, alle quattro, Mastro Vito». Il vaso a destra dice «ricevuto».
+> 책은 «펠레리토, 성인들, 네 시, 마스트로 비토»라고 말하고, 오른쪽 화분은 «받았다»고 말해.
+DARIO: Ecco la forma del messaggio. Mi piace perché somiglia a una torta.
+> 이게 메시지의 형태예요. 케이크 같아서 마음에 들어요.
+DARIO: Il fondo è il rituale, il vaso. La crema è il testo, il foglio.
+> 바닥은 의식, 즉 화분이고, 크림은 글, 즉 종이예요.
+MARIA: E il messaggio completo?
+> 그럼 완전한 메시지는요?
+DARIO: «Per Pellerito, il giorno dei Santi, alle sedici, alla pasticceria Mastro Vito.»
+> «펠레리토에게, 성인의 날, 16시, 마스트로 비토 제과점.»
+DARIO: Né un nome, né un indirizzo, né un numero di telefono. Soltanto un bollettino e un libro.
+> 이름도 주소도 전화번호도 없어요. 회보 하나와 책 하나뿐이죠.
+LO BUE: Mastro Vito lo conosco bene. Mia cugina ci compra i cannoli la domenica.
+> 마스트로 비토는 잘 알아. 사촌 누나가 일요일마다 카놀로를 사거든.
+CAMILLA: Dov'è?
+> 어디에 있어요?
+LO BUE: Nella Kalsa. Una bottega con tre vetrine e l'insegna verde smaltata.
+> 칼사 지구야. 진열창이 세 개고 초록 에나멜 간판이 달린 가게지.
+LO BUE: E il primo novembre, giorno dei Santi, la fila arriva fuori fino al marciapiede.
+> 그리고 11월 1일 성인의 날엔 줄이 보도까지 나와.
+CAMILLA: Una fila fuori è un ottimo posto per sparire, vero?
+> 밖의 줄은 사라지기에 아주 좋은 곳이죠?
+MARIA: Ho cercato nei registri camerali. Mastro Vito S.n.c. esiste dal millenovecentoventitré.
+> 상업등기를 찾아봤어요. 마스트로 비토 S.n.c.는 1923년부터 있어요.
+LUCA: Legami con qualcuno?
+> 누군가와 연결은?
+MARIA: Nessuno con Fiduciaria Tre Ancore, con Galvani o con Sanfilippo.
+> 트레 안코레 신탁, 갈바니, 산필리포 누구와도 없어요.
+MARIA: Il posto è pulito. Per questo lo hanno scelto: un luogo senza storia non fa domande.
+> 깨끗한 곳이에요. 그래서 골랐겠죠. 역사가 없는 장소는 질문을 안 하니까요.
+LUCA: C'è un dettaglio che non torna, ed è il più importante.
+> 맞지 않는 세부가 하나 있는데 그게 제일 중요해.
+LUCA: I messaggi vanno sempre dal contatto locale a Pellerito, in una sola direzione. Il contatto non incontra mai nessuno.
+> 메시지는 늘 현지 연락책에서 펠레리토에게 한 방향으로 가. 연락책은 아무도 안 만나.
+LUCA: Quindi il giorno dei Santi non sembra un incontro tra loro due.
+> 그래서 성인의 날은 두 사람의 만남처럼 보이지 않아.
+LUCA: Sembra un incontro che Pellerito deve organizzare, o accompagnare, per qualcun altro.
+> 펠레리토가 누군가를 위해 마련하거나 동행해야 하는 만남처럼 보여.
+DARIO: Ottima distinzione, la annoto: «messaggio verso il corriere, destinatario del contenuto ignoto».
+> 훌륭한 구분이에요. 적어 둘게요. «전달자 쪽으로 가는 메시지, 내용의 수신자는 미상.»
+CAMILLA: Anche il segno a quattro tratti con l'uncino sulla carta trentuno ha qualcosa da dirci.
+> 31장의 갈고리 달린 네 획 표시도 우리에게 할 말이 있어요.
+CAMILLA: Non è la mano di Pellerito: lui firma con due lettere, in modo largo.
+> 펠레리토의 손이 아니에요. 그는 두 글자를 크게 서명하니까요.
+CAMILLA: È la mano di chi mette i trattini a matita, e ha scritto il libro prima di tutti.
+> 연필 줄을 긋는 사람의 손이고, 누구보다 먼저 책에 쓴 사람이에요.
+CAMILLA: Chi guida il messaggio è chi segna il margine.
+> 메시지를 이끄는 사람은 여백에 표시하는 사람이에요.
+LO BUE: Una luce, non una prova: lo dico prima che lo dica Luca.
+> 루카가 말하기 전에 내가 먼저 말할게. 증거가 아니라 등불이라고.
+LO BUE: Ma ci metto sopra un'altra luce. Oggi nessuno ha tolto il foglio in mia presenza.
+> 하지만 등불을 하나 더 얹을게. 오늘 내 앞에서 종이를 뗀 사람은 없었어.
+LO BUE: Lo ha tolto uno che sapeva l'ora della pipì di Nando.
+> 나노가 화장실 가는 시간을 아는 누군가가 뗐어.
+LO BUE: Un uomo che sa certe cose così precise ha un posto da dove guarda.
+> 그렇게 정확한 걸 아는 사람에겐 바라보는 자리가 있어.
+LUCA: Nessun inseguimento, nessuna caccia al balcone. Rosalia dice che dal tetto del vecchio oratorio si vede tutta la bacheca.
+> 추적도 발코니 사냥도 안 해. 로살리아 말로는 옛 기도소 지붕에서 게시판 전체가 보인대.
+CAMILLA: Ma l'oratorio è chiuso a chiave.
+> 그런데 기도소는 잠겨 있잖아요.
+LUCA: E la chiave la conserva Don Pino. Gli chiediamo, con delicatezza, quando è stato aperto l'ultima volta.
+> 열쇠는 돈 피노가 갖고 있어. 마지막으로 언제 열렸는지 아주 조심스럽게 물어보자.
+MARIA: Aggiungo una nota di prudenza. Il contatto sa osservare.
+> 신중 메모를 덧붙일게요. 연락책은 관찰할 줄 알아요.
+CAMILLA: Allora rompiamo il nostro ritmo. Domani lavoro presto la mattina, il giorno dopo di pomeriggio.
+> 그럼 우리 리듬을 깨죠. 내일은 이른 아침에, 다음 날은 오후에 작업할게요.
+CAMILLA: Il restauro è l'unico mestiere in cui si cambia orario senza spiegazioni: «la luce è cambiata».
+> 복원은 설명 없이 시간을 바꿀 수 있는 유일한 직업이에요. «빛이 바뀌었어요.»
+DARIO: Tutto questo ci dice l'ora e il luogo di un incontro, ma non il motivo.
+> 이 모든 게 만남의 시각과 장소는 알려 주지만 이유는 안 알려 줘요.
+DARIO: Chi arriva a Palermo il giorno dei Santi con qualcosa di più di una busta?
+> 성인의 날 팔레르모에 봉투보다 더 큰 무언가를 갖고 오는 사람이 누굴까요?
 
 # SCENE 10 — IL GIORNO DEI SANTI
-VITTORIA: Ho letto il vostro rapporto due volte, e non succede spesso. Pulito, in ordine di tempo, con le ipotesi separate dai fatti e le fotografie con la scala. Mi ricorda un pranzo del venerdì: tutto in ordine, con una sola cosa fuori posto, la mia sedia. Complimenti a tutti, anche a Nando per aver resistito a sei caffè senza chiamare il suo avvocato.
-> 보고서를 두 번 읽었어요. 자주 있는 일이 아니에요. 깔끔하고 시간순이고 가설과 사실이 분리돼 있고 사진에는 척도가 있었어요. 금요일 점심 같더군요. 모든 게 제자리인데 딱 하나, 제 의자만 제자리가 아닌. 모두 축하해요. 나노도요, 커피 여섯 잔을 변호사 안 부르고 버텼으니.
-NANDO: Quattro caffè, un'aranciata e un bicchier d'acqua, direttrice, e il barista mi ha già proposto di assumermi. Posso fare una cosa buona per la squadra: dire che sono stato tre ore al tavolo sedici senza una sola scaramanzia infranta.
-> 커피 넷, 오렌지에이드 하나, 물 한 잔이에요, 국장님. 바리스타가 벌써 저를 채용하자고 해요. 팀을 위해 좋은 일을 하나 말씀드릴게요. 16번 테이블에서 세 시간 동안 미신 하나도 깨지 않았어요.
-VITTORIA: Tre ore senza scaramanzie infrante è un record nazionale. Ora la notizia che non vi ho ancora detto, perché prima volevo vedere se il vostro libro e il mio messaggio si incrociavano. Stamattina, da Baku, tramite un biglietto lasciato in un posto che non descrivo al telefono, la console Sartori mi ha fatto sapere una cosa: il vice di Altan Mammadov ha chiesto, per vie indirette, di parlare con un italiano.
-> 미신 하나 안 깨고 세 시간이면 국가 기록이에요. 이제 아직 말하지 않은 소식이에요. 여러분의 책과 제 메시지가 만나는지 먼저 보고 싶었거든요. 오늘 아침 바쿠에서 전화로는 설명하지 않을 곳에 남긴 쪽지로 사르토리 영사가 알려 왔어요. 알탄 마마도프의 부관이 돌려서 이탈리아 사람과 이야기하고 싶다고 요청했어요.
-LUCA: Il vice di Altan? Quello che a Baku era sempre «in riunione» quando passavo in corridoio? Non l'ho mai visto in faccia, e questo è già un'informazione: un uomo che non si fa vedere o è molto importante o ha molta paura.
-> 알탄의 부관이요? 제가 복도를 지날 때마다 바쿠에서 늘 «회의 중»이던 사람요? 얼굴을 한 번도 못 봤는데 그것도 이미 정보예요. 모습을 안 드러내는 사람은 아주 중요하거나 아주 겁이 많거나 둘 중 하나니까요.
-VITTORIA: Proprio lui. Ha detto, tramite la signora Aslanova, che vuole parlare con «un italiano che sa guardare il legno e la carta», e ha lasciato una condizione: prima di partire per l'Italia. Ora, Dario, di' a tutti che cosa hai trovato questo pomeriggio mentre eravate nel bar.
-> 바로 그 사람이에요. 아슬라노바 부인을 통해 «나무와 종이를 볼 줄 아는 이탈리아 사람»과 이야기하고 싶다고 했고 조건도 하나 남겼어요. 이탈리아로 떠나기 전이라는 거예요. 자, 다리오, 여러분이 바에 있는 동안 오후에 찾아낸 걸 모두에게 말해 줘요.
-DARIO: Ho chiesto, per vie legali e a una compagnia aerea con cui abbiamo un canale, i viaggi prenotati a nome di funzionari di Caspian Link per i prossimi dieci giorni. Una prenotazione cambiata tre volte: Baku, Istanbul, Palermo. Partenza il trentuno ottobre, arrivo a Palermo il primo novembre, in mattinata, a nome di un dirigente di secondo livello. Il vice di Altan.
-> 법적 경로로, 우리와 채널이 있는 항공사에 카스피안 링크 직원 명의로 앞으로 열흘 동안 예약된 여행을 요청했어요. 세 번 바뀐 예약이에요. 바쿠, 이스탄불, 팔레르모. 10월 31일 출발, 11월 1일 오전 팔레르모 도착, 2급 임원 명의로요. 알탄의 부관이에요.
-LUCA: Il primo novembre. Il giorno dei Santi, alle quattro, da Mastro Vito. Non è una coincidenza che mi piaccia, e per questo la tratto come un'ipotesi: i messaggi nascosti parlano di un luogo e di un'ora, un volo parla di un giorno, e la persona che esce dall'aeroporto potrebbe non avere niente a che fare con Pellerito.
-> 11월 1일. 성인의 날, 네 시, 마스트로 비토. 마음에 드는 우연은 아니고 그래서 가설로 다룰게요. 숨은 메시지는 장소와 시각을 말하고 항공편은 날짜를 말해요. 공항에서 나오는 사람이 펠레리토와 아무 상관 없을 수도 있어요.
-CAMILLA: Oppure ha tutto a che fare con lui, e Altan non lo sa. Se il vice di Altan prenota un volo per Palermo senza dirlo a Altan e vuole incontrare un italiano, due persone stanno rischiando qualcosa, e una di loro è lui.
-> 아니면 전부 그와 상관있는데 알탄이 모르는 걸 수도 있죠. 알탄의 부관이 알탄에게 말하지 않고 팔레르모행 비행기를 예약하고 이탈리아 사람을 만나고 싶어 한다면 두 사람이 위험을 감수하는 거고, 그중 한 명이 그 사람이에요.
-LO BUE: Secondo me i casi sono tre: o è un trabocchetto di La Casa per scoprire chi legge la bacheca, o è un uomo che scappa e qualcuno gli sta organizzando il primo appoggio, o è l'inizio di un'altra cosa di cui nessuno di noi ha ancora il nome. Qualunque sia, ci serve sapere chi è lui prima di sapere chi aspetta lui.
-> 제가 보기엔 경우는 셋이에요. 누가 게시판을 읽는지 알아내려는 라 카사의 함정이거나, 도망치는 사람에게 누군가 첫 은신처를 마련해 주는 거거나, 아직 우리 중 아무도 이름을 모르는 다른 일의 시작이거나요. 어느 쪽이든 그가 누굴 기다리는지 알기 전에 그가 누구인지 알아야 해요.
-VITTORIA: Concordo, e per questo il piano ha due mani. Luca e Camilla partono dopodomani per Baku, via Istanbul, due consulenti di restauro invitati per un sopralluogo alla collezione privata di un amico dell'ambasciata. Il vice di Altan li incontrerà, e voi dovrete capire se parla perché è sincero, perché ha paura o perché qualcuno gli ha scritto la parte.
-> 동의해요. 그래서 계획은 두 손으로 갑니다. 루카와 카밀라는 모레 이스탄불을 거쳐 바쿠로 가요. 대사관 지인의 개인 소장품을 보러 초대받은 복원 자문가 두 명으로요. 알탄의 부관이 두 사람을 만날 거고, 두 사람은 그가 진심이어서, 두려워서, 아니면 누가 대본을 써 줘서 말하는지 파악해야 해요.
-LUCA: E mentre noi siamo a Baku, la bacheca resta a Totò e a Nando?
-> 그리고 우리가 바쿠에 있는 동안 게시판은 토토와 나노에게 남는 건가요?
-VITTORIA: Totò, Nando e Maria, con il capitano Venturi alle spalle. Non toccate il foglio, non toccate il libro, non toccate Pellerito: osservate soltanto chi legge e chi toglie. Per il primo novembre voglio un piano, non un inseguimento: una finestra su Mastro Vito, due persone dentro la fila e nessuna dentro la pasticceria che si faccia notare.
-> 토토, 나노, 마리아가 맡고 벤투리 대위가 뒤를 받쳐요. 종이도 책도 펠레리토도 건드리지 마요. 읽는 사람과 떼는 사람만 관찰해요. 11월 1일엔 추적이 아니라 계획을 원해요. 마스트로 비토를 향한 창 하나, 줄 안에 두 사람, 그리고 제과점 안에는 눈에 띄는 사람이 하나도 없어야 해요.
-DARIO: E io preparo la scheda per valutare un disertore, o uno che dice di esserlo: motivazioni, rischi, prove di buona fede, segnali di una regia. Se è vero che la clausola è un orologio che va avanti quando piove, la prima cosa che chiederò a questo signore sarà che tempo fa a Baku il giorno in cui ha scelto di scriverci.
-> 저는 변절자, 혹은 변절자라고 주장하는 사람을 평가할 카드를 만들게요. 동기, 위험, 선의의 증거, 연출의 신호요. 조항이 비가 오면 앞으로 가는 시계라는 말이 사실이라면 이 신사에게 제일 먼저 물을 건 그가 우리에게 편지를 쓰기로 한 날 바쿠 날씨가 어땠느냐는 거예요.
-CAMILLA: E il primo novembre a Palermo, di solito, piove, perché i morti hanno bisogno di un po' d'acqua per i fiori.
-> 그리고 팔레르모의 11월 1일엔 보통 비가 와요. 죽은 이들이 꽃에 쓸 물이 좀 필요하니까요.
-LUCA: Allora l'orologio andrà avanti, e noi con lui. Totò, la prossima volta che mi offri un cannolo, sceglierò io il posto: voglio ricordarmi dove ero quando tutto è cominciato a muoversi.
-> 그럼 시계는 앞으로 갈 테고 우리도 함께 가겠죠. 토토, 다음에 카놀로를 사 줄 땐 장소는 내가 고를게. 모든 게 움직이기 시작했을 때 내가 어디 있었는지 기억하고 싶어.
-VITTORIA: Un'ultima cosa, e la dico con la voce che uso a pranzo: Luca, chiama tua madre e di' a tuo padre che il suo copione a matita è stato citato in un rapporto riservato. Dopodomani all'alba valigie pronte, il resto lo decideranno il tempo e il pane.
-> 마지막 하나, 점심 때 쓰는 목소리로 말할게요. 루카, 어머니께 전화하고 아버지께 연필 대본이 비밀 보고서에 인용됐다고 전해 드려요. 모레 새벽까지 짐을 싸 두세요. 나머지는 날씨와 빵이 정할 거예요.
+VITTORIA: Ho letto il vostro rapporto due volte, e non succede spesso.
+> 보고서를 두 번 읽었어요. 자주 있는 일이 아니에요.
+VITTORIA: Complimenti a tutti. Anche a Nando, per aver resistito a sei caffè senza chiamare il suo avvocato.
+> 모두 축하해요. 나노도요, 커피 여섯 잔을 변호사 안 부르고 버텼으니.
+NANDO: Quattro caffè, un'aranciata e un bicchiere d'acqua, direttrice.
+> 커피 넷, 오렌지에이드 하나, 물 한 잔이에요, 국장님.
+NANDO: Una cosa buona per la squadra: tre ore al tavolo sedici senza infrangere una sola scaramanzia.
+> 팀을 위한 좋은 소식이에요. 16번 테이블에서 세 시간 동안 미신 하나도 안 깼어요.
+VITTORIA: Tre ore senza scaramanzie infrante sono un record nazionale.
+> 미신 하나 안 깨고 세 시간이면 국가 기록이에요.
+VITTORIA: Ora la notizia che non vi ho ancora detto. Volevo prima vedere se il vostro libro e il mio messaggio si incrociavano.
+> 이제 아직 말하지 않은 소식이에요. 여러분의 책과 제 메시지가 만나는지 먼저 보고 싶었어요.
+VITTORIA: Stamattina, da Baku, tramite un biglietto lasciato in un posto che non descrivo al telefono, la console Sartori mi ha fatto sapere una cosa.
+> 오늘 아침 바쿠에서, 전화로는 설명하지 않을 곳에 남긴 쪽지로 사르토리 영사가 알려 왔어요.
+VITTORIA: Il vice di Altan Mammadov ha chiesto, per vie indirette, di parlare con un italiano.
+> 알탄 마마도프의 부관이 돌려서 이탈리아 사람과 이야기하고 싶다고 요청했어요.
+LUCA: Il vice di Altan? Quello sempre «in riunione» quando passavo in corridoio?
+> 알탄의 부관이요? 제가 복도를 지날 때마다 늘 «회의 중»이던 사람요?
+VITTORIA: Proprio lui. Tramite la signora Aslanova ha detto di voler parlare con «un italiano che sa guardare il legno e la carta».
+> 바로 그 사람이에요. 아슬라노바 부인을 통해 «나무와 종이를 볼 줄 아는 이탈리아 사람»과 이야기하고 싶다고 했어요.
+CAMILLA: E ha posto condizioni?
+> 조건도 걸었나요?
+VITTORIA: Una: prima di partire per l'Italia.
+> 하나요. 이탈리아로 떠나기 전이어야 한다는 거예요.
+VITTORIA: Ora, Dario, di' a tutti che cosa hai trovato questo pomeriggio mentre eravate nel bar.
+> 자, 다리오, 여러분이 바에 있는 동안 오후에 찾아낸 걸 모두에게 말해 줘요.
+DARIO: Ho chiesto, per vie legali, a una compagnia aerea con cui abbiamo un canale.
+> 법적 경로로 우리와 채널이 있는 항공사에 요청했어요.
+DARIO: Una prenotazione cambiata tre volte: Baku, Istanbul, Palermo. Partenza il trentuno ottobre, arrivo a Palermo il primo novembre, in mattinata.
+> 세 번 바뀐 예약이 있어요. 바쿠, 이스탄불, 팔레르모. 10월 31일 출발, 11월 1일 오전 팔레르모 도착이에요.
+DARIO: A nome di un dirigente di secondo livello. Il vice di Altan.
+> 2급 임원 명의로요. 알탄의 부관이에요.
+LUCA: Il primo novembre. Il giorno dei Santi, alle quattro, da Mastro Vito.
+> 11월 1일. 성인의 날, 네 시, 마스트로 비토.
+LUCA: Non è una coincidenza che mi piaccia, quindi la tratto come un'ipotesi.
+> 마음에 드는 우연은 아니라서 가설로 다룰게요.
+CAMILLA: Oppure c'entra tutto, e Altan non lo sa.
+> 아니면 전부 상관있는데 알탄이 모르는 걸 수도 있죠.
+CAMILLA: Se il vice prenota un volo senza dirlo ad Altan, due persone rischiano qualcosa. E una di loro è lui.
+> 부관이 알탄에게 말하지 않고 비행기를 예약했다면 두 사람이 위험을 감수하는 거고, 그중 한 명이 그예요.
+LO BUE: Secondo me i casi sono tre. Primo: un trabocchetto di La Casa per scoprire chi legge la bacheca.
+> 제가 보기엔 경우는 셋이에요. 첫째, 누가 게시판을 읽는지 알아내려는 라 카사의 함정.
+LO BUE: Secondo: un uomo che scappa, e qualcuno gli organizza il primo appoggio.
+> 둘째, 도망치는 사람에게 누군가 첫 은신처를 마련해 주는 경우.
+LO BUE: Terzo: l'inizio di un'altra cosa, di cui nessuno ha ancora il nome.
+> 셋째, 아직 아무도 이름을 모르는 다른 일의 시작이고요.
+LO BUE: Qualunque sia, ci serve sapere chi è lui prima di sapere chi aspetta lui.
+> 어느 쪽이든 그가 누굴 기다리는지 알기 전에 그가 누구인지 알아야 해요.
+VITTORIA: Concordo, e per questo il piano ha due mani. Luca e Camilla partono dopodomani per Baku, via Istanbul.
+> 동의해요. 그래서 계획은 두 손으로 갑니다. 루카와 카밀라는 모레 이스탄불을 거쳐 바쿠로 가요.
+VITTORIA: Due consulenti di restauro invitati a un sopralluogo nella collezione privata di un amico dell'ambasciata.
+> 대사관 지인의 개인 소장품을 보러 초대받은 복원 자문가 두 명으로요.
+VITTORIA: Il vice di Altan vi incontrerà. Dovrete capire se parla perché è sincero, perché ha paura o perché qualcuno gli ha scritto la parte.
+> 알탄의 부관이 두 사람을 만날 거예요. 그가 진심이어서, 두려워서, 아니면 누가 대본을 써 줘서 말하는지 파악해야 해요.
+LUCA: E mentre siamo a Baku, la bacheca resta a Totò e a Nando?
+> 우리가 바쿠에 있는 동안 게시판은 토토와 나노에게 남나요?
+VITTORIA: A Totò, Nando e Maria, con il capitano Venturi alle spalle.
+> 토토, 나노, 마리아가 맡고 벤투리 대위가 뒤를 받쳐요.
+VITTORIA: Non toccate il foglio, non toccate il libro, non toccate Pellerito. Osservate soltanto chi legge e chi toglie.
+> 종이도 책도 펠레리토도 건드리지 마요. 읽는 사람과 떼는 사람만 관찰해요.
+VITTORIA: Una finestra su Mastro Vito, due persone dentro la fila, e nessuno dentro la pasticceria che si faccia notare.
+> 마스트로 비토를 향한 창 하나, 줄 안에 두 사람, 그리고 제과점 안에는 눈에 띄는 사람이 없어야 해요.
+DARIO: E io preparo la scheda per valutare un disertore, o uno che dice di esserlo.
+> 저는 변절자, 혹은 변절자라고 주장하는 사람을 평가할 카드를 만들게요.
+DARIO: Se la clausola è un orologio che va avanti quando piove, la prima domanda sarà che tempo faceva a Baku il giorno in cui ha scelto di scriverci.
+> 조항이 비가 오면 앞으로 가는 시계라면, 제일 먼저 물을 건 그가 우리에게 편지를 쓰기로 한 날 바쿠 날씨가 어땠느냐는 거예요.
+CAMILLA: E il primo novembre a Palermo di solito piove.
+> 그리고 팔레르모의 11월 1일엔 보통 비가 와요.
+LO BUE: Perché?
+> 왜요?
+CAMILLA: Perché i morti hanno bisogno di un po' d'acqua per i fiori.
+> 죽은 이들이 꽃에 쓸 물이 좀 필요하니까요.
+LUCA: Allora l'orologio andrà avanti, e noi con lui.
+> 그럼 시계는 앞으로 갈 테고, 우리도 함께 가겠죠.
+LUCA: Totò, la prossima volta che mi offri un cannolo, scelgo io il posto.
+> 토토, 다음에 카놀로를 사 줄 땐 장소는 내가 고를게.
+VITTORIA: Luca, chiama tua madre e di' a tuo padre che il suo copione a matita è stato citato in un rapporto riservato.
+> 루카, 어머니께 전화하고 아버지께 연필 대본이 비밀 보고서에 인용됐다고 전해 드려요.
+VITTORIA: Dopodomani all'alba valigie pronte. Il resto lo decideranno il tempo e il pane.
+> 모레 새벽까지 짐을 싸 두세요. 나머지는 날씨와 빵이 정할 거예요.
 
 # EXPRESSIONS
 un foglio che non è mio | 내 것이 아닌 종이 | 소유·출처를 짚는 표현

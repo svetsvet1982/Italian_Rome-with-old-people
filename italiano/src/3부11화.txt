@@ -7,7 +7,7 @@ subtitle: 가격 공식 역설계 — 공식을 지수·시차·하한/상한·t
 level: A2 일상 + B1 서사 + B2 전문(가격 공식·계약 수수료·감사 용어)
 setting: 로마 아피아 가도 안전가옥 부근 바에서 아침 → 안전가옥 작업실 칠판 → 스프레드시트 모델 → 지난 분기 검증 → 테스타초 점심(카초 에 페페, 코다 알라 바치나라) → 유령 항 → 미술 시장의 «프리미엄» 비유와 분기별 차액 → 민감도와 등급 → 재무경찰 벤투리 대위 전화 → 토디 부모님과 가족 통화 → 결론과 팔레르모 소식
 technique: 가격 공식 역설계 — 계약서 문장을 공식으로 쪼개 입력과 출력으로 나누고(지수, 시차, 하한과 상한, take-or-pay, 총액 대비 수수료), 모르는 숫자는 실제 지급 내역에 맞춰 추정하며, 지난 분기 일부는 일부러 따로 빼 두었다가 모델이 맞히는지 시험한다. 서류가 서로 다르게 말하는 곳에서 «유령 항»이 나타나고, 그 크기를 분기별로 계산한 뒤, 가정을 흔들어 보는 민감도 분석으로 범위를 정하고, 확신의 정도를 A/B/C로 적어 «관찰이지 결론이 아니다»라고 전한다.
-note: 로마의 안전가옥에서 팀은 루카가 4화에서 기억해 온 계약서의 가격 조항을 스프레드시트 모델로 만들어, 세무서에 낸 요약본과 실제 지급 내역이 어디서 어긋나는지 찾는다. 가격 공식 역설계의 핵심은 문장을 부품으로 쪼개 모델로 재현하고, 과거 분기로 시험하고, 모르는 것은 모른다고 등급으로 적는 것이다. 이 이야기는 전부 허구이며 등장하는 회사·재단·인물·기관은 실제와 무관하다. 표현 초점: 모델과 검증(Facciamo girare il modello sui mesi passati, Il residuo ha la forma del tetto), 불확실성(È un'osservazione, non una conclusione; Che cosa mi farebbe cambiare idea?).
+note: 로마의 안전가옥에서 팀은 루카가 4화에서 기억해 온 계약서의 가격 조항을 스프레드시트 모델로 만들어, 세무서에 낸 요약본과 실제 지급 내역이 어디서 어긋나는지 찾는다. 가격 공식 역설계의 핵심은 문장을 부품으로 쪼개 모델로 재현하고, 과거 분기로 시험하고, 모르는 것은 모른다고 등급으로 적는 것이다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 이 이야기는 전부 허구이며 등장하는 회사·재단·인물·기관은 실제와 무관하다. 표현 초점: 모델과 검증(Facciamo girare il modello sui mesi passati, Il resto ha la forma del tetto), 불확실성(È un'osservazione, non una conclusione; Che cosa mi farebbe cambiare idea?).
 next: 3부 12화 «Il messaggio nascosto»: 팔레르모의 로 부에가 산 가에타노 성당의 주일 주보에서 «있어서는 안 될 한 줄»을 찾아낸다. 미사 시간표의 존재하지 않는 시각, 아주 작은 글씨의 약어, 같은 날 바쿠에서 온 소포. 다리오는 암호가 아니라 «습관»을 찾으라고 하고, 루카와 카밀라는 성구 관리인 로살리아의 오래된 장부를 펼친다. 숨은 메시지는 어떤 방식으로 오가는가.
 
 # CAST
@@ -26,319 +26,709 @@ ALDO | 알도 베네데티 — 루카의 아버지, 은퇴한 프롬프터
 LO BUE | 토토 로 부에 — 팔레르모 재무경찰 마레샬로, 전화로 등장
 
 # SCENE 1 — [일상] COLAZIONE AL BAR DELL'APPIA
-TONINO: Aoh, bongiorno, dottò! Er solito? Cappuccino senza cacao e cornetto vuoto, e per l'amico co' le occhiaie un caffè lungo che se po' bere senza chiede' scusa. Stamattina c'avete tutti la faccia de chi ha dormito co' un foglio Excel sul cuscino, e io ve lo dico co' affetto.
-> 어이, 안녕하세요, 선생님! 늘 드시던 걸로요? 코코아 뺀 카푸치노에 속 빈 크루아상, 눈 밑이 거뭇한 친구분께는 사과 안 하고도 마실 수 있는 긴 커피로요. 오늘 아침엔 다들 엑셀 파일을 베개 삼아 잔 얼굴이에요, 애정을 담아 하는 말입니다.
-DARIO: Tonino, hai indovinato quasi tutto, tranne il cuscino: io il foglio l'ho tenuto in cucina fino alle due e mezza, perché le formule vanno lasciate lievitare come la pizza. Per me un cappuccino e due cornetti alla crema, e se la crema è finita, io non rispondo delle mie azioni.
-> 토니노, 거의 다 맞혔는데 베개만 틀렸어요. 파일은 새벽 2시 반까지 부엌에 두었거든요. 공식은 피자 반죽처럼 발효시켜야 하니까요. 저는 카푸치노에 크림 크루아상 두 개요. 크림이 떨어졌으면 제 행동에 책임 못 져요.
-LUCA: Per me un caffè in tazza calda, grazie, e non la tazza che è stata sotto il getto di vapore fino a diventare un ferro da stiro. L'ultima volta, a Palermo, ho bevuto un espresso che sapeva di cenere, e me lo ricordo come si ricorda un torto subìto.
-> 저는 따뜻하게 데운 잔에 커피 한 잔 부탁해요. 증기에 한참 대서 다리미가 된 잔은 말고요. 지난번 팔레르모에서 재 맛이 나는 에스프레소를 마셨는데, 당한 억울함처럼 기억하고 있어요.
-TONINO: Dottò, questa è la tazza de la nonna: la scaldo con l'acqua de la macchinetta e la tocco col dito, come se tocca la fronte de 'n bambino. Eccolo qua, caffè perfetto, e se non je va bene, ve lo rifaccio ma poi me dovete raccontà che lavoro fate, perché ogni mattina entrate e uscite co' le cartelline.
-> 선생님, 이건 할머니 잔이에요. 기계 물로 데워서 아이 이마를 짚듯 손가락으로 만져 봐요. 자, 완벽한 커피예요. 마음에 안 드시면 다시 내려 드리겠지만 그럼 무슨 일을 하시는지 얘기해 주셔야 해요. 매일 아침 서류철을 들고 드나드시니까요.
-MARIA: Siamo revisori di un ente culturale, Tonino, e il nostro lavoro è controllare che i numeri dicano la stessa cosa in tutte le pagine. Se vuoi un riassunto: facciamo quello che fa il tuo caffè, cioè prendiamo una cosa amara e la rendiamo comprensibile con un po' di zucchero.
-> 우리는 문화 기관 감사원이에요, 토니노. 우리 일은 모든 쪽에서 숫자가 같은 말을 하는지 확인하는 거예요. 요약하자면 당신 커피가 하는 일과 같아요. 쓴 것을 설탕 조금으로 알아들을 수 있게 만드는 거죠.
-TONINO: Che bella risposta, signorì! E allora oggi je faccio er cornetto de ringraziamento: tre cornetti pe' tre revisori, due caffè e un cappuccino sul conto mio. Ma er venerdì, se me volete bene, ve fate vede' a pranzo da qualche parte, che 'sto quartiere ha bisogno de gente che mangia bene.
-> 멋진 대답이에요, 아가씨! 그럼 오늘은 감사의 크루아상을 드릴게요. 감사원 셋에 크루아상 셋, 커피 두 잔과 카푸치노 한 잔은 제가 살게요. 그리고 금요일엔 저를 아끼신다면 어디서든 점심을 드시는 걸 보여 주세요. 이 동네엔 잘 먹는 사람이 필요하니까요.
-DARIO: Tonino, oggi ci vedranno a Testaccio, e ti anticipo che si parla di cacio e pepe, di coda alla vaccinara e del prezzo del gas, che è l'ingrediente che nessuno vuole ma che tutti pagano. Luca, ti prego, assaggia il cornetto prima di guardarmi con quella faccia da esaminatore.
-> 토니노, 오늘 우리는 테스타초에서 보일 거예요. 카초 에 페페, 코다 알라 바치나라, 그리고 아무도 원하지 않지만 모두가 값을 치르는 재료인 가스 가격 얘기가 나올 거예요. 루카, 제발 그 시험관 얼굴로 날 보기 전에 크루아상부터 먹어 봐.
-LUCA: Lo assaggio, e lo trovo onesto: sfoglia fine, burro vero, nessun profumo di margarina. Detto questo, Dario, la mia faccia da esaminatore ha un motivo: tu mi hai scritto alle due e quaranta «ho una cosa» e basta, e per un uomo che odia aspettare è una crudeltà che dovrebbe essere punita con un caffè freddo.
-> 맛봤고 정직하네요. 결이 얇고 진짜 버터 맛이고 마가린 냄새는 없어요. 그건 그렇고 다리오, 내 시험관 얼굴엔 이유가 있어. 새벽 2시 40분에 «할 얘기가 있어»라고만 써 보냈잖아. 기다리는 걸 싫어하는 사람에게는 식은 커피로 벌해야 할 잔인함이야.
-DARIO: Hai ragione e mi pento, ma la verità è che alle due e quaranta avevo sei colonne, tre grafici e nessuna spiegazione, e io non mando mai un messaggio con la spiegazione sbagliata. Ti dico solo questo, davanti a Tonino che non capirà: la formula ha una forma, e la forma è strana.
-> 맞아요, 후회해요. 하지만 사실 2시 40분에는 여섯 개의 열과 그래프 셋은 있고 설명은 없었어요. 저는 틀린 설명을 붙여 메시지를 보내지 않아요. 알아듣지 못할 토니노 앞에서 이것만 말할게요. 공식에는 모양이 있는데 그 모양이 이상해요.
-MARIA: E io ti ricordo, Dario, la nostra regola nuova: quando una cosa è strana, la scrivi con tre numeri e un punto interrogativo, non con un aggettivo. «Strana» è un aggettivo, quindi in ufficio mi porti la colonna, non la parola, e io ti dico se è strana o soltanto scomoda.
-> 그리고 다리오, 우리의 새 규칙을 상기시켜 줄게요. 이상한 것은 형용사가 아니라 숫자 셋과 물음표로 적어요. «이상하다»는 형용사니까 사무실에 말이 아니라 열을 가져와요. 이상한 건지 불편할 뿐인 건지는 내가 말해 줄게요.
-TONINO: Io non ho capito 'na parola, ma m'è piaciuto er ritmo. Annate, annate, che c'avete er monitor che v'aspetta. E dottò, domani er caffè in tazza calda ve lo faccio senza che me lo chiedete, ché 'sta cosa de la tazza è la prima volta che la sento.
-> 저는 한 마디도 못 알아들었지만 리듬은 마음에 들었어요. 가세요, 가세요, 모니터가 기다리잖아요. 선생님, 내일은 말씀 안 하셔도 따뜻한 잔에 커피를 드릴게요. 잔 얘기는 처음 들었거든요.
+TONINO: Aoh, bongiorno, dottò! Stamattina c'avete tutti la faccia de chi ha dormito co' un foglio Excel sul cuscino.
+> 어이, 안녕하세요, 선생님! 오늘 아침엔 다들 엑셀 파일을 베개 삼아 잔 얼굴이에요.
+DARIO: Quasi giusto, Tonino: il foglio l'ho tenuto in cucina fino alle due e mezza. Le formule vanno lasciate lievitare, come la pizza.
+> 거의 맞혔어요, 토니노. 파일은 새벽 2시 반까지 부엌에 두었어요. 공식은 피자 반죽처럼 발효시켜야 하거든요.
+TONINO: Er solito, allora? Cappuccino, cornetto, e pe' l'amico co' le occhiaie un caffè lungo.
+> 그럼 늘 드시던 걸로요? 카푸치노에 크루아상, 그리고 눈 밑이 거뭇한 친구분께는 긴 커피요.
+DARIO: Per me un cappuccino e due cornetti alla crema. Se la crema è finita, non rispondo delle mie azioni.
+> 저는 카푸치노에 크림 크루아상 두 개요. 크림이 떨어졌으면 제 행동에 책임 못 져요.
+LUCA: Per me un caffè in tazza calda, grazie. A Palermo ne ho bevuto uno che sapeva di cenere.
+> 저는 따뜻하게 데운 잔에 커피 한 잔 부탁해요. 팔레르모에서는 재 맛이 나는 걸 마셨거든요.
+TONINO: Tazza de la nonna, dottò: la scaldo e la tocco col dito, come la fronte de 'n bambino.
+> 할머니 잔이에요, 선생님. 데워서 아이 이마를 짚듯 손가락으로 만져 봐요.
+LUCA: Perfetto, Tonino. Davvero un bel caffè.
+> 완벽해요, 토니노. 정말 좋은 커피예요.
+TONINO: Allora me dovete raccontà che lavoro fate. Ogni mattina entrate e uscite co' le cartelline.
+> 그럼 무슨 일 하시는지 얘기해 주셔야 해요. 매일 아침 서류철을 들고 드나드시니까요.
+MARIA: Siamo revisori di un ente culturale. Controlliamo che i numeri dicano la stessa cosa in tutte le pagine.
+> 우리는 문화 기관 감사원이에요. 모든 쪽에서 숫자가 같은 말을 하는지 확인해요.
+TONINO: Solo questo? E come lo fate?
+> 그게 다예요? 어떻게 하는데요?
+MARIA: Come il tuo caffè: prendiamo una cosa amara e la rendiamo comprensibile con un po' di zucchero.
+> 당신 커피처럼요. 쓴 것을 설탕 조금으로 알아들을 수 있게 만들죠.
+TONINO: Che bella risposta, signorì! I cornetti de ringraziamento so' sul conto mio: tre pe' tre revisori.
+> 멋진 대답이에요, 아가씨! 감사의 크루아상은 제가 살게요. 감사원 셋에 크루아상 셋이에요.
+DARIO: Sei un santo. A pranzo saremo a Testaccio: cacio e pepe, coda alla vaccinara e prezzo del gas, che tutti pagano.
+> 천사 같아요. 점심은 테스타초예요. 카초 에 페페, 코다 알라 바치나라, 그리고 모두가 값을 치르는 가스 가격 얘기죠.
+LUCA: Il cornetto è onesto. Ma alle due e quaranta mi hai scritto solo «ho una cosa»: è una crudeltà.
+> 크루아상은 정직하네. 그런데 새벽 2시 40분에 «할 얘기가 있어»라고만 보낸 건 잔인한 일이야.
+DARIO: Mi pento: avevo sei colonne e tre grafici, ma nessuna spiegazione. Ti dico solo che la formula ha una forma strana.
+> 후회해요. 여섯 개의 열과 그래프 셋은 있는데 설명이 없었어요. 공식에 이상한 모양이 있다는 것만 말할게요.
+MARIA: Dario, la regola nuova: una cosa strana si scrive con tre numeri e un punto interrogativo, non con un aggettivo.
+> 다리오, 새 규칙이에요. 이상한 것은 형용사가 아니라 숫자 셋과 물음표로 적어요.
+DARIO: Lo so: «strana» è un aggettivo.
+> 알아요. «이상하다»는 형용사죠.
+MARIA: Portami la colonna, non la parola: ti dirò se è strana o soltanto scomoda.
+> 말이 아니라 열을 가져와요. 이상한 건지 불편할 뿐인 건지는 내가 말해 줄게요.
+TONINO: Io 'na parola non l'ho capita, ma m'è piaciuto er ritmo. Annate, che er monitor v'aspetta.
+> 저는 한 마디도 못 알아들었지만 리듬은 마음에 들었어요. 가세요, 모니터가 기다리잖아요.
+LUCA: Grazie, Tonino. Domani, tazza calda?
+> 고마워요, 토니노. 내일도 따뜻한 잔이죠?
+TONINO: Senza che me lo chiedete, dottò.
+> 말씀 안 하셔도 해 드릴게요, 선생님.
 
 # SCENE 2 — LA SCATOLA NERA SULLA LAVAGNA
-DARIO: Benvenuti nella stanza che odora di caffè e di pennarello: la lavagna è nuova, l'ho comprata io per otto euro e cinquanta, e voglio che oggi la rispettiate. Il tema è la scatola nera: noi non abbiamo la formula in mano, abbiamo un disegno nella testa di Luca e dei prezzi che qualcuno ha davvero pagato. Entra qualcosa, esce qualcosa, e dobbiamo indovinare che cosa c'è in mezzo.
-> 향긋한 커피와 마커 냄새가 나는 방에 오신 걸 환영해요. 칠판은 새것이고 제가 8유로 50센트에 샀으니 오늘은 존중해 주세요. 주제는 블랙박스예요. 우리 손에는 공식이 없고 루카 머릿속의 그림과 누군가 실제로 낸 가격만 있어요. 무언가 들어가고 무언가 나오는데 그 사이에 뭐가 있는지 알아맞혀야 해요.
-LUCA: Ti racconto che cosa ho in testa, perché in quella testa ci sono dodici porte e sono tutte aperte: articolo nove, prezzo trimestrale uguale a una percentuale dell'indice di riferimento più un differenziale fisso, con un indice di sei mesi prima, un floor a ventidue, un cap a quarantotto, un take-or-pay all'ottantacinque, e una fee del due e mezzo che si calcola sul lordo. Non ricordo la percentuale e non ricordo il differenziale.
-> 머릿속에 뭐가 있는지 얘기할게요. 그 머릿속에 문이 열두 개 있고 전부 열려 있어요. 9조, 분기 가격은 기준 지수의 일정 비율에 고정 차액을 더한 값이고, 지수는 6개월 전 것이고, 하한 22, 상한 48, take-or-pay 85%, 총액에 대해 계산하는 2.5% 수수료예요. 비율과 차액은 기억나지 않아요.
-DARIO: E questa è la cosa bella: i due numeri che non ricordi sono proprio quelli che si possono ricostruire dai prezzi pagati, come si ricostruisce una ricetta assaggiando il piatto. Io li chiamo i numeri «sepolti», e voglio che sulla lavagna siano di un altro colore, perché un'ipotesi non deve mai avere lo stesso colore di un fatto.
-> 그게 멋진 점이에요. 기억나지 않는 두 숫자는 접시를 맛보고 레시피를 복원하듯 실제로 낸 가격에서 되살릴 수 있어요. 저는 그걸 «묻힌» 숫자라고 부르고, 칠판에서 다른 색이어야 해요. 가설은 사실과 같은 색이면 안 되니까요.
-CAMILLA: Anch'io faccio così in laboratorio: l'inchiostro originale lo scrivo in nero, il ritocco in rosso, quello che penso in matita. Dario, ti avverto che la prima volta che ho visto una formula di prezzo ho pensato a una frase barocca, con tanti incisi, e che si capisce soltanto quando la si scompone in membri.
-> 저도 실험실에서 그렇게 해요. 원본 잉크는 검정, 덧칠은 빨강, 제 생각은 연필로요. 다리오, 처음 가격 공식을 봤을 때 삽입구가 많은 바로크식 문장 같다고 생각했어요. 구성 요소로 해체해야만 이해되는 문장이요.
-DARIO: Esatto, e io la scompongo in cinque organi, come un animale bene educato. Primo, l'indice, che è l'ingresso e viene dal mercato. Secondo, il ritardo, il lag, cioè quanto tempo passa tra il mercato e il contratto. Terzo, il pavimento e il soffitto, floor e cap. Quarto, il take-or-pay, che fissa un volume minimo da pagare. Quinto, la fee, che si calcola su una base e con un'aliquota.
-> 맞아요. 저는 얌전한 동물처럼 다섯 장기로 해체해요. 첫째, 시장에서 오는 입력인 지수. 둘째, 시장과 계약 사이에 시간이 얼마나 지나는지, 곧 시차(lag). 셋째, 바닥과 천장인 하한과 상한. 넷째, 최소 지불 물량을 정하는 take-or-pay. 다섯째, 어떤 기준에 어떤 비율로 계산하는 수수료예요.
-MARIA: Ti faccio una domanda da persona che non è un'analista di mercato: perché dobbiamo ricostruirla, se abbiamo già il contratto nella memoria di Luca? Non basta mettere i numeri in una calcolatrice e leggere il risultato, come si fa con la bolletta?
-> 시장 분석가가 아닌 사람으로서 질문해요. 계약서가 이미 루카의 기억 속에 있는데 왜 복원해야 하죠? 고지서처럼 숫자를 계산기에 넣고 결과를 읽으면 안 되나요?
-DARIO: Domanda perfetta, e la risposta ha tre piani. Primo: la memoria di Luca è bravissima ma non è un documento, quindi deve passare un esame. Secondo: i documenti che abbiamo ufficialmente non coincidono tra loro, e il modo più onesto per sapere quale dica il vero è guardare quale riproduce i prezzi pagati. Terzo: se un modello riproduce il passato, ci dirà qualcosa sul futuro, per esempio sul rinnovo di dicembre.
-> 완벽한 질문이에요. 답은 세 층이에요. 첫째, 루카의 기억은 훌륭하지만 문서는 아니라서 시험을 통과해야 해요. 둘째, 공식적으로 가진 문서들끼리 일치하지 않아서, 어느 쪽이 진실인지 알려면 어느 쪽이 실제로 낸 가격을 재현하는지 보는 게 가장 정직해요. 셋째, 모델이 과거를 재현하면 12월 갱신 같은 미래에 대해서도 말해 줘요.
-LUCA: Aggiungo una frase che mio padre direbbe dal suggeritore: la battuta si controlla guardando il copione, ma il copione si controlla guardando che cosa dicono gli attori sul palco. Il contratto è il copione, i pagamenti sono la recita, e se la recita non segue il copione, vuol dire che c'è una seconda scrittura.
-> 아버지가 프롬프터 자리에서 하실 말씀을 덧붙일게요. 대사는 대본을 보고 확인하지만 대본은 무대 위 배우들이 하는 말을 보고 확인한다. 계약서는 대본이고 지급은 공연이에요. 공연이 대본을 따르지 않는다면 두 번째 원고가 있다는 뜻이죠.
-DARIO: Bella, la metto sulla lavagna con il tuo nome e la data. Allora, i documenti che abbiamo sono tre: il disegno di Luca, cioè l'accordo vero con sei mesi di ritardo e fee del due e mezzo; la sintesi per il fisco, con tre mesi di ritardo e fee dell'uno e mezzo a «consulenti vari»; e il prospetto di un prestito obbligazionario di MGI, pubblico, che dà il prezzo medio pagato ogni trimestre.
-> 멋져요, 당신 이름과 날짜를 붙여 칠판에 적을게요. 가진 문서는 셋이에요. 루카의 그림, 곧 6개월 시차와 2.5% 수수료의 진짜 합의서. 3개월 시차와 «여러 자문가»에게 가는 1.5% 수수료의 세무용 요약본. 그리고 분기마다 지급한 평균 가격을 보여 주는 MGI의 공개 회사채 발행 설명서요.
-MARIA: Il prospetto è il testimone che nessuno ha pensato di truccare, perché è stato scritto per chi presta soldi, e chi presta soldi vuole i numeri veri. Lo metto come fonte di livello alto, con una nota: è un documento della società e quindi una parte, ma i prezzi pagati li ha firmati un revisore esterno.
-> 설명서는 아무도 조작할 생각을 못 한 증인이에요. 돈을 빌려주는 사람을 위해 쓰였고 돈을 빌려주는 사람은 진짜 숫자를 원하니까요. 높은 수준의 출처로 두되 메모를 달게요. 회사의 문서이니 한쪽 당사자지만 지급 가격은 외부 감사인이 서명했어요.
-CAMILLA: Una domanda da restauratrice: qual è l'unità di misura che non deve mai cambiare, come il centimetro in un dipinto? Se mescoliamo euro per megawattora e euro per milione di metri cubi, il modello sarà elegante e sbagliato, come una cornice dorata attorno a un falso.
-> 복원가로서 질문이에요. 그림에서 센티미터처럼 절대 바뀌면 안 되는 단위는 뭐죠? 메가와트시당 유로와 백만 세제곱미터당 유로를 섞으면 모델은 우아하지만 틀릴 거예요. 위작 둘레의 금빛 액자처럼요.
-DARIO: Euro per megawattora, sempre, in una cella in alto a sinistra con un bordo blu che si chiama «unità». E le tre regole di ordine: i dati in un foglio, i parametri in un altro, i calcoli in un terzo, e nessun numero scritto dentro una formula, perché un numero nascosto in una formula è un cadavere in un armadio.
-> 메가와트시당 유로, 언제나요. 왼쪽 위 파란 테두리 칸에 «단위»라는 이름으로 적어 두죠. 그리고 정리 규칙 셋. 데이터는 한 시트, 매개변수는 다른 시트, 계산은 세 번째 시트에 두고, 공식 안에는 숫자를 직접 적지 않아요. 공식 속에 숨은 숫자는 옷장 속 시체니까요.
-LUCA: Posso proporre un nome per il foglio dei parametri? Lo chiamerei «Il copione», e quello dei dati «La recita». Così, quando Vittoria entra e chiede dov'è la differenza, non devo spiegare, mi basta dire: «Tra il copione e la recita».
-> 매개변수 시트에 이름을 제안해도 될까요? «대본»이라고 하고 데이터 시트는 «공연»이라고 할게요. 비토리아가 들어와서 차이가 어디 있냐고 물으면 설명할 필요 없이 «대본과 공연 사이»라고 말하면 되니까요.
+DARIO: Benvenuti nella stanza che odora di caffè e pennarello. La lavagna è nuova, otto euro e cinquanta: rispettatela.
+> 향긋한 커피와 마커 냄새가 나는 방에 오신 걸 환영해요. 칠판은 새것이고 8유로 50센트예요. 존중해 주세요.
+MARIA: La rispetteremo. Qual è il tema di oggi?
+> 존중할게요. 오늘의 주제가 뭐죠?
+DARIO: La scatola nera. Entra qualcosa, esce qualcosa, e dobbiamo indovinare che cosa c'è in mezzo.
+> 블랙박스예요. 무언가 들어가고 무언가 나오는데 그 사이에 뭐가 있는지 알아맞혀야 해요.
+LUCA: Ho solo un disegno in testa, articolo nove: il prezzo trimestrale è una percentuale dell'indice di riferimento, più un differenziale fisso.
+> 머릿속에 그림밖에 없어요. 9조예요. 분기 가격은 기준 지수의 일정 비율에 고정 차액을 더한 값이에요.
+MARIA: E l'indice è di quando?
+> 그 지수는 언제 것이죠?
+LUCA: Di sei mesi prima. Poi floor a ventidue, cap a quarantotto e take-or-pay all'ottantacinque per cento.
+> 6개월 전 거야. 그리고 하한 22, 상한 48, take-or-pay 85%.
+CAMILLA: E la fee, come funziona?
+> 수수료는 어떻게 되나요?
+LUCA: Il due e mezzo, calcolato sul lordo. Ma non ricordo né la percentuale né il differenziale.
+> 총액에 대해 2.5%야. 하지만 지수 비율도 차액도 기억나지 않아.
+DARIO: Ed è la parte bella: quei due numeri si ricostruiscono dai prezzi pagati. Li chiamo i numeri «sepolti».
+> 그게 멋진 점이에요. 그 두 숫자는 지급 가격에서 되살릴 수 있거든요. 저는 «묻힌» 숫자라고 불러요.
+CAMILLA: In laboratorio facciamo uguale: originale in nero, ritocco in rosso, quello che penso a matita.
+> 실험실에서도 똑같이 해요. 원본은 검정, 덧칠은 빨강, 제 생각은 연필로요.
+DARIO: Esatto: un'ipotesi non deve mai avere il colore di un fatto.
+> 맞아요. 가설은 사실과 같은 색이면 안 돼요.
+CAMILLA: Una formula di prezzo mi sembra una frase barocca piena di incisi.
+> 가격 공식은 삽입구가 가득한 바로크식 문장 같아요.
+DARIO: Si capisce solo scomponendola: io la scompongo in cinque organi, come un animale bene educato.
+> 해체해야만 이해돼요. 저는 얌전한 동물처럼 다섯 장기로 해체해요.
+MARIA: Quali sono i cinque organi?
+> 그 다섯 장기가 뭐예요?
+DARIO: Primo, l'indice: l'ingresso, che viene dal mercato. Secondo, il lag: il tempo tra mercato e contratto.
+> 첫째, 시장에서 오는 입력인 지수. 둘째, 시장과 계약 사이의 시간인 시차(lag).
+LUCA: Poi floor e cap, pavimento e soffitto. Ne mancano due.
+> 그다음은 하한과 상한, 바닥과 천장. 두 개 남았네요.
+DARIO: Il take-or-pay, cioè un volume minimo da pagare, e la fee, con una base e un'aliquota.
+> 최소 지불 물량인 take-or-pay와, 기준과 비율이 있는 수수료예요.
+MARIA: Perché ricostruire, se il contratto è nella memoria di Luca? Basta una calcolatrice, come con la bolletta.
+> 계약서가 루카 기억에 있는데 왜 복원하죠? 고지서처럼 계산기면 되지 않나요?
+DARIO: Domanda perfetta, e la risposta ha tre piani. Primo: la memoria di Luca è bravissima, ma non è un documento.
+> 완벽한 질문이에요. 답은 세 층이에요. 첫째, 루카의 기억은 훌륭하지만 문서는 아니에요.
+LUCA: Quindi la mia memoria deve passare un esame.
+> 그러니까 내 기억이 시험을 통과해야 하는 거군.
+DARIO: Esatto. Secondo: i documenti ufficiali non coincidono, quindi guardiamo quale riproduce i prezzi pagati.
+> 맞아. 둘째, 공식 문서들끼리 일치하지 않으니 어느 쪽이 지급 가격을 재현하는지 봐.
+CAMILLA: E il terzo piano?
+> 셋째 층은요?
+DARIO: Se il modello riproduce il passato, ci dice qualcosa sul futuro: per esempio sul rinnovo di dicembre.
+> 모델이 과거를 재현하면 미래에 대해서도 말해 줘요. 예를 들어 12월 갱신에 대해서요.
+LUCA: Mio padre direbbe: il copione si controlla guardando gli attori. Il contratto è il copione, i pagamenti sono la recita.
+> 아버지라면 이렇게 말하실 거예요. 대본은 배우들을 보고 확인한다. 계약서는 대본이고 지급은 공연이에요.
+DARIO: E se non coincidono, c'è una seconda scrittura! La scrivo con il tuo nome. I documenti che abbiamo sono tre.
+> 둘이 일치하지 않으면 두 번째 원고가 있다는 뜻이죠! 당신 이름으로 적을게요. 우리가 가진 문서는 셋이에요.
+MARIA: Quali sono questi documenti?
+> 그 문서들이 뭐예요?
+DARIO: Il disegno di Luca: l'accordo vero, con sei mesi di ritardo e fee del due e mezzo.
+> 루카의 그림이에요. 6개월 시차와 2.5% 수수료의 진짜 합의서죠.
+LUCA: E il secondo documento?
+> 두 번째 문서는요?
+DARIO: La sintesi per il fisco: tre mesi di ritardo e fee dell'uno e mezzo a «consulenti vari».
+> 세무용 요약본이에요. 3개월 시차에 «여러 자문가»에게 가는 1.5% 수수료.
+CAMILLA: E il terzo documento, qual è?
+> 세 번째 문서는 뭐예요?
+DARIO: Il prospetto di un prestito obbligazionario di MGI: pubblico, con il prezzo medio pagato ogni trimestre.
+> MGI의 회사채 발행 설명서예요. 공개 문서이고 분기마다 지급한 평균 가격이 나와 있어요.
+MARIA: È il testimone che nessuno ha pensato di truccare: chi presta soldi vuole numeri veri.
+> 아무도 조작할 생각을 못 한 증인이에요. 돈을 빌려주는 사람은 진짜 숫자를 원하니까요.
+DARIO: Quindi lo mettiamo come fonte di livello alto?
+> 그럼 높은 수준의 출처로 둘까요?
+MARIA: Sì, con una nota: è un documento della società, ma i prezzi li ha firmati un revisore esterno.
+> 네, 메모를 달아서요. 회사 문서지만 가격은 외부 감사인이 서명했어요.
+DARIO: Regola d'oro: euro per megawattora, sempre, in una cella blu chiamata «unità». Dati, parametri e calcoli in tre fogli.
+> 황금률이에요. 메가와트시당 유로, 언제나요. «단위»라는 이름의 파란 칸에 적죠. 데이터, 매개변수, 계산은 세 시트로 나눠요.
+MARIA: E i numeri dentro le formule?
+> 공식 안의 숫자는요?
+DARIO: Mai. Un numero nascosto in una formula è un cadavere in un armadio.
+> 절대 안 돼요. 공식 속에 숨은 숫자는 옷장 속 시체예요.
+LUCA: Propongo «Il copione» per i parametri e «La recita» per i dati: se Vittoria chiede dov'è la differenza, rispondo «Tra il copione e la recita».
+> 매개변수 시트는 «대본», 데이터 시트는 «공연»으로 하자고 제안해요. 비토리아가 차이가 어디 있냐고 물으면 «대본과 공연 사이»라고 답하면 되니까요.
 
 # SCENE 3 — IL FOGLIO DI CALCOLO
-DARIO: Apro il foglio, e per chi ci guarda da lontano: cella B2 è il coefficiente, cella B3 il differenziale, B4 il floor, B5 il cap, B6 il lag in trimestri, B7 il volume minimo. Nella colonna A, a destra, sono i trimestri, e nella B l'indice di mercato che si legge in una banca dati pubblica. Questa è la parte che chiamo «la spesa»: tutto va comprato prima di cucinare.
-> 시트를 열게요. 멀리서 보시는 분들을 위해 설명하면, B2 칸은 계수, B3은 고정 차액, B4는 하한, B5는 상한, B6은 분기 단위 시차, B7은 최소 물량이에요. A열 오른쪽은 분기, B열은 공개 데이터베이스에서 읽는 시장 지수예요. 이 부분을 저는 «장보기»라고 불러요. 요리하기 전에 모든 걸 사 와야 하니까요.
-MARIA: Io ho caricato nel foglio dei dati dieci trimestri di indice e i prezzi medi dichiarati nel prospetto, e li ho colorati in verde perché vengono da fonti esterne. Accanto ho scritto la data in cui ho scaricato ogni serie e il nome del file, così fra un mese possiamo dimostrare che non abbiamo ritoccato niente.
-> 저는 데이터 시트에 지수 10분기와 설명서에 공시된 평균 가격을 올리고 외부 출처에서 왔으니 초록색으로 칠했어요. 옆에는 각 시리즈를 받은 날짜와 파일 이름을 적었어요. 한 달 뒤에 아무것도 손대지 않았다는 걸 증명할 수 있게요.
-DARIO: Brava, e io metto la prima formula, quella che ho tirato giù con le mani sudate alle tre di notte. Il prezzo del trimestre è il minimo tra il cap e il massimo tra il floor e il coefficiente per l'indice di due trimestri prima più il differenziale. In una riga: MIN di cap, MAX di floor, coefficiente per indice ritardato più differenziale.
-> 잘했어요. 이제 새벽 3시에 땀 찬 손으로 적은 첫 공식을 넣을게요. 분기 가격은 상한과, 하한과 «계수 × 두 분기 전 지수 + 차액» 중 큰 값의 최소예요. 한 줄로 쓰면 MIN(상한; MAX(하한; 계수 × 시차 지수 + 차액))이에요.
-LUCA: Fermati un secondo, perché voglio capire con la testa e non solo con gli occhi: se l'indice è molto basso, il MAX con il floor lo tiene a ventidue, e se è molto alto, il MIN con il cap lo tiene a quarantotto. Quindi il prezzo che MGI paga si muove soltanto nella fascia in mezzo, come un cavallo nella corsia.
-> 잠깐만요. 눈이 아니라 머리로 이해하고 싶어요. 지수가 아주 낮으면 하한과의 MAX가 22로 붙들고, 아주 높으면 상한과의 MIN이 48로 붙들어요. 그러니 MGI가 내는 가격은 가운데 띠 안에서만 움직여요. 레인 안의 말처럼요.
-DARIO: Esattamente, e la fascia è larga, ventidue-quarantotto, per questo il test sul passato sarà divertente: se in un trimestre il prezzo pagato è 48 spaccato, centesimo più centesimo meno, abbiamo visto il cap con i nostri occhi. Se mai vediamo un 22 spaccato, vedremo il floor. Un modello deve sempre dirti quali parti di sé non ha ancora toccato.
-> 맞아요. 띠가 넓어서 22와 48 사이라 과거 시험이 재미있을 거예요. 어느 분기에 낸 가격이 1센트 가감 없이 딱 48이면 상한을 눈으로 본 거예요. 정확히 22를 본다면 하한을 본 거고요. 모델은 자기가 아직 건드리지 못한 부분이 어디인지 늘 알려 줘야 해요.
-CAMILLA: In restauro lo chiamiamo «campione non prelevato»: se non hai fatto un'analisi in quell'angolo, non puoi dire nulla di quell'angolo. Quindi, Dario, aggiungi alla fine una cella che conti quante volte il floor è stato toccato nei dati, e se il numero è zero la scrivi in grande.
-> 복원에서는 «채취하지 않은 시료»라고 불러요. 그 구석에서 분석하지 않았다면 그 구석에 대해 아무것도 말할 수 없어요. 그러니 다리오, 마지막에 데이터에서 하한이 몇 번 닿았는지 세는 칸을 추가하고 0이면 크게 적어요.
-DARIO: Fatto, cella B20, «volte in cui il floor è stato toccato», e per ora c'è scritto zero in un carattere che si vede da Ostia. Passo ai due numeri sepolti: partiamo da coefficiente novanta e differenziale due, come ipotesi di lavoro, e lasciamo che sia il foglio a dirci se sono troppo alti o troppo bassi.
-> 했어요. B20 칸 «하한에 닿은 횟수», 지금은 오스티아에서도 보일 글자 크기로 0이라고 적혀 있어요. 묻힌 두 숫자로 넘어가요. 작업 가설로 계수 90, 차액 2에서 시작하고, 너무 높은지 낮은지는 시트가 알려 주게 해요.
-MARIA: Mi piace che tu parta da un numero sbagliato dichiarandolo sbagliato: è meglio di una verità incerta travestita da numero tondo. Aggiungi una colonna «errore», cioè prezzo calcolato meno prezzo pagato, e una colonna con il valore assoluto, perché a noi interessa quanto sbaglia il modello e non in che direzione.
-> 틀린 숫자에서 시작하면서 틀렸다고 밝히는 점이 마음에 들어요. 둥근 숫자로 위장한 불확실한 진실보다 나아요. «오차»열, 곧 계산 가격에서 지급 가격을 뺀 값과 절댓값 열도 추가해요. 우리는 모델이 얼마나 틀리는지가 중요하지, 어느 방향인지는 중요하지 않으니까요.
-DARIO: E sotto, la media degli errori assoluti: la chiamo il «voto» del modello. Un voto di mezzo euro al megawattora su un prezzo di trenta vuol dire un errore dell'uno e mezzo per cento, e a quel punto lo sguardo sulla fee comincia a diventare serio. Ora il take-or-pay, che nel foglio ha il suo angolo.
-> 그 아래에는 절대 오차의 평균이 있는데 저는 그걸 모델의 «성적»이라고 불러요. 30짜리 가격에 메가와트시당 0.5유로의 성적이면 오차가 1.5%라는 뜻이고, 그때부터 수수료를 보는 눈이 진지해져요. 이제 take-or-pay예요. 시트에 자기 자리가 있어요.
-LUCA: Il take-or-pay lo ricordo bene: la quantità annua contrattuale divisa per quattro è un milione e quattrocentomila megawattora a trimestre, e il minimo da pagare è l'ottantacinque per cento, cioè circa un milione e centonovanta. Dario, se vuoi, arrotondiamo a un milione e duecentomila, perché i dati dei trimestri veri non cambiano il discorso.
-> take-or-pay는 잘 기억해요. 연간 계약 물량을 넷으로 나누면 분기당 140만 MWh이고 최소 지불분은 85%, 곧 약 119만이에요. 다리오, 괜찮다면 120만으로 반올림해요. 실제 분기의 데이터가 얘기를 바꾸지 않으니까요.
-DARIO: Arrotondo e lo scrivo nella nota con la scritta «semplificazione dichiarata», che è il mio modo di dire «lo so che non è perfetto e non lo nascondo». Ora clicco su Invio e il foglio ci dirà la prima verità: ma prima Maria, tu che sei scaramantica, lo vuoi fare tu?
-> 반올림하고 «단순화 명시»라는 문구를 달아 메모에 적어요. «완벽하지 않은 걸 알고 숨기지 않는다»는 제 방식의 말이에요. 이제 엔터를 누르면 시트가 첫 진실을 알려 줄 거예요. 하지만 마리아, 미신을 믿는 당신이 눌러 볼래요?
-MARIA: Lo faccio, ma tocco prima la lavagna, perché il Cielo non deve pensare che io abbia fretta. Ecco: il foglio ha calcolato otto prezzi e li ha messi accanto agli otto pagati, e vedo già che qualche coppia di numeri ha lo stesso aspetto, mentre altre sembrano parenti che non si parlano.
-> 제가 눌러요. 하지만 먼저 칠판을 만질게요. 하늘이 제가 서두른다고 생각하면 안 되니까요. 자, 시트가 가격 여덟 개를 계산해서 지급된 여덟 개 옆에 놓았어요. 어떤 쌍은 모양이 이미 같고 어떤 쌍은 서로 말을 안 하는 친척 같아요.
+DARIO: Apro il foglio: B2 è il coefficiente, B3 il differenziale, B4 il floor, B5 il cap, B6 il lag, B7 il volume minimo.
+> 시트를 열게요. B2는 계수, B3은 차액, B4는 하한, B5는 상한, B6은 시차, B7은 최소 물량이에요.
+MARIA: Nel foglio dei dati ho caricato dieci trimestri di indice e i prezzi medi dichiarati nel prospetto.
+> 데이터 시트에 지수 10분기와 설명서에 공시된 평균 가격을 올렸어요.
+LUCA: Perché li hai colorati di verde?
+> 왜 초록색으로 칠했어요?
+MARIA: Vengono da fonti esterne. Accanto ho scritto la data di download e il nome del file.
+> 외부 출처에서 왔으니까요. 옆에는 내려받은 날짜와 파일 이름을 적었어요.
+DARIO: Brava: fra un mese potremo dimostrare che non abbiamo ritoccato niente. Questa è «la spesa»: tutto si compra prima di cucinare.
+> 잘했어요. 한 달 뒤에 아무것도 손대지 않았다고 증명할 수 있어요. 이게 «장보기»예요. 요리 전에 다 사 와야 하니까요.
+LUCA: Adesso la formula. Dimmela in italiano, non in celle.
+> 이제 공식이요. 칸이 아니라 이탈리아어로 말해 줘.
+DARIO: Il prezzo del trimestre è il minimo tra il cap e il massimo tra il floor e il calcolo.
+> 분기 가격은 상한과, 하한과 계산값 중 큰 값 가운데 작은 값이에요.
+MARIA: Cioè, che cosa sarebbe il calcolo?
+> 그러니까 그 계산이 뭐죠?
+DARIO: Il coefficiente per l'indice di due trimestri prima, più il differenziale.
+> 계수 곱하기 두 분기 전 지수, 더하기 차액이에요.
+LUCA: Quindi se l'indice è molto basso il floor tiene il prezzo a ventidue; se è altissimo, il cap lo tiene a quarantotto.
+> 그러니 지수가 아주 낮으면 하한이 가격을 22에 붙들고, 아주 높으면 상한이 48에 붙드네요.
+DARIO: Esatto: il prezzo si muove solo nella fascia in mezzo, come un cavallo nella corsia.
+> 맞아요. 가격은 가운데 띠 안에서만 움직여요, 레인 안의 말처럼요.
+MARIA: E nei prezzi pagati, come li riconosciamo?
+> 지급 가격에서는 그걸 어떻게 알아보죠?
+DARIO: Se un trimestre il prezzo è quarantotto spaccato, abbiamo visto il cap. Se è ventidue spaccato, il floor.
+> 어느 분기 가격이 딱 48이면 상한을 본 거예요. 딱 22면 하한을 본 거고요.
+CAMILLA: In restauro si chiama «campione non prelevato»: dove non hai analizzato, non puoi dire nulla.
+> 복원에서는 «채취하지 않은 시료»라고 해요. 분석하지 않은 곳에 대해선 아무 말도 할 수 없죠.
+DARIO: Giusto: cella B20, «volte in cui il floor è stato toccato». Per ora zero, in un carattere che si vede da Ostia.
+> 맞아요. B20 칸에 «하한에 닿은 횟수»를 적어요. 지금은 0이고 오스티아에서도 보일 글자 크기예요.
+LUCA: E i due numeri sepolti?
+> 묻힌 두 숫자는요?
+DARIO: Parto da coefficiente novanta e differenziale due, come ipotesi di lavoro. Sarà il foglio a dire se sono giusti.
+> 작업 가설로 계수 90, 차액 2에서 시작해요. 맞는지는 시트가 알려 줄 거예요.
+MARIA: Mi piace partire da un numero sbagliato dichiarandolo tale. Aggiungiamo una colonna «errore»: calcolato meno pagato.
+> 틀린 숫자에서 시작하며 틀렸다고 밝히는 게 마음에 들어요. «오차» 열도 추가해요. 계산값에서 지급값을 뺀 거예요.
+DARIO: E sotto la media degli errori assoluti: la chiamo il «voto» del modello.
+> 그 아래에 절대 오차의 평균을 둬요. 저는 그걸 모델의 «성적»이라고 불러요.
+LUCA: Un voto di mezzo euro è buono?
+> 성적이 반 유로면 좋은 건가요?
+DARIO: Su un prezzo di trenta è un errore dell'uno e mezzo per cento: da lì la fee diventa seria.
+> 30짜리 가격에 오차 1.5%예요. 거기서부터 수수료가 진지해지기 시작해요.
+LUCA: Il take-or-pay: la quantità annua divisa per quattro fa un milione e quattrocentomila megawattora a trimestre.
+> take-or-pay는요. 연간 물량을 넷으로 나누면 분기당 140만 MWh예요.
+DARIO: E il minimo da pagare?
+> 최소 지불분은요?
+LUCA: L'ottantacinque per cento, circa un milione e centonovanta. Arrotondiamo a un milione e duecentomila.
+> 85%, 약 119만이에요. 120만으로 반올림해요.
+DARIO: Arrotondo e scrivo «semplificazione dichiarata»: so che non è perfetto e non lo nascondo.
+> 반올림하고 «단순화 명시»라고 적어요. 완벽하지 않은 걸 알고 숨기지 않는다는 뜻이에요.
+MARIA: Premo io Invio, ma prima tocco la lavagna: il Cielo non deve pensare che io abbia fretta.
+> 엔터는 제가 누를게요. 먼저 칠판을 만질게요. 하늘이 제가 서두른다고 생각하면 안 되니까요.
+LUCA: Allora? Che cosa dice il foglio?
+> 그래서요? 시트가 뭐라고 해요?
+MARIA: Ha calcolato otto prezzi e li ha messi accanto agli otto pagati. Alcune coppie sono uguali, altre sembrano parenti che non si parlano.
+> 가격 여덟 개를 계산해서 지급된 여덟 개 옆에 놓았어요. 어떤 쌍은 같고 어떤 쌍은 서로 말을 안 하는 친척 같아요.
 
 # SCENE 4 — LA PROVA SUI MESI PASSATI
-DARIO: Adesso facciamo girare il modello sui mesi passati, che in gergo si chiama back-test, e io lo chiamo «assaggio alla cieca». Provo quattro ipotesi di lag, zero, uno, due e tre trimestri, e per ciascuna guardo la media degli errori assoluti sugli otto trimestri in cui il prospetto ci dà il prezzo. Chi vince, vince.
-> 이제 모델을 지난 달들에 돌려 봐요. 전문 용어로는 백테스트라 하고 저는 «눈 가리고 맛보기»라고 불러요. 시차 가설 네 개, 0, 1, 2, 3분기를 시험하고 각각에 대해 설명서가 가격을 주는 여덟 분기의 절대 오차 평균을 봐요. 이기는 쪽이 이겨요.
-MARIA: Ti avverto che i mesi del prospetto sono trimestri chiusi, ma l'indice di mercato è mensile, e io ho fatto la media di tre mesi per avere la stessa unità. Se la media fosse diversa, per esempio se il contratto usa il prezzo dell'ultimo giorno del trimestre, il confronto cambierebbe, e lo scriviamo come limite.
-> 알려 둘게요. 설명서의 달들은 마감된 분기인데 시장 지수는 월별이라서 같은 단위가 되도록 석 달 평균을 냈어요. 평균이 달랐다면, 예를 들어 계약이 분기 마지막 날 가격을 쓴다면 비교가 바뀔 테니 한계로 적어 둘게요.
-DARIO: Giustissimo, lo segno come «limite uno». Ecco i risultati, e guardate bene la colonna del voto: con lag zero, errore medio sei euro e ottanta; con lag uno, quattro e dieci; con lag due, trenta centesimi; con lag tre, tre euro e novanta. Una sola ipotesi ha il voto che si prende in una classe di eccellenza.
-> 맞아요, «한계 1»로 적을게요. 결과예요. 성적 열을 잘 보세요. 시차 0이면 평균 오차 6.80유로, 시차 1이면 4.10, 시차 2이면 0.30, 시차 3이면 3.90이에요. 우등반에서나 받을 성적을 얻는 가설은 하나뿐이에요.
-LUCA: Lag due, cioè sei mesi: proprio quello che io ricordavo e che la sintesi per il fisco negava. Dario, mi viene un dubbio da vecchio detective: se tu hai cercato il numero giusto per tanto tempo, il modello potrebbe essere una scarpa fatta su misura del piede, e funzionare soltanto per i piedi che hai già misurato.
-> 시차 2, 곧 6개월. 제가 기억하던 그대로이고 세무 요약본이 부정한 것이에요. 다리오, 노련한 형사로서 의심이 하나 들어요. 맞는 숫자를 오래 찾았다면 모델은 발 치수에 맞춰 만든 구두라서 이미 잰 발에만 맞을 수 있어요.
-DARIO: Ed è la domanda migliore della mattina: si chiama sovradattamento, overfitting, e si cura con una regola semplice. Ho preso i primi cinque trimestri come «campione di allenamento» per stimare coefficiente e differenziale, e ho tenuto da parte gli ultimi tre, che il foglio non aveva mai visto, come «campione di verifica».
-> 오늘 아침 최고의 질문이에요. 과적합(overfitting)이라고 하고 단순한 규칙으로 치료해요. 처음 다섯 분기를 계수와 차액을 추정하는 «훈련 표본»으로 쓰고, 시트가 한 번도 본 적 없는 마지막 세 분기를 «검증 표본»으로 따로 빼 두었어요.
-MARIA: Come l'esame di terza media in cui il professore cambia i problemi all'ultimo minuto: se il modello li risolve lo stesso, vuol dire che ha capito il metodo e non le risposte. E allora, Dario, quanto sbaglia sui tre trimestri che non conosceva?
-> 선생님이 마지막 순간에 문제를 바꾸는 중학교 졸업 시험 같네요. 그래도 풀면 답이 아니라 방법을 이해했다는 뜻이에요. 그럼 다리오, 모르던 세 분기에서는 얼마나 틀려요?
-DARIO: Sbaglia di quaranta centesimi in media, contro i trenta del campione di allenamento, che è una differenza da signora che a Natale dice «non mi sono accorta del sale». I valori stimati sono coefficiente novantadue per cento e differenziale uno e ottanta, con un'incertezza di circa tre punti per il primo e ottanta centesimi per il secondo.
-> 평균 40센트 틀려요. 훈련 표본에서는 30센트였으니 성탄에 «소금이 모자란 줄 몰랐어요» 하는 아주머니 수준의 차이예요. 추정치는 계수 92%와 차액 1.80유로이고, 불확실성은 앞의 것은 약 3포인트, 뒤의 것은 80센트 정도예요.
-CAMILLA: Questo mi piace, perché finalmente un numero ha il suo margine: «novantadue, più o meno tre» è onesto, mentre «novantadue» da solo è un'affermazione che nessun restauratore firmerebbe. Resta una cosa che mi preoccupa: il floor e il cap, li abbiamo visti o li abbiamo solo supposti?
-> 이게 좋네요. 드디어 숫자가 오차 범위를 가졌어요. «92, 플러스마이너스 3»은 정직하고, 92만 있는 것은 복원가라면 아무도 서명하지 않을 주장이에요. 걱정되는 게 하나 남아요. 하한과 상한은 봤나요, 아니면 짐작만 했나요?
-DARIO: Il cap l'abbiamo visto: in due trimestri consecutivi il prezzo medio pagato è quarantotto spaccato, mentre la formula senza cap avrebbe dato cinquantacinque e sessantadue. Un tetto che appare due volte alla stessa cifra non è una coincidenza. Il floor, invece, non è mai stato toccato: sul foglio, nella cella B20, c'è scritto zero.
-> 상한은 봤어요. 연속 두 분기에서 평균 지급 가격이 딱 48이고, 상한이 없는 공식이라면 55와 62가 나왔을 거예요. 같은 숫자에서 두 번 나타나는 천장은 우연이 아니에요. 반면 하한은 한 번도 닿은 적 없어요. 시트 B20 칸에 0이라고 적혀 있어요.
-LUCA: Allora lo scriviamo con onestà: cap a quarantotto confermato da due fonti indipendenti, il mio ricordo e il prospetto, e quindi di livello A; lag di sei mesi con ottime prove, ma un solo campione di otto, quindi B; floor a ventidue, soltanto il mio ricordo e nessun dato che lo tocchi, e quindi C. Mi sembra un modo di non litigare con la verità.
-> 그럼 정직하게 적어요. 상한 48은 제 기억과 설명서라는 두 독립된 출처가 확인하니 A등급, 6개월 시차는 증거가 훌륭하지만 표본이 여덟 개뿐이라 B, 하한 22는 제 기억뿐이고 닿는 데이터가 없으니 C. 진실과 다투지 않는 방법 같아요.
-DARIO: Approvato dal comitato dei sei pennarelli, e adesso viene la parte che mi fa venire la fame, perché è l'ora e perché Vittoria ha detto «a mezzogiorno e mezzo a Testaccio». Tengo il foglio aperto, lo salvo con data e ora nel nome del file e andiamo a mangiare, ma ricordate: a tavola non si parla di residui.
-> 여섯 개 마커 위원회가 승인했어요. 이제 배고프게 만드는 부분이에요. 시간도 됐고 비토리아가 «12시 반에 테스타초»라고 했으니까요. 시트는 열어 두고 파일 이름에 날짜와 시각을 붙여 저장하고 먹으러 가요. 하지만 기억하세요, 식탁에서 잔차 얘기는 안 해요.
+DARIO: Adesso facciamo girare il modello sui mesi passati: un back-test, o «assaggio alla cieca».
+> 이제 모델을 지난 달들에 돌려 봐요. 백테스트, 또는 «눈 가리고 맛보기»예요.
+MARIA: Quali ipotesi di lag provi?
+> 어떤 시차 가설을 시험해요?
+DARIO: Il lag di zero, uno, due e tre trimestri. Per ciascuno guardo la media degli errori sugli otto trimestri del prospetto.
+> 시차 0, 1, 2, 3분기요. 각각에 대해 설명서의 여덟 분기 오차 평균을 봐요.
+MARIA: Attenzione: l'indice è mensile, i trimestri sono chiusi. Ho fatto la media di tre mesi: lo scriviamo come limite.
+> 주의할 게 있어요. 지수는 월별이고 분기는 마감된 거예요. 석 달 평균을 냈으니 한계로 적어 둬요.
+DARIO: Giusto, «limite uno». Errori medi: lag zero, sei e ottanta; lag uno, quattro e dieci; lag due, trenta centesimi; lag tre, tre e novanta.
+> 맞아요, «한계 1». 평균 오차는 시차 0이 6.80, 시차 1이 4.10, 시차 2가 30센트, 시차 3이 3.90유로예요.
+MARIA: Una sola ipotesi ha un voto da classe di eccellenza.
+> 우등반에서나 받을 성적을 얻는 가설은 하나뿐이네요.
+LUCA: Lag due, cioè sei mesi: come ricordavo io. Ma ho un dubbio da vecchio detective.
+> 시차 2, 곧 6개월. 내가 기억한 그대로야. 하지만 노련한 형사로서 의심이 하나 있어.
+DARIO: Quale dubbio, Luca?
+> 무슨 의심이에요, 루카?
+LUCA: Se cerchi a lungo il numero giusto, il modello è una scarpa su misura: va bene solo ai piedi già misurati.
+> 맞는 숫자를 오래 찾으면 모델은 맞춤 구두가 돼. 이미 잰 발에만 맞는 거지.
+DARIO: È la domanda migliore della mattina! Si chiama overfitting, e si cura con una regola semplice.
+> 오늘 아침 최고의 질문이에요! 과적합(overfitting)이라고 하고 단순한 규칙으로 치료해요.
+MARIA: Quale regola, Dario?
+> 어떤 규칙이죠, 다리오?
+DARIO: Ho usato i primi cinque trimestri per stimare coefficiente e differenziale: il «campione di allenamento».
+> 처음 다섯 분기로 계수와 차액을 추정했어요. «훈련 표본»이죠.
+LUCA: E gli altri tre?
+> 나머지 셋은?
+DARIO: Ho tenuto da parte gli ultimi tre trimestri come «campione di verifica». Il foglio non li aveva mai visti.
+> 마지막 세 분기는 «검증 표본»으로 따로 빼 뒀어요. 시트는 한 번도 본 적이 없어요.
+MARIA: Come l'esame in cui il professore cambia i problemi all'ultimo minuto: conta il metodo, non le risposte.
+> 선생님이 마지막 순간에 문제를 바꾸는 시험 같네요. 답이 아니라 방법이 중요하죠.
+LUCA: E quanto sbaglia sui tre trimestri che non conosceva?
+> 그럼 모르던 세 분기에서는 얼마나 틀려?
+DARIO: Quaranta centesimi in media, contro trenta. Una differenza da signora che a Natale dice «non mi sono accorta del sale».
+> 평균 40센트, 훈련 때는 30센트였어요. 성탄에 «소금이 모자란 줄 몰랐어요» 하는 아주머니 수준의 차이죠.
+MARIA: E i due numeri sepolti?
+> 묻힌 두 숫자는요?
+DARIO: Coefficiente novantadue per cento, più o meno tre punti. Differenziale uno e ottanta, più o meno ottanta centesimi.
+> 계수는 92%, 플러스마이너스 3포인트. 차액은 1.80유로, 플러스마이너스 80센트예요.
+CAMILLA: Finalmente un numero ha il suo margine! Ma floor e cap: li abbiamo visti o solo supposti?
+> 드디어 숫자가 오차 범위를 가졌네요! 그런데 하한과 상한은 봤나요, 아니면 짐작만 했나요?
+DARIO: Il cap l'abbiamo visto: in due trimestri consecutivi il prezzo pagato è quarantotto spaccato.
+> 상한은 봤어요. 연속 두 분기에서 지급 가격이 딱 48이에요.
+LUCA: E senza il cap?
+> 상한이 없다면?
+DARIO: Avrebbe dato cinquantacinque e sessantadue. Un tetto che appare due volte alla stessa cifra non è una coincidenza.
+> 55와 62가 나왔을 거예요. 같은 숫자에서 두 번 나타나는 천장은 우연이 아니에요.
+MARIA: E il floor? L'avete toccato?
+> 하한은요? 닿은 적 있나요?
+DARIO: Mai toccato: nella cella B20 c'è scritto zero.
+> 한 번도 안 닿았어요. B20 칸에 0이라고 적혀 있어요.
+LUCA: Allora scriviamolo con onestà. Cap a quarantotto: due fonti indipendenti, il mio ricordo e il prospetto, livello A.
+> 그럼 정직하게 적자. 상한 48은 내 기억과 설명서라는 두 독립된 출처가 있으니 A등급.
+MARIA: E il lag di sei mesi?
+> 6개월 시차는요?
+LUCA: Ottime prove, ma solo otto trimestri: livello B. Il floor è solo il mio ricordo: livello C.
+> 증거는 훌륭하지만 여덟 분기뿐이라 B등급. 하한은 내 기억뿐이라 C등급.
+DARIO: Approvato dal comitato dei sei pennarelli! Salvo il file e andiamo a mangiare: a tavola non si parla di residui.
+> 여섯 개 마커 위원회가 승인했어요! 파일을 저장하고 먹으러 가요. 식탁에서 잔차 얘기는 안 해요.
 
 # SCENE 5 — [일상] CACIO E PEPE A TESTACCIO
-OTTAVINA: Benvenuti, benvenuti, e che sia la volta buona che vi vedo mangiare per davvero e non solo parlare! Il tavolo in fondo è il vostro, quello sotto la foto di mio nonno che faceva il norcino. Oggi c'è la cacio e pepe, che qui la fanno le mie mani e nessun altro, e la coda alla vaccinara, che ha sobbollito dalle sette di stamattina.
-> 어서들 오세요! 이번엔 말만 하지 말고 진짜 드시는 걸 보게 되길요. 안쪽 테이블이 여러분 자리예요, 소시지 장인이던 우리 할아버지 사진 아래요. 오늘은 카초 에 페페가 있는데 여기서는 제 손만 만들고요, 코다 알라 바치나라는 오늘 아침 일곱 시부터 끓였어요.
-VITTORIA: Ottavina, la ringrazio, e ci porti anche il pane, che oggi ne servirà più del solito per fare la scarpetta. Prima del primo niente lavoro, ricordatelo, Dario: la regola del venerdì vale anche quando ti brillano gli occhi per un grafico, e vale soprattutto in un posto dove la pasta arriva alla velocità con cui si raffredda.
-> 오타비나, 고마워요. 빵도 가져다주세요. 오늘은 평소보다 더 많이 필요할 거예요, 소스를 쓸어 먹어야 하니까요. 첫 코스 전에는 일 얘기 없어요, 다리오. 그래프 때문에 눈이 반짝여도 금요일 규칙은 유효해요. 파스타가 식는 속도로 나오는 곳에서는 특히요.
-GRAZIANI: Concordo con la dottoressa, e aggiungo un'osservazione professionale: la cacio e pepe è il piatto più contrattuale della cucina romana, perché ha tre ingredienti e nessuno può mancare. Pecorino, pepe e acqua di cottura: se ne togli uno, non è una variante, è una risoluzione del contratto.
-> 국장님 말씀에 동의하고 직업적인 관찰을 하나 덧붙일게요. 카초 에 페페는 로마 요리 중 가장 계약적인 접시예요. 재료가 셋이고 하나도 빠질 수 없으니까요. 페코리노, 후추, 삶은 물. 하나를 빼면 변형이 아니라 계약 해제예요.
-MARTA: Siete qui! Ottavina mi ha detto che arrivavate, e io ho attraversato la strada con un vassoio di maritozzi con la panna, che sono un regalo e anche una tangente. Luca, hai l'aria di uno che ha la testa su un altro pianeta, e io dico che il pianeta si chiama «il lunedì dopo che avevi promesso di venire a pranzo da noi».
-> 여기 계셨네요! 오타비나가 오신다고 해서 휘핑크림 마리토초 쟁반을 들고 길을 건너왔어요. 선물이자 뇌물이에요. 오빠, 머리가 다른 행성에 있는 사람 얼굴인데 그 행성 이름이 «우리 집에 점심 먹으러 온다고 약속한 뒤의 월요일»인 것 같아요.
-LUCA: Marta, ti prometto che vengo domenica, e che mangio i supplì e le tue paste e tutto quello che mi metti davanti. Intanto lasciami dire che questi maritozzi, a vedere la panna che esce a ricciolo, sono i più belli che io abbia visto nel quartiere, e che sono anche i più pericolosi.
-> 마르타, 일요일에 간다고 약속할게. 수플리도 네 과자도 앞에 놓는 건 다 먹을게. 그동안 말해 두고 싶은 게, 크림이 곱슬 모양으로 삐져나온 이 마리토초는 이 동네에서 본 것 중 제일 예쁘고 제일 위험하기도 해.
-MARTA: Il segreto è non montarla troppo, come mi diceva nonna: la panna deve sembrare una nuvola, non una scultura. Vi lascio il vassoio e scappo in negozio, che Carla sta spiegando a una signora che il tiramisù non si chiama «cremino». Alle quattro vengo a riprendere il vassoio, e se manca un maritozzo, so già chi ha parlato troppo.
-> 비결은 크림을 너무 휘핑하지 않는 거예요. 할머니 말씀대로 크림은 조각이 아니라 구름처럼 보여야 해요. 쟁반은 두고 가게로 뛰어갈게요. 카를라가 어떤 아주머니께 티라미수는 «크레미노»가 아니라고 설명하고 있거든요. 네 시에 쟁반 가지러 올 텐데 마리토초가 하나라도 모자라면 누가 말이 많았는지 이미 알아요.
-OTTAVINA: Ecco a voi la cacio e pepe, e guardate la crema, che non deve colare ma avvolgere. Il pecorino l'ho grattato a mano questa mattina, il pepe l'ho tostato nella padella asciutta, e l'acqua della pasta è quella giusta, un po' più salata e tanto più amica. Mangiate che è ora.
-> 자, 카초 에 페페가 나왔어요. 크림을 보세요, 흘러내리면 안 되고 감싸야 해요. 페코리노는 오늘 아침 손으로 갈았고 후추는 마른 팬에 볶았고, 파스타 물은 딱 맞아요. 조금 더 짜고 훨씬 더 친구 같은 물이에요. 드세요, 지금이 때예요.
-CAMILLA: Ho assaggiato, e dico due parole che raramente dico a tavola: sono commossa. Questa crema ha la struttura di una vernice grassa, quella che non si rompe e non cola, e il pepe ha un'esitazione che non sapevo avesse: all'inizio morde piano, e solo dopo ti ricordi che era lì.
-> 먹어 봤는데 식탁에서 거의 안 하는 말을 할게요. 감동했어요. 이 크림은 갈라지지도 흘러내리지도 않는 기름진 니스의 구조를 가졌고, 후추는 몰랐던 망설임이 있어요. 처음엔 살살 물고 한참 뒤에야 거기 있었다는 걸 떠올리게 돼요.
-DARIO: Vittoria, rispetto la regola e infatti non dico una parola sul foglio, però ti racconto una cosa di cucina che è pura matematica: la cacio e pepe è un'equazione di emulsione, e basta una goccia d'acqua in più per scioglierla. Tutti i numeri sono in equilibrio, e tutti quelli che li toccano lo sanno.
-> 비토리아, 규칙은 존중하니 시트에 대해선 한마디도 안 해요. 대신 순수한 수학인 요리 얘기를 할게요. 카초 에 페페는 유화의 방정식이라서 물 한 방울만 더 들어가도 풀어져요. 모든 숫자가 균형을 이루고 건드리는 사람은 모두 그걸 알죠.
-VITTORIA: Visto che hai parlato di numeri a tavola nonostante il divieto, ti concedo un minuto, soltanto uno, per dire che cosa vi ha detto stamattina il foglio. Poi la coda alla vaccinara, che io non intendo tagliare con un grafico, e poi, se Dio vuole, un caffè con la coscienza a posto.
-> 금지에도 식탁에서 숫자를 말했으니 딱 1분만 줄게요. 오늘 아침 시트가 뭐라고 했는지 말해 봐요. 그다음엔 코다 알라 바치나라인데, 저는 그것을 그래프로 자르고 싶지 않아요. 그리고 하느님 뜻이라면 양심에 거리낌 없이 커피 한 잔이에요.
-LUCA: Un minuto: la formula con sei mesi di ritardo riproduce i prezzi pagati con un errore medio di trenta centesimi, quella con tre mesi di ritardo, che è nella sintesi per il fisco, sbaglia di quattro euro. Il cap è confermato, il floor non toccato. Vado a mangiare, e il resto lo diranno i trimestri.
-> 1분이에요. 6개월 시차 공식은 지급 가격을 평균 30센트 오차로 재현하고, 세무 요약본에 있는 3개월 시차 공식은 4유로 틀려요. 상한은 확인됐고 하한은 닿지 않았어요. 먹으러 갈게요. 나머지는 분기들이 말해 줄 거예요.
-GRAZIANI: Il minuto è stato utilizzato bene, e come garante delle regole noto che nessuna parola è stata sprecata. Ottavina, per la coda alla vaccinara, ci porti anche un po' di sedano, che il suo sugo mi ricorda una sentenza ben motivata: dentro c'è tutto, anche la parte amara, e nulla è lì per caso.
-> 1분을 잘 쓰셨어요. 규칙의 보증인으로서 한 단어도 낭비되지 않았다는 걸 알아챘어요. 오타비나, 코다 알라 바치나라에는 셀러리도 조금 곁들여 주세요. 그 소스는 이유가 잘 붙은 판결문 같아서 안에 전부 있고, 쓴 부분도 있고, 아무것도 우연히 거기 있지 않아요.
-OTTAVINA: Questa me la devo segnare! «Sugo come una sentenza», lo scrivo sulla lavagna dei piatti, con il suo nome, avvocato. Ecco la coda, con i pinoli e l'uvetta come la faceva mia nonna, e questa volta, per piacere, non parlate di soldi finché non ci siete dentro fino al gomito.
-> 이건 적어 둬야겠어요! «판결문 같은 소스», 변호사님 성함과 함께 메뉴 칠판에 쓸게요. 코다가 나왔어요. 잣과 건포도를 넣은 우리 할머니 방식이에요. 이번에는 제발 팔꿈치까지 깊이 들어가기 전에는 돈 얘기 하지 마세요.
+OTTAVINA: Benvenuti! Spero sia la volta buona che vi vedo mangiare per davvero, non solo parlare!
+> 어서들 오세요! 이번엔 말만 하지 말고 진짜 드시는 걸 보고 싶어요!
+VITTORIA: Buongiorno, Ottavina. Ci porti anche il pane, oggi servirà per la scarpetta.
+> 안녕하세요, 오타비나. 빵도 가져다주세요, 오늘은 소스를 쓸어 먹어야 하니까요.
+OTTAVINA: Il tavolo in fondo è vostro. Oggi c'è la cacio e pepe, e la coda alla vaccinara che sobbolle dalle sette.
+> 안쪽 테이블이 여러분 자리예요. 오늘은 카초 에 페페, 그리고 일곱 시부터 끓인 코다 알라 바치나라가 있어요.
+VITTORIA: Prima del primo niente lavoro, Dario. La regola del venerdì vale anche se ti brillano gli occhi per un grafico.
+> 첫 코스 전에는 일 얘기 없어요, 다리오. 그래프 때문에 눈이 반짝여도 금요일 규칙은 유효해요.
+DARIO: Promesso. Anche se i miei occhi brillano da soli.
+> 약속해요. 눈이 저절로 반짝이긴 하지만요.
+GRAZIANI: Concordo. La cacio e pepe è il piatto più contrattuale della cucina romana: tre ingredienti, e nessuno può mancare.
+> 동의해요. 카초 에 페페는 로마 요리에서 가장 계약적인 접시예요. 재료가 셋이고 하나도 빠질 수 없으니까요.
+LUCA: E se ne togli uno?
+> 하나를 빼면요?
+GRAZIANI: Non è una variante: è una risoluzione del contratto.
+> 변형이 아니라 계약 해제예요.
+MARTA: Siete qui! Ottavina mi ha detto che arrivavate, così ho portato maritozzi con la panna.
+> 여기 계셨네요! 오타비나가 오신다고 해서 휘핑크림 마리토초를 가져왔어요.
+LUCA: Marta! Che bella sorpresa, grazie.
+> 마르타! 정말 반가운 깜짝 방문이네, 고마워.
+MARTA: Sono un regalo e anche una tangente. Luca, hai la testa sul pianeta «il lunedì dopo la promessa di pranzo».
+> 선물이자 뇌물이에요. 오빠, 머리가 «점심 약속을 한 뒤의 월요일»이라는 행성에 가 있어.
+LUCA: Colpa mia. Domenica vengo e mangio tutto quello che mi metti davanti.
+> 내 잘못이야. 일요일에 갈게. 네가 주는 건 다 먹을게.
+MARTA: Il segreto dei maritozzi è non montare troppo la panna: deve sembrare una nuvola, non una scultura.
+> 마리토초의 비결은 크림을 너무 휘핑하지 않는 거예요. 조각이 아니라 구름처럼 보여야 해요.
+CAMILLA: Sei una maestra, Marta.
+> 마르타는 장인이에요.
+MARTA: Grazie! Ora scappo in negozio: alle quattro torno per il vassoio. Se manca un maritozzo, so già chi ha parlato troppo.
+> 고마워요! 이제 가게로 뛰어갈게요. 네 시에 쟁반 가지러 올 텐데 마리토초가 모자라면 누가 말이 많았는지 이미 알아요.
+OTTAVINA: Ecco la cacio e pepe! Guardate la crema: non deve colare, deve avvolgere.
+> 자, 카초 에 페페예요! 크림을 보세요. 흘러내리면 안 되고 감싸야 해요.
+CAMILLA: Ho assaggiato e dico una parola che a tavola dico raramente: sono commossa.
+> 먹어 보고 식탁에서 거의 안 하는 말을 할게요. 감동했어요.
+LUCA: Perché sei commossa, Camilla?
+> 왜 감동했어요, 카밀라?
+CAMILLA: La crema ha la struttura di una vernice grassa, e il pepe all'inizio morde piano: solo dopo ti ricordi che era lì.
+> 크림은 기름진 니스의 구조를 가졌고, 후추는 처음엔 살살 물어서 한참 뒤에야 거기 있었다는 걸 떠올리게 돼요.
+DARIO: Vittoria, rispetto la regola. Ma la cacio e pepe è un'equazione di emulsione: una goccia d'acqua in più e si scioglie.
+> 비토리아, 규칙은 존중해요. 하지만 카초 에 페페는 유화의 방정식이에요. 물 한 방울만 더 들어가도 풀려요.
+VITTORIA: Hai parlato di numeri a tavola: ti concedo un minuto. Che cosa vi ha detto il foglio?
+> 식탁에서 숫자를 말했으니 1분을 줄게요. 시트가 뭐라고 했죠?
+LUCA: Un minuto. La formula con sei mesi di ritardo riproduce i prezzi pagati con trenta centesimi di errore.
+> 1분이에요. 6개월 시차 공식은 지급 가격을 30센트 오차로 재현해요.
+VITTORIA: E la sintesi per il fisco?
+> 세무 요약본은요?
+LUCA: Con tre mesi di ritardo sbaglia di quattro euro. Il cap è confermato, il floor non toccato.
+> 3개월 시차는 4유로 틀려요. 상한은 확인됐고 하한은 닿지 않았어요.
+VITTORIA: Bene. Ora mangiamo: non voglio tagliare la coda alla vaccinara con un grafico.
+> 좋아요. 이제 먹죠. 코다 알라 바치나라를 그래프로 자르고 싶지 않아요.
+GRAZIANI: Il suo sugo, Ottavina, mi ricorda una sentenza ben motivata: c'è tutto, anche la parte amara, e nulla è lì per caso.
+> 오타비나, 그 소스는 이유가 잘 붙은 판결문 같아요. 전부 있고 쓴 부분도 있고 아무것도 우연히 있지 않아요.
+OTTAVINA: «Sugo come una sentenza»! Lo scrivo sulla lavagna. Ecco la coda con pinoli e uvetta: ora basta soldi!
+> «판결문 같은 소스»! 칠판에 적을게요. 잣과 건포도를 넣은 코다 나왔어요. 이제 돈 얘기는 그만!
 
 # SCENE 6 — IL FANTASMA NELL'ARTICOLO NOVE
-DARIO: Dopo il caffè e un maritozzo che ho difeso con il mio corpo, siamo di nuovo nella stanza delle lavagne, e adesso entra in scena il fantasma. Il modello dei prezzi funziona, quindi il lag è di sei mesi e la tabella di Luca batte il riepilogo fiscale. Ma una formula che spiega il prezzo non spiega ancora la commissione, e per quella serve un'altra cassetta degli attrezzi.
-> 커피와 제가 온몸으로 지킨 마리토초를 먹고 우리는 다시 칠판의 방에 왔고, 이제 유령이 등장해요. 가격 모델은 작동하니 시차는 6개월이고 루카의 표는 세무 요약본을 이겨요. 하지만 가격을 설명하는 공식이 아직 수수료를 설명하지는 않아서 다른 연장통이 필요해요.
-MARIA: Spiegami la logica, perché io gioco in casa con i registri ma non con le formule: nel prospetto la commissione non si chiama «Fee for Services», giusto? Come hai fatto a trovarla se nessuno ha scritto «Casa» da nessuna parte?
-> 논리를 설명해 줘요. 저는 등기부에서는 홈그라운드지만 공식에서는 아니에요. 설명서에서 수수료는 «서비스 수수료»라는 이름이 아니죠? 아무도 어디에도 «카사»라고 쓰지 않았는데 어떻게 찾았어요?
-DARIO: Con il metodo del resto: prendo il costo totale dell'intermediazione che MGI mette nel conto economico, tolgo la parte che il riepilogo fiscale dichiara come «consulenze varie», cioè l'uno e mezzo per cento sul prezzo pagato, e guardo quello che rimane. In un bilancio onesto, quello che rimane è piccolo e senza forma, come la polvere sul tavolo.
-> 잔차 방법으로요. MGI가 손익계산서에 적은 중개 총비용을 가져와서, 세무 요약본이 «여러 자문료»로 신고하는 부분, 곧 지급 가격의 1.5%를 빼고 남는 걸 봐요. 정직한 장부라면 남는 건 작고 모양이 없어요. 탁자 위 먼지처럼요.
-LUCA: E invece, a giudicare dalla tua faccia, la polvere ha preso la forma di una sagoma. Dimmi senza abbellire: quanto rimane, e in che trimestri?
-> 그런데 네 표정을 보니 먼지가 형상이 된 것 같네. 꾸미지 말고 말해 줘. 얼마가 남고 어느 분기에 남아?
-DARIO: Rimane una voce che nel prospetto si chiama «altri oneri di gestione», senza spiegazione, e che sta tra un quinto e un terzo dei costi totali. Ho provato tre ipotesi per descriverla: la prima è un importo fisso, la seconda l'uno per cento del lordo, la terza è la fee contrattuale, due e mezzo sul lordo, meno l'uno e mezzo già dichiarato sul pagato. La prima sbaglia del trentuno per cento, la terza del quattro.
-> 설명서에 «기타 운영비»라는 이름으로 아무 설명 없이 있는 항목이 남고, 총비용의 5분의 1에서 3분의 1을 차지해요. 그걸 설명하는 가설을 셋 시험했어요. 첫째는 고정 금액, 둘째는 총액의 1%, 셋째는 계약상 수수료인 총액의 2.5%에서 이미 신고한 지급액의 1.5%를 뺀 값이에요. 첫째는 31% 틀리고 셋째는 4% 틀려요.
-MARIA: Però il quattro per cento di errore non vuol dire «è questa la commissione»: vuol dire che la forma regge. Non possiamo dirlo come un dato, e io metterei accanto una nota: «altri oneri» in un bilancio ci finisce di tutto, dalle spese di rappresentanza a una vecchia causa di lavoro.
-> 그래도 4% 오차는 «이게 그 수수료다»라는 뜻이 아니라 형태가 버틴다는 뜻이에요. 데이터로 말할 수는 없고 메모를 옆에 붙이겠어요. 장부의 «기타 비용»에는 접대비부터 오래된 노동 소송까지 뭐든 들어가요.
-GRAZIANI: Condivido, dottoressa, e le suggerisco una parola per il verbale interno: «compatibile con», non «dimostra». L'ipotesi più bella è sempre la più pericolosa, e la cosa che mi interessa di più, Dario, è la forma del resto: se fosse davvero polvere, non dovrebbe avere una gobba.
-> 동의해요, 박사님. 내부 기록에는 «증명한다»가 아니라 «~와 양립한다»라는 말을 제안해요. 가장 아름다운 가설이 늘 가장 위험하죠. 그리고 다리오, 가장 관심이 가는 건 잔차의 형태예요. 정말 먼지라면 혹이 있어서는 안 돼요.
-DARIO: Eccola, la gobba, e vi disegno la curva con il pennarello rosso: nei primi tre trimestri il resto sta fra centocinquanta e quattrocentoventimila euro, poi nei due trimestri in cui l'indice è altissimo salta a ottocentosettantasei mila e a un milione e centosessantanove, e poi scende piano. Il resto ha la forma del tetto, perché esiste soltanto dove il tetto taglia il prezzo ma la commissione no.
-> 이게 혹이에요, 빨간 마커로 곡선을 그릴게요. 처음 세 분기에는 잔차가 15만~42만 유로 사이에 있다가 지수가 매우 높은 두 분기에 87만 6천과 116만 9천으로 뛰고 그다음엔 천천히 내려가요. 잔차는 상한의 모양이에요. 상한이 가격은 자르지만 수수료는 자르지 못하는 곳에서만 존재하니까요.
-CAMILLA: Fammi capire come una che non vive di indici: se il prezzo ha un soffitto, e la commissione si calcola su quello che il prezzo sarebbe senza soffitto, allora ogni volta che il prezzo preme contro il soffitto il compratore risparmia e l'intermediario guadagna di più. Sembra una gara di corsa dove gli altri corrono con il peso e uno corre con la benzina.
-> 지수로 살지 않는 사람으로서 이해해 볼게요. 가격에 천장이 있고 수수료가 천장이 없었을 경우의 가격에 대해 계산된다면, 가격이 천장을 누를 때마다 구매자는 아끼고 중개인은 더 벌어요. 다른 사람들은 짐을 지고 달리는데 한 사람만 휘발유를 넣고 달리는 경주 같아요.
-DARIO: Immagine perfetta, Camilla, e io completo la mia: l'articolo nove è un orologio con due lancette. La prima dice al compratore «paga questo», la seconda dice all'intermediario «incassa quello». Sono collegate allo stesso meccanismo, ma una si ferma al soffitto e l'altra va avanti. Chiamo questo il «fantasma», perché non appare in nessun documento ufficiale ma muove un conto reale.
-> 완벽한 이미지예요, 카밀라. 제 것을 완성할게요. 9조는 바늘 두 개가 달린 시계예요. 첫 바늘은 구매자에게 «이걸 내라», 둘째 바늘은 중개인에게 «저걸 받아라»고 말해요. 같은 장치에 연결돼 있지만 하나는 천장에서 멈추고 하나는 계속 가요. 저는 이걸 «유령»이라 불러요. 공식 문서 어디에도 안 나타나는데 실제 계좌를 움직이니까요.
-LUCA: Il fantasma ha due facce, ed è meglio nominarle prima che si confondano: la prima è il lag di sei mesi contro i tre dichiarati, la seconda è la fee del due e mezzo prima del cap contro l'uno e mezzo dichiarato dopo. Chi ha scritto la sintesi per il fisco ha accorciato il tempo e abbassato la percentuale, e non ha messo la parola «prima».
-> 유령은 두 얼굴이 있고 섞이기 전에 이름을 붙이는 게 낫겠어요. 첫째는 신고된 3개월에 맞서는 6개월 시차, 둘째는 신고된 1.5%에 맞서 상한 이전에 계산하는 2.5% 수수료예요. 세무 요약본을 쓴 사람은 시간을 줄이고 비율을 낮췄고 «이전»이라는 단어는 넣지 않았어요.
-MARIA: Dario, io farei due celle separate nel foglio, una per ogni faccia: voglio vedere quanto pesa ciascuna, perché un lag sbagliato può essere un errore di copiatura e una percentuale sbagliata no. Se si distinguono, possiamo dire a Graziani quale delle due ha più probabilità di essere una scelta.
-> 다리오, 시트에서 얼굴마다 칸을 따로 만들겠어요. 각각의 무게를 보고 싶어서요. 틀린 시차는 베낀 오류일 수 있지만 틀린 비율은 그럴 수 없어요. 구별하면 둘 중 어느 쪽이 의도적 선택일 가능성이 더 높은지 그라치아니에게 말할 수 있어요.
-GRAZIANI: È esattamente il tipo di separazione che mi aiuta. Un lag sbagliato in una sintesi può essere trascuratezza, ma una percentuale più bassa e una base diversa, nella stessa riga e nello stesso verso, hanno un'aria di intenzione. Detto con la formula che ho imparato da questo gruppo: «che cosa cambia, perché, chi lo sa», e per ora siamo soltanto alla prima parola.
-> 제게 도움이 되는 바로 그런 구분이에요. 요약본의 틀린 시차는 부주의일 수 있지만 같은 줄에서 같은 방향으로 낮아진 비율과 다른 기준은 의도의 냄새가 나요. 이 모임에서 배운 공식으로 말하면 «무엇이 바뀌었나, 왜, 누가 아나»이고 지금은 첫 단어에 불과해요.
-DARIO: Ricevuto e iscritto: «che cosa cambia» ha il numero, «perché» no, «chi lo sa» ancora meno. Vado a costruire le due celle con due colori diversi, e intanto qualcuno mi dica se quel maritozzo che vedo nel vassoio è ancora lì perché lo ha dimenticato qualcuno o perché è un test.
-> 알겠어요, 적어 둘게요. «무엇이 바뀌었나»에는 숫자가 있고 «왜»에는 없고 «누가 아나»는 더 없어요. 두 색으로 칸 둘을 만들러 가요. 그리고 쟁반에 보이는 마리토초가 아직 거기 있는 게 누가 잊어서인지 시험이라서인지 누가 말해 주세요.
-CAMILLA: È una prova di carattere, Dario, e per l'ottantacinque per cento la stai superando: lo prendo io, che ho una qualifica che mi autorizza a mangiare le prove. Intanto dimmi se per il mio mestiere questa storia assomiglia a qualcosa che conosco, perché mi sta venendo un paragone che odora di sala d'aste.
-> 성격 시험이에요, 다리오. 85%는 통과하고 있어요. 증거를 먹을 자격이 있는 제가 가져갈게요. 그동안 말해 줘요. 이 이야기가 제 직업에서 아는 것과 비슷한가요? 경매장 냄새가 나는 비유가 떠오르고 있어서요.
+DARIO: Dopo il maritozzo difeso con il corpo, torniamo alla lavagna: il lag è di sei mesi, e il riepilogo fiscale perde.
+> 온몸으로 지킨 마리토초를 먹고 칠판으로 돌아왔어요. 시차는 6개월이고 세무 요약본이 져요.
+MARIA: Ma il prezzo non spiega la commissione. Come l'hai trovata?
+> 하지만 가격으로는 수수료가 설명되지 않아요. 어떻게 찾았어요?
+DARIO: Con il metodo del resto: dal costo totale dell'intermediazione di MGI tolgo l'uno e mezzo per cento sul pagato, le «consulenze varie».
+> 잔차 방법으로요. MGI의 중개 총비용에서 지급액의 1.5%, 곧 «여러 자문료»를 빼요.
+LUCA: E che cosa dovrebbe rimanere?
+> 그럼 뭐가 남아야 하죠?
+DARIO: In un bilancio onesto, poco e senza forma, come la polvere sul tavolo.
+> 정직한 장부라면 적고 모양이 없어요. 탁자 위 먼지처럼요.
+MARIA: Ma dalla tua faccia la polvere ha una forma. Quanto rimane?
+> 하지만 네 표정을 보니 먼지가 형상이 된 것 같아요. 얼마가 남아요?
+DARIO: Una voce che nel prospetto si chiama «altri oneri di gestione», senza spiegazioni: tra un quinto e un terzo dei costi totali.
+> 설명서에 «기타 운영비»라는 이름으로 설명 없이 있는 항목이에요. 총비용의 5분의 1에서 3분의 1이죠.
+CAMILLA: E come la spieghi?
+> 그걸 어떻게 설명해요?
+DARIO: Con tre ipotesi: un importo fisso, l'uno per cento del lordo, o la fee del contratto meno quella già dichiarata.
+> 가설 셋으로요. 고정 금액, 총액의 1%, 또는 계약 수수료에서 이미 신고한 수수료를 뺀 값이에요.
+MARIA: Quale delle tre regge?
+> 셋 중 어느 것이 버텨요?
+DARIO: La prima sbaglia del trentuno per cento. La terza solo del quattro.
+> 첫째는 31% 틀리고 셋째는 4%만 틀려요.
+LUCA: Quattro per cento di errore non significa «è questa la commissione». Significa che la forma regge.
+> 4% 오차는 «이게 그 수수료다»라는 뜻이 아니에요. 형태가 버틴다는 뜻이죠.
+GRAZIANI: Concordo. Nel verbale scriviamo: compatibile con, non «dimostra». E la polvere non dovrebbe avere una gobba, Dario.
+> 동의해요. 기록에는 이렇게 적죠. «증명한다»가 아니라 «~와 양립한다». 그리고 다리오, 먼지에는 혹이 있으면 안 돼요.
+DARIO: Eccola, la gobba! Nei primi tre trimestri il resto sta tra centocinquanta e quattrocentoventimila euro.
+> 이게 혹이에요! 처음 세 분기에는 잔차가 15만에서 42만 유로 사이예요.
+MARIA: E poi, che cosa succede?
+> 그다음엔 어떻게 되죠?
+DARIO: Nei due trimestri con l'indice altissimo salta a ottocentosettantasei mila e a un milione e centosessantanove.
+> 지수가 매우 높은 두 분기에는 87만 6천과 116만 9천으로 뛰어요.
+LUCA: E dopo quei due trimestri?
+> 그 두 분기 이후에는?
+DARIO: Scende piano. Il resto ha la forma del tetto: esiste solo dove il tetto taglia il prezzo ma non la commissione.
+> 천천히 내려가요. 잔차는 상한의 모양이에요. 상한이 가격은 자르지만 수수료는 자르지 못하는 곳에서만 존재해요.
+CAMILLA: Fammi capire: il prezzo ha un soffitto, ma la commissione si calcola come se non l'avesse?
+> 이해해 볼게요. 가격에는 천장이 있는데 수수료는 천장이 없는 것처럼 계산된다고요?
+DARIO: Esatto. L'articolo nove è un orologio con due lancette: una si ferma al soffitto, l'altra va avanti.
+> 정확해요. 9조는 바늘 두 개짜리 시계예요. 하나는 천장에서 멈추고 다른 하나는 계속 가요.
+CAMILLA: Allora quando il prezzo preme contro il soffitto, il compratore risparmia e l'intermediario guadagna di più.
+> 그럼 가격이 천장을 누를 때 구매자는 아끼고 중개인은 더 벌어요.
+DARIO: Lo chiamo il «fantasma»: non è in nessun documento ufficiale, ma muove un conto reale.
+> 저는 그걸 «유령»이라 불러요. 공식 문서 어디에도 없는데 실제 계좌를 움직이니까요.
+LUCA: Il fantasma ha due facce. La prima è il lag di sei mesi contro i tre dichiarati.
+> 유령은 두 얼굴이에요. 첫째는 신고된 3개월에 맞서는 6개월 시차예요.
+MARIA: E la seconda faccia?
+> 두 번째 얼굴은요?
+LUCA: La fee del due e mezzo prima del cap, contro l'uno e mezzo dichiarato dopo.
+> 상한 이전에 계산하는 2.5% 수수료 대 상한 이후로 신고된 1.5%예요.
+DARIO: Chi ha scritto la sintesi per il fisco ha accorciato il tempo e abbassato la percentuale.
+> 세무 요약본을 쓴 사람은 시간을 줄이고 비율을 낮춘 거네요.
+LUCA: E non ha messo la parola «prima».
+> 그리고 «이전»이라는 단어는 넣지 않았죠.
+MARIA: Facciamo due celle separate, una per faccia: un lag sbagliato può essere un errore di copiatura, una percentuale no.
+> 얼굴마다 칸을 따로 만들어요. 틀린 시차는 베낀 오류일 수 있지만 틀린 비율은 아니에요.
+GRAZIANI: Percentuale più bassa e base diversa, nello stesso verso, hanno un'aria di intenzione. Ma siamo solo a «che cosa cambia».
+> 낮아진 비율과 다른 기준이 같은 방향이면 의도의 냄새가 나요. 하지만 아직 «무엇이 바뀌었나»에 불과해요.
+DARIO: Iscritto: «che cosa cambia» ha il numero, «perché» no, «chi lo sa» ancora meno. Intanto, quel maritozzo nel vassoio è un test?
+> 적어 뒀어요. «무엇이 바뀌었나»에는 숫자가 있고 «왜»에는 없고 «누가 아나»는 더 없어요. 그런데 쟁반의 저 마리토초는 시험인가요?
+CAMILLA: È una prova di carattere, Dario. Lo prendo io: le prove si mangiano. E questa storia odora di sala d'aste.
+> 성격 시험이에요, 다리오. 제가 가져갈게요. 증거는 먹는 거니까요. 그리고 이 이야기에서는 경매장 냄새가 나요.
 
 # SCENE 7 — IL PREMIO DEL BATTITORE
-CAMILLA: Il paragone è questo, e lo dico con la voce di quando spiego a un cliente perché un quadro costa più di quello che ha visto in vetrina. In un'asta il compratore paga il prezzo di aggiudicazione, il «martello», più un premio alla casa d'aste, per esempio il venticinque per cento. Fin qui è un contratto trasparente, e tutti sanno che cosa firmano.
-> 비유는 이래요. 손님에게 그림이 진열창에서 본 값보다 비싼 이유를 설명할 때의 목소리로 말할게요. 경매에서 구매자는 낙찰가, 곧 «망치 가격»에 경매사에 주는 프리미엄, 예를 들어 25%를 더해 내요. 여기까지는 투명한 계약이고 모두 무엇에 서명하는지 알아요.
-CAMILLA: Adesso immagina che il premio non sia calcolato sul martello ma sulla stima alta del catalogo, e che ci sia un prezzo di riserva, che è il nostro floor, e un limite massimo di rilancio che il compratore ha deciso di non superare, che è il nostro cap. Se il lotto si aggiudica a quarantotto ma la stima alta era sessantasei, la casa incassa il premio su sessantasei. Il compratore ha speso quarantotto e pagato il premio di un quadro che non ha comprato.
-> 이제 프리미엄이 망치 가격이 아니라 카탈로그의 높은 추정가에 대해 계산된다고 상상해요. 그리고 우리의 하한인 유보 가격이 있고, 구매자가 넘지 않기로 한 최대 응찰 한도, 곧 우리의 상한이 있어요. 낙찰이 48인데 높은 추정가가 66이었다면 경매사는 66에 대해 프리미엄을 받아요. 구매자는 48을 썼지만 사지 않은 그림의 프리미엄을 낸 셈이에요.
-LUCA: Una cosa che da noi si impara presto è che quando due cifre si separano, la distanza tra loro racconta una storia. Nel mercato dell'arte quella distanza si chiama «stima contro aggiudicazione», e quando è molto grande tutti guardano da chi viene la stima. Qui da chi viene l'indice?
-> 우리 일에서 일찍 배우는 게 있어요. 두 숫자가 벌어지면 그 거리가 이야기를 한다는 거예요. 미술 시장에서 그 거리는 «추정 대 낙찰»이라 불리고, 아주 크면 모두가 추정이 누구에게서 오는지 봐요. 여기서는 지수가 누구에게서 오죠?
-DARIO: L'indice viene da una banca dati pubblica e indipendente, ed è qui che il paragone è prezioso, perché non c'è un perito disonesto che stima alto. La stima alta la fa il mercato, e la casa d'aste, cioè la Casa, si limita a stare dove la stima e il martello si allontanano. Se nessuno ha il potere di cambiare la stima, la clausola si limita a tradurla in denaro in un modo che nessuno ha spiegato.
-> 지수는 공개적이고 독립적인 데이터베이스에서 와요. 여기서 비유가 값져요. 높게 추정하는 부정직한 감정가는 없거든요. 높은 추정은 시장이 하고 경매사, 곧 카사는 추정과 망치가 멀어지는 곳에 서 있기만 해요. 아무도 추정을 바꿀 힘이 없다면 조항은 그걸 아무도 설명하지 않은 방식으로 돈으로 바꿀 뿐이에요.
-MARIA: Però un'asta ha un catalogo pubblico e il premio è scritto in prima pagina. Nel nostro caso, la sintesi per il fisco dice un'altra cosa, e il prospetto la nasconde sotto un nome neutro. Sembra un'asta in cui il premio, nel catalogo, è stampato al sei per cento, e al banco si paga il venticinque.
-> 하지만 경매에는 공개 카탈로그가 있고 프리미엄은 첫 쪽에 적혀 있어요. 우리 경우에 세무 요약본은 다른 말을 하고 설명서는 그걸 중립적인 이름 아래 숨겨요. 카탈로그에는 프리미엄이 6%로 인쇄돼 있는데 창구에서는 25%를 내는 경매 같아요.
-DARIO: Adesso la parte in cui il foglio mi fa sorridere: ho quantificato il fantasma trimestre per trimestre, cioè la fee del contratto, due e mezzo sul lordo con sei mesi di lag, meno la fee del riepilogo fiscale, uno e mezzo sul pagato con tre mesi di lag. Leggo i numeri in migliaia di euro, uno dopo l'altro, e voi li scrivete.
-> 이제 시트가 저를 웃게 만드는 부분이에요. 유령을 분기별로 정량화했어요. 곧 계약의 수수료, 6개월 시차에 총액 기준 2.5%에서 세무 요약본의 수수료, 3개월 시차에 지급액 기준 1.5%를 뺀 거예요. 숫자를 천 유로 단위로 하나씩 읽을 테니 받아 적으세요.
-LUCA: Scrivo. Pronto quando vuoi, e se il numero ha una virgola me la dici, perché sono uno che con le virgole è sempre stato superstizioso.
-> 적을게요. 언제든 불러요. 숫자에 쉼표가 있으면 알려 줘요. 저는 쉼표에 늘 미신적이거든요.
-DARIO: Primo trimestre del test, quattrocentoventi; secondo, duecentoquindici; terzo, centocinquantasei; poi il quarto, quello dove l'indice lordo vale cinquantotto e il prezzo pagato si ferma a quarantotto, ottocentosettantasei; il quinto, con lordo sessantasei e pagato sempre quarantotto, un milione e centosessantanove; il sesto, settecentoottantuno; il settimo, cinquecentotrentaquattro; l'ottavo, quattrocentodiciassette.
-> 테스트 첫 분기 420, 둘째 215, 셋째 156, 그다음 넷째, 총액 지수가 58이고 지급 가격이 48에서 멈추는 분기는 876, 다섯째, 총액 66에 지급은 여전히 48인 분기는 1,169, 여섯째 781, 일곱째 534, 여덟째 417이에요.
-MARIA: Sommo e controllo con la calcolatrice, perché ormai non mi fido più nemmeno di me: sono quattro milioni e cinquecentosettanta mila euro circa in otto trimestri, quindi più o meno mezzo milione a trimestre, ma con due trimestri sopra gli ottocentomila euro di scarto, e uno oltre il milione, tra la fee del contratto e quella del riepilogo.
-> 합산해서 계산기로 확인할게요. 이제 저 자신도 못 믿으니까요. 여덟 분기에 약 457만 유로, 곧 분기당 대략 50만이지만 두 분기는 계약 수수료와 요약본 수수료의 차이가 80만을 넘고 그중 하나는 100만도 넘어요.
-DARIO: Un milione e centosessantanove e ottocentosettantasei mila, per l'esattezza, le due gobbe. E ora la scomposizione, che è il mio momento preferito: di quei quattro milioni e mezzo, circa un milione viene dal fatto che la fee è calcolata prima del cap, circa tre milioni e mezzo vengono dall'aliquota, due e mezzo contro uno e mezzo, e quasi niente, un ventesimo di milione, viene dal lag.
-> 정확히는 117만 유로와 88만 유로 가까이, 두 개의 혹이에요. 이제 분해예요. 제가 제일 좋아하는 순간이죠. 그 450만 유로 남짓 중 약 100만은 수수료가 상한 이전에 계산되기 때문이고, 약 350만은 비율, 곧 2.5 대 1.5에서 오고, 시차에서는 거의 안 와요. 100만의 20분의 1이에요.
-CAMILLA: Il lag che pesa quasi zero nel totale mi sorprende, e mi fa pensare a una cosa che nel restauro è famosa: il pigmento più importante di un quadro non è quello che ne occupa di più, è quello che decide dove cade la luce. Se il lag non muta il totale, deve fare qualcos'altro.
-> 총액에서 거의 영향이 없는 시차가 놀라워요. 복원에서 유명한 사실이 떠올라요. 그림에서 가장 중요한 안료는 가장 넓게 차지하는 게 아니라 빛이 어디에 떨어질지를 정하는 것이에요. 시차가 총액을 바꾸지 않는다면 다른 일을 하는 게 틀림없어요.
-DARIO: Brava, e ci arrivo con una delle mie metafore culinarie: il lag è il tempo di lievitazione. Non cambia quanto pane c'è alla fine, ma ti dice quando lo puoi vendere. Chi conosce l'indice di oggi sa con sei mesi di anticipo quanto sarà la fee tra sei mesi, e può organizzarsi, spostare i soldi, firmare un nuovo contratto prima che gli altri lo sappiano.
-> 잘 봤어요. 제 요리 은유로 도달할게요. 시차는 발효 시간이에요. 마지막에 빵이 얼마나 되는지는 바꾸지 않지만 언제 팔 수 있는지 알려 줘요. 오늘의 지수를 아는 사람은 6개월 뒤 수수료가 얼마일지 6개월 앞서 알아서, 다른 사람들이 알기 전에 준비하고 돈을 옮기고 새 계약에 서명할 수 있어요.
-LUCA: Quindi il lag non porta soldi ma porta vantaggio, e il vantaggio, nelle mani giuste, vale più di un conto. Quando un'azienda sa quando si apre il cancello, si compra le scarpe prima della corsa: scrivilo come «ipotesi del vantaggio informativo», livello C, perché io non vedo ancora nessuno che lo stia usando.
-> 그러니 시차는 돈을 주지는 않지만 이점을 줘요. 그리고 이점은 맞는 손에서는 계좌보다 값져요. 문이 언제 열리는지 아는 기업은 달리기 전에 신발을 사요. «정보 우위 가설», C등급으로 적어 둬요. 아직 아무도 그걸 쓰는 걸 못 봤으니까요.
+CAMILLA: Il paragone è questo. In un'asta il compratore paga il «martello», cioè il prezzo di aggiudicazione, più un premio alla casa d'aste.
+> 비유는 이래요. 경매에서 구매자는 «망치 가격», 곧 낙찰가에 경매사 프리미엄을 더해 내요.
+MARIA: Quanto vale, per esempio?
+> 예를 들면 얼마나 되죠?
+CAMILLA: Il venticinque per cento. Tutto trasparente: tutti sanno che cosa firmano.
+> 25%예요. 전부 투명하고 모두 무엇에 서명하는지 알아요.
+LUCA: E il nostro caso?
+> 우리 경우는요?
+CAMILLA: Immagina che il premio non sia calcolato sul martello ma sulla stima alta del catalogo.
+> 프리미엄이 망치 가격이 아니라 카탈로그의 높은 추정가에 대해 계산된다고 상상해 봐요.
+DARIO: Facciamo un esempio con i numeri?
+> 숫자로 예를 들어 볼까요?
+CAMILLA: Il lotto si aggiudica a quarantotto, ma la stima alta era sessantasei: la casa incassa il premio su sessantasei.
+> 낙찰이 48인데 높은 추정가는 66이었어요. 경매사는 66에 대해 프리미엄을 받아요.
+LUCA: Il compratore paga il premio su un quadro che non ha comprato. Ma chi fa la stima alta, qui?
+> 구매자는 사지 않은 그림의 프리미엄을 내는 셈이네요. 그런데 여기서는 높은 추정을 누가 하죠?
+DARIO: Il mercato: l'indice viene da una banca dati pubblica e indipendente. Nessun perito disonesto stima alto.
+> 시장이에요. 지수는 공개적이고 독립적인 데이터베이스에서 와요. 높게 추정하는 부정직한 감정가는 없어요.
+MARIA: Un'asta ha un catalogo pubblico, con il premio in prima pagina. Qui il prospetto lo nasconde sotto un nome neutro.
+> 경매에는 첫 쪽에 프리미엄이 적힌 공개 카탈로그가 있어요. 여기선 설명서가 그걸 중립적인 이름 아래 숨겨요.
+CAMILLA: Sembra un'asta dove il catalogo stampa il sei per cento e al banco si paga il venticinque.
+> 카탈로그엔 6%로 인쇄돼 있는데 창구에서는 25%를 내는 경매 같아요.
+DARIO: Ora il foglio mi fa sorridere: ho quantificato il fantasma trimestre per trimestre. È la fee del contratto meno quella del riepilogo.
+> 이제 시트가 저를 웃게 만들어요. 유령을 분기별로 정량화했어요. 계약 수수료에서 요약본 수수료를 뺀 값이에요.
+MARIA: Leggi i numeri in migliaia di euro: io li scrivo.
+> 숫자를 천 유로 단위로 읽어요. 제가 적을게요.
+DARIO: Primo trimestre del test, quattrocentoventi. Secondo, duecentoquindici. Terzo, centocinquantasei.
+> 테스트 첫 분기 420, 둘째 215, 셋째 156이에요.
+LUCA: Scritti. Vai avanti, Dario.
+> 적었어. 계속해, 다리오.
+DARIO: Il quarto, con indice lordo cinquantotto e prezzo pagato fermo a quarantotto: ottocentosettantasei.
+> 넷째는 총액 지수 58에 지급 가격이 48에서 멈춘 분기로 876이에요.
+LUCA: Un bel salto! E il quinto?
+> 큰 점프네! 다섯째는?
+DARIO: Quinto, lordo sessantasei e pagato sempre quarantotto: un milione e centosessantanove.
+> 다섯째는 총액 66에 지급은 여전히 48인 분기로 1,169예요.
+MARIA: Segnato. E gli ultimi tre?
+> 적었어요. 마지막 셋은요?
+DARIO: Sesto, settecentoottantuno. Settimo, cinquecentotrentaquattro. Ottavo, quattrocentodiciassette.
+> 여섯째 781, 일곱째 534, 여덟째 417이에요.
+MARIA: Sommo con la calcolatrice: circa quattro milioni e cinquecentosettantamila euro in otto trimestri.
+> 계산기로 합산할게요. 여덟 분기에 약 457만 유로예요.
+LUCA: Mezzo milione a trimestre, ma con due trimestri sopra gli ottocentomila e uno oltre il milione.
+> 분기당 50만 정도인데 두 분기는 80만을 넘고 그중 하나는 100만도 넘네요.
+DARIO: Ora la scomposizione. Circa un milione viene dal fatto che la fee è calcolata prima del cap.
+> 이제 분해예요. 약 100만은 수수료가 상한 이전에 계산되기 때문이에요.
+MARIA: E il resto della somma?
+> 나머지 금액은요?
+DARIO: Circa tre milioni e mezzo dall'aliquota, due e mezzo contro uno e mezzo. Dal lag quasi niente: un ventesimo di milione.
+> 약 350만은 비율, 곧 2.5 대 1.5에서 와요. 시차에서는 거의 안 와요. 100만의 20분의 1이죠.
+CAMILLA: Il lag non pesa niente? Mi sorprende: se non cambia il totale, deve fare qualcos'altro.
+> 시차가 영향이 없다고요? 놀랍네요. 총액을 바꾸지 않는다면 다른 일을 하는 게 틀림없어요.
+DARIO: Il lag è il tempo di lievitazione: non cambia quanto pane c'è, ma quando lo puoi vendere.
+> 시차는 발효 시간이에요. 빵이 얼마나 되는지는 안 바꾸지만 언제 팔 수 있는지를 바꿔요.
+LUCA: Cioè dà un vantaggio: chi conosce l'indice di oggi sa con sei mesi di anticipo quanto sarà la fee.
+> 그러니까 이점을 주는 거네요. 오늘의 지수를 아는 사람은 6개월 앞서 수수료가 얼마일지 알아요.
+MARIA: E può spostare i soldi o firmare un nuovo contratto prima degli altri.
+> 그리고 다른 사람들보다 먼저 돈을 옮기거나 새 계약에 서명할 수 있어요.
+DARIO: Lo scrivo come «ipotesi del vantaggio informativo».
+> «정보 우위 가설»로 적을게요.
+LUCA: Livello C: non vedo ancora nessuno che la stia usando.
+> C등급이야. 아직 아무도 그걸 쓰는 걸 못 봤으니까.
 
 # SCENE 8 — SENSIBILITÀ E GRADI
-VITTORIA: Sono entrata al momento giusto, mi pare: nessuno sta dicendo «è provato». Dario, la domanda che ti faccio ogni volta che mi mostri un modello: se mi sveglio domani e il foglio è stato cambiato da qualcuno che non ti piace, cosa cambia nella conclusione? Voglio sapere quanto è fragile.
-> 때를 잘 맞춰 들어왔네요. 아무도 «증명됐다»고 말하지 않으니까요. 다리오, 모델을 보여 줄 때마다 하는 질문이에요. 내일 아침 일어났는데 누군가 네가 싫어하는 사람이 시트를 바꿨다면 결론에서 뭐가 달라지죠? 얼마나 취약한지 알고 싶어요.
-DARIO: È una domanda da analisi di sensibilità, e la sto già facendo: sposto un parametro alla volta, tengo fermi gli altri e guardo il totale dei quattro milioni e mezzo. Se il volume scende del dieci per cento, il totale scende a quattro virgola uno; se sale del dieci, sale a cinque. Se il coefficiente va da ottantotto a novantasei, il totale resta tra quattro virgola quattro e quattro virgola sette.
-> 민감도 분석의 질문이고 이미 하고 있어요. 매개변수를 한 번에 하나씩 옮기고 나머지는 고정한 채 450만 유로 남짓의 총액을 봐요. 물량이 10% 줄면 총액은 4.1, 10% 늘면 5.0까지 가요. 계수가 88에서 96 사이를 오가면 총액은 4.4와 4.7 사이에 남아요.
-MARIA: E il cap? Lo abbiamo visto due volte a quarantotto, ma se il contratto vero avesse un cap di quarantacinque o cinquantadue, e il prospetto avesse arrotondato, la conclusione starebbe in piedi?
-> 상한은요? 두 번 48로 봤지만 진짜 계약의 상한이 45나 52이고 설명서가 반올림했다면 결론이 서 있을까요?
-DARIO: Provato anche questo: con un cap a quarantacinque il totale è quattro virgola sei otto, con un cap a cinquantadue è quattro virgola quattro tre. Cambia di poche centinaia di migliaia, e non cambia il segno, cioè il fantasma resta positivo e resta dove ci si aspetta. L'unico parametro che può spostare la risposta davvero è il volume, e lì ho il numero che mi tiene sveglio: i tre per cento in meno misurati al terminale di Ras Marsa.
-> 이것도 시험했어요. 상한이 45면 총액이 4.68, 52면 4.43이에요. 수십만 정도만 바뀌고 부호는 안 바뀌어요. 곧 유령은 양수로 남고 예상한 자리에 남아요. 답을 정말 움직일 수 있는 매개변수는 물량뿐이고, 거기엔 저를 깨어 있게 하는 숫자가 있어요. 라스 마르사 터미널에서 측정된 3% 부족분이에요.
-LUCA: Il tre per cento dei miei appunti di Marwan: la bilancia segna meno di quanto viene fatturato, e non sappiamo se è una taratura o una scelta. Io lo metto come limite due: se i volumi reali sono più bassi del dichiarato, le cifre scendono di pochissimo, ma se la fee si calcola sul fatturato e non sul misurato, la fee resta com'è, e la gobba si alza.
-> 마르완에 대한 제 메모의 3%예요. 저울이 청구된 것보다 적게 가리키는데 교정 문제인지 선택인지 몰라요. 저는 이걸 한계 2로 적을게요. 실제 물량이 신고보다 적으면 수치는 아주 조금 내려가지만, 수수료가 측정량이 아니라 청구량으로 계산되면 수수료는 그대로여서 혹은 올라가요.
-CAMILLA: Mi sembra un buon momento per mettere le etichette, come in un archivio dopo un restauro: che cosa abbiamo visto, che cosa abbiamo dedotto, che cosa non sappiamo. La parola «A» per le cose viste da due fonti, «B» per una fonte seria o un modello che regge, «C» per voci e ipotesi. Nessuna lettera più grande di quella che si merita.
-> 복원 뒤 기록보관소에서처럼 라벨을 붙일 좋은 때 같아요. 무엇을 봤는지, 무엇을 추론했는지, 무엇을 모르는지요. 두 출처가 본 것은 «A», 진지한 출처 하나나 버티는 모델은 «B», 소문과 가설은 «C». 어떤 글자도 자격보다 크지 않게요.
-GRAZIANI: Vorrei suggerire anche la grammatica delle conclusioni, perché la grammatica è la prima linea difensiva di un analista: scrivete «osservazione, non conclusione», e fate una colonna «che cosa mi farebbe cambiare idea». È una domanda che, in tribunale, il giudice fa all'esperto prima di tutte le altre, e chi non sa rispondere non è un esperto, è un tifoso.
-> 결론의 문법도 제안하고 싶어요. 문법은 분석가의 첫 방어선이니까요. «관찰이지 결론이 아니다»라고 쓰고 «무엇이 내 생각을 바꾸게 하는가»라는 열을 만드세요. 법정에서 판사가 전문가에게 다른 어떤 질문보다 먼저 하는 질문이고, 답하지 못하는 사람은 전문가가 아니라 응원단이에요.
-DARIO: «Che cosa mi farebbe cambiare idea» sul fantasma: se la voce «altri oneri» fosse spiegata da un documento con un'altra natura, per esempio una tassa portuale o un contratto di servizio con un soggetto vero. Oppure se la serie dei prezzi del prospetto fosse rivista dal revisore. Oppure, se arrivasse un quarto trimestre del test in cui l'indice è altissimo e il resto non sale: allora il fantasma perderebbe la sua gobba.
-> «유령에 대해 무엇이 내 생각을 바꾸게 하는가»는, «기타 비용»이 다른 성격의 문서, 예를 들어 항만세나 실체가 있는 상대와의 용역 계약으로 설명되는 경우예요. 또는 설명서의 가격 시리즈를 감사인이 수정하는 경우예요. 아니면 지수가 매우 높은데도 잔차가 오르지 않는 테스트 분기가 새로 나오면 유령은 혹을 잃어요.
-VITTORIA: Mi piace che tu abbia scritto la porta di uscita prima di quella di ingresso: è la differenza tra un analista e un avvocato difensore di se stesso. Allora, grazie a Camilla, avete le lettere. Proviamo a metterle, ad alta voce, sul tabellone, e non voglio sentire nessuno dire «direi che è certo».
-> 입구보다 출구를 먼저 적어 둔 점이 마음에 들어요. 분석가와 자기 자신의 변호인의 차이예요. 그럼 카밀라 덕에 글자가 생겼으니 소리 내어 게시판에 붙여 봐요. 누구도 «확실하다고 해도 되겠어요»라고 말하는 건 듣고 싶지 않아요.
-MARIA: Allora: cap a quarantotto, livello A. Lag di sei mesi, livello B, perché il campione è piccolo ma il test di verifica ha tenuto. Floor a ventidue, livello C, perché nessun dato lo tocca. Coefficiente novantadue e differenziale uno e ottanta, livello B con margine. Il fantasma nella sua forma, livello B; il nome del destinatario, livello C.
-> 그럼요. 상한 48, A등급. 6개월 시차, B등급, 표본은 작지만 검증 시험이 버텼으니까요. 하한 22, C등급, 닿는 데이터가 없으니까요. 계수 92와 차액 1.80, 오차 범위가 있는 B등급. 형태로서의 유령, B등급. 수취인의 이름은 C등급이에요.
-LUCA: Ci aggiungo una riga che a me serve come pane: «Valore stimato totale del fantasma in otto trimestri, quattro virgola sei milioni, intervallo quattro virgola uno-cinque virgola zero, livello B». Un numero con un intervallo è un numero che sa di non essere un dio.
-> 저에게 빵처럼 필요한 줄을 하나 더해요. «여덟 분기 유령의 추정 총액 460만, 범위 410만~500만, B등급». 범위가 있는 숫자는 자기가 신이 아님을 아는 숫자예요.
-DARIO: E io metto in alto, a lettere cubitali, la frase con cui ogni pagina deve cominciare: «Questa è un'osservazione, non una conclusione». Se qualcuno la taglia, lo si vede subito, perché il foglio, senza quella riga, sembra un volantino elettorale.
-> 그리고 저는 위쪽에 큼직한 글씨로 모든 쪽이 시작해야 하는 문장을 적어요. «이것은 관찰이지 결론이 아니다.» 누가 지우면 바로 보여요. 그 줄이 없으면 시트가 선거 전단처럼 보이니까요.
-GRAZIANI: Aggiungo che il file ha già un nome ragionevole, con data e ora, e che prima di domani mattina le chiedo la cronologia dei salvataggi con l'indicazione di chi ha toccato che cosa. La catena di custodia vale anche per i fogli di calcolo: un modello è come una ricetta di famiglia, vale finché si sa chi l'ha scritta.
-> 파일에는 이미 날짜와 시각이 붙은 합리적인 이름이 있고, 내일 아침까지 누가 무엇을 건드렸는지 표시된 저장 이력을 요청하겠어요. 연속성은 스프레드시트에도 적용돼요. 모델은 집안 레시피 같아서 누가 썼는지 아는 한에서만 값어치가 있어요.
+VITTORIA: Sono entrata al momento giusto: nessuno dice «è provato». Dario, se domani qualcuno cambia il foglio, che cosa cambia nella conclusione?
+> 때를 잘 맞춰 들어왔네요. 아무도 «증명됐다»고 말하지 않으니까요. 다리오, 내일 누군가 시트를 바꾸면 결론에서 뭐가 달라지죠?
+DARIO: È un'analisi di sensibilità, e la faccio già. Sposto un parametro alla volta, tengo fermi gli altri.
+> 민감도 분석이고 이미 하고 있어요. 매개변수를 하나씩 움직이고 나머지는 고정해요.
+VITTORIA: E guardi che cosa?
+> 그래서 뭘 보죠?
+DARIO: Il totale dei quattro milioni e mezzo. Con il volume meno dieci per cento, quattro virgola uno; più dieci, cinque.
+> 450만 남짓의 총액이요. 물량이 10% 줄면 4.1, 10% 늘면 5.0이에요.
+MARIA: E se cambia il coefficiente?
+> 계수가 바뀌면요?
+DARIO: Tra ottantotto e novantasei, il totale resta tra quattro virgola quattro e quattro virgola sette.
+> 88에서 96 사이면 총액은 4.4와 4.7 사이에 남아요.
+LUCA: E se il cap fosse quarantacinque o cinquantadue, e il prospetto avesse arrotondato?
+> 상한이 45나 52이고 설명서가 반올림했다면요?
+DARIO: Provato: con quarantacinque il totale è quattro virgola sei otto, con cinquantadue quattro virgola quattro tre. Il fantasma resta positivo.
+> 시험했어요. 45면 총액 4.68, 52면 4.43이에요. 유령은 양수로 남아요.
+VITTORIA: Quale parametro può spostare davvero la risposta?
+> 답을 정말 움직일 수 있는 매개변수는 뭐죠?
+DARIO: Il volume: il tre per cento in meno misurato al terminale di Ras Marsa mi tiene sveglio.
+> 물량이에요. 라스 마르사 터미널에서 측정된 3% 부족분이 저를 깨어 있게 해요.
+LUCA: Sono i miei appunti su Marwan: la bilancia segna meno di quanto viene fatturato. Lo scrivo come limite due.
+> 마르완에 대한 제 메모예요. 저울이 청구된 것보다 적게 가리켜요. 한계 2로 적을게요.
+MARIA: Perché è un limite?
+> 왜 한계예요?
+LUCA: Se la fee si calcola sul fatturato e non sul misurato, la gobba si alza.
+> 수수료가 측정량이 아니라 청구량으로 계산되면 혹이 올라가요.
+CAMILLA: Mettiamo le etichette, come in un archivio dopo un restauro: visto, dedotto, non sappiamo.
+> 복원 뒤 기록보관소처럼 라벨을 붙여요. 본 것, 추론한 것, 모르는 것으로요.
+VITTORIA: E come le distribuiamo, le lettere?
+> 그럼 글자는 어떻게 나누죠?
+CAMILLA: «A» per ciò che vedono due fonti, «B» per una fonte seria o un modello che regge, «C» per voci e ipotesi.
+> 두 출처가 본 것은 «A», 진지한 출처 하나나 버티는 모델은 «B», 소문과 가설은 «C»예요.
+MARIA: E qual è la regola?
+> 규칙은 뭐예요?
+CAMILLA: Nessuna lettera più grande di quella che si merita.
+> 어떤 글자도 자격보다 크지 않게요.
+GRAZIANI: Suggerisco la grammatica delle conclusioni: «osservazione, non conclusione», e una colonna «che cosa mi farebbe cambiare idea».
+> 결론의 문법을 제안해요. «관찰이지 결론이 아니다», 그리고 «무엇이 내 생각을 바꾸게 하는가» 열이에요.
+LUCA: Perché proprio quella colonna?
+> 왜 하필 그 열이죠?
+GRAZIANI: In tribunale il giudice la chiede per prima all'esperto. Chi non sa rispondere non è un esperto, è un tifoso.
+> 법정에서 판사가 전문가에게 가장 먼저 묻는 질문이에요. 답하지 못하는 사람은 전문가가 아니라 응원단이에요.
+DARIO: Sul fantasma, che cosa mi farebbe cambiare idea? Una tassa portuale, o un contratto di servizio con un soggetto vero.
+> 유령에 대해 무엇이 내 생각을 바꾸게 할까요? 항만세나 실체 있는 상대와의 용역 계약이에요.
+MARIA: Hai altri motivi per cambiare idea?
+> 생각을 바꿀 다른 이유도 있나요?
+DARIO: Una revisione dei prezzi da parte del revisore. Oppure un trimestre con indice altissimo e resto che non sale.
+> 감사인의 가격 수정이요. 아니면 지수가 매우 높은데 잔차가 오르지 않는 분기요.
+VITTORIA: Mi piace che tu abbia scritto l'uscita prima dell'ingresso. Ora le lettere, ad alta voce: niente «direi che è certo».
+> 입구보다 출구를 먼저 적은 점이 마음에 들어요. 이제 글자를 소리 내어 읽어요. «확실하다고 해도 되겠어요»는 금지예요.
+MARIA: Cap a quarantotto, livello A. Lag di sei mesi, livello B: campione piccolo, ma la verifica ha retto.
+> 상한 48, A등급. 6개월 시차, B등급. 표본은 작지만 검증이 버텼어요.
+LUCA: E il floor a ventidue?
+> 하한 22는요?
+MARIA: Floor a ventidue, livello C: nessun dato lo tocca. Coefficiente e differenziale, livello B con margine.
+> 하한 22, C등급. 닿는 데이터가 없어요. 계수와 차액은 오차 범위가 있는 B등급.
+CAMILLA: E il fantasma, che livello ha?
+> 유령은 몇 등급이에요?
+MARIA: Nella sua forma, livello B. Il nome del destinatario, livello C.
+> 형태로서는 B등급. 수취인의 이름은 C등급이에요.
+LUCA: Aggiungo: «Fantasma stimato in otto trimestri, quattro virgola sei milioni, intervallo quattro virgola uno-cinque, livello B».
+> 덧붙일게요. «여덟 분기 유령 추정 460만, 범위 410만~500만, B등급».
+VITTORIA: E perché anche l'intervallo?
+> 범위는 왜 같이 적죠?
+LUCA: Un numero con un intervallo è un numero che sa di non essere un dio.
+> 범위가 있는 숫자는 자기가 신이 아님을 아는 숫자예요.
+DARIO: In alto scrivo in grande: «Questa è un'osservazione, non una conclusione». Senza quella riga il foglio sembra un volantino elettorale.
+> 위쪽에 큼직하게 적을게요. «이것은 관찰이지 결론이 아니다.» 그 줄이 없으면 시트가 선거 전단처럼 보여요.
+GRAZIANI: Il file ha già data e ora nel nome. Domattina voglio la cronologia dei salvataggi: la catena di custodia vale anche qui.
+> 파일 이름에 이미 날짜와 시각이 있어요. 내일 아침 저장 이력을 원해요. 연속성은 여기에도 적용돼요.
 
 # SCENE 9 — IL CAPITANO AL TELEFONO
-VITTORIA: Il capitano Venturi ci ha dato un quarto d'ora alle quattro, e io propongo di non sprecarlo. Metto il vivavoce e per correttezza dico a tutti che questa telefonata non è registrata, e che chi parla lo fa a titolo di consiglio di metodo, non di indicazione investigativa. Capitano, buonasera, ci sentiamo bene?
-> 벤투리 대위가 4시에 15분을 내줬으니 낭비하지 않는 게 좋겠어요. 스피커폰을 켜고 공정함을 위해 모두에게 말해 두죠. 이 통화는 녹음되지 않고, 말하는 이는 수사 지시가 아니라 방법론 조언으로 말합니다. 대위님, 안녕하세요, 잘 들리나요?
-VENTURI: Buonasera, dottoressa, vi sento benissimo e vi sento anche mangiare i resti di un maritozzo, il che mi dà un'idea dell'allegria del gruppo. Prima di cominciare, una premessa personale: prima di occuparmi di arte e di valutazioni, ho passato nove anni nelle verifiche fiscali, alle sezioni che aprono le scatole delle aziende, quindi sono abituata a leggere le note integrative alle tre di notte con un caffè tiepido.
-> 안녕하세요, 국장님. 아주 잘 들리고 마리토초 남은 걸 드시는 소리도 들려서 모임의 분위기를 알겠네요. 시작 전에 개인적인 전제를 하나 말씀드릴게요. 미술과 평가를 다루기 전에 9년을 세무조사 부서에서 보냈어요. 회사들의 상자를 여는 부서요. 그래서 새벽 3시에 미지근한 커피로 주석서를 읽는 일에 익숙해요.
-DARIO: Capitano, io sono Dario Fiore, e le dico che ho appena avuto una piccola emozione: lei è la prima persona che confessa di leggere le note integrative per piacere. Le descrivo in due frasi il nostro modello: otto trimestri di prezzi, un lag stimato in sei mesi, e un resto di «altri oneri» che ha la forma di una commissione calcolata sul lordo.
-> 대위님, 저는 다리오 피오레예요. 방금 작은 감동을 받았어요. 주석서를 즐겨 읽는다고 고백한 첫 분이세요. 우리 모델을 두 문장으로 설명할게요. 여덟 분기의 가격, 6개월로 추정한 시차, 그리고 총액 기준 수수료의 모양을 한 «기타 비용» 잔차예요.
-VENTURI: Fermi un istante, dottor Fiore, perché la prima cosa che chiedevo a una collega in una verifica era sempre questa: quanto ti fidi dei numeri che hai in mano? Mi dica che cosa è un fatto, che cosa è una sua ricostruzione, e che cosa è una frase detta da qualcuno. Perché dalla mia parte, su un foglio di calcolo, nessuno apre un procedimento: lo si apre sui documenti acquisiti per vie formali.
-> 잠깐만요, 피오레 박사님. 조사에서 동료에게 늘 가장 먼저 묻던 게 이거였어요. 손에 든 숫자를 얼마나 믿나요? 무엇이 사실이고 무엇이 재구성이고 무엇이 누군가가 한 말인지 말해 주세요. 제 쪽에서는 스프레드시트 하나로 절차를 열지 않고 공식 경로로 확보한 문서로 열거든요.
-MARIA: Il fatto è nel prospetto di un prestito obbligazionario e nell'indice pubblico. La ricostruzione è il modello, che riproduce i prezzi con trenta centesimi di errore e ha superato un test su tre trimestri tenuti fuori. La frase detta, per ora, è il ricordo di un nostro collega sull'articolo nove, che il modello conferma ma non sostituisce.
-> 사실은 회사채 발행 설명서와 공개 지수에 있어요. 재구성은 모델이고 가격을 30센트 오차로 재현하며 따로 빼 둔 세 분기 시험을 통과했어요. 말해진 문장은 지금으로서는 우리 동료의 9조에 대한 기억이고, 모델이 확인하지만 대체하지는 않아요.
-VENTURI: Bene, la classificazione la trovo seria, e le dico perché la parola «prospetto» mi interessa: quel documento ha un revisore, e un revisore, se ha scritto «senza rilievi», ha firmato anche su quello che non ha chiesto. Chiedo: la voce «altri oneri» ha una nota con spiegazione, o è semplicemente una riga con un numero?
-> 좋아요, 분류가 진지하네요. «설명서»라는 단어가 왜 제 관심을 끄는지 말씀드릴게요. 그 문서에는 감사인이 있고, 감사인이 «적정 의견»을 썼다면 묻지 않은 부분에도 서명한 거예요. 질문할게요. «기타 비용»에는 설명 주석이 있나요, 아니면 숫자만 있는 줄인가요?
-DARIO: Una riga con un numero e una nota che dice «oneri vari non significativi singolarmente», e la parte curiosa è che «vari» si somma a un quinto dei costi. In una cucina, sarebbe come scrivere «spezie varie» e farne dipendere metà del sapore.
-> 숫자가 있는 한 줄이고 «개별적으로는 중요하지 않은 여러 비용»이라는 주석이 있어요. 신기한 건 «여러 비용»을 합치면 총비용의 5분의 1이라는 점이에요. 부엌에서 «여러 향신료»라고 쓰고 맛의 절반을 거기 거는 것과 같아요.
-VENTURI: Nella mia vita precedente questo si chiamava «voce residuale rilevante», ed è il genere di riga che un ispettore sottolinea due volte con la matita. Non perché sia illecita, ma perché è il posto più comodo per far stare insieme cose che non dovrebbero stare insieme. Lo dico con prudenza: una riga così non è una prova, è un invito a chiedere i documenti.
-> 제 전 직업에서는 이걸 «중요한 잔여 항목»이라 불렀고, 조사관이 연필로 두 번 밑줄 긋는 종류의 줄이에요. 불법이라서가 아니라 함께 있으면 안 되는 것들을 한곳에 두기에 가장 편한 자리라서요. 신중하게 말하는데, 이런 줄은 증거가 아니라 문서를 요구하라는 초대장이에요.
-GRAZIANI: Capitano, una domanda tecnica che pongo da avvocato: se una società paga una commissione di intermediazione a una fondazione, senza una prestazione collegata, come la guarda un ispettore? Con il termine che userebbe lei, perché voglio scrivere la parola giusta nella nostra nota.
-> 대위님, 변호사로서 기술적 질문을 하나 할게요. 회사가 연결된 용역 없이 재단에 중개 수수료를 낸다면 조사관은 그걸 어떻게 보나요? 우리 메모에 맞는 단어를 쓰고 싶으니 대위님이 쓰실 용어로 말씀해 주세요.
-VENTURI: Con tre domande in fila, avvocato: primo, c'è un servizio reale e documentato, cioè una prestazione che si può descrivere? Secondo, il compenso è proporzionato al servizio e a quanto il mercato paga per cose simili? Terzo, il costo è «inerente» all'attività dell'impresa, cioè serve a produrre il reddito? Se la risposta alla prima è no, le altre due diventano molto scomode.
-> 변호사님, 세 질문을 연달아 해요. 첫째, 설명할 수 있는 실제로 문서화된 용역이 있는가. 둘째, 보수가 용역과 시장이 비슷한 일에 치르는 값에 비례하는가. 셋째, 비용이 기업 활동에 «관련성», 곧 소득을 만드는 데 쓰였는가. 첫 대답이 «아니오»라면 나머지 둘은 아주 불편해져요.
-LUCA: Capitano, una cosa che a me preme: non vogliamo nominare nessuno, non vogliamo scrivere nei documenti una parola che non si possa difendere. Che cosa suggerisce a chi vuole raccontare un'asimmetria come questa senza dire «hanno nascosto soldi»?
-> 대위님, 저에게 중요한 게 있어요. 누구도 지명하고 싶지 않고 방어할 수 없는 단어를 문서에 쓰고 싶지 않아요. 이런 비대칭을 «돈을 숨겼다»고 말하지 않고 이야기하려는 사람에게 뭘 권하세요?
-VENTURI: Descriva la differenza, dottor Benedetti, e non il movente. «Il documento A indica tre mesi, il documento B indica sei; la commissione A è l'uno e mezzo sul pagato, la commissione B è il due e mezzo sul lordo, e i prezzi pagati seguono B». Questa è una frase che regge in qualunque aula, perché un fatto non ha bisogno di aggettivi e un aggettivo non ha mai vinto una causa.
-> 동기가 아니라 차이를 서술하세요, 베네데티 박사님. «문서 A는 3개월, 문서 B는 6개월을 표시하고, 수수료 A는 지급액의 1.5%, 수수료 B는 총액의 2.5%이며 지급된 가격은 B를 따른다.» 어느 법정에서도 통하는 문장이에요. 사실에는 형용사가 필요 없고 형용사가 소송을 이긴 적은 없으니까요.
-VITTORIA: La ringrazio, capitano, e le chiedo, come ultima cosa, che cosa dovremmo portare a lei se vogliamo che il suo ufficio guardi il fascicolo senza che nessuno di noi debba chiedere favori. Non intendo una scorciatoia, intendo il modo corretto di far arrivare una cosa sul tavolo giusto.
-> 감사합니다, 대위님. 마지막으로 여쭐게요. 우리 중 누구도 호의를 청하지 않고 대위님 사무실이 서류철을 보게 하려면 뭘 가져가야 하죠? 지름길이 아니라 올바른 방식으로 맞는 책상 위에 물건이 도착하게 하는 법이에요.
-VENTURI: Un'informativa scritta, firmata, con le fonti elencate, e con la distinzione tra ciò che è pubblico e ciò che è un ricordo. Aggiunga la richiesta del documento «fonte» della sintesi fiscale, perché a me serve sapere quale testo è stato consegnato alla verifica di quattro anni fa. Se lo ottiene per via formale, io riconosco una pista, e non più una suggestione.
-> 출처를 열거하고 공개된 것과 기억을 구분한 서명된 서면 보고서요. 세무 요약본의 «원천» 문서를 요구하는 것도 덧붙이세요. 4년 전 조사에 어떤 텍스트가 제출됐는지 알아야 하니까요. 공식 경로로 얻으면 저는 암시가 아니라 단서를 알아봐요.
-VENTURI: E un'ultima cosa, che non è un consiglio di metodo ma di mestiere: se un numero le sembra troppo bello per essere sbagliato, lo faccia controllare a una persona che non ha partecipato al lavoro, perché la prima regola dell'ispettore è che l'occhio che ha costruito il quadro non vede più i tasselli.
-> 마지막으로 방법론이 아니라 직업의 조언이에요. 숫자가 틀리기엔 너무 아름다워 보이면 작업에 참여하지 않은 사람에게 검토하게 하세요. 조사관의 첫 규칙은 그림을 만든 눈은 더 이상 조각들을 보지 못한다는 거예요.
-DARIO: Segnato, e in rosso: «farlo controllare da qualcuno che non c'era». Propongo la dottoressa Greco dell'Archivio di Stato, che di numeri non sa niente ma di tempo sì, oppure il mio vecchio professore di statistica, che mi ha già detto una volta «Fiore, tu tendi a innamorarti delle code».
-> 적어 뒀어요, 빨간색으로요. «거기 없던 사람에게 검토시키기». 숫자는 모르지만 시간은 아는 국립 기록보관소의 그레코 박사님이나, 예전에 «피오레, 너는 꼬리 부분에 반하는 경향이 있어»라고 한 적 있는 통계학 교수님을 제안해요.
-VENTURI: La statistica è un'ottima idea, e il suo professore ha ragione: le code sono molto seducenti, ma di solito sono le prime a rompersi. Vi saluto con una frase che ripeto ai miei: «dove c'è un numero strano, c'è sempre una persona che lo ha scelto, ma non sempre una persona che lo ha rubato». Buon lavoro, e che il fantasma resti un'ipotesi.
-> 통계학은 좋은 생각이고 교수님 말씀이 맞아요. 꼬리는 아주 매혹적이지만 보통 가장 먼저 부러져요. 제 부하들에게 되풀이하는 문장으로 인사드려요. «이상한 숫자가 있는 곳에는 늘 그것을 고른 사람이 있지만 언제나 훔친 사람이 있는 건 아니다.» 좋은 작업 되세요. 유령이 가설로 남기를요.
+VITTORIA: Metto il vivavoce. Capitano, buonasera, mi sente? Questa telefonata non è registrata: parliamo di metodo, non di indagini.
+> 스피커폰을 켤게요. 대위님, 안녕하세요, 들리세요? 이 통화는 녹음되지 않아요. 수사가 아니라 방법론을 얘기해요.
+VENTURI: Buonasera, dottoressa, vi sento benissimo. Una premessa: ho passato nove anni nelle verifiche fiscali, a leggere note integrative alle tre di notte.
+> 안녕하세요, 국장님. 아주 잘 들려요. 전제를 하나 말씀드리면 9년을 세무조사 부서에서 새벽 3시에 주석서를 읽으며 보냈어요.
+DARIO: Sono Dario Fiore, capitano. Il nostro modello in due frasi: otto trimestri di prezzi e un lag stimato di sei mesi.
+> 대위님, 저는 다리오 피오레예요. 우리 모델을 두 문장으로요. 여덟 분기의 가격과 6개월로 추정한 시차예요.
+VENTURI: E dopo il lag, che cosa trovate?
+> 그리고 시차 다음엔 뭘 찾았죠?
+DARIO: Poi un resto, gli «altri oneri», che ha la forma di una commissione calcolata sul lordo.
+> 그리고 «기타 비용» 잔차가 있는데 총액 기준 수수료의 모양을 하고 있어요.
+VENTURI: Fermi un istante, dottor Fiore. Quanto vi fidate dei numeri che avete in mano?
+> 잠깐만요, 피오레 박사님. 손에 든 숫자를 얼마나 믿나요?
+MARIA: Il fatto è nel prospetto del prestito e nell'indice pubblico. La ricostruzione è il modello: trenta centesimi di errore.
+> 사실은 회사채 설명서와 공개 지수에 있어요. 재구성은 모델이고 오차는 30센트예요.
+VENTURI: E la frase detta da qualcuno?
+> 누군가 한 말은요?
+MARIA: Il ricordo di un nostro collega sull'articolo nove. Il modello lo conferma, ma non lo sostituisce.
+> 우리 동료의 9조에 대한 기억이에요. 모델이 확인하지만 대체하지는 않아요.
+VENTURI: Classificazione seria. Il prospetto mi interessa perché ha un revisore: gli «altri oneri» hanno una spiegazione?
+> 진지한 분류네요. 설명서에는 감사인이 있어서 관심이 가요. «기타 비용»에 설명이 있나요?
+DARIO: Una riga con un numero e la nota «oneri vari non significativi singolarmente». Ma i «vari» sono un quinto dei costi.
+> 숫자 한 줄과 «개별적으로는 중요하지 않은 여러 비용»이라는 주석뿐이에요. 그런데 «여러 비용»이 총비용의 5분의 1이에요.
+VENTURI: Era una «voce residuale rilevante»: l'ispettore la sottolinea due volte. Non è una prova, è un invito a chiedere i documenti.
+> «중요한 잔여 항목»이라 불렀고 조사관이 두 번 밑줄 쳐요. 증거가 아니라 문서를 요구하라는 초대장이에요.
+GRAZIANI: Capitano, una domanda tecnica: se una società paga una commissione a una fondazione senza prestazione collegata, come la guarda un ispettore?
+> 대위님, 기술적 질문이에요. 회사가 연결된 용역 없이 재단에 수수료를 낸다면 조사관은 어떻게 보나요?
+VENTURI: Con tre domande. Primo: c'è un servizio reale e documentato? Secondo: il compenso è proporzionato? Terzo: il costo è «inerente» all'attività dell'impresa?
+> 세 질문으로요. 첫째, 실제로 문서화된 용역이 있나요? 둘째, 보수가 비례하나요? 셋째, 비용이 기업 활동에 «관련성»이 있나요?
+GRAZIANI: E se la prima risposta è no, capitano?
+> 첫 대답이 «아니오»라면요, 대위님?
+VENTURI: Le altre due diventano molto scomode.
+> 나머지 둘은 아주 불편해져요.
+LUCA: Capitano, non vogliamo nominare nessuno né scrivere parole indifendibili. Come raccontiamo un'asimmetria così?
+> 대위님, 누구도 지명하거나 방어할 수 없는 단어를 쓰고 싶지 않아요. 이런 비대칭을 어떻게 이야기하죠?
+VENTURI: Descriva la differenza, dottor Benedetti, e non il movente.
+> 베네데티 박사님, 동기가 아니라 차이를 서술하세요.
+LUCA: In che modo, capitano?
+> 어떻게요, 대위님?
+VENTURI: «Il documento A indica tre mesi, il documento B ne indica sei.»
+> «문서 A는 3개월, 문서 B는 6개월을 표시한다.»
+LUCA: E le due commissioni?
+> 두 수수료는요?
+VENTURI: «La A è l'uno e mezzo sul pagato, la B il due e mezzo sul lordo. I prezzi pagati seguono la B.»
+> «A는 지급액의 1.5%, B는 총액의 2.5%이다. 지급된 가격은 B를 따른다.»
+VITTORIA: Che cosa dovremmo portarle perché il suo ufficio guardi il fascicolo, senza favori?
+> 호의 없이 사무실이 서류철을 보게 하려면 뭘 가져가야 하죠?
+VENTURI: Un'informativa scritta e firmata, con le fonti elencate e la distinzione tra pubblico e ricordo.
+> 출처를 열거하고 공개된 것과 기억을 구분한 서명된 서면 보고서요.
+MARIA: E per la sintesi fiscale?
+> 세무 요약본은요?
+VENTURI: Chieda il documento «fonte»: devo sapere quale testo fu consegnato alla verifica di quattro anni fa.
+> «원천» 문서를 요구하세요. 4년 전 조사에 어떤 텍스트가 제출됐는지 알아야 해요.
+VITTORIA: E se lo otteniamo per via formale?
+> 공식 경로로 얻으면요?
+VENTURI: Allora riconosco una pista, non più una suggestione.
+> 그럼 암시가 아니라 단서로 알아봐요.
+VITTORIA: Un ultimo consiglio, capitano?
+> 마지막 조언이 있을까요, 대위님?
+VENTURI: Se un numero sembra troppo bello per essere sbagliato, lo controlli chi non ha partecipato al lavoro.
+> 숫자가 틀리기엔 너무 아름다워 보이면 작업에 참여하지 않은 사람이 검토하게 하세요.
+CAMILLA: Perché proprio così, capitano?
+> 왜 그런가요, 대위님?
+VENTURI: L'occhio che ha costruito il quadro non vede più i tasselli.
+> 그림을 만든 눈은 더 이상 조각들을 보지 못하니까요.
+DARIO: Segnato in rosso. Propongo la dottoressa Greco dell'Archivio di Stato, o il mio professore di statistica: «Fiore, tu tendi a innamorarti delle code».
+> 빨간색으로 적었어요. 국립 기록보관소의 그레코 박사님이나 «피오레, 너는 꼬리 부분에 반하는 경향이 있어»라고 하신 통계학 교수님을 제안해요.
+VENTURI: Il professore ha ragione: le code sono seducenti, ma di solito sono le prime a rompersi.
+> 교수님 말씀이 맞아요. 꼬리는 매혹적이지만 보통 가장 먼저 부러져요.
+VITTORIA: Grazie, capitano, è stato prezioso.
+> 감사합니다, 대위님. 아주 귀한 시간이었어요.
+VENTURI: Una frase che ripeto ai miei: «dove c'è un numero strano, c'è sempre qualcuno che lo ha scelto».
+> 제 부하들에게 되풀이하는 문장이에요. «이상한 숫자가 있는 곳에는 늘 그것을 고른 사람이 있다.»
+GRAZIANI: «Ma non sempre qualcuno che lo ha rubato», immagino.
+> «하지만 언제나 훔친 사람이 있는 건 아니다», 겠죠.
+VENTURI: Esatto, avvocato. Buon lavoro, e che il fantasma resti un'ipotesi.
+> 맞아요, 변호사님. 좋은 작업 되세요. 유령이 가설로 남기를요.
 
 # SCENE 10 — [일상] IL TELEFONO DA TODI
-TERESA: Luca, tesoro, finalmente! Ho provato a chiamarti all'ora del tuo caffè e mi ha risposto il silenzio, e io ho pensato che ti avessero rapito, poi ho pensato che ti avessero promosso, e a quel punto non so quale delle due cose mi dispiacesse di più. Stai mangiando, o stai solo guardando un piatto con aria professionale?
-> 루카, 아가, 드디어! 네 커피 시간에 전화했는데 침묵만 받았어. 납치됐나 했다가 승진했나 했는데 둘 중 뭐가 더 속상한지 모르겠더라. 먹고 있니, 아니면 직업적인 표정으로 접시만 보고 있니?
-LUCA: Mamma, a pranzo ho mangiato una cacio e pepe che ti avrebbe fatto piangere di invidia, e una coda alla vaccinara con i pinoli, e ho portato a casa due maritozzi con la panna che Marta aveva lasciato al tavolo. Adesso sto bevendo un caffè in una tazza calda, perché in questa città un barista ha finalmente capito l'importanza dei dettagli.
-> 엄마, 점심에는 엄마도 부러워서 울었을 카초 에 페페를 먹었고, 잣 들어간 코다 알라 바치나라도 먹었고, 마르타가 테이블에 두고 간 휘핑크림 마리토초 둘을 집에 가져왔어요. 지금은 따뜻한 잔에 커피를 마시고 있어요. 이 도시의 바리스타가 드디어 디테일의 중요성을 이해했거든요.
-TERESA: Bravo il barista, e brava Marta, che almeno lei gli ricorda che deve mangiare. Qui da noi oggi fa freddo, e io ho fatto la minestra di farro e fagioli con la scorza del parmigiano dentro, come faceva la mia nonna: tuo padre ne ha mangiati tre piatti e poi ha detto che era «un'interpretazione generosa».
-> 훌륭한 바리스타네, 그리고 마르타도 대단해. 적어도 걔는 네가 먹어야 한다는 걸 상기시켜 주잖아. 여기는 오늘 추워서 우리 할머니처럼 파르미자노 껍질을 넣은 파로와 강낭콩 수프를 끓였어. 네 아버지는 세 그릇 먹고 «후한 해석이야»라고 하시더라.
-ALDO: Teresa, dammi il telefono, che il pubblico mi chiama: «Figlio mio, il tempo è fuori dai cardini», dice Amleto, e io oggi ho sentito la frase nella voce del gallo del vicino, che ha cantato alle undici di mattina e alle due di notte, senza un criterio, come un attore che ha dimenticato il copione.
-> 테레사, 전화 줘 봐. 관객이 날 부르잖아. «내 아들아, 시간이 경첩에서 빠졌다.» 햄릿이 하는 말이에요. 오늘 이웃집 수탉 소리에서 그 문장이 들렸어요. 아침 11시와 새벽 2시에 아무 기준 없이 울더라고요. 대본을 잊은 배우처럼요.
-LUCA: Papà, che coincidenza, perché oggi tutti qui a Roma parliamo di un orologio che non va con gli altri: ce n'è uno in un contratto, e sembra giusto, però avanza di sei mesi in un punto e di tre in un altro. Se vuoi, ti racconto la storia come una scena a due personaggi.
-> 아빠, 마침 우연이네요. 오늘 이곳 로마에서 우리는 다른 시계들과 맞지 않는 시계 얘기를 하고 있어요. 계약서 안에 하나 있는데 정확해 보이지만 어떤 곳에서는 6개월, 다른 곳에서는 3개월 앞서 가요. 괜찮으면 두 인물의 장면으로 이야기해 드릴게요.
-ALDO: Io adoro le scene a due personaggi, perché hanno sempre una pausa, e la pausa è la parte in cui il pubblico capisce. Ti racconto una cosa vera: al Teatro dei Nobili, per il «Misantropo», avevamo in scena un orologio a pendolo che andava avanti di dieci minuti. Lo regolava Quirino e lo avanzava di nascosto perché gli attori non dovevano accorgersi che lo spettacolo cominciava tardi.
-> 두 인물의 장면은 제가 정말 좋아해요. 늘 쉼이 있고 쉼에서 관객이 이해하니까요. 진짜 이야기를 하나 해 줄게. 노빌리 극장에서 «인간 혐오자» 때 무대에 괘종시계가 있었는데 10분 빨랐어. 키리노가 맞췄고 몰래 앞당긴 거야. 공연이 늦게 시작한다는 걸 배우들이 알아채면 안 되니까.
-TERESA: E poi ci sono i miei orologi: quello della cucina ritarda di quattro minuti, e io lo lascio così perché il pane si ritarda sempre, e così arriva giusto. Un orologio che sbaglia di proposito, Luca, di solito si perdona: l'importante è che sia sempre lo stesso sbaglio, e che non lo regoli qualcuno che ha qualcosa da guadagnarci.
-> 그리고 내 시계들도 있지. 부엌 시계는 4분 늦는데 빵은 늘 늦어지니까 그대로 둬. 그러면 딱 맞게 도착하거든. 일부러 틀리는 시계는 보통 용서돼, 루카. 중요한 건 늘 같은 오차이고, 거기서 이득 볼 사람이 시계를 맞추지 않는 거야.
-LUCA: Mamma, non lo sai, ma hai appena detto la frase migliore della giornata, e domani, se mi permetti, la porto nella riunione come se fosse mia. Per il resto, siete al sicuro? Il gallo ha cantato anche stanotte, e il messaggio «P» di oggi è arrivato alle otto e dieci con un cuoricino che mi sembra l'unico dettaglio che papà non ha corretto.
-> 엄마는 모르시겠지만 방금 오늘 하루의 최고의 문장을 말씀하셨어요. 괜찮다면 내일 회의에 제 것인 양 가져갈게요. 그 외에는 안전하세요? 수탉은 어젯밤에도 울었고 오늘 «P» 문자는 8시 10분에 왔는데 하트가 하나 붙어 있었어요. 아빠가 안 고친 유일한 디테일 같아요.
-TERESA: Il cuoricino l'ho messo io, tuo padre non sa dov'è sul telefono. Qui stiamo bene, Paola e Renato sono due ragazzi d'oro e ieri hanno accompagnato il vicino in paese a prendere le medicine, e tutti pensano che siano nostri nipoti: io mi sento una nonna che nessuno ha mai avuto il coraggio di interrogare.
-> 하트는 내가 붙였어, 네 아버지는 전화기에서 어디 있는지도 모르셔. 우리는 잘 있어. 파올라와 레나토는 황금 같은 아이들이고 어제는 이웃을 동네에 데려가 약을 받아 왔어. 다들 우리 손주인 줄 알아서 나는 아무도 감히 심문하지 못한 할머니가 된 기분이야.
-ALDO: E io mi sento il vecchio «suggeritore» di una compagnia di provincia: dalla buca guardo il paese e so già come finirà la recita. Luca, un'ultima cosa che dico come uomo di teatro: un orologio, in scena, serve a far credere al pubblico che il tempo passa. Chi lo muove sa in anticipo quando cadrà il sipario. Ricordalo, e chiama domani.
-> 그리고 저는 지방 극단의 늙은 «프롬프터»가 된 기분이에요. 구멍에서 마을을 보면 공연이 어떻게 끝날지 이미 알아요. 루카, 연극 사람으로서 마지막으로 하나 말할게. 무대에서 시계는 관객에게 시간이 흐른다고 믿게 하려고 있어. 그걸 움직이는 사람은 막이 언제 내릴지 미리 알아. 기억해 두고 내일 전화해.
-LUCA: Lo ricordo, papà, lo scrivo nella testa nel punto dove tengo le battute che mi servono, e domani ti chiamo prima di mezzogiorno. Un abbraccio a tutti e due, e mamma: dammi la ricetta della minestra, che la faccio fare a Tonino come pagamento di un debito caffè.
-> 기억할게요, 아빠. 필요한 대사를 두는 머릿속 자리에 적어 둘게요. 내일 정오 전에 전화할게요. 두 분 다 안아 드려요. 그리고 엄마, 수프 레시피를 주세요. 토니노에게 커피 외상을 갚는 값으로 만들어 달라고 하게요.
+TERESA: Luca, tesoro, finalmente! Ti ho chiamato all'ora del tuo caffè e mi ha risposto il silenzio.
+> 루카, 아가, 드디어! 네 커피 시간에 전화했는데 침묵만 받았어.
+LUCA: Scusa, mamma, ero in riunione. A pranzo ho mangiato una cacio e pepe da farti piangere di invidia.
+> 미안해요, 엄마, 회의 중이었어요. 점심에 엄마도 부러워서 울 카초 에 페페를 먹었어요.
+TERESA: Ho pensato che ti avessero rapito, poi che ti avessero promosso. Non so cosa mi dispiacesse di più.
+> 납치됐나 했고, 그다음엔 승진했나 했어. 뭐가 더 속상한지 모르겠더라.
+LUCA: Né l'uno né l'altro, mamma. Ho portato a casa due maritozzi di Marta e bevo il caffè in una tazza calda.
+> 둘 다 아니에요, 엄마. 마르타의 마리토초를 둘 가져왔고 지금은 따뜻한 잔에 커피를 마시고 있어요.
+TERESA: Brava Marta, che almeno gli ricorda di mangiare! Qui fa freddo: ho fatto la minestra di farro e fagioli.
+> 마르타 대단하네, 적어도 걔는 네가 먹어야 한다는 걸 상기시켜 주는구나! 여긴 추워서 파로와 강낭콩 수프를 끓였어.
+LUCA: E papà che ne ha detto?
+> 아빠는 뭐라고 하셨어요?
+TERESA: Tre piatti, poi ha detto che era «un'interpretazione generosa».
+> 세 그릇 드시고는 «후한 해석이야»라고 하시더라.
+ALDO: Teresa, dammi il telefono! «Il tempo è fuori dai cardini», dice Amleto.
+> 테레사, 전화 줘 봐! «시간이 경첩에서 빠졌다», 햄릿이 하는 말이지.
+LUCA: Papà, che c'entra Amleto?
+> 아빠, 햄릿이 왜요?
+ALDO: Il gallo del vicino ha cantato alle undici di mattina e alle due di notte, come un attore senza copione.
+> 이웃집 수탉이 아침 11시와 새벽 2시에 울었어. 대본 없는 배우처럼.
+LUCA: Che coincidenza: oggi parliamo di un orologio che avanza di sei mesi in un punto e di tre in un altro.
+> 우연이네요. 오늘 우리는 어떤 곳에서는 6개월, 다른 곳에서는 3개월 앞서 가는 시계 얘기를 하고 있어요.
+ALDO: Al Teatro dei Nobili, per il «Misantropo», avevamo un orologio a pendolo che andava avanti di dieci minuti.
+> 노빌리 극장에서 «인간 혐오자» 할 때 10분 빠른 괘종시계가 무대에 있었어.
+LUCA: Un errore di scena?
+> 무대 실수였어요?
+ALDO: Lo regolava Quirino, di nascosto: gli attori non dovevano accorgersi che lo spettacolo cominciava tardi.
+> 키리노가 몰래 맞췄지. 공연이 늦게 시작한다는 걸 배우들이 알아채면 안 됐으니까.
+TERESA: Il mio orologio di cucina ritarda di quattro minuti e lo lascio così, perché il pane è sempre in ritardo.
+> 내 부엌 시계는 4분 늦는데 그대로 둬. 빵은 늘 늦으니까.
+LUCA: Un orologio che sbaglia apposta?
+> 일부러 틀리는 시계요?
+TERESA: Un orologio che sbaglia di proposito, Luca, di solito si perdona.
+> 일부러 틀리는 시계는, 루카, 보통 용서돼.
+LUCA: A quale condizione si perdona?
+> 어떤 조건에서 용서되죠?
+TERESA: Che sbagli sempre allo stesso modo, e che non lo regoli uno che ha qualcosa da guadagnarci.
+> 늘 같은 방식으로 틀리고, 거기서 이득 볼 사람이 맞추지 않는 거야.
+LUCA: Mamma, è la frase migliore della giornata: domani la porto in riunione come se fosse mia.
+> 엄마, 오늘 하루 최고의 문장이에요. 내일 회의에 제 것인 양 가져갈게요.
+TERESA: Ti perdono, ma voglio i diritti d'autore!
+> 용서해 주지, 하지만 저작권료를 받아야겠다!
+LUCA: Affare fatto. Siete al sicuro? Il messaggio «P» è arrivato alle otto e dieci, con un cuoricino.
+> 거래 성립이에요. 두 분 안전하세요? «P» 문자는 8시 10분에 왔는데 하트가 붙어 있었어요.
+TERESA: Il cuoricino l'ho messo io. Paola e Renato sono due ragazzi d'oro: ieri hanno portato il vicino a prendere le medicine.
+> 하트는 내가 붙였어. 파올라와 레나토는 황금 같은 아이들이야. 어제 이웃을 데리고 약을 받으러 갔어.
+ALDO: In paese tutti credono che siano nostri nipoti, e io mi sento il vecchio suggeritore di una compagnia di provincia.
+> 동네에서는 다들 우리 손주인 줄 알고, 나는 지방 극단의 늙은 프롬프터가 된 기분이야.
+LUCA: Papà, hai un consiglio per me?
+> 아빠, 저한테 조언 있으세요?
+ALDO: In scena l'orologio fa credere al pubblico che il tempo passa. Chi lo muove sa quando cadrà il sipario.
+> 무대에서 시계는 관객에게 시간이 흐른다고 믿게 해. 그걸 움직이는 사람은 막이 언제 내릴지 알아.
+LUCA: Lo ricordo, papà. Domani ti chiamo prima di mezzogiorno. Mamma, dammi la ricetta: la faccio fare a Tonino.
+> 기억할게요, 아빠. 내일 정오 전에 전화할게요. 엄마, 레시피 주세요. 토니노에게 만들어 달라고 할게요.
+TERESA: Mangia, dormi, e non guardare i piatti con aria professionale!
+> 먹고 자고, 접시를 직업적인 표정으로 쳐다보지 마라!
 
 # SCENE 11 — L'OROLOGIO CHE VA AVANTI QUANDO PIOVE
-DARIO: Signore e signori, ultimo test, e lo faccio davanti a tutti perché è uno scenario e non una profezia: se tra sei mesi l'indice di mercato sale a ottanta, cosa succede al prezzo pagato e cosa succede alla fee? Metto ottanta nella cella, premo Invio e guardo la faccia di Vittoria, che è il mio test preferito.
-> 신사 숙녀 여러분, 마지막 시험이에요. 예언이 아니라 시나리오라서 모두 앞에서 해요. 6개월 뒤 시장 지수가 80으로 오르면 지급 가격과 수수료는 어떻게 될까요? 칸에 80을 넣고 엔터를 누르고 가장 좋아하는 시험인 비토리아의 얼굴을 볼게요.
-VITTORIA: La mia faccia, caro, segue il tuo foglio con la precisione di una vecchia orchestra: dimmi i numeri, e io ti dirò se mi viene da sorridere. Ricorda la nuova regola e dimmi anche che cosa non so.
-> 내 얼굴은 낡은 오케스트라의 정확함으로 네 시트를 따라가. 숫자를 말하면 웃음이 나는지 알려 줄게. 새 규칙을 기억하고 내가 모르는 것도 말해 줘.
-DARIO: Il prezzo pagato resta a quarantotto, perché il cap lo tiene, mentre la fee del contratto diventa due milioni e quattrocentomila euro a trimestre, che sono il quattro virgola due per cento del costo del gas. A cento il costo è sempre quarantotto per milione e duecentomila, e la fee arriva a tre milioni, quindi oltre il cinque per cento. Quello che non so è se il mercato salirà.
-> 지급 가격은 상한이 붙들어서 48로 남고, 계약의 수수료는 분기당 240만 유로가 돼요. 가스 비용의 4.2%예요. 100이면 비용은 120만 곱하기 48 그대로이고 수수료는 300만이 돼 5%를 넘어요. 제가 모르는 건 시장이 오를지 여부예요.
-MARIA: E la sintesi fiscale, in quel caso, avrebbe una fee di appena ottocentosessantaquattro mila euro, perché si ferma a un prezzo che non sale. Quindi più il mercato corre, più il riepilogo e il contratto si separano, e l'unico documento che non cambia, in tutte queste prove, è quello che fa sembrare tutto più piccolo.
-> 그 경우 세무 요약본의 수수료는 86만 4천 유로에 불과해요. 오르지 않는 가격에서 멈추니까요. 그러니 시장이 달릴수록 요약본과 계약서는 벌어지고, 이 모든 시험에서 변하지 않는 유일한 문서는 모든 걸 더 작아 보이게 하는 문서예요.
-CAMILLA: Che immagine tremenda: la fee come la cornice di un quadro che il tempo ingrandisce mentre la tela rimane quella. Quando piove, la tela rimane asciutta sotto il tetto, e la cornice assorbe l'acqua e si gonfia. Scusa, Dario, mi hai tolto la metafora.
-> 끔찍한 이미지네요. 수수료는 시간이 키우는 그림의 액자고 캔버스는 그대로예요. 비가 오면 캔버스는 지붕 아래 마른 채 있고 액자만 물을 먹고 부풀어요. 미안해요, 다리오, 당신의 비유를 빼앗았네요.
-DARIO: La riprendo con gratitudine, e la completo con la mia frase che ho scritto sulla lavagna alle tre di stamattina e ho coperto con un foglio per vergogna: la clausola è un orologio che va avanti quando piove. Il cap è il tetto per chi sta sotto, ma la fee sta fuori, sul balcone, e più piove, più il suo quadrante si muove veloce.
-> 감사하며 되찾을게요. 오늘 새벽 3시에 칠판에 썼다가 부끄러워서 종이로 덮어 둔 제 문장으로 완성할게요. «조항은 비가 올 때 앞서 가는 시계다.» 상한은 아래 있는 사람을 위한 지붕이지만 수수료는 발코니 바깥에 있어서 비가 올수록 문자판이 더 빨리 움직여요.
-LUCA: E il lag, che non cambia il totale, lo rende un orologio con un'altra proprietà, cioè quella di avvisare. Chi vede la pioggia dai dati di oggi sa quando comincerà a piovere sul conto dell'altro, e può trovarsi con l'ombrello aperto prima di chiunque. Per questo, per me, la prima cosa da chiedere non è «chi incassa», ma «chi sapeva che cosa sei mesi prima».
-> 그리고 총액을 바꾸지 않는 시차는 시계에 다른 성질, 곧 미리 알려 주는 성질을 줘요. 오늘의 데이터에서 비를 보는 사람은 남의 계좌에 언제 비가 내리기 시작할지 알아서 누구보다 먼저 우산을 펼 수 있어요. 그래서 저는 가장 먼저 물을 질문이 «누가 받는가»가 아니라 «누가 6개월 전에 무엇을 알았는가»라고 생각해요.
-GRAZIANI: Una nota per il verbale interno, che detto così mi sembra quasi un'incisione sul marmo: «Le due versioni del prezzo divergono nel lag e nel tasso di commissione; i prezzi pagati seguono la versione lunga; il resto delle spese generali è compatibile con una commissione sul lordo, livello B. Non si formulano conclusioni sulla funzione della commissione o sull'identità del destinatario».
-> 내부 기록용 메모예요. 이렇게 말하니 대리석에 새기는 것 같네요. «가격의 두 버전은 시차와 수수료율에서 갈린다. 지급된 가격은 긴 버전을 따른다. 일반 비용의 잔차는 총액 기준 수수료와 양립한다, B등급. 수수료의 기능이나 수취인의 정체에 대해서는 결론을 내리지 않는다.»
-VITTORIA: Perfetto, così lo firmiamo, e io porto la pagina a una persona che non c'era, come ha detto il capitano. Dario, il test che hai appena fatto lo salvi con data e ora, e lo mandi a Maria in due copie. Quanto a voi, stasera niente più grafici: voglio vedere la città che si accende e un piatto che nessuno deve spiegare.
-> 완벽해요, 그렇게 서명하죠. 대위님 말대로 거기 없던 사람에게 그 쪽을 가져가겠어요. 다리오, 방금 한 시험은 날짜와 시각을 붙여 저장하고 마리아에게 두 부 보내. 나머지 사람들은 오늘 저녁엔 그래프는 그만해요. 도시에 불이 켜지는 걸 보고 누구도 설명할 필요 없는 접시를 보고 싶어요.
-MARIA: Un'ultima cosa, prima di spegnere i monitor: il tabellone dice che la petroliera «Santa Barbara dei Naviganti» attraccherà tra lunedì e martedì, e il primo trimestre del nuovo anno avrà la prima fee calcolata su un carico che ha un nome. Dario, vuoi segnare la nave nel modello, anche se non cambia le formule?
-> 모니터를 끄기 전에 마지막으로 하나요. 게시판에 따르면 유조선 «산타 바르바라 데이 나비간티»가 월요일과 화요일 사이에 접안해요. 새해 첫 분기 시트에는 이름이 있는 화물을 기준으로 계산한 첫 수수료가 들어갈 거예요. 다리오, 공식을 바꾸지는 않지만 모델에 배를 표시할래요?
-DARIO: Lo segno in una colonna «note», con la scritta «i modelli sono per le formule, le navi per gli uomini». Aspetta, mi vibra il telefono, e il nome sullo schermo è quello che mi aspetto da un venerdì sera che finisce bene: Lo Bue, e mi manda una foto con un messaggio vocale che dura tre minuti e dieci secondi.
-> «메모» 열에 «모델은 공식을 위한 것, 배는 사람을 위한 것»이라고 적어 둘게요. 잠깐, 전화가 울려요. 화면의 이름은 금요일 저녁이 잘 끝날 때 기대하는 그 이름, 로 부에예요. 3분 10초짜리 음성 메시지와 사진을 보내왔어요.
-LO BUE: Dario, mi senti? Sono davanti alla chiesa di San Gaetano, Rosalia mi ha dato il foglietto della domenica, e c'è una cosa che mi preoccupa e mi fa mangiare un cannolo di fretta: tra gli avvisi, accanto all'orario delle messe, c'è un rosario di Santa Barbara lunedì alle diciassette e cinquanta. Rosalia giura che a quell'ora, in tutta la sua vita, non c'è mai stato un rosario.
-> 다리오, 들려? 산 가에타노 성당 앞이야. 로살리아가 일요일 주보를 줬는데 마음에 걸려서 칸놀로를 급하게 먹게 되는 게 있어. 광고란의 미사 시간표 옆에 월요일 17시 50분 산타 바르바라 묵주기도가 적혀 있어. 로살리아는 평생 그 시각에 묵주기도가 있던 적이 없다고 맹세해.
-LUCA: Diciassette e cinquanta, lunedì, Santa Barbara: Dario, dimmi che la nave attracca alle diciassette e cinquanta di lunedì, perché se è così ho appena smesso di credere alle coincidenze. Digli di mandare la foto a Camilla e a me, e di non toccare il foglietto con le dita.
-> 17시 50분, 월요일, 산타 바르바라. 다리오, 배가 월요일 17시 50분에 접안한다고 말해 줘. 그렇다면 나는 방금 우연을 믿는 걸 그만뒀어. 사진을 카밀라와 내게 보내고 주보에 손가락을 대지 말라고 전해.
-DARIO: L'ora prevista di ormeggio è le diciassette e quarantacinque, con cinque minuti di margine, e io mi sono appena versato un bicchiere d'acqua come se fosse vino. Se un orologio che va avanti quando piove può portare i soldi, un foglietto parrocchiale con un'ora impossibile può portare un messaggio: questa è la prossima porta.
-> 예정된 접안 시각은 17시 45분에 5분의 여유가 있어요. 저는 방금 물을 포도주인 양 따랐어요. 비가 올 때 앞서 가는 시계가 돈을 나를 수 있다면, 불가능한 시각이 적힌 교구 주보는 메시지를 나를 수 있어요. 이게 다음 문이에요.
+DARIO: Ultimo test, davanti a tutti: uno scenario, non una profezia. Se tra sei mesi l'indice sale a ottanta, che cosa succede?
+> 마지막 시험이에요. 예언이 아니라 시나리오예요. 6개월 뒤 지수가 80으로 오르면 어떻게 될까요?
+VITTORIA: La mia faccia segue il tuo foglio con la precisione di una vecchia orchestra. Dimmi i numeri, e anche che cosa non sai.
+> 내 얼굴은 낡은 오케스트라의 정확함으로 네 시트를 따라가. 숫자를 말해 봐, 그리고 네가 모르는 것도.
+DARIO: Il prezzo pagato resta a quarantotto: lo tiene il cap.
+> 지급 가격은 48로 남아요. 상한이 붙드니까요.
+MARIA: E la fee del contratto?
+> 계약 수수료는요?
+DARIO: La fee del contratto sale a due milioni e quattrocentomila euro a trimestre: il quattro virgola due per cento del costo del gas.
+> 계약 수수료는 분기당 240만 유로로 올라요. 가스 비용의 4.2%예요.
+LUCA: E se l'indice va a cento?
+> 지수가 100까지 가면요?
+DARIO: A cento la fee arriva a tre milioni: oltre il cinque per cento. Ma non so se il mercato salirà.
+> 100이면 수수료는 300만이 돼요. 5%를 넘어요. 하지만 시장이 오를지는 몰라요.
+MARIA: La sintesi fiscale avrebbe una fee di appena ottocentosessantaquattro mila euro. Più il mercato corre, più i documenti si separano.
+> 세무 요약본의 수수료는 86만 4천 유로에 불과해요. 시장이 달릴수록 문서들은 더 벌어져요.
+CAMILLA: La fee è la cornice di un quadro che il tempo ingrandisce, mentre la tela resta quella. Quando piove, la cornice si gonfia.
+> 수수료는 시간이 키우는 그림의 액자고 캔버스는 그대로예요. 비가 오면 액자가 부풀어요.
+DARIO: Mi hai tolto la metafora, ma la riprendo: «La clausola è un orologio che va avanti quando piove.»
+> 제 비유를 빼앗았네요. 하지만 되찾을게요. «조항은 비가 올 때 앞서 가는 시계다.»
+CAMILLA: Spiegala meglio, Dario.
+> 더 설명해 봐요, 다리오.
+DARIO: Il cap è il tetto per chi sta sotto; la fee sta sul balcone: più piove, più il suo quadrante corre.
+> 상한은 아래 있는 사람을 위한 지붕이고 수수료는 발코니에 있어요. 비가 올수록 문자판이 더 빨리 돌아요.
+LUCA: E il lag avvisa: chi vede la pioggia oggi può aprire l'ombrello prima di tutti.
+> 그리고 시차는 미리 알려 줘요. 오늘 비를 보는 사람은 누구보다 먼저 우산을 펼 수 있죠.
+VITTORIA: Qual è, allora, la prima domanda?
+> 그럼 가장 먼저 물어야 할 질문은 뭐죠?
+LUCA: Non «chi incassa», ma «chi sapeva che cosa sei mesi prima».
+> «누가 받는가»가 아니라 «누가 6개월 전에 무엇을 알았는가»예요.
+GRAZIANI: Nota per il verbale: «Le due versioni del prezzo divergono nel lag e nella commissione. I prezzi pagati seguono la versione lunga.»
+> 기록용 메모예요. «가격의 두 버전은 시차와 수수료에서 갈린다. 지급된 가격은 긴 버전을 따른다.»
+MARIA: E il resto delle spese generali, e la conclusione?
+> 나머지 일반 비용과 결론은요?
+GRAZIANI: «Il resto è compatibile con una commissione sul lordo, livello B. Non si formulano conclusioni sulla funzione della commissione o sull'identità del destinatario.»
+> «잔차는 총액 기준 수수료와 양립한다, B등급. 수수료의 기능이나 수취인의 정체에 대해서는 결론을 내리지 않는다.»
+VITTORIA: Perfetto, firmiamo. Porterò la pagina a una persona che non c'era, come ha detto il capitano.
+> 완벽해요, 서명하죠. 대위님 말대로 거기 없던 사람에게 그 쪽을 가져갈게요.
+DARIO: Salvo il test con data e ora, e ne mando due copie a Maria.
+> 시험은 날짜와 시각을 붙여 저장하고 마리아에게 두 부 보낼게요.
+MARIA: Un'ultima cosa: la petroliera «Santa Barbara dei Naviganti» attraccherà tra lunedì e martedì. Segni la nave nel modello?
+> 마지막으로요. 유조선 «산타 바르바라 데이 나비간티»가 월요일과 화요일 사이에 접안해요. 모델에 배를 표시할래요?
+DARIO: La segno nelle «note»: «i modelli sono per le formule, le navi per gli uomini». Aspetta, è Lo Bue che chiama!
+> «메모»에 적을게요. «모델은 공식을 위한 것, 배는 사람을 위한 것.» 잠깐, 로 부에가 전화했어요!
+LO BUE: Dario, mi senti? Sono davanti alla chiesa di San Gaetano e Rosalia mi ha dato il foglietto della domenica.
+> 다리오, 들려? 산 가에타노 성당 앞이야. 로살리아가 일요일 주보를 줬어.
+DARIO: C'è qualcosa che non va?
+> 뭔가 이상해요?
+LO BUE: Accanto all'orario delle messe c'è un rosario di Santa Barbara, lunedì alle diciassette e cinquanta.
+> 미사 시간표 옆에 월요일 17시 50분 산타 바르바라 묵주기도가 있어.
+DARIO: E allora, che cosa c'è di strano?
+> 그래서 뭐가 이상한가요?
+LO BUE: Rosalia giura che a quell'ora, in tutta la sua vita, non c'è mai stato un rosario.
+> 로살리아는 평생 그 시각에 묵주기도가 있던 적이 없다고 맹세해.
+LUCA: Dario, se la nave attracca a quell'ora, ho smesso di credere alle coincidenze.
+> 다리오, 배가 그 시각에 접안한다면 나는 우연을 믿는 걸 그만뒀어.
+DARIO: L'ormeggio è previsto alle diciassette e quarantacinque, con cinque minuti di margine.
+> 접안 예정은 17시 45분이고 5분의 여유가 있어요.
+LUCA: Digli di mandare la foto a Camilla e a me, e di non toccare il foglietto.
+> 사진을 카밀라와 내게 보내고 주보에는 손대지 말라고 전해.
+DARIO: Un orologio che va avanti quando piove porta i soldi; un'ora impossibile sul foglietto può portare un messaggio.
+> 비가 올 때 앞서 가는 시계는 돈을 나르고, 주보의 불가능한 시각은 메시지를 나를 수 있어요.
+LUCA: E questa è la prossima porta.
+> 그리고 그게 다음 문이에요.
 
 # EXPRESSIONS
 Facciamo girare il modello sui mesi passati. | 모델을 지난 달들에 돌려 봅시다. | 백테스트를 일상 말로
 Il resto ha la forma del tetto. | 잔차가 상한의 모양을 하고 있다. | 데이터에서 규칙성 읽기
 Entra qualcosa, esce qualcosa, e dobbiamo indovinare che cosa c'è in mezzo. | 무언가 들어가고 나오는데 그 사이를 알아맞혀야 한다. | 역설계의 시작
-Il prezzo del trimestre è il minimo tra il cap e il massimo tra il floor e il coefficiente per l'indice di due trimestri prima più il differenziale. | 분기 가격은 상한과, 하한과 «계수×두 분기 전 지수+차액» 중 큰 값 가운데 작은 값이다. | MIN/MAX 구조
-e ho tenuto da parte gli ultimi tre, che il foglio non aveva mai visto, come «campione di verifica». | 마지막 세 분기는 시트가 본 적 없는 «검증 표본»으로 따로 빼 두었습니다. | 과적합 방지
+Il prezzo del trimestre è il minimo tra il cap e il massimo tra il floor e il calcolo. | 분기 가격은 상한과, 하한과 계산값 중 큰 값 가운데 작은 값이다. | MIN/MAX 구조
+Ho tenuto da parte gli ultimi tre trimestri come «campione di verifica». | 마지막 세 분기는 «검증 표본»으로 따로 빼 두었습니다. | 과적합 방지
 Nessuna lettera più grande di quella che si merita. | A·B·C 등급, 자격보다 큰 글자는 없다. | 확신의 정도 표시
 Questa è un'osservazione, non una conclusione. | 이것은 관찰이지 결론이 아니다. | 불확실성 전달의 문장
 Che cosa mi farebbe cambiare idea? | 무엇이 내 생각을 바꾸게 할까? | 출구 질문

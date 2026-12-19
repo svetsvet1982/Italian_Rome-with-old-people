@@ -7,7 +7,7 @@ subtitle: 5월 5~6일 로마 — 14개 사의 명단, 세 개의 컨소시엄, �
 level: A2 일상 + B1 서사 + B2 전문(경쟁자 지도)
 setting: 5월 5일(화) 08:40 로마 팔라초 작은 회의실 → 13:00 테스타초 시장 → 15:00 그라치아니 법무실 → 19:00 아페리티보 → 22:00 전화 / 5월 6일(수) 08:30 팔라초 → 09:50 명부 갱신
 technique: 경쟁자 지도 — ① 공개 명부(참가자 등록부)를 «표 먼저, 그래프는 나중»으로 옮기기(회사·역할·주소·이사·감사인·지원 전문가), ② 선(線)마다 근거 등급(A·B·C)을 붙이기, ③ «겉으로는 경쟁하지만 서로 부딪치지 않는» 패턴(같은 지원 업체, 같은 서식, 과거 입찰의 번갈아 낙찰)을 찾기, ④ 공개 자료만 쓰고 개인정보·접근 권한의 한계를 지키기, ⑤ 지도는 «가설의 지도»이며 결론이 아니라는 것을 문장으로 남기기.
-note: 4월 14일 공고된 «Autostrada del Sole Basso» 입찰(응찰 5월 29일)의 참가자 명부에는 14개 사가 등록되어 있고 컨소시엄(RTI) 셋이 구성 중입니다. 다리오와 마리아가 이 명단을 표로 옮기고, 카밀라가 기술제안서 서식을 읽고, 그라치아니가 공개 자료로 어디까지 할 수 있는지를 알려 주면서 «경쟁자 지도»가 만들어집니다. 경쟁자 지도는 누가 누구와 손잡고 있는지를 근거 등급과 함께 표로 먼저 정리하고 그다음에 그림으로 그리는 기술이며, 모든 인물·기업·기관(SAAM, AVA 포함)과 사건은 허구이고 실제와 무관하며 특정 정당이나 후보를 지지하거나 반대하지 않습니다. 표현 초점: 관계를 말하는 표현(fare capo a, essere collegato a, in comune con, per conto di)과 근거의 정도를 말하는 표현(risulta, sembrerebbe, non è escluso che).
+note: 4월 14일 공고된 «Autostrada del Sole Basso» 입찰(응찰 5월 29일)의 참가자 명부에는 14개 사가 등록되어 있고 컨소시엄(RTI) 셋이 구성 중입니다. 다리오와 마리아가 이 명단을 표로 옮기고, 카밀라가 기술제안서 서식을 읽고, 그라치아니가 공개 자료로 어디까지 할 수 있는지를 알려 주면서 «경쟁자 지도»가 만들어집니다. 경쟁자 지도는 누가 누구와 손잡고 있는지를 근거 등급과 함께 표로 먼저 정리하고 그다음에 그림으로 그리는 기술이며, 모든 인물·기업·기관(SAAM, AVA 포함)과 사건은 허구이고 실제와 무관하며 특정 정당이나 후보를 지지하거나 반대하지 않습니다. 대사는 말하기 연습을 위해 한 턴 1~2문장(약 20단어 이내)으로 짧게 구성했습니다. 표현 초점: 관계를 말하는 표현(fare capo a, essere collegato a, in comune con, per conto di)과 근거의 정도를 말하는 표현(risulta, sembrerebbe, non è escluso che).
 next: 6부 3화 «Il sopralluogo»: 5월 12일 화요일, 필수 현장 답사 설명회가 칼라브리아에서 열립니다. 명부에서 본 이름들이 실제로 한자리에 앉을 때, 누가 누구 옆에 서고 누가 서로 모르는 척하는지를 보는 하루. 그리고 수요일 아침 명부에 추가된 «Sartorio Costruzioni»는 정말 밀라노 경매의 그 이름과 이어져 있을까요?
 
 # CAST
@@ -20,310 +20,769 @@ GRAZIANI | 그라치아니 변호사 — AISE 법무 책임자, 공개 자료 �
 TERESA | 테레사 베네데티 — 루카의 어머니, 토디에서 전화로 잔소리하는 사람
 MIMMO | 미모 — 테스타초 시장 «Da Mimmo, panini e trippa» 가판의 주인(이번 화에만 등장)
 GILDA | 질다 — 아페리티보를 하는 작은 와인바 «Il Cavatappi»의 주인(이번 화에만 등장)
-
 # SCENE 1 — MARTEDÌ, ORE 8:40: IL REGISTRO È PUBBLICO
-DARIO: Buongiorno a tutti, e benvenuti alla prima riunione della stagione in cui nessuno mi ha ancora offerto un caffè. Ho stampato il registro dei partecipanti alla gara «Autostrada del Sole Basso» alle otto in punto, appena la stazione appaltante lo ha aggiornato sul portale, e ho scoperto che quattordici società si sono registrate in tre settimane.
-> 모두 좋은 아침입니다. 아직 아무도 제게 커피를 사 주지 않은 시즌의 첫 회의에 오신 걸 환영합니다. 오늘 8시 정각에 발주처가 포털을 갱신하자마자 «Autostrada del Sole Basso» 입찰의 참가자 명부를 출력했는데, 3주 사이에 14개 회사가 등록했더군요.
-MARIA: Quattordici è un numero che non dice niente, Dario, finché non sappiamo che cosa significa «registrata». Nel regolamento di gara, a pagina quattro, c'è scritto che la registrazione sul portale è un passo preliminare, gratuito e non vincolante: chi si registra non ha ancora presentato un'offerta e non è obbligato a farlo.
-> 14라는 숫자는 «등록했다»가 무슨 뜻인지 알기 전에는 아무것도 말해 주지 않아요, 다리오. 입찰 규정 4쪽에 포털 등록은 사전 단계이고 무료이며 구속력이 없다고 쓰여 있어요. 등록했다고 해서 응찰서를 낸 것도, 내야 하는 것도 아닙니다.
-LUCA: Quindi stiamo guardando una sala d'attesa e non un campo di gara. Mi piace, perché in una sala d'attesa si vede bene chi arriva con chi, chi si siede vicino a chi, e chi finge di non conoscere quello che gli porta il giornale.
-> 그러니까 우리가 보는 건 경기장이 아니라 대기실이군요. 마음에 들어요. 대기실에서는 누가 누구와 같이 오는지, 누가 누구 옆에 앉는지, 그리고 신문을 가져다주는 사람을 모르는 척하는 사람이 누구인지가 잘 보이니까요.
-DARIO: Esatto, e il registro è generoso: per ogni società scrive la ragione sociale, la partita IVA, la sede legale, il ruolo dichiarato e, quando c'è, il nome del «soggetto di supporto tecnico». In fondo ci sono due colonne che mi hanno fatto fare un salto sulla sedia: «raggruppamento in costituzione» e «data ultima variazione».
-> 맞아요, 그리고 이 명부는 후합니다. 회사마다 상호, 사업자번호, 본사 주소, 신고한 역할, 있을 때는 «기술 지원 주체»의 이름까지 적혀 있어요. 맨 끝에는 제가 의자에서 펄쩍 뛰게 한 두 칸이 있어요. «구성 중인 컨소시엄»과 «최종 변경일».
-CAMILLA: Io da restauratrice trovo sempre il margine più interessante del quadro, quindi comincio dalle date: se in tre settimane quattordici società hanno fatto ventidue variazioni, qualcuno sta ancora scegliendo i compagni di ballo. Nessuno cambia posto dieci volte se la festa è già decisa.
-> 저는 복원가라서 그림보다 가장자리가 늘 더 흥미로워요. 그러니 날짜부터 볼게요. 3주에 14개 사가 22번 바꿨다면 아직 춤 상대를 고르는 중이라는 거죠. 파티가 이미 정해졌다면 열 번씩 자리를 바꾸지 않아요.
-MARIA: Giusta osservazione, la annoto: le variazioni sono pubbliche e hanno un'ora, e nella storia del registro si legge che nove sono avvenute nelle ultime quarantotto ore. In gergo, il portale sta «chiudendo i gruppi» a una settimana dal sopralluogo obbligatorio del dodici maggio.
-> 좋은 지적이라 적어 둘게요. 변경 내역은 공개이고 시각이 찍혀 있는데, 명부의 이력을 보면 9건이 최근 48시간 안에 일어났어요. 업계 말로 포털이 «그룹을 닫는 중»인 거죠. 5월 12일 필수 현장 답사를 일주일 앞두고요.
-LUCA: Prima di aprire i fogli voglio fissare la domanda, come ci ha insegnato il capitolo precedente: che cosa vogliamo sapere? Non «chi è colpevole», che non è un'informazione, ma «chi può realisticamente competere, chi si è già alleato, e chi appare indipendente senza esserlo».
-> 종이를 펴기 전에 질문부터 못 박읍시다. 지난 장에서 배웠듯이요. 우리가 알고 싶은 건 무엇인가. «누가 유죄인가»는 정보가 아니라서 아니고, «누가 현실적으로 경쟁할 수 있는가, 누가 이미 손잡았는가, 누가 독립적으로 보이지만 그렇지 않은가»입니다.
-DARIO: Tre domande, tre colori, e una regola da cucina: non si assaggia il piatto degli altri prima di aver letto il menu. Quindi stasera, senza telefonare a nessuna di queste società e senza fingerci clienti di nessuno, trasformiamo il registro in una tabella che anche mia nonna riuscirebbe a leggere.
-> 질문 셋, 색 셋, 그리고 부엌 규칙 하나. 메뉴를 읽기 전에 남의 접시를 맛보지 않는다. 그러니 오늘은 이 회사 어디에도 전화하지 않고 누구의 고객인 척도 하지 않고, 우리 할머니도 읽을 수 있는 표로 명부를 바꿉니다.
-MARIA: Ho già la bozza dello schema, e voglio dire subito perché si comincia da una tabella e non da una rete di frecce: una freccia disegnata è un'affermazione, mentre una riga di tabella è solo un dato. Se la prima è sbagliata, la gente se la ricorda lo stesso; se la seconda è sbagliata, la correggiamo senza vergogna.
-> 도식 초안은 이미 있어요. 그리고 왜 화살표 그물이 아니라 표부터 시작하는지 먼저 말해 둘게요. 그려 놓은 화살표는 주장이지만 표의 한 줄은 그냥 자료예요. 앞의 것이 틀리면 사람들은 그래도 기억하고, 뒤의 것이 틀리면 부끄러움 없이 고칠 수 있어요.
-CAMILLA: Lo dico anche per esperienza di bottega: un disegno a penna fa credere che l'autore sapesse dove andava, e quasi mai è vero. A matita si può cancellare, e infatti nella mia professione la matita è il primo gesto onesto.
-> 공방 경험으로도 말할 수 있어요. 펜으로 그린 소묘는 작가가 어디로 가는지 알았다고 믿게 하지만 그런 경우는 거의 없어요. 연필은 지울 수 있고, 그래서 제 일에서는 연필이 첫 번째로 정직한 동작이에요.
-LUCA: Allora segniamo il regolamento sul muro: oggi si scrive a matita, ogni riga ha una fonte, ogni collegamento ha un grado. Se tra un'ora ci sembra di aver capito tutto, vuol dire che abbiamo disegnato troppo in fretta.
-> 그럼 벽에 규칙을 적읍시다. 오늘은 연필로 쓴다, 줄마다 출처가 있고 연결마다 등급이 있다. 한 시간 뒤에 우리가 다 이해한 것 같다면 너무 서둘러 그렸다는 뜻입니다.
-DARIO: Approvato, e firmo anch'io con la matita, che per giunta si può mordere quando il capo parla di tabelle. Maria, proietta la prima riga, e tu, Camilla, ricordami di non dire «biscotto» quando intendo «bilancio».
-> 승인합니다. 저도 연필로 서명하죠. 상사가 표 이야기를 할 때 깨물 수도 있고요. 마리아, 첫 줄을 띄워 줘요. 그리고 카밀라, 제가 «재무제표»라고 말해야 할 때 «비스킷»이라고 하면 알려 줘요.
-
-MARIA: Un'ultima regola per la tabella, che mi sta a cuore: le righe non si cancellano mai, si barrano. Se una riga era sbagliata, deve restare visibile con la data in cui l'abbiamo corretta, perché il modo in cui abbiamo sbagliato è un'informazione quanto il dato giusto.
-> 표에 대한 마지막 규칙인데 제게 소중해요. 줄은 절대 지우지 않고 줄을 그어요. 틀린 줄이었다면 고친 날짜와 함께 보이게 남겨야 해요. 우리가 어떻게 틀렸는지도 맞는 자료만큼 정보니까요.
-LUCA: Regola approvata, e la metto accanto alla prima, quella della matita: sono due frasi che mi piacerebbe vedere nei corridoi di tutti gli uffici di analisi. Andiamo a vedere se i gruppi, dopo tanta teoria, reggono alla prova della tabella.
-> 승인된 규칙이고 첫 규칙인 연필 옆에 두겠어요. 모든 분석 부서의 복도에 붙어 있으면 좋겠다 싶은 두 문장이에요. 이론이 이렇게 많았으니 이제 그룹들이 표의 시험을 견디는지 보러 갑시다.
+DARIO: Buongiorno a tutti. In questa riunione nessuno mi ha ancora offerto un caffè.
+> 모두 좋은 아침입니다. 이 회의에서 아직 아무도 제게 커피를 사 주지 않았어요.
+MARIA: Dopo il caffè, Dario. Hai stampato il registro dei partecipanti?
+> 커피는 나중에요, 다리오. 참가자 명부는 출력했어요?
+DARIO: Alle otto in punto, appena la stazione appaltante ha aggiornato il portale.
+> 8시 정각에요. 발주처가 포털을 갱신하자마자요.
+LUCA: E cosa dice? Quante società ci sono?
+> 그래서 뭐라고 해요? 몇 개 회사가 있어요?
+DARIO: Quattordici, registrate in tre settimane, per la gara «Autostrada del Sole Basso».
+> 14개 사예요. 3주 사이에 «Autostrada del Sole Basso» 입찰에 등록했어요.
+MARIA: Quattordici non dice niente, finché non sappiamo cosa significa «registrata».
+> 14라는 숫자는 «등록했다»가 무슨 뜻인지 알기 전에는 아무 말도 해 주지 않아요.
+LUCA: Cioè? Spiegami meglio.
+> 그러니까요? 좀 더 설명해 줘요.
+MARIA: A pagina quattro del regolamento: la registrazione è un passo preliminare, gratuito e non vincolante.
+> 입찰 규정 4쪽에 있어요. 등록은 사전 단계이고 무료이며 구속력이 없다고요.
+CAMILLA: Quindi chi si registra non è obbligato a presentare un'offerta.
+> 그러니까 등록한 회사가 응찰서를 꼭 내야 하는 건 아니군요.
+MARIA: Esatto. Nessun obbligo, e per ora nessuna offerta.
+> 맞아요. 의무도 없고, 지금은 응찰서도 없어요.
+LUCA: Allora guardiamo una sala d'attesa, non un campo di gara.
+> 그럼 우리가 보는 건 경기장이 아니라 대기실이네요.
+DARIO: Una sala d'attesa? Perché ti piace tanto?
+> 대기실이요? 왜 그렇게 마음에 들어요?
+LUCA: Perché lì si vede chi arriva con chi, e chi si siede vicino a chi.
+> 거기서는 누가 누구와 같이 오고 누가 누구 옆에 앉는지가 보이니까요.
+CAMILLA: E chi finge di non conoscere quello che porta il giornale.
+> 그리고 신문을 가져다주는 사람을 모르는 척하는 사람도요.
+DARIO: Il registro è generoso. Per ogni società scrive ragione sociale, partita IVA e sede legale.
+> 이 명부는 후해요. 회사마다 상호, 사업자번호, 본사 주소가 적혀 있어요.
+MARIA: E il ruolo dichiarato? C'è anche il soggetto di supporto tecnico?
+> 신고한 역할은요? «기술 지원 주체»도 있어요?
+DARIO: Quando c'è, sì. Ma in fondo ci sono due colonne che mi hanno fatto saltare sulla sedia.
+> 있을 때는요. 그런데 맨 끝에 의자에서 펄쩍 뛰게 한 두 칸이 있어요.
+LUCA: Quali?
+> 어떤 칸이죠?
+DARIO: «Raggruppamento in costituzione» e «data ultima variazione».
+> «구성 중인 컨소시엄»과 «최종 변경일»이에요.
+CAMILLA: Parto dalle date. Da restauratrice, il margine del quadro mi interessa sempre di più. In tre settimane quattordici società hanno fatto ventidue variazioni.
+> 날짜부터 볼게요. 복원가라서 그림보다 가장자리가 늘 더 흥미로워요. 3주 동안 14개 사가 22번이나 바꿨어요.
+LUCA: Ventidue? E che cosa vuol dire?
+> 22번이요? 그게 무슨 뜻이죠?
+CAMILLA: Che qualcuno sta ancora scegliendo i compagni di ballo. Se la festa è decisa, nessuno cambia posto dieci volte.
+> 아직 춤 상대를 고르는 중이라는 거죠. 파티가 정해졌다면 열 번씩 자리를 바꾸지 않아요.
+MARIA: Nove variazioni sono delle ultime quarantotto ore. Ognuna ha un'ora precisa.
+> 변경 9건은 최근 48시간 안에 있었어요. 모두 시각이 정확히 찍혀 있어요.
+DARIO: Il portale sta «chiudendo i gruppi», a una settimana dal sopralluogo.
+> 포털이 «그룹을 닫는 중»인 거죠. 현장 답사를 일주일 앞두고요.
+MARIA: Il sopralluogo obbligatorio è il dodici maggio.
+> 필수 현장 답사는 5월 12일이에요.
+LUCA: Prima di aprire i fogli, fissiamo la domanda. Che cosa vogliamo sapere?
+> 종이를 펴기 전에 질문부터 정해요. 우리가 알고 싶은 게 뭐죠?
+DARIO: Chi è colpevole?
+> 누가 유죄인가요?
+LUCA: No, quella non è un'informazione. Chi può competere davvero, chi si è già alleato, chi sembra indipendente e non lo è.
+> 아니에요, 그건 정보가 아니에요. 누가 진짜 경쟁할 수 있는지, 누가 이미 손잡았는지, 누가 독립적으로 보이지만 아닌지예요.
+DARIO: Tre domande, tre colori. E una regola di cucina: non si assaggia il piatto degli altri prima di aver letto il menu.
+> 질문 셋, 색 셋. 그리고 부엌 규칙 하나요. 메뉴를 읽기 전에 남의 접시를 맛보지 않는다.
+MARIA: Cioè niente telefonate a queste società, e nessuno finge di essere un cliente.
+> 그러니까 이 회사들에 전화하지 않고 아무도 고객인 척하지 않는다는 거죠.
+DARIO: Esatto. Facciamo una tabella che anche mia nonna riesca a leggere.
+> 맞아요. 우리 할머니도 읽을 수 있는 표를 만들어요.
+LUCA: Perché una tabella, e non subito una rete di frecce?
+> 그런데 왜 바로 화살표 그물이 아니라 표죠?
+MARIA: Una freccia disegnata è un'affermazione. Una riga di tabella è solo un dato.
+> 그려 놓은 화살표는 주장이에요. 표의 한 줄은 그냥 자료고요.
+CAMILLA: Se la freccia è sbagliata, la gente la ricorda lo stesso.
+> 화살표가 틀려도 사람들은 그래도 기억하죠.
+MARIA: Se la riga è sbagliata, la correggiamo senza vergogna.
+> 줄이 틀리면 부끄러움 없이 고칠 수 있어요.
+CAMILLA: In bottega è uguale. La penna fa credere che l'autore sapesse dove andava; la matita si cancella. Per me la matita è il primo gesto onesto.
+> 공방도 마찬가지예요. 펜은 작가가 어디로 가는지 알았다고 믿게 하지만 연필은 지울 수 있어요. 제게 연필은 첫 번째로 정직한 동작이에요.
+LUCA: Allora scriviamo la regola sul muro: oggi si lavora a matita.
+> 그럼 벽에 규칙을 적읍시다. 오늘은 연필로 일한다.
+MARIA: Ogni riga ha una fonte, e ogni collegamento ha un grado.
+> 줄마다 출처가 있고, 연결마다 등급이 있어요.
+LUCA: E se tra un'ora ci sembra di aver capito tutto, abbiamo disegnato troppo in fretta.
+> 한 시간 뒤에 다 이해한 것 같다면 너무 서둘러 그린 거예요.
+DARIO: Approvato. Firmo anch'io con la matita, che si può anche mordere. Camilla, ricordami di non dire «biscotto» quando intendo «bilancio».
+> 승인합니다. 저도 연필로 서명하죠. 연필은 깨물 수도 있고요. 카밀라, 제가 «재무제표»라고 말해야 할 때 «비스킷»이라고 하면 알려 줘요.
+CAMILLA: Promesso. Ma il biscotto, ogni tanto, lo accetto volentieri.
+> 약속해요. 그래도 비스킷은 가끔 기꺼이 받을게요.
+MARIA: Un'ultima regola: le righe non si cancellano mai, si barrano.
+> 마지막 규칙이에요. 줄은 절대 지우지 않고 줄을 그어요.
+LUCA: Perché le barri?
+> 왜 줄을 긋죠?
+MARIA: Perché il modo in cui abbiamo sbagliato è un'informazione, quanto il dato giusto.
+> 어떻게 틀렸는지도 맞는 자료만큼 정보니까요.
+LUCA: Approvata. La metto accanto alla regola della matita.
+> 승인해요. 연필 규칙 옆에 붙이겠어요.
+CAMILLA: Due frasi da appendere nel corridoio di ogni ufficio di analisi.
+> 모든 분석 부서의 복도에 붙일 만한 두 문장이네요.
 
 # SCENE 2 — LA TABELLA PRIMA DEL GRAFO
-MARIA: La tabella ha otto colonne: ragione sociale, partita IVA, sede legale, ruolo dichiarato, raggruppamento, amministratori e sindaci noti dai registri pubblici, soggetto di supporto indicato, data dell'ultima variazione. La nona colonna la lascio vuota di proposito, ed è intestata «fonte», perché senza fonte la riga non entra.
-> 표에는 여덟 열이 있어요. 상호, 사업자번호, 본사, 신고한 역할, 컨소시엄, 공개 등기에서 알 수 있는 이사·감사, 신고된 지원 주체, 최종 변경일. 아홉째 열은 일부러 비워 뒀는데 «출처»라는 열이에요. 출처 없는 줄은 들어오지 못하니까요.
-DARIO: Io l'ho chiamata «la mise en place», perché prima di cucinare si mette tutto in ordine sul tagliere: ogni ingrediente col suo nome e senza sapere ancora il piatto. Vado avanti: quattordici righe, e ne ho già colorate tre di grigio, perché sono società che non hanno dichiarato nessun raggruppamento.
-> 저는 «미장플라스»라고 불렀어요. 요리 전에는 도마 위에 재료를 다 정리하잖아요. 요리가 뭔지 아직 모르는 채로 재료마다 이름을 붙여서요. 계속합니다. 14줄이고 그중 세 줄은 이미 회색으로 칠했어요. 컨소시엄을 전혀 신고하지 않은 회사들이거든요.
-MARIA: Correggo, sono due: la terza società grigia, il «Consorzio stabile Adriatico Nord», si è registrata da sola, ma dichiara tra i requisiti il fatturato di un consorziato che a Milano ha un cantiere. Quindi, per il momento, ne metto una sola in grigio vero, e due in grigio chiaro con il punto interrogativo.
-> 정정할게요, 둘이에요. 세 번째 회색 회사인 «Consorzio stabile Adriatico Nord»는 혼자 등록했지만 요건으로 밀라노에 현장이 있는 한 조합원의 매출을 신고했어요. 그래서 지금은 하나만 진짜 회색이고 두 곳은 물음표가 붙은 옅은 회색으로 둘게요.
-LUCA: Mi piace l'idea del grigio chiaro: è il colore di chi non sappiamo ancora se sia solo. Dario, per le tre righe isolate aggiungi la domanda che ci servirà dopo: «con chi potrebbe unirsi entro il ventidue maggio, quando chiude la registrazione?».
-> 옅은 회색이라는 발상이 마음에 들어요. 혼자인지 아직 모르는 사람의 색이니까요. 다리오, 혼자 있는 세 줄에는 나중에 필요할 질문을 붙여요. «5월 22일 등록 마감 전에 누구와 합칠 수 있는가».
-CAMILLA: Una cosa pratica, se me la lasciate dire: nel registro la partita IVA è l'unica cifra che non mente per distrazione. Le ragioni sociali cambiano, un «S.r.l.» diventa «S.p.A.», un nome si accorcia, ma il numero resta, e con quel numero si trova la società nella visura camerale pubblica senza indovinare.
-> 실용적인 이야기를 해도 된다면요. 명부에서 사업자번호가 부주의로 거짓말하지 않는 유일한 숫자예요. 상호는 바뀌고 S.r.l.이 S.p.A.가 되고 이름이 줄어들기도 하지만 번호는 남아요. 그 번호로 공개 법인 등기부에서 짐작 없이 회사를 찾을 수 있어요.
-MARIA: Per questo le visure sono la seconda fonte: dalla visura prendo la sede, gli amministratori, il collegio sindacale o il revisore, la data di costituzione, il capitale. Tutto pubblico, tutto datato, e ogni riga la firmo con la data in cui l'ho scaricata, perché domani qualcosa potrebbe cambiare.
-> 그래서 등기부가 두 번째 출처예요. 등기부에서 본사, 이사, 감사위원회나 감사인, 설립일, 자본금을 가져옵니다. 모두 공개이고 날짜가 있고, 줄마다 내려받은 날짜를 적어요. 내일은 무언가가 바뀔 수 있으니까요.
-DARIO: E adesso la parte che fa venire fame: gli attributi comuni. Si cerca un indirizzo che compare due volte, un nome che si ripete tra i consiglieri, un revisore che firma i bilanci di due società che dovrebbero essere rivali, un progettista indicato da tutti e due. Questi sono i quattro fili da tirare.
-> 이제 배고프게 만드는 부분, 공통 속성입니다. 두 번 나오는 주소, 이사진에서 반복되는 이름, 경쟁자여야 할 두 회사의 재무제표에 서명하는 감사인, 둘 다 지목한 설계자. 이 네 가닥이 우리가 당길 실이에요.
-LUCA: Ma non tutti i fili valgono la stessa cosa. Un indirizzo condiviso in un palazzo con quaranta uffici è rumore, un amministratore comune è un indizio, un revisore comune a due società in gara è, se mai, un'informazione sul fatto che il mercato è piccolo.
-> 하지만 모든 실이 같은 값은 아니에요. 사무실 마흔 개짜리 건물에서 같은 주소를 쓰는 건 소음이고, 공통 이사는 정황이고, 경쟁하는 두 회사가 같은 감사인을 쓴다는 건 어쩌면 시장이 작다는 정보에 불과하죠.
-MARIA: Infatti propongo tre gradi per ogni collegamento: A quando due fonti pubbliche indipendenti dicono la stessa cosa, B quando una fonte pubblica lo dice e il resto è coerente, C quando è una somiglianza che non possiamo ancora distinguere dal caso. E a destra scrivo una frase obbligatoria: «cosa mi farebbe cambiare idea?».
-> 그래서 연결마다 세 등급을 제안해요. A는 독립된 공개 출처 둘이 같은 말을 할 때, B는 공개 출처 하나가 말하고 나머지가 일관될 때, C는 아직 우연과 구별 못 하는 유사성일 때요. 그리고 오른쪽에는 필수 문장을 적어요. «무엇이 내 생각을 바꾸게 할까».
-DARIO: «Cosa mi farebbe cambiare idea?» la scrivo grande sul muro, accanto alla tabella: è la ricetta del dubbio, e il dubbio, come il soffritto, va fatto a fuoco basso. Chi lo brucia dopo non sa più cosa sta mangiando.
-> «무엇이 내 생각을 바꾸게 할까»를 표 옆 벽에 크게 쓸게요. 의심의 레시피니까요. 의심은 소프리토처럼 약한 불에 해야 해요. 태우면 나중에 자기가 뭘 먹는지 몰라요.
-CAMILLA: Aggiungo una dimensione che le tabelle di solito ignorano, cioè il tempo. Una società che il tre aprile risulta senza raggruppamento e il quattordici maggio entra in un gruppo non è la stessa che c'era prima: cambia la mappa, e la mappa deve ricordarsi la data della sua carta.
-> 표가 보통 무시하는 차원을 하나 더할게요, 시간이요. 4월 3일에 컨소시엄이 없던 회사가 5월 14일에 그룹에 들어가면 이전의 그 회사와 같지 않아요. 지도가 바뀌고, 지도는 자기 종이의 날짜를 기억해야 해요.
-LUCA: Perfetto, quindi ogni riga avrà due date, quella del dato e quella in cui l'abbiamo letto. Maria, passa alla seconda schermata: mi dicevi che dentro i quattordici ci sono tre gruppi che si sono già dati un nome.
-> 좋아요. 그러면 줄마다 날짜가 둘 있게 되죠, 자료의 날짜와 우리가 읽은 날짜. 마리아, 두 번째 화면으로 넘어가요. 14개 안에 이미 이름을 붙인 그룹이 셋 있다고 했죠.
+MARIA: La tabella ha otto colonne: ragione sociale, partita IVA, sede legale e ruolo dichiarato. Poi raggruppamento, amministratori e sindaci, soggetto di supporto, data dell'ultima variazione.
+> 표에는 여덟 열이 있어요. 상호, 사업자번호, 본사, 신고한 역할이요. 그다음은 컨소시엄, 이사와 감사, 지원 주체, 최종 변경일이에요.
+LUCA: E la nona?
+> 아홉째 열은요?
+MARIA: La lascio vuota di proposito. Si chiama «fonte», e senza fonte la riga non entra.
+> 일부러 비워 뒀어요. «출처» 열인데, 출처가 없으면 그 줄은 못 들어와요.
+DARIO: Io la chiamo «la mise en place»: prima di cucinare, ogni ingrediente sul tagliere col suo nome.
+> 저는 «미장플라스»라고 불러요. 요리 전에 재료마다 이름을 붙여 도마에 올려놓는 거죠.
+DARIO: Quattordici righe, e tre le ho già colorate di grigio. Sono società senza nessun raggruppamento.
+> 14줄이고 그중 세 줄은 벌써 회색으로 칠했어요. 컨소시엄이 전혀 없는 회사들이에요.
+MARIA: Correggo: sono due. Il «Consorzio stabile Adriatico Nord» si è registrato da solo. Però dichiara il fatturato di un consorziato che ha un cantiere a Milano.
+> 정정할게요, 둘이에요. «Consorzio stabile Adriatico Nord»는 혼자 등록했어요. 하지만 밀라노에 현장이 있는 조합원의 매출을 신고했어요.
+MARIA: Quindi una sola in grigio vero, e due in grigio chiaro con il punto interrogativo.
+> 그래서 진짜 회색은 하나, 물음표가 붙은 옅은 회색이 둘이에요.
+LUCA: Mi piace il grigio chiaro. È il colore di chi non sappiamo ancora se sia solo.
+> 옅은 회색이 마음에 들어요. 혼자인지 아직 모르는 사람의 색이니까요.
+LUCA: Dario, per le tre righe isolate aggiungi una domanda: con chi potrebbe unirsi entro il ventidue maggio?
+> 다리오, 혼자인 세 줄에 질문을 붙여요. 5월 22일까지 누구와 합칠 수 있을까요?
+DARIO: Il ventidue maggio chiude la registrazione, giusto? Lo scrivo.
+> 5월 22일이 등록 마감이죠? 적어 둘게요.
+CAMILLA: Una cosa pratica: la partita IVA è l'unica cifra che non mente per distrazione. Il nome cambia, una S.r.l. diventa S.p.A., ma il numero resta.
+> 실용적인 이야기예요. 사업자번호는 부주의로 거짓말하지 않는 유일한 숫자예요. 이름은 바뀌고 S.r.l.이 S.p.A.가 되기도 하지만 번호는 남아요.
+MARIA: Per questo le visure camerali sono la seconda fonte.
+> 그래서 법인 등기부 열람이 두 번째 출처예요.
+LUCA: E che cosa ci prendi, dalle visure?
+> 등기부에서는 뭘 가져오죠?
+MARIA: Sede, amministratori, revisore, data di costituzione, capitale. Tutto pubblico e datato. Su ogni riga scrivo la data di download, perché domani qualcosa potrebbe cambiare.
+> 본사, 이사, 감사인, 설립일, 자본금이요. 모두 공개이고 날짜가 있어요. 줄마다 내려받은 날짜를 적어요. 내일은 뭔가 바뀔 수 있으니까요.
+DARIO: Ora la parte che fa venire fame: gli attributi comuni. Un indirizzo che compare due volte, un nome che si ripete tra i consiglieri.
+> 이제 배고프게 만드는 부분, 공통 속성이에요. 두 번 나오는 주소, 이사진에서 반복되는 이름이요.
+DARIO: Un revisore che firma i bilanci di due rivali, un progettista indicato da tutti e due.
+> 경쟁자 둘의 재무제표에 서명하는 감사인, 둘 다 지목한 설계자요.
+LUCA: Quattro fili da tirare. Ma non valgono tutti la stessa cosa. Un indirizzo in un palazzo con quaranta uffici è solo rumore.
+> 당길 실이 넷이군요. 하지만 모두 같은 값은 아니에요. 사무실이 마흔 개 있는 건물의 같은 주소는 그냥 소음이에요.
+CAMILLA: Un amministratore comune, invece, è già un indizio.
+> 반면 공통 이사는 이미 정황이에요.
+LUCA: E un revisore comune a due società in gara?
+> 그럼 입찰하는 두 회사의 공통 감사인은요?
+MARIA: Al massimo dice che il mercato è piccolo. Per questo propongo tre gradi.
+> 기껏해야 시장이 작다는 뜻이죠. 그래서 세 등급을 제안해요.
+MARIA: A: due fonti pubbliche indipendenti dicono la stessa cosa. B: una fonte pubblica, e il resto è coerente.
+> A는 독립된 공개 출처 둘이 같은 말을 할 때, B는 공개 출처 하나가 말하고 나머지가 일관될 때예요.
+MARIA: C: una somiglianza che non sappiamo ancora distinguere dal caso.
+> C는 아직 우연과 구별하지 못하는 유사성이에요.
+LUCA: E a destra?
+> 오른쪽에는요?
+MARIA: Una frase obbligatoria: «cosa mi farebbe cambiare idea?».
+> 필수 문장이에요. «무엇이 내 생각을 바꾸게 할까?»
+DARIO: La scrivo grande sul muro. È la ricetta del dubbio.
+> 벽에 크게 써 둘게요. 의심의 레시피니까요.
+DARIO: Il dubbio, come il soffritto, si fa a fuoco basso. Se lo bruci, non sai più cosa stai mangiando.
+> 의심은 소프리토처럼 약한 불에 해야 해요. 태우면 뭘 먹는지 알 수 없죠.
+CAMILLA: Aggiungo una dimensione che le tabelle ignorano: il tempo.
+> 표가 보통 무시하는 차원을 하나 더할게요. 시간이에요.
+CAMILLA: Una società senza gruppo il tre aprile, che il quattordici maggio entra in un gruppo, non è più la stessa.
+> 4월 3일에 컨소시엄이 없다가 5월 14일에 그룹에 들어간 회사는 더 이상 같은 회사가 아니에요.
+LUCA: Quindi ogni riga avrà due date: quella del dato e quella in cui l'abbiamo letto.
+> 그러면 줄마다 날짜가 둘이군요. 자료의 날짜, 그리고 우리가 읽은 날짜.
+CAMILLA: Proprio così. La mappa deve ricordarsi la data della sua carta.
+> 바로 그거예요. 지도는 자기 종이의 날짜를 기억해야 해요.
+LUCA: Maria, passa alla seconda schermata. Tre gruppi si sono già dati un nome, vero?
+> 마리아, 두 번째 화면으로 넘어가요. 이름을 붙인 그룹이 셋 있죠?
+MARIA: Sì, tre. Cominciamo dal più grande.
+> 네, 셋이에요. 가장 큰 곳부터 시작해요.
 
 # SCENE 3 — IL CAPOFILA: COSTRUZIONI MERIDIONALI
-MARIA: Primo gruppo, «RTI uno»: mandataria designata «Costruzioni Meridionali S.p.A.», sede legale a Catanzaro, amministratore delegato Ferdinando Laudadio. Il raggruppamento dichiara sei mandanti, quindi sette soggetti in tutto, esattamente la struttura «una mandataria più sei mandanti» che abbiamo letto a pagina quattordici dell'accordo di mandato.
-> 첫 그룹은 «RTI 1»입니다. 지정된 대표사는 «Costruzioni Meridionali S.p.A.»이고 본사는 카탄차로, 대표이사는 페르디난도 라우다디오예요. 이 그룹은 여섯 구성사를 신고했으니 모두 일곱 주체이고, 협약안 14쪽에서 읽은 «대표사 1 + 구성사 6» 구조와 정확히 같아요.
-DARIO: Quindi il capofila ha un nome, un cognome e una strada, e già questo è insolito: quasi sempre, a questo stadio, i grandi gruppi si registrano con una sigla che non dice niente. Laudadio invece si è messo in vetrina, come un pasticciere con la torta alta al centro.
-> 그러니까 대표사에게는 이름과 성과 거리가 있다는 건데, 그것만으로도 이례적이에요. 이 단계에서 큰 그룹은 대개 아무 뜻 없는 약자로 등록하거든요. 라우다디오는 쇼윈도에 나선 거예요. 제과사가 높은 케이크를 한가운데 세우듯이요.
-LUCA: Non lo giudichiamo ancora, ma lo segniamo: «si espone», cioè dichiara in modo evidente di essere il centro. Chi sono i sei mandanti, e che cosa portano alla gara? Perché in un'opera da un miliardo e nove ogni mandante dovrebbe portare qualcosa: una cava, un impianto, una qualifica.
-> 아직 판단하지는 않지만 적어 둡시다. «나선다», 즉 자기가 중심임을 눈에 띄게 밝힌다고요. 여섯 구성사는 누구이고 입찰에 무엇을 가져오죠? 19억짜리 공사에서는 구성사마다 채석장이든 설비든 자격이든 무언가를 가져와야 하니까요.
-MARIA: Li leggo in ordine di quota dichiarata. «Tirrena Servizi S.p.A.», servizi e logistica di cantiere; «Edilmare S.r.l.», opere civili e marittime; «Gallerie del Pollino S.r.l.», tunnel e scavi; «Impianti Mediterranei S.r.l.», impianti elettrici e illuminazione; «Cava San Biagio S.r.l.», inerti e calcestruzzo; «Segnaletica Ionica S.r.l.», barriere e segnaletica.
-> 신고한 지분 순서대로 읽을게요. «Tirrena Servizi S.p.A.»는 현장 서비스와 물류, «Edilmare S.r.l.»는 토목과 해양 공사, «Gallerie del Pollino S.r.l.»는 터널과 굴착, «Impianti Mediterranei S.r.l.»는 전기·조명 설비, «Cava San Biagio S.r.l.»는 골재와 콘크리트, «Segnaletica Ionica S.r.l.»는 방호벽과 표지예요.
-LUCA: Ferma un momento: Tirrena Servizi e Edilmare. Questi due li conosciamo già, perché a febbraio nel registro dei contributi comparivano tra le società che avevano versato piccole somme ai soggetti vicini al Comitato, a ventiquattr'ore dalla scadenza di un parere. E il loro revisore dei conti, se ricordo bene, era sempre lo stesso.
-> 잠깐요. Tirrena Servizi와 Edilmare. 이 둘은 우리가 이미 알아요. 2월 기부 등록부에서 의견서 마감 24시간 전에 위원회와 가까운 단체들에 소액을 낸 회사들로 나왔어요. 그리고 제 기억이 맞다면 그 둘의 감사인은 같은 사람이었죠.
-MARIA: Ricordi bene: «Dott. Enrico Falchi», revisore unico di entrambe, come risulta dalle visure di quest'anno. Lo scrivo nella colonna «amministratori e sindaci» con il grado A, perché le due visure sono pubbliche, indipendenti e datate, e dicono la stessa cosa. Per questo, nella mia tabella, accanto a Falchi c'è già un asterisco.
-> 정확히 기억하세요. «엔리코 팔키 박사», 올해 등기부에 두 회사 모두 단독 감사인으로 나와요. «이사·감사» 열에 A 등급으로 적어요. 두 등기부가 공개이고 독립적이고 날짜가 있고 같은 말을 하니까요. 그래서 제 표에서는 팔키 옆에 벌써 별표가 붙어 있어요.
-DARIO: Ricapitolo con voce da cuoco: nel gruppo di Laudadio ci sono due società che avevano già una cucina in comune con Falchi nel capitolo precedente. Non sto dicendo che la cena sia stata preparata insieme. Sto dicendo che l'odore del soffritto mi è già familiare.
-> 요리사 목소리로 정리할게요. 라우다디오 그룹에는 지난 장에서 이미 팔키와 부엌을 같이 쓰던 회사가 둘 있어요. 같이 저녁을 준비했다는 말이 아니에요. 소프리토 냄새가 이미 익숙하다는 말이죠.
-CAMILLA: E l'asterisco va tenuto piccolo, direi. Un revisore può avere quaranta clienti, come ci ha detto Maria a febbraio, e due di questi possono ritrovarsi nello stesso gruppo semplicemente perché fanno lo stesso mestiere nella stessa regione. La somiglianza, ripeto, non è ancora una regia.
-> 별표는 작게 두는 게 좋겠어요. 2월에 마리아가 말했듯이 감사인은 고객이 마흔 곳일 수 있고, 그중 둘이 같은 지역에서 같은 일을 한다는 이유만으로 같은 그룹에 있을 수도 있어요. 유사성은 아직 연출이 아니라는 점을 다시 말해요.
-MARIA: Infatti nel campo «cosa mi farebbe cambiare idea» ho scritto: se Falchi risultasse revisore anche di altre società non legate al gruppo, di dimensione simile, l'asterisco scenderebbe a una nota. Per ora, nella mappa, la linea tra Tirrena, Edilmare e Falchi la traccio tratteggiata e di un solo colore.
-> 그래서 «무엇이 내 생각을 바꾸게 할까» 칸에 이렇게 썼어요. 팔키가 이 그룹과 무관한 비슷한 규모의 다른 회사들의 감사인이기도 하다면 별표는 각주로 내려간다고요. 지금 지도에서 Tirrena, Edilmare, 팔키 사이의 선은 점선이고 한 가지 색으로만 그어요.
-LUCA: E Laudadio? Non voglio che il suo nome sia sullo schermo solo perché è comodo da pronunciare. Che cosa sappiamo di lui che sia fatto, e non voce?
-> 그럼 라우다디오는요? 발음하기 편하다는 이유로만 그의 이름이 화면에 있는 건 싫어요. 소문이 아니라 사실로서 그에 대해 아는 게 무엇이죠?
-MARIA: Fatti: sessantun anni, amministratore delegato da quattordici anni, socio di maggioranza con il cinquantotto per cento, e nel bilancio pubblicato dell'anno scorso un fatturato di centottantadue milioni, di cui quasi il novanta per cento da appalti pubblici. Voce, per ora, nessuna: non ho voluto leggere i giornali locali finché la tabella non era piena.
-> 사실만 말씀드리면 61세이고 14년째 대표이사이며 지분 58퍼센트의 최대 주주예요. 작년 공시 재무제표에서 매출이 1억 8,200만이고 그중 거의 90퍼센트가 공공 입찰이에요. 소문은 아직 없어요. 표가 차기 전까지는 지역 신문을 읽지 않기로 했거든요.
-DARIO: Novanta per cento da appalti pubblici significa che Laudadio vive di gare e quindi ha un interesse ad accumulare conoscenza di chi partecipa e come. Non è un reato, è una professione, ma spiega perché la sua mossa di mettere sei mandanti in vetrina sia perfettamente razionale.
-> 공공 입찰이 90퍼센트라는 건 라우다디오가 입찰로 먹고산다는 뜻이고, 따라서 누가 어떻게 참가하는지 지식을 쌓을 이해관계가 있다는 뜻이에요. 범죄가 아니라 직업이에요. 하지만 구성사 여섯을 쇼윈도에 내놓는 그의 수가 완전히 합리적인 이유를 설명해 주죠.
-LUCA: Bene, la riga resta così: «capofila dichiarato, struttura 1+6 conforme al bando, due mandanti con revisore in comune, grado A sul revisore, nessun altro collegamento». Passiamo agli altri due gruppi, e questa volta mi interessa soprattutto che cosa si assomiglia.
-> 좋아요. 줄은 이렇게 남깁니다. «신고된 대표사, 공고에 맞는 1+6 구조, 감사인이 같은 구성사 둘, 감사인은 A 등급, 다른 연결 없음». 나머지 두 그룹으로 넘어가죠. 이번에는 특히 무엇이 서로 닮았는지가 궁금해요.
-
-CAMILLA: Una domanda che mi è venuta mentre guardavo la tabella: chi mi dice che i nomi dei mandanti, dichiarati oggi, restino quelli di domani? Se un gruppo cambia composizione la settimana prima della scadenza, noi lo vediamo solo se rileggiamo il registro ogni mattina.
-> 표를 보다가 든 질문이에요. 오늘 신고된 구성사 이름이 내일도 같을 거라고 누가 보장하죠? 마감 일주일 전에 그룹 구성이 바뀌면 우리는 매일 아침 명부를 다시 읽어야만 알 수 있어요.
-DARIO: Per questo propongo un rito, come il caffè del venerdì: ogni mattina alle otto e dieci scarico il registro, confronto con il giorno prima, e se c'è una riga nuova suono il campanello di Maria. Un campanello vero, quello di bronzo da bancone che ho comprato proprio per questo.
-> 그래서 금요일 커피 같은 의식을 제안해요. 매일 아침 8시 10분에 명부를 내려받아 전날과 비교하고 새 줄이 있으면 마리아의 벨을 울려요. 진짜 벨이에요. 바로 이 용도로 산 청동 카운터 벨이요.
+MARIA: Primo gruppo, «RTI uno». La mandataria designata è «Costruzioni Meridionali S.p.A.», di Catanzaro. L'amministratore delegato è Ferdinando Laudadio. Dichiara sei mandanti, quindi sette soggetti in tutto.
+> 첫 그룹은 «RTI 1»이에요. 지정된 대표사는 카탄차로의 «Costruzioni Meridionali S.p.A.»예요. 대표이사는 페르디난도 라우다디오예요. 구성사 여섯을 신고했으니 모두 일곱 주체예요.
+LUCA: Una mandataria più sei mandanti. Come a pagina quattordici dell'accordo di mandato.
+> 대표사 하나에 구성사 여섯. 협약안 14쪽의 구조와 같네요.
+MARIA: Esatto. Tutti i sette fanno capo a Laudadio, almeno sulla carta.
+> 맞아요. 일곱 모두 서류상으로는 라우다디오를 중심으로 하죠.
+CAMILLA: E chi firma l'offerta?
+> 그럼 응찰서는 누가 서명하죠?
+MARIA: La mandataria, per conto di tutti i mandanti.
+> 대표사가 모든 구성사를 대신해서 서명해요.
+DARIO: Il capofila ha nome, cognome e indirizzo. È insolito: di solito i grandi gruppi si registrano con una sigla.
+> 대표사에 이름과 성과 주소가 있어요. 이례적이에요. 보통 큰 그룹은 약자로 등록하거든요.
+DARIO: Laudadio si è messo in vetrina, come un pasticciere con la torta alta in centro.
+> 라우다디오는 쇼윈도에 나선 거예요. 제과사가 높은 케이크를 한가운데 세우듯이요.
+LUCA: Non lo giudichiamo, ma lo segniamo: «si espone». Chi sono i sei mandanti? Che cosa portano alla gara?
+> 판단은 하지 않지만 적어 둡시다. «나선다». 여섯 구성사는 누구죠? 입찰에 무엇을 가져와요?
+MARIA: Li leggo in ordine di quota. «Tirrena Servizi», servizi e logistica di cantiere. «Edilmare», opere civili e marittime. «Gallerie del Pollino», tunnel e scavi.
+> 지분 순서대로 읽을게요. «Tirrena Servizi», 현장 서비스와 물류예요. «Edilmare», 토목과 해양 공사. «Gallerie del Pollino», 터널과 굴착이에요.
+MARIA: «Impianti Mediterranei», impianti elettrici. «Cava San Biagio», inerti e calcestruzzo. Infine «Segnaletica Ionica», barriere e segnaletica.
+> «Impianti Mediterranei», 전기 설비. «Cava San Biagio», 골재와 콘크리트예요. 마지막으로 «Segnaletica Ionica», 방호벽과 표지예요.
+LUCA: Ferma un momento. Tirrena ed Edilmare: li conosciamo già.
+> 잠깐요. Tirrena와 Edilmare, 이 둘은 이미 알아요.
+DARIO: A febbraio, nel registro dei contributi?
+> 2월 기부 등록부에서요?
+LUCA: Sì. Piccole somme ai soggetti vicini al Comitato, ventiquattr'ore prima della scadenza di un parere.
+> 네. 의견서 마감 24시간 전에 위원회와 가까운 단체들에 낸 소액이요.
+LUCA: E il loro revisore dei conti era sempre lo stesso, se ricordo bene.
+> 그리고 제 기억이 맞다면 그 둘의 감사인도 늘 같은 사람이었어요.
+MARIA: Ricordi bene: il dottor Enrico Falchi, revisore unico di entrambe. Risulta che le visure di quest'anno lo confermano.
+> 정확해요. 엔리코 팔키 박사가 두 회사의 단독 감사인이에요. 올해 등기부에서도 확인되는 것으로 나와요.
+LUCA: Che grado gli dai?
+> 등급은 뭘 주죠?
+MARIA: A. Due visure pubbliche, indipendenti e datate dicono la stessa cosa. Per questo, nella mia tabella, accanto a Falchi c'è già un asterisco.
+> A예요. 공개되고 독립적이고 날짜가 있는 등기부 둘이 같은 말을 해요. 그래서 제 표에서는 팔키 옆에 벌써 별표가 붙어 있어요.
+DARIO: Ricapitolo da cuoco. In questo gruppo ci sono due società che avevano già una cucina in comune con Falchi.
+> 요리사로서 정리할게요. 이 그룹에는 이미 팔키와 부엌을 같이 쓰던 회사가 둘 있어요.
+DARIO: Non dico che abbiano preparato la cena insieme. Dico che l'odore del soffritto mi è familiare.
+> 같이 저녁을 준비했다는 말은 아니에요. 소프리토 냄새가 익숙하다는 말이죠.
+CAMILLA: Teniamo l'asterisco piccolo. Un revisore può avere quaranta clienti. Due di questi possono finire nello stesso gruppo perché fanno lo stesso mestiere nella stessa regione.
+> 별표는 작게 둬요. 감사인은 고객이 마흔 곳일 수 있어요. 그중 둘이 같은 지역에서 같은 일을 해서 같은 그룹에 있을 수도 있고요.
+CAMILLA: Una somiglianza non è ancora una regia.
+> 유사성은 아직 연출이 아니에요.
+MARIA: Infatti ho scritto: se Falchi risultasse revisore anche di altre società simili, non legate al gruppo, l'asterisco scenderebbe a una nota.
+> 그래서 이렇게 썼어요. 팔키가 이 그룹과 무관한 비슷한 회사들의 감사인이기도 하다면 별표는 각주로 내려가요.
+MARIA: Per ora la linea tra Tirrena, Edilmare e Falchi è tratteggiata, di un solo colore.
+> 지금은 Tirrena, Edilmare, 팔키 사이의 선을 점선으로, 한 가지 색으로 그려요.
+LUCA: E Laudadio? Che cosa sappiamo di lui che sia un fatto, e non una voce?
+> 라우다디오는요? 소문이 아니라 사실로서 그에 대해 아는 게 뭐죠?
+MARIA: Sessantun anni, amministratore delegato da quattordici, socio di maggioranza con il cinquantotto per cento.
+> 61세, 14년째 대표이사, 지분 58퍼센트의 최대 주주예요.
+MARIA: L'anno scorso ha fatturato centottantadue milioni, quasi il novanta per cento da appalti pubblici.
+> 작년 매출이 1억 8,200만이고 거의 90퍼센트가 공공 입찰이에요.
+LUCA: E le voci?
+> 소문은요?
+MARIA: Nessuna. Non leggo i giornali locali finché la tabella non è piena.
+> 없어요. 표가 차기 전에는 지역 신문을 읽지 않아요.
+DARIO: Novanta per cento da appalti: Laudadio vive di gare, quindi gli conviene sapere chi partecipa e come.
+> 공공 입찰이 90퍼센트면 라우다디오는 입찰로 먹고사니까 누가 어떻게 참가하는지 아는 게 이득이죠.
+DARIO: Non è un reato, è una professione. Ma spiega la vetrina con sei mandanti.
+> 범죄가 아니라 직업이에요. 하지만 구성사 여섯을 쇼윈도에 세운 이유는 설명해 주죠.
+LUCA: La riga resta così: «capofila dichiarato, struttura uno più sei, due mandanti con revisore in comune».
+> 줄은 이렇게 남깁니다. «신고된 대표사, 1+6 구조, 감사인이 같은 구성사 둘».
+LUCA: Grado A sul revisore, nessun altro collegamento. Passiamo agli altri due gruppi.
+> 감사인은 A 등급, 다른 연결은 없음. 나머지 두 그룹으로 넘어가요.
+CAMILLA: Una domanda: chi garantisce che i mandanti di oggi restino quelli di domani? Se un gruppo cambia composizione una settimana prima, lo vediamo solo rileggendo il registro.
+> 질문이 있어요. 오늘의 구성사가 내일도 같을 거라고 누가 보장하죠? 마감 일주일 전에 그룹 구성이 바뀌면 명부를 다시 읽어야만 알 수 있어요.
+DARIO: Propongo un rito, come il caffè del venerdì: ogni mattina alle otto e dieci scarico il registro.
+> 금요일 커피 같은 의식을 제안해요. 매일 아침 8시 10분에 명부를 내려받아요.
+DARIO: Lo confronto con il giorno prima, e se c'è una riga nuova suono il campanello di Maria.
+> 전날과 비교해서 새 줄이 있으면 마리아의 벨을 울리고요.
+MARIA: Un campanello vero?
+> 진짜 벨이요?
+DARIO: Di bronzo, da bancone. L'ho comprato apposta.
+> 청동 카운터 벨이에요. 일부러 샀어요.
 
 # SCENE 4 — AL MERCATO DI TESTACCIO [일상]
-MIMMO: Ué, ragazzi, avete la faccia di chi ha passato la mattina davanti a un computer: il panino con la trippa alla romana cura anche quello. Vittoria, per lei la solita porchetta senza pane, che il pane, dice, le toglie la dignità?
-> 어이, 친구들, 아침 내내 컴퓨터 앞에 있던 얼굴이네요. 로마식 트리파 샌드위치는 그것도 낫게 해 줘요. 비토리아 씨는 늘 하던 대로 빵 없는 포르케타죠? 빵은 품위를 떨어뜨린다고 하셨으니까요?
-VITTORIA: Mimmo, la dignità la tengo nel taccuino e il pane lo mangio la domenica da mia sorella: oggi porchetta in carta, un pomodoro con il sale grosso, e un bicchiere d'acqua senza ghiaccio. Dario ordina per sé tre cose e poi dice che ne voleva una.
-> 미모, 품위는 수첩에 두고 빵은 일요일에 언니 집에서 먹어요. 오늘은 종이에 싼 포르케타와 굵은 소금 친 토마토, 얼음 없는 물이에요. 다리오는 자기 몫으로 셋을 시키고 하나만 원했다고 말할 거예요.
-DARIO: Calunnia, direttrice: ordino un panino con la trippa, un supplì per Maria che non li ha mai assaggiati dal vivo, e una porzione di puntarelle da dividere con Camilla. Se alla fine avanza qualcosa, per me è un investimento, non uno spreco.
-> 모함이에요, 국장님. 저는 트리파 샌드위치 하나, 한 번도 직접 못 먹어 본 마리아를 위한 수플리 하나, 카밀라와 나눌 푼타렐레 한 접시를 시켰어요. 남는 게 있다면 낭비가 아니라 투자예요.
-MARIA: Il supplì è davvero perfetto e non sembra neanche il fratello povero del mio pastizz maltese. Mimmo, che cosa c'è dentro? Mozzarella che fila come un filo del telefono, ragù, e un pizzico di cannella che mi ricorda casa di mia zia a Rabat.
-> 수플리가 정말 완벽해요. 몰타식 파스티치의 가난한 동생 같지도 않아요. 미모 씨, 안에 뭐가 들어요? 전화선처럼 늘어나는 모차렐라, 라구, 그리고 라바트에 있는 이모 집이 생각나는 약간의 계피 맛이 나요.
-MIMMO: Riso, ragù, mozzarella e un segreto che non dico nemmeno al cardiologo: il ragù lo faccio la sera prima e lo lascio parlare con la cipolla tutta la notte. Signorina, il telefono lo chiamano «supplì al telefono» per quel filo, e ogni romano lo mangia con le mani, senza forchetta e senza pietà.
-> 쌀, 라구, 모차렐라, 그리고 심장 전문의에게도 말 안 하는 비밀이에요. 라구는 전날 저녁에 만들어서 밤새 양파와 이야기하게 둬요. 아가씨, 그 늘어나는 실 때문에 «전화 수플리»라고 부르고 로마 사람은 포크 없이 사정없이 손으로 먹어요.
-CAMILLA: Mi sembra una bella lezione di mappe: un supplì ha tre strati, ma vedi i fili solo quando lo spezzi, e il resto del tempo sono tutti coperti dal pangrattato. Il nostro registro è la panatura, e noi stiamo rompendo l'involucro con le mani pulite.
-> 지도에 대한 좋은 수업 같아요. 수플리에는 세 층이 있지만 실은 쪼갤 때만 보이고 나머지 시간에는 전부 빵가루에 덮여 있어요. 우리의 명부는 튀김옷이고 우리는 깨끗한 손으로 껍질을 깨는 중이에요.
-LUCA: E io, per una volta, ti rispondo senza battuta, Camilla: la panatura, il registro pubblico, è tutto ciò che la legge ci permette di toccare. Vittoria, mentre mangiamo posso chiederle la linea guida, o è proibito parlare di lavoro con la bocca piena?
-> 이번에는 농담 없이 대답할게요, 카밀라. 튀김옷, 즉 공개 명부는 법이 우리에게 만지도록 허락한 전부예요. 비토리아, 먹는 동안 지침을 여쭤도 되나요, 아니면 입에 음식이 가득할 때 일 이야기는 금지인가요?
-VITTORIA: Proibito parlare di lavoro a bocca piena, permesso a bocca semiplena, che è lo stato naturale di questo mercato. La linea guida è tre frasi: la mappa si fa soltanto con fonti pubbliche, nessuno di voi telefona, scrive o si presenta a una di queste società prima del sopralluogo, e le prime parole che dite al dottor Carrera non saranno «ecco i nomi», ma «ecco le domande».
-> 가득 찬 입으로는 금지, 반쯤 찬 입으로는 허용이에요. 그게 이 시장의 자연스러운 상태죠. 지침은 세 문장입니다. 지도는 공개 출처만으로 만든다, 답사 전에 이 회사 누구에게도 전화하거나 편지를 쓰거나 찾아가지 않는다, 카레라 검사님께 처음 하는 말은 «이름이 여기 있습니다»가 아니라 «질문이 여기 있습니다»여야 한다.
-DARIO: Notato, e io, per rispetto della terza frase, nel menu della tabella metto «domande aperte» come primo piatto. Mimmo, ci porti anche il pecorino con le fave, che stasera lo racconto a mia nonna come una conquista diplomatica.
-> 접수했어요. 세 번째 문장을 존중해서 표의 메뉴 첫 요리로 «열린 질문»을 넣을게요. 미모 씨, 잠두를 곁들인 페코리노도 가져다주세요. 오늘 저녁 할머니께 외교적 성과로 이야기할 거예요.
-MIMMO: Il pecorino con le fave a maggio, signor Dario, è un obbligo costituzionale, e poi le fave le ha portate stamattina mio cugino da Zagarolo, quindi sono ancora arrabbiate di freschezza. Ecco, e un bicchiere di rosso che offro io, per la prima volta in tre anni, perché voi la trippa la mangiate come si deve.
-> 5월의 잠두와 페코리노는 헌법상의 의무예요, 다리오 씨. 게다가 잠두는 제 사촌이 오늘 아침 자가롤로에서 가져와서 아직 싱싱하게 화가 나 있어요. 자, 그리고 레드 와인 한 잔은 제가 사요, 3년 만에 처음이에요. 여러분은 트리파를 제대로 먹으니까요.
-LUCA: Mimmo, con un'offerta così sono pronto a rinunciare ai miei principi sul vino a pranzo. Tre bicchieri e una domanda alla tavola: se dovessimo spiegare «gruppo di imprese» a un bambino, userei le bancarelle di questo mercato, dove ognuno vende una cosa diversa e tutti insieme fanno un pranzo.
-> 미모, 그런 제안이면 점심에는 와인을 마시지 않는다는 제 원칙을 접겠어요. 석 잔과 식탁에 질문 하나. «기업 컨소시엄»을 아이에게 설명한다면 이 시장의 가판들을 쓰겠어요. 가판마다 다른 걸 팔지만 다 같이 한 끼 점심이 되니까요.
-MARIA: E allora la domanda diventa: quando due bancarelle accanto vendono la stessa cosa allo stesso prezzo, sono rivali, o hanno solo lo stesso fornitore? Per capirlo non basta guardare il banco, bisogna sapere chi riempie le cassette alle cinque del mattino.
-> 그러면 질문은 이렇게 돼요. 나란한 두 가판이 같은 물건을 같은 가격에 판다면 경쟁자일까, 아니면 같은 납품업자를 쓸 뿐일까. 그걸 알려면 판만 봐서는 안 되고 새벽 5시에 누가 상자를 채우는지 알아야 해요.
-VITTORIA: Appunto, e questa è la mia unica richiesta per il pomeriggio: andate da Graziani prima di disegnare altre linee. A chi sa dove finisce la legge, io affido sempre il tagliere prima della matita.
-> 바로 그거예요. 오후를 위한 제 유일한 요청이에요. 선을 더 그리기 전에 그라치아니에게 가세요. 법이 어디서 끝나는지 아는 사람에게는 연필보다 도마를 먼저 맡기는 게 제 원칙이에요.
+MIMMO: Ué, ragazzi! Avete la faccia di chi ha passato la mattina davanti a un computer. Per fortuna il panino con la trippa alla romana cura anche quello.
+> 어이, 친구들! 아침 내내 컴퓨터 앞에 있던 얼굴이네요. 다행히 로마식 트리파 샌드위치는 그것도 낫게 해 줘요.
+MIMMO: Vittoria, per lei la solita porchetta senza pane? Il pane le toglie la dignità, no?
+> 비토리아 씨는 늘 하던 빵 없는 포르케타죠? 빵은 품위를 떨어뜨린다고 하셨죠?
+VITTORIA: Mimmo, la dignità la tengo nel taccuino. Il pane lo mangio la domenica da mia sorella.
+> 미모, 품위는 수첩에 두고 빵은 일요일에 언니 집에서 먹어요.
+VITTORIA: Oggi porchetta in carta, un pomodoro con sale grosso e acqua senza ghiaccio. Dario ordina tre cose per sé e poi dice che ne voleva una.
+> 오늘은 종이에 싼 포르케타, 굵은 소금 친 토마토, 얼음 없는 물이에요. 다리오는 자기 몫으로 셋을 시키고 하나만 원했다고 말할 거예요.
+DARIO: Calunnia, direttrice! Prendo un panino con la trippa e le puntarelle da dividere con Camilla. E un supplì per Maria, che non l'ha mai assaggiato dal vivo.
+> 모함이에요, 국장님! 저는 트리파 샌드위치랑 카밀라와 나눌 푼타렐레를 시켜요. 그리고 한 번도 직접 못 먹어 본 마리아를 위한 수플리요.
+DARIO: Se avanza qualcosa, per me è un investimento, non uno spreco.
+> 남는 게 있다면 낭비가 아니라 투자예요.
+MARIA: Questo supplì è perfetto. Mimmo, che cosa c'è dentro? Sento la mozzarella che fila come un filo del telefono, il ragù e un pizzico di cannella.
+> 이 수플리 정말 완벽해요. 미모 씨, 안에 뭐가 들었어요? 전화선처럼 늘어나는 모차렐라와 라구, 그리고 약간의 계피 맛이 나요.
+MARIA: La cannella mi ricorda la casa di mia zia a Rabat.
+> 계피는 라바트에 있는 이모 집을 생각나게 해요.
+MIMMO: Riso, ragù, mozzarella e un segreto che non dico nemmeno al cardiologo.
+> 쌀, 라구, 모차렐라, 그리고 심장 전문의에게도 말 안 하는 비밀이에요.
+MIMMO: Il ragù lo faccio la sera prima e lo lascio parlare con la cipolla tutta la notte.
+> 라구는 전날 저녁에 만들어서 밤새 양파와 이야기하게 둬요.
+MARIA: E perché lo chiamate «supplì al telefono»?
+> 그런데 왜 «전화 수플리»라고 부르죠?
+MIMMO: Per quel filo di mozzarella, signorina! E ogni romano lo mangia con le mani, senza pietà.
+> 그 모차렐라 실 때문이죠, 아가씨! 로마 사람은 누구나 사정없이 손으로 먹어요.
+CAMILLA: Questo supplì è una bella lezione di mappe.
+> 이 수플리는 지도에 대한 좋은 수업이에요.
+DARIO: Davvero? Spiegaci.
+> 정말요? 설명해 줘요.
+CAMILLA: Ha tre strati, ma i fili li vedi solo quando lo spezzi. Il resto del tempo è coperto dal pangrattato.
+> 층이 셋인데 실은 쪼갤 때만 보여요. 그 외에는 빵가루에 덮여 있죠.
+CAMILLA: Il registro è la panatura, e noi la rompiamo con le mani pulite.
+> 명부는 튀김옷이고, 우리는 깨끗한 손으로 그걸 깨는 거예요.
+LUCA: Stavolta niente battute, Camilla: la panatura è tutto ciò che la legge ci lascia toccare. Vittoria, posso chiederle la linea guida mentre mangiamo?
+> 이번에는 농담 없이요, 카밀라. 튀김옷이 법이 우리에게 만지게 허락한 전부예요. 비토리아, 먹는 동안 지침을 여쭤도 될까요?
+VITTORIA: A bocca piena è proibito. A bocca semipiena è permesso: è lo stato naturale di questo mercato.
+> 입이 가득 차면 금지예요. 반쯤 차면 허용이고, 그게 이 시장의 자연스러운 상태죠.
+VITTORIA: La linea guida sono tre frasi. Primo: la mappa si fa solo con fonti pubbliche.
+> 지침은 세 문장이에요. 첫째, 지도는 공개 출처만으로 만든다.
+VITTORIA: Secondo: nessuno telefona, scrive o si presenta a queste società prima del sopralluogo.
+> 둘째, 답사 전에 이 회사들에 전화하거나 편지를 쓰거나 찾아가지 않는다.
+LUCA: E la terza?
+> 셋째는요?
+VITTORIA: Al dottor Carrera non direte «ecco i nomi», ma «ecco le domande».
+> 카레라 검사님께는 «이름이 여기 있습니다»가 아니라 «질문이 여기 있습니다»라고 말하세요.
+DARIO: Notato. Metto «domande aperte» come primo piatto della tabella.
+> 접수했어요. 표의 첫 요리로 «열린 질문»을 넣을게요.
+DARIO: Mimmo, ci porta anche il pecorino con le fave? Stasera lo racconto a mia nonna come una conquista diplomatica.
+> 미모 씨, 잠두를 곁들인 페코리노도 가져다주세요. 오늘 저녁 할머니께 외교적 성과로 이야기할 거예요.
+MIMMO: A maggio il pecorino con le fave è un obbligo costituzionale, signor Dario.
+> 5월의 잠두와 페코리노는 헌법상의 의무예요, 다리오 씨.
+MIMMO: Le fave le ha portate stamattina mio cugino da Zagarolo: sono ancora arrabbiate di freschezza.
+> 잠두는 제 사촌이 오늘 아침 자가롤로에서 가져왔어요. 아직 싱싱하게 화가 나 있죠.
+MIMMO: E il vino rosso offre la casa, per la prima volta in tre anni. Voi la trippa la mangiate come si deve!
+> 그리고 레드 와인은 제가 살게요, 3년 만에 처음이에요. 여러분은 트리파를 제대로 먹으니까요!
+LUCA: Con un'offerta così rinuncio ai miei principi sul vino a pranzo. Una domanda alla tavola: come spiegheremmo «gruppo di imprese» a un bambino?
+> 그런 제안이면 점심에는 와인을 안 마신다는 원칙도 접겠어요. 식탁에 질문 하나. «기업 컨소시엄»을 아이에게 어떻게 설명하죠?
+LUCA: Io userei le bancarelle di questo mercato: ognuna vende una cosa diversa, e insieme fanno un pranzo.
+> 저는 이 시장의 가판들을 쓰겠어요. 가판마다 다른 걸 팔지만 다 같이 한 끼 점심이 되니까요.
+MARIA: Allora la domanda diventa: due bancarelle accanto vendono la stessa cosa allo stesso prezzo. Sono rivali?
+> 그럼 질문은 이래요. 나란한 두 가판이 같은 물건을 같은 가격에 팔아요. 경쟁자일까요?
+DARIO: O hanno solo lo stesso fornitore?
+> 아니면 그냥 같은 납품업자를 쓰는 걸까요?
+MARIA: Esatto. Per capirlo non basta guardare il banco: bisogna sapere chi riempie le cassette alle cinque del mattino.
+> 맞아요. 그걸 알려면 판만 봐서는 안 되고 새벽 5시에 누가 상자를 채우는지 알아야 해요.
+VITTORIA: Appunto. Ho una sola richiesta per il pomeriggio: andate da Graziani prima di disegnare altre linee.
+> 바로 그거예요. 오후에 제 요청은 하나예요. 선을 더 그리기 전에 그라치아니에게 가세요.
+VITTORIA: A chi sa dove finisce la legge, io affido il tagliere prima della matita.
+> 법이 어디서 끝나는지 아는 사람에게는 연필보다 도마를 먼저 맡겨요.
 
 # SCENE 5 — L'UFFICIO LEGALE: I LIMITI DEI DATI PUBBLICI
-GRAZIANI: Entrate, e non portate il supplì: ho una regola con le briciole, ed è una regola più antica della mia pensione. Dario, mi hanno detto che hai coperto una parete di tabelle, e io ho una sola paura, che il muro sia più sicuro delle vostre fonti.
-> 들어와요, 수플리는 가져오지 말고. 빵 부스러기 규칙이 있는데 내 연금보다 오래된 규칙이야. 다리오, 벽 하나를 표로 덮었다고 들었는데 내 걱정은 하나뿐이야. 벽이 자네들 출처보다 더 안전한 거 아닐까.
-DARIO: Avvocato, le nostre fonti sono il portale pubblico della stazione appaltante, le visure camerali acquistate con il conto dell'ufficio, e il bollettino dell'Autorità di Vigilanza sugli Appalti. Nient'altro, e tutto con data e numero di protocollo, anche quando il numero di protocollo è soltanto il nome del file.
-> 변호사님, 우리 출처는 발주처의 공개 포털, 사무실 계정으로 구매한 법인 등기부 열람, 그리고 조달 감독기구의 공보예요. 그 외에는 없고, 파일 이름이 곧 문서번호일 때조차 모두 날짜와 번호를 붙였어요.
-GRAZIANI: Bene, e vi do la prima regola: pubblico non vuol dire illimitato. Il registro dei partecipanti è pubblicato per trasparenza della gara, quindi lo possiamo leggere, citare e confrontare; ma se estraiamo da dieci fonti i dati di una persona fisica e li mettiamo in un solo foglio, creiamo un profilo, e un profilo ha regole di protezione dei dati che i dieci fogli separati non avevano.
-> 좋아, 첫 규칙을 주지. 공개라는 건 무제한이라는 뜻이 아니야. 참가자 명부는 입찰의 투명성을 위해 공개되니 읽고 인용하고 비교할 수 있어. 하지만 자연인의 정보를 열 군데에서 뽑아 한 장에 모으면 프로필이 되고, 프로필에는 흩어진 열 장에는 없던 개인정보 보호 규칙이 적용돼.
-MARIA: Allora per le persone tengo soltanto ciò che è inerente al ruolo, cioè nome, carica, società e data. Niente indirizzi di casa, niente familiari, niente fotografie, anche quando sono nei giornali; per le società invece possiamo scendere nei dettagli, con una distinzione che ho già scritto in cima alla tabella.
-> 그럼 사람에 대해서는 역할에 해당하는 것만 둘게요. 이름, 직책, 회사, 날짜요. 집 주소도 가족도 사진도 신문에 나왔더라도 넣지 않아요. 회사에 대해서는 세부까지 내려갈 수 있고, 그 구별은 이미 표 맨 위에 적어 놨어요.
-GRAZIANI: Ottima distinzione, e la seconda regola è l'accesso: tutto quello che richiede una password che non avete ottenuto legittimamente, un account di un collega, un file lasciato aperto per errore, è fuori. Non importa quanto sia interessante, non lo apriamo, e se ci arriva per sbaglio lo dichiariamo e lo mettiamo da parte con un verbale.
-> 훌륭한 구별이야. 둘째 규칙은 접근이야. 정당하게 얻지 않은 비밀번호가 필요한 것, 동료의 계정, 실수로 열려 있는 파일은 전부 제외야. 얼마나 흥미롭든 열지 않고, 실수로 들어왔다면 신고하고 조서와 함께 따로 둬.
-CAMILLA: E per i documenti pubblici che raccogliamo noi, come le relazioni tecniche di vecchie gare? Le abbiamo trovate sul sito dell'Autorità, ma mi sembrava giusto chiedere se «accesso civico» e «uso» siano la stessa cosa.
-> 우리가 모으는 공개 문서, 예컨대 옛 입찰의 기술 보고서는요? 감독기구 사이트에서 찾았는데, «시민 열람»과 «사용»이 같은 것인지 물어보는 게 맞겠다 싶어서요.
-GRAZIANI: Non sono la stessa cosa, e la tua domanda vale una laurea: l'accesso civico generalizzato ti permette di avere il documento, ma l'uso dev'essere coerente con le finalità della pubblicazione e non violare i diritti di terzi. Le relazioni tecniche delle gare passate le potete leggere e confrontare per la forma e la struttura; non le potete diffondere o riutilizzare come materiale commerciale.
-> 같지 않아요. 좋은 질문이라 학위감이야. 일반적 시민 열람은 문서를 받을 권리를 주지만 사용은 공개 목적과 맞아야 하고 제3자의 권리를 침해하면 안 돼. 지난 입찰의 기술 보고서는 형식과 구조를 읽고 비교하는 데 쓸 수 있지만 상업 자료로 퍼뜨리거나 재활용할 수는 없어.
-LUCA: E sulla sostanza, avvocato: se vediamo che due raggruppamenti sembrano collegati, che cosa dice la regola dell'Autorità? Vorrei capirlo prima di scrivere sul muro la parola «collegamento», perché una parola, a volte, pesa più di una riga.
-> 그럼 실체에 대해서요, 변호사님. 두 컨소시엄이 연결돼 보인다면 감독기구의 규칙은 뭐라고 하죠? 벽에 «연결»이라는 말을 쓰기 전에 알고 싶어요. 낱말 하나가 때로는 한 줄보다 무겁거든요.
-GRAZIANI: La regola della nostra finzione giuridica, cioè la delibera dell'Autorità numero quarantuno, dice due cose. Primo, due offerte che provengono da un unico centro decisionale non possono partecipare come concorrenti separati; secondo, il fatto che due società abbiano lo stesso revisore, lo stesso progettista o lo stesso indirizzo non basta, da solo, a dimostrarlo. Servono elementi gravi, precisi e concordanti.
-> 우리 가상 법체계의 규칙, 즉 감독기구 결정 제41호는 두 가지를 말해. 첫째, 하나의 의사결정 중심에서 나온 두 응찰서는 별개의 경쟁자로 참가할 수 없다. 둘째, 두 회사가 같은 감사인, 같은 설계자, 같은 주소를 쓴다는 사실만으로는 그것을 증명하기에 충분하지 않다. 중대하고 정확하고 일치하는 요소가 필요해.
-MARIA: Quindi la mia colonna «grado» corrisponde al modo in cui l'Autorità stessa ragiona: un elemento da solo vale poco, tre elementi che convergono cominciano a valere. Allora il «collegamento sostanziale» è la somma di righe, mai una riga sola.
-> 그러니까 제 «등급» 열이 감독기구 자체의 추론 방식과 맞네요. 요소 하나만으로는 가치가 작고 수렴하는 요소 셋이면 가치가 생기기 시작해요. 그렇다면 «실질적 연결»은 줄들의 합이지 한 줄이 아니에요.
-GRAZIANI: Esatto, e la terza regola è quella di chi scrive. Voi non avete un potere di accertamento, quindi la parola «collusione» non compare nei vostri fogli, e nemmeno «turbativa». Scrivete «somiglianze rilevanti», «elementi di possibile collegamento», «ipotesi da verificare da parte dell'Autorità o della Procura».
-> 맞아, 그리고 셋째 규칙은 쓰는 사람에 대한 거야. 자네들에게는 확인 권한이 없으니 «담합»이라는 말은 자네들 종이에 나오지 않아, «입찰방해»도 마찬가지고. «유의미한 유사성», «연결 가능성이 있는 요소», «감독기구나 검찰이 확인할 가설»이라고 써.
-LUCA: E come arriviamo, concretamente, alla Procura? Perché una mappa che resta sul nostro muro è un bel quadro, ma l'unica verifica possibile è quella che fa chi ha il potere di chiedere un documento.
-> 그럼 구체적으로 어떻게 검찰에 가죠? 우리 벽에 남은 지도는 예쁜 그림이지만 가능한 유일한 확인은 문서를 요구할 권한이 있는 사람이 하는 것이니까요.
-GRAZIANI: Con una nota di due pagine al dottor Carrera, scritta come dico io: la tabella allegata, le fonti, i gradi, e le domande a cui l'Autorità può rispondere con i suoi strumenti, come confrontare le offerte dopo l'apertura delle buste o richiedere i documenti dei progettisti. Non una parola su ciò che i nostri servizi sanno per altre vie: il canale è questo, non un altro.
-> 제가 말하는 방식으로 쓴 카레라 검사님께 보내는 2쪽 메모로 가. 첨부한 표, 출처, 등급, 그리고 감독기구가 자기 수단으로 답할 수 있는 질문들. 예컨대 개찰 후 응찰서 비교나 설계자 서류 요구 같은 것 말야. 우리 기관이 다른 경로로 아는 것에 대해서는 한 마디도 안 돼. 통로는 이것이고 다른 건 없어.
-DARIO: Allora la quarta colonna del muro diventa «domande per chi ha il potere», e io le scrivo con il pennarello verde, che è il colore della speranza e del basilico. Avvocato, un'ultima cosa: se uno dei gruppi mi sembra troppo bello per essere vero, posso scriverlo?
-> 그렇다면 벽의 네 번째 칸은 «권한 있는 사람에게 던질 질문»이 되고 저는 그걸 희망과 바질의 색인 초록 펜으로 쓸게요. 변호사님, 마지막으로요. 어떤 그룹이 너무 근사해서 진짜 같지 않아 보이면 그렇게 써도 되나요?
-GRAZIANI: Puoi scrivere «anomalo rispetto alla media delle gare precedenti» e la cifra a fianco, ma non «troppo bello». L'aggettivo ci espone, il numero ci protegge, e un numero con la fonte è una frase che regge in tribunale anche se chi la legge non ci ama.
-> «이전 입찰 평균에 비해 이례적»이라고 쓰고 옆에 수치를 적어. 하지만 «너무 근사한»은 안 돼. 형용사는 우리를 노출하고 숫자는 우리를 보호해. 출처가 있는 숫자는 읽는 사람이 우리를 좋아하지 않아도 법정에서 버티는 문장이야.
+GRAZIANI: Entrate, ma non portate il supplì. Ho una regola con le briciole, più antica della mia pensione.
+> 들어와요, 수플리는 가져오지 말고. 부스러기 규칙이 있는데 내 연금보다 오래됐어.
+GRAZIANI: Dario, ho sentito che hai coperto una parete di tabelle. Ho una sola paura: che il muro sia più sicuro delle vostre fonti.
+> 다리오, 벽 하나를 표로 덮었다고 들었어. 내 걱정은 하나야. 벽이 자네들 출처보다 더 안전한 건 아닐까.
+DARIO: Avvocato, le nostre fonti sono tre: il portale pubblico della stazione appaltante, le visure camerali e il bollettino dell'Autorità.
+> 변호사님, 우리 출처는 셋이에요. 발주처의 공개 포털, 법인 등기부 열람, 감독기구의 공보요.
+DARIO: Nient'altro. E ogni documento ha data e numero di protocollo.
+> 그 외에는 없고, 문서마다 날짜와 번호를 붙였어요.
+GRAZIANI: Bene. Prima regola: pubblico non vuol dire illimitato.
+> 좋아. 첫째 규칙이야. 공개는 무제한이라는 뜻이 아니야.
+MARIA: In che senso, avvocato?
+> 무슨 뜻이죠, 변호사님?
+GRAZIANI: Il registro è pubblicato per la trasparenza della gara, quindi lo possiamo leggere, citare e confrontare.
+> 명부는 입찰의 투명성을 위해 공개되니 읽고 인용하고 비교할 수 있어.
+GRAZIANI: Ma se estraiamo da dieci fonti i dati di una persona e li mettiamo in un foglio, creiamo un profilo.
+> 하지만 한 사람의 정보를 열 군데에서 뽑아 한 장에 모으면 프로필이 돼.
+GRAZIANI: E un profilo ha regole di protezione dei dati che i dieci fogli separati non avevano.
+> 그리고 프로필에는 흩어진 열 장에는 없던 개인정보 보호 규칙이 적용돼.
+MARIA: Allora per le persone tengo solo ciò che riguarda il ruolo: nome, carica, società e data.
+> 그럼 사람에 대해서는 역할에 관한 것만 둘게요. 이름, 직책, 회사, 날짜요.
+MARIA: Niente indirizzi di casa, niente familiari, niente fotografie, anche se sono sui giornali.
+> 집 주소도 가족도 사진도 넣지 않아요. 신문에 나왔더라도요.
+GRAZIANI: Ottima distinzione. Seconda regola: l'accesso.
+> 훌륭한 구별이야. 둘째 규칙은 접근이야.
+GRAZIANI: Tutto ciò che richiede una password ottenuta in modo non legittimo è fuori: l'account di un collega, un file lasciato aperto per errore.
+> 정당하게 얻지 않은 비밀번호가 필요한 건 전부 제외야. 동료의 계정, 실수로 열려 있는 파일 같은 것.
+DARIO: E se ci arriva per sbaglio?
+> 실수로 들어오게 되면요?
+GRAZIANI: Lo dichiariamo e lo mettiamo da parte con un verbale. Non lo apriamo, per quanto sia interessante.
+> 신고하고 조서와 함께 따로 둬. 아무리 흥미로워도 열지 않아.
+CAMILLA: Una domanda sui documenti pubblici, avvocato. Le relazioni tecniche delle vecchie gare le abbiamo trovate sul sito dell'Autorità. «Accesso civico» e «uso» sono la stessa cosa?
+> 공개 문서에 대한 질문이에요, 변호사님. 옛 입찰의 기술 보고서는 감독기구 사이트에서 찾았어요. «시민 열람»과 «사용»은 같은 건가요?
+GRAZIANI: No, e la tua domanda vale una laurea. L'accesso civico ti permette di avere il documento.
+> 아니, 그리고 좋은 질문이라 학위감이야. 시민 열람은 문서를 받을 수 있게 해 줘.
+GRAZIANI: Ma l'uso dev'essere coerente con le finalità della pubblicazione e non violare i diritti di terzi.
+> 하지만 사용은 공개 목적과 맞아야 하고 제3자의 권리를 침해하면 안 돼.
+CAMILLA: Quindi possiamo leggerle e confrontarle?
+> 그럼 읽고 비교할 수는 있나요?
+GRAZIANI: Sì, per forma e struttura. Ma non potete diffonderle né riutilizzarle come materiale commerciale.
+> 응, 형식과 구조는 가능해. 하지만 퍼뜨리거나 상업 자료로 재활용할 수는 없어.
+LUCA: E sulla sostanza, avvocato? Se due raggruppamenti sembrano collegati, che cosa dice l'Autorità?
+> 그럼 실체는요, 변호사님? 두 컨소시엄이 연결돼 보이면 감독기구는 뭐라고 하죠?
+LUCA: Vorrei capire quando un gruppo è collegato a un altro, prima di scrivere «collegamento» sul muro.
+> 벽에 «연결»이라고 쓰기 전에, 언제 한 그룹이 다른 그룹과 연결되었다고 말할 수 있는지 알고 싶어요.
+GRAZIANI: La delibera numero quarantuno dice due cose. Primo: due offerte che vengono da un unico centro decisionale non possono partecipare come concorrenti separati.
+> 결정 제41호는 두 가지를 말해. 첫째, 하나의 의사결정 중심에서 나온 두 응찰서는 별개의 경쟁자로 참가할 수 없다.
+GRAZIANI: Secondo: lo stesso revisore, lo stesso progettista o lo stesso indirizzo non bastano, da soli, a dimostrarlo.
+> 둘째, 같은 감사인, 같은 설계자, 같은 주소만으로는 그것을 증명하기에 충분하지 않다.
+DARIO: E allora che cosa serve?
+> 그럼 뭐가 필요하죠?
+GRAZIANI: Servono elementi gravi, precisi e concordanti.
+> 중대하고 정확하고 일치하는 요소가 필요해.
+MARIA: Quindi la mia colonna «grado» ragiona come l'Autorità: un elemento vale poco, tre che convergono cominciano a valere.
+> 그러니까 제 «등급» 열이 감독기구와 같은 방식으로 추론하네요. 요소 하나는 가치가 작고 수렴하는 셋부터 가치가 생겨요.
+GRAZIANI: Giusto. Il «collegamento sostanziale» è la somma di più righe, mai una riga sola. Terza regola, quella di chi scrive. Voi non avete potere di accertamento.
+> 맞아. «실질적 연결»은 여러 줄의 합이지 한 줄이 아니야. 셋째 규칙은 쓰는 사람에 대한 거야. 자네들에게는 확인 권한이 없어.
+GRAZIANI: Quindi la parola «collusione» nei vostri fogli non compare, e nemmeno «turbativa».
+> 그러니 자네들 종이에 «담합»이라는 말은 나오지 않아, «입찰방해»도 마찬가지고.
+CAMILLA: Che cosa scriviamo, allora?
+> 그럼 뭐라고 쓰죠?
+GRAZIANI: «Somiglianze rilevanti», «elementi di possibile collegamento», «ipotesi da verificare da parte dell'Autorità o della Procura».
+> «유의미한 유사성», «연결 가능성이 있는 요소», «감독기구나 검찰이 확인할 가설»이라고 써.
+LUCA: E come arriviamo, concretamente, alla Procura? Una mappa sul nostro muro è un bel quadro, ma la verifica spetta a chi può chiedere un documento.
+> 그럼 구체적으로 어떻게 검찰에 가죠? 우리 벽의 지도는 예쁜 그림이지만, 확인은 문서를 요구할 수 있는 사람의 몫이에요.
+GRAZIANI: Con una nota di due pagine al dottor Carrera, scritta come dico io.
+> 카레라 검사님께 보내는 2쪽 메모로 가. 내가 말하는 방식으로 쓴 것으로.
+GRAZIANI: Tabella allegata, fonti, gradi e le domande a cui l'Autorità può rispondere con i suoi strumenti.
+> 첨부한 표, 출처, 등급, 그리고 감독기구가 자기 수단으로 답할 수 있는 질문들이야.
+DARIO: Per esempio?
+> 예를 들면요?
+GRAZIANI: Confrontare le offerte dopo l'apertura delle buste, o richiedere i documenti dei progettisti.
+> 개찰 후 응찰서를 비교하거나 설계자의 서류를 요구하는 것 같은 거지.
+GRAZIANI: E nemmeno una parola su ciò che i nostri servizi sanno per altre vie. Il canale è questo.
+> 그리고 우리 기관이 다른 경로로 아는 것에 대해서는 한 마디도 안 돼. 통로는 이것뿐이야.
+DARIO: Allora la quarta colonna del muro diventa «domande per chi ha il potere», in pennarello verde.
+> 그럼 벽의 네 번째 칸은 «권한 있는 사람에게 던질 질문»이 되고, 초록 펜으로 쓸게요.
+DARIO: Avvocato, un'ultima cosa: se un gruppo mi sembra troppo bello per essere vero, posso scriverlo?
+> 변호사님, 마지막으로요. 어떤 그룹이 너무 근사해서 진짜 같지 않아 보이면 그렇게 써도 되나요?
+GRAZIANI: Scrivi «anomalo rispetto alla media delle gare precedenti», con la cifra a fianco. Ma non «troppo bello».
+> «이전 입찰 평균에 비해 이례적»이라고 쓰고 옆에 수치를 적어. «너무 근사한»은 안 돼.
+GRAZIANI: L'aggettivo ci espone, il numero ci protegge. Un numero con la fonte regge in tribunale.
+> 형용사는 우리를 노출하고 숫자는 우리를 보호해. 출처가 있는 숫자는 법정에서 버텨.
 
 # SCENE 6 — APERITIVO AL CAVATAPPI [일상]
-GILDA: Buonasera, ragazzi, vi vedo stanchi ma con gli occhi lucidi: stasera ho un rosso di Cesanese del Piglio che fa miracoli e un bianco di Frascati che fa solo piccoli favori. Il vassoio dell'aperitivo costa dieci euro a persona, e c'è dentro tutto quello che dovete sapere sul Lazio.
-> 안녕하세요, 여러분, 피곤하지만 눈은 반짝이네요. 오늘 저녁에는 기적을 일으키는 피글리오의 체사네제 레드와 작은 부탁만 들어주는 프라스카티 화이트가 있어요. 아페리티보 쟁반은 1인 10유로이고, 라치오에 대해 알아야 할 모든 게 들어 있어요.
-CAMILLA: Gilda, per me il bianco, e il vassoio lo dividiamo in quattro, perché Dario ordina sempre «una cosa piccola» e poi sparisce tre olive alla volta. Luca, tu che sei il più sobrio di noi, che cosa bevi, o stasera fai finta di non avere sete?
-> 질다, 저는 화이트요. 쟁반은 넷이 나눠요. 다리오는 늘 «작은 것 하나»를 시키고 올리브를 세 알씩 사라지게 하니까요. 루카, 우리 중 제일 절제하는 사람인데 뭘 마셔요, 아니면 오늘 저녁은 목마르지 않은 척해요?
-LUCA: Io bevo il rosso, perché oggi ho passato otto ore a chiedere «chi lo dice?» e il Cesanese, almeno, non risponde. Maria, stasera niente schermi, niente tabelle, niente supplì telefonici: parliamo di tutto tranne che di appalti, e se qualcuno rompe la regola, offre il secondo giro.
-> 저는 레드를 마셔요. 오늘 여덟 시간 동안 «누가 그렇게 말하죠?»만 물었는데 적어도 체사네제는 대답하지 않으니까요. 마리아, 오늘 저녁은 화면도 표도 전화 수플리도 없습니다. 입찰만 빼고 다 이야기하고, 규칙을 깨는 사람이 두 번째 잔을 사요.
-MARIA: Accetto il patto, ma ammetto che sono una candidata pessima: il mio cervello ha già riordinato i bicchieri sul tavolo in colonne. Dario, tu hai la tendenza a parlare di cucina anche quando dormi, quindi stasera sei il favorito per pagare il giro.
-> 계약은 받아들이지만 저는 형편없는 후보예요. 제 머리는 이미 탁자 위 잔들을 열로 정리했어요. 다리오, 당신은 자면서도 요리 얘기를 하는 경향이 있으니 오늘 저녁 한 턱 낼 유력 후보예요.
-DARIO: Mi difendo con un racconto di cucina: mia nonna, a Frosinone, ha tre cugine che preparano la stessa torta di mele ogni domenica, e per trent'anni tutta la famiglia ha creduto che fossero in competizione. Poi si è scoperto che usavano la stessa farina, lo stesso forno e la stessa ricetta della bisnonna, e che si accordavano per portare ognuna la torta a una cena diversa.
-> 요리 이야기로 변호할게요. 프로시노네에 있는 할머니에게는 일요일마다 똑같은 사과 케이크를 굽는 사촌이 셋 있는데 30년 동안 온 가족은 그들이 경쟁한다고 믿었어요. 나중에 알고 보니 같은 밀가루, 같은 오븐, 증조할머니의 같은 레시피를 쓰고, 각자 다른 저녁 모임에 케이크를 가져가기로 합의했더군요.
-CAMILLA: Ecco, la parabola della torta di mele è la più bella spiegazione del lavoro di oggi, Dario, e io non lo dico per cortesia. Tre cugine, tre torte, un forno solo: quando le guardi dal tavolo sembrano rivali, ma se segui il fumo scopri che hanno una cucina in comune.
-> 그거예요. 사과 케이크의 비유는 오늘 일을 가장 아름답게 설명해요, 다리오. 예의상 하는 말이 아니에요. 사촌 셋, 케이크 셋, 오븐 하나. 식탁에서 보면 경쟁자 같지만 연기를 따라가 보면 부엌을 같이 쓴다는 걸 알게 돼요.
-LUCA: Però, e lo dico da persona che ama le torte, tre cugine che condividono un forno non commettono nessun reato: sono una famiglia con un forno. La differenza vera sarebbe se andassero a dire a un giudice, ognuna per conto proprio, di essere il pasticciere unico del paese.
-> 하지만 케이크를 좋아하는 사람으로서 말하면, 오븐을 같이 쓰는 사촌 셋이 범죄를 저지르는 건 아니에요. 그들은 오븐이 하나 있는 가족이죠. 진짜 차이는 각자 판사에게 자기가 마을의 유일한 제과사라고 말할 때 생겨요.
-GILDA: Scusate l'intromissione, ma sento parlare di torte e di cugine e non resisto: da noi a Trastevere, quando c'erano le tre botteghe del pane, i vecchi dicevano «chi fa il prezzo insieme, mangia a tavola insieme». Cosa che nelle famiglie va bene e in affari un po' meno.
-> 끼어들어 미안해요, 케이크와 사촌 이야기가 들리면 참을 수 없어서요. 우리 트라스테베레에서는 빵집 세 곳이 있던 시절 노인들이 «값을 같이 정하는 사람은 식탁에도 같이 앉는다»고 했어요. 가족에게는 좋은 일이지만 장사에서는 조금 덜하죠.
-MARIA: Bella formula, Gilda, e la scrivo nella mente senza scriverla: per i collegamenti economici, la domanda non è «mangiano alla stessa tavola?» ma «chi apparecchia?». Perché due che mangiano insieme spesso hanno un amico comune, mentre due che apparecchiano insieme hanno un interesse comune.
-> 멋진 표현이에요, 질다. 머릿속에는 적고 종이에는 적지 않을게요. 경제적 연결에서 질문은 «같은 식탁에서 먹는가»가 아니라 «누가 상을 차리는가»예요. 같이 먹는 두 사람에게는 흔히 공통의 친구가 있지만, 같이 상을 차리는 두 사람에게는 공통의 이해가 있으니까요.
-DARIO: Vi giuro che non avevo programmato questo discorso, ma mi ha fatto venire in mente una cosa: nella tabella di oggi c'è una riga in cui due società dichiarano lo stesso soggetto di supporto, e io, come un cretino, l'avevo messa fra le righe noiose. Domani la riguardiamo con occhi nuovi.
-> 맹세컨대 이런 대화를 계획한 건 아니었는데 생각난 게 있어요. 오늘 표에 두 회사가 같은 지원 주체를 신고한 줄이 있는데 저는 바보같이 그걸 지루한 줄로 분류했어요. 내일 새 눈으로 다시 봅시다.
-LUCA: Hai rotto la regola, Dario, quindi il secondo giro lo offri tu, e io ti tolgo il diritto di commentare le mie scelte di vino fino a venerdì. Gilda, dieci euro a persona e un giro di Cesanese, e metta in conto a quel signore che parla di torte.
-> 규칙을 깼어요, 다리오. 두 번째 잔은 당신이 사는 거예요. 그리고 금요일까지 제 와인 선택에 대한 논평권은 박탈합니다. 질다, 1인 10유로에 체사네제 한 순배요. 그리고 케이크 얘기하는 저 신사 앞으로 달아 주세요.
-
-GILDA: E se qualcuno vi chiede dove vi siete conosciuti, rispondete che vi ha presentato un bicchiere di Cesanese: è la verità, è breve, e si ricorda. Buona serata, ragazzi, e tornate presto, che la prossima settimana arriva una Falanghina che vi farà dimenticare perfino il mestiere.
-> 누가 어디서 만났느냐고 물으면 체사네제 한 잔이 소개해 줬다고 하세요. 사실이고 짧고 기억에 남아요. 즐거운 저녁 보내세요, 여러분, 그리고 곧 다시 오세요. 다음 주에는 직업까지 잊게 할 팔랑기나가 들어와요.
-MARIA: Grazie, Gilda, e lo farò di sicuro: in fondo la verità in prima persona è una regola che abbiamo, e questa sera è stata davvero la più facile da rispettare. Brindiamo alla mappa a matita, e alle cugine con il forno in comune.
-> 고마워요, 질다. 꼭 그럴게요. 1인칭으로 하는 진실은 우리 규칙이고 오늘 저녁은 정말 가장 지키기 쉬웠어요. 연필로 그린 지도와 오븐을 같이 쓰는 사촌들을 위해 건배해요.
+GILDA: Buonasera, ragazzi! Vi vedo stanchi, ma con gli occhi lucidi.
+> 안녕하세요, 여러분! 피곤해 보이지만 눈은 반짝이네요.
+GILDA: Stasera ho un Cesanese del Piglio che fa miracoli e un Frascati bianco che fa solo piccoli favori.
+> 오늘은 기적을 일으키는 피글리오의 체사네제와 작은 부탁만 들어주는 프라스카티 화이트가 있어요.
+CAMILLA: Per me il bianco, Gilda. E il vassoio dell'aperitivo lo dividiamo in quattro.
+> 저는 화이트요, 질다. 아페리티보 쟁반은 넷이 나눠요.
+GILDA: Dieci euro a persona, e dentro c'è tutto quello che dovete sapere sul Lazio.
+> 1인 10유로이고, 라치오에 대해 알아야 할 모든 게 들어 있어요.
+CAMILLA: Dario ordina sempre «una cosa piccola» e poi fa sparire le olive tre alla volta. Luca, tu che sei il più sobrio di noi, che cosa bevi?
+> 다리오는 늘 «작은 것 하나»를 시키고 올리브를 세 알씩 사라지게 해요. 루카, 우리 중 제일 절제하는 당신은 뭘 마셔요?
+LUCA: Il rosso. Oggi ho passato otto ore a chiedere «chi lo dice?», e il Cesanese almeno non risponde.
+> 레드요. 오늘 여덟 시간 동안 «누가 그렇게 말하죠?»만 물었는데, 체사네제는 적어도 대답하지 않으니까요.
+LUCA: Maria, stasera niente schermi, niente tabelle: parliamo di tutto, tranne che di appalti. Chi rompe la regola offre il secondo giro.
+> 마리아, 오늘 저녁은 화면도 표도 없어요. 입찰만 빼고 다 이야기해요. 규칙을 깨는 사람이 두 번째 잔을 사는 거예요.
+MARIA: Accetto il patto, ma sono una pessima candidata. Il mio cervello ha già riordinato i bicchieri in colonne. Dario, tu parli di cucina anche quando dormi.
+> 계약은 받아들이지만 저는 형편없는 후보예요. 제 머리는 벌써 잔들을 열로 정리했어요. 다리오, 당신은 자면서도 요리 얘기를 하잖아요.
+DARIO: Mi difendo con un racconto. Mia nonna, a Frosinone, ha tre cugine che fanno la stessa torta di mele ogni domenica.
+> 이야기로 변호할게요. 프로시노네의 할머니에게는 일요일마다 같은 사과 케이크를 굽는 사촌이 셋 있어요.
+DARIO: Per trent'anni la famiglia ha creduto che fossero in competizione.
+> 30년 동안 온 가족은 그들이 경쟁한다고 믿었죠.
+LUCA: E non lo erano?
+> 아니었나요?
+DARIO: Usavano la stessa farina, lo stesso forno e la stessa ricetta della bisnonna. E si accordavano per portare ognuna la torta a una cena diversa.
+> 같은 밀가루, 같은 오븐, 증조할머니의 같은 레시피를 썼어요. 그리고 각자 다른 저녁 모임에 케이크를 가져가기로 합의했고요.
+CAMILLA: La parabola della torta di mele è la spiegazione più bella del lavoro di oggi. Non lo dico per cortesia.
+> 사과 케이크 비유는 오늘 일을 가장 아름답게 설명해요. 예의상 하는 말이 아니에요.
+CAMILLA: Tre cugine, tre torte, un forno solo. Dal tavolo sembrano rivali. Ma se segui il fumo, scopri che hanno una cucina in comune.
+> 사촌 셋, 케이크 셋, 오븐 하나. 식탁에서 보면 경쟁자 같아요. 하지만 연기를 따라가면 셋이 부엌을 같이 쓴다는 걸 알게 되죠.
+LUCA: Però tre cugine che condividono un forno non commettono nessun reato.
+> 하지만 오븐을 같이 쓰는 사촌 셋이 범죄를 저지르는 건 아니에요.
+LUCA: Sono una famiglia con un forno. La differenza sarebbe se ognuna dicesse a un giudice di essere l'unica pasticciera del paese.
+> 오븐이 하나 있는 가족일 뿐이죠. 차이는 각자 판사에게 자기가 마을의 유일한 제과사라고 말할 때 생겨요.
+GILDA: Scusate l'intromissione, ma torte e cugine mi fanno impazzire.
+> 끼어들어 미안해요, 케이크와 사촌 이야기는 참을 수가 없어서요.
+GILDA: A Trastevere, quando c'erano tre botteghe del pane, i vecchi dicevano: «chi fa il prezzo insieme, mangia a tavola insieme».
+> 트라스테베레에는 빵집이 세 곳 있던 시절 노인들이 이렇게 말했어요. «값을 같이 정하는 사람은 식탁에도 같이 앉는다».
+GILDA: In famiglia va bene, negli affari un po' meno.
+> 가족 사이에서는 좋지만 장사에서는 조금 덜하죠.
+MARIA: Bella formula, Gilda. Per i collegamenti economici la domanda non è «mangiano alla stessa tavola?». La domanda è: «chi apparecchia?».
+> 멋진 표현이에요, 질다. 경제적 연결에서 질문은 «같은 식탁에서 먹는가?»가 아니에요. 질문은 «누가 상을 차리는가?»예요.
+DARIO: Che differenza c'è?
+> 무슨 차이가 있죠?
+MARIA: Due che mangiano insieme hanno spesso un amico comune. Due che apparecchiano insieme hanno un interesse comune.
+> 같이 먹는 두 사람에게는 흔히 공통의 친구가 있고, 같이 상을 차리는 두 사람에게는 공통의 이해가 있어요.
+DARIO: Vi giuro che non avevo programmato questo discorso, ma mi è venuta in mente una cosa.
+> 맹세컨대 이런 대화를 계획한 건 아닌데, 생각난 게 있어요.
+DARIO: Nella tabella c'è una riga in cui due società dichiarano lo stesso soggetto di supporto. Io l'avevo messa tra le righe noiose.
+> 표에 두 회사가 같은 지원 주체를 신고한 줄이 있어요. 저는 그걸 지루한 줄로 분류했어요.
+LUCA: Dario, hai rotto la regola!
+> 다리오, 규칙을 깼어요!
+DARIO: Ah, è vero. Il secondo giro lo offro io.
+> 아, 맞네요. 두 번째 잔은 제가 살게요.
+LUCA: E fino a venerdì perdi il diritto di commentare le mie scelte di vino.
+> 그리고 금요일까지 제 와인 선택에 대한 논평권은 박탈이에요.
+LUCA: Gilda, dieci euro a persona e un giro di Cesanese. Lo metta in conto a quel signore che parla di torte.
+> 질다, 1인 10유로에 체사네제 한 순배요. 케이크 얘기하는 저 신사 앞으로 달아 주세요.
+GILDA: E se qualcuno vi chiede dove vi siete conosciuti, rispondete che vi ha presentato un bicchiere di Cesanese.
+> 누가 어디서 만났느냐고 물으면 체사네제 한 잔이 소개해 줬다고 하세요.
+GILDA: È la verità, è breve e si ricorda. La prossima settimana arriva una Falanghina che vi farà dimenticare il mestiere.
+> 사실이고 짧고 기억에 남아요. 다음 주에는 직업까지 잊게 할 팔랑기나가 들어와요.
+MARIA: Grazie, Gilda, torneremo di sicuro. La verità in prima persona è una nostra regola. Stasera è stata la più facile da rispettare. Brindiamo alla mappa a matita!
+> 고마워요, 질다, 꼭 올게요. 1인칭으로 하는 진실은 우리 규칙이에요. 오늘 저녁은 가장 지키기 쉬웠어요. 연필로 그린 지도를 위해 건배해요!
+CAMILLA: E alle cugine con il forno in comune!
+> 그리고 오븐을 같이 쓰는 사촌들을 위해서도요!
 
 # SCENE 7 — LA TELEFONATA DI TERESA [일상]
-TERESA: Luca, sei tu? Ti chiamo alle dieci perché a quest'ora tuo padre dorme e io posso parlare senza che mi interrompa con una citazione di Pirandello. Tutto bene? Hai mangiato? Ho visto in televisione che a Roma hanno aperto un nuovo cantiere sul Raccordo e ho subito pensato a te, nel traffico, senza panino.
-> 루카, 너니? 10시에 전화하는 건 이 시간에 네 아버지가 주무시고 피란델로 인용으로 내 말을 끊지 않아서야. 다 괜찮니? 먹었니? 텔레비전에서 로마 순환도로에 새 공사장이 열렸다고 하던데, 바로 네 생각이 났어. 차 막히는 길에 샌드위치도 없이 있겠구나 하고.
-LUCA: Mamma, ho mangiato due volte, una a pranzo al mercato con la trippa e una a cena con un vassoio che aveva più olive di quante ne mangino due famiglie. E il cantiere sul Raccordo non è il mio: il mio, per ora, è un tavolo con quattordici nomi sopra.
-> 엄마, 두 번 먹었어요. 점심에는 시장에서 트리파를, 저녁에는 두 가족이 먹을 만큼 올리브가 많은 쟁반을요. 그리고 순환도로 공사장은 제 게 아니에요. 지금 제 건 열네 개의 이름이 올라가 있는 탁자 하나예요.
-TERESA: Quattordici nomi, che bello: una lista di invitati. Io per il compleanno di tuo padre ne preparo sempre venti, e finisce che arrivano in trenta e il tiramisù finisce in un quarto d'ora. Ma tu sei contento di questo lavoro, o sei di quelli che dicono «sì» per non dire «stanco»?
-> 열네 개의 이름이라니 좋구나, 초대 손님 명단 같아. 나는 네 아버지 생일에는 늘 스무 명 몫을 만드는데 서른 명이 와서 티라미수는 15분이면 끝나. 그런데 너는 이 일이 만족스럽니, 아니면 «피곤하다» 대신 «네»라고 하는 사람 중 하나니?
-LUCA: Mamma, con te non si può dire «sì» per non dire «stanco», perché hai l'orecchio assoluto per le bugie. Sono stanco in modo buono, quello di chi ha letto tutto il giorno e ha capito che ciò che sembrava una pila di fogli era, in realtà, una cartina.
-> 엄마한테는 «피곤하다» 대신 «네»라고 말할 수 없어요. 거짓말에 절대음감이 있으시니까요. 좋은 방식으로 피곤해요. 하루 종일 읽고, 종이 더미처럼 보이던 게 사실은 지도였다는 걸 이해한 사람의 피곤이에요.
-TERESA: Una cartina, bene. Tuo padre diceva sempre che il buon suggeritore non è quello che dice le battute giuste, ma quello che sa a che punto del copione siamo senza guardare il foglio. Tu, per me, sei un suggeritore con una cartina, e le cartine, figlio mio, si leggono con gli occhiali.
-> 지도라니 좋구나. 네 아버지는 훌륭한 프롬프터는 대사를 맞게 말하는 사람이 아니라 종이를 보지 않고도 대본의 어디쯤인지 아는 사람이라고 늘 말했어. 내게 너는 지도를 가진 프롬프터고, 얘야, 지도는 안경을 쓰고 읽는 거란다.
-LUCA: Gli occhiali li porto, mamma, e li porto anche quando nessuno mi vede. Domani ti mando una foto di quello che ho mangiato a pranzo, così sai che non sono in mano a un cuoco di trattoria; poi ti chiedo una cosa: la ricetta del supplì della nonna, quello con la cannella, esiste ancora o l'abbiamo perduta?
-> 안경은 쓰고 있어요, 엄마, 아무도 안 볼 때도요. 내일 점심 사진을 보낼게요. 식당 요리사 손에 있지 않다는 걸 아시게요. 그리고 하나 여쭐게요. 할머니의 계피 넣은 수플리 레시피는 아직 있어요, 아니면 잃어버렸어요?
-TERESA: Esiste, in un quaderno a quadretti sotto la bilancia, e ci sono due righe che non so leggere. Quando verrai a Todi, tuo padre ti dirà che è un mistero da teatro, io ti dirò che mia madre scriveva con la penna senza inchiostro, e tu mi dirai quale delle due versioni è più credibile.
-> 있어, 저울 밑 방안지 공책에. 읽을 수 없는 두 줄이 있지만. 토디에 오면 네 아버지는 연극의 수수께끼라고 말하고, 나는 내 어머니가 잉크 없는 펜으로 쓰셨다고 말할 거야. 그러면 너는 어느 쪽이 더 믿을 만한지 말해 주렴.
-LUCA: Preferisco chiedere a Camilla di fotografare la pagina: lei, con una luce radente, legge anche l'inchiostro che non c'è. E non dire a papà che l'ho chiamato «mistero», o domani mi manda un telegramma in versi.
-> 카밀라에게 그 페이지를 촬영해 달라고 하는 게 낫겠어요. 비스듬한 빛으로 보면 없는 잉크도 읽는 사람이니까요. 그리고 아빠께 제가 «수수께끼»라고 불렀다고는 하지 마세요. 안 그러면 내일 운문으로 된 전보를 보내실 거예요.
-TERESA: Non lo dirò, ma lo sa già: questi due, tuo padre e il suo teatro, sentono tutto, anche quello che si dice sotto le coperte. Ora vai a dormire, che domani, dici, hai il tavolo, e il tavolo, figlio mio, non si apparecchia da solo.
-> 안 말할게, 하지만 이미 알아. 네 아버지와 그의 극장은 이불 속에서 하는 말까지 다 듣거든. 이제 자러 가렴. 내일 네게는 탁자가 있다고 했지, 얘야, 탁자는 저절로 차려지지 않아.
-LUCA: Buonanotte, mamma, e grazie del consiglio sugli occhiali. Domani ti racconto se la cartina ha trovato un'isola o un buco nel foglio.
-> 안녕히 주무세요, 엄마, 그리고 안경 조언 고마워요. 내일 지도에서 섬을 찾았는지 종이에 구멍을 찾았는지 이야기해 드릴게요.
+TERESA: Luca, sei tu? Ti chiamo alle dieci perché a quest'ora tuo padre dorme.
+> 루카, 너니? 10시에 전화하는 건 이 시간엔 네 아버지가 주무셔서야.
+TERESA: Così parlo senza che mi interrompa con una citazione di Pirandello. Tutto bene? Hai mangiato?
+> 그래야 피란델로 인용으로 내 말을 끊지 않으시거든. 다 괜찮니? 먹었니?
+LUCA: Ciao, mamma. Ho mangiato due volte, stai tranquilla.
+> 안녕, 엄마. 두 번 먹었어요, 걱정 마세요.
+TERESA: Due volte? Raccontami.
+> 두 번이나? 얘기해 봐.
+LUCA: A pranzo al mercato, con la trippa. A cena un vassoio con più olive di quante ne mangino due famiglie.
+> 점심에는 시장에서 트리파를, 저녁에는 두 가족이 먹을 만큼 올리브가 많은 쟁반을요.
+TERESA: Ho visto in televisione che a Roma hanno aperto un nuovo cantiere sul Raccordo. Ho subito pensato a te. Nel traffico, senza panino.
+> 텔레비전에서 로마 순환도로에 새 공사장이 열렸다고 하던데, 바로 네 생각이 났어. 차 막히는 길에서 샌드위치도 없이 있겠구나 싶어서.
+LUCA: Il cantiere sul Raccordo non è il mio, mamma. Il mio, per ora, è un tavolo con quattordici nomi sopra.
+> 순환도로 공사장은 제 게 아니에요, 엄마. 제 건 지금은 열네 개의 이름이 올라간 탁자 하나예요.
+TERESA: Quattordici nomi, che bello! Sembra una lista di invitati. Per il compleanno di tuo padre ne preparo sempre venti, e arrivano in trenta.
+> 열네 개의 이름이라니 좋구나! 초대 손님 명단 같아. 네 아버지 생일에는 늘 스무 명 몫을 만드는데 서른 명이 와.
+LUCA: E il tiramisù?
+> 티라미수는요?
+TERESA: Finisce in un quarto d'ora. Ma tu, sei contento di questo lavoro? O sei di quelli che dicono «sì» per non dire «stanco»?
+> 15분이면 끝나지. 그런데 너는 이 일이 만족스럽니? 아니면 «피곤하다» 대신 «네»라고 하는 사람 중 하나니?
+LUCA: Con te non si può, mamma. Hai l'orecchio assoluto per le bugie. Sono stanco in modo buono. Quello di chi ha letto tutto il giorno.
+> 엄마한테는 안 통해요. 거짓말에 절대음감이 있으시니까요. 좋은 방식으로 피곤해요. 하루 종일 읽은 사람의 피곤이에요.
+TERESA: E che cosa hai capito?
+> 그래서 뭘 이해했니?
+LUCA: Che quella che sembrava una pila di fogli era, in realtà, una cartina.
+> 종이 더미처럼 보이던 게 사실은 지도였다는 걸요.
+TERESA: Una cartina, bene. Tuo padre diceva sempre una cosa sul suggeritore.
+> 지도라니 좋구나. 네 아버지는 프롬프터에 대해 늘 이렇게 말했어.
+TERESA: Il buon suggeritore non dice le battute giuste: sa a che punto del copione siamo senza guardare il foglio.
+> 훌륭한 프롬프터는 대사를 맞게 말하는 사람이 아니라, 종이를 안 보고도 대본의 어디쯤인지 아는 사람이라고.
+TERESA: Tu sei un suggeritore con una cartina, e le cartine, figlio mio, si leggono con gli occhiali.
+> 너는 지도를 가진 프롬프터고, 얘야, 지도는 안경을 쓰고 읽는 거란다.
+LUCA: Gli occhiali li porto, mamma, anche quando nessuno mi vede.
+> 안경은 쓰고 있어요, 엄마, 아무도 안 볼 때도요.
+LUCA: Domani ti mando una foto del pranzo, così sai che non sono in mano a un cuoco di trattoria.
+> 내일 점심 사진을 보낼게요. 식당 요리사 손에 맡겨진 게 아니라는 걸 아시게요.
+TERESA: Va bene. Hai bisogno di qualcosa?
+> 그래. 필요한 건 없니?
+LUCA: Una cosa sì: la ricetta del supplì della nonna, quello con la cannella. Esiste ancora?
+> 하나 있어요. 할머니의 계피 넣은 수플리 레시피요. 아직 있어요?
+TERESA: Esiste, in un quaderno a quadretti sotto la bilancia. Ci sono due righe che non so leggere.
+> 있어, 저울 밑 방안지 공책에. 읽을 수 없는 두 줄이 있지만.
+TERESA: Tuo padre dirà che è un mistero da teatro. Io dirò che mia madre scriveva con la penna senza inchiostro.
+> 네 아버지는 연극의 수수께끼라고 하실 거고, 나는 내 어머니가 잉크 없는 펜으로 쓰셨다고 할 거야.
+LUCA: E io devo dire quale versione è più credibile?
+> 그럼 저는 어느 쪽이 더 믿을 만한지 말해야 하나요?
+TERESA: Esatto, quando verrai a Todi.
+> 맞아, 토디에 오면.
+LUCA: Preferisco chiedere a Camilla di fotografare la pagina. Con una luce radente legge anche l'inchiostro che non c'è.
+> 카밀라에게 그 페이지를 촬영해 달라고 하는 게 낫겠어요. 비스듬한 빛으로 보면 없는 잉크도 읽어요.
+LUCA: E non dire a papà che l'ho chiamato «mistero», o domani mi manda un telegramma in versi.
+> 그리고 아빠께 제가 «수수께끼»라고 했다고 하지 마세요. 안 그러면 내일 운문 전보가 올 거예요.
+TERESA: Non lo dirò, ma lo sa già. Tuo padre e il suo teatro sentono tutto. Anche quello che si dice sotto le coperte. Ora vai a dormire.
+> 안 할게, 하지만 이미 아실 거야. 네 아버지와 그의 극장은 다 듣거든. 이불 속에서 하는 말까지도. 이제 자러 가렴.
+TERESA: Domani hai il tuo tavolo, e il tavolo, figlio mio, non si apparecchia da solo.
+> 내일은 네 탁자가 있잖니, 그리고 얘야, 탁자는 저절로 차려지지 않아.
+LUCA: Buonanotte, mamma. Grazie del consiglio sugli occhiali. Domani ti racconto se la cartina ha trovato un'isola o un buco nel foglio.
+> 안녕히 주무세요, 엄마. 안경 조언 고마워요. 내일 지도에서 섬을 찾았는지 종이에 구멍을 찾았는지 이야기해 드릴게요.
 
 # SCENE 8 — MERCOLEDÌ: I DUE GRUPPI CHE SI ASSOMIGLIANO
-MARIA: Buongiorno, ho dormito poco e bene, che è la combinazione migliore. Passo ai due gruppi di ieri sera: «RTI due», mandataria «Impresa Lucana Strade S.r.l.» di Potenza, con tre mandanti, e «RTI tre», mandataria «Gruppo Appenninico Lavori S.p.A.» di Campobasso, con una sola mandante, la «Terrazzamenti Sud S.r.l.».
-> 좋은 아침이에요. 잠은 적게 잤지만 잘 잤어요, 최고의 조합이죠. 어젯밤의 두 그룹으로 넘어갈게요. «RTI 2»는 포텐차의 «Impresa Lucana Strade S.r.l.»가 대표사이고 구성사가 셋이에요. «RTI 3»는 캄포바소의 «Gruppo Appenninico Lavori S.p.A.»가 대표사이고 구성사는 «Terrazzamenti Sud S.r.l.» 하나뿐이에요.
-DARIO: Prima vi mostro la mia riga «noiosa» che stanotte, con le olive in testa, mi ha svegliato: nel campo «soggetto di supporto tecnico», sia l'RTI due sia l'RTI tre indicano «Studio Tecnoprogetti Associati» come progettista e «Laboratorio Geotest Sud S.r.l.» per le prove sui terreni. Uguale al carattere, anche nella virgola prima della partita IVA.
-> 먼저 지난밤 올리브를 머리에 인 채 저를 깨운 «지루한» 줄을 보여 드릴게요. «기술 지원 주체» 칸에서 RTI 2와 RTI 3 모두 설계자로 «Studio Tecnoprogetti Associati», 지반 시험으로 «Laboratorio Geotest Sud S.r.l.»를 지목해요. 사업자번호 앞의 쉼표까지 글자 하나 안 틀리게 똑같아요.
-LUCA: Due gruppi diversi, due mandatarie diverse, due città diverse, e gli stessi due consulenti. Se è una coincidenza, è una coincidenza molto ordinata, e le coincidenze ordinate, secondo mia madre, bisogna guardarle due volte.
-> 서로 다른 두 그룹, 서로 다른 대표사 둘, 서로 다른 도시 둘, 그런데 같은 자문 둘. 우연이라면 아주 정돈된 우연이에요. 어머니 말씀으로는 정돈된 우연은 두 번 봐야 한대요.
-MARIA: Segno il collegamento con grado B: la fonte è pubblica, cioè il registro, ma il fatto che lo stesso studio sia progettista per due gruppi, di per sé, non è vietato, perché lo studio è un fornitore e non un concorrente. Il mercato dei progettisti in Calabria e in Basilicata è piccolo, e tre nomi ricorrono ovunque.
-> 연결은 B 등급으로 적어요. 출처는 명부라서 공개지만 같은 사무소가 두 그룹의 설계자라는 사실 자체는 금지된 게 아니에요. 사무소는 경쟁자가 아니라 납품자니까요. 칼라브리아와 바실리카타의 설계자 시장은 작아서 세 이름이 어디서든 반복돼요.
-CAMILLA: Qui entro io, con una cosa che i registri non vedono. Per i quattro bandi precedenti ho scaricato dall'archivio dell'Autorità le relazioni tecniche delle imprese che hanno vinto o sono arrivate seconde, e le ho messe una sopra l'altra su un tavolo luminoso, proprio come si fa con due disegni per cercare un lucido comune.
-> 여기서 제가 들어갈게요. 명부가 보지 못하는 것이 있어요. 앞의 네 입찰에 대해 감독기구 기록보관소에서 낙찰했거나 2위였던 업체들의 기술 보고서를 내려받아 투명 책상 위에 겹쳐 놓았어요. 두 소묘를 겹쳐 공통의 밑그림을 찾을 때처럼요.
-DARIO: Tavolo luminoso su relazioni tecniche: la tua versione di «mettere due pizze una sopra l'altra per vedere il buco». E che cosa si vede, Camilla?
-> 기술 보고서 위의 투명 책상이라니, 당신식 «피자 두 판을 겹쳐 구멍을 보기»군요. 그래서 뭐가 보여요, 카밀라?
-CAMILLA: Tre cose, tutte formali e nessuna decisiva. Primo, l'indice: i due gruppi usano gli stessi nove capitoli nello stesso ordine, con la stessa abbreviazione «PdS» per «piano di sicurezza», mentre l'impresa di Laudadio usa un indice diverso e più lungo. Secondo, una svista identica: in entrambe le relazioni troviamo «sopraluogo» con una sola «l», in un paragrafo che non è nel modello originale.
-> 셋이고 모두 형식적이며 결정적이지 않아요. 첫째, 목차예요. 두 그룹은 같은 아홉 장을 같은 순서로 쓰고, «안전 계획»의 약자도 같은 «PdS»를 써요. 반면 라우다디오의 회사는 다르고 더 긴 목차를 써요. 둘째, 똑같은 실수예요. 두 보고서 모두 «sopraluogo»를 «l» 하나로 쓰는데 원래 서식에는 없는 단락이에요.
+MARIA: Buongiorno, ho dormito poco e bene, la combinazione migliore. Passo ai due gruppi di ieri sera. «RTI due»: mandataria «Impresa Lucana Strade» di Potenza, con tre mandanti.
+> 좋은 아침이에요. 잠은 적게 잤지만 잘 잤어요, 최고의 조합이죠. 어젯밤의 두 그룹으로 넘어갈게요. «RTI 2»는 포텐차의 «Impresa Lucana Strade»가 대표사이고 구성사가 셋이에요.
+MARIA: «RTI tre»: mandataria «Gruppo Appenninico Lavori» di Campobasso, con una sola mandante, la «Terrazzamenti Sud».
+> «RTI 3»는 캄포바소의 «Gruppo Appenninico Lavori»가 대표사이고 구성사는 «Terrazzamenti Sud» 하나뿐이에요.
+DARIO: Vi mostro la mia riga «noiosa». Stanotte, con le olive in testa, mi ha svegliato.
+> 제 «지루한» 줄을 보여 드릴게요. 어젯밤 올리브를 머리에 인 채 저를 깨운 줄이에요.
+DARIO: Nel campo «soggetto di supporto tecnico», l'RTI due e l'RTI tre indicano gli stessi nomi.
+> «기술 지원 주체» 칸에서 RTI 2와 RTI 3이 같은 이름을 지목해요.
+LUCA: Quali nomi?
+> 어떤 이름이죠?
+DARIO: «Studio Tecnoprogetti Associati» come progettista e «Laboratorio Geotest Sud» per le prove sui terreni. Uguali al carattere, anche nella virgola prima della partita IVA.
+> 설계자로 «Studio Tecnoprogetti Associati», 지반 시험으로 «Laboratorio Geotest Sud»예요. 사업자번호 앞의 쉼표까지 글자 하나 안 틀리게 똑같아요.
+LUCA: Due gruppi, due mandatarie, due città, e gli stessi due consulenti.
+> 그룹 둘, 대표사 둘, 도시 둘, 그런데 같은 자문 둘.
+LUCA: Se è una coincidenza, è molto ordinata. E mia madre dice che le coincidenze ordinate si guardano due volte.
+> 우연이라면 아주 정돈된 우연이에요. 어머니 말씀으로는 정돈된 우연은 두 번 봐야 한대요.
+MARIA: Segno il collegamento con grado B. La fonte è pubblica, cioè il registro.
+> 연결은 B 등급으로 적어요. 출처는 명부라서 공개예요.
+MARIA: Ma lo stesso studio per due gruppi, di per sé, non è vietato: è un fornitore, non un concorrente.
+> 하지만 같은 사무소가 두 그룹의 설계를 맡는 것 자체는 금지가 아니에요. 사무소는 납품자지 경쟁자가 아니니까요.
+MARIA: In Calabria e in Basilicata il mercato dei progettisti è piccolo: tre nomi ricorrono ovunque.
+> 칼라브리아와 바실리카타의 설계자 시장은 작아서 세 이름이 어디서나 반복돼요.
+CAMILLA: Qui entro io, con una cosa che i registri non vedono.
+> 여기서 제가 들어갈게요. 명부가 보지 못하는 것이 있어요.
+CAMILLA: Per i quattro bandi precedenti ho scaricato le relazioni tecniche delle imprese che hanno vinto o sono arrivate seconde.
+> 앞의 네 입찰에서 낙찰했거나 2위였던 업체들의 기술 보고서를 내려받았어요.
+CAMILLA: Le ho messe una sopra l'altra su un tavolo luminoso, come due disegni, per cercare un lucido comune.
+> 두 소묘처럼 투명 책상 위에 겹쳐서 공통의 밑그림을 찾았어요.
+DARIO: Il tuo modo di «mettere due pizze una sopra l'altra per vedere il buco». E che cosa si vede?
+> 당신식 «피자 두 판을 겹쳐 구멍 보기»군요. 그래서 뭐가 보여요?
+CAMILLA: Tre cose, tutte formali e nessuna decisiva. Primo, l'indice.
+> 셋인데 모두 형식적이고 결정적이지 않아요. 첫째, 목차예요.
+CAMILLA: I due gruppi usano gli stessi nove capitoli nello stesso ordine, e la stessa abbreviazione «PdS» per «piano di sicurezza».
+> 두 그룹은 같은 아홉 장을 같은 순서로 쓰고, «안전 계획»의 약자도 같은 «PdS»를 써요.
+LUCA: E l'impresa di Laudadio?
+> 라우다디오의 회사는요?
+CAMILLA: Usa un indice diverso e più lungo. Secondo, una svista identica.
+> 다르고 더 긴 목차를 써요. 둘째, 똑같은 실수예요.
+CAMILLA: In entrambe le relazioni c'è «sopraluogo» con una sola «l», in un paragrafo che non è nel modello originale.
+> 두 보고서 모두 «sopraluogo»를 «l» 하나로 쓰는데, 원래 서식에는 없는 단락이에요.
 LUCA: E il terzo?
 > 셋째는요?
-CAMILLA: Il terzo è la mano che non si vede: nei file PDF delle relazioni, il campo «produttore» dei metadati riporta lo stesso nome di software in versione identica, e una cartella di stile con il carattere Garamond che a me, da restauratrice, fa pensare a un unico studio grafico. Non è una firma, è una calligrafia: la stessa mano che spazia le righe nello stesso modo.
-> 셋째는 보이지 않는 손이에요. 보고서 PDF의 메타데이터 «제작자» 칸에 같은 소프트웨어 이름이 같은 버전으로 있고, 가라몬드체의 같은 스타일 파일이 있어요. 복원가인 제 눈에는 하나의 그래픽 사무소를 떠올리게 해요. 서명이 아니라 필체예요. 같은 손이 같은 방식으로 행간을 맞춰요.
-GRAZIANI: Ti fermo qui, Camilla, e lo faccio con affetto: i metadati di documenti pubblicati dall'Autorità sono un dato pubblicato, quindi puoi citarli. Ma attenzione alla frase: «stessa mano» è una sensazione, mentre «stessa versione del software e stesso modello di stile» è un fatto. Tra le due frasi c'è un abisso di tribunale.
-> 여기서 멈출게요, 카밀라, 애정으로요. 감독기구가 공개한 문서의 메타데이터는 공개된 자료이니 인용해도 돼. 하지만 문장에 주의해. «같은 손»은 느낌이고 «같은 소프트웨어 버전과 같은 스타일 서식»은 사실이야. 두 문장 사이에는 법정의 심연이 있어.
-CAMILLA: Ricevuto, scrivo «stessa versione software, stesso modello di stile, stesso indice a nove capitoli, stesso errore ortografico», e lascio la parola «mano» a casa. In effetti il mio mestiere insegna a vedere la mano, ma anche a non giurarla davanti a nessuno senza un laboratorio.
-> 알겠어요. «같은 소프트웨어 버전, 같은 스타일 서식, 같은 아홉 장 목차, 같은 철자 오류»라고 쓰고 «손»이라는 말은 집에 두고 올게요. 사실 제 직업은 손을 보는 법을 가르치지만 실험실 없이 누구 앞에서든 그걸 맹세하지 말라고도 가르쳐요.
-MARIA: Così la riga diventa «gruppi apparentemente indipendenti, con quattro somiglianze formali e due consulenti in comune», grado B. E c'è un'altra cosa: l'indirizzo. «Impresa Lucana Strade» e «Terrazzamenti Sud» hanno la sede legale allo stesso civico di una via di Cosenza, ma su due piani diversi di un palazzo di sessanta uffici. Questo lo metto in grado C, perché è il tipo di dato che da solo vale poco.
-> 그래서 그 줄은 «겉으로는 독립적인 그룹, 형식상 유사성 넷, 공통 자문 둘», B 등급이 돼요. 그리고 하나 더, 주소가 있어요. «Impresa Lucana Strade»와 «Terrazzamenti Sud»는 코센차의 같은 번지에 본사가 있어요. 다만 사무실 예순 개짜리 건물의 서로 다른 두 층이에요. 이건 C 등급으로 둬요. 그것만으로는 가치가 작은 종류의 자료니까요.
-DARIO: E ho trovato il fatto che mi sembra più morbido ma più interessante: un consigliere d'amministrazione di nome Pasquale Greco compare nell'organo amministrativo di «Asfalti del Vulture», nell'RTI due, e di «Terrazzamenti Sud», nell'RTI tre. Un nome comune, ma in questo caso con due date e due visure che concordano.
-> 더 부드럽지만 더 흥미롭다고 생각하는 사실을 찾았어요. 파스콸레 그레코라는 이사가 RTI 2의 «Asfalti del Vulture»와 RTI 3의 «Terrazzamenti Sud» 이사회에 모두 있어요. 흔한 이름이지만 이 경우 날짜 둘과 등기부 둘이 일치해요.
-LUCA: Quindi, in sintesi, due gruppi con tre punti di contatto, e un gruppo che appare in vetrina con tanto di cartello: Laudadio. Ho la sensazione che qui, per una volta, il nome della vetrina e quello del retrobottega non coincidano.
-> 요약하면 접점이 셋인 두 그룹과 간판까지 달고 쇼윈도에 선 한 그룹, 라우다디오가 있네요. 이번에는 쇼윈도의 이름과 뒷방의 이름이 일치하지 않는다는 느낌이 들어요.
-
-CAMILLA: Una cosa che non ho detto: nelle relazioni vincenti, la sezione sui sub-consulenti è sempre la più corta, due righe al massimo. Quando una cosa è importante, di solito si scrive poco, come i testimoni in una tela antica: la figura piccola in un angolo che regge il quadro.
-> 말하지 않은 게 하나 있어요. 낙찰된 보고서에서 하청 자문 항목은 늘 가장 짧아요, 많아야 두 줄이에요. 중요한 일은 보통 적게 쓰이죠. 옛 그림의 증인들처럼요. 구석에 있는 작은 인물이 그림 전체를 받치고 있어요.
-LUCA: Bellissima immagine, ma la mettiamo nel diario e non nella nota: nella nota ci va soltanto «la sezione sui sub-consulenti ha in media due righe, a fronte di una media di quaranta righe per le altre sezioni». Questo sì che è un numero che regge.
-> 아름다운 이미지지만 일기에 넣고 메모에는 넣지 않아요. 메모에는 «하청 자문 항목은 평균 두 줄이고 다른 항목은 평균 마흔 줄»만 들어가요. 그건 버티는 숫자예요.
+CAMILLA: Il terzo è la mano che non si vede. Nei PDF il campo «produttore» riporta lo stesso software, in versione identica.
+> 셋째는 보이지 않는 손이에요. PDF의 «제작자» 칸에 같은 소프트웨어가 같은 버전으로 있어요.
+CAMILLA: E c'è una cartella di stile con il carattere Garamond. Mi fa pensare a un unico studio grafico.
+> 그리고 가라몬드체의 스타일 파일이 있어요. 하나의 그래픽 사무소를 떠올리게 해요.
+CAMILLA: Non è una firma, è una calligrafia: la stessa mano che spazia le righe nello stesso modo.
+> 서명이 아니라 필체예요. 같은 손이 같은 방식으로 행간을 맞추는 거죠.
+GRAZIANI: Ti fermo qui, Camilla, con affetto. I metadati dei documenti pubblicati dall'Autorità sono un dato pubblicato: puoi citarli. Ma attenzione alla frase. «Stessa mano» è una sensazione.
+> 여기서 멈출게, 카밀라, 애정으로. 감독기구가 공개한 문서의 메타데이터는 공개 자료라서 인용해도 돼. 하지만 문장에 주의해. «같은 손»은 느낌이야.
+GRAZIANI: «Stessa versione del software e stesso modello di stile» è un fatto. In tribunale c'è un abisso.
+> «같은 소프트웨어 버전과 같은 스타일 서식»은 사실이야. 법정에서는 그 사이에 심연이 있어.
+CAMILLA: Ricevuto. Scrivo «stessa versione software, stesso modello di stile, stesso indice a nove capitoli, stesso errore ortografico».
+> 알겠어요. «같은 소프트웨어 버전, 같은 스타일 서식, 같은 아홉 장 목차, 같은 철자 오류»라고 쓸게요.
+CAMILLA: La parola «mano» la lascio a casa. Il mio mestiere insegna a vedere la mano, ma a non giurarla senza un laboratorio.
+> «손»이라는 말은 집에 두고 올게요. 제 직업은 손을 보는 법을 가르치지만, 실험실 없이 그걸 맹세하지는 말라고도 가르쳐요.
+MARIA: Allora la riga diventa: «gruppi apparentemente indipendenti, con quattro somiglianze formali e due consulenti in comune con l'altro gruppo». Grado B.
+> 그럼 줄은 이렇게 돼요. «겉보기에 독립적인 그룹, 형식상 유사성 넷, 다른 그룹과 공통 자문 둘». B 등급이에요.
+MARIA: C'è anche un indirizzo. «Impresa Lucana Strade» e «Terrazzamenti Sud» hanno la sede legale allo stesso civico, a Cosenza.
+> 주소도 있어요. «Impresa Lucana Strade»와 «Terrazzamenti Sud»는 코센차의 같은 번지에 본사가 있어요.
+MARIA: Ma su due piani diversi di un palazzo con sessanta uffici. Questo lo metto in grado C: da solo vale poco.
+> 하지만 사무실 예순 개짜리 건물의 서로 다른 두 층이에요. 이건 C 등급이에요. 그것만으로는 가치가 작으니까요.
+DARIO: E ho trovato un fatto più morbido ma più interessante. Pasquale Greco siede nel consiglio di «Asfalti del Vulture», nell'RTI due, e di «Terrazzamenti Sud», nell'RTI tre.
+> 더 부드럽지만 더 흥미로운 사실을 찾았어요. 파스콸레 그레코가 RTI 2의 «Asfalti del Vulture»와 RTI 3의 «Terrazzamenti Sud» 이사회에 모두 있어요.
+LUCA: Un nome comune, però.
+> 하지만 흔한 이름이잖아요.
+DARIO: Sì, ma qui due visure e due date concordano.
+> 맞아요, 하지만 여기서는 등기부 둘과 날짜 둘이 일치해요.
+LUCA: In sintesi: due gruppi con tre punti di contatto, e un gruppo in vetrina con tanto di cartello, Laudadio.
+> 요약하면 접점이 셋인 두 그룹, 그리고 간판까지 달고 쇼윈도에 선 라우다디오 그룹이네요.
+LUCA: Per una volta sembrerebbe che il nome della vetrina e quello del retrobottega non coincidano.
+> 이번에는 쇼윈도의 이름과 뒷방의 이름이 일치하지 않는 것처럼 보여요.
+CAMILLA: Una cosa non l'ho detta: nelle relazioni vincenti, la sezione sui sub-consulenti è sempre la più corta.
+> 말하지 않은 게 있어요. 낙찰된 보고서에서 하청 자문 항목은 늘 가장 짧아요.
+CAMILLA: Due righe al massimo. Quando una cosa è importante, di solito si scrive poco.
+> 많아야 두 줄이에요. 중요한 일은 보통 적게 쓰이죠.
+CAMILLA: Come il testimone piccolo in un angolo di una tela antica, che regge il quadro.
+> 옛 그림 구석의 작은 증인이 그림 전체를 받치듯이요.
+LUCA: Bellissima immagine, ma va nel diario, non nella nota. Nella nota scriviamo: «sub-consulenti, in media due righe; le altre sezioni, in media quaranta».
+> 아름다운 이미지지만 일기에 넣고 메모에는 넣지 않아요. 메모에는 이렇게 써요. «하청 자문 항목은 평균 두 줄, 다른 항목은 평균 마흔 줄».
+DARIO: Questo sì che è un numero che regge.
+> 그건 정말 버티는 숫자네요.
 
 # SCENE 9 — QUELLI CHE NON SI INCONTRANO MAI
-MARIA: Passiamo all'ultima tabella, quella che mi piace di più perché non è nel registro: è il passato. L'Autorità pubblica un osservatorio con le aggiudicazioni, e io ho preso le sei gare per autostrade e strade extraurbane del Mezzogiorno degli ultimi sette anni, con più di cento milioni di base d'asta.
-> 마지막 표로 넘어가요. 명부에 없어서 제가 가장 좋아하는 표예요. 과거입니다. 감독기구가 낙찰 내역이 담긴 관측소 자료를 공개하는데, 저는 최근 7년간 남부의 고속도로와 지방 간선도로 입찰 중 기초금액 1억 이상인 여섯 건을 뽑았어요.
-DARIO: Sei gare, sette anni: è un campione piccolo, Maria. Ma intanto mi dici subito la cosa sospetta, o devo fare il tamburo con le dita sul tavolo?
-> 여섯 건, 7년이면 표본이 작아요, 마리아. 그래도 수상한 점은 바로 말해 줄 거죠, 아니면 제가 탁자에서 손가락 북을 쳐야 하나요?
-MARIA: Dico prima il limite, come mi ha insegnato Graziani: sei gare sono pochi dati, e con sei dati non si fanno leggi. Però ci sono tre regolarità. La prima: a ogni gara hanno presentato offerta tra tre e cinque raggruppamenti, mai più di cinque, anche con basi d'asta di trecento milioni.
-> 먼저 한계부터 말할게요, 그라치아니에게 배운 대로요. 여섯 건은 적은 자료이고 여섯 개로 법칙을 만들 수는 없어요. 하지만 규칙성이 셋 있어요. 첫째, 입찰마다 응찰한 컨소시엄은 셋에서 다섯 사이였고 기초금액이 3억일 때도 다섯을 넘은 적이 없어요.
-LUCA: Cinque offerte per trecento milioni sono poche, ma «poche» è un aggettivo. La seconda regolarità?
-> 3억짜리에 응찰 다섯은 적지만 «적다»는 형용사예요. 두 번째 규칙성은요?
-MARIA: La seconda è che Costruzioni Meridionali e Impresa Lucana Strade, che in questa regione sono le due imprese più grandi, non si sono mai incontrate come concorrenti dirette: in ogni gara una delle due ha presentato offerta come mandataria, mentre l'altra compare come mandante, subappaltatrice o semplicemente assente. Sei gare, sei volte, mai nello stesso ruolo.
-> 둘째는 Costruzioni Meridionali와 Impresa Lucana Strade가, 이 지역에서 가장 큰 두 회사인데도 직접 경쟁자로 맞붙은 적이 한 번도 없다는 거예요. 매 입찰에서 둘 중 하나는 대표사로 응찰했고 다른 하나는 구성사나 하도급자로 나오거나 아예 불참했어요. 여섯 번, 여섯 번 모두 같은 역할로 만난 적이 없어요.
-CAMILLA: I concorrenti che non competono mai: sembra il titolo di una commedia di Aldo. Due leoni che dividono la savana senza ruggire, un leone a destra e uno a sinistra, e l'erba che sa già dove andare.
-> 절대 경쟁하지 않는 경쟁자들이라니, 알도의 희극 제목 같네요. 으르렁거리지 않고 사바나를 나누는 두 마리 사자, 오른쪽에 하나 왼쪽에 하나, 그리고 이미 어디로 갈지 아는 풀이에요.
-GRAZIANI: Permettimi un'osservazione da avvocato: l'assenza di rivalità frontale può avere molte ragioni lecite. Magari le due imprese operano in regioni diverse, magari hanno qualifiche complementari, magari l'una è troppo grande per l'altra. Un osservatorio ti dice come sono andate le cose, non perché.
-> 변호사로서 하나만 말해도 될까. 정면 경쟁이 없다는 것에는 합법적인 이유가 많을 수 있어. 두 회사가 활동 지역이 다를 수도 있고 자격이 보완적일 수도 있고 한쪽이 다른 쪽에게 너무 클 수도 있어. 관측소는 일이 어떻게 됐는지만 말하고 왜 그랬는지는 말하지 않아.
-MARIA: Giusto, e per questo la terza regolarità la scrivo in modo prudente: in cinque delle sei gare, il vincitore ha ottenuto un ribasso tra l'undici virgola uno e l'undici virgola quattro per cento, uno scarto di tre decimi in tutto, mentre nelle gare comparabili in altre regioni lo scarto tra i vincitori è di cinque punti. Il numero è grezzo, e lo dico grezzo.
-> 맞아요, 그래서 세 번째 규칙성은 조심스럽게 써요. 여섯 건 중 다섯 건에서 낙찰자가 얻은 할인율은 11.1에서 11.4퍼센트 사이, 총 편차가 0.3포인트예요. 반면 다른 지역의 비교 가능한 입찰에서 낙찰자 사이 편차는 5포인트예요. 이 수치는 거칠고, 거칠다고 말해 둡니다.
-DARIO: Ricapitolo in modo da non perdere niente: sei gare, offerte pochissime, i due grandi nomi mai uno contro l'altro, vincitori con ribassi quasi uguali. Maria, c'è anche un'alternanza dei vincitori? Perché nel mio mondo, quando in tre ristoranti accanto vince sempre il turno a rotazione, si chiama «turno di guardia».
-> 놓치는 게 없도록 정리해요. 여섯 건, 응찰 아주 적음, 두 큰 이름은 서로 맞서지 않음, 낙찰자의 할인율이 거의 같음. 마리아, 낙찰자가 번갈아 나오기도 하나요? 제 세계에서는 이웃한 세 식당에서 항상 돌아가며 이기면 «당번제»라고 부르거든요.
-MARIA: Sì, ed è il disegno più nitido: Meridionali, Lucana, Meridionali, Appenninico, Lucana, Meridionali. Non è un ciclo perfetto, il che, lo ammetto, è un punto a favore dell'innocenza, ma c'è una cosa che mi ha colpito: in due occasioni la società che ha perso avrebbe potuto ricorrere e non l'ha fatto, pur essendo arrivata seconda con un ribasso quasi uguale.
-> 네, 그리고 가장 뚜렷한 그림이에요. Meridionali, Lucana, Meridionali, Appenninico, Lucana, Meridionali. 완벽한 순환은 아니고 그건 인정하건대 결백 쪽의 점수지만 하나 눈에 띈 게 있어요. 두 번은 진 회사가 이의를 제기할 수 있었는데도 하지 않았어요. 거의 같은 할인율로 2위였는데도요.
-LUCA: «Chi perde senza protestare»: segnalo questo pattern con un punto interrogativo grande, perché non protestare è un diritto e protestare costa soldi. Ma se non protestano mai e si alternano sempre, una persona prudente comincia a chiedersi che cosa si sono detti prima.
-> «항의 없이 지는 사람들». 이 패턴에는 큰 물음표를 붙여 둡시다. 항의하지 않는 건 권리이고 항의에는 돈이 드니까요. 하지만 절대 항의하지 않고 늘 번갈아 이긴다면 신중한 사람은 그들이 사전에 무슨 말을 주고받았을지 묻기 시작하죠.
-CAMILLA: E qui, per la prima volta, il disegno diventa un grafo, e io lo faccio a matita su un foglio: tre cerchi per i tre gruppi, linee tratteggiate in grigio per i collegamenti C, linee continue sottili per i B, e un unico tratto doppio per i collegamenti A, quello tra Tirrena, Edilmare e il loro revisore.
-> 여기서 처음으로 그림이 그래프가 되는데, 저는 종이에 연필로 그려요. 세 그룹을 세 원으로, C 연결은 회색 점선으로, B는 가는 실선으로, A 연결은 단 하나의 이중선으로요. Tirrena, Edilmare, 그리고 그 둘의 감사인 사이의 선이에요.
-GRAZIANI: Con una condizione, Camilla: sul grafo scrivi in alto «mappa di ipotesi non verificate, elaborata con fonti pubbliche, non idonea come prova». Se un giorno un giornalista lo vedesse, una didascalia così salva tutti, compreso il povero Laudadio, se risultasse innocente.
-> 조건이 하나 있어, 카밀라. 그래프 위쪽에 «공개 출처로 작성한 미검증 가설의 지도, 증거로서 부적합»이라고 써. 언젠가 기자가 보더라도 그런 설명문이 모두를 구해. 결백으로 밝혀지면 불쌍한 라우다디오까지도.
-LUCA: Perfetto, e questa frase diventa la didascalia della mappa e il nostro titolo di coda. Chiudiamo questa fase: tabella, gradi, grafo a matita, nota di due pagine a Carrera con le domande che spettano a lui. Ora aspettiamo il registro delle nove e cinquanta, perché Dario ha detto che a quell'ora il portale si aggiorna di nuovo.
-> 완벽해요. 그 문장이 지도의 설명문이자 우리의 마지막 자막이 돼요. 이 단계를 마칩시다. 표, 등급, 연필 그래프, 그리고 카레라 검사에게 보내는 2쪽 메모와 그가 맡을 질문들. 이제 9시 50분 명부를 기다려요. 다리오가 그 시각에 포털이 다시 갱신된다고 했으니까요.
+MARIA: Passiamo all'ultima tabella, quella che mi piace di più perché non è nel registro: il passato.
+> 마지막 표로 넘어가요. 명부에 없어서 제가 가장 좋아하는 표예요. 과거요.
+MARIA: L'Autorità pubblica un osservatorio con le aggiudicazioni. Ho preso sei gare del Mezzogiorno degli ultimi sette anni.
+> 감독기구는 낙찰 내역이 담긴 관측소 자료를 공개해요. 최근 7년간 남부의 입찰 여섯 건을 뽑았어요.
+MARIA: Strade extraurbane e autostrade, tutte con più di cento milioni di base d'asta.
+> 지방 간선도로와 고속도로이고, 모두 기초금액이 1억 이상이에요.
+DARIO: Sei gare in sette anni sono un campione piccolo, Maria. Ma dimmi subito la cosa sospetta, o devo fare il tamburo con le dita?
+> 7년에 여섯 건이면 표본이 작아요, 마리아. 그래도 수상한 점은 바로 말해 줘요. 아니면 제가 손가락으로 북을 쳐야 하나요?
+MARIA: Prima il limite, come mi ha insegnato Graziani: con sei dati non si fanno leggi.
+> 먼저 한계부터요. 그라치아니에게 배운 대로, 여섯 개 자료로 법칙을 만들 수는 없어요.
+MARIA: Però ci sono tre regolarità. La prima: a ogni gara hanno fatto offerta tra tre e cinque raggruppamenti.
+> 하지만 규칙성이 셋 있어요. 첫째, 입찰마다 응찰한 컨소시엄은 셋에서 다섯 사이였어요.
+MARIA: Mai più di cinque, nemmeno con basi d'asta da trecento milioni.
+> 기초금액이 3억이어도 다섯을 넘은 적이 없어요.
+LUCA: Cinque offerte per trecento milioni sono poche, ma «poche» è un aggettivo. E la seconda?
+> 3억에 응찰 다섯은 적지만 «적다»는 형용사예요. 두 번째는요?
+MARIA: Costruzioni Meridionali e Impresa Lucana Strade sono le due imprese più grandi della regione. Non si sono mai incontrate come concorrenti dirette.
+> Costruzioni Meridionali와 Impresa Lucana Strade는 이 지역에서 가장 큰 두 회사예요. 그런데 직접 경쟁자로 맞붙은 적이 한 번도 없어요.
+DARIO: In nessuna delle sei gare?
+> 여섯 건 중 하나도요?
+MARIA: In ogni gara una delle due fa offerta come mandataria, e l'altra è mandante, subappaltatrice o assente. Sei gare, sei volte: mai nello stesso ruolo.
+> 매 입찰에서 둘 중 하나는 대표사로 응찰하고, 다른 하나는 구성사나 하도급자이거나 불참했어요. 여섯 번 모두 같은 역할로 만난 적이 없어요.
+CAMILLA: Concorrenti che non competono mai: sembra il titolo di una commedia di Aldo.
+> 절대 경쟁하지 않는 경쟁자들이라니, 알도의 희극 제목 같네요.
+CAMILLA: Due leoni che dividono la savana senza ruggire, e l'erba che sa già dove andare.
+> 으르렁거리지 않고 사바나를 나누는 두 마리 사자, 그리고 이미 어디로 갈지 아는 풀이에요.
+GRAZIANI: Un'osservazione da avvocato: l'assenza di rivalità frontale può avere molte ragioni lecite.
+> 변호사로서 한마디 하자면, 정면 경쟁이 없는 데에는 합법적인 이유가 많을 수 있어.
+GRAZIANI: Magari lavorano in regioni diverse, o hanno qualifiche complementari, o una è troppo grande per l'altra. Un osservatorio dice come, non perché.
+> 활동 지역이 다를 수도, 자격이 보완적일 수도, 한쪽이 다른 쪽에게 너무 클 수도 있지. 관측소는 «어떻게»를 말하고 «왜»는 말하지 않아.
+MARIA: Giusto, e per questo scrivo la terza regolarità con prudenza.
+> 맞아요, 그래서 세 번째 규칙성은 조심스럽게 써요.
+MARIA: In cinque gare su sei il vincitore ha ottenuto un ribasso tra l'undici virgola uno e l'undici virgola quattro per cento.
+> 여섯 건 중 다섯 건에서 낙찰자의 할인율은 11.1에서 11.4퍼센트 사이예요.
+DARIO: Tre decimi di scarto in tutto?
+> 편차가 전부 0.3포인트라고요?
+MARIA: Sì. Nelle gare comparabili di altre regioni lo scarto tra i vincitori è di cinque punti. Il numero è grezzo, e lo dico grezzo.
+> 네. 다른 지역의 비교 가능한 입찰에서 낙찰자 사이 편차는 5포인트예요. 수치는 거칠고, 거칠다고 말해 둬요.
+DARIO: Ricapitolo: sei gare, pochissime offerte, i due grandi nomi mai uno contro l'altro, ribassi quasi uguali.
+> 정리할게요. 여섯 건, 아주 적은 응찰, 서로 맞서지 않는 두 큰 이름, 거의 같은 할인율.
+DARIO: I vincitori si alternano? Nel mio mondo, se tre ristoranti vicini vincono a turno, si chiama «turno di guardia».
+> 낙찰자는 번갈아 나오나요? 제 세계에서는 이웃한 식당 셋이 돌아가며 이기면 «당번제»라고 불러요.
+MARIA: Sì: Meridionali, Lucana, Meridionali, Appenninico, Lucana, Meridionali. Non è un ciclo perfetto, e questo, lo ammetto, è un punto a favore dell'innocenza.
+> 네. Meridionali, Lucana, Meridionali, Appenninico, Lucana, Meridionali 순이에요. 완벽한 순환은 아니고, 그건 인정하건대 결백 쪽의 점수예요.
+LUCA: Ma?
+> 하지만요?
+MARIA: Ma in due occasioni la società che ha perso avrebbe potuto ricorrere, e non l'ha fatto. Era arrivata seconda con un ribasso quasi uguale.
+> 하지만 두 번은 진 회사가 이의를 제기할 수 있었는데 하지 않았어요. 거의 같은 할인율로 2위였는데도요.
+LUCA: «Chi perde senza protestare». Segno questo pattern con un punto interrogativo grande. Non protestare è un diritto, e protestare costa soldi.
+> «항의 없이 지는 사람들». 이 패턴에는 큰 물음표를 붙여 둡시다. 항의하지 않는 건 권리고, 항의에는 돈이 드니까요.
+LUCA: Ma se non protestano mai e si alternano sempre, una persona prudente si chiede che cosa si sono detti prima.
+> 하지만 절대 항의하지 않고 늘 번갈아 이긴다면, 신중한 사람은 사전에 무슨 말을 주고받았는지 묻게 되죠.
+CAMILLA: E qui, per la prima volta, il disegno diventa un grafo. Lo faccio a matita su un foglio.
+> 그리고 여기서 처음으로 그림이 그래프가 돼요. 종이에 연필로 그릴게요.
+CAMILLA: Tre cerchi per i tre gruppi, linee grigie tratteggiate per i collegamenti C, linee sottili continue per i B.
+> 세 그룹은 원 셋으로, C 연결은 회색 점선으로, B는 가는 실선으로요.
+CAMILLA: E un unico tratto doppio per l'unico A: quello tra Tirrena, Edilmare e il loro revisore.
+> 그리고 유일한 A 연결, Tirrena, Edilmare, 그 둘의 감사인 사이에는 이중선 하나요.
+GRAZIANI: Con una condizione, Camilla. In alto scrivi: «mappa di ipotesi non verificate, elaborata con fonti pubbliche, non idonea come prova».
+> 조건이 하나 있어, 카밀라. 위쪽에 이렇게 써. «공개 출처로 작성한 미검증 가설의 지도, 증거로서 부적합».
+CAMILLA: Una didascalia così protegge tutti?
+> 그런 설명문이 모두를 보호하나요?
+GRAZIANI: Se un giorno un giornalista lo vedesse, sì. Anche il povero Laudadio, se risultasse innocente.
+> 언젠가 기자가 보더라도 그래. 결백으로 밝혀지면 불쌍한 라우다디오까지도.
+LUCA: Perfetto. Questa frase sarà la didascalia della mappa e il nostro titolo di coda.
+> 완벽해요. 이 문장이 지도의 설명문이자 우리의 마지막 자막이 될 거예요.
+LUCA: Chiudiamo questa fase: tabella, gradi, grafo a matita, nota di due pagine a Carrera.
+> 이 단계를 마칩시다. 표, 등급, 연필 그래프, 카레라 검사에게 보낼 2쪽 메모예요.
+LUCA: Ora aspettiamo il registro delle nove e cinquanta. Dario, a quell'ora il portale si aggiorna di nuovo, giusto?
+> 이제 9시 50분 명부를 기다려요. 다리오, 그 시각에 포털이 다시 갱신되죠?
+DARIO: Giustissimo. Ancora due minuti.
+> 맞아요. 이제 2분 남았어요.
 
 # SCENE 10 — LE NOVE E CINQUANTA: UN NOME IN PIÙ
-DARIO: Ecco, aggiornamento delle nove e cinquanta: il registro passa da quattordici a quindici società, e la nuova riga è stata inserita alle nove e dodici di questa mattina. Una società di Bergamo, «Sartorio Costruzioni S.r.l.», che dichiara la partecipazione come mandante nell'RTI tre.
-> 자, 9시 50분 갱신이에요. 명부가 14개 사에서 15개 사로 늘었고 새 줄은 오늘 아침 9시 12분에 들어왔어요. 베르가모의 «Sartorio Costruzioni S.r.l.»인데 RTI 3의 구성사로 참가를 신고했어요.
-MARIA: Sartorio. Il cognome non è raro, ma l'ultima volta che l'ho letto era in grande, su un paddle numero trecentodue, nell'asta della Pinacotheca a Milano: «Sartorio Intermediazioni Artistiche». Non voglio saltare alla conclusione, quindi apro subito la visura della nuova società.
-> 사르토리오. 성은 드물지 않지만 마지막으로 읽은 건 밀라노 피나코테카 경매에서 302번 패들 위였어요. «Sartorio Intermediazioni Artistiche». 결론으로 건너뛰고 싶지 않으니 새 회사의 등기부부터 열어요.
-DARIO: Intanto io ripasso a memoria la questione dell'asta: la Sartorio dei quadri comprò il numero quattordici, la «Marina con vele al tramonto», a centoquarantottomila euro, unico offerente, e con Tirrena Servizi aveva un legame che avevamo valutato come grado B. Ora una Sartorio dei cantieri entra in una gara di ponti e gallerie, e il cuoco in me ha già alzato un sopracciglio.
-> 그동안 저는 경매 건을 외워서 복습해요. 그림 쪽 Sartorio는 14번 «Marina con vele al tramonto»를 14만 8천 유로에 단독 입찰로 샀고, Tirrena Servizi와의 연결은 B 등급으로 평가했죠. 이제 건설 쪽 Sartorio가 교량과 터널 입찰에 들어오는 거예요. 제 안의 요리사가 벌써 눈썹을 치켜올렸어요.
-LUCA: Alza l'altro sopracciglio solo quando il fatto lo permette, Dario. Un cognome lombardo uguale non fa una famiglia, e una famiglia non fa un'intesa. Maria, che cosa dice la visura?
-> 다른 쪽 눈썹은 사실이 허락할 때만 치켜올려요, 다리오. 같은 롬바르디아의 성이 가족을 만들지 않고, 가족이 합의를 만들지도 않아요. 마리아, 등기부는 뭐라고 하죠?
-MARIA: Sartorio Costruzioni S.r.l., costituita undici anni fa a Bergamo, capitale ottocentomila euro, amministratore unico Giacinto Sartorio, nato a Bergamo, con una storia dei soci che risale a una cessione quote di tre anni fa. E ho una nota storica: fino a dodici anni fa, la sede era in via Cadorna a Monza, allo stesso civico dell'attuale sede legale di «Sartorio Intermediazioni Artistiche».
-> «Sartorio Costruzioni S.r.l.», 11년 전 베르가모에서 설립, 자본금 80만 유로, 단독 이사 자친토 사르토리오, 베르가모 출생이고 3년 전 지분 양도의 이력이 있어요. 그리고 역사 메모가 있어요. 12년 전까지 본사는 몬차의 카도르나 거리였는데 지금 «Sartorio Intermediazioni Artistiche»의 본사와 같은 번지예요.
-CAMILLA: Un indirizzo di dodici anni fa, in comune: la prova più debole del mondo, per l'ordine di grandezza. Ma mi interessa un'altra cosa: nella visura dei soci di Sartorio Intermediazioni Artistiche, il socio di maggioranza è un certo Ettore Sartorio, e nell'atto della cessione di tre anni fa della società di costruzioni, tra i cedenti c'è un «Ettore Sartorio, di Monza». Il nome si ripete.
-> 12년 전 주소가 같다는 건 규모로 보면 세상에서 가장 약한 증거예요. 하지만 다른 점이 흥미로워요. Sartorio Intermediazioni Artistiche의 주주 목록에서 최대 주주가 에토레 사르토리오라는 사람인데, 3년 전 건설회사 지분 양도 서류에도 양도인 중에 «몬차의 에토레 사르토리오»가 있어요. 이름이 반복돼요.
-GRAZIANI: Attenzione, prima di parlare di «cugini»: nella nostra mappa non esiste ancora la parola «parentela», perché i registri non riportano i rapporti di famiglia. Possiamo scrivere «omonimia parziale, stessa provincia di origine, indirizzo storico in comune, cessione quote con un omonimo», e fermarci lì.
-> «사촌»을 말하기 전에 주의해. 우리 지도에는 아직 «친족»이라는 말이 없어, 등기부에는 가족 관계가 나오지 않으니까. «부분적 동명, 같은 출신 도, 역사적으로 같은 주소, 동명인과의 지분 양도»라고 쓰고 거기서 멈추는 거야.
-MARIA: Allora la riga nuova entra così: «Sartorio Costruzioni S.r.l. (RTI tre), possibile collegamento con Sartorio Intermediazioni Artistiche (asta Pinacotheca, paddle 302): cognome uguale, indirizzo storico condiviso, omonimo tra i cedenti; fonti: visure camerali, atto di cessione pubblicato; grado C». E nella colonna «cosa mi farebbe cambiare idea», scrivo: «un atto che mostri che i due sono estranei».
-> 그러면 새 줄은 이렇게 들어가요. «Sartorio Costruzioni S.r.l.(RTI 3), Sartorio Intermediazioni Artistiche(피나코테카 경매, 패들 302)와의 연결 가능성: 같은 성, 역사적으로 같은 주소, 양도인 중 동명인. 출처: 법인 등기부, 공시된 양도 서류. C 등급». 그리고 «무엇이 내 생각을 바꾸게 할까» 칸에는 «둘이 서로 무관함을 보여 주는 서류»라고 쓰겠어요.
-LUCA: Grado C, quindi nessun annuncio e nessuna telefonata a Milano. Ma una cosa la teniamo ben chiara: se in un mese ritroviamo lo stesso nome in due mondi che dovrebbero stare lontani, quello dei quadri e quello dei cantieri, quando fra poco ci saremo seduti in una sala a Cosenza o in Calabria, guarderò con più cura chi si siede accanto a chi.
-> C 등급이니 발표도, 밀라노로의 전화도 없습니다. 하지만 이것만은 분명히 해 둡시다. 한 달 안에 서로 멀리 있어야 할 두 세계, 그림의 세계와 공사의 세계에서 같은 이름을 다시 만난다면, 곧 칼라브리아의 어느 방에 앉았을 때 누가 누구 옆에 앉는지 더 유심히 볼 거라고요.
-DARIO: E allora la mappa, per stasera, ha un nuovo cerchio in matita e una domanda in verde: «la Sartorio dei cantieri è la cugina della Sartorio dei quadri?». Lo scrivo sul muro, sotto «Falchi» e accanto alla data del sopralluogo, che è fra sei giorni, cioè martedì dodici maggio.
-> 그렇다면 오늘 저녁 지도에는 연필로 그린 새 원 하나와 초록색 질문 하나가 있어요. «공사 쪽 Sartorio는 그림 쪽 Sartorio의 사촌인가?» 벽의 «팔키» 아래, 6일 뒤인 5월 12일 화요일 답사 날짜 옆에 쓸게요.
-MARIA: E io aggiungo l'ultima voce nell'elenco delle domande per Carrera: «le tre offerte dei gruppi apparentemente concorrenti, dopo l'apertura delle buste, saranno confrontate per struttura e consulenti?». È la domanda più utile che possiamo fare senza violare niente.
-> 저도 카레라 검사에게 보낼 질문 목록에 마지막 항목을 추가해요. «겉보기에 경쟁하는 그룹들의 응찰서 셋을 개찰 후 구조와 자문 면에서 비교할 것인가?» 아무것도 위반하지 않고 던질 수 있는 가장 유용한 질문이에요.
-GRAZIANI: Le due pagine per Carrera le sistemo questa sera, e le firmo io, non voi: se una nota può essere letta come un'accusa, deve avere il nome di chi risponde della prudenza. Ricordate che stiamo consegnando domande, non conclusioni, e che le conclusioni arrivano soltanto dopo l'apertura delle buste.
-> 카레라 검사님께 보낼 2쪽은 오늘 저녁에 다듬고 내가 서명할게, 자네들이 아니라. 메모가 비난으로 읽힐 수 있다면 신중함에 책임지는 사람의 이름이 있어야 해. 우리가 건네는 건 결론이 아니라 질문이고, 결론은 개찰 뒤에야 온다는 걸 기억해.
-VITTORIA: Ho sentito tutto dalla porta, e sono arrivata con un solo messaggio: martedì prossimo a Cosenza non si fa nessuna foto ai partecipanti, non si registra niente, e a ogni domanda diretta si risponde con la verità in prima persona. Il resto è osservare, con la matita e con pazienza.
-> 문 앞에서 다 들었고 메시지 하나만 가지고 왔어요. 다음 주 화요일 코센차에서는 참가자 사진을 찍지 않고 아무것도 녹음하지 않으며, 직접 질문에는 1인칭으로 진실을 답합니다. 나머지는 연필과 인내로 관찰하는 거예요.
-LUCA: Ricevuto, direttrice, e rispondo anche per Camilla: la verità in prima persona, la bugia in terza, e nessuna foto. Alla fine, se tutto andrà bene, saremo il tavolo meno interessante della sala, e a me quello sta benissimo.
-> 알겠습니다, 국장님. 카밀라 몫까지 대답할게요. 1인칭의 진실, 3인칭의 거짓, 사진은 없음. 잘 되면 우리는 그 방에서 가장 재미없는 탁자가 될 거고 저는 그게 아주 좋습니다.
-DARIO: Aggiungo una nota di costume per la cronaca: oggi abbiamo trasformato quattordici righe in quindici, tre gruppi in una sola frase, e un cognome in un punto interrogativo. Se mia nonna sapesse che è il mio lavoro, mi chiederebbe subito quando mangio.
-> 풍속 메모를 하나 덧붙여요. 오늘 우리는 14줄을 15줄로, 세 그룹을 한 문장으로, 성 하나를 물음표로 바꿨어요. 할머니가 이게 제 일이라는 걸 아시면 당장 언제 먹느냐고 물으실 거예요.
-MARIA: Le dico di sì a nome di tutti: oggi si mangia presto, e domani alle otto e dieci, con il campanello di bronzo, rileggiamo il registro. Se la riga numero sedici arriva prima di Pasqua, la segno con una matita di un colore che non abbiamo ancora usato.
-> 모두를 대신해 그렇다고 할게요. 오늘은 일찍 먹고 내일 8시 10분에 청동 벨과 함께 명부를 다시 읽어요. 16번째 줄이 부활절 전에 오면 아직 안 쓴 색의 연필로 표시할게요.
-CAMILLA: Una correzione di calendario, Maria: Pasqua è passata da un mese, e il sedici sarà una riga, non un uovo. Ma il mio pensiero va già a martedì: un sopralluogo è come aprire un quadro sotto la lampada, e quasi sempre il particolare che conta è l'ultimo che si guarda.
-> 달력 정정이에요, 마리아. 부활절은 한 달 전에 지났고 16은 달걀이 아니라 줄이에요. 하지만 제 생각은 벌써 화요일에 있어요. 현장 답사는 램프 아래서 그림을 여는 일 같고, 중요한 디테일은 거의 늘 마지막에 보는 것이에요.
-LUCA: Bene. Il sopralluogo obbligatorio è l'unico momento in cui tutti, anche i grigi, devono presentarsi con nome e cognome davanti alla stessa porta. Io, che sono stanco di mappe, ho una gran voglia di andare a vedere chi viene davvero, e con chi.
-> 좋아요. 필수 현장 답사는 회색 회사들까지 모두가 같은 문 앞에 이름과 성을 들고 나와야 하는 유일한 순간이에요. 지도에 지친 저는 실제로 누가, 그리고 누구와 오는지 보러 가고 싶어 죽겠어요.
+DARIO: Ecco l'aggiornamento delle nove e cinquanta. Il registro passa da quattordici a quindici società. La nuova riga è stata inserita alle nove e dodici di stamattina.
+> 자, 9시 50분 갱신이에요. 명부가 14개 사에서 15개 사로 늘었어요. 새 줄은 오늘 아침 9시 12분에 들어왔어요.
+MARIA: Chi è?
+> 누구예요?
+DARIO: Una società di Bergamo, «Sartorio Costruzioni S.r.l.». Dichiara di partecipare come mandante nell'RTI tre.
+> 베르가모의 «Sartorio Costruzioni S.r.l.»이에요. RTI 3의 구성사로 참가를 신고했어요.
+MARIA: Sartorio. Il cognome non è raro, ma l'ho letto in grande, su un paddle numero trecentodue. Era l'asta della Pinacotheca a Milano: «Sartorio Intermediazioni Artistiche».
+> 사르토리오. 성은 드물지 않지만 크게 쓰인 걸 봤어요. 302번 패들 위에서요. 밀라노 피나코테카 경매였어요. «Sartorio Intermediazioni Artistiche».
+DARIO: Ripasso a memoria: la Sartorio dei quadri comprò il numero quattordici, la «Marina con vele al tramonto».
+> 외워서 복습해요. 그림 쪽 Sartorio는 14번 «Marina con vele al tramonto»를 샀어요.
+DARIO: Centoquarantottomila euro, unico offerente. E con Tirrena Servizi aveva un legame di grado B.
+> 14만 8천 유로에 단독 입찰이었고, Tirrena Servizi와의 연결은 B 등급이었죠.
+DARIO: Ora una Sartorio dei cantieri entra in una gara di ponti e gallerie, e il cuoco in me ha alzato un sopracciglio.
+> 이제 건설 쪽 Sartorio가 교량과 터널 입찰에 들어오니, 제 안의 요리사가 눈썹을 치켜올렸어요.
+LUCA: Alza l'altro sopracciglio solo quando il fatto lo permette, Dario.
+> 다른 쪽 눈썹은 사실이 허락할 때만 치켜올려요, 다리오.
+LUCA: Un cognome uguale non fa una famiglia, e una famiglia non fa un'intesa. Maria, che cosa dice la visura?
+> 같은 성이 가족을 만들지 않고, 가족이 합의를 만들지도 않아요. 마리아, 등기부는 뭐라고 하죠?
+MARIA: Costituita undici anni fa a Bergamo, capitale ottocentomila euro, amministratore unico Giacinto Sartorio. È nato a Bergamo. C'è una cessione di quote di tre anni fa.
+> 11년 전 베르가모에서 설립, 자본금 80만 유로, 단독 이사는 자친토 사르토리오예요. 베르가모 출생이고, 3년 전 지분 양도가 있어요.
+MARIA: E una nota storica: fino a dodici anni fa la sede era in via Cadorna a Monza. Allo stesso civico dell'attuale sede legale di «Sartorio Intermediazioni Artistiche».
+> 그리고 역사 메모가 있어요. 12년 전까지 본사는 몬차의 카도르나 거리였어요. 지금 «Sartorio Intermediazioni Artistiche»의 본사와 같은 번지예요.
+CAMILLA: Un indirizzo comune di dodici anni fa: la prova più debole del mondo.
+> 12년 전의 같은 주소라니, 세상에서 가장 약한 증거예요.
+CAMILLA: Ma c'è un'altra cosa. Il socio di maggioranza di Sartorio Intermediazioni Artistiche è un certo Ettore Sartorio.
+> 하지만 다른 점이 있어요. Sartorio Intermediazioni Artistiche의 최대 주주는 에토레 사르토리오라는 사람이에요.
+CAMILLA: E nell'atto di cessione di tre anni fa, tra i cedenti c'è un «Ettore Sartorio, di Monza».
+> 그리고 3년 전 양도 서류의 양도인 중에 «몬차의 에토레 사르토리오»가 있어요.
+LUCA: Il nome si ripete.
+> 이름이 반복되네요.
+GRAZIANI: Attenzione prima di parlare di «cugini». Nella nostra mappa non esiste la parola «parentela». I registri non riportano i rapporti di famiglia.
+> «사촌»을 말하기 전에 주의해. 우리 지도에는 «친족»이라는 말이 없어. 등기부에는 가족 관계가 나오지 않으니까.
+GRAZIANI: Possiamo scrivere: «omonimia parziale, stessa provincia di origine, indirizzo storico in comune, cessione con un omonimo». E fermarci lì.
+> 이렇게 쓸 수 있어. «부분적 동명, 같은 출신 도, 역사적으로 같은 주소, 동명인과의 양도». 거기서 멈추는 거야.
+MARIA: Allora la riga nuova entra così: «Sartorio Costruzioni, RTI tre. Possibile collegamento con Sartorio Intermediazioni Artistiche, asta Pinacotheca, paddle 302».
+> 그럼 새 줄은 이렇게 들어가요. «Sartorio Costruzioni, RTI 3. Sartorio Intermediazioni Artistiche(피나코테카 경매, 패들 302)와의 연결 가능성».
+MARIA: «Cognome uguale, indirizzo storico condiviso, omonimo tra i cedenti. Fonti: visure camerali, atto di cessione pubblicato. Grado C».
+> «같은 성, 역사적으로 같은 주소, 양도인 중 동명인. 출처: 법인 등기부, 공시된 양도 서류. C 등급».
+LUCA: E nella colonna «cosa mi farebbe cambiare idea?»
+> 그럼 «무엇이 내 생각을 바꾸게 할까?» 칸에는요?
+MARIA: «Un atto che mostri che i due sono estranei.»
+> «둘이 서로 무관함을 보여 주는 서류»요.
+LUCA: Grado C, quindi nessun annuncio e nessuna telefonata a Milano.
+> C 등급이니 발표도, 밀라노로의 전화도 없습니다.
+LUCA: Ma teniamo chiara una cosa: non è escluso che lo stesso nome ricompaia in due mondi che dovrebbero stare lontani.
+> 하지만 이것만은 분명히 해 둡시다. 서로 멀리 있어야 할 두 세계에 같은 이름이 다시 나타날 가능성도 배제되지 않아요.
+LUCA: Quello dei quadri e quello dei cantieri. In Calabria guarderò con più cura chi si siede accanto a chi.
+> 그림의 세계와 공사의 세계요. 칼라브리아에서는 누가 누구 옆에 앉는지 더 유심히 볼 거예요.
+DARIO: Allora stasera la mappa ha un nuovo cerchio a matita e una domanda in verde.
+> 그럼 오늘 저녁 지도에는 연필로 그린 새 원 하나와 초록색 질문 하나가 있어요.
+DARIO: «La Sartorio dei cantieri è la cugina della Sartorio dei quadri?» La scrivo sotto «Falchi». Accanto alla data del sopralluogo: fra sei giorni, martedì dodici maggio.
+> «공사 쪽 Sartorio는 그림 쪽 Sartorio의 사촌인가?» «팔키» 아래에 쓸게요. 답사 날짜 옆에요. 6일 뒤, 5월 12일 화요일이에요.
+MARIA: E aggiungo l'ultima domanda alla lista per Carrera. «Dopo l'apertura delle buste, le tre offerte dei gruppi apparentemente concorrenti saranno confrontate per struttura e consulenti?»
+> 저도 카레라 검사에게 보낼 질문 목록에 마지막 항목을 추가해요. «개찰 후, 겉보기에 경쟁하는 그룹들의 응찰서 셋을 구조와 자문 면에서 비교할 것인가?»
+MARIA: È la domanda più utile che possiamo fare senza violare niente.
+> 아무것도 위반하지 않고 던질 수 있는 가장 유용한 질문이에요.
+GRAZIANI: Le due pagine per Carrera le sistemo stasera, e le firmo io, non voi.
+> 카레라 검사님께 보낼 2쪽은 오늘 저녁에 다듬고, 내가 서명할게. 자네들이 아니라.
+GRAZIANI: Se una nota può essere letta come un'accusa, deve avere il nome di chi risponde della prudenza.
+> 메모가 비난으로 읽힐 수 있다면 신중함에 책임지는 사람의 이름이 있어야 해.
+GRAZIANI: Consegniamo domande, non conclusioni. Le conclusioni arrivano dopo l'apertura delle buste.
+> 우리가 건네는 건 결론이 아니라 질문이야. 결론은 개찰 뒤에야 와.
+VITTORIA: Ho sentito tutto dalla porta. Ho un solo messaggio: martedì a Cosenza nessuna foto ai partecipanti.
+> 문 앞에서 다 들었어요. 메시지는 하나예요. 화요일 코센차에서는 참가자 사진을 찍지 않아요.
+VITTORIA: Non si registra niente, e a ogni domanda diretta si risponde con la verità in prima persona. Il resto è osservare, con la matita e con pazienza.
+> 아무것도 녹음하지 않고, 직접 질문에는 1인칭으로 진실을 답해요. 나머지는 연필과 인내로 관찰하는 거예요.
+LUCA: Ricevuto, direttrice. Rispondo anche per Camilla: la verità in prima persona, la bugia in terza, nessuna foto.
+> 알겠습니다, 국장님. 카밀라 몫까지 대답할게요. 1인칭의 진실, 3인칭의 거짓, 사진은 없음.
+LUCA: Se tutto va bene, saremo il tavolo meno interessante della sala, e a me sta benissimo.
+> 잘 되면 우리는 그 방에서 가장 재미없는 탁자가 될 거고, 저는 그게 아주 좋습니다.
+DARIO: Una nota di costume per la cronaca: oggi abbiamo trasformato quattordici righe in quindici. Tre gruppi in una frase, e un cognome in un punto interrogativo.
+> 기록을 위한 풍속 메모예요. 오늘 우리는 14줄을 15줄로 바꿨어요. 세 그룹을 한 문장으로, 성 하나를 물음표로요.
+DARIO: Se mia nonna sapesse che è il mio lavoro, mi chiederebbe subito quando mangio.
+> 할머니가 이게 제 일이라는 걸 아시면 당장 언제 먹느냐고 물으실 거예요.
+MARIA: Ti dico di sì a nome di tutti: oggi si mangia presto. E domani alle otto e dieci, con il campanello di bronzo, rileggiamo il registro.
+> 모두를 대신해 그렇다고 할게요. 오늘은 일찍 먹어요. 그리고 내일 8시 10분에 청동 벨과 함께 명부를 다시 읽어요.
+MARIA: Se la riga numero sedici arriva prima di Pasqua, la segno con una matita di un colore nuovo.
+> 16번째 줄이 부활절 전에 오면 새 색의 연필로 표시할게요.
+CAMILLA: Una correzione di calendario, Maria: Pasqua è passata da un mese, e il sedici sarà una riga, non un uovo.
+> 달력 정정이에요, 마리아. 부활절은 한 달 전에 지났고 16은 달걀이 아니라 줄이에요.
+CAMILLA: Il mio pensiero è già a martedì. Un sopralluogo è come aprire un quadro sotto la lampada.
+> 제 생각은 벌써 화요일에 가 있어요. 현장 답사는 램프 아래서 그림을 여는 일 같아요.
+CAMILLA: Quasi sempre il particolare che conta è l'ultimo che si guarda.
+> 중요한 디테일은 거의 늘 마지막에 보게 되죠.
+LUCA: Bene. Il sopralluogo obbligatorio è l'unico momento in cui tutti, anche i grigi, si presentano con nome e cognome davanti alla stessa porta.
+> 좋아요. 필수 현장 답사는 회색 회사들까지 모두가 같은 문 앞에 이름과 성을 들고 나타나는 유일한 순간이에요.
+LUCA: Sono stanco di mappe. Ho una gran voglia di andare a vedere chi viene davvero, e con chi.
+> 저는 지도에 지쳤어요. 실제로 누가, 그리고 누구와 오는지 보러 가고 싶어 죽겠어요.
 
 # EXPRESSIONS
 fare capo a | ~를 중심으로 하다, ~에 속하다 | «이 그룹은 대표사에 속한다» 식의 지도 용어
