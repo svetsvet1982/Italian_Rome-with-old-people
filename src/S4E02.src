@@ -5,7 +5,7 @@
 @skill 검증 질문 던지기
 @daily 식당에서 영수증 잘못 따지기
 @level B2→C1
-@summary 사미라가 가짜 음성 검증 절차를 짠다. 키아라는 ‘장관실에서 일하는 친구’까지 전달 사슬을 거슬러 올라가지만 고리는 번번이 끊긴다. 점심에는 트라토리아 영수증에서도 확인의 습관이 튀어나온다.
+@summary 사미라가 가짜 음성 검증 절차를 짠다. 키아라는 ‘경제부에서 일하는 친구’까지 전달 사슬을 거슬러 올라가지만 고리는 번번이 끊긴다. 점심에는 트라토리아 영수증에서도 확인의 습관이 튀어나온다.
 @cast CHIARA|기자, 풀리아 출신
 @cast SAMIRA|편집 총괄 겸 팩트체크
 @cast ETTORE|편집 책임 디렉터
@@ -27,7 +27,7 @@ Chiara: Da dove cominciamo? || 어디서부터 시작해?
 Samira: Da chi l'ha visto per primo. Non chi l'ha ascoltato di più: chi l'ha ricevuto prima. || 처음 본 사람부터. 가장 많이 들은 사람 말고, 가장 먼저 받은 사람.
 Youssef: La traccia più vecchia che ho è di lunedì sera, alle ventitré e dodici, in un gruppo di Modena. || 내가 찾은 가장 오래된 흔적은 월요일 밤 11시 12분, 모데나의 한 단체방이에요.
 Samira: La più vecchia che hai, non la più vecchia che esista. || 네가 가진 것 중 가장 오래된 거지, 존재하는 것 중 가장 오래된 게 아니고.
-Youssef: Giusto. La correggo: la più vecchia che sia riuscito a trovare. || 맞아요. 고칠게요. 제가 찾아낼 수 있었던 가장 오래된 것.
+Youssef: Giusto. Mi correggo: la più vecchia che sia riuscito a trovare. || 맞아요. 고칠게요. 제가 찾아낼 수 있었던 가장 오래된 것.
 Chiara: E il contenuto? Si parla di una cena. Quale cena? || 내용은? 저녁 식사라는데, 어떤 저녁?
 Samira: Appunto. Che cosa si può controllare, lì dentro? Nomi, luoghi, date, numeri. || 바로 그거야. 그 안에서 뭘 확인할 수 있지? 이름, 장소, 날짜, 숫자.
 Chiara: C'è «giovedì scorso» nel messaggio scritto, non nell'audio. || '지난 목요일'은 음성이 아니라 함께 온 글에 있어.
@@ -43,12 +43,12 @@ Samira: Anche. Però quella è una domanda per noi, non per il pubblico. || 그�
 Ettore: Vedo una lavagna piena. Spero non sia piena di opinioni. || 칠판이 꽉 찼군. 의견으로 꽉 찬 게 아니길 바라.
 Chiara: Tutte domande, Ettore. Senza punti esclamativi. || 전부 질문이야, 에토레. 느낌표 없이.
 Ettore: Ottimo. Chi chiama il portavoce? || 좋아. 대변인한텐 누가 전화하지?
-Chiara: Io. E poi risalgo la catena della signora del terzo piano: lei, la cognata, l'amica del ministero. || 내가. 그다음 3층 아주머니부터 사슬을 거슬러 올라갈게. 아주머니, 시누이, 장관실 친구.
+Chiara: Io. E poi risalgo la catena della signora del terzo piano: lei, la cognata, l'amica del ministero. || 내가. 그다음 3층 아주머니부터 사슬을 거슬러 올라갈게. 아주머니, 시누이, 경제부 친구.
 Ettore: Prima le prove. E se la catena si rompe, lo scrivi: si è rotta. || 증거 먼저. 사슬이 끊기면 끊겼다고 써.
 Youssef: Intanto il video di Massimo sul silenzio della nostra radio ha duecento commenti. || 그 사이에 우리 방송이 침묵한다고 한 마시모 영상에 댓글이 200개예요.
 Ettore: Il video di chi? || 누구 영상이라고?
 Youssef: Di un ascoltatore che imita Massimo. Molto bene, tra l'altro. || 마시모 성대모사를 하는 청취자요. 게다가 아주 잘해요.
-Massimo: Non ditemi che gira anche il mio vocale falso. È bello, almeno? || 설마 내 가짜 음성도 도는 건 아니지? 적어도 멋지긴 해?
+Massimo: Non ditemi che adesso gira anche un mio falso. Ci faccio una bella figura, almeno? || 설마 이젠 내 가짜까지 도는 거야? 적어도 멋지게 나와?
 
 ## La scala — 계단
 Bellini: Entri, signorina. Scusi il disordine, ho il minestrone sul fuoco. || 들어와요, 아가씨. 지저분해서 미안, 미네스트로네 끓이는 중이라.
@@ -61,10 +61,10 @@ Bellini: Adesso? Lei mi fa fare la figura della spia. || 지금? 나를 스파�
 Chiara: La figura di chi controlla, semmai. Se preferisce, parlo io. || 굳이 말하자면 확인하는 사람이죠. 원하시면 제가 말할게요.
 Carla: Pronto? Lidia, hai bruciato il minestrone? || 여보세요? 리디아, 미네스트로네 태웠어?
 Bellini: Non ancora. C'è una ragazza della radio che vuole sapere del vocale. || 아직 아니야. 라디오 아가씨가 그 음성에 대해 알고 싶대.
-Chiara: Buongiorno, signora. La chiamo di Radio Torrione. Chi glielo ha mandato? || 안녕하세요, 부인. 라디오 토리오네입니다. 누가 보냈나요?
-Carla: Un'amica che lavora al ministero. Cioè, sua figlia lavora a Roma. || 장관실에서 일하는 친구. 그러니까, 그 딸이 로마에서 일해.
-Chiara: La figlia lavora al ministero, o lavora a Roma? || 따님이 장관실에서 일하나요, 로마에서 일하나요?
-Carla: A Roma. In un ufficio. Vicino a un ministero, mi pare. || 로마에서. 사무실. 장관실 근처인 것 같아.
+Chiara: Buongiorno, signora. La chiamo da Radio Torrione. Chi glielo ha mandato? || 안녕하세요, 부인. 라디오 토리오네입니다. 누가 보냈나요?
+Carla: Un'amica che lavora al ministero. Cioè, sua figlia lavora a Roma. || 경제부에서 일하는 친구. 그러니까, 그 딸이 로마에서 일해.
+Chiara: La figlia lavora al ministero, o lavora a Roma? || 따님이 경제부에서 일하나요, 로마에서 일하나요?
+Carla: A Roma. In un ufficio. Vicino a un ministero, mi pare. || 로마에서. 사무실. 어느 정부 부처 근처인 것 같아.
 
 ## La catena si rompe — 끊어지는 고리
 Chiara: Posso parlare con la sua amica? Non faccio il suo nome, se non vuole. || 그 친구분과 통화할 수 있을까요? 원치 않으시면 이름은 안 밝혀요.
@@ -72,7 +72,7 @@ Carla: È in crociera. Fino a domenica. E il telefono in mare non prende. || 크
 Chiara: Allora le chiedo un'ultima cosa: la sua amica ha detto di averlo registrato lei? || 그럼 마지막으로, 친구분이 직접 녹음했다고 하셨나요?
 Carla: No, no. Ha detto: «Guarda che cosa mi è arrivato». || 아니, 아니. '이게 나한테 온 것 좀 봐'라고 했어.
 Chiara: «Mi è arrivato». Quindi anche lei l'ha ricevuto da qualcuno. || '나한테 왔다'. 그럼 그분도 누군가한테 받은 거네요.
-Bellini: E il ministero? || 그럼 장관실은?
+Bellini: E il ministero? || 그럼 경제부는?
 Chiara: Per ora è una parola che si è aggiunta per strada. Non sappiamo quando. || 지금으로선 오는 길에 붙은 단어예요. 언제 붙었는지는 모르고요.
 Carla: Mi sento una stupida. Io l'ho mandato a quattro persone. || 바보 같아. 난 네 명한테 보냈는데.
 Chiara: Nessuno le chiede di vergognarsi. Se vuole, scriva loro che non è confermato. || 부끄러워하실 일 아니에요. 원하시면 확인된 게 아니라고 알려 주세요.
@@ -91,7 +91,7 @@ Chiara: Allora le chiedo di quella pubblica. Giovedì scorso dov'era? || 그럼 
 Ferri: In Commissione fino alle venti, poi non ho informazioni. || 20시까지 상임위에 계셨고, 그 뒤는 정보가 없습니다.
 Chiara: Ha intenzione di presentare querela? || 고소하실 생각인가요?
 Ferri: Stiamo valutando ogni iniziativa. || 모든 조치를 검토 중입니다.
-Chiara: Questo posso scriverlo così: «Il ministero sta valutando»? || '장관실은 검토 중'이라고 써도 될까요?
+Chiara: Questo posso scriverlo così: «Il ministero sta valutando»? || '경제부는 검토 중'이라고 써도 될까요?
 Ferri: Può scrivere «smentisce nel modo più categorico». || '가장 단호하게 부인한다'고 쓰셔도 됩니다.
 Chiara: Scriverò che lo smentisce e che non ha indicato dove fosse dopo le venti. Le va bene? || 부인한다고 쓰고, 20시 이후 행방은 밝히지 않았다고 쓰겠습니다. 괜찮으신가요?
 Ferri: Non mi va bene, ma è esatto. Buona giornata. || 달갑진 않지만 사실이긴 합니다. 좋은 하루 보내세요.
@@ -105,12 +105,12 @@ Cameriere: Ah, allora il coperto del cuoco non glielo faccio pagare. || 아, 그
 Chiara: E l'acqua? Ne sono segnate due bottiglie, ma ne abbiamo presa una. || 물은요? 두 병으로 적혔는데 한 병 마셨어요.
 Cameriere: Guardi che sul tavolo ce ne sono due. || 테이블에 두 병 있는데요.
 Chiara: Una è ancora chiusa. L'ha portata senza che la chiedessimo. || 하나는 안 땄어요. 주문도 안 했는데 가져오셨고요.
-Clementina: Senta che giornalista. Ha controllato anche il tappo. || 기자 양반 하는 것 좀 봐. 병뚜껑까지 확인했어.
+Clementina: Che giornalista, eh? Ha controllato anche il tappo. || 기자 아니랄까 봐. 병뚜껑까지 확인했네.
 Cameriere: Ha ragione lei. Trentatré e cinquanta. E il limoncello lo offre la casa, per scusarmi. || 맞습니다. 33유로 50입니다. 사과의 뜻으로 리몬첼로는 서비스로 드리죠.
 Chiara: Non era necessario, ma grazie. || 안 그러셔도 되는데, 감사합니다.
 Clementina: Non era necessario, ma lo beviamo. || 안 그래도 되지만 마시자고.
 
-Cameriere: E se lo bevono, il coperto del cuoco lo dimentico per sempre. || 드시면 주방장 자릿세는 영원히 잊겠습니다.
+Cameriere: Allora lo porto ghiacciato. E il cuoco, la prossima volta, resta in cucina. || 그럼 차갑게 해서 가져오겠습니다. 주방장은 다음부터 주방에만 있게 하고요.
 
 ## Dopo il limoncello — 리몬첼로 뒤
 Clementina: Ti vedo pensierosa. Il conto è a posto, che cosa c'è ancora? || 생각이 많아 보이네. 계산은 맞췄는데 뭐가 더 있어?
@@ -124,7 +124,7 @@ Chiara: E l'hai corretto? || 정정했어?
 Clementina: In diretta, con la faccia rossa. Da allora chiedo sempre l'originale. || 생방송에서, 얼굴이 벌게져서. 그 뒤로는 항상 원본을 달라고 해.
 
 ## Nell'ufficio del presidente — 사장실
-Adriano: Montanari, venga. Mi dicono che lei è la persona della verifica. || 몬타나리, 들어와요. 당신이 검증 담당이라고 하더군.
+Adriano: Montanari, venga. Mi dicono che lei è la persona della verifica. || 몬타나리, 들어와. 당신이 검증 담당이라고 하더군.
 Chiara: Sto dando una mano a Samira, presidente. Che cosa le serve? || 사미라를 돕고 있습니다, 사장님. 무엇이 필요하세요?
 Adriano: Sapere quanto ci vuole. Gli inserzionisti vogliono una radio viva, non un tribunale. || 얼마나 걸리는지 알고 싶어요. 광고주들은 살아 있는 라디오를 원하지 법정을 원하지 않아.
 Chiara: Non posso darle una data. Posso dirle che oggi abbiamo controllato due passaggi su una catena. || 날짜는 못 드립니다. 오늘 전달 사슬에서 두 단계를 확인했다는 건 말씀드릴 수 있어요.
@@ -136,13 +136,13 @@ Adriano: La conosco, quella frase. La pago da dieci anni. || 그 말 알지. 10�
 
 ## La garante — 청취자 중재자
 Annalisa: Disturbo? Sono Annalisa Lorenzi, la nuova garante degli ascoltatori. Ho iniziato stamattina. || 방해되나요? 새 청취자 중재자 안날리자 로렌치예요. 오늘 아침 시작했어요.
-Chiara: Piacere, Chiara. Ci dobbiamo dare del Lei? || 반가워요, 키아라예요. 저희 존댓말 써야 하나요?
-Annalisa: Tra colleghi preferisco il tu. Sto leggendo i messaggi: novantadue in due giorni. || 동료끼리는 말 놓는 게 좋아요. 메시지를 읽는 중인데 이틀에 92건이야.
+Chiara: Piacere, Chiara. Ci diamo del tu? || 반가워요, 키아라예요. 말 놓아도 될까요?
+Annalisa: Certo, tra colleghi preferisco così. Sto leggendo i messaggi: novantadue in due giorni. || 그럼, 동료끼리는 그게 좋지. 메시지를 읽는 중인데 이틀에 92건이야.
 Chiara: E che cosa chiedono? || 뭘 묻는데?
 Annalisa: Metà vuole sapere se è vero. L'altra metà vuole sapere perché non lo diciamo che è vero. || 절반은 진짜냐고, 나머지 절반은 왜 진짜라고 말 안 하느냐고.
 Chiara: Cioè hanno già deciso. || 그러니까 이미 결론을 낸 거네.
 Annalisa: Alcuni sì. Il mio lavoro è rispondere anche a loro senza trattarli da sciocchi. || 일부는. 내 일은 그런 사람들도 바보 취급 않고 답하는 거야.
-Chiara: Posso mandarti le nostre quattro colonne? Così rispondi con le stesse parole nostre. || 우리 네 칸 표를 보내도 될까? 그러면 우리랑 같은 말로 답할 수 있게.
+Chiara: Posso mandarti le nostre quattro colonne? Così rispondi con le nostre stesse parole. || 우리 네 칸 표를 보내도 될까? 그러면 우리랑 같은 말로 답할 수 있게.
 Annalisa: Volentieri. Ma se trovi un errore nostro, voglio saperlo per prima. || 좋아. 대신 우리 쪽 실수를 발견하면 내가 제일 먼저 알고 싶어.
 
 ## La sera — 저녁
@@ -163,7 +163,7 @@ Ettore: Dirlo sì, ripetere il contenuto no. Due righe. Le scrivi tu. || 말하�
 Massimo: Sono le diciotto. Con noi in studio Chiara Montanari, per la prima volta a parlare di quell'audio. Che cos'è successo? || 18시입니다. 스튜디오에 키아라 몬타나리, 그 음성에 대해 처음 말합니다. 무슨 일이죠?
 Chiara: Da lunedì circola un messaggio vocale attribuito a un ministro. Noi non lo facciamo ascoltare e non ne ripetiamo il contenuto. || 월요일부터 한 장관의 것으로 알려진 음성이 돕니다. 저희는 틀지 않고 내용도 반복하지 않습니다.
 Massimo: E perché? La gente l'ha già sentito. || 왜죠? 사람들은 이미 들었는데요.
-Chiara: Chi l'ha sentito non ha per questo saputo se sia vero. Non vogliamo aggiungere un altro passaggio alla catena. || 들었다고 진짜인지 알게 되는 건 아닙니다. 전달 사슬에 고리를 하나 더 보태고 싶지 않아요.
+Chiara: Averlo sentito non significa sapere se è vero. Non vogliamo aggiungere un altro passaggio alla catena. || 들었다고 진짜인지 알게 되는 건 아닙니다. 전달 사슬에 고리를 하나 더 보태고 싶지 않아요.
 Massimo: Il ministro che cosa dice? || 장관은 뭐라고 하죠?
 Chiara: Il suo portavoce lo smentisce. Non ha indicato dove si trovasse il ministro giovedì dopo le venti. || 대변인이 부인합니다. 목요일 20시 이후 장관이 어디 있었는지는 밝히지 않았습니다.
 Massimo: Quindi potrebbe essere vero. || 그럼 진짜일 수도 있겠군요.
