@@ -40,12 +40,12 @@ Ettore: Allora chiama Casadei, non me. Io rispondo solo alle buone notizie. || �
 Bigliettaia: Prossimo! Mi dica. || 다음 분! 말씀하세요.
 Chiara: Vorrei un biglietto per Bruxelles, partenza lunedì, con ritorno venerdì. Si può fare tutto in una volta? || 브뤼셀행 표요. 월요일 출발, 금요일 귀환. 한 번에 다 끊을 수 있나요?
 Bigliettaia: Si può, ma con due cambi. Milano e poi Zurigo, oppure Parigi. Preferisce viaggiare di giorno o di notte? || 되는데 환승이 두 번이에요. 밀라노, 그다음 취리히나 파리. 낮에 가세요, 밤에 가세요?
-Chiara: Di notte, se c'è il posto in cuccetta. || 침대칸 자리가 있으면 밤에요.
-Bigliettaia: La cuccetta c'è, la privacy no: sono in sei. Le va bene? || 침대칸은 있는데 사생활은 없어요. 6인실이에요. 괜찮으세요?
+Chiara: Di notte, se c'è posto in cuccetta. || 침대칸 자리가 있으면 밤에요.
+Bigliettaia: La cuccetta c'è, la privacy no: si è in sei. Le va bene? || 침대칸은 있는데 사생활은 없어요. 6인실이에요. 괜찮으세요?
 Chiara: Ci sono abituata. E il rimborso, se devo tornare prima? || 익숙해요. 일찍 돌아와야 하면 환불되나요?
 Bigliettaia: Con la tariffa flessibile sì, con venti euro di penale. Quella scontata invece non si tocca. || 유연 요금제는 위약금 20유로에 가능해요. 할인표는 손도 못 대요.
 Chiara: Allora quella flessibile. Sono in attesa di una cosa. || 그럼 유연 요금제요. 기다리는 일이 있어서요.
-Bigliettaia: Aspetta tutti qualcosa, qui. Carta o contanti? || 여기선 다들 뭔가를 기다려요. 카드요, 현금이요?
+Bigliettaia: Qui tutti aspettano qualcosa. Carta o contanti? || 여기선 다들 뭔가를 기다려요. 카드요, 현금이요?
 Chiara: Carta. E mi può stampare l'orario con i cambi? || 카드요. 환승 시간표도 뽑아 주실 수 있나요?
 Bigliettaia: Gliela stampo. Zurigo, binario sette: ha undici minuti. Corra, ma senza panico. || 뽑아 드릴게요. 취리히 7번 승강장, 11분 있어요. 뛰되 당황하진 말고.
 Chiara: Undici minuti. Di solito mi basta un solo minuto per perdermi. || 11분이요. 저는 보통 1분이면 길을 잃어요.
@@ -53,7 +53,7 @@ Bigliettaia: Allora segua le frecce, non le persone. || 그럼 사람 말고 화
 Chiara: Grazie, è il consiglio migliore che ho ricevuto oggi. || 고마워요. 오늘 받은 조언 중 최고예요.
 
 ## Nella sala stampa — 브뤼셀 기자실
-Giuliano: Benvenuta. Il badge è al collo, il caffè è al terzo piano e la connessione, quando vuole, è al quarto. || 어서 와. 출입증은 목에, 커피는 3층, 인터넷은 원하면 4층에.
+Giuliano: Benvenuta. Il badge si porta al collo, il caffè è al terzo piano e la connessione, quando vuole, è al quarto. || 어서 와. 출입증은 목에, 커피는 3층, 인터넷은 원하면 4층에.
 Chiara: Che cosa è successo stanotte? || 어젯밤에 무슨 일이 있었어요?
 Giuliano: La bozza prevede di escludere dal calcolo del deficit fino a tre miliardi in più per la difesa, in tre anni. È provvisoria. || 초안은 3년간 국방비 최대 30억 유로를 적자 계산에서 더 빼는 거야. 잠정안이고.
 Chiara: Tre miliardi secondo chi? || 누구 기준 30억이요?
@@ -63,7 +63,7 @@ Giuliano: Non c'è nella bozza. Una parte del nostro governo la vuole dentro, un
 Chiara: La linea ufficiale qual è? || 공식 입장은 뭔데요?
 Giuliano: Che si lavora a una posizione condivisa. Traduzione: non c'è ancora. || '공동 입장을 마련 중'. 번역하면 아직 없다는 거지.
 Chiara: Non scriviamo la traduzione. || 그 번역은 기사에 안 써야죠.
-Giuliano: Giusto. Scriviamo la frase e chi la dice. Hai imparato a scuola da Samira. || 맞아. 문장과 말한 사람을 써. 사미라 학교에서 배웠군.
+Giuliano: Giusto. Scriviamo la frase e chi la dice. Sei andata a scuola da Samira. || 맞아. 문장과 말한 사람을 써. 사미라 학교에서 배웠군.
 Chiara: E dall'avvocato. || 그리고 변호사에게서요.
 Giuliano: Il mio consiglio: non fare la domanda da manuale. Fai quella che un barista di Bologna capirebbe. || 내 조언. 교과서 질문 말고, 볼로냐 바 주인이 알아들을 질문을 해.
 Chiara: Allora: «Chi paga, e che cosa si taglia?» || 그럼 '누가 내고, 뭘 깎나?'
@@ -79,30 +79,30 @@ Funzionaria: Sì. È più chiaro di come l'ho detto io. || 네. 제가 말한 �
 Chiara: E se uno Stato è già in procedura per deficit eccessivo? || 이미 과다 적자 절차에 있는 나라는요?
 Funzionaria: Allora ci sono condizioni più strette. Si valuta caso per caso. || 그러면 조건이 더 엄격해요. 사안별로 평가해요.
 Chiara: «Caso per caso» vuol dire che non c'è una regola? || '사안별로'는 규칙이 없다는 뜻인가요?
-Funzionaria: No. Vuol dire che la regola lascia un margine. Posso dirle quanto il margine? No. || 아니요. 규칙에 여지가 있다는 뜻이에요. 얼마인지 말할 수 있느냐면, 아니요.
+Funzionaria: No. Vuol dire che la regola lascia un margine. Posso dirle quanto è ampio? No. || 아니요. 규칙에 여지가 있다는 뜻이에요. 얼마인지 말할 수 있느냐면, 아니요.
 Chiara: Me lo scrivo così: il margine non è noto. || 그대로 적을게요. '여지의 폭은 알려지지 않았다.'
 Funzionaria: Perfetto. Lei è molto prudente. || 완벽해요. 아주 신중하시군요.
 Chiara: È una recente acquisizione. Grazie. || 최근에 생긴 습관이에요. 감사합니다.
 Funzionaria: In bocca al lupo per il suo lavoro. || 일 잘되길 빌어요.
 
 ## Il primo parlamentare — 첫 번째 의원
-Chiara: Onorevole, lei fa parte della maggioranza. Perché vuole includere l'energia nell'eccezione? || 의원님, 연정 소속이시죠. 왜 에너지를 예외에 넣으려 하십니까?
+Chiara: Onorevole, Lei fa parte della maggioranza. Perché vuole includere l'energia nell'eccezione? || 의원님, 연정 소속이시죠. 왜 에너지를 예외에 넣으려 하십니까?
 Deputato: Perché per le famiglie e le piccole imprese la sicurezza è anche la bolletta. Difesa e rete elettrica si toccano. || 가정과 소상공인에게 안보는 공과금이기도 하니까요. 국방과 전력망은 맞닿아 있습니다.
 Chiara: E chi paga il debito in più? || 늘어난 빚은 누가 갚나요?
 Deputato: Si paga nel tempo, con la crescita. Senza investimenti, la crescita non arriva. || 시간을 두고 성장으로 갚습니다. 투자 없이는 성장이 오지 않아요.
 Chiara: Una domanda semplice: se la crescita non arriva? || 간단한 질문입니다. 성장이 안 오면요?
 Deputato: Allora rivediamo le spese. Ma non è il nostro scenario. || 그때 지출을 재검토합니다. 하지만 우리 시나리오는 아니에요.
 Chiara: Quali spese? || 어떤 지출을요?
-Deputato: Questa è una domanda che lei fa bene a porre, e a cui risponderemo a suo tempo. || 좋은 질문이고, 때가 되면 답하겠습니다.
+Deputato: Questa è una domanda che Lei fa bene a porre, e a cui risponderemo a suo tempo. || 좋은 질문이고, 때가 되면 답하겠습니다.
 Chiara: Dunque oggi non mi indica quali. || 그러니까 오늘은 말씀 안 하시는 거군요.
-Deputato: Oggi no. Ma non sanità e scuola, questo posso dirlo. || 오늘은요. 하지만 의료와 교육은 아니라고는 말할 수 있습니다.
+Deputato: Oggi no. Ma non sanità e scuola, questo posso dirlo. || 오늘은요. 하지만 의료와 교육은 아니라는 건 말씀드릴 수 있습니다.
 Chiara: È una promessa o un auspicio? || 약속인가요, 바람인가요?
 Deputato: Un impegno del mio gruppo. || 제 그룹의 다짐입니다.
 Chiara: La riporto così: «impegno del suo gruppo». Grazie. || '그룹의 다짐'으로 옮기겠습니다. 감사합니다.
-Deputato: La ringrazio per non aver messo parole che non ho detto. || 하지 않은 말을 넣지 않아 줘서 고맙습니다.
+Deputato: La ringrazio per non avermi attribuito parole che non ho detto. || 하지 않은 말을 넣지 않아 줘서 고맙습니다.
 
 ## La seconda voce — 두 번째 목소리
-Chiara: Onorevole, lei è nella stessa maggioranza del suo collega, ma non vuole l'energia nell'eccezione. Perché? || 의원님은 동료와 같은 연정인데 에너지를 예외에 넣는 걸 원치 않으시죠. 왜입니까?
+Chiara: Onorevole, Lei è nella stessa maggioranza del suo collega, ma non vuole l'energia nell'eccezione. Perché? || 의원님은 동료와 같은 연정인데 에너지를 예외에 넣는 걸 원치 않으시죠. 왜입니까?
 Deputata: Perché ogni eccezione che allarghiamo oggi la paghiamo domani. La disciplina dei conti protegge anche le famiglie. || 오늘 넓히는 예외마다 내일 갚게 되니까요. 재정 규율도 가정을 지킵니다.
 Chiara: Lei è contraria alla spesa per la difesa? || 국방 지출에는 반대하십니까?
 Deputata: No. Gli impegni con gli alleati si rispettano. Dico che si devono finanziare senza sfondare i limiti. || 아니요. 동맹과의 약속은 지켜야 해요. 다만 한도를 넘지 않고 재원을 마련해야 한다는 겁니다.
@@ -112,14 +112,14 @@ Chiara: Potrebbe farmi un esempio che un ascoltatore possa immaginare? || 청취
 Deputata: Gli incentivi che non hanno prodotto niente. La lista è in preparazione. || 아무 성과도 없던 보조금들이요. 목록은 준비 중입니다.
 Chiara: Quando sarà pronta? || 언제 준비되나요?
 Deputata: Con la legge di bilancio. || 예산안과 함께요.
-Chiara: Lei e il suo collega troverete un accordo? || 동료분과 합의하실 수 있을까요?
+Chiara: Lei e il Suo collega troverete un accordo? || 동료분과 합의하실 수 있을까요?
 Deputata: Si discute. È normale in una coalizione. || 논의 중입니다. 연정에서는 정상이에요.
 Chiara: Non le chiedo di dire che è una crisi. || 위기라고 말해 달라는 게 아니에요.
 Deputata: Meno male, perché non lo è. Ma ne riparliamo tra una settimana. || 다행이네요, 위기가 아니니까. 하지만 일주일 뒤에 다시 얘기합시다.
 
 ## La voce dell'opposizione — 야권의 목소리
 Giuliano: Ti presento la portavoce della delegazione dell'opposizione. Ha tre minuti tra due riunioni. || 야권 대표단 대변인이야. 두 회의 사이에 3분 있대.
-Chiara: Grazie. Secondo lei la proposta del governo è sufficiente? || 감사합니다. 정부 제안이 충분하다고 보십니까?
+Chiara: Grazie. Secondo Lei la proposta del governo è sufficiente? || 감사합니다. 정부 제안이 충분하다고 보십니까?
 Portavoce: Secondo noi no. Si parla di margini per le armi e non si dice come saranno protetti gli ospedali. || 저희는 아니라고 봅니다. 무기에 쓸 여지는 말하면서 병원을 어떻게 지킬지는 말하지 않아요.
 Chiara: Voi siete contrari alle spese per la difesa? || 국방 지출에 반대하시나요?
 Portavoce: Non in blocco. Contestiamo il metodo: nessun tetto dichiarato per la spesa e nessun vincolo per i servizi. || 전부는 아닙니다. 방식을 문제 삼아요. 지출 상한도, 공공 서비스 보장도 없어요.
@@ -130,7 +130,7 @@ Portavoce: Può dire che lo presenteremo con il programma. Che è una cosa diver
 Chiara: Diversa. La riporto con le sue parole. || 다르죠. 말씀하신 대로 옮기겠습니다.
 Portavoce: La ringrazio. E non le chiedo di farmi vincere. || 고맙습니다. 제가 이기게 해 달라는 건 아니에요.
 Chiara: Non ne sarei capace. || 그럴 능력도 없어요.
-Portavoce: Modesta, per una radio di Bologna. || 볼로냐 라디오 기자치고 겸손하네요.
+Portavoce: Modesta, per essere di una radio di Bologna. || 볼로냐 라디오 기자치고 겸손하네요.
 
 ## La telefonata da casa — 집에서 온 전화
 Mamma: Chiarina? Ti ho sentita alla radio, da tua zia. Dicevi «miliardi» senza tremare. || 키아리나? 이모네서 라디오 들었어. 떨지도 않고 '수십억' 하더라.
@@ -145,7 +145,7 @@ Chiara: Me lo stai chiedendo. || 지금 묻고 있잖아.
 Mamma: Un pochino. Se va male, torni a casa? || 조금. 안 되면 집에 올 거야?
 Chiara: Non lo so. Perché? || 몰라. 왜?
 Papà: Perché c'è Donato, quello di Radio Tavoliere. Vuole un programma la domenica e cerca una voce. || 도나토라고, 라디오 타볼리에레 하는 사람 있거든. 일요일 프로그램에 목소리를 찾는대.
-Chiara: Una voce o una nipote di qualcuno? || 목소리를 찾아, 누구 조카를 찾아?
+Chiara: Cerca una voce o la nipote di qualcuno? || 목소리를 찾아, 누구 조카를 찾아?
 Mamma: Tutte e due. Gli ho dato il tuo numero, scusami. || 둘 다. 네 번호 줬어, 미안.
 
 ## Donato — 도나토
@@ -153,8 +153,8 @@ Donato: Signorina Montanari? Sono Donato, Radio Tavoliere. Sua madre è stata pe
 Chiara: Lo è sempre. Di che cosa si tratta? || 늘 그래요. 무슨 일인가요?
 Donato: Una trasmissione di un'ora, la domenica, sul nostro territorio. Agricoltura, acqua, scuola. La conduce lei. || 일요일 한 시간 방송, 우리 지역 이야기예요. 농업, 물, 학교. 진행은 당신이.
 Chiara: Acqua. Ha scelto bene il tema. || 물이라. 주제를 잘 골랐네요.
-Donato: Ho sentito il suo processo. Proprio per questo. || 당신 재판 얘기를 들었어요. 그래서예요.
-Chiara: Non posso rispondere adesso. Ho un impegno con la mia radio e una sentenza. || 지금은 답할 수 없어요. 제 방송국 일과 판결이 있어서요.
+Donato: Ho saputo del suo processo. Proprio per questo. || 당신 재판 얘기를 들었어요. 그래서예요.
+Chiara: Non posso rispondere adesso. Ho un impegno con la mia radio e aspetto una sentenza. || 지금은 답할 수 없어요. 제 방송국 일과 판결이 있어서요.
 Donato: Capisco. Non le chiedo di lasciare niente. Basterebbe una domenica al mese, anche a distanza. || 이해해요. 뭘 버리라는 게 아니에요. 한 달에 한 번, 원격으로도 충분해요.
 Chiara: A distanza? || 원격이요?
 Donato: Con il computer e un buon microfono. Il paese la sentirebbe come se fosse in piazza. || 컴퓨터와 좋은 마이크면요. 마을 사람들이 광장에 있는 것처럼 들을 거예요.
@@ -176,7 +176,7 @@ Chiara: Non l'ho nemmeno scritto. || 쓰지도 않았어요.
 Matilde: L'hai pensato. Si sentiva. || 생각했잖아. 들렸어.
 Chiara: Ho imparato a parlare ai microfoni, non a non pensare. || 마이크에 대고 말하는 건 배웠지만 생각 안 하는 건 못 배웠어요.
 Matilde: Nessuno lo impara. Si impara a metterlo nella tasca giusta. || 아무도 못 배워. 맞는 주머니에 넣는 법을 배울 뿐.
-Chiara: E per tasca giusta intende la mia? || 맞는 주머니라면 제 것 말이죠?
+Chiara: E per tasca giusta intendi la mia? || 맞는 주머니라면 제 것 말이죠?
 Matilde: La tua. Tra un minuto registriamo. Respira. || 네 거. 1분 뒤에 녹음해. 숨 쉬어.
 Chiara: Respiro. Uno, due, tre. || 숨 쉬어요. 하나, 둘, 셋.
 
