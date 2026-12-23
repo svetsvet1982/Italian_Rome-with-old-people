@@ -27,10 +27,10 @@ Farmacista: Buongiorno. Mi dica. || 안녕하세요. 말씀하세요.
 Chiara: Vorrei qualcosa per il mal di gola. Domani devo parlare per tre ore. || 목 아픈 데 먹을 것 좀 주세요. 내일 3시간 말해야 해요.
 Farmacista: Ha la febbre? Le fa male quando inghiotte? || 열 있어요? 삼킬 때 아파요?
 Chiara: Niente febbre. Fa male solo quando parlo, cioè sempre. || 열은 없어요. 말할 때만 아파요, 즉 늘.
-Farmacista: Allora pastiglie, una ogni tre ore, e molta acqua tiepida. Niente microfono stasera, se può. || 그럼 사탕, 3시간마다 하나, 미지근한 물 많이. 가능하면 오늘 저녁 마이크는 금지.
-Chiara: Stasera sto in silenzio per legge. || 오늘 저녁은 법 때문에 조용해요.
-Farmacista: Ah, lei è della radio. Stasera cominciano le regole, vero? || 아, 라디오 분이군요. 오늘 밤부터 규정 적용이죠?
-Chiara: Dalla mezzanotte di ieri. Oggi niente propaganda elettorale. || 어제 자정부터요. 오늘은 선거운동 금지예요.
+Farmacista: Allora pastiglie, una ogni tre ore, e molta acqua tiepida. Niente microfono oggi, se può. || 그럼 목캔디, 3시간마다 하나, 미지근한 물 많이. 가능하면 오늘은 마이크 금지.
+Chiara: Oggi sto in silenzio per legge. || 오늘은 법 때문에 조용히 있어요.
+Farmacista: Ah, lei è della radio. Oggi ci sono regole speciali, vero? || 아, 라디오 분이군요. 오늘은 특별 규정이 있죠?
+Chiara: Sì, da mezzanotte. Oggi niente propaganda elettorale. || 네, 자정부터요. 오늘은 선거운동 금지예요.
 Farmacista: Meno male. Ho la signora del terzo piano che mi lascia volantini nel cassetto delle ricette. || 다행이네. 3층 할머니가 처방전 서랍에 전단을 넣거든.
 Chiara: Se li trova domani, non li distribuisca. || 내일 발견해도 나눠 주지 마세요.
 Farmacista: Li uso per avvolgere le bottiglie. Fanno undici euro e venti. || 병 싸는 데 쓰죠. 11유로 20입니다.
@@ -46,12 +46,12 @@ Chiara: Fino a che ora è aperto oggi? || 오늘 몇 시까지 열려요?
 Impiegato: Fino alle diciotto. Domani resta aperto per tutta la durata del voto. || 18시까지요. 내일은 투표 시간 내내 열립니다.
 Chiara: E chi non riesce a camminare fino al seggio? || 투표소까지 걷기 힘든 분은요?
 Impiegato: C'è un servizio di trasporto su prenotazione. Il numero è scritto in basso. || 예약제 수송 서비스가 있어요. 번호는 아래에 있어요.
-Chiara: È scritto in un carattere da formica. || 개미만 한 글씨네요.
+Chiara: È scritto con caratteri da formica. || 개미만 한 글씨네요.
 Impiegato: L'ha stampato un collega con gli occhiali buoni. || 눈 좋은 동료가 인쇄했어요.
 Chiara: Lo leggo in onda, lentamente. Questo si può fare oggi, vero? || 방송에서 천천히 읽을게요. 이건 오늘 해도 되죠?
 Impiegato: Le informazioni di servizio, sì. Orari, documenti, seggi. Niente nomi e niente programmi. || 안내 정보는 됩니다. 시간, 서류, 투표소. 이름도 공약도 안 돼요.
 Chiara: Nemmeno un «in bocca al lupo» ai candidati? || 후보들한테 '건투를 빕니다'도요?
-Impiegato: Lo dica al lupo, domani sera. || 그 늑대한테나 하세요, 내일 저녁에.
+Impiegato: Al lupo, semmai. Ai candidati, da domani sera. || 늑대한테라면 몰라도요. 후보들에게 하는 덕담은 내일 저녁부터예요.
 Chiara: Va bene. E se qualcuno al seggio si accorge di aver dimenticato il documento? || 알겠어요. 투표소에서 신분증을 잊은 걸 알게 되면요?
 Impiegato: Torna a casa a prenderlo. Fino alle ventitré fa in tempo. || 집에 가서 가져오면 돼요. 23시까지는 시간이 있어요.
 Chiara: Lo aggiungo. È la domanda che farebbe mia madre. || 추가할게요. 우리 엄마가 물을 법한 질문이에요.
@@ -62,17 +62,17 @@ Samira: Niente propaganda, niente interviste ai candidati, niente sondaggi. Solo
 Massimo: Niente di niente? Nemmeno il mio commento sul comizio finale? || 아무것도? 마지막 유세에 대한 내 논평도?
 Samira: Soprattutto quello. || 특히 그거.
 Ettore: E perché? Se non lo capisci, lo rompi. || 왜지? 이해 못 하면 어기게 돼.
-Chiara: Perché chi vota deve poter pensare senza che qualcuno gli parli all'orecchio per l'ultima volta. || 유권자가 마지막으로 귀에 대고 말하는 사람 없이 생각할 수 있어야 하니까.
+Chiara: Perché chi vota deve poter pensare senza che qualcuno gli parli nell'orecchio fino all'ultimo momento. || 유권자가 마지막 순간까지 귀에 대고 말하는 사람 없이 생각할 수 있어야 하니까.
 Ettore: E perché per tutti? || 왜 모두에게?
 Chiara: Perché se uno potesse parlare e l'altro no, il silenzio diventerebbe un vantaggio. || 한 명은 말하고 다른 한 명은 못 하면 침묵이 특권이 되니까.
 Clementina: E perché anche noi, che non siamo candidati? || 후보도 아닌 우리는 왜?
 Chiara: Perché un ritratto ripetuto oggi è propaganda, anche se l'abbiamo fatto in buona fede. || 인물 소개를 오늘 다시 내보내면 선의였더라도 선거운동이 되니까.
 Ettore: Bene. Potremmo scriverlo su un foglio e appenderlo sopra il microfono. || 좋아. 종이에 써서 마이크 위에 붙여도 되겠군.
 Pina: Il foglio lo appendo io. Il Divo lo legge tre volte. || 내가 붙일게. 디보는 세 번 읽어.
-Massimo: Due e mezza. La terza ho da fare. || 두 번 반. 세 번째는 바빠.
+Massimo: Due volte e mezzo. La terza ho da fare. || 두 번 반. 세 번째는 바빠.
 
 ## Youssef e il vecchio video — 옛 영상
-Youssef: Ho un video vecchio: Delfino al mercato che ride. Fa mezzo milione di visualizzazioni. Lo rimetto? || 옛 영상이 있어. 시장에서 웃는 델피노. 조회수 50만이 나올 거야. 다시 올릴까?
+Youssef: Ho un video vecchio: Delfino al mercato che ride. Farà mezzo milione di visualizzazioni. Lo rimetto? || 옛 영상이 있어. 시장에서 웃는 델피노. 조회수 50만이 나올 거야. 다시 올릴까?
 Chiara: Quando è stato pubblicato? || 언제 올린 거야?
 Youssef: A ottobre. Non è propaganda nuova, è archivio. || 10월. 새 선거운동이 아니라 기록물이야.
 Chiara: Se lo rilanci oggi, lo vedono come nuovo. || 오늘 다시 띄우면 새 걸로 보여.
@@ -89,11 +89,11 @@ Ascoltatore: Buongiorno, sono Luca. Ho ricevuto un messaggio che dice che il seg
 Chiara: Grazie di averci chiamato. Chi gliel'ha mandato? || 연락 감사합니다. 누가 보냈나요?
 Ascoltatore: Un numero che non conosco. Un messaggio girato in una chat di condominio. || 모르는 번호예요. 아파트 단체 방에 돌았어요.
 Chiara: Non lo inoltri ancora. Lo verifichiamo con l'ufficio elettorale. || 아직 전달하지 마세요. 선거 사무실에 확인할게요.
-Samira: Ho già scritto all'impiegato di stamattina. Ha la risposta in due minuti. || 아침의 그 직원한테 벌써 썼어. 2분이면 답이 와.
+Samira: Ho già scritto all'impiegato di stamattina. Ci risponde in due minuti. || 아침의 그 직원한테 벌써 썼어. 2분이면 답이 와.
 Impiegato: Pronto? Il seggio di via Roma è aperto e sarà aperto domani. La voce è falsa. || 여보세요? 로마 거리 투표소는 열려 있고 내일도 열립니다. 그 말은 거짓이에요.
 Chiara: Signor Luca, il seggio è aperto. Questo è il dato dell'ufficio elettorale. || 루카 씨, 투표소는 열려 있습니다. 선거 사무실 정보입니다.
 Ascoltatore: Ma allora perché qualcuno lo scrive? || 그럼 왜 누가 그런 말을 써요?
-Chiara: Non lo sappiamo. Magari un equivoco, magari no. Non diciamo niente che non possiamo dimostrare. || 모릅니다. 오해일 수도 아닐 수도. 증명 못 하는 건 말하지 않아요.
+Chiara: Non lo sappiamo. Magari è un equivoco, magari no. Non diciamo niente che non possiamo dimostrare. || 모릅니다. 오해일 수도 아닐 수도. 증명 못 하는 건 말하지 않아요.
 Ascoltatore: E nella chat che cosa scrivo? || 단체 방에는 뭐라고 쓸까요?
 Chiara: «Ho chiamato l'ufficio: il seggio di via Roma è aperto.» Senza accusare nessuno. || '사무실에 전화했더니 로마 거리 투표소는 열려 있대요.' 누구도 탓하지 말고요.
 Ascoltatore: Lo faccio subito. Anche se la signora del primo piano non mi crederà. || 바로 할게요. 1층 아주머니는 안 믿겠지만요.
@@ -103,9 +103,9 @@ Chiara: Allora le dia il numero dell'ufficio. || 그럼 사무실 번호를 드�
 Rinaldi: Montanari, domani la sindaca vorrebbe fare gli auguri agli elettori. Trenta secondi, niente programmi. || 몬타나리 씨, 시장님이 유권자들께 인사 한마디 하고 싶어 해요. 30초, 공약 얘기 없이.
 Chiara: Mi dispiace, no. Anche un augurio è una voce di candidato. || 죄송하지만 안 됩니다. 인사도 후보의 목소리예요.
 Rinaldi: È solo cortesia. || 예의일 뿐이에요.
-Chiara: Lo capisco. Se la concedo a voi, devo concederla a Delfino, e il silenzio finisce. || 압니다. 시장 측에 허용하면 델피노에게도 해야 하고, 침묵은 끝나요.
+Chiara: Lo capisco. Se lo concedo a voi, devo concederlo a Delfino, e il silenzio finisce. || 압니다. 시장 측에 허용하면 델피노에게도 해야 하고, 침묵은 끝나요.
 Rinaldi: Capito. Riferisco. || 알겠어요. 전할게요.
-Ferri: Pronto? Il dottor Delfino è al mercato. Potrebbe passare un saluto in diretta. || 여보세요? 델피노 선생님이 시장에 있어요. 생방송 인사 한마디 전해 줄 수 있어요.
+Ferri: Pronto? Il dottor Delfino è al mercato. Potrebbe fare un saluto in diretta. || 여보세요? 델피노 선생님이 시장에 있어요. 생방송 인사 한마디 전해 줄 수 있어요.
 Chiara: La risposta è no, la stessa che ho appena dato all'altra lista. || 안 됩니다. 방금 다른 캠프에 드린 대답과 같아요.
 Ferri: Ha chiamato anche la sindaca? || 시장도 전화했어요?
 Chiara: Non posso dirle chi ha chiamato. Le dico solo che la regola vale per tutti. || 누가 전화했는지는 말할 수 없어요. 규정은 모두에게 같다는 것만 말씀드릴게요.
@@ -134,8 +134,8 @@ Clementina: Sta bene. Ha un ginocchio gonfio e molte opinioni. || 괜찮아. 무
 Chiara: Scriviamo: «Anziano cade in piazza, soccorso». Senza nomi di candidati. || '광장에서 노인 넘어져 구조'라고 써. 후보 이름 없이.
 Clementina: E se la sindaca lo ha aiutato davvero? || 시장이 정말 도왔다면?
 Chiara: Lo scriviamo lunedì, se serve ancora. || 여전히 필요하면 월요일에 쓰자.
-Clementina: Non ti manca il colpo del giorno? || 오늘의 특종이 아쉽지 않아?
-Chiara: Un po'. Però, se domani mi chiedessero perché l'ho fatto oggi, non saprei che cosa rispondere. || 조금. 하지만 내일 누가 왜 오늘 냈냐고 물으면 대답할 말이 없어.
+Clementina: Non ti dispiace perdere il colpo del giorno? || 오늘의 특종이 아쉽지 않아?
+Chiara: Un po'. Però, se l'avessi fatto e domani mi chiedessero perché proprio oggi, non saprei che cosa rispondere. || 조금. 하지만 냈는데 내일 누가 왜 하필 오늘이었냐고 물으면 대답할 말이 없어.
 Clementina: Sei diventata severa come Samira. || 사미라만큼 엄격해졌네.
 Samira: È un complimento, immagino. || 칭찬이겠지.
 Clementina: È un fatto verificato. || 검증된 사실이야.
@@ -150,7 +150,7 @@ Tommaso: Finalmente. Lo sognavo da anni. || 드디어. 몇 년 동안 꿈꿨어.
 Chiara: Tommaso, tu avevi detto che non volevi essere licenziato. || 토마소, 잘리기 싫다더니.
 Tommaso: Domani ho la copertura della regia. Se Pina ordina, io eseguo. || 내일은 연출 지시라는 방패가 있어. 피나가 시키면 난 해.
 Ettore: E chi annuncia il risultato? || 결과 발표는 누가?
-Chiara: Chi ha il foglio dell'ufficio elettorale in mano, cioè Youssef, letto due volte. || 선거 사무실 용지를 쥔 사람, 즉 유세프가 두 번 읽고.
+Chiara: Chi ha il foglio dell'ufficio elettorale in mano, cioè Youssef, dopo averlo letto due volte. || 선거 사무실 용지를 쥔 사람, 즉 유세프가 두 번 읽고.
 Ettore: Poi lo dici tu, con la fonte. || 그다음 네가 출처를 달아 말해.
 Chiara: E se ci fosse uno scarto piccolo? || 차이가 작으면?
 Ettore: Allora aspettiamo le schede contestate. La pazienza non fa audience, ma non fa danni. || 그럼 이의 표를 기다려. 인내심은 청취율은 안 올려도 해는 안 끼쳐.
@@ -159,9 +159,9 @@ Pina: Scrivi anche «bere acqua». Ti dimentichi sempre. || '물 마시기'도 �
 Chiara: Sottolineato due volte. || 두 번 밑줄 쳤어.
 
 ## La sera — 저녁
-Giulia: Si vota domani. Io ho ancora la tessera nella borsa dell'anno scorso. || 내일 투표야. 내 선거 카드는 작년 가방에 그대로 있어.
+Giulia: Domani si vota. La mia tessera è ancora nella borsa dell'anno scorso. || 내일 투표야. 내 선거 카드는 작년 가방에 그대로 있어.
 Chiara: Tu voti a Pontalbero? || 너 폰탈베로에서 투표해?
-Giulia: No, al mio paese. Lì non c'è il ballottaggio. Sono venuta a chiedere soltanto dov'è la borsa. || 아니, 우리 고향에서. 거긴 결선 없어. 난 가방 어딨는지 물으러 온 거야.
+Giulia: No, al mio paese. E lì non c'è il ballottaggio. Mi serve solo la borsa: chissà dov'è. || 아니, 우리 고향에서. 거긴 결선 없어. 가방만 있으면 되는데 어디 갔지?
 Chiara: Sotto il letto, con i sacchetti della spesa. || 침대 밑, 장바구니들이랑.
 Giulia: E domani tu che fai? || 넌 내일 뭐 해?
 Chiara: Sto in radio dalle sei fino a quando finisce lo spoglio. || 6시부터 개표 끝날 때까지 방송국.
@@ -169,7 +169,7 @@ Giulia: Hai paura? || 무서워?
 Chiara: Un po'. Domani non posso dire «corsa aperta» per sempre. A un certo punto ci sarà un numero. || 조금. 내일은 '열린 승부'라고 영원히 말할 수 없어. 어느 순간 숫자가 나와.
 Giulia: E se il numero fosse vicino? || 숫자가 아슬아슬하면?
 Chiara: Allora dirò che è vicino. E aspetterò. || 그럼 아슬아슬하다고 말하고 기다릴 거야.
-Giulia: Ti lascio le pastiglie sul comodino. E l'acqua tiepida. || 사탕은 머리맡에 두고 갈게. 미지근한 물도.
+Giulia: Ti lascio le pastiglie sul comodino. E l'acqua tiepida. || 목캔디는 머리맡에 두고 갈게. 미지근한 물도.
 Chiara: Grazie, mamma. || 고마워, 엄마.
 
 @expressions
