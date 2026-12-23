@@ -20,3 +20,13 @@
 
 ## 외부 인물
 Matilde Sarti(국제부장), Giuliano Brandi(브뤼셀 특파원, S2~), Youssef(SNS), Adriano Cattaneo(사장).
+
+## 확정 사실 (시즌 간 대조 후)
+- 비아 델 프라텔로의 집주인은 signora Baroni(여). S2E05의 Fabbri는 아파트 관리인. S3E03 시장 비서는 Ferretti.
+- Giulia Ferri: 생물학(식물학) 박사과정. 토마소: S1에서 33세→34세. S3E07 원룸 독립 → S4 전에 원룸을 비워 주고 어머니 집으로 → S4E09에서 새 방(4+4 계약).
+- S2 방송: 금요일 7:30, 문서 여섯 쌍 "il valore registrato all'impianto supera il limite, quello inviato agli enti no". 3월 14일 건은 제외. 반론은 5월 Salvi에게, 방송 전 인증 메일(답은 "ribadisce quanto già comunicato"). Studio Montesi는 경고장, 재판의 회사 변호인은 Vitali. 검사 Neri가 서버 압수.
+- 시설은 하수 정화장(수로·텃밭). 수돗물은 다른 망. 자문은 Lanzoni 교수. 레모: 팀장 자리 탈락의 앙심, 수치 두 번 직접 입력.
+- S6 추가: 에토레가 초안의 «Manomessi»를 삭제. 마시모 예고는 방송 당일 7:15("Tra poco: l'acqua truccata"), 키아라는 복도에서 들음. 키아라가 출력물 받은 날 5월 6일, 레모의 내부 메일 3월 22일.
+- 시간: 1년차 겨울 입사 → 1년차 6월 말 방송 → 2년차 초여름 피소, 10월 첫 공판 → 3년차 3월 20일 판결, 4월 총선(S6E12는 입사 2년여 뒤).
+- 클레멘티나: 2년차 12월 은퇴 예고 → 재판 결말까지 미룸 → S6E12(3년차 4월) 은퇴.
+- 에토레: S6 시점 56세, 방송국 22년, 디렉터 17년, 대학생 딸.
