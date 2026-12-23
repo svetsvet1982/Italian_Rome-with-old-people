@@ -5,7 +5,7 @@
 @skill 보도 우선순위 논증하기
 @daily 이웃과 대화
 @level C1
-@summary 서명 파업이 이어지는 가운데 알데리치의 계획에 브뤼셀 특파원 자리 폐지가 들어 있다는 사실이 드러난다. 초과적자 절차 평가와 예산안 신임투표를 앞두고, 마틸데는 현지 취재가 왜 우선순위여야 하는지 논증하고, 키아라는 이웃의 질문에서 그 답의 절반을 얻는다.
+@summary 서명 파업이 이어지는 가운데 알데리치의 계획에 브뤼셀 특파원 자리 폐지가 들어 있다는 사실이 드러난다. 초과적자 절차 평가와 추경 신임투표를 앞두고, 마틸데는 현지 취재가 왜 우선순위여야 하는지 논증하고, 키아라는 이웃의 질문에서 그 답의 절반을 얻는다.
 @cast CHIARA|기자, CdR 위원
 @cast BERTI|키아라의 이웃, 은퇴한 교사
 @cast GIULIA|룸메이트
@@ -29,7 +29,7 @@ Chiara: Tra pochi giorni si valuta se i conti sono rientrati abbastanza da uscir
 Berti: Se ne usciamo, assumono le infermiere? || 나오면 간호사를 뽑나?
 Chiara: Non per forza. Ci sarebbe più margine, ma poi è il governo a decidere come usarlo. || 꼭 그런 건 아니에요. 여유는 생기지만 어떻게 쓸지는 정부가 정해요.
 Berti: Il governo dice che andrà tutto bene. Mio cognato, che vota dall'altra parte, dice che taglieranno. || 정부는 다 잘될 거래. 반대편을 찍는 내 시동생은 삭감할 거라던데.
-Chiara: La maggioranza punta a uscire dalla procedura; l'opposizione teme che il prezzo siano i servizi. Lo vedremo nella manovra. || 여당은 절차 졸업을 노리고, 야당은 그 대가가 공공서비스일까 우려해요. 예산안에서 확인하게 될 거예요.
+Chiara: La maggioranza punta a uscire dalla procedura; l'opposizione teme che il prezzo siano i servizi. Lo vedremo nella manovra correttiva. || 여당은 절차 졸업을 노리고, 야당은 그 대가가 공공서비스일까 우려해요. 추경안에서 확인하게 될 거예요.
 Berti: E chi me lo dice, quello che succede là? Lo leggete da un'agenzia? || 거기서 벌어지는 일은 누가 알려 줘? 통신사 기사를 읽어 주는 거야?
 Chiara: Abbiamo un corrispondente. Giuliano. Sta a Bruxelles. || 특파원이 있어요. 줄리아노라고, 브뤼셀에 있어요.
 Berti: Quello con la voce da raffreddato? Bravo. Spiega le cose come a scuola, ma senza annoiare. || 코 막힌 목소리 청년? 잘하더라. 학교처럼 설명하는데 지루하지 않아.
@@ -45,7 +45,7 @@ Giuliano: Sono io, le collaborazioni estere. Siamo un plurale molto solitario. |
 Chiara: Non me n'ero accorta. Ho difeso la regia e il meteo e non ho chiesto di te. || 몰랐어. 연출부랑 날씨는 지키면서 너는 묻지도 않았네.
 Giuliano: Non ti scusare, aiutami. Ho l'affitto pagato fino a luglio. || 사과 말고 도와줘. 월세는 7월까지 냈어.
 Chiara: Che calendario hai, questa settimana? || 이번 주 일정이 어떻게 돼?
-Giuliano: Mercoledì la valutazione sulla procedura. Venerdì, a Roma, il voto di fiducia sulla legge di bilancio. || 수요일에 초과적자 절차 평가. 금요일엔 로마에서 예산안 신임투표.
+Giuliano: Mercoledì la valutazione sulla procedura. Venerdì, a Roma, il voto di fiducia sulla manovra correttiva. || 수요일에 초과적자 절차 평가. 금요일엔 로마에서 추경안 신임투표.
 Chiara: E le due cose sono legate. || 그리고 둘은 맞물려 있고.
 Giuliano: Strettamente. Se la valutazione va male, il governo potrebbe cambiare il testo prima del voto. || 밀접하게. 평가가 나쁘면 정부가 표결 전에 법안을 고칠 수도 있어.
 Chiara: Mandami tre righe su che cosa si perde, se non ci sei. Senza aggettivi. || 네가 없으면 뭘 잃는지 세 줄로 보내 줘. 형용사 없이.
@@ -141,7 +141,7 @@ Ettore: Ecco la terza frase. Senza quella, le prime due sono propaganda altrui. 
 
 ## L'ascolto della signora — 이웃의 반응
 Berti: Ho sentito il suo corrispondente. «Sorvegliata», ha detto. Quindi le infermiere? || 특파원 방송 들었어. '감시'라던데. 그럼 간호사는?
-Chiara: Si decide con la legge di bilancio. Venerdì il governo mette la fiducia. || 예산안에서 정해져요. 금요일에 정부가 신임을 걸어요.
+Chiara: Si decide con la manovra correttiva, un decreto da convertire in legge. Venerdì il governo mette la fiducia. || 국회가 법률로 전환해야 하는 추경 법령에서 정해져요. 금요일에 정부가 신임을 걸어요.
 Berti: E se perde la fiducia? || 신임을 잃으면?
 Chiara: In quel caso deve dimettersi. Con i numeri di oggi è molto improbabile. || 그러면 사퇴해야 해요. 지금 의석으로는 가능성이 매우 낮고요.
 Berti: Allora perché la mette? || 그럼 왜 거는 거야?

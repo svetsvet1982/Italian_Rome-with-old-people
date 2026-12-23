@@ -5,7 +5,7 @@
 @skill 작별 대화, 말 꺼내기 어려운 마음 전하기
 @daily 이삿짐센터 상담
 @level C1
-@summary 에토레는 소유주가 바뀌면 신념에 따라 떠날 수 있는 ‘양심 조항’을 두고 고민하며 다른 도시의 저널리즘 학교 제안을 알아본다. 키아라는 이사 상담에 동행했다가 붙잡는 말과 보내는 말을 함께 준비한다.
+@summary 에토레는 매각 뒤 편집 노선이 실질적으로 바뀌면 떠날 수 있는 ‘양심 조항’을 두고 고민하며 다른 도시의 저널리즘 학교 제안을 알아본다. 키아라는 이사 상담에 동행했다가 붙잡는 말과 보내는 말을 함께 준비한다.
 @cast CHIARA|기자, CdR 위원
 @cast ETTORE|편집 책임 디렉터
 @cast CONSULENTE|이삿짐센터 상담원
@@ -53,11 +53,11 @@ Consulente: È il mio registro. Il resto ve la vedete tra voi. || 제 장부예�
 
 ## Sulla panchina — 벤치에서
 Chiara: Che cos'è, esattamente, la clausola di coscienza? || 양심 조항이 정확히 뭐야?
-Ettore: Quando cambia la proprietà o cambia radicalmente la linea, il giornalista può andarsene con un'indennità. || 소유주가 바뀌거나 노선이 근본적으로 바뀌면 기자가 보상을 받고 떠날 수 있어.
+Ettore: Se la linea editoriale cambia in modo sostanziale, il giornalista può andarsene con un'indennità. || 편집 노선이 실질적으로 바뀌면 기자가 보상을 받고 떠날 수 있어.
 Chiara: Come se fosse stato licenziato. || 해고된 것처럼.
 Ettore: In sostanza. Perché nessuno sia costretto a scegliere fra la dignità e il mutuo. || 본질적으로 그래. 누구도 존엄과 대출 중에 고르지 않게.
 Chiara: Ma la linea non è cambiata. Non hai ancora nessuna prova. || 하지만 노선은 안 바뀌었어. 아직 증거가 없잖아.
-Ettore: Il cambio di proprietà basta, per un direttore. Lo dirà Casadei nei dettagli. || 디렉터에겐 소유주 변경만으로 충분해. 자세한 건 카사데이가 말해 줄 거야.
+Ettore: No. E la vendita, da sola, non basta. Voglio capire prima che cosa farei, se poi cambiasse. || 없지. 매각만으로는 부족해. 나중에 바뀌면 어떻게 할지 미리 알고 싶은 거야.
 Chiara: Allora non è la clausola della coscienza. È la clausola della stanchezza. || 그럼 양심 조항이 아니라 피로 조항이네.
 Ettore: Questa è cattiva. || 그건 못됐다.
 Chiara: È sbagliata? || 틀렸어?
@@ -66,13 +66,13 @@ Chiara: Dirlo è diverso da scappare. || 그렇게 말하는 건 도망치는 �
 Ettore: E restare per paura di sembrare uno che scappa non è coraggio. || 도망친 사람으로 보일까 봐 남는 것도 용기는 아니야.
 
 ## Il parere del legale — 변호사의 설명
-Casadei: La facoltà esiste, ma ha dei termini. Va esercitata entro pochi mesi dal cambio di proprietà. || 그 권리는 있지만 기한이 있습니다. 소유주 변경 후 몇 달 안에 행사해야 해요.
+Casadei: La facoltà esiste, ma per un cambio sostanziale di linea, non per il solo ingresso di un nuovo socio. Va esercitata entro i termini. || 그 권리는 있지만 노선의 실질적 변화가 있어야지, 새 주주가 들어온 것만으론 안 됩니다. 기한 안에 행사해야 하고요.
 Chiara: Quindi non deve decidere ora, avvocato? || 그럼 지금 결정할 필요는 없는 거죠, 변호사님?
-Casadei: No. Potrebbe restare, vedere come si comportano e decidere dopo, sempre entro i termini. || 없습니다. 남아서 어떻게 하는지 보고, 기한 안에서 나중에 결정할 수 있어요.
+Casadei: No. Può restare e vedere come si comportano. Se la linea cambia davvero, deciderà allora, sempre entro i termini. || 없습니다. 남아서 어떻게 하는지 보면 돼요. 노선이 정말 바뀌면 그때 결정하면 됩니다. 물론 기한 안에.
 Ettore: Un direttore con la valigia in corridoio non è un direttore. || 복도에 가방 놓아둔 디렉터는 디렉터가 아니야.
 Casadei: Questo non è diritto, è carattere. Sul carattere non do pareri. || 그건 법이 아니라 성격이에요. 성격엔 의견 안 드립니다.
 Chiara: E se se ne andasse adesso, prima della firma? || 서명 전에 지금 떠나면요?
-Casadei: Perderebbe l'indennità, perché il cambio non c'è ancora stato. || 보상을 못 받습니다. 변경이 아직 없었으니까요.
+Casadei: Perderebbe l'indennità, perché un cambio di linea non c'è ancora stato. || 보상을 못 받습니다. 노선 변화가 아직 없었으니까요.
 Ettore: I soldi non sono il punto. || 돈이 핵심이 아니야.
 Casadei: Per te no. Per il precedente, sì: se il primo rinuncia, al secondo diranno che si può rinunciare. || 자네한텐 아니겠지. 선례로는 핵심이야. 첫 사람이 포기하면 다음 사람한테도 포기해도 된다고 하거든.
 Chiara: Non ci avevo pensato. || 그건 생각 못 했어요.

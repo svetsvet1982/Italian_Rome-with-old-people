@@ -5,7 +5,7 @@
 @skill 수치를 해석해 말하기
 @daily 빨래방(lavanderia a gettoni), 바에서 아침
 @level B2
-@summary 1차 투표 결과 마르케티와 델피노가 결선에 오른다. 새 여론조사가 나오자 키아라는 오차 범위와 무응답층을 청취자에게 설명하고, ‘앞선다’는 말의 함정을 피한다.
+@summary 1차 투표 결과 마르케티와 델피노가 결선에 오른다. 여론조사 공표 금지 기간이라 새 결선 조사는 방송할 수 없다. 키아라는 금지 전에 공표된 마지막 조사를 편집국에서 실제 결과와 맞춰 보고, 청취자에게는 가상의 예로 오차 범위를 설명한다.
 @cast CHIARA|기자, 토론 진행자
 @cast MASSIMO|아침 방송 진행자
 @cast SAMIRA|편집 총괄 겸 팩트체크
@@ -41,29 +41,29 @@ Samira: Bandini dice che i suoi voti non sono pacchi da consegnare. Lascia liber
 Chiara: E Marzoli? || 마르촐리는?
 Samira: Lui aspetta. Dice che ascolterà chi gli dà risposte sui tombini. || 보류. 맨홀 답을 주는 쪽 말을 듣겠대.
 Ettore: Non è un apparentamento, allora. || 그럼 연합은 아니군.
-Samira: No. Nessuna lista si è collegata ufficialmente, e il termine è passato ieri sera. || 아니. 공식 연합은 없고 마감은 어제 저녁에 지났어.
-Ettore: Allora diciamo: due candidati, nessun accordo formale, due gruppi di elettori liberi. || 그럼 이렇게 말하지. 후보 둘, 공식 합의 없음, 자유로운 유권자 두 무리.
+Samira: Per ora nessun collegamento ufficiale. Hanno sette giorni dal primo turno: il termine scade domenica. || 아직 공식 연합은 없어. 1차 투표 후 7일 안에 해야 하니 마감은 일요일이야.
+Ettore: Allora diciamo: due candidati, per ora nessun accordo formale, due gruppi di elettori liberi. || 그럼 이렇게 말하지. 후보 둘, 아직 공식 합의 없음, 자유로운 유권자 두 무리.
 Youssef: E se domani uno dei due dà un'indicazione? || 내일 둘 중 하나가 지지 뜻을 밝히면?
 Ettore: La riportiamo come indicazione, non come risultato. || 결과가 아니라 지지 의사로 전한다.
-Chiara: E quando arriva il sondaggio di Polaris? || 폴라리스 여론조사는 언제 나와?
-Samira: Oggi alle tre. E da sabato scatta il divieto di pubblicare sondaggi, quindi è l'ultimo. || 오늘 3시. 토요일부터 여론조사 공표 금지라 이게 마지막이야.
-Ettore: L'ultimo, con il massimo dell'attenzione. Chiara, preparalo tu. || 마지막이니 최대한 주의해서. 키아라, 네가 준비해.
+Chiara: Sta girando un sondaggio di stamattina sul ballottaggio. Lo diamo? || 오늘 아침 결선 여론조사가 돌던데. 내보내?
+Samira: No. Scatta il divieto quindici giorni prima del voto, e copre anche tutto il periodo tra i due turni. || 안 돼. 투표 15일 전부터 공표 금지가 발동해. 1차와 결선 사이 전 기간이 들어가.
+Ettore: Però a porte chiuse possiamo rileggere l'ultimo pubblicato prima del divieto, e vedere quanto ci ha preso. Chiara, pensaci tu. || 대신 우리끼리는 금지 전에 나온 마지막 조사를 다시 보고 얼마나 맞았는지 볼 수 있어. 키아라, 맡아.
 
 ## Il ricercatore — 연구원 통화
 Istituto: Pronto, sono il ricercatore Colombo, dell'istituto Polaris. Ha ricevuto le tabelle? || 폴라리스의 콜롬보 연구원입니다. 표 받으셨죠?
-Chiara: Sì. Marchetti quarantanove, Delfino quarantasei, il cinque per cento scheda bianca o nulla. Ho capito bene? || 네. 마르케티 49, 델피노 46, 5%는 백지·무효. 맞게 이해했나요?
-Istituto: Quasi. Il cinque per cento non sceglie tra i due. E il venti per cento degli intervistati è indeciso. || 거의요. 5%는 둘 중 선택 안 함이에요. 그리고 응답자의 20%가 부동층이에요.
-Chiara: Il venti? Allora quarantanove e quarantasei su chi? || 20%요? 그럼 49와 46은 누구 중에서예요?
-Istituto: Su chi ha già scelto o ha detto che non sceglie. L'abbiamo scritto a pagina tre. || 이미 골랐거나 안 고른다고 한 사람 중에서요. 3쪽에 써 놨어요.
-Chiara: Quindi quasi una persona su cinque non ha ancora deciso. || 그러니까 거의 다섯 명에 한 명이 아직 못 정한 거네요.
+Chiara: Sì. Prima del primo turno davate Marchetti quarantuno, Delfino trentacinque, Marzoli quattordici, Bandini dieci. Ho capito bene? || 네. 1차 전 조사에서 마르케티 41, 델피노 35, 마르촐리 14, 반디니 10이었죠. 맞나요?
+Istituto: Quasi. Manca un pezzo: il venti per cento degli intervistati era indeciso. || 거의요. 하나 빠졌어요. 응답자의 20%가 부동층이었어요.
+Chiara: Il venti? Allora quarantuno e trentacinque su chi? || 20%요? 그럼 41과 35는 누구 중에서예요?
+Istituto: Su chi aveva già scelto. L'abbiamo scritto a pagina tre. || 이미 고른 사람 중에서요. 3쪽에 써 놨어요.
+Chiara: Quindi quasi una persona su cinque non aveva ancora deciso. || 그러니까 거의 다섯 명에 한 명이 못 정했던 거네요.
 Istituto: Esatto. E il margine di errore è di tre punti e mezzo, in più o in meno. || 맞아요. 오차 범위는 위아래로 3.5포인트입니다.
 Chiara: Vale per tutte e due le percentuali? || 두 수치 모두에 해당해요?
-Istituto: Per tutte e due. Quarantanove può essere da quarantacinque e mezzo a cinquantadue e mezzo. || 둘 다요. 49는 45.5에서 52.5까지일 수 있어요.
-Chiara: E quarantasei da quarantadue e mezzo a quarantanove e mezzo. Si sovrappongono. || 46은 42.5에서 49.5까지고요. 겹치네요.
-Istituto: Si sovrappongono. Non posso dire chi è davanti. Posso dire che è una corsa stretta. || 겹쳐요. 누가 앞서는지는 말 못 하고 접전이라고는 말할 수 있어요.
-Chiara: Quante persone avete intervistato? || 몇 명을 조사하셨죠?
-Istituto: Ottocento, tra lunedì e mercoledì. Telefono e questionario online. || 800명, 월요일부터 수요일까지. 전화와 온라인 설문이요.
-Chiara: E chi ha pagato il sondaggio? || 조사 비용은 누가 냈나요?
+Istituto: Per tutte e due. Quarantuno poteva voler dire da trentasette e mezzo a quarantaquattro e mezzo. || 둘 다요. 41은 37.5에서 44.5까지라는 뜻일 수 있었어요.
+Chiara: E trentacinque, da trentuno e mezzo a trentotto e mezzo. Si sovrappongono. Il voto, trentotto e trentatré, ci sta dentro. || 35는 31.5에서 38.5까지고요. 겹치네요. 실제 38과 33은 그 안에 들어요.
+Istituto: Si sovrappongono. Non potevo garantire chi fosse davanti, né di quanto. Prevedevo una corsa stretta, non un verdetto. || 겹치죠. 누가, 얼마나 앞설지 장담할 수 없었어요. 접전을 내다본 거지 판결이 아니었어요.
+Chiara: Quante persone avevate intervistato? || 몇 명을 조사하셨죠?
+Istituto: Ottocento, più di due settimane prima del primo turno. Telefono e questionario online. || 800명, 1차 투표 2주도 더 전에요. 전화와 온라인 설문이요.
+Chiara: E chi aveva pagato il sondaggio? || 조사 비용은 누가 냈나요?
 Istituto: Un quotidiano locale. È scritto nella scheda, come si deve. || 지역 일간지요. 규정대로 명세서에 적었습니다.
 
 ## La lavanderia — 빨래방
@@ -76,10 +76,10 @@ Giulia: Due euro ogni dieci minuti. Trenta minuti, se non vuoi tornare a casa co
 Chiara: Cinque più sei. Undici euro per non puzzare. || 5 더하기 6. 냄새 안 나는 데 11유로네.
 Signore: Scusi se mi intrometto: lei è quella dei dibattiti, no? Chi vince? || 끼어들어 미안한데, 토론하는 분 맞죠? 누가 이겨요?
 Chiara: Non lo so. Nessuno lo sa. || 저도 몰라요. 아무도 몰라요.
-Signore: E il sondaggio di oggi? Il quotidiano ha scritto «Marchetti in testa». || 오늘 여론조사는요? 일간지에 '마르케티 선두'라던데.
-Chiara: Di tre punti, con un margine di errore di tre e mezzo. Il distacco è più piccolo del margine. || 3포인트 차인데 오차가 3.5예요. 오차보다 작아요.
-Signore: Quindi la testa non è una testa. || 그럼 선두가 선두가 아니네요.
-Chiara: È una testa che balla. || 흔들리는 머리죠.
+Signore: E quel messaggio di stamattina? Un sondaggio nuovo, dice: «Marchetti in testa». || 오늘 아침 그 메시지는요? 새 여론조사라며 '마르케티 선두'라던데.
+Chiara: In questi giorni i sondaggi non si possono diffondere. E non so nemmeno chi l'abbia fatto, né se esista. || 지금은 여론조사를 퍼뜨릴 수 없어요. 누가 했는지, 진짜 있는지도 몰라요.
+Signore: Ma se fosse vero, «in testa» vorrà pur dire che è avanti. || 그래도 진짜면 '선두'는 앞선다는 거잖아요.
+Chiara: Non per forza. Se il distacco è più piccolo del margine di errore, è una testa che balla. || 꼭 그렇진 않아요. 차이가 오차 범위보다 작으면 흔들리는 머리예요.
 Giulia: Quella frase me la scrivo. Tu pensa ai calzini. || 그 말 적어 둔다. 넌 양말이나 챙겨.
 Chiara: Ai calzini ci penso eccome. Uno solo è sparito, per la precisione. || 양말 생각하고 있어. 정확히는 한 짝이 사라졌어.
 Giulia: Con quale margine di errore? || 오차 범위는?
@@ -88,54 +88,54 @@ Signore: Guardi nel cestello. Il mio ce l'ha sempre il cestello. || 통 안을 �
 Chiara: Eccolo. Grazie: ha più esperienza di Polaris. || 여기 있네. 감사해요, 폴라리스보다 경험이 많으시네요.
 
 ## La bozza — 문안 만들기
-Youssef: Ho già la grafica: due barre e «Marchetti avanti». La pubblico? || 그래픽 벌써 만들었어. 막대 두 개랑 '마르케티 우세'. 올릴까?
-Samira: No. Con un margine così, «avanti» è falso nel modo in cui la gente lo capisce. || 안 돼. 그 오차면 '우세'는 사람들이 이해하는 방식대로라면 거짓이야.
-Youssef: Allora «testa a testa»? || 그럼 '박빙'?
-Samira: Meglio. Ma ci vanno anche gli indecisi, l'errore e la data. || 낫네. 부동층, 오차, 날짜도 넣어야 해.
+Youssef: Ho già la grafica: due barre e «Marchetti avanti», dal messaggio di stamattina. La pubblico? || 그래픽 벌써 만들었어. 아침 메시지 보고 막대 두 개랑 '마르케티 우세'. 올릴까?
+Samira: No. È vietato, e non sai da dove viene. Se vuoi spiegare il margine, usa un esempio inventato. || 안 돼. 금지인 데다 출처도 몰라. 오차 범위를 설명하려면 가상의 예를 써.
+Youssef: Allora «Candidato A e candidato B, testa a testa»? || 그럼 '후보 A와 후보 B, 박빙'?
+Samira: Meglio. Ma scrivi grande «esempio», e mettici anche gli indecisi e l'errore. || 낫네. 대신 '예시'라고 크게 쓰고 부동층이랑 오차도 넣어.
 Youssef: In una card? La gente non legge. || 카드 한 장에? 사람들 안 읽어.
-Chiara: La prima riga: «Corsa aperta». La seconda: «Un indeciso su cinque». I numeri sotto, con la forchetta. || 첫 줄 '열린 승부'. 둘째 줄 '다섯 중 하나는 부동층'. 숫자는 그 아래, 범위와 함께.
+Chiara: La prima riga: «Esempio». La seconda: «A cinquantadue, B quarantotto». I numeri sotto, con la forchetta. || 첫 줄 '예시'. 둘째 줄 'A 52, B 48'. 그 아래 숫자는 범위와 함께.
 Youssef: La forchetta? Da cucina? || 포크? 부엌 포크?
-Chiara: La gamma: da quanto a quanto. Scrivi «tra quarantacinque e cinquantatré». || 범위 말이야. 어디서 어디까지. '45에서 53 사이'라고 써.
-Samira: Quarantacinque e mezzo e cinquantadue e mezzo. Non arrotondare a tuo gusto. || 45.5와 52.5야. 네 입맛대로 반올림하지 마.
+Chiara: La gamma: da quanto a quanto. Per A scrivi «tra quarantotto e cinquantasei». || 범위 말이야. 어디서 어디까지. A는 '48에서 56 사이'라고 써.
+Samira: Quarantotto e mezzo e cinquantacinque e mezzo. Non arrotondare a tuo gusto. || 48.5와 55.5야. 네 입맛대로 반올림하지 마.
 Youssef: Ok, ok. E i colori? || 알았어, 알았어. 색은?
 Samira: Due colori che non siano quelli delle liste. Grigio e blu. || 후보 명부 색이 아닌 두 가지. 회색과 파랑.
 Youssef: Grigio. Il mio capolavoro muore in grigio. || 회색. 내 걸작이 회색으로 죽네.
 Chiara: Così nessuno dirà che il verde abbia favorito qualcuno. || 그래야 초록이 누굴 밀어줬다는 말이 안 나와.
-Samira: E in fondo, piccolo: «Istituto Polaris, ottocento interviste, committente il quotidiano». || 맨 아래 작게 '폴라리스, 800명 조사, 의뢰자 일간지'.
-Youssef: Sembra lo scontrino di un supermercato. || 슈퍼 영수증 같네.
+Samira: E in fondo, piccolo: «Numeri inventati. Nessun riferimento ai candidati di Pontalbero». || 맨 아래 작게 '가상 수치. 폰탈베로 후보와 무관'.
+Youssef: Sembra il foglietto di un medicinale. || 약 설명서 같네.
 Samira: Sì. Proprio per questo ci si fida. || 맞아. 그래서 믿는 거야.
 
 ## In onda — 방송 설명
-Massimo: Sondaggio Polaris: la sindaca quarantanove, Delfino quarantasei. Che cosa vuol dire? || 폴라리스 조사, 시장 49, 델피노 46. 무슨 뜻이죠?
-Chiara: Vuol dire che tra chi ha già scelto, i due sono vicinissimi. || 이미 선택한 사람 가운데 두 후보가 아주 가깝다는 뜻입니다.
-Massimo: Ma tre punti sono tre punti. || 하지만 3포인트는 3포인트죠.
+Massimo: Chiara, gli ascoltatori ci mandano un sondaggio. Perché non lo leggiamo? || 키아라, 청취자들이 여론조사를 보내는데. 왜 안 읽지?
+Chiara: Perché nei quindici giorni prima del voto è vietato diffonderne. Possiamo però spiegare come si leggono, con numeri inventati. || 투표 15일 전부터는 퍼뜨리는 게 금지니까요. 대신 가상의 수치로 읽는 법은 설명할 수 있어요.
+Massimo: Allora: A cinquantadue, B quarantotto. Quattro punti sono quattro punti. || 그럼 A 52, B 48. 4포인트는 4포인트죠.
 Chiara: Un sondaggio non è un conteggio. È come misurare un tavolo con un righello che si allunga un po'. || 여론조사는 개표가 아니에요. 조금씩 늘어나는 자로 탁자를 재는 것과 같아요.
 Massimo: Un righello elastico. Affidabile! || 고무 자라, 믿음직하군!
 Chiara: Affidabile, se si dice di quanto può allungarsi: tre punti e mezzo. || 얼마나 늘어날 수 있는지 말하면 믿을 만합니다. 3.5포인트요.
-Massimo: Quindi Delfino potrebbe essere davanti? || 그럼 델피노가 앞설 수도?
+Massimo: Quindi B potrebbe essere davanti? || 그럼 B가 앞설 수도?
 Chiara: Potrebbe. E potrebbe essere dietro di più. Il sondaggio non permette di scegliere tra le due ipotesi. || 그럴 수도 있고 더 뒤일 수도 있어요. 조사로는 어느 쪽인지 고를 수 없습니다.
 Massimo: E gli indecisi? Vanno tutti da una parte? || 부동층은요? 한쪽으로 몰리나요?
-Chiara: Nessuno può saperlo. Molti potrebbero non votare. La fotografia è stata scattata tra lunedì e mercoledì, non domenica. || 아무도 모릅니다. 안 찍는 사람도 많을 수 있고요. 사진은 월~수요일 것이지 일요일 것이 아닙니다.
+Chiara: Nessuno può saperlo. Molti potrebbero non votare. E il sondaggio fotografa i giorni delle interviste, non la domenica del voto. || 아무도 모릅니다. 안 찍는 사람도 많을 수 있고요. 조사는 면접한 날의 사진이지 투표일 사진이 아닙니다.
 Massimo: Un sondaggio insomma dice: andate a votare. || 요약하면 조사가 말하는 건 투표하러 가라는 거네.
 Chiara: Il sondaggio non dice niente del genere. Questo lo diciamo noi, se lo pensiamo. || 조사는 그런 말 안 해요. 그렇게 생각하면 우리가 하는 말이죠.
-Massimo: Lo penso, ma fino a domenica non commento. Buona giornata! || 그렇게 생각하지만 일요일까지 논평 금지니까. 좋은 하루!
+Massimo: Lo penso, ma fino al voto non commento. Buona giornata! || 그렇게 생각하지만 투표 때까지 논평 금지니까. 좋은 하루!
 
 ## Le reazioni — 캠프 반응
-Ferri: Montanari, per noi è una vittoria: tre punti sono recuperabili. Lo avete detto? || 몬타나리 씨, 우리에겐 승리예요. 3포인트는 뒤집을 수 있어요. 그렇게 말했나요?
+Ferri: Montanari, per noi è una vittoria: cinque punti sono recuperabili. Lo avete detto? || 몬타나리 씨, 우리에겐 승리예요. 5포인트는 뒤집을 수 있어요. 그렇게 말했나요?
 Chiara: Ho detto che la corsa è aperta. Lei può dire che conta di recuperare. || 승부가 열려 있다고 했어요. 따라잡을 거라 생각한다고 하실 순 있죠.
 Ferri: E se la sindaca dice che ha già vinto? || 시장이 이미 이겼다고 하면요?
-Chiara: La riportiamo come sua dichiarazione e aggiungiamo il margine d'errore. || 시장 발언으로 전하고 오차 범위를 덧붙입니다.
-Rinaldi: Pronto, Montanari. Secondo noi il sondaggio conferma che la sindaca è la più stimata. || 몬타나리 씨, 우리 생각엔 조사가 시장이 가장 신뢰받는다는 걸 확인해 줘요.
-Chiara: Quel sondaggio non chiede la stima. Chiede per chi voterebbero. || 그 조사는 신뢰를 묻지 않아요. 누구를 찍겠냐고 묻죠.
+Chiara: La riportiamo come sua dichiarazione e aggiungiamo che lo spoglio del ballottaggio non c'è ancora. || 시장 발언으로 전하고, 결선 개표는 아직이라고 덧붙입니다.
+Rinaldi: Pronto, Montanari. Secondo noi il primo turno conferma che la sindaca è la più stimata. || 몬타나리 씨, 우리 생각엔 1차 결과가 시장이 가장 신뢰받는다는 걸 확인해 줘요.
+Chiara: La scheda non chiede la stima. Chiede per chi si vota. || 투표용지는 신뢰를 묻지 않아요. 누구를 찍겠냐고 묻죠.
 Rinaldi: È la stessa cosa. || 같은 거죠.
 Chiara: Non per chi vota uno che non stima. || 신뢰하지 않는 사람을 찍는 분에겐 아니죠.
 Rinaldi: Mmh. Scriviamo «corsa aperta», allora. || 음. 그럼 '열린 승부'라고 씁시다.
 Chiara: Lo scriveremo noi. Voi potete dire quello che volete. || 쓰는 건 저희고, 캠프는 원하는 대로 말씀하세요.
-Rinaldi: Almeno dite che la sindaca è in vantaggio. || 적어도 시장이 앞선다고는 해 줘요.
-Chiara: Dirò che ha tre punti in più nel campione, e che il margine è di tre e mezzo. || 표본에서 3포인트 앞서고 오차는 3.5라고 하겠습니다.
+Rinaldi: Almeno dite che un nuovo sondaggio dà la sindaca in vantaggio. || 적어도 새 조사에서 시장이 앞선다고는 해 줘요.
+Chiara: No. Di sondaggi non ne diamo. Dirò che al primo turno ha avuto cinque punti in più. || 아니요. 여론조사는 안 냅니다. 1차에서 5포인트 더 얻었다고 하겠습니다.
 
 ## Marzoli e Bandini — 남은 두 사람
-Marzoli: Il sondaggio non mi chiede niente, ma mi fa pensare. I miei elettori sono sedici su cento. || 조사는 나한테 뭘 묻지 않지만 생각하게 하네요. 내 지지자가 100명 중 16명이에요.
+Marzoli: Il voto non mi chiede niente, ma mi fa pensare. I miei elettori sono sedici su cento. || 투표 결과는 나한테 뭘 묻지 않지만 생각하게 하네요. 내 지지자가 100명 중 16명이에요.
 Chiara: Darà un'indicazione di voto? || 투표 지침을 주실 건가요?
 Marzoli: Ho mandato a tutti e due le mie cinque domande sui lavori. Se per iscritto risponde solo uno, lo dirò. || 두 사람 모두에게 공사에 관한 질문 다섯 개를 보냈어요. 한쪽만 서면으로 답하면 누군지 말하죠.
 Chiara: Se rispondono tutti e due? || 둘 다 답하면요?
@@ -153,8 +153,8 @@ Adriano: Ragazzi, un inserzionista propone una diretta con un «pronostico» del
 Ettore: Che esperto? || 무슨 전문가?
 Adriano: Chiara. Dopo stamattina la chiama «la matematica della radio». || 키아라요. 오늘 아침 이후 '라디오의 수학자'라고 부르더군요.
 Chiara: Ho studiato lettere, Presidente. || 사장님, 저는 인문학 전공입니다.
-Adriano: Il pubblico non lo sa. E il divieto dei sondaggi parte solo sabato. || 청취자는 몰라요. 여론조사 금지는 토요일부터고요.
-Ettore: Un pronostico non è un sondaggio: è un'opinione travestita. Non lo facciamo. || 예측은 조사가 아니야. 변장한 의견이지. 안 해.
+Adriano: Il pubblico non lo sa. E un pronostico non è un sondaggio. || 청취자는 몰라요. 그리고 예측은 여론조사가 아니잖아.
+Ettore: È un'opinione travestita, e adesso sembrerebbe proprio un sondaggio. Non lo facciamo. || 변장한 의견이고, 지금은 딱 여론조사처럼 보여. 안 해.
 Adriano: Anche se lo presentiamo come un gioco? || 게임으로 소개해도?
 Chiara: Se la sindaca ci sente pronosticare Delfino, la settimana dopo non è un gioco. || 시장 쪽이 '델피노 예측'을 들으면 다음 주엔 게임이 아니게 됩니다.
 Adriano: E se indovinassimo? || 맞히면요?
@@ -162,8 +162,8 @@ Ettore: Sarebbe un colpo di fortuna, e ci chiederebbero il prossimo. || 운이 �
 Adriano: Va bene. Niente oracolo. || 알겠어요. 점쟁이는 없던 걸로.
 
 ## Al bar — 바에서 마무리
-Barista: Un caffè e un cornetto? Ma oggi il cornetto lo offre il sondaggio. || 커피 하나, 코르네토 하나? 오늘 코르네토는 여론조사가 사는 거야.
-Chiara: Il sondaggio? || 여론조사가?
+Barista: Un caffè e un cornetto? Ma oggi il cornetto lo offre il primo turno. || 커피 하나, 코르네토 하나? 오늘 코르네토는 1차 투표가 사는 거야.
+Chiara: Il primo turno? || 1차 투표가?
 Barista: Ho scommesso con il panettiere che la corsa era stretta. Ho vinto, mi deve un vassoio. || 빵집 주인이랑 접전일 거라고 내기했어. 내가 이겨서 빵 한 쟁반 받게 됐어.
 Chiara: Allora mi conviene. Ma non scommetta sul risultato. || 그럼 저도 이득이네요. 근데 결과는 내기하지 마세요.
 Barista: Sul risultato non scommetto. Se sbaglio, pago io. || 결과엔 안 걸어. 틀리면 내가 내잖아.
