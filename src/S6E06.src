@@ -9,7 +9,7 @@
 @cast CHIARA|기자, 피고인
 @cast ETTORE|편집 책임 디렉터, 피고인
 @cast CASADEI|변호인
-@cast GIUDICE|재판장
+@cast GIUDICE|판사
 @cast CANCELLIERE|법원 서기
 @cast PUBBLICO MINISTERO|검사
 @cast VITALI|민사 당사자 변호사
@@ -31,23 +31,23 @@ Chiara: Non posso guardare. Se incrocio il suo sguardo, mi si legge tutto in fac
 Clementina: Allora guarda me. Ho un'espressione rassicurante e una macchia di zucchero sul bavero. || 그럼 날 봐. 안심되는 표정에 옷깃에 설탕 자국까지 있어.
 Annalisa: Scusate se mi intrometto. Sono venuta a seguire l'udienza come garante degli ascoltatori. Non sono qui per tifare. || 끼어들어 미안해요. 청취자 권익 쪽에서 방청하러 왔어요. 응원하러 온 건 아니에요.
 Chiara: Lo so. Meglio così. || 알아요. 그게 나아요.
-Annalisa: Un consiglio solo: rivolgetevi al giudice, mai all'altra parte. Anche quando la domanda viene da lì. || 조언 하나만. 질문이 그쪽에서 와도 답은 판사에게 하세요.
+Annalisa: Un consiglio solo: rivolgetevi alla giudice, mai all'altra parte. Anche quando la domanda viene da lì. || 조언 하나만. 질문이 그쪽에서 와도 답은 판사에게 하세요.
 Ettore: Lo sapevo già, ma me l'ha detto meglio di Casadei. || 알고 있었지만 카사데이보다 설명을 잘하네.
 Barista: Due caffè, due brioche. Sono quattro euro e ottanta. Signori, stanno chiamando l'aula due. || 커피 둘, 브리오슈 둘. 4유로 80이에요. 2호 법정 부르고 있네요.
 
 ## L'ingresso in aula — 법정 입장
 Cancelliere: Silenzio in aula. Entra il Tribunale. || 법정에서는 정숙하세요. 재판부가 입장합니다.
 Giudice: Si accomodino. Si procede nel giudizio a carico di Benedetti Ettore e Montanari Chiara. Gli imputati sono presenti? || 앉으세요. 베네데티 에토레, 몬타나리 키아라에 대한 재판을 진행합니다. 피고인은 출석했습니까?
-Chiara: Presente, signor Giudice. || 출석했습니다, 재판장님.
+Chiara: Presente, signor Giudice. || 출석했습니다, 판사님.
 Ettore: Presente. || 출석했습니다.
-Cancelliere: Il giudice è una donna. Si dice «signora Presidente». || 재판장은 여성이십니다. '재판장님(signora Presidente)'이라고 부르셔야 합니다.
-Chiara: Mi scusi, signora Presidente. || 죄송합니다, 재판장님.
+Cancelliere: Il giudice è una donna. Si dice «signora Giudice». || 판사님은 여성이십니다. '판사님(signora Giudice)'이라고 부르셔야 합니다.
+Chiara: Mi scusi, signora Giudice. || 죄송합니다, 판사님.
 Giudice: Non si preoccupi. Ha tutto il giorno per abituarsi. Il pubblico ministero è presente? || 괜찮습니다. 익숙해질 시간은 하루 종일 있습니다. 검사는 출석했습니까?
-Pubblico ministero: Presente, signora Presidente. || 출석했습니다, 재판장님.
+Pubblico ministero: Presente, signora Giudice. || 출석했습니다, 판사님.
 Giudice: La parte civile? || 민사 당사자 측은요?
-Vitali: Presente, per la società Acque Padane e per l'amministratore delegato. Depositiamo l'atto di costituzione di parte civile. || Acque Padane 사와 대표이사를 대리해 출석했습니다. 민사 당사자 참가 신청서를 제출합니다.
-Casadei: La difesa non si oppone e si riserva ogni osservazione sull'entità del danno. || 변호인은 이의 없으나, 손해액에 대한 의견은 유보합니다.
-Giudice: Ne prendiamo atto. La costituzione è ammessa. Si passa alle questioni preliminari. || 기록합니다. 참가를 인정합니다. 사전 쟁점으로 넘어갑니다.
+Vitali: Presente, per la società Acque Padane e per l'amministratore delegato, parte civile già costituita all'udienza predibattimentale. || Acque Padane 사와 대표이사를 대리해 출석했습니다. 공판 전 심리에서 이미 민사 당사자로 참가했습니다.
+Casadei: La difesa contesta le richieste e si riserva ogni osservazione sull'entità del danno. || 변호인은 청구를 다투며, 손해액에 대한 의견은 유보합니다.
+Giudice: Ne prendiamo atto. Si passa alle questioni preliminari. || 기록합니다. 사전 쟁점으로 넘어갑니다.
 Casadei: Chiediamo l'ammissione dei documenti allegati, della versione corretta del testo, delle richieste di replica e di tre testimoni, tra cui il signor Castagna. || 첨부 문서, 원고 수정본, 반론 요청 기록, 그리고 카스타냐 씨를 포함한 증인 세 명의 채택을 요청합니다.
 Vitali: Ci opponiamo al signor Castagna. Si tratta di un ex dipendente che ha lasciato l'azienda in circostanze da chiarire. || 카스타냐 씨 채택에 반대합니다. 규명이 필요한 사정으로 회사를 떠난 전 직원입니다.
 Giudice: Le circostanze si chiariranno ascoltandolo. L'ammissione è disposta. La parola al pubblico ministero. || 사정은 신문하면 밝혀질 겁니다. 채택합니다. 검사, 말씀하세요.
@@ -58,32 +58,32 @@ Casadei: Chiediamo che il pubblico ministero specifichi le frasi. || 검찰이 �
 Pubblico ministero: La frase secondo cui «il valore registrato all'impianto supera il limite, quello inviato agli enti no», e il titolo del promo: «l'acqua truccata». || '처리장 기록값은 기준을 넘고 기관에 보낸 값은 넘지 않는다'는 문장, 그리고 예고 제목 '조작된 물'입니다.
 Vitali: E aggiungiamo la domanda posta ai microfoni: «E l'acqua dei rubinetti?». Un'insinuazione. || 마이크에 대고 던진 질문 '수돗물은요?'도 추가합니다. 암시입니다.
 Giudice: Avvocata, si attenga a ciò che risulta dal capo d'imputazione. || 변호사님, 공소 사실에 적힌 범위를 지키세요.
-Vitali: Mi attengo, signora Presidente. Lo segnalo a fini civili. || 지키겠습니다, 재판장님. 민사 목적으로 언급해 둡니다.
+Vitali: Mi attengo, signora Giudice. Lo segnalo a fini civili. || 지키겠습니다, 판사님. 민사 목적으로 언급해 둡니다.
 Pubblico ministero: Sarà compito di questo giudizio stabilire se i fatti erano veri, se vi era interesse pubblico e se il linguaggio è stato contenuto. || 이 재판의 과제는 사실이 진실했는지, 공익성이 있었는지, 표현이 절제됐는지를 가리는 것입니다.
 Chiara: Sono i tre punti. Me li aveva detti Casadei. || 세 가지 요건이에요. 카사데이가 말했던.
 Ettore: Zitta e ascolta. Stai ancora parlando con me. || 조용히 듣기만 해. 너 아직도 나한테 말 걸고 있어.
 Chiara: Scusa. || 미안해요.
-Giudice: Gli imputati hanno facoltà di rendere dichiarazioni spontanee. Qualcuno intende avvalersene? || 피고인은 자진 진술을 할 수 있습니다. 하실 분 있습니까?
-Casadei: Il dottor Benedetti, brevemente, sulla responsabilità di direzione. || 베네데티 씨가 편집 책임에 관해 짧게 하겠습니다.
-Giudice: Si accomodi al microfono. Ha cinque minuti e non ne servono dieci. || 마이크 앞으로 나오세요. 5분 드립니다. 10분은 필요 없습니다.
-Ettore: Ci mancherebbe, signora Presidente. Nella mia professione, chi parla troppo si dà la zappa sui piedi. || 당연하죠, 재판장님. 제 직업에선 말 많은 사람이 제 발등을 찍습니다.
+Giudice: Gli imputati hanno facoltà di rendere dichiarazioni spontanee, senza domande, o di sottoporsi all'esame. Qualcuno intende avvalersene? || 피고인은 질문 없이 자진 진술을 하거나 신문을 받을 수 있습니다. 하실 분 있습니까?
+Casadei: Il dottor Benedetti chiede l'esame, brevemente, sulla responsabilità di direzione. Se le parti consentono, anche subito. || 베네데티 씨가 편집 책임에 관해 짧게 신문받겠습니다. 당사자들이 동의하면 지금 바로요.
+Giudice: Nessuna opposizione? Si accomodi al microfono. Ha cinque minuti e non ne servono dieci. || 이의 없습니까? 마이크 앞으로 나오세요. 5분 드립니다. 10분은 필요 없습니다.
+Ettore: Ci mancherebbe, signora Giudice. Nella mia professione, chi parla troppo si dà la zappa sui piedi. || 당연하죠, 판사님. 제 직업에선 말 많은 사람이 제 발등을 찍습니다.
 
-## La dichiarazione del direttore — 디렉터의 진술
+## L'esame del direttore — 디렉터 신문
 Giudice: Declini le Sue generalità e poi proceda. || 인적 사항을 말하고 진술하세요.
 Ettore: Benedetti Ettore, cinquantasei anni, giornalista, direttore responsabile di Radio Torrione. || 베네데티 에토레, 56세, 기자, 라디오 토리오네 편집 책임자입니다.
 Giudice: Bene. Ora può cominciare. || 좋습니다. 시작하세요.
-Ettore: Signora Presidente, ho diretto questa redazione per diciassette anni. Ogni inchiesta passa da me, e anche questa. || 재판장님, 저는 17년간 이 뉴스룸을 이끌었습니다. 모든 탐사 보도가 저를 거치며 이번도 그랬습니다.
+Ettore: Signora Giudice, ho diretto questa redazione per diciassette anni. Ogni inchiesta passa da me, e anche questa. || 판사님, 저는 17년간 이 뉴스룸을 이끌었습니다. 모든 탐사 보도가 저를 거치며 이번도 그랬습니다.
 Giudice: Passa in che senso? Legge, corregge, autorizza? || 거친다는 건 무슨 의미입니까? 읽고 고치고 승인합니까?
 Ettore: Leggo due volte, correggo e, se non mi convince, non va in onda. Ho modificato una parola essenziale. || 두 번 읽고 고치며, 납득이 안 되면 방송하지 않습니다. 핵심 단어 하나를 바꿨습니다.
 Giudice: Quale? || 어떤 단어입니까?
 Ettore: «Manomessi», che era nella bozza e in onda non c'è. Il file con la modifica è tra i documenti depositati. || '조작된'입니다. 초안에는 있었지만 방송에는 없었습니다. 수정 파일은 제출 문서에 있습니다.
 Giudice: E il promo del mattino? || 아침 예고는 어땠습니까?
-Ettore: Quello non l'ho visto. Lo dico senza girarci intorno: è stata una lacuna del mio controllo. || 그건 못 봤습니다. 돌려 말하지 않겠습니다. 제 감독의 공백이었습니다.
+Ettore: Le parole non le ho viste. Il lancio era nella scaletta che ho firmato, ma il testo non l'ho controllato. È stata una lacuna, senza girarci intorno. || 문구는 못 봤습니다. 예고 자체는 제가 서명한 진행표에 있었지만 내용은 확인하지 않았습니다. 돌려 말할 것 없이 공백이었습니다.
 Pubblico ministero: Riconosce dunque che il promo è uscito senza verifica? || 그러면 예고가 검증 없이 나갔다고 인정하시는 겁니까?
 Ettore: Riconosco che è uscito senza la mia verifica e senza quella dell'autrice. Il servizio delle sette e mezza, invece, è passato da noi. || 저와 작성자의 검토 없이 나갔음을 인정합니다. 7시 30분 보도는 저희를 거쳤습니다.
 Vitali: Allora il direttore ammette la responsabilità. || 그렇다면 디렉터가 책임을 인정하는군요.
 Casadei: Il direttore ha distinto due testi. Mi oppongo a che si riassuma tutto in una sola parola. || 디렉터는 두 원고를 구분했습니다. 이를 한 단어로 요약하는 것에 이의 있습니다.
-Giudice: Il verbale riporterà le sue parole, non il riassunto. La dichiarazione è conclusa? || 조서에는 요약이 아니라 본인의 말이 남습니다. 진술 끝났습니까?
+Giudice: Il verbale riporterà le sue parole, non il riassunto. L'esame è concluso? || 조서에는 요약이 아니라 본인의 말이 남습니다. 신문 끝났습니까?
 Ettore: Aggiungo solo che rifarei la stessa scelta sul servizio e non la stessa sul promo. || 보도에 대해선 같은 선택을, 예고에 대해선 다른 선택을 할 것이라는 말만 덧붙입니다.
 Giudice: Prendiamo atto. Il pubblico ministero chiami il primo testimone. || 기록합니다. 검사는 첫 증인을 부르세요.
 
@@ -120,12 +120,12 @@ Falzoni: Gli strumenti sono stati aggiornati a settembre. Le vecchie memorie non
 Casadei: A settembre. Due mesi dopo la querela. Nessun'altra domanda. || 9월이라. 고소하고 두 달 뒤군요. 더 질문 없습니다.
 
 ## La replica della parte civile — 민사 측의 반격
-Vitali: Signora Presidente, l'aggiornamento era programmato da un anno e non ha alcun rapporto con questo processo. Produciamo il contratto con il fornitore. || 재판장님, 업데이트는 1년 전부터 예정된 것으로 이 재판과 무관합니다. 공급업체 계약서를 제출합니다.
+Vitali: Signora Giudice, l'aggiornamento era programmato da un anno e non ha alcun rapporto con questo processo. Produciamo il contratto con il fornitore. || 판사님, 업데이트는 1년 전부터 예정된 것으로 이 재판과 무관합니다. 공급업체 계약서를 제출합니다.
 Casadei: Nessuna obiezione, purché il contratto indichi la data e le modalità di conservazione dei dati precedenti. || 이전 데이터 보존 방식과 날짜가 명시되어 있다면 이의 없습니다.
 Giudice: L'acquisizione è disposta. La difesa potrà esaminarlo. || 증거로 채택합니다. 변호인은 검토할 수 있습니다.
-Pubblico ministero: Signora Presidente, chiedo di sentire il fornitore del sistema. || 재판장님, 시스템 공급업체를 신문할 것을 신청합니다.
+Pubblico ministero: Signora Giudice, chiedo di sentire il fornitore del sistema. || 판사님, 시스템 공급업체를 신문할 것을 신청합니다.
 Giudice: Lo sentiremo in una prossima udienza. Il teste può andare. || 추후 기일에 듣겠습니다. 증인은 가도 좋습니다.
-Falzoni: Mi permetta una frase, Presidente. Noi abbiamo un'etica del lavoro. || 재판장님, 한 말씀만. 저희에겐 직업 윤리가 있습니다.
+Falzoni: Mi permetta una frase, signora Giudice. Noi abbiamo un'etica del lavoro. || 판사님, 한 말씀만. 저희에겐 직업 윤리가 있습니다.
 Giudice: Il tempo delle frasi è finito. Si accomodi. || 한 말씀의 시간은 끝났습니다. 자리로 가세요.
 Cancelliere: Il prossimo testimone, il signor Castagna, è convocato per lunedì alle nove e trenta. || 다음 증인 카스타냐 씨는 월요일 9시 30분에 소환됩니다.
 Giudice: Lo stesso giorno procederemo con l'esame dell'imputata Montanari. L'udienza è rinviata. || 같은 날 피고인 몬타나리에 대한 신문을 진행합니다. 기일을 연기합니다.
@@ -162,7 +162,7 @@ Chiara: È il complimento più bello che tu mi abbia mai fatto. || 선배가 해
 Ettore: Casadei dice che è un punto a nostro favore, ma non una vittoria. Non dirlo a nessuno, neanche alla radio. || 카사데이가 우리한테 유리한 점이지만 승리는 아니래. 아무한테도 말하지 마, 방송에도.
 Chiara: Direttore, non sono nata ieri. || 디렉터님, 저 어제 태어난 거 아니에요.
 Ettore: Lo so. Sei nata più o meno due anni fa. In redazione. || 알아. 넌 한 2년 전에 태어났지. 뉴스룸에서.
-Annalisa: Vi lascio. Per inciso, la frase della signora Presidente sul tempo delle frasi me la ruberò. || 저는 갈게요. 그런데 재판장님의 '한 말씀의 시간'은 제가 가져다 쓸 거예요.
+Annalisa: Vi lascio. Per inciso, la frase della giudice sul tempo delle frasi me la ruberò. || 저는 갈게요. 그런데 판사님의 '한 말씀의 시간'은 제가 가져다 쓸 거예요.
 
 ## Il treno di ritorno — 돌아오는 길
 Chiara: Ettore, quando hai parlato della lacuna nel tuo controllo, non mi aspettavo che lo dicessi così. || 에토레, 감독의 공백이라고 그렇게 말할 줄 몰랐어요.

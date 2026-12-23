@@ -11,7 +11,7 @@
 @cast VIAGGIATORE|같은 칸의 승객
 @cast ETTORE|편집 책임 디렉터, 피고인
 @cast CASADEI|변호인
-@cast GIUDICE|재판장
+@cast GIUDICE|판사
 @cast PUBBLICO MINISTERO|검사
 @cast VITALI|민사 당사자 변호사
 @cast REMO|전 정수 시설 기술자, 증인
@@ -47,7 +47,7 @@ Remo: Perché i valori non erano quelli dei certificati firmati. E due volte, in
 Casadei: Ne ha parlato con qualcuno, prima di parlare con la radio? || 방송국과 이야기하기 전에 누군가에게 말했습니까?
 Remo: Ho mandato una mail al responsabile del laboratorio, il ventidue marzo. Ho la copia sul mio computer. || 3월 22일에 실험실 책임자에게 메일을 보냈습니다. 제 컴퓨터에 사본이 있습니다.
 Vitali: Opposizione. Questa mail non è agli atti. || 이의 있습니다. 이 메일은 기록에 없습니다.
-Casadei: La produciamo ora, signora Presidente, perché il teste ne ha parlato solo stamattina con la sua legale. || 재판장님, 지금 제출합니다. 증인이 오늘 아침에야 자기 변호사에게 말했습니다.
+Casadei: La produciamo ora, signora Giudice, perché il teste ne ha parlato solo stamattina con la sua legale. || 판사님, 지금 제출합니다. 증인이 오늘 아침에야 자기 변호사에게 말했습니다.
 Giudice: La acquisisco con riserva. Si verificherà l'autenticità. Proceda. || 조건부로 채택합니다. 진위는 확인하겠습니다. 진행하세요.
 
 ## La pausa — 휴정
@@ -82,7 +82,7 @@ Vitali: Nessun'altra domanda. || 더 질문 없습니다.
 
 ## Il primo turno — 첫 번째 질문자
 Giudice: Passiamo all'esame dell'imputata Montanari. Sa che può non rispondere? || 피고인 몬타나리에 대한 신문으로 넘어갑니다. 답하지 않을 수 있다는 걸 아시죠?
-Chiara: Sì, signora Presidente. Ho scelto di rispondere. || 네, 재판장님. 답하기로 했습니다.
+Chiara: Sì, signora Giudice. Ho scelto di rispondere. || 네, 판사님. 답하기로 했습니다.
 Pubblico ministero: Quando ha ricevuto le stampe per la prima volta? || 출력물을 처음 받은 건 언제입니까?
 Chiara: Il sei maggio, alle diciassette. La data è annotata sul mio quaderno. || 5월 6일 17시입니다. 수첩에 날짜를 적었습니다.
 Pubblico ministero: Che cosa ha fatto per verificarle? || 검증을 위해 무엇을 했습니까?
@@ -127,7 +127,7 @@ Chiara: Non ho detto neanche questo. Ho detto che il valore all'impianto supera 
 Vitali: E il perché? || 이유는요?
 Chiara: Spetta a chi indaga. || 그것은 수사하는 쪽의 몫입니다.
 Vitali: E si aspetta che questo Tribunale condanni la società mia assistita al posto Suo? || 그럼 이 재판부가 당신 대신 제 의뢰인 회사를 유죄로 해 주길 바랍니까?
-Casadei: Signora Presidente, qui non è la società a essere giudicata. || 재판장님, 이 법정에서 심판받는 건 회사가 아닙니다.
+Casadei: Signora Giudice, qui non è la società a essere giudicata. || 판사님, 이 법정에서 심판받는 건 회사가 아닙니다.
 Giudice: Accolta. Ultima domanda, avvocata. || 인정합니다. 마지막 질문입니다.
 
 ## La difesa — 변호인의 질문

@@ -5,7 +5,7 @@
 @skill 충격적인 소식을 정리해 말하기
 @daily 우편함 앞에서 이웃과 대화, 등기우편 수령
 @level C1
-@summary 초여름 아침, 키아라는 등기우편으로 법원 서류를 받는다. 지난해 수질 검사 조작 보도를 두고 Acque Padane 대표가 형사 고소와 손해배상 청구를 함께 냈고, 에토레도 편집 책임자로서 피고가 된다.
+@summary 초여름 아침, 키아라는 등기우편으로 법원 서류를 받는다. 지난해 수질 검사 조작 보도를 두고 Acque Padane 대표가 낸 고소로 명예훼손 재판에 넘겨졌고, 회사는 민사 당사자로 손해배상을 청구하겠다고 알린다. 원고를 승인한 에토레도 함께 피고가 된다.
 @cast CHIARA|기자, 30세, 풀리아 출신
 @cast VICINA|위층 이웃, 은퇴한 교사
 @cast POSTINO|우편배달원
@@ -38,9 +38,9 @@ Chiara: Proprio loro. || 바로 거기예요.
 Giulia: Che ci fai ancora qui? Non avevi la riunione alle nove? || 아직 여기서 뭐 해? 9시에 회의 있다며?
 Chiara: Siediti un attimo. Ho bisogno di qualcuno che mi ascolti mentre cerco di capire cosa ho in mano. || 잠깐 앉아 봐. 내가 손에 든 게 뭔지 파악하는 동안 들어 줄 사람이 필요해.
 Giulia: Mi siedo. Ma parla piano, che io studio biologia, non diritto. || 앉았어. 천천히 말해, 난 법이 아니라 생물학 전공이니까.
-Chiara: Un atto di citazione: la società mi chiede i danni. Duecentocinquantamila euro, a me e al direttore, in solido. || 소환장이야. 회사가 나한테 손해배상을 청구해. 25만 유로, 나랑 디렉터가 연대해서.
+Chiara: Un decreto di citazione a giudizio. Il mese scorso era arrivato l'avviso di conclusione delle indagini, speravo finisse lì. E la società mi chiede duecentocinquantamila euro, a me e al direttore, in solido. || 재판 소환장이야. 지난달에 수사 종결 통지가 왔는데, 거기서 끝나길 바랐어. 게다가 회사는 25만 유로를 청구해, 나랑 디렉터가 연대해서.
 Giulia: Duecentocinquantamila! Con quello che paghi di affitto, sono quarant'anni di stanza. || 25만 유로! 네가 여기 내는 방값으로 치면 40년 치야.
-Chiara: Non è finita. La seconda busta dice che l'amministratore delegato ha sporto querela per diffamazione. E ora c'è la citazione a giudizio. || 끝이 아니야. 두 번째 봉투에는 대표이사가 명예훼손으로 고소했다고 돼 있어. 그리고 이제 재판에 소환됐어.
+Chiara: Non è finita. La seconda busta è dell'avvocata della società: quei soldi li chiederanno nel processo. L'amministratore delegato ha sporto querela a luglio, entro i tre mesi. || 끝이 아니야. 두 번째 봉투는 회사 변호사가 보낸 건데, 그 돈을 재판 안에서 청구하겠대. 대표이사는 작년 7월, 석 달 기한 안에 고소했고.
 Giulia: Scusa, ma querela e richiesta di danni non sono la stessa cosa? || 잠깐, 고소랑 손해배상 청구는 같은 거 아니야?
 Chiara: Credo di no. Una può portare a una condanna penale, l'altra a un risarcimento. Ma voglio sentirlo da un avvocato. || 아닐걸. 하나는 형사 유죄로, 다른 하나는 배상금으로 이어질 수 있어. 하지만 변호사한테 직접 들어야겠어.
 Giulia: E come stai? Senza fare la giornalista, intendo. || 기분은 어때? 기자 노릇 말고, 너로서.
@@ -54,7 +54,7 @@ Chiara: Hai ragione. Gli scrivo che arrivo con due buste e senza voce. || 네 �
 Ettore: Chiudi la porta, Chiara. Ho le stesse due buste. Le mie sono solo più spesse, per vanità. || 문 닫아, 키아라. 나도 같은 봉투 두 개야. 내 것이 더 두꺼워, 허영심 때문에.
 Chiara: Le hai già lette? || 벌써 읽었어요?
 Ettore: Due volte. Adesso voglio sentire te. Che cosa è successo stamattina, in ordine e senza aggettivi? || 두 번. 이제 네 얘기를 듣자. 오늘 아침 무슨 일이 있었는지, 순서대로, 형용사 없이.
-Chiara: Allora. Alle otto il postino mi consegna due atti. Il primo: la società chiede un risarcimento. Il secondo: c'è un processo penale per diffamazione. || 그럼. 8시에 배달원이 서류 두 개를 줬어요. 첫째, 회사가 배상을 청구해요. 둘째, 명예훼손 형사 재판이 열려요.
+Chiara: Allora. Alle otto il postino mi consegna due buste. La prima: il decreto che ci manda a processo per diffamazione. La seconda: la società annuncia che chiederà un risarcimento. || 그럼. 8시에 배달원이 봉투 두 개를 줬어요. 첫째, 우리를 명예훼손 재판에 넘기는 소환장. 둘째, 회사가 배상을 청구하겠다는 통보.
 Ettore: Chi querela? || 고소인은 누구지?
 Chiara: L'amministratore delegato, l'ingegner Falzoni, anche a nome della società. || 대표이사 팔초니 씨요, 회사 명의로도요.
 Ettore: Che cosa ci contestano, esattamente? || 정확히 뭘 문제 삼지?
@@ -62,8 +62,8 @@ Chiara: Il servizio sulle analisi dell'acqua. Secondo loro abbiamo insinuato che
 Ettore: E noi che cosa abbiamo detto? Parola per parola. || 우린 뭐라고 했지? 한 마디 한 마디.
 Chiara: «Abbiamo confrontato sei coppie di documenti. In tutti e sei i casi, il valore registrato all'impianto supera il limite, quello inviato agli enti no.» || '문서 여섯 쌍을 대조했습니다. 여섯 건 모두 처리장에 기록된 값은 기준을 넘었고, 기관에 보낸 값은 넘지 않았습니다.'
 Ettore: La so a memoria anch'io. Bene. Tu sei imputata come autrice. E io? || 나도 외우고 있어. 좋아. 넌 작성자로서 피고야. 그럼 나는?
-Chiara: Tu come direttore responsabile. Per non aver controllato, se ho capito bene. || 디렉터님은 편집 책임자로서요. 제대로 감독하지 않았다는 이유로, 제가 이해한 게 맞다면.
-Ettore: Hai capito bene. Il che è curioso, perché quel pezzo l'ho controllato fino alle virgole. || 맞게 이해했어. 그런데 묘하지, 그 기사는 내가 쉼표까지 확인했거든.
+Chiara: Tu perché hai approvato il testo. Secondo l'accusa l'abbiamo fatto insieme, in concorso. La carica di direttore, alla radio, da sola non basterebbe, se ho capito bene. || 디렉터님은 원고를 승인했으니까요. 검찰 말로는 우리가 함께, 공범으로 한 거래요. 라디오에선 디렉터라는 직책만으론 안 된다던데, 제가 이해한 게 맞다면.
+Ettore: Hai capito bene. E quel pezzo l'ho controllato e approvato fino alle virgole. Non posso dire di non c'entrare, e non voglio. || 맞게 이해했어. 그리고 그 기사는 내가 쉼표까지 확인하고 승인했지. 상관없다고 할 수도 없고, 그럴 생각도 없어.
 Chiara: Ettore, mi dispiace. Se non avessi insistito per mandarlo in onda... || 에토레, 미안해요. 제가 방송하자고 고집하지 않았더라면…
 Ettore: Fermati. L'ho deciso io. Se cominci a scusarti per aver fatto il tuo lavoro, hanno già ottenuto metà di quello che volevano. || 그만. 결정은 내가 했어. 네 일을 한 걸 사과하기 시작하면, 저들은 이미 원하는 것의 절반을 얻은 거야.
 

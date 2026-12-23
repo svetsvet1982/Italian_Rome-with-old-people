@@ -5,11 +5,11 @@
 @skill 결과에 반응하고 절제해 알리기
 @daily 광장 카페에서 주문
 @level C1
-@summary 판결일. 재판부는 두 사람 모두에게 무죄를 선고하고 손해배상 청구를 기각한다. 기쁨과 허탈 사이에서 뉴스룸은 승리의 말을 덜어 내고 항소 가능성까지 정확히 전한다.
+@summary 판결일. 재판부는 두 사람 모두에게 무죄를 선고하고, 유죄가 없으니 손해배상도 인정되지 않는다. 기쁨과 허탈 사이에서 뉴스룸은 승리의 말을 덜어 내고 항소 가능성까지 정확히 전한다.
 @cast CHIARA|기자, 피고인
 @cast ETTORE|편집 책임 디렉터, 피고인
 @cast CASADEI|변호인
-@cast GIUDICE|재판장
+@cast GIUDICE|판사
 @cast CANCELLIERE|법원 서기
 @cast CAMERIERE|광장 카페 종업원
 @cast CLEMENTINA|정치부 선배
@@ -43,15 +43,15 @@ Giudice: In nome del popolo italiano, il Tribunale, visti gli atti e sentite le 
 Chiara: Assolti... || 무죄…
 Giudice: Perché il fatto non costituisce reato, essendo stato esercitato il diritto di cronaca. || 보도의 권리가 행사되었으므로 그 행위는 범죄를 구성하지 않는다.
 Ettore: Siediti, o ti cedono le gambe. || 앉아, 다리 풀리겠다.
-Giudice: Rigetta la domanda di risarcimento proposta dalla parte civile. Le spese di giudizio restano a carico di ciascuna parte. || 민사 당사자의 배상 청구는 기각한다. 소송 비용은 각자 부담한다.
-Casadei: Le spese restano nostre. Ve l'avevo detto: la vittoria non è gratis. || 비용은 우리 몫이네요. 말했죠, 승리도 공짜는 아니라고.
+Giudice: Compensa le spese di giudizio, che restano a carico di ciascuna parte. || 소송 비용은 상계하여 각 당사자가 부담하도록 한다.
+Casadei: Le spese restano nostre: la vittoria non è gratis. E sui soldi il giudice tace: senza condanna, nel processo penale nessun risarcimento. || 비용은 우리 몫입니다. 승리도 공짜는 아니죠. 배상에 관해선 판사가 말이 없어요. 유죄가 없으면 형사 재판에서 배상도 없습니다.
 Giudice: Indica in novanta giorni il termine per il deposito delle motivazioni. L'udienza è tolta. || 이유서 제출 기한을 90일로 정한다. 폐정한다.
 Chiara: Novanta giorni. Che cosa significa per noi, avvocato? || 90일요. 저희에겐 무슨 뜻이에요, 변호사님?
 Casadei: Che non sappiamo ancora perché. Solo che, per questo Tribunale, i fatti erano verificati, di interesse pubblico, e detti con misura. || 이유는 아직 모른다는 뜻입니다. 다만 이 재판부는 사실이 확인됐고 공익에 해당하며 절제해 표현됐다고 본 겁니다.
 Chiara: Con misura, anche il promo? || 절제라면, 예고도요?
 Casadei: Il promo lo leggeremo nelle motivazioni. Non inventiamo quello che non c'è scritto. || 예고는 이유서에서 읽게 될 겁니다. 안 적힌 걸 지어내지 맙시다.
 Ettore: E l'appello? || 항소는요?
-Casadei: La parte civile ha un termine. Il pubblico ministero anche. Fino ad allora non usate la parola «definitiva». || 민사 당사자에게 기한이 있습니다. 검사에게도요. 그때까지는 '확정'이란 말을 쓰지 마세요.
+Casadei: La parte civile può appellare, ai soli effetti civili. Il pubblico ministero, per un reato così, in appello no: al massimo in Cassazione. Intanto non dite «definitiva». || 민사 당사자는 민사 부분에 한해 항소할 수 있습니다. 검사는 이런 죄에선 항소는 못 하고 기껏해야 대법원 상고죠. 그때까지 '확정'이라 하지 마세요.
 
 ## Fuori dall'aula — 법정 밖
 Ettore: Ho bisogno di sedermi e di un posto dove non mi intervisti nessuno. || 앉아야겠어, 그리고 아무도 날 인터뷰 안 하는 데.
@@ -89,7 +89,7 @@ Cameriere: Muto come un pesce. || 물고기처럼 입 다물게요.
 Samira: Vi sento male. Siete in un bar? Bene. Mi servono quaranta secondi per le tredici. || 잘 안 들려. 카페야? 좋아. 1시 뉴스용 40초가 필요해.
 Chiara: Ho la prima frase. «Il Tribunale di Borgo Sant'Eufemia ha assolto il direttore e una redattrice di questa emittente.» || 첫 문장 있어. '보르고 산테우페미아 법원이 본 방송국 디렉터와 기자에게 무죄를 선고했습니다.'
 Samira: La parola «assolto» va bene. «Emittente» è troppo formale. || '무죄'는 좋고 '방송 매체'는 너무 딱딱해.
-Chiara: «Di Radio Torrione.» E poi: «Respinta anche la richiesta di risarcimento». || '라디오 토리오네'. 그리고 '손해배상 청구도 기각됐습니다.'
+Chiara: «Di Radio Torrione.» E poi: «Nessun risarcimento alla società». || '라디오 토리오네'. 그리고 '회사에 대한 손해배상도 없습니다.'
 Samira: E il terzo punto? || 세 번째는?
 Chiara: «La sentenza non è definitiva: le parti possono impugnarla dopo il deposito delle motivazioni.» || '이 판결은 확정이 아니며, 이유서 제출 뒤 당사자는 불복할 수 있습니다.'
 Samira: Brava. Questa è la frase che nessuno mette e che ci salva da un altro processo. || 좋아. 아무도 안 넣지만 우리를 또 다른 재판에서 살리는 문장이지.
@@ -182,7 +182,7 @@ Chiara: Cin cin. Alla misura. || 건배. 절제를 위하여.
 
 @expressions
 C1|dal reato loro ascritto|그들에게 기소된 범죄
-C1|Rigetta la domanda|청구를 기각한다
+C1|senza condanna|유죄 판결이 없으면
 C1|a carico di ciascuna parte|각 당사자 부담으로
 C1|le motivazioni|판결 이유
 C1|impugnare|불복하다
