@@ -20,7 +20,7 @@ BARISTA | 공항 바의 바리스타
 NINO | 니노 — 항구 식당 «Da Nino al Molo» 주인 겸 웨이터
 
 # SCENE 1 — [일상] IL CAFFÈ DELL'ALBA
-BARISTA: Buongiorno! Siete i primi della giornata. Cosa le preparo?
+BARISTA: Buongiorno! È il primo della giornata. Cosa le preparo?
 > 안녕하세요! 오늘 첫 손님이세요. 뭘 만들어 드릴까요?
 BARISTA: Un cappuccino con la brioche, come tutti quelli del volo delle sei e quaranta?
 > 여섯 시 사십 분 비행기 타는 분들처럼 카푸치노에 브리오슈로 드릴까요?
@@ -28,7 +28,7 @@ LUCA: No, grazie, niente cappuccino alle cinque e mezza. Un caffè ristretto, in
 > 아니요, 새벽 다섯 시 반에 카푸치노는 사양할게요. 아주 진한 리스트레토를 펄펄 끓는 잔에 주세요.
 BARISTA: Guardi che la macchina è calda dalle quattro. Io sono un professionista!
 > 기계는 네 시부터 데워 놨어요. 저는 프로라고요!
-LUCA: Allora mi fido. Ma odio il caffè freddo, quindi fate presto.
+LUCA: Allora mi fido. Ma odio il caffè freddo, quindi faccia presto.
 > 그럼 믿죠. 하지만 식은 커피는 질색이라 서둘러 주세요.
 BARISTA: Ecco qui. Se non è il migliore dell'aeroporto, il prossimo lo offro io.
 > 여기 있습니다. 공항 최고가 아니면 다음 잔은 제가 사겠습니다.
@@ -694,7 +694,7 @@ VITTORIA: L'elenco l'ha scritto qualcuno che amava le liturgie.
 > 명단은 전례를 좋아하던 누군가가 쓴 거야.
 LUCA: Qualcuno che firmava come un uomo che non ha tempo da perdere. Il mio sospetto è che «G.» non sia un'iniziale qualunque.
 > 시간 낭비할 틈 없는 사람처럼 서명한 누군가죠. 제 의심은 «G.»가 흔한 이니셜이 아니라는 거예요.
-LUCA: Sia il segno di chi decideva chi doveva comparire nell'elenco.
+LUCA: E che sia il segno di chi decideva chi doveva comparire nell'elenco.
 > 명단에 누가 오를지 정하던 사람의 표식이라는 거죠.
 VITTORIA: Prudenza con i sospetti. Nell'intelligence si sbaglia più spesso con una teoria che con un dubbio.
 > 의심엔 신중해. 정보 세계에선 의문보다 이론이 있을 때 더 자주 틀려.

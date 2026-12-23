@@ -116,7 +116,7 @@ TESTA: Qui arrivo al punto che mi ha fatto passare la notte: il registro non rip
 > 여기서 제가 밤을 샌 대목에 이릅니다. 기록부는 신원만이 아니라 카드 일련번호도 기록합니다.
 TESTA: riporta anche il numero di serie della tessera.
 > 토리시 박사 명의의 카드는 두 장입니다.
-TESTA: Le tessere intestate al dottor Torrisi sono due: una principale, di cui ha il numero finale uno,
+TESTA: Le tessere intestate al dottor Torrisi sono due: una principale, con il numero finale uno,
 > 하나는 끝자리 1번인 주 카드이고, 하나는 2019년
 TESTA: e una di riserva, rilasciata nel duemiladiciannove quando perse la prima in treno.
 > 기차에서 첫 카드를 잃었을 때 발급된 예비 카드입니다.
@@ -194,7 +194,7 @@ MARIA: cioè le riprese della telecamera del corridoio e dell'atrio il ventitré
 > 무엇을 요청하는가, 곧 4월 23일 18시 30분부터 20시까지 복도와 로비 카메라 영상.
 MARIA: perché, cioè la verifica di un uso anomalo di credenziale; per quanto tempo le conserviamo; e chi potrà vederle.
 > 왜인가, 곧 자격증명 이상 사용 점검. 얼마나 보관하는가. 그리고 누가 볼 수 있는가.
-GRAZIANI: Benissimo, aggiungo il principio di proporzione: non chiedete la giornata intera «per sicurezza», chiedete la finestra che serve e ancora un margine ragionevole.
+GRAZIANI: Benissimo, aggiungo il principio di proporzione: non chiedete la giornata intera «per sicurezza», chiedete la finestra che serve più un margine ragionevole.
 > 아주 좋습니다. 비례의 원칙을 더합니다. «혹시 모르니까» 하루 종일을 요청하지 말고, 필요한 시간대와 합리적인 여유만 요청하세요.
 GRAZIANI: E scrivete che l'interessato verrà informato e potrà spiegare ciò che le immagini mostrano, prima di qualsiasi valutazione.
 > 그리고 당사자에게 고지하며 어떤 평가 이전에 영상이 보여 주는 것을 해명할 기회를 준다고 쓰세요.
@@ -374,7 +374,7 @@ DARIO: Per me il risotto, e le dico subito, signora Nunzia, che se è mantecato 
 > 저는 리소토요, 눈치아 씨. 그리고 지난번처럼 만테카토가 잘 됐다면 무릎 꿇고 레시피를 물어볼 겁니다.
 DARIO: Oggi ho bisogno di qualcosa che cuocia lentamente e senza sorprese,
 > 오늘은 천천히, 놀랄 일 없이 익는 것이 필요해요.
-DARIO: perché la mattina mi è sembrata una pentola a pressione con il coperchio ballerino.
+DARIO: perché la mattinata mi è sembrata una pentola a pressione con il coperchio ballerino.
 > 오늘 아침은 뚜껑이 덜컹대는 압력솥 같았거든요.
 NUNZIA: Il risotto è un'opera di pazienza, dottor Fiore, e infatti lo faccio con il brodo vero, non con il dado.
 > 리소토는 인내의 작품이에요, 피오레 박사님. 그래서 즙 없이 진짜 육수로 해요.
@@ -516,7 +516,7 @@ FOSSATI: Grazie, signora Lanza. Signora Rossi, le spiego perché è qui, in modo
 > 감사합니다, 란차 씨. 로시 씨, 왜 여기 계신지 간단히 설명하겠습니다. 토리시 박사 명의의 예비 카드 사용을 점검하고 있습니다.
 FOSSATI: Non è un'accusa, è una verifica, e lei è la persona che può spiegarci che cosa è successo.
 > 고발이 아니라 점검이며, 무슨 일이 있었는지 설명해 줄 수 있는 사람이 로시 씨입니다.
-FOSSATI: Le mostro soltanto due immagini, una del ventitré aprile e una di una mattina qualunque di marzo. Sono lei?
+FOSSATI: Le mostro soltanto due immagini, una del ventitré aprile e una di una mattina qualunque di marzo. È lei?
 > 이미지 두 장만 보여 드립니다. 4월 23일의 것과 3월 어느 날 아침의 것입니다. 로시 씨입니까?
 MARIA: Le immagini vengono dalla finestra oraria autorizzata, signora Rossi.
 > 영상은 승인된 시간대에서 가져온 것입니다, 로시 씨.
@@ -1031,7 +1031,7 @@ CAMILLA: Una cosa soltanto, e la dico io perché dentro di me è la più importa
 > 한 가지만, 제 안에서 가장 중요한 것이라 제가 말해요.
 CAMILLA: se non fosse stato lui, se fosse un altro corridoio, un'altra voce, un errore di ricostruzione,
 > 그분이 아니었다면, 다른 복도, 다른 목소리, 재구성의 착오였다면,
-CAMILLA: vi prego di dirmelo senza trionfo. Mi piacerebbe tantissimo essere stata una persona che ha difeso uno sbagliato.
+CAMILLA: vi prego di dirmelo senza trionfo. Mi piacerebbe tantissimo essere stata una persona che ha difeso la persona sbagliata.
 > 승리감 없이 말해 주세요. 틀린 사람을 변호한 사람이었다면 정말 좋겠어요.
 DARIO: Nessun trionfo, Camilla: se sbagliamo, lo diciamo insieme.
 > 승리감은 없을 거야, 카밀라. 틀리면 같이 말하자.
@@ -1045,7 +1045,7 @@ FOSSATI: Il resto è un'altra pratica, e non la mescolo con questa.
 > 나머지는 다른 사안이고 이것과 섞지 않습니다.
 
 # SCENE 9 — LA TELEFONATA DA TODI [일상]
-TERESA: Pronto, Luca? Sono le otto e mezza e il «P» di stamattina è arrivato alle sette e ventidue,
+TERESA: Pronto, Luca? Sono le otto e mezza e la «P» di stamattina è arrivato alle sette e ventidue,
 > 여보세요, 루카? 8시 반인데 오늘 아침 «P»는 7시 22분에 와서 네가
 TERESA: quindi sono in vantaggio di otto minuti sul tuo orario promesso. Stai bene?
 > 약속한 시각보다 8분 앞서 있구나. 잘 지내니?
@@ -1093,7 +1093,7 @@ TERESA: Non voglio che mi racconti, voglio soltanto che mi dica se mangi la sera
 > 얘기하라는 게 아니고 저녁을 먹는지만 말해 다오.
 LUCA: Mangio, mamma, e stasera dopo il telefono mangerò una pasta con l'olio e il peperoncino, che è il piatto più onesto che io conosca.
 > 먹어요, 엄마. 오늘 저녁 전화 끝나고 올리오와 페페론치노 파스타를 먹을 거예요. 제가 아는 가장 정직한 요리죠.
-LUCA: Poi dormo, e domani il «P» parte alle sette e mezza come promesso.
+LUCA: Poi dormo, e domani la «P» parte alle sette e mezza come promesso.
 > 그리고 자고, 내일 «P»는 약속대로 7시 30분에 갑니다.
 LUCA: Non ti racconto niente perché non posso, ma ti prometto che oggi nessuno mi ha trattato male: anzi,
 > 말할 수 없어서 아무것도 이야기하진 않지만 오늘 아무도 저를 나쁘게 대하지 않았다는 건 약속해요.
@@ -1131,7 +1131,7 @@ LUCA: Buonanotte a tutti e due, e che il cortile di stasera sia davvero noioso p
 > 두 분 다 안녕히 주무세요. 오늘 밤 안뜰이 밤새 정말 지루하기를요.
 
 # SCENE 10 — IL FOGLIO CHIUSO
-VITTORIA: Ti ho mandato il «P» alle sette e mezza e ho trovato in sala quattordici la penna blu del capitano nelle mani di Dario:
+VITTORIA: Ti ho mandato la «P» alle sette e mezza e ho trovato in sala quattordici la penna blu del capitano nelle mani di Dario:
 > «P»는 7시 반에 보냈고, 14호실에서 다리오 손에 대위님의 파란 펜이 있는 걸 봤어.
 VITTORIA: due fatti che da soli non significano niente e che messi insieme mi dicono che la giornata è stata lunga. Sono le dieci.
 > 따로는 아무 의미도 없지만 합치면 하루가 길었다고 말해 주는 두 가지 사실이야. 10시야.
