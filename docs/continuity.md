@@ -3,20 +3,20 @@
 기획서가 우선이고, 아래는 기획서에 없는 부분을 고정한 것이다. S1E01, S1E02(src/)가 문체 기준.
 
 ## 공통
-- 키아라(29)는 첫날(1화) 3개월 collaborazione. 1화에서 2주간 마이크 금지 지시를 받았다.
-- 룸메이트를 구하는 대학원생 Giulia(2화 첫 등장). 3화 이후 키아라는 비아 델 프라텔로의 그 방에 산다(4화 룸메이트 면접에서 확정). Giulia가 룸메이트.
-- 호칭: S1 1~3화 키아라→에토레 Lei + "direttore". 4화에서 에토레가 "Dammi pure del tu" 제안, 이후 사적으로 tu, 회의·방송 같은 공식석상은 "direttore" 호칭 유지. S1 12화부터 공식석상에서도 "Ettore". 에토레→키아라는 1화부터 항상 tu (회의에서도).
-- 클레멘티나↔키아라 tu. 아드리아노(사장)에게 직원은 Lei, "Presidente".
+- 마테오 몬타나리(29, 남)는 첫날(1화) 3개월 collaborazione. 1화에서 2주간 마이크 금지 지시를 받았다.
+- 룸메이트를 구하는 대학원생 Giulia(2화 첫 등장). 3화 이후 마테오는 비아 델 프라텔로의 그 방에 산다(4화 룸메이트 면접에서 확정). Giulia가 룸메이트.
+- 호칭: S1 1~3화 마테오→에토레 Lei + "direttore". 4화에서 에토레가 "Dammi pure del tu" 제안, 이후 사적으로 tu, 회의·방송 같은 공식석상은 "direttore" 호칭 유지. S1 12화부터 공식석상에서도 "Ettore". 에토레→마테오는 1화부터 항상 tu (회의에서도).
+- 클레멘티나↔마테오 tu. 아드리아노(사장)에게 직원은 Lei, "Presidente".
 - 고유 버릇: 에토레 "Prima le prove.", 마시모=il Divo(자판기·송로버섯 개 농담), 피나 인이어 "respira", 토마소 엄마와 동거, 사미라의 번호 붙은 규칙, 클레멘티나 코르네토·마키아토.
 - 1화 배지 오타 "Montanini"는 가끔 놀림거리로만.
 
 ## 시즌별 도달점 (다음 시즌은 이것을 전제로 쓴다)
-- S1(겨울~초봄): 분만실 폐쇄는 1년 유예(완승 아님). 키아라 첫 생방송 7화, 분만 건수 오류 정정 8화. 12화에서 3개월 계약 만료 뒤 1년 단기 계약(contratto a termine) 제안 수락. 간호사 제보자는 실명 비공개.
+- S1(겨울~초봄): 분만실 폐쇄는 1년 유예(완승 아님). 마테오 첫 생방송 7화, 분만 건수 오류 정정 8화. 12화에서 3개월 계약 만료 뒤 1년 단기 계약(contratto a termine) 제안 수락. 간호사 제보자는 실명 비공개.
 - S2(봄~여름): Acque Padane 수질 검사 조작. 제보자 Remo Castagna. 변호사 Casadei. 정부의 재정 규칙 예외 조항 재배정 정황. 12화에서 레모가 증언 철회를 고민하다 "문서만 방송, 이름 비공개"로 합의하고 보도 후 검찰 수사 시작, 레모는 잠시 떠남.
 - S3(가을): 볼로냐 근교 소도시 시장 선거. 현직 Ornella Marchetti, 도전 Carlo Delfino, 중도 Lucio Bandini, 그리고 Borghi in Movimento의 Valerio Marzoli. 결선은 Marchetti 대 Delfino, Marchetti가 근소하게 당선. Marzoli는 3~4위권이나 결선 변수. 화물차 봉쇄·고물가 시위 배경.
 - S4(겨울): 장관 Edoardo Carraro의 가짜 음성. 경쟁사가 먼저 방송. Radio Torrione은 한 번 섣부른 언급을 했다가 11화에서 정정, 10화에서 합성 흔적 발견. Annalisa Lorenzi(중재자) 등장. 12화 뉴스룸 헌장 채택.
 - S5(봄): Gruppo Alderici의 인수 제안, 광고주 Edilvalle. CdR, 서명 거부 파업. 12화에서 불완전한 타협(편집권 보장 조항은 얻고 일부 지분·예산 삭감 수용), 에토레는 남는다.
-- S6(여름~총선 전야): Acque Padane 대표의 형사 고소+민사 손해배상. 에토레(direttore responsabile)와 키아라가 피고. Remo가 돌아와 증언. 10화 판결: 보도의 사실성·공익성·절제가 인정되어 무죄(항소 가능성 언급). 12화 키아라 첫 메인 진행, 정규직(tempo indeterminato) 제안, 1화 버스 장면과 호응.
+- S6(여름~총선 전야): Acque Padane 대표의 형사 고소+민사 손해배상. 에토레(direttore responsabile)와 마테오가 피고. Remo가 돌아와 증언. 10화 판결: 보도의 사실성·공익성·절제가 인정되어 무죄(항소 가능성 언급). 12화 마테오 첫 메인 진행, 정규직(tempo indeterminato) 제안, 1화 버스 장면과 호응.
 
 ## 외부 인물
 Matilde Sarti(국제부장), Giuliano Brandi(브뤼셀 특파원, S2~), Youssef(SNS), Adriano Cattaneo(사장).
@@ -26,7 +26,7 @@ Matilde Sarti(국제부장), Giuliano Brandi(브뤼셀 특파원, S2~), Youssef(
 - Giulia Ferri: 생물학(식물학) 박사과정. 토마소: S1에서 33세→34세. S3E07 원룸 독립 → S4 전에 원룸을 비워 주고 어머니 집으로 → S4E09에서 새 방(4+4 계약).
 - S2 방송: 금요일 7:30, 문서 여섯 쌍 "il valore registrato all'impianto supera il limite, quello inviato agli enti no". 3월 14일 건은 제외. 반론은 5월 Salvi에게, 방송 전 인증 메일(답은 "ribadisce quanto già comunicato"). Studio Montesi는 경고장, 재판의 회사 변호인은 Vitali. 검사 Neri가 서버 압수.
 - 시설은 하수 정화장(수로·텃밭). 수돗물은 다른 망. 자문은 Lanzoni 교수. 레모: 팀장 자리 탈락의 앙심, 수치 두 번 직접 입력.
-- S6 추가: 에토레가 초안의 «Manomessi»를 삭제. 마시모 예고는 방송 당일 7:15("Tra poco: l'acqua truccata"), 키아라는 복도에서 들음. 키아라가 출력물 받은 날 5월 6일, 레모의 내부 메일 3월 22일.
+- S6 추가: 에토레가 초안의 «Manomessi»를 삭제. 마시모 예고는 방송 당일 7:15("Tra poco: l'acqua truccata"), 마테오는 복도에서 들음. 마테오가 출력물 받은 날 5월 6일, 레모의 내부 메일 3월 22일.
 - 시간: 1년차 겨울 입사 → 1년차 6월 말 방송 → 2년차 초여름 피소, 10월 첫 공판 → 3년차 3월 20일 판결, 4월 총선(S6E12는 입사 2년여 뒤).
 - 클레멘티나: 2년차 12월 은퇴 예고 → 재판 결말까지 미룸 → S6E12(3년차 4월) 은퇴.
 - 에토레: S6 시점 56세, 방송국 22년, 디렉터 17년, 대학생 딸.
