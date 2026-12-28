@@ -14,7 +14,7 @@
 ## 새 인물
 | 인물 | 역할 |
 |---|---|
-| Ingegnera Marta Riva | 디지털 포렌식 전문가 |
+| Ingegnera Silvia Riva | 디지털 포렌식 전문가 |
 | Davide Ferrara | 이주민 지원 활동가. 마테오의 취재원, 역시 경고를 받음 |
 | Senatrice Greco-Valli | 의회 감독위원회 위원 |
 | Dottor Sartori | 정보기관 출신 자문. 합법 감청의 논리를 설명 |
