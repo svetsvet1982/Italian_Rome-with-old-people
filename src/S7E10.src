@@ -5,7 +5,7 @@
 @skill 정중하게 재촉하기
 @daily 국제 등기 우편 보내기
 @level C1
-@summary Lanterna Labs에 보낸 질의도, Amato 검사의 국제 사법공조 요청도 답이 없다. 사미라와 마테오는 정중하지만 분명하게 다시 묻고, 우체국에서 국제 등기를 부치며, 침묵을 유죄의 증거로 쓰지 않는 법을 배운다.
+@summary Lanterna Labs에 보낸 질의도, Conforti 검사의 국제 사법공조 요청도 답이 없다. 사미라와 마테오는 정중하지만 분명하게 다시 묻고, 우체국에서 국제 등기를 부치며, 침묵을 유죄의 증거로 쓰지 않는 법을 배운다.
 @cast MATTEO|기자, 30세, 사건 당사자
 @cast SAMIRA|편집 총괄 겸 팩트체크, 사건 취재 책임
 @cast ETTORE|편집 책임 디렉터
@@ -13,7 +13,7 @@
 @cast TOMMASO|음향 엔지니어
 @cast MATILDE|국제부장
 @cast IMPIEGATA|우체국 창구 직원
-@cast AMATO|담당 검사
+@cast CONFORTI|담당 검사
 @cast DAVIDE|이주민 지원 활동가
 @cast GIULIANO|브뤼셀 특파원
 @cast MASSIMO|아침 방송 진행자
@@ -45,7 +45,7 @@ Matilde: Così. Una porta aperta costa una riga e salva un'intervista. || 그거
 Casadei: Vorrei leggere io. Scrivete «la società che ha infettato il telefono»? || 제가 좀 읽겠습니다. '휴대전화를 감염시킨 회사'라고 쓰셨습니까?
 Matteo: No, avvocato. Scrivo «il software denominato Cristallo, che la Sua società produce». || 아니요, 변호사님. '귀사가 생산하는 Cristallo라는 소프트웨어'라고 썼습니다.
 Casadei: Bene. Che la produca lo dice la stessa società. Che abbia infettato qualcuno, non lo dice nessuno. || 좋습니다. 생산한다는 건 회사 스스로 말합니다. 누구를 감염시켰다는 건 아무도 말 안 했고요.
-Matteo: La perizia parla di tracce compatibili. Posso citarla? || 감정서는 일치하는 흔적이라고 합니다. 인용해도 될까요?
+Matteo: La consulenza parla di tracce compatibili. Posso citarla? || 감정서는 일치하는 흔적이라고 합니다. 인용해도 될까요?
 Casadei: Con quella formula, e senza aggiungere «quindi». La parola «quindi» è il mio nemico personale. || 그 표현 그대로, '따라서'를 붙이지 말고요. '따라서'는 제 개인적인 원수입니다.
 Matilde: Ho un consiglio da ex corrispondente: scrivete anche al rappresentante legale nel Paese in cui hanno sede. || 전 특파원의 조언인데, 본사가 있는 나라의 법적 대표에게도 써.
 Samira: Per posta? Ci mettono due settimane. || 우편으로? 2주 걸려.
@@ -63,7 +63,7 @@ Impiegata: Compili questo. Mittente in alto, destinatario in basso, contenuto qu
 Matteo: Documenti. Una lettera di due pagine. || 서류요. 두 장짜리 편지예요.
 Impiegata: «Documenti» va bene. Non mi scriva «domande scomode», altrimenti lo devo registrare. || '서류'면 됩니다. '불편한 질문'이라고 쓰지 마세요, 그럼 등록해야 해요.
 Matteo: Lo registrerebbe davvero? || 정말 등록하세요?
-Impiegata: No, scherzo. Però il cliente dopo di Lei ha scritto «sorpresa» e ora dobbiamo chiedergli che cos'è. || 농담이에요. 다음 손님이 '깜짝 선물'이라고 써서 뭔지 물어봐야 해요.
+Impiegata: No, scherzo. Però il cliente prima di Lei ha scritto «sorpresa» e ora dobbiamo chiedergli che cos'è. || 농담이에요. 앞 손님이 '깜짝 선물'이라고 써서 뭔지 물어봐야 해요.
 Matteo: Quanto tempo ci mette? || 얼마나 걸려요?
 Impiegata: Da sette a venti giorni lavorativi. Dipende dalla dogana e dall'umore di chi firma. || 영업일로 7일에서 20일이요. 세관과 서명하는 사람 기분에 달렸어요.
 Matteo: E se nessuno firma? || 아무도 서명 안 하면요?
@@ -74,30 +74,30 @@ Matteo: Carta. E mi dà la ricevuta, per favore? In redazione senza ricevuta non
 Impiegata: Anche mio marito lo dice, ma per altri motivi. Ecco a Lei. || 제 남편도 그러는데, 이유는 달라요. 여기 있어요.
 
 ## In procura — 검찰청
-Amato: Si accomodi. Lei sa che, essendo parte offesa, non posso discutere con Lei il merito delle indagini. || 앉으세요. 피해 당사자시니까 수사 내용은 논의할 수 없다는 거 아시죠.
+Conforti: Si accomodi. Lei sa che, essendo parte offesa, non posso discutere con Lei il merito delle indagini. || 앉으세요. 피해 당사자시니까 수사 내용은 논의할 수 없다는 거 아시죠.
 Matteo: Lo so, Procuratrice. Vengo solo a chiedere quello che si può dire. || 압니다, 검사님. 말씀하실 수 있는 것만 여쭈러 왔습니다.
-Amato: Con il Suo avvocato assente? || 변호사 없이요?
+Conforti: Con il Suo avvocato assente? || 변호사 없이요?
 Matteo: È in ascensore. Ha paura delle scale mobili, ma non degli ascensori. || 엘리베이터에 계세요. 에스컬레이터는 무서워하셔도 엘리베이터는 괜찮으시대요.
 Casadei: Mi scusi il ritardo. L'ascensore aveva un'opinione diversa. || 늦어서 죄송합니다. 엘리베이터 생각은 좀 달랐습니다.
-Amato: Confermo quanto segue, e Lei può riportarlo: a novembre è stata inoltrata una richiesta di assistenza giudiziaria all'autorità estera competente. || 다음 사항은 확인해 드리고, 보도하셔도 됩니다. 11월에 해외 관할 당국에 사법공조를 요청했습니다.
+Conforti: Confermo quanto segue, e Lei può riportarlo: a novembre è stata inoltrata una richiesta di assistenza giudiziaria all'autorità estera competente. || 다음 사항은 확인해 드리고, 보도하셔도 됩니다. 11월에 해외 관할 당국에 사법공조를 요청했습니다.
 Matteo: E la risposta? || 답은요?
-Amato: Allo stato non è pervenuta. I tempi di queste procedure si misurano in mesi, non in giorni. || 현 단계에서는 도착하지 않았습니다. 이런 절차는 며칠이 아니라 몇 달 단위예요.
+Conforti: Allo stato non è pervenuta. I tempi di queste procedure si misurano in mesi, non in giorni. || 현 단계에서는 도착하지 않았습니다. 이런 절차는 며칠이 아니라 몇 달 단위예요.
 Casadei: È prevista una sollecitazione, Procuratrice? || 독촉 절차가 예정되어 있습니까, 검사님?
-Amato: Sì. Ne è già partita una, con toni adeguati. La cortesia internazionale ha i suoi moduli. || 네. 이미 한 번 적절한 어조로 보냈습니다. 국제적 예의에는 서식이 있죠.
+Conforti: Sì. Ne è già partita una, con toni adeguati. La cortesia internazionale ha i suoi moduli. || 네. 이미 한 번 적절한 어조로 보냈습니다. 국제적 예의에는 서식이 있죠.
 Matteo: Possiamo scrivere che il Paese non collabora? || 그 나라가 협조하지 않는다고 써도 됩니까?
-Amato: Scriverei che non ha ancora risposto. «Non collabora» è un giudizio, e io non l'ho espresso. || 저라면 아직 답하지 않았다고 쓰겠어요. '비협조'는 평가인데, 전 그런 평가를 한 적 없습니다.
+Conforti: Scriverei che non ha ancora risposto. «Non collabora» è un giudizio, e io non l'ho espresso. || 저라면 아직 답하지 않았다고 쓰겠어요. '비협조'는 평가인데, 전 그런 평가를 한 적 없습니다.
 Matteo: Capito. Se risponde a gennaio, la notizia cambia. || 알겠습니다. 1월에 답이 오면 뉴스도 달라지겠네요.
-Amato: E se non risponde a marzo, sarà un'altra. Intanto il Suo telefono resta a disposizione dei nostri periti. || 3월까지 안 오면 그건 또 다른 뉴스고요. 그동안 휴대전화는 저희 감정인이 계속 보관합니다.
+Conforti: E se non risponde a marzo, sarà un'altra. Intanto il Suo telefono resta a disposizione dei nostri consulenti. || 3월까지 안 오면 그건 또 다른 뉴스고요. 그동안 휴대전화는 저희 전문가가 계속 보관합니다.
 Matteo: Il mio vecchio telefono. Lo rivedrò mai? || 제 옛 휴대전화요. 다시 볼 수 있나요?
-Amato: Quando non servirà più. Le consiglio di non aspettarlo con ansia. || 더는 필요 없어지면요. 애타게 기다리진 마세요.
+Conforti: Quando non servirà più. Le consiglio di non aspettarlo con ansia. || 더는 필요 없어지면요. 애타게 기다리진 마세요.
 
 ## Davide — 다비데
 Davide: Ho letto la nota di Aurora. Dicono che il silenzio dell'azienda «parla da sé». || 아우로라 기사 읽었어. 업체의 침묵이 '스스로 말해 준다'고 하더라.
 Matteo: È una frase comoda. Il silenzio non dice niente, a parte che non hanno risposto. || 편한 문장이에요. 침묵은 답하지 않았다는 것 말고는 아무 말도 안 해요.
-Davide: Per te è facile dirlo. A me l'hanno confermato: un'operazione autorizzata, con la firma di un giudice, dicono. || 너야 그렇게 말하기 쉽지. 난 확인까지 받았어. 판사 서명이 있는 승인된 작업이었대.
-Matteo: Lo so, e non è facile. Vuoi che le domande all'azienda le facciamo anche a nome tuo? || 알아요, 쉽지 않죠. 업체에 보낼 질문에 당신 이름도 넣을까요?
+Davide: Per te è facile dirlo. A me l'hanno confermato: un'operazione autorizzata, con la firma di un magistrato, dicono. || 너야 그렇게 말하기 쉽지. 난 확인까지 받았어. 사법관 서명이 있는 승인된 작업이었대.
+Matteo: Lo so, e non è facile. Vuoi che le domande all'azienda le facciamo anche a nome tuo? || 알아요, 쉽지 않죠. 업체에 보낼 질문에 다비데 씨 이름도 넣을까요?
 Davide: Se mi chiedono se sono d'accordo, sì. Ma non voglio sembrare quello che usa la radio per la sua causa. || 동의를 묻는 거면 좋아. 다만 방송국을 자기 일에 이용하는 사람처럼 보이긴 싫어.
-Matteo: Allora diciamo «un attivista già confermato dal comitato». E la tua opinione è la tua, con il tuo nome. || 그럼 '위원회가 확인한 활동가'라고 하고, 당신 의견은 당신 이름으로 따로 말하는 거예요.
+Matteo: Allora diciamo «un attivista già confermato dal comitato». E la tua opinione è la tua, con il tuo nome. || 그럼 '위원회가 확인한 활동가'라고 하고, 다비데 씨 의견은 본인 이름으로 따로 말하는 거예요.
 Davide: La mia opinione è che dovrebbero spiegare chi ha autorizzato cosa. || 내 의견은 누가 뭘 승인했는지 설명해야 한다는 거야.
 Matteo: È una richiesta legittima. Sartori ci ha ricordato che per l'intercettazione ci sono regole e controlli. || 정당한 요구예요. 사르토리 씨는 감청에는 규칙과 통제가 있다고 상기시켜 줬고요.
 Davide: E io non dico il contrario. Dico che le regole vanno mostrate, non soltanto citate. || 나도 그 반대를 말하는 건 아니야. 규칙은 인용만 말고 보여 줘야 한다는 거지.
@@ -157,7 +157,7 @@ Barista: La schiuma è uguale per tutti. Anche per i sospetti. || 거품은 누�
 Matteo: Vede? È la nostra linea editoriale. || 보셨죠? 저희 편집 방침이에요.
 Barista: Allora la prossima volta invitatemi in trasmissione. || 그럼 다음엔 방송에 나 좀 불러 줘.
 Massimo: Impossibile. Il microfono rosso non si condivide. || 안 돼요. 빨간 마이크는 공유 금지예요.
-Matteo: Da quando? Ieri me l'ha prestato. || 언제부터요? 어제는 빌려주셨잖아요.
+Matteo: Da quando? Ieri me l'hai prestato. || 언제부터요? 어제는 빌려주셨잖아요.
 Massimo: Un prestito scaduto, Montanari. E senza avviso di ricevimento. || 만료된 대여야, 몬타나리. 수령 확인도 없었고.
 
 ## La cena — 저녁 식탁
@@ -166,7 +166,7 @@ Matteo: Eccola. Diciotto euro e quaranta. La metto sul frigo, sotto la calamita 
 Giulia: Se arriva indietro fra un mese, la buttiamo. || 한 달 뒤에 되돌아오면 버리자.
 Matteo: No, la conserviamo. Anche una lettera non ritirata è un documento. || 아니, 보관해. 안 찾아간 편지도 서류야.
 Giulia: Nel mio laboratorio, quando un campione non dà risultati, scriviamo «non rilevato». Non «assente». || 우리 실험실에선 시료 결과가 안 나오면 '검출 안 됨'이라고 써. '없음'이 아니라.
-Matteo: Non sei la prima a dirmelo. È il mio lavoro da due mesi, con altre parole. || 그 말 처음 아니야. 지난 두 달 내 일이 그거였어, 말만 다르게.
+Matteo: Non sei la prima a dirmelo. È il mio lavoro da settimane, con altre parole. || 그 말 처음 아니야. 지난 몇 주 내 일이 그거였어, 말만 다르게.
 Giulia: E non ti fa impazzire, non sapere? || 모르는 게 미치게 만들지 않아?
 Matteo: Sì. Ma se riempio il vuoto, dico che so. E non so. || 미치게 하지. 그런데 빈칸을 채우면 안다고 말하는 게 되잖아. 난 몰라.
 Giulia: Allora mangia. Quello lo sai fare. || 그럼 먹어. 그건 알잖아.

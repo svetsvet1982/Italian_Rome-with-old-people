@@ -7,7 +7,7 @@
 @level C1
 @summary 겨울. 수사는 계속되지만 범인은 여전히 불상이고, 감독위원회는 추가 보고를 예정만 했다. 뉴스룸은 지킬 수칙을 정하고, 마테오는 고향 풀리아의 일요 방송에서 끝나지 않은 이야기를 끝나지 않은 채로 전한다.
 @cast MATTEO|기자, 30세, 사건 당사자
-@cast AMATO|담당 검사
+@cast CONFORTI|담당 검사
 @cast CASADEI|방송국 변호사
 @cast GRECO-VALLI|상원의원, 감독위원회 위원
 @cast SAMIRA|편집 총괄 겸 팩트체크, 사건 취재 책임
@@ -23,19 +23,19 @@
 @cast DONATO|라디오 타볼리에레 운영자
 
 ## In procura, a dicembre — 12월의 검찰청
-Amato: Volevo dirvelo di persona: l'indagine resta aperta. Non abbiamo chiesto l'archiviazione. || 직접 말씀드리고 싶었어요. 수사는 계속됩니다. 불기소 종결을 청구하지 않았습니다.
+Conforti: Volevo dirvelo di persona: l'indagine resta aperta. Non abbiamo chiesto l'archiviazione. || 직접 말씀드리고 싶었어요. 수사는 계속됩니다. 불기소 종결을 청구하지 않았습니다.
 Matteo: E contro chi procedete, Procuratrice? || 누구를 상대로 진행하시는 겁니까, 검사님?
-Amato: Contro ignoti, come il primo giorno. Non c'è nessun indagato. || 첫날처럼 성명 불상자입니다. 입건된 사람은 없어요.
+Conforti: Contro ignoti, come il primo giorno. Non c'è nessun indagato. || 첫날처럼 성명 불상자입니다. 입건된 사람은 없어요.
 Casadei: La rogatoria ha avuto un seguito? || 사법공조 요청에는 진척이 있었습니까?
-Amato: Un riscontro formale: hanno preso in carico la richiesta. Nel merito, niente. || 형식적인 회신은 왔어요. 요청을 접수했다고요. 내용은 없습니다.
+Conforti: Un riscontro formale: hanno preso in carico la richiesta. Nel merito, niente. || 형식적인 회신은 왔어요. 요청을 접수했다고요. 내용은 없습니다.
 Matteo: Si può dire che hanno risposto? || 답이 왔다고 말할 수 있나요?
-Amato: Si può dire che hanno confermato la ricezione. Non che abbiano risposto alle domande. || 접수를 확인했다고 할 수 있죠. 질문에 답했다고는 못 합니다.
+Conforti: Si può dire che hanno confermato la ricezione. Non che abbiano risposto alle domande. || 접수를 확인했다고 할 수 있죠. 질문에 답했다고는 못 합니다.
 Matteo: Due cose diverse. Le scrivo su due righe separate. || 다른 두 가지군요. 두 줄로 따로 쓰겠습니다.
-Amato: Mi fa piacere. Il vostro lavoro, a volte, è più accurato dei miei riassunti. || 반갑네요. 기자분들 일이 가끔은 제 요약보다 정확해요.
+Conforti: Mi fa piacere. Il vostro lavoro, a volte, è più accurato dei miei riassunti. || 반갑네요. 기자분들 일이 가끔은 제 요약보다 정확해요.
 Casadei: Il signor Montanari resta parte offesa e può essere sentito ancora? || 몬타나리 씨는 계속 피해 당사자이고 다시 조사받을 수 있습니까?
-Amato: Sì. E se riceve un altro avviso, mi chiami subito. Senza aspettare di averci scritto sopra un pezzo. || 네. 그리고 또 경고를 받으면 바로 저한테 연락하세요. 기사 쓰기 전에요.
+Conforti: Sì. E se riceve un altro avviso, mi chiami subito. Senza aspettare di averci scritto sopra un pezzo. || 네. 그리고 또 경고를 받으면 바로 저한테 연락하세요. 기사 쓰기 전에요.
 Matteo: Prima la Procura, poi la scaletta. Le lascio un biglietto con il nuovo numero. || 검찰 먼저, 진행표는 그다음. 새 번호를 적어 드릴게요.
-Amato: E il telefono vecchio resta agli atti, mi spiace. Spero che non ci fossero le foto delle vacanze. || 옛 휴대전화는 증거로 남습니다, 미안해요. 휴가 사진이 없었길 바라요.
+Conforti: E il telefono vecchio resta agli atti, mi spiace. Spero che non ci fossero le foto delle vacanze. || 옛 휴대전화는 증거로 남습니다, 미안해요. 휴가 사진이 없었길 바라요.
 Matteo: Solo una di un capretto. La recupero dalla mamma. || 새끼 염소 한 장뿐이에요. 엄마한테서 다시 받으면 돼요.
 
 ## Il comitato — 위원회의 답
@@ -77,10 +77,10 @@ Matteo: Sul mio caso? Avevi detto che non decido. || 제 사건요? 저는 결�
 Samira: Proponi. Decido io. È un esercizio: chiudere senza chiudere. || 제안해. 결정은 내가. 연습이야. 끝내지 않고 마무리하기.
 Matteo: Prima riga: «A ottobre un nostro giornalista ha ricevuto un avviso su un possibile attacco al suo telefono». || 첫 줄. '10월 본사 기자가 휴대전화 공격 가능성 경고를 받았다.'
 Samira: Bene. Poi le tracce. || 좋아. 다음은 흔적.
-Matteo: «Una perizia ha rilevato tracce compatibili con Cristallo, presumibilmente della primavera.» || '감정 결과 Cristallo와 일치하는 흔적이 확인됐으며, 봄 무렵으로 추정된다.'
+Matteo: «Una consulenza di parte ha rilevato tracce compatibili con Cristallo, presumibilmente della primavera.» || '감정 결과 Cristallo와 일치하는 흔적이 확인됐으며, 봄 무렵으로 추정된다.'
 Youssef: Posso intromettermi? Per il titolo sui social, «Il mistero continua» funziona benissimo. || 끼어들어도 돼요? SNS 제목으로 '미스터리는 계속된다' 아주 잘 먹혀요.
 Samira: Funziona per un romanzo. Noi scriviamo: «Indagine ancora contro ignoti». || 소설에나 먹히지. 우린 '수사는 여전히 범인 불상'이라고 써.
-Matteo: Terza: «Il governo nega ogni sorveglianza di giornalisti; il comitato riferisce che sul suo conto non risultano operazioni». || 셋째. '정부는 기자에 대한 어떤 감시도 부인하고, 위원회는 그에 관해 확인되는 작업이 없다고 밝혔다.'
+Matteo: Terza: «Il governo sostiene che nessuna autorità ha spiato giornalisti; secondo il comitato, sul conto del nostro giornalista non risultano operazioni». || 셋째. '정부는 어떤 당국도 기자를 사찰하지 않았다고 주장하고, 위원회에 따르면 본사 기자에 관해 확인되는 작업은 없다.'
 Samira: Quarta: l'attivista. Non ti dimenticare che i due casi non sono uguali. || 넷째, 활동가. 두 사건이 같지 않다는 걸 잊지 마.
 Matteo: «Per l'attivista il comitato ha confermato un'operazione autorizzata. I due casi vanno tenuti distinti.» || '활동가에 대해서는 위원회가 승인된 작업을 확인했다. 두 사건은 구분해야 한다.'
 Youssef: E la società? Non la mettiamo? || 업체는요? 안 넣어요?
@@ -96,8 +96,8 @@ Samira: E il più difficile da smentire. || 그리고 반박하기 제일 어렵
 ## Al bar con Davide — 다비데와 바에서
 Davide: Ho letto che ci sarà un'altra relazione. Tu ci credi? || 보고서가 또 나온다며. 믿어?
 Matteo: Credo che sia prevista. Per il resto aspetto, senza promettermi niente. || 예정돼 있다는 건 믿어요. 나머지는 기다려요. 스스로한테 약속은 안 하고.
-Davide: Io non riesco ad aspettare così. Vorrei sapere chi ha guardato nel mio telefono, per la seconda volta. || 난 그렇게 못 기다려. 내 전화를 누가 들여다봤는지 한 번 더 알고 싶어.
-Matteo: Nel tuo caso sappiamo che c'era un'autorizzazione. Non sappiamo se riguardi tutto quello che ti è successo. || 당신 경우엔 승인이 있었다는 걸 알아요. 그게 당신한테 벌어진 일 전부에 해당하는지는 몰라요.
+Davide: Io non riesco ad aspettare così. Vorrei sapere chi ha guardato nel mio telefono, e che cosa ha visto. || 난 그렇게 못 기다려. 누가 내 전화를 들여다봤고 뭘 봤는지 알고 싶어.
+Matteo: Nel tuo caso sappiamo che c'era un'autorizzazione. Non sappiamo se riguardi tutto quello che ti è successo. || 다비데 씨 경우엔 승인이 있었다는 걸 알아요. 그게 다비데 씨한테 벌어진 일 전부에 해당하는지는 몰라요.
 Davide: Questa distinzione l'hai imparata tu. A me resta il nervoso. || 그 구분은 네가 배운 거지. 나한텐 신경질만 남아.
 Matteo: È giusto che ti resti. Non devi essere ragionevole tutto il giorno. || 남는 게 당연해요. 온종일 이성적일 필요는 없어요.
 Davide: I ragazzi del centro mi chiedono se devono continuare a parlare con noi. || 센터 사람들이 우리랑 계속 얘기해야 하냐고 물어.
@@ -114,7 +114,7 @@ Matteo: Hai un trattore? Non avevi solo un orto? || 트랙터가 있어? 텃밭�
 Clementina: È il trattore del farmacista. Lo guido per contraddirlo meglio. || 약사 트랙터야. 더 잘 토 달려고 내가 몰아.
 Matteo: La tua rubrica mi è servita. Tre numeri rispondono ancora. || 선배 수첩 도움 됐어. 번호 세 개가 아직 받아.
 Clementina: E gli altri? || 나머지는?
-Matteo: Uno risponde una signora che vende mobili. È molto gentile, ma non è una fonte. || 하나는 가구 파는 아주머니가 받아. 아주 친절한데 취재원은 아니야.
+Matteo: A uno risponde una signora che vende mobili. È molto gentile, ma non è una fonte. || 하나는 가구 파는 아주머니가 받아. 아주 친절한데 취재원은 아니야.
 Clementina: Hai paura, ragazzo? || 무서워, 총각?
 Matteo: A volte. Meno di ottobre. Ho smesso di controllare il telefono ogni tre minuti. || 가끔. 10월보단 덜해. 3분마다 폰 확인하는 건 그만뒀어.
 Clementina: Ogni quanto, adesso? || 지금은 얼마마다?
@@ -156,11 +156,11 @@ Matteo: Non c'è niente da vincere. Per ora c'è un'indagine aperta. || 이길 �
 Donato: Allora lo spieghi a un anziano con il cappello. È in prima fila. || 그럼 모자 쓴 어르신에게 설명해 주세요. 맨 앞줄에 계세요.
 Matteo: Buongiorno a tutti. A ottobre il mio telefono ha suonato per un avviso. Non era uno scherzo. || 여러분 안녕하세요. 10월에 제 휴대전화가 경고로 울렸습니다. 장난이 아니었어요.
 Donato: E a oggi, che cosa risulta? || 지금까지 확인된 건요?
-Matteo: Una perizia parla di tracce compatibili. Un'indagine va avanti contro ignoti. Il comitato, sul mio conto, non ha trovato riscontri. || 감정은 일치하는 흔적을 말합니다. 수사는 범인 불상으로 진행 중이고, 위원회는 저에 관해 확인되는 게 없다고 합니다.
+Matteo: Una consulenza parla di tracce compatibili. Un'indagine va avanti contro ignoti. Il comitato, sul mio conto, non ha trovato riscontri. || 감정은 일치하는 흔적을 말합니다. 수사는 범인 불상으로 진행 중이고, 위원회는 저에 관해 확인되는 게 없다고 합니다.
 Donato: Quindi non è finita. || 그러니까 안 끝났군요.
 Matteo: Non è finita, e non voglio finirla io, con una frase che suona bene. || 안 끝났어요. 듣기 좋은 문장으로 제가 끝내고 싶지도 않아요.
 Donato: E lei, che cosa fa nel frattempo? || 그동안 당신은 뭘 하나요?
-Matteo: Il mio lavoro. La settimana prossima parliamo di un centro di accoglienza, e la settimana dopo, di treni. || 제 일이요. 다음 주는 수용센터, 그다음 주는 기차 얘기예요.
+Matteo: Il mio lavoro. Domani torno in redazione, e la prossima volta, qui, parliamo di treni. || 제 일이요. 내일은 편집국에 돌아가고, 여기선 다음번에 기차 얘기를 해요.
 
 ## Il messaggio di Ettore — 에토레의 메시지
 Mamma: Matteo, ti vibra la tasca. È quello che ti fa lavorare anche di domenica? || 마테오, 주머니 떨린다. 일요일에도 일 시키는 그 사람이니?

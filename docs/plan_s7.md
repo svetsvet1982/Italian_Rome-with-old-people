@@ -18,7 +18,7 @@
 | Davide Ferrara | 이주민 지원 활동가. 마테오의 취재원, 역시 경고를 받음 |
 | Senatrice Greco-Valli | 의회 감독위원회 위원 |
 | Dottor Sartori | 정보기관 출신 자문. 합법 감청의 논리를 설명 |
-| Procuratrice Amato | 담당 검사 |
+| Procuratrice Conforti | 담당 검사 |
 
 ## 12화
 | 화 | 제목 | 줄거리 | 말하기 기술 | 일상 장면 |
