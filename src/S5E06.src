@@ -5,8 +5,8 @@
 @skill 발언 순서 지키기, 의견 요약하기
 @daily 투표소 견학(비밀 투표 절차)
 @level C1
-@summary 총파업 소식으로 도시가 어수선한 가운데, 키아라는 첫 유권자를 위한 견학용 투표소에 들렀다가 비밀 투표의 의미를 새긴다. 직원 총회는 열띤 토론 끝에 비밀 투표로 쟁의 상태 선포를 결정한다.
-@cast CHIARA|기자, CdR 위원
+@summary 총파업 소식으로 도시가 어수선한 가운데, 마테오는 첫 유권자를 위한 견학용 투표소에 들렀다가 비밀 투표의 의미를 새긴다. 직원 총회는 열띤 토론 끝에 비밀 투표로 쟁의 상태 선포를 결정한다.
+@cast MATTEO|기자, CdR 위원
 @cast YOUSSEF|SNS 담당 기자
 @cast SCRUTATRICE|견학 투표소의 안내원
 @cast CLEMENTINA|정치부 선배, CdR 위원, 총회 의장
@@ -20,33 +20,33 @@
 
 ## La scuola — 학교 투표소
 Youssef: Il Comune apre un seggio di prova per chi voterà per la prima volta. Vieni? Faccio un video. || 시에서 생애 첫 투표자를 위한 모의 투표소를 열어. 갈래? 영상 찍을 거야.
-Chiara: Alle politiche manca quasi un anno. || 총선은 거의 1년 남았잖아.
+Matteo: Alle politiche manca quasi un anno. || 총선은 거의 1년 남았잖아.
 Youssef: Appunto. Con la nuova legge elettorale molti non hanno capito la scheda. || 그러니까. 새 선거법 때문에 투표용지를 이해 못 한 사람이 많아.
 Scrutatrice: Buongiorno. Siete elettori o curiosi? || 안녕하세요. 유권자세요, 구경꾼이세요?
-Chiara: Giornalisti, quindi la seconda, in forma aggravata. || 기자예요. 그러니까 뒤쪽, 그것도 중증이요.
+Matteo: Giornalisti, quindi la seconda, in forma aggravata. || 기자예요. 그러니까 뒤쪽, 그것도 중증이요.
 Scrutatrice: Allora seguitemi. Qui si presenta un documento, si riceve la scheda e la matita. || 그럼 따라오세요. 여기서 신분증을 내고 용지와 연필을 받아요.
 Youssef: La matita? Non la penna? || 연필요? 펜이 아니라?
 Scrutatrice: La matita copiativa. Il segno non si cancella, e non si scrive altro. || 지워지지 않는 특수 연필이에요. 표시는 안 지워지고, 다른 건 쓰면 안 돼요.
-Chiara: E se uno sbaglia? || 실수하면요?
+Matteo: E se uno sbaglia? || 실수하면요?
 Scrutatrice: Chiede una scheda nuova, prima di metterla nell'urna. || 투표함에 넣기 전에 새 용지를 달라고 하면 돼요.
 Youssef: Posso riprendere la cabina? || 기표소 찍어도 돼요?
 Scrutatrice: Vuota, sì. Con qualcuno dentro, mai. Il voto è segreto anche per finta. || 비어 있으면 돼요. 사람이 있으면 절대 안 돼요. 모의라도 투표는 비밀이에요.
-Chiara: Perché il segreto è così importante, se si può chiedere? || 왜 비밀이 그렇게 중요한지 여쭤봐도 될까요?
+Matteo: Perché il segreto è così importante, se si può chiedere? || 왜 비밀이 그렇게 중요한지 여쭤봐도 될까요?
 Scrutatrice: Perché chi lavora per qualcuno, o gli vuole bene, possa dire di no senza doverlo guardare in faccia. || 누군가를 위해 일하거나 누군가를 아끼는 사람이, 얼굴을 마주하지 않고 '아니'라고 할 수 있도록이요.
 
 ## Sulla via del ritorno — 돌아오는 길
 Youssef: Oggi pomeriggio come si vota, in assemblea? || 오늘 오후 총회에선 어떻게 표결해?
-Chiara: Per alzata di mano, credo. || 거수일걸.
+Matteo: Per alzata di mano, credo. || 거수일걸.
 Youssef: Davanti al capo servizio, al direttore e a chi ti rinnova il contratto? || 편집 총괄, 디렉터, 계약 갱신해 주는 사람 앞에서?
-Chiara: Il direttore non vota. E Adriano non c'è. || 디렉터는 투표 안 해. 아드리아노는 안 오고.
+Matteo: Il direttore non vota. E Adriano non c'è. || 디렉터는 투표 안 해. 아드리아노는 안 오고.
 Youssef: Ma domani lo saprà. Io ho un contratto di sei mesi. Alzerei la mano piano piano. || 그래도 내일이면 알겠지. 난 6개월 계약이야. 손을 아주 살살 들 것 같아.
-Chiara: Non ci avevo pensato. Sono precaria anch'io e me lo sono scordato. || 생각 못 했네. 나도 불안정직인데 잊고 있었어.
+Matteo: Non ci avevo pensato. Sono precario anch'io e me lo sono scordato. || 생각 못 했네. 나도 불안정직인데 잊고 있었어.
 Youssef: Da quando sei nel comitato, ragioni da grande. || 위원이 되더니 어른처럼 생각하네.
-Chiara: Proporrò il voto segreto. || 비밀 투표를 제안할게.
+Matteo: Proporrò il voto segreto. || 비밀 투표를 제안할게.
 Youssef: Vedi gli striscioni in piazza? Si stanno preparando per lo sciopero generale di giovedì. || 광장에 현수막 보여? 목요일 총파업 준비 중이야.
-Chiara: Ne parliamo al giornale delle sei: chi aderisce, chi no, quali servizi saltano. || 6시 뉴스에서 다루자. 누가 참여하고 누가 안 하는지, 어떤 서비스가 멈추는지.
+Matteo: Ne parliamo al giornale delle sei: chi aderisce, chi no, quali servizi saltano. || 6시 뉴스에서 다루자. 누가 참여하고 누가 안 하는지, 어떤 서비스가 멈추는지.
 Youssef: Ho già sentito un fruttivendolo: dice che giovedì non incassa niente. || 과일 가게 주인 말은 벌써 들었어. 목요일 매상이 0일 거래.
-Chiara: E un'infermiera che aderisce? Ci serve anche lei. || 참여하는 간호사는? 그쪽도 필요해.
+Matteo: E un'infermiera che aderisce? Ci serve anche lei. || 참여하는 간호사는? 그쪽도 필요해.
 Youssef: Arriva alle cinque. Però prima c'è la nostra assemblea, e non so chi litigherà per primo. || 5시에 와. 근데 그 전에 우리 총회가 있잖아. 누가 먼저 싸울지 모르겠다.
 
 ## L'apertura — 개회
@@ -54,14 +54,14 @@ Clementina: Siamo in diciannove su venti. Manca solo il collaboratore del meteo,
 Massimo: Sarà tra le nuvole. || 구름 속에 있겠지.
 Clementina: Regole: tre minuti a testa, si parla uno alla volta, chi interrompe perde il turno. || 규칙. 한 사람당 3분, 한 번에 한 명, 끼어들면 발언권을 잃어.
 Massimo: In questa redazione? Finiremo tutti senza turno. || 이 편집국에서? 전원 발언권 박탈로 끝나겠네.
-Clementina: Tu stai già perdendo il tuo. Chiara, i conti. || 너부터 잃는 중이야. 키아라, 경영 현황.
-Chiara: Le entrate sono calate del nove per cento in due anni. La pubblicità è scesa più del resto. || 수입은 2년간 9퍼센트 감소했습니다. 광고가 가장 많이 떨어졌고요.
+Clementina: Tu stai già perdendo il tuo. Matteo, i conti. || 너부터 잃는 중이야. 마테오, 경영 현황.
+Matteo: Le entrate sono calate del nove per cento in due anni. La pubblicità è scesa più del resto. || 수입은 2년간 9퍼센트 감소했습니다. 광고가 가장 많이 떨어졌고요.
 Samira: Fonte? || 출처는?
-Chiara: I bilanci che il presidente ci ha consegnato mercoledì. Sono copie, li ho confrontati con quelli depositati. || 수요일에 사장에게 받은 재무제표. 사본이라 등록본과 대조했어.
+Matteo: I bilanci che il presidente ci ha consegnato mercoledì. Sono copie, li ho confrontati con quelli depositati. || 수요일에 사장에게 받은 재무제표. 사본이라 등록본과 대조했어.
 Clementina: E la proposta? || 제안은?
-Chiara: Taglio dei costi del venti per cento. Il piano ci è stato illustrato a voce, a porte chiuse, con verbale. || 비용 20퍼센트 삭감. 계획은 비공개 구두 설명을 들었고 회의록이 있습니다.
+Matteo: Taglio dei costi del venti per cento. Il piano ci è stato illustrato a voce, a porte chiuse, con verbale. || 비용 20퍼센트 삭감. 계획은 비공개 구두 설명을 들었고 회의록이 있습니다.
 Tommaso: Quindi non è una voce di corridoio. || 그럼 복도 소문은 아니네.
-Chiara: No. È scritto nel verbale, firmato anche dal presidente. || 아니야. 회의록에 적혀 있고 사장도 서명했어.
+Matteo: No. È scritto nel verbale, firmato anche dal presidente. || 아니야. 회의록에 적혀 있고 사장도 서명했어.
 Clementina: Domande di chiarimento, non discorsi. Poi il dibattito. || 확인 질문만, 연설은 말고. 그다음 토론.
 
 ## Primo intervento — 첫 발언
@@ -80,7 +80,7 @@ Tommaso: Secondo i miei calcoli, circa il dieci per cento. Sono calcoli da fonic
 
 ## Le voci contrarie — 반대 의견
 Massimo: Parlo contro, per una volta con gli argomenti. Se facciamo la voce grossa, Alderici se ne va. || 반대 의견을 말할게, 이번엔 논리로. 우리가 목소리를 높이면 알데리치는 떠나.
-Chiara: Che cosa te lo fa pensare? || 왜 그렇게 생각해?
+Matteo: Che cosa te lo fa pensare? || 왜 그렇게 생각해?
 Massimo: Ho fatto due cene. Hanno un'altra radio da guardare, in Romagna. || 저녁을 두 번 먹었어. 로마냐에 봐 둔 방송국이 또 있대.
 Samira: Era una. || 한 번이라며.
 Massimo: La seconda l'ho fatta per informarmi. Non guardatemi così. || 두 번째는 정보 수집차였어. 그렇게 쳐다보지 마.
@@ -95,18 +95,18 @@ Clementina: Sintesi: per Massimo il rischio è la fuga del compratore, per Youss
 Massimo: Riassunto così, sembro quasi una persona seria. || 그렇게 요약하니 내가 거의 진지한 사람 같네.
 
 ## La pausa — 휴식 시간
-Clementina: Cinque minuti di pausa. Chiara, vieni qui. Come ti sembra che vada? || 5분 휴식. 키아라, 이리 와. 어떻게 돌아가는 것 같아?
-Chiara: Si ascoltano più di quanto pensassi. Temevo che finisse in rissa verbale. || 생각보다 서로 잘 들어. 말싸움으로 끝날까 걱정했는데.
+Clementina: Cinque minuti di pausa. Matteo, vieni qui. Come ti sembra che vada? || 5분 휴식. 마테오, 이리 와. 어떻게 돌아가는 것 같아?
+Matteo: Si ascoltano più di quanto pensassi. Temevo che finisse in rissa verbale. || 생각보다 서로 잘 들어. 말싸움으로 끝날까 걱정했는데.
 Clementina: Non cantare vittoria. La parte pericolosa è quando tutti sono stanchi. || 샴페인 터뜨리긴 일러. 위험한 건 다들 지쳤을 때야.
-Chiara: Che cosa succede quando sono stanchi? || 지치면 어떻게 되는데?
+Matteo: Che cosa succede quando sono stanchi? || 지치면 어떻게 되는데?
 Clementina: Votano qualunque cosa pur di andare a casa. Per questo la mozione deve stare in cinque righe. || 집에 가려고 아무거나 찍어. 그래서 결의안은 다섯 줄 안에 들어가야 해.
-Chiara: Ne ho quattro: conti, posti, carta, e un mandato a trattare. || 네 줄이야. 경영, 일자리, 헌장, 그리고 협상 위임.
+Matteo: Ne ho quattro: conti, posti, carta, e un mandato a trattare. || 네 줄이야. 경영, 일자리, 헌장, 그리고 협상 위임.
 Clementina: Manca la data. Un mandato senza scadenza è un assegno in bianco. || 날짜가 빠졌어. 기한 없는 위임은 백지 수표야.
-Chiara: Trenta giorni, poi si torna in assemblea. || 30일, 그 뒤엔 총회로 복귀.
+Matteo: Trenta giorni, poi si torna in assemblea. || 30일, 그 뒤엔 총회로 복귀.
 Clementina: Perfetto. E di' anche che il comitato non firma niente senza il voto. || 완벽해. 표결 없이는 위원회가 아무것도 서명하지 않는다는 말도 해.
-Chiara: Ci leghiamo le mani da sole. || 우리 손을 우리가 묶는 거네.
+Matteo: Ci leghiamo le mani da soli. || 우리 손을 우리가 묶는 거네.
 Clementina: Al tavolo è una fortuna. «Non posso, ho il mandato» è la frase più utile che esista. || 협상 자리에선 행운이야. '위임 범위라 못 합니다'만큼 쓸모 있는 말이 없어.
-Chiara: Me la segno subito. || 바로 적어 둘게.
+Matteo: Me la segno subito. || 바로 적어 둘게.
 Clementina: Dopo. Adesso porta un bicchiere d'acqua a Pina: è più urgente dei tuoi appunti. || 나중에. 지금은 피나에게 물 한 잔 갖다 줘. 메모보다 그게 더 급해.
 
 ## Il parere di Samira — 사미라의 발언
@@ -116,17 +116,17 @@ Samira: Giovedì c'è lo sciopero generale. La nostra mozione non deve parlarne,
 Tommaso: Ma la gente sciopera per il caro vita, e noi il caro vita lo viviamo. || 그래도 사람들은 고물가 때문에 파업하는데, 우리도 그 고물가를 살잖아.
 Samira: Come cittadini, fate quello che ritenete giusto. Come redazione, lo raccontiamo con due voci per parte. || 시민으로서는 각자 옳다고 생각하는 대로 해. 편집국으로서는 양쪽 두 목소리씩 보도하고.
 Clementina: L'emendamento è accolto. La mozione riguarda i conti, i posti e la carta dell'indipendenza. || 수정안 수용. 결의안은 경영, 일자리, 독립 헌장에 관한 거야.
-Chiara: Posso fare una proposta sul metodo? Votiamo a scrutinio segreto. || 표결 방식을 제안해도 될까요? 비밀 투표로 하죠.
+Matteo: Posso fare una proposta sul metodo? Votiamo a scrutinio segreto. || 표결 방식을 제안해도 될까요? 비밀 투표로 하죠.
 Massimo: E perché? Ci conosciamo tutti. || 왜? 다 아는 사이인데.
-Chiara: Proprio perché ci conosciamo. Chi ha un contratto breve non deve scegliere guardando in faccia chi glielo rinnova. || 바로 아는 사이라서요. 계약이 짧은 사람이 갱신해 줄 사람의 얼굴을 보며 선택하면 안 되죠.
+Matteo: Proprio perché ci conosciamo. Chi ha un contratto breve non deve scegliere guardando in faccia chi glielo rinnova. || 바로 아는 사이라서요. 계약이 짧은 사람이 갱신해 줄 사람의 얼굴을 보며 선택하면 안 되죠.
 Samira: Intendi me? || 내 얘기야?
-Chiara: Anche te. E anche me, che adesso rappresento qualcuno. || 선배도요. 이제 누군가를 대표하는 저도요.
+Matteo: Anche te. E anche me, che adesso rappresento qualcuno. || 선배도요. 이제 누군가를 대표하는 저도요.
 Samira: Ritiro l'obiezione, che peraltro non avevo fatto. || 하지도 않은 반대, 철회할게.
 
 ## Lo spoglio — 개표
 Clementina: Annalisa, tu non voti. Ci fai da scrutatrice? || 안날리자, 넌 투표권이 없지. 개표를 맡아 줄래?
 Annalisa: Volentieri. Ho qui una scatola di cartucce che da oggi è un'urna. || 기꺼이. 오늘부터 투표함이 된 토너 상자가 여기 있어.
-Chiara: Le schede sono diciannove, tutte uguali, con la casella del «sì» e quella del «no». || 용지는 열아홉 장, 모두 같고 '찬성' 칸과 '반대' 칸이 있어.
+Matteo: Le schede sono diciannove, tutte uguali, con la casella del «sì» e quella del «no». || 용지는 열아홉 장, 모두 같고 '찬성' 칸과 '반대' 칸이 있어.
 Annalisa: Uno alla volta, dietro l'armadio. Non è una cabina, ma ci somiglia. || 한 명씩 캐비닛 뒤로. 기표소는 아니지만 비슷하긴 해.
 Massimo: Posso almeno dichiarare il mio voto? È il mio stile. || 내 표만이라도 밝히면 안 돼? 내 스타일인데.
 Annalisa: Dopo. Fuori. In onda, mai. || 끝나고. 밖에서. 방송에선 절대 안 돼.
@@ -135,26 +135,26 @@ Annalisa: Apro l'urna. Sì, sì, no, sì, bianca, no, sì. || 함을 열게. 찬
 Clementina: Il totale? || 합계는?
 Annalisa: Quattordici favorevoli, quattro contrari, una scheda bianca. || 찬성 14, 반대 4, 백지 1.
 Clementina: Lo stato di agitazione è approvato. Il comitato riceve un mandato: trattare, con tre giorni di sciopero di riserva. || 쟁의 상태 가결. 위원회는 협상 권한과 함께 예비 파업 사흘을 위임받았어.
-Chiara: Di riserva, cioè che si usano solo se la trattativa si blocca. || 예비라면, 협상이 막힐 때만 쓴다는 거죠.
+Matteo: Di riserva, cioè che si usano solo se la trattativa si blocca. || 예비라면, 협상이 막힐 때만 쓴다는 거죠.
 Clementina: E con un altro passaggio in assemblea. Nessuno proclama uno sciopero con una telefonata. || 게다가 총회를 한 번 더 거쳐. 전화 한 통으로 파업하는 일은 없어.
-Chiara: Ricevuto. Prima di uscire, avvisiamo il presidente? || 알겠어요. 나가기 전에 사장님께 알릴까?
+Matteo: Ricevuto. Prima di uscire, avvisiamo il presidente? || 알겠어요. 나가기 전에 사장님께 알릴까?
 
 ## Al telefono con il presidente — 사장과의 통화
 Clementina: Adriano, l'assemblea ha votato. Te lo diciamo prima che lo sappia la città. || 아드리아노, 총회가 표결했어. 시내에 퍼지기 전에 먼저 알리는 거야.
 Adriano: Avete proclamato lo sciopero? || 파업을 선언했나?
-Chiara: No, Presidente. Lo stato di agitazione, con tre giorni di sciopero in riserva. || 아닙니다, 사장님. 쟁의 상태이고, 파업 사흘은 예비입니다.
+Matteo: No, Presidente. Lo stato di agitazione, con tre giorni di sciopero in riserva. || 아닙니다, 사장님. 쟁의 상태이고, 파업 사흘은 예비입니다.
 Adriano: Alderici lo leggerà come una minaccia. || 알데리치는 위협으로 읽을 거야.
-Chiara: Può leggere il testo. Sono cinque righe e la prima chiede di trattare. || 문안을 읽으면 됩니다. 다섯 줄이고 첫 줄이 협상 요청입니다.
+Matteo: Può leggere il testo. Sono cinque righe e la prima chiede di trattare. || 문안을 읽으면 됩니다. 다섯 줄이고 첫 줄이 협상 요청입니다.
 Adriano: Con quanti voti è passata? || 몇 표로 통과됐지?
 Clementina: Quattordici a quattro, una bianca. A scrutinio segreto. || 14 대 4, 백지 1. 비밀 투표였어.
 Adriano: Segreto. Quindi non saprò chi mi ha votato contro. || 비밀이라. 누가 나한테 반대표를 던졌는지 모르겠군.
-Chiara: Non ha votato nessuno contro di lei. Abbiamo votato su come vogliamo essere ascoltati. || 아무도 사장님께 반대표를 던진 게 아닙니다. 저희 말을 어떻게 들어 주길 바라는지에 투표한 겁니다.
+Matteo: Non ha votato nessuno contro di lei. Abbiamo votato su come vogliamo essere ascoltati. || 아무도 사장님께 반대표를 던진 게 아닙니다. 저희 말을 어떻게 들어 주길 바라는지에 투표한 겁니다.
 Adriano: È una distinzione elegante. || 우아한 구분이군.
 Clementina: È anche vera. Ti aspettiamo al tavolo entro dieci giorni. || 사실이기도 해. 열흘 안에 협상 자리에서 보자.
 Adriano: Lunedì prossimo. Porterò una consulente di Alderici. Vi avverto: è molto brava. || 다음 주 월요일. 알데리치 자문을 데려가지. 미리 말하는데 아주 유능해.
-Chiara: Meglio. Con chi è brava si firma qualcosa di chiaro. || 잘됐네요. 유능한 사람과는 분명한 걸 서명하게 되니까요.
+Matteo: Meglio. Con chi è brava si firma qualcosa di chiaro. || 잘됐네요. 유능한 사람과는 분명한 걸 서명하게 되니까요.
 Adriano: Montanari, un anno fa non sapevi nemmeno ordinare un cappuccino. || 몬타나리, 1년 전엔 카푸치노 주문도 못 했잖나.
-Chiara: Adesso so anche dove mettere lo scontrino, Presidente. || 이제는 영수증을 어디 두는지도 압니다, 사장님.
+Matteo: Adesso so anche dove mettere lo scontrino, Presidente. || 이제는 영수증을 어디 두는지도 압니다, 사장님.
 
 ## Dopo il voto — 표결 뒤
 Massimo: Ho votato no. Lo dico perché non ci siano dubbi. || 난 반대 찍었어. 의심 없게 말해 두는 거야.
@@ -162,13 +162,13 @@ Pina: E domani che cosa farai? || 그럼 내일은 어쩔 건데?
 Massimo: Quello che ha deciso l'assemblea. Sono vanitoso, non traditore. || 총회가 정한 대로. 난 잘난 척은 해도 배신은 안 해.
 Pina: Questa me la segno. || 그 말 적어 둬야겠다.
 Ettore: Ho saputo l'esito. Non lo commento. || 결과 들었어. 논평은 안 해.
-Chiara: Ma? || 그런데?
+Matteo: Ma? || 그런데?
 Ettore: Ma il regolamento, i tre minuti, il voto segreto: un'assemblea così non la vedevo da anni. || 그런데 규칙, 3분 발언, 비밀 투표. 이런 총회는 몇 년 만에 봤어.
-Chiara: Il voto segreto l'ho imparato stamattina da una signora con una matita. || 비밀 투표는 오늘 아침에 연필 든 아주머니한테 배웠어.
+Matteo: Il voto segreto l'ho imparato stamattina da una signora con una matita. || 비밀 투표는 오늘 아침에 연필 든 아주머니한테 배웠어.
 Ettore: Le fonti migliori non sanno mai di esserlo. Il giornale delle sei è pronto? || 최고의 취재원은 자기가 그런 줄 몰라. 6시 뉴스 준비됐나?
-Chiara: Sciopero generale in apertura: adesioni, servizi garantiti, il fruttivendolo e l'infermiera. || 톱은 총파업. 참여 현황, 필수 서비스, 과일 가게 주인과 간호사.
+Matteo: Sciopero generale in apertura: adesioni, servizi garantiti, il fruttivendolo e l'infermiera. || 톱은 총파업. 참여 현황, 필수 서비스, 과일 가게 주인과 간호사.
 Ettore: E la nostra agitazione? || 우리 쟁의는?
-Chiara: Una riga, in coda, dopo le notizie degli altri. || 맨 끝에 한 줄. 남의 뉴스 다음에.
+Matteo: Una riga, in coda, dopo le notizie degli altri. || 맨 끝에 한 줄. 남의 뉴스 다음에.
 Ettore: Giusto. Vai, che Youssef ti aspetta con la faccia di chi ha perso un file. || 맞아. 가 봐, 유세프가 파일 날린 얼굴로 기다려.
 
 @expressions
