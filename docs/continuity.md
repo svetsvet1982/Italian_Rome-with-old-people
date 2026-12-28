@@ -31,3 +31,19 @@ Matilde Sarti(국제부장), Giuliano Brandi(브뤼셀 특파원, S2~), Youssef(
 - 시간: 1년차 겨울 입사 → 1년차 6월 말 방송 → 2년차 초여름 피소, 10월 첫 공판 → 3년차 3월 20일 판결, 4월 총선(S6E12는 입사 2년여 뒤).
 - 클레멘티나: 2년차 12월 은퇴 예고 → 재판 결말까지 미룸 → S6E12(3년차 4월) 은퇴.
 - 에토레: S6 시점 56세, 방송국 22년, 디렉터 17년, 대학생 딸.
+
+## 시즌 7 「Contro ignoti」 확정 사실 (docs/plan_s7.md와 함께 읽을 것)
+- 시점: S6 이후의 가을. 마테오 30세, 정규직, 비아 델 프라텔로에서 줄리아와 거주, 매달 풀리아 일요 방송. 클레멘티나는 은퇴(카메오만, tu). 사장 아드리아노, 변호사 카사데이, 중재자 안날리자.
+- @season 줄은 "7 — Contro ignoti". 스파이웨어=Cristallo, 업체=Lanterna Labs(해외, 화면에 직원 없음). 메신저는 "l'applicazione di messaggi". 실존 업체·정당·인물 금지.
+- E1: 화요일 밤 경고 메시지 수신("il suo telefono potrebbe essere stato preso di mira"). 처음엔 사기 문자로 의심. 휴대전화 끄거나 초기화하지 않기로.
+- E2: 사미라 주도. 취재원 목록 점검, 임시 전화 사용, 에토레·카사데이에게 알림. 최근 민감한 취재는 이주민 수용센터 계약 문제(허구, 업체 이름 Cooperativa Orizzonte).
+- E3: 활동가 Davide Ferrara(남, 40대, 이주민 지원단체)도 같은 날 경고. 그 수용센터 취재의 취재원. 서로 Lei로 시작해 tu로.
+- E4: 카사데이 동행, 사이버 경찰에 고소(denuncia contro ignoti). 당사자 보도 문제: 사건 취재 책임은 사미라, 마테오는 당사자로 표기. 검사 Procuratrice Amato(여) 배당.
+- E5: 포렌식 전문가 Ingegnera Silvia Riva(여). 두 전화에서 "tracce compatibili con Cristallo". 언제쯤(봄)은 추정, 누가는 알 수 없음.
+- E6: 정부 대변인 "nessuna autorità ha spiato giornalisti". Lanterna Labs 성명 "우리는 정부 고객에게만 판매, 이탈리아와의 계약은 중단했다". 부모 걱정 전화.
+- E7: Dottor Sartori(남, 60대, 전 정보기관, 방송국 자문): 법원·검찰 승인하의 감청의 필요성과 한계. 균형.
+- E8: 의회 감독위원회. Senatrice Greco-Valli(여, 위원): 정보기관이 Davide에 대해선 승인된 작업이 있었음을 확인, 마테오에 대해선 "non risulta". 
+- E9: 출처 불명의 '감시 대상 명단'이 유포, 경쟁사 Canale Aurora가 보도. 검증 실패로 방송 유보. 줄리아 전화 점검.
+- E10: Lanterna Labs에 질의 2회 무응답, Amato의 국제 사법공조 요청도 무응답. 정중한 재촉.
+- E11: 마테오 사건 특집 방송. 본문은 마시모가 읽고 마테오는 당사자 증언 2분(안날리자 조언).
+- E12: 겨울. 수사 계속, 범인 불상. 감독위원회 추가 보고 예정만. 뉴스룸 보안 수칙 채택, 풀리아 일요 방송으로 마무리.
